@@ -1,72 +1,72 @@
-# Win-Loss Analysis
+# Análise de win-loss
 
-How to turn deal outcomes into evidence about why you win and lose, and against whom.
+Como transformar resultados de negócios em evidência sobre por que você ganha e perde, e contra quem.
 
-## Sources and Their Bias
+## Fontes e seus vieses
 
-| Source | What it's good for | Bias to correct for |
-|--------|-------------------|---------------------|
-| CRM closed-lost reasons | Volume, trends over time | Rep-entered, often at close, skewed toward "price," "timing," and "no decision." Rarely names a product gap. |
-| CRM closed-won notes | Which segments and competitors you beat | Thin. Reps rarely document why they won. |
-| Call transcripts | The buyer's own words mid-deal | Shows what was said, not what decided it. Late-stage calls matter more than discovery. |
-| Buyer interviews (won and lost) | The actual decision and who made it | Small samples. Lost buyers are polite, so ask for specifics. |
-| Churned-customer notes | Gaps that showed up after the sale | Not a loss to a competitor unless they switched. Keep separate. |
+| Fonte | Para que serve | Viés a corrigir |
+|-------|----------------|-----------------|
+| Motivos de perda (closed-lost) no CRM | Volume, tendências ao longo do tempo | Preenchidos pelo vendedor, muitas vezes no fechamento, enviesados para "preço", "timing" e "sem decisão". Raramente apontam uma lacuna de produto. |
+| Notas de ganho (closed-won) no CRM | Quais segmentos e concorrentes você vence | Rasas. Os vendedores raramente documentam por que ganharam. |
+| Transcrições de calls | As palavras do próprio comprador durante o negócio | Mostram o que foi dito, não o que decidiu. Calls de fim de funil pesam mais que as de discovery. |
+| Entrevistas com compradores (ganhos e perdas) | A decisão real e quem a tomou | Amostras pequenas. Compradores que perderam são educados, então peça especificidades. |
+| Notas de clientes em churn | Lacunas que apareceram depois da venda | Não é uma perda para concorrente, a menos que tenham trocado. Mantenha separado. |
 
-When sources disagree, prefer the buyer's words over the rep's summary. "Price" in the CRM often turns out to be "didn't see enough value for the price" in the interview.
+Quando as fontes divergem, prefira as palavras do comprador ao resumo do vendedor. "Preço" no CRM muitas vezes vira "não vimos valor suficiente pelo preço" na entrevista.
 
-## Coding Scheme
+## Esquema de codificação
 
-Code each deal with one **primary reason**, optional secondary reasons, a supporting quote or note, and the source.
+Codifique cada negócio com um **motivo principal**, motivos secundários opcionais, uma citação ou nota de apoio e a fonte.
 
-| Code | Use when |
-|------|----------|
-| Product fit | A missing or weaker capability decided it. Name the capability. |
-| Price / value | Total cost or perceived value decided it. Note whether it was absolute budget or value-for-price. |
-| Onboarding / time to value | Implementation effort, time, or services decided it. |
-| Trust / risk | Security, references, company size, or vendor risk decided it. |
-| Relationship / process | Incumbent relationship, champion left, procurement, or a better sales process. |
-| Timing / no decision | The buyer didn't buy from anyone. Not a competitive loss. |
+| Código | Use quando |
+|--------|------------|
+| Fit de produto | Uma capacidade ausente ou mais fraca decidiu. Nomeie a capacidade. |
+| Preço / valor | O custo total ou o valor percebido decidiu. Anote se foi orçamento absoluto ou valor pelo preço. |
+| Onboarding / time to value | O esforço de implementação, o tempo ou os serviços decidiram. |
+| Confiança / risco | Segurança, referências, porte da empresa ou risco do fornecedor decidiram. |
+| Relacionamento / processo | Relacionamento do incumbente, saída do champion, compras ou um processo de vendas melhor. |
+| Timing / sem decisão | O comprador não comprou de ninguém. Não é uma perda competitiva. |
 
-Rules:
-- **One primary reason per deal**, so counts add up to the number of deals.
-- **No reason without a source.** If a deal has only a one-word CRM reason, code it but mark it low-confidence.
-- **Name the competitor** that won, or "no decision" or "built in-house." Don't infer it from who was mentioned once.
+Regras:
+- **Um motivo principal por negócio**, para que as contagens somem o número de negócios.
+- **Nenhum motivo sem fonte.** Se um negócio tem só um motivo de uma palavra no CRM, codifique-o, mas marque como baixa confiança.
+- **Nomeie o concorrente** que ganhou, ou "sem decisão" ou "construído internamente". Não o deduza de quem foi mencionado uma vez.
 
-## Interview Questions
+## Perguntas de entrevista
 
-Ask within 2-4 weeks of the decision. Have someone other than the deal's rep do it if possible.
+Faça em 2 a 4 semanas depois da decisão. Se possível, peça para alguém que não seja o vendedor do negócio conduzir.
 
-- Walk me through how the evaluation started. What triggered it?
-- Who else did you look at, and how did the shortlist form?
-- What were the 2-3 criteria that mattered most by the end?
-- Where did we come out ahead? Where did we fall short?
-- Was there a moment the decision tipped? What happened?
-- If we'd changed one thing, would it have changed the outcome?
+- Me conte como a avaliação começou. O que a desencadeou?
+- Quem mais vocês olharam e como a shortlist se formou?
+- Quais foram os 2 ou 3 critérios que mais pesaram no final?
+- Onde saímos na frente? Onde ficamos devendo?
+- Houve um momento em que a decisão virou? O que aconteceu?
+- Se tivéssemos mudado uma coisa, isso teria mudado o resultado?
 
-For lost deals, push past "price": "What would you have needed to see to choose us at that price?" Avoid "If we'd been the same price, would you have chosen us?" Polite buyers say yes.
+Nos negócios perdidos, vá além de "preço": "O que vocês precisariam ter visto para nos escolher a esse preço?" Evite "Se tivéssemos o mesmo preço, vocês nos teriam escolhido?" Compradores educados dizem que sim.
 
-## Reading the Results
+## Como ler os resultados
 
-- **Segment before counting**: by competitor, segment, deal size, and the stage the deal was lost at.
-- **Report counts, not percentages, at small sizes.** "6 of 9" tells the reader how much to trust it. "67%" hides it.
-- **Under ~5 deals in a slice, it's a signal to watch.** Don't put it on a battle card as a finding yet.
-- **Separate competitive losses from no-decision.** Losing to inaction calls for different fixes than losing to a competitor.
-- **Look at wins too.** The reasons you win against a competitor are what reps should lead with against them.
+- **Segmente antes de contar**: por concorrente, segmento, tamanho do negócio e etapa em que o negócio foi perdido.
+- **Reporte contagens, não percentuais, em amostras pequenas.** "6 de 9" diz ao leitor quanto confiar. "67%" esconde isso.
+- **Com menos de ~5 negócios em uma fatia, é um sinal a acompanhar.** Não coloque num battle card como conclusão ainda.
+- **Separe perdas competitivas de sem decisão.** Perder para a inação pede correções diferentes de perder para um concorrente.
+- **Olhe as vitórias também.** Os motivos pelos quais você ganha de um concorrente são o que os vendedores devem usar como abertura contra ele.
 
-## Report Format
+## Formato do relatório
 
-1. **Scope**: date range, number of deals (won / lost / no decision), sources used
-2. **Headline findings**: 3-5, each with a count, a quote, and the segment it applies to
-3. **By competitor**: win rate where known, top reasons won, top reasons lost
-4. **Confidence notes**: which findings rest on thin or one-sided data
-5. **Actions**: battle card updates, new or revised objection responses, discovery questions, product gaps
+1. **Escopo**: período, número de negócios (ganhos / perdidos / sem decisão), fontes usadas
+2. **Principais conclusões**: 3 a 5, cada uma com contagem, citação e o segmento a que se aplica
+3. **Por concorrente**: win rate quando conhecido, principais motivos de ganho, principais motivos de perda
+4. **Notas de confiança**: quais conclusões se apoiam em dados escassos ou unilaterais
+5. **Ações**: atualizações de battle cards, respostas a objeções novas ou revisadas, perguntas de discovery, lacunas de produto
 
-## Feeding Other Assets
+## Alimentando outros materiais
 
-| Finding | Goes to |
-|---------|---------|
-| Why we beat a competitor | Battle card "Where we win, and for whom" |
-| Why we lose to a competitor | Battle card "When to walk away" or "Where they're strong" |
-| Recurring objection | Objection library, with the response that worked |
-| Criteria that decided deals | Discovery questions |
-| Missing capability, repeated | Product team, with deal count and revenue lost |
+| Conclusão | Vai para |
+|-----------|----------|
+| Por que vencemos um concorrente | Battle card, "Onde ganhamos e para quem" |
+| Por que perdemos para um concorrente | Battle card, "Quando abrir mão" ou "Onde são fortes" |
+| Objeção recorrente | Biblioteca de objeções, com a resposta que funcionou |
+| Critérios que decidiram negócios | Perguntas de discovery |
+| Capacidade ausente, repetida | Time de produto, com número de negócios e receita perdida |

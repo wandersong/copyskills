@@ -1,38 +1,38 @@
-# B2B Demo Attribution
+# Atribuição de demos B2B
 
-Use this for sales-assisted demo requests. Capture discovery and buying intent separately, then compare them with tracked sources. The form answer complements the journey; it does not overwrite it.
+Use para pedidos de demo assistidos por vendas. Capture a descoberta e a intenção de compra separadamente e depois compare com as origens rastreadas. A resposta do formulário complementa a jornada; não a sobrescreve.
 
-## Ask on the demo form
+## Pergunte no formulário de demo
 
-Use one open-text field: **"How did you first hear about us?"** Avoid a dropdown of your channel names: a buyer may remember a person, a specific post, or a podcast you would otherwise miss. Keep the field short and do not require an essay.
+Use um único campo de texto aberto: **"Como você ouviu falar de nós pela primeira vez?"** Evite um dropdown com os nomes dos seus canais: o comprador pode se lembrar de uma pessoa, de um post específico ou de um podcast que você perderia de outra forma. Mantenha o campo curto e não exija um ensaio.
 
-Choose whether it is required deliberately:
+Decida deliberadamente se ele é obrigatório:
 
-| Choice | Benefit | Cost to check |
-|--------|---------|---------------|
-| Optional | Less friction for the buyer | Missing answers can bias the sample |
-| Required | More complete discovery coverage | More abandonment or filler such as "Google" and "N/A" |
+| Escolha | Benefício | Custo a verificar |
+|---------|-----------|-------------------|
+| Opcional | Menos atrito para o comprador | Respostas ausentes podem enviesar a amostra |
+| Obrigatório | Cobertura mais completa da descoberta | Mais abandono ou respostas de enchimento como "Google" e "N/A" |
 
-Start optional when form completion is fragile. If testing required, compare completed demos and qualified pipeline per visitor, answer quality, and missingness. A higher answer rate alone does not justify lost qualified requests. Do not invent an expected lift.
+Comece com opcional quando a conclusão do formulário for frágil. Se for testar o obrigatório, compare demos concluídas e pipeline qualificado por visitante, qualidade das respostas e ausências. Uma taxa de resposta maior, por si só, não justifica a perda de pedidos qualificados. Não invente um ganho esperado.
 
-Save the original text, submission date, and contact/account link. Store any normalized channel in a separate field, with an explicit unknown category. Keep tracked first/last touch, UTMs, and self-reported discovery separate; do not replace one with another.
+Salve o texto original, a data de envio e o vínculo com contato/conta. Guarde qualquer canal normalizado em um campo separado, com uma categoria explícita de desconhecido. Mantenha separados o primeiro/último toque rastreado, as UTMs e a descoberta autodeclarada; não substitua um pelo outro.
 
-## Follow up on the first call
+## Faça o follow-up na primeira call
 
-The rep reads the form answer, then asks: **"What changed that made you look for a solution now?"** This captures the buying trigger, which may differ from where the person first discovered you.
+O vendedor lê a resposta do formulário e depois pergunta: **"O que mudou para você procurar uma solução agora?"** Isso captura o gatilho de compra, que pode ser diferente de onde a pessoa descobriu você pela primeira vez.
 
-- If useful, ask one neutral clarification: "You mentioned a podcast — which one?" Do not suggest a channel to steer the answer.
-- Log the buyer's words in a separate **why now** field or call note, linked to the same contact/account and dated. Preserve the form answer.
-- Distinguish the respondent's discovery from another buying-committee member's discovery; do not copy one person's answer to every contact as fact.
+- Se útil, faça um esclarecimento neutro: "Você mencionou um podcast, qual?" Não sugira um canal para direcionar a resposta.
+- Registre as palavras do comprador em um campo separado de **por que agora** ou em uma nota de call, ligado ao mesmo contato/conta e datado. Preserve a resposta do formulário.
+- Diferencie a descoberta do respondente da descoberta de outro membro do comitê de compra; não copie a resposta de uma pessoa para todos os contatos como se fosse fato.
 
-Discovery answers inform where demand started; buying triggers inform messaging and sales timing. Neither proves that a channel caused the deal.
+As respostas de descoberta informam onde a demanda começou; os gatilhos de compra informam a mensagem e o timing de vendas. Nenhum dos dois prova que um canal causou o negócio.
 
-## Compare named answers with tracked sources
+## Compare as respostas nomeadas com as origens rastreadas
 
-Use one dated cohort of demo requests, deduplicated by your chosen unit (request or account). Show response coverage and the unknown bucket. For each source, compare tracked discovery/closing touches with normalized self-reported answers, then follow the cohort into qualified pipeline and closed revenue with **revops**.
+Use uma coorte datada de pedidos de demo, deduplicada pela unidade escolhida (pedido ou conta). Mostre a cobertura de respostas e o grupo de desconhecidos. Para cada origem, compare os toques de descoberta/fechamento rastreados com as respostas autodeclaradas normalizadas e depois acompanhe a coorte até o pipeline qualificado e a receita fechada com o **revops**.
 
-Do not compare a share of pipeline value with a share of survey respondents as if they have the same denominator. Report each denominator, the stage date or request date used, and the time window. Keep original wording available for checking your classifications.
+Não compare uma participação do valor do pipeline com uma participação dos respondentes da pesquisa como se tivessem o mesmo denominador. Reporte cada denominador, a data de etapa ou de pedido usada e a janela de tempo. Mantenha o texto original disponível para conferir suas classificações.
 
-**Illustrative discrepancy:** a dashboard labels 82% of pipeline as direct or organic, yet none of 120 open-text answers names organic search. Investigate the cohort, answer coverage, branded versus non-branded search, and the channels people actually name. The mismatch does not prove organic search had no effect: people may recall an earlier touch while search closed the visit. The numbers illustrate an investigation, not a verified benchmark.
+**Discrepância ilustrativa:** um dashboard rotula 82% do pipeline como direto ou orgânico, mas nenhuma das 120 respostas abertas cita a busca orgânica. Investigue a coorte, a cobertura de respostas, a busca de marca versus não marca e os canais que as pessoas de fato citam. A divergência não prova que a busca orgânica não teve efeito: as pessoas podem se lembrar de um toque anterior enquanto a busca fechou a visita. Os números ilustram uma investigação, não um benchmark verificado.
 
-Review mismatches with sales regularly. Change a channel classification only with a documented reason; use incrementality or another independent signal before moving a large budget on survey share alone.
+Revise as divergências com vendas regularmente. Mude uma classificação de canal apenas com um motivo documentado; use incrementalidade ou outro sinal independente antes de mover um grande orçamento apenas com base na participação da pesquisa.

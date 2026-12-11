@@ -1,53 +1,57 @@
-# Launch Week and Launch Day
+# Launch Week e Dia do Lançamento
 
-## Launch-Week Format
+## Formato de Launch Week
 
-Use a launch week when several ready improvements serve one clear audience and story. One useful release can have one launch day; do not stretch it into five thin announcements or delay a needed fix for a marketing calendar.
+<a id="launch-week-format"></a>
 
-The pattern is inspired by [Supabase's launch process](https://supabase.com/blog/supabase-how-we-launch) and its [shared launch-week hub](https://supabase.com/blog/launch-week-5-community-day): coordinated daily drops lead back to one place. Their process is an example to adapt, not a forecast of launch results.
+Use uma launch week quando várias melhorias prontas servirem a um mesmo público e a uma mesma história. Um único lançamento útil pode ter um único dia de lançamento; não o estique em cinco anúncios rasos nem atrase uma correção necessária por causa de um calendário de marketing.
 
-### Build one hub
+O padrão se inspira no [processo de lançamento da Supabase](https://supabase.com/blog/supabase-how-we-launch) e no seu [hub compartilhado de launch week](https://supabase.com/blog/launch-week-5-community-day): divulgações diárias coordenadas levam de volta a um único lugar. O processo deles é um exemplo a adaptar, não uma previsão de resultados de lançamento.
 
-Give the week a stable URL with the theme, dated schedule and time zone, current availability, links to each live announcement/demo/docs page, and one next action for the intended buyer. Clearly label beta, waitlist, limited rollout, and generally available releases. Do not present an unshipped feature as usable today.
+### Construa um hub
 
-Link daily posts, emails, partner mentions, and demos back to this hub. Update it as each drop goes live; preserve the recap and working links after the week ends. Use consistent campaign tags and define the conversion event before the first post.
+Dê à semana uma URL estável com o tema, o cronograma datado e o fuso horário, a disponibilidade atual, links para cada anúncio/demo/página de documentação no ar e uma próxima ação para o comprador pretendido. Rotule com clareza as versões beta, lista de espera, liberação limitada e disponibilidade geral. Não apresente uma funcionalidade não entregue como utilizável hoje.
 
-### Plan themed daily drops
+Linke os posts diários, e-mails, menções de parceiros e demos de volta a esse hub. Atualize-o à medida que cada divulgação for ao ar; preserve o resumo e os links funcionando depois que a semana terminar. Use tags de campanha consistentes e defina o evento de conversão antes do primeiro post.
 
-This is an illustrative five-day shape, not a required cadence:
+### Planeje divulgações diárias temáticas
 
-| Day | Theme | Evidence and next action |
-|-----|-------|--------------------------|
-| 1 | The main customer problem and core release | Working demo; try the primary workflow |
-| 2 | A deeper workflow | Walkthrough and docs; complete the next useful task |
-| 3 | Integration or ecosystem improvement | Real setup instructions; connect or test it |
-| 4 | Customer use or practical proof | Permissioned example; reproduce the result |
-| 5 | Recap, questions, and next steps | All shipped links; choose the relevant starting point |
+Este é um formato ilustrativo de cinco dias, não uma cadência obrigatória:
 
-For each drop, name an owner and backup, readiness evidence, public asset, channel drafts, support window, and stop condition. Adjust the schedule to what is actually ready. Choose a single announcement or fewer days when that gives the audience a clearer story.
+| Dia | Tema | Evidência e próxima ação |
+|-----|------|--------------------------|
+| 1 | O principal problema do cliente e a liberação central | Demo funcionando; experimente o fluxo principal |
+| 2 | Um fluxo de trabalho mais profundo | Passo a passo e documentação; conclua a próxima tarefa útil |
+| 3 | Melhoria de integração ou de ecossistema | Instruções reais de configuração; conecte ou teste |
+| 4 | Uso por clientes ou prova prática | Exemplo com permissão; reproduza o resultado |
+| 5 | Resumo, perguntas e próximos passos | Todos os links entregues; escolha o ponto de partida relevante |
 
-## Launch-Day Checklist
+Para cada divulgação, nomeie um responsável e um substituto, a evidência de prontidão, o material público, os rascunhos dos canais, a janela de suporte e a condição de parada. Ajuste o cronograma ao que está realmente pronto. Escolha um anúncio único ou menos dias quando isso der ao público uma história mais clara.
 
-Run this for the main launch and each daily drop. A checked box needs evidence and an owner; an unknown critical path is a go/no-go decision, not an assumed pass.
+## Checklist do Dia do Lançamento
 
-### Before announcing
+<a id="launch-day-checklist"></a>
 
-- [ ] **Product and links:** verify the promised workflow, signup, checkout where applicable, docs, pricing, and mobile experience. State eligibility, rollout limits, and known restrictions in the announcement.
-- [ ] **Status:** confirm the status-page URL works, someone can update it, and the team can observe errors and the launch's critical user actions. Test the escalation route and name the incident owner.
-- [ ] **Support coverage:** assign primary and backup responders with time zones, staffed hours, inbox/community access, FAQs, and a handoff plan. Say when users should expect a response.
-- [ ] **Recovery:** engineering confirms a tested rollback or recovery path, the last known good release, and who can act. Check migration/data compatibility rather than assuming a code rollback reverses database changes. Agree on the error or business-impact conditions that stop the rollout.
-- [ ] **Social-proof queue:** prepare approved customer quotes, demos, case links, and replies to likely questions. Keep source, permission, attribution, and verified metrics with each asset. Mark drafts as drafts; do not fabricate praise, imply permission, or reveal private customer details.
-- [ ] **Publishing:** review scheduled posts/emails, ownership, time zones, tracking links, and the ability to pause the queue. Confirm authorization for each public channel and any spend; a checklist does not authorize publication.
+Rode isto para o lançamento principal e para cada divulgação diária. Uma caixa marcada precisa de evidência e de um responsável; um caminho crítico desconhecido é uma decisão de go/no-go, não uma aprovação presumida.
 
-### During the launch
+### Antes de anunciar
 
-- [ ] Check that the release and hub are live before the corresponding announcement goes out.
-- [ ] Watch errors, critical funnel events, support volume, and public questions; compare with a pre-launch baseline.
-- [ ] If the stop condition is met, pause the next drop and queued promotion, route recovery to its owner, and publish accurate status through the approved incident process.
-- [ ] Use the approved proof queue to answer relevant questions. Keep answers tied to what is available and record repeated confusion for the docs or product owner.
+- [ ] **Produto e links:** verifique o fluxo prometido, o cadastro, o checkout quando aplicável, a documentação, os preços e a experiência mobile. Informe no anúncio a elegibilidade, os limites da liberação e as restrições conhecidas.
+- [ ] **Status:** confirme que a URL da página de status funciona, que alguém consegue atualizá-la e que o time consegue observar os erros e as ações críticas do usuário no lançamento. Teste a rota de escalonamento e nomeie o responsável por incidentes.
+- [ ] **Cobertura de suporte:** designe responsáveis principais e substitutos, com fusos horários, horários de atendimento, acesso à caixa de entrada/comunidade, FAQs e um plano de passagem de bastão. Diga quando os usuários devem esperar uma resposta.
+- [ ] **Recuperação:** a engenharia confirma um rollback ou caminho de recuperação testado, a última versão estável conhecida e quem pode agir. Verifique a compatibilidade de migrações/dados em vez de presumir que um rollback de código desfaz mudanças no banco de dados. Combine as condições de erro ou de impacto no negócio que interrompem a liberação.
+- [ ] **Fila de prova social:** prepare depoimentos de clientes aprovados, demos, links de cases e respostas para as perguntas prováveis. Mantenha fonte, permissão, atribuição e métricas verificadas junto a cada material. Marque os rascunhos como rascunhos; não fabrique elogios, não insinue permissão nem revele detalhes privados de clientes.
+- [ ] **Publicação:** revise os posts/e-mails agendados, a responsabilidade, os fusos horários, os links de rastreamento e a capacidade de pausar a fila. Confirme a autorização para cada canal público e para qualquer gasto; um checklist não autoriza a publicação.
 
-### Close the day
+### Durante o lançamento
 
-- [ ] Hand off open incidents and support threads with an owner and next update time. Check tomorrow's readiness before leaving its promotion scheduled.
-- [ ] Update the hub and docs for actual availability, known issues, and working links.
-- [ ] Record qualified signups, activation, sales or pipeline, and feedback by source alongside reach. Treat recent revenue/retention cohorts as pending until their observation windows end.
+- [ ] Verifique se a liberação e o hub estão no ar antes de o anúncio correspondente ser enviado.
+- [ ] Acompanhe os erros, os eventos críticos do funil, o volume de suporte e as perguntas públicas; compare com uma linha de base pré-lançamento.
+- [ ] Se a condição de parada for atingida, pause a próxima divulgação e a promoção na fila, encaminhe a recuperação ao responsável e publique um status preciso pelo processo de incidentes aprovado.
+- [ ] Use a fila de provas aprovada para responder às perguntas relevantes. Mantenha as respostas ligadas ao que está disponível e registre as confusões recorrentes para o responsável pela documentação ou pelo produto.
+
+### Encerre o dia
+
+- [ ] Passe adiante os incidentes abertos e as conversas de suporte, com um responsável e o horário da próxima atualização. Verifique a prontidão do dia seguinte antes de deixar a promoção dele agendada.
+- [ ] Atualize o hub e a documentação com a disponibilidade real, os problemas conhecidos e os links funcionando.
+- [ ] Registre cadastros qualificados, ativação, vendas ou pipeline e feedback por fonte, junto com o alcance. Trate as coortes recentes de receita/retenção como pendentes até que as janelas de observação terminem.

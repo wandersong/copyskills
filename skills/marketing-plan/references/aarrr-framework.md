@@ -1,190 +1,190 @@
-# AARRR Framework — Primer for Plan Sequencing
+# Framework AARRR — Guia para sequenciar o plano
 
-AARRR (Dave McClure's "pirate metrics") is the spine of every plan produced by this skill. This doc is the primer + the decision rules for when each stage gets prioritized.
+O AARRR ("métricas pirata", de Dave McClure) é a espinha dorsal de todo plano produzido por esta skill. Este documento traz o guia básico e as regras de decisão sobre quando cada estágio é priorizado.
 
-## Contents
-- [The five stages](#the-five-stages)
-- [Why AARRR for plan sequencing](#why-aarrr-for-plan-sequencing)
-- [Brand and content: not a stage, cross-cutting](#brand-and-content--not-a-stage-cross-cutting)
-- [Diagnosing the binding constraint: which AARRR stage is highest leverage?](#diagnosing-the-binding-constraint--which-aarrr-stage-is-highest-leverage)
-- [Stage-by-stage strategic patterns](#stage-by-stage-strategic-patterns)
-- [How to assign a move to a stage](#how-to-assign-a-move-to-a-stage)
-- [When the AARRR breakdown isn't equal](#when-the-aarrr-breakdown-isnt-equal)
-- [A note on the order of presentation](#a-note-on-the-order-of-presentation)
+## Conteúdo
+- [Os cinco estágios](#os-cinco-estágios)
+- [Por que AARRR para sequenciar o plano](#por-que-aarrr-para-sequenciar-o-plano)
+- [Marca e conteúdo: não são um estágio, são transversais](#marca-e-conteúdo--não-são-um-estágio-são-transversais)
+- [Diagnosticando a restrição limitante: qual estágio do AARRR tem mais alavancagem?](#diagnosticando-a-restrição-limitante--qual-estágio-do-aarrr-tem-mais-alavancagem)
+- [Padrões estratégicos estágio a estágio](#padrões-estratégicos-estágio-a-estágio)
+- [Como atribuir um movimento a um estágio](#como-atribuir-um-movimento-a-um-estágio)
+- [Quando a divisão do AARRR não é igual](#quando-a-divisão-do-aarrr-não-é-igual)
+- [Uma nota sobre a ordem de apresentação](#uma-nota-sobre-a-ordem-de-apresentação)
 
-## The five stages
+## Os cinco estágios
 
-| Stage | Question | Common metrics |
+| Estágio | Pergunta | Métricas comuns |
 |---|---|---|
-| **A**cquisition | How do strangers become aware of us? | Visits, MQLs, signup-page sessions, app-store visits, CAC by channel |
-| **A**ctivation | Once they try us, do they have an experience that converts? | Signup completion rate, time-to-value, % completing first key action, trial → paid rate |
-| **R**etention | Do they stay and deepen? | DAU/WAU/MAU, week-1/4/12 retention, churn |
-| **R**eferral | Do retained users bring more users? | Viral coefficient, NPS, ambassador attribution |
-| **R**evenue | What do they pay, who pays, how does it compound? | ARPU, LTV, expansion revenue, ARR / MRR |
+| **A**quisição | Como desconhecidos passam a nos conhecer? | Visitas, MQLs, sessões na página de cadastro, visitas na loja de apps, CAC por canal |
+| **A**tivação | Quando experimentam, vivem uma experiência que converte? | Taxa de conclusão do cadastro, time-to-value, % que completa a primeira ação-chave, taxa de trial → pago |
+| **R**etenção | Eles ficam e aprofundam o uso? | DAU/WAU/MAU, retenção na semana 1/4/12, churn |
+| **R**eferral | Usuários retidos trazem mais usuários? | Coeficiente viral, NPS, atribuição de embaixadores |
+| **R**eceita | O que pagam, quem paga, como isso se compõe? | ARPU, LTV, receita de expansão, ARR / MRR |
 
-> **Signup boundary rule.** Signup *intent* (a stranger landing on the signup page) is Acquisition. Signup *completion* and everything after (first key action, trial-to-paid) is Activation. Apply this rule consistently across all docs and the plan template.
+> **Regra da fronteira do cadastro.** A *intenção* de cadastro (um desconhecido chegando à página de cadastro) é Aquisição. A *conclusão* do cadastro e tudo o que vem depois (primeira ação-chave, trial para pago) é Ativação. Aplique esta regra de forma consistente em todos os documentos e no template do plano.
 
-## Why AARRR for plan sequencing
+## Por que AARRR para sequenciar o plano
 
-Three reasons.
+Três motivos.
 
-**1. Funnel-stage tagging forces prioritization.** Without AARRR, marketing plans become channel-organized ("here's the SEO plan, here's the social plan, here's the paid plan"). Channels can address multiple stages; tagging by stage instead asks the more useful question: *what stage of the funnel is the binding constraint right now?*
+**1. Etiquetar por estágio do funil força a priorização.** Sem o AARRR, planos de marketing viram organizados por canal ("aqui está o plano de SEO, aqui o de social, aqui o de mídia paga"). Um canal pode atender a vários estágios; etiquetar por estágio faz a pergunta mais útil: *qual estágio do funil é a restrição limitante agora?*
 
-**2. Fix the leak before pouring water in.** The Activation/Retention question ("does the funnel convert at acceptable rates given exposure?") is usually higher leverage than the Acquisition question ("how do we get more exposure?"). AARRR sequencing surfaces this naturally.
+**2. Conserte o vazamento antes de despejar mais água.** A pergunta de Ativação/Retenção ("o funil converte em taxas aceitáveis, dada a exposição?") costuma ter mais alavancagem do que a de Aquisição ("como conseguimos mais exposição?"). A sequência do AARRR faz isso aparecer naturalmente.
 
-**3. The Revenue / Referral conversation is honest.** Most marketing plans bury monetization under "growth" and treat referral as wishful thinking. AARRR forces explicit treatment of both.
+**3. A conversa sobre Receita / Referral fica honesta.** A maioria dos planos de marketing enterra a monetização sob "crescimento" e trata o referral como torcida. O AARRR obriga a tratar os dois de forma explícita.
 
-## Brand and content — not a stage, cross-cutting
+## Marca e conteúdo — não são um estágio, são transversais
 
-A common mistake: making "Brand" or "Content" the sixth bucket. They're not — they serve every stage.
+Um erro comum: transformar "Marca" ou "Conteúdo" em um sexto balde. Eles não são — servem a todos os estágios.
 
-- **Brand voice** governs every piece of copy across every stage
-- **Content** feeds Acquisition (SEO, social), Activation (onboarding copy), Retention (email lifecycle), Referral (ambassador talking points), Revenue (pricing pages, sales material)
+- **O tom de voz da marca** governa cada peça de copy em cada estágio
+- **O conteúdo** alimenta Aquisição (SEO, social), Ativação (copy de onboarding), Retenção (lifecycle por e-mail), Referral (argumentos para embaixadores) e Receita (páginas de preço, material de vendas)
 
-In the plan, brand/content shows up as the strategic frame (Section 2) and cross-cutting in Section 11's ops stack — never as its own AARRR section.
+No plano, marca/conteúdo aparece como o quadro estratégico (Seção 2) e como item transversal na stack de ops da Seção 11 — nunca como uma seção AARRR própria.
 
-## Diagnosing the binding constraint — which AARRR stage is highest leverage?
+## Diagnosticando a restrição limitante — qual estágio do AARRR tem mais alavancagem?
 
-For every client, one or two AARRR stages will be the binding constraint. The plan sequences moves there first.
+Para todo cliente, um ou dois estágios do AARRR serão a restrição limitante. O plano sequencia primeiro os movimentos nesses estágios.
 
-**Decision rules:**
+**Regras de decisão:**
 
-### If you don't have any users → start with Acquisition
-- Pre-launch / day-0 / waitlist stage
-- No funnel data exists
-- Leverage = building the first 100 users
+### Se você não tem nenhum usuário → comece pela Aquisição
+- Estágio de pré-lançamento / dia 0 / lista de espera
+- Não existem dados de funil
+- Alavancagem = conquistar os primeiros 100 usuários
 
-### If you have users but they bounce → start with Activation
-- Signups happen but activation rate is low
-- App Store conversion is poor
-- Onboarding completion is broken
-- Day 1 → paid rate is much lower than Day 30 → paid (means product converts given time but onboarding doesn't bridge to it)
-- Leverage = bridging signup to first felt value
+### Se você tem usuários, mas eles abandonam → comece pela Ativação
+- Os cadastros acontecem, mas a taxa de ativação é baixa
+- A conversão na App Store é ruim
+- A conclusão do onboarding está quebrada
+- A taxa dia 1 → pago é muito menor do que dia 30 → pago (o produto converte com o tempo, mas o onboarding não faz a ponte até lá)
+- Alavancagem = fazer a ponte entre o cadastro e o primeiro valor percebido
 
-### If activation works but users churn → start with Retention
-- Month 1 retention is below category norms
-- Activated users stop using within 7–14 days
-- LTV is short
-- Leverage = lifecycle, deepening engagement, churn prevention
+### Se a ativação funciona, mas os usuários dão churn → comece pela Retenção
+- A retenção no mês 1 está abaixo das normas da categoria
+- Usuários ativados param de usar em 7–14 dias
+- O LTV é curto
+- Alavancagem = lifecycle, aprofundamento do engajamento, prevenção de churn
 
-### If retention is strong but growth is slow → start with Referral / Revenue
-- Retained users love the product but don't share
-- Inbound referrals come in unstructured
-- Pricing hasn't been pressure-tested
-- ARPU is low for the value delivered
-- Leverage = WOM mechanics + pricing optimization (these often cluster)
+### Se a retenção é forte, mas o crescimento é lento → comece por Referral / Receita
+- Usuários retidos amam o produto, mas não compartilham
+- Os referrals inbound chegam sem estrutura
+- O preço nunca foi testado sob pressão
+- O ARPU é baixo para o valor entregue
+- Alavancagem = mecânicas de boca a boca (WOM) + otimização de preço (costumam andar juntas)
 
-### If everything works at small scale → start with Acquisition (scaling)
-- Funnel is healthy
-- Question is just "more"
-- This is the "post-fit" scaling problem
+### Se tudo funciona em pequena escala → comece pela Aquisição (escala)
+- O funil está saudável
+- A pergunta é simplesmente "mais"
+- Este é o problema de escala "pós-fit"
 
-## Stage-by-stage strategic patterns
+## Padrões estratégicos estágio a estágio
 
-### Acquisition
+### Aquisição
 
-**The diagnostic question:** Where is the gap between TAM-level awareness and current funnel volume? What channels are saturated by competitors vs. open?
+**A pergunta de diagnóstico:** Onde está a lacuna entre a consciência no nível do TAM e o volume atual do funil? Quais canais estão saturados por concorrentes e quais estão abertos?
 
-**Common Acquisition moves:**
-- SEO content strategy (organic compounding)
-- Founder-led channels (LinkedIn, X, Substack for B2B; Instagram/TikTok for D2C)
-- Paid acquisition (when budget unlocks)
-- App Store / Play Store / marketplace listing optimization
-- PR and credibility-anchor amplification
-- Events (live, webinar, conference speaking)
-- Partnerships (newsletter swaps, integration co-marketing, reseller / agency partners)
-- Hardware / commerce surface (Shopify SEO + Amazon for hybrid businesses)
-- B2B sales support (case studies, partner pages, vertical content)
+**Movimentos comuns de Aquisição:**
+- Estratégia de conteúdo de SEO (composição orgânica)
+- Canais liderados pelo fundador (LinkedIn, X, Substack para B2B; Instagram/TikTok para D2C)
+- Aquisição paga (quando o orçamento é liberado)
+- Otimização de listagem na App Store / Play Store / marketplace
+- PR e amplificação de âncoras de credibilidade
+- Eventos (ao vivo, webinar, palestras em conferências)
+- Parcerias (troca de newsletters, co-marketing de integração, parceiros revendedores / agências)
+- Superfície de hardware / comércio (SEO de Shopify + Amazon para negócios híbridos)
+- Apoio a vendas B2B (estudos de caso, páginas de parceiros, conteúdo vertical)
 
-**Sequencing principle:** Build the organic compound first (SEO + founder-led + content + PR amplification + ambassadors). Only layer paid on top of a working organic baseline. Premature paid amplifies what's broken.
+**Princípio de sequenciamento:** Construa primeiro a composição orgânica (SEO + canais do fundador + conteúdo + amplificação de PR + embaixadores). Só coloque mídia paga em cima de uma base orgânica que funciona. Mídia paga prematura amplifica o que está quebrado.
 
-### Activation
+### Ativação
 
-**The diagnostic question:** Where in the user's first session do they decide "this works for me" or "this doesn't"? What stops them from reaching that moment?
+**A pergunta de diagnóstico:** Em que ponto da primeira sessão o usuário decide "isso funciona para mim" ou "isso não funciona"? O que o impede de chegar a esse momento?
 
-**Common Activation moves:**
-- Bedrock fixes (broken gates, broken signup steps, broken paywall)
-- Onboarding tests / rebuild (often the most leveraged single move)
-- App Store listing rewrite (the threshold to the trial)
-- Lifecycle Flow ship order (when to ship onboarding emails)
-- Paywall structure + trial length
-- Free → paid bridge (in-app upsells, soft paywalls)
+**Movimentos comuns de Ativação:**
+- Correções de base (gates quebrados, etapas de cadastro quebradas, paywall quebrado)
+- Testes / reconstrução do onboarding (muitas vezes o movimento isolado de maior alavancagem)
+- Reescrita da listagem na App Store (o limiar de entrada para o trial)
+- Ordem de lançamento dos fluxos de lifecycle (quando publicar os e-mails de onboarding)
+- Estrutura do paywall + duração do trial
+- Ponte do gratuito → pago (upsells in-app, paywalls suaves)
 
-**Sequencing principle:** Get to first felt value as fast as possible. Everything that adds friction between "user opens app" and "user has the experience that converts them" is a candidate to cut.
+**Princípio de sequenciamento:** Chegue ao primeiro valor percebido o mais rápido possível. Tudo que acrescenta atrito entre "o usuário abre o app" e "o usuário vive a experiência que o converte" é candidato a corte.
 
-### Retention
+### Retenção
 
-**The diagnostic question:** Why do users churn? What would have made them stay? What's the "second moment of value" after the first one?
+**A pergunta de diagnóstico:** Por que os usuários dão churn? O que os teria feito ficar? Qual é o "segundo momento de valor" depois do primeiro?
 
-**Common Retention moves:**
-- Lifecycle email flows: onboarding, lapsed user re-engagement, post-purchase, win-back
-- Subscription / preference centers
-- Churn reconciliation (often metric definitions don't match across surfaces)
-- Hardware → software activation paths (for hybrid businesses)
-- Annual plan defaults / pricing structure (cross-cuts Revenue)
-- Support as marketing (high-touch moments that drive stories)
-- Community + practitioner networks
+**Movimentos comuns de Retenção:**
+- Fluxos de lifecycle por e-mail: onboarding, reengajamento de usuários inativos, pós-compra, win-back
+- Centrais de assinatura / preferências
+- Reconciliação de churn (muitas vezes as definições de métricas não batem entre as superfícies)
+- Caminhos de ativação hardware → software (para negócios híbridos)
+- Plano anual como padrão / estrutura de preço (cruza com Receita)
+- Suporte como marketing (momentos de alto contato que geram histórias)
+- Comunidade + redes de praticantes
 
-**Sequencing principle:** Ship lifecycle flows in the order their content is most stable. Hardware post-purchase flows ship first (they don't reference in-app screens that might change). Onboarding emails ship last (they reference UI that might change). Win-back is a quarterly campaign, not a one-time flow.
+**Princípio de sequenciamento:** Publique os fluxos de lifecycle na ordem em que o conteúdo deles é mais estável. Os fluxos de pós-compra de hardware vão primeiro (não referenciam telas do app que podem mudar). Os e-mails de onboarding vão por último (referenciam UI que pode mudar). Win-back é uma campanha trimestral, não um fluxo único.
 
 ### Referral
 
-**The diagnostic question:** Is there inbound referral interest that isn't being captured? What's the share-after-value moment that's natural to the product?
+**A pergunta de diagnóstico:** Existe interesse de referral inbound que não está sendo capturado? Qual é o momento natural de compartilhar-depois-do-valor no produto?
 
-**Common Referral moves:**
-- Ambassador / affiliate program (start with inbound interest, not cold recruitment)
-- Share-after-value moments built into the product (reflection prompts, milestone celebrations)
-- Founder amplification (founder as referrer-zero)
-- Long-game expert / Guides / certified-host networks (for category-creating businesses)
-- Gifting flows (consumer / hardware)
-- Two-sided referrals (reward both referrer and referred)
+**Movimentos comuns de Referral:**
+- Programa de embaixadores / afiliados (comece pelo interesse inbound, não por recrutamento frio)
+- Momentos de compartilhar-depois-do-valor embutidos no produto (prompts de reflexão, celebração de marcos)
+- Amplificação pelo fundador (o fundador como referrer zero)
+- Redes de longo prazo de especialistas / Guides / hosts certificados (para negócios que criam categoria)
+- Fluxos de presente (consumo / hardware)
+- Referrals de dois lados (recompensa quem indica e quem é indicado)
 
-**Sequencing principle:** Lead with whoever is already raising their hand. If there are 5 inbound ambassadors, launch with those 5 — don't wait for a "complete program." Iterate based on what they tell you.
+**Princípio de sequenciamento:** Comece por quem já está levantando a mão. Se há 5 embaixadores inbound, lance com esses 5 — não espere por um "programa completo". Itere com base no que eles disserem.
 
-### Revenue
+### Receita
 
-**The diagnostic question:** Is the company underpricing? Underpackaging? Missing an upsell? What's the "right" price discipline given LTV and brand voice?
+**A pergunta de diagnóstico:** A empresa está cobrando barato demais? Empacotando de menos? Perdendo um upsell? Qual é a disciplina de preço "certa", dado o LTV e o tom de voz da marca?
 
-**Common Revenue moves:**
-- Pricing audit (what's actually charged today vs. listed?)
-- Annual plan defaults
-- Hardware → software bundling formalization
-- Storefront / commerce page optimization
-- B2B case studies + sales material
-- Long-term value pool flags (data, expansion, enterprise) — flagged not executed
+**Movimentos comuns de Receita:**
+- Auditoria de preço (o que de fato é cobrado hoje vs. o que está listado?)
+- Plano anual como padrão
+- Formalização de bundles hardware → software
+- Otimização de loja / página de comércio
+- Estudos de caso B2B + material de vendas
+- Sinalização de bolsões de valor de longo prazo (dados, expansão, enterprise) — sinalizados, não executados
 
-**Sequencing principle:** Run the pricing audit before testing changes. Surprisingly often, the "implied" pricing on the dashboard doesn't match the listed price — discounts, trials, or plan mix distorts the read. Surface the ground truth first.
+**Princípio de sequenciamento:** Rode a auditoria de preço antes de testar mudanças. Com surpreendente frequência, o preço "implícito" no dashboard não bate com o preço listado — descontos, trials ou o mix de planos distorcem a leitura. Traga a verdade de base à tona primeiro.
 
-## How to assign a move to a stage
+## Como atribuir um movimento a um estágio
 
-Some moves clearly belong to one stage. Others span. The rule:
+Alguns movimentos pertencem claramente a um estágio. Outros atravessam vários. A regra:
 
-**Assign to the stage where the move's primary measurable impact lands.**
+**Atribua ao estágio em que o principal impacto mensurável do movimento se materializa.**
 
-Examples:
-- "Rewrite App Store listing in voice" — spans Acquisition (organic discovery) and Activation (threshold to trial). Primary impact = Activation (trial conversion rate). Assign to Activation, mention crossover.
-- "Eye mask Shopify page rewrite" — spans Acquisition (organic search for sleep mask) and Revenue (sale conversion). Primary impact = Revenue (transaction). Assign to Revenue, mention crossover.
-- "Alex's LinkedIn cadence" — Acquisition (top of funnel for D2C subscribers).
-- "Customer.io Flow 6 (eye mask post-purchase)" — Retention (deepens hardware buyer engagement) with crossover to Activation (hardware → app premium activation path).
+Exemplos:
+- "Reescrever a listagem da App Store no tom de voz" — atravessa Aquisição (descoberta orgânica) e Ativação (limiar de entrada para o trial). Impacto principal = Ativação (taxa de conversão do trial). Atribua à Ativação e mencione o cruzamento.
+- "Reescrita da página Shopify da máscara de dormir" — atravessa Aquisição (busca orgânica por máscara de dormir) e Receita (conversão em venda). Impacto principal = Receita (transação). Atribua à Receita e mencione o cruzamento.
+- "Cadência de LinkedIn do Alex" — Aquisição (topo de funil para assinantes D2C).
+- "Customer.io Flow 6 (pós-compra da máscara de dormir)" — Retenção (aprofunda o engajamento do comprador de hardware), com cruzamento para Ativação (caminho de ativação premium hardware → app).
 
-When in doubt: where would removing this move hurt the most? Assign there.
+Na dúvida: onde remover este movimento doeria mais? Atribua lá.
 
-## When the AARRR breakdown isn't equal
+## Quando a divisão do AARRR não é igual
 
-For most clients, the plan won't have equal volume across stages. That's fine — and worth surfacing as a diagnostic.
+Para a maioria dos clientes, o plano não terá volume igual entre os estágios. Tudo bem — e vale trazer isso à tona como diagnóstico.
 
-- **Heavy Acquisition section** = client has product-market fit but top-of-funnel is the bottleneck. Common for early-stage with strong retention metrics.
-- **Heavy Activation section** = client has traffic but conversion is broken. Often beta-stage products.
-- **Heavy Retention section** = client has churn problem. Often mid-stage products that scaled past PMF without lifecycle infrastructure.
-- **Heavy Referral section** = client has loyalty but no WOM mechanics. Often consumer products with passionate users.
-- **Heavy Revenue section** = client is underpricing or missing monetization layers. Common for tools transitioning from free to paid.
+- **Seção de Aquisição pesada** = o cliente tem product-market fit, mas o topo de funil é o gargalo. Comum em estágio inicial com métricas de retenção fortes.
+- **Seção de Ativação pesada** = o cliente tem tráfego, mas a conversão está quebrada. Frequentemente produtos em fase beta.
+- **Seção de Retenção pesada** = o cliente tem problema de churn. Frequentemente produtos de estágio intermediário que passaram do PMF sem infraestrutura de lifecycle.
+- **Seção de Referral pesada** = o cliente tem lealdade, mas nenhuma mecânica de WOM. Frequentemente produtos de consumo com usuários apaixonados.
+- **Seção de Receita pesada** = o cliente está cobrando barato demais ou faltam camadas de monetização. Comum em ferramentas em transição do gratuito para o pago.
 
-If a plan ends up evenly distributed across all five stages, the diagnostic was probably weak — re-examine the funnel state intake to find where the binding constraint is.
+Se um plano acabar distribuído de forma uniforme pelos cinco estágios, o diagnóstico provavelmente foi fraco — reexamine o intake do estado do funil para encontrar onde está a restrição limitante.
 
-## A note on the order of presentation
+## Uma nota sobre a ordem de apresentação
 
-Always present AARRR in order (Acquisition → Activation → Retention → Referral → Revenue) regardless of priority order.
+Apresente sempre o AARRR em ordem (Aquisição → Ativação → Retenção → Referral → Receita), independentemente da ordem de prioridade.
 
-This is for the reader's mental model. Founders expect the funnel to flow top-to-bottom. If Retention is the most-leveraged stage but you lead with Retention, the reader has to context-switch.
+Isso é pelo modelo mental do leitor. Fundadores esperam que o funil flua de cima para baixo. Se a Retenção é o estágio de maior alavancagem e você abre com a Retenção, o leitor tem que trocar de contexto.
 
-To signal priority, use the executive summary (Section 1) — name the biggest bets there. The AARRR breakdown then walks the funnel in order, with the most leverage-positive section being the longest and most-detailed.
+Para sinalizar prioridade, use o resumo executivo (Seção 1) — nomeie ali as maiores apostas. O detalhamento do AARRR então percorre o funil em ordem, com a seção de maior alavancagem sendo a mais longa e mais detalhada.

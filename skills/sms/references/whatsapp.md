@@ -1,260 +1,260 @@
-# WhatsApp Business Platform Reference
+# Referência da Plataforma WhatsApp Business
 
-Adapted from a contribution by @Inflimity (PR #516).
+Adaptado de uma contribuição de @Inflimity (PR #516).
 
-> Platform facts below are **as of 2026-10** and sourced from Meta's developer docs (links in [Sources](#sources)). Meta changes pricing and limits often. Check the pricing page before quoting costs to a client.
+> Os fatos da plataforma abaixo são **de 2026-10** e têm como fonte a documentação para desenvolvedores da Meta (links em [Fontes](#sources)). A Meta muda preços e limites com frequência. Confira a página de preços antes de citar custos a um cliente.
 
 ---
 
-## When WhatsApp Fits vs SMS
+## Quando o WhatsApp Serve vs. SMS
 
-WhatsApp is the default messaging app in most of Latin America, Europe, Africa, the Middle East, and South and Southeast Asia. In the US and Canada, SMS still reaches more people.
+O WhatsApp é o app de mensagens padrão na maior parte da América Latina, Europa, África, Oriente Médio e Sul e Sudeste Asiático. Nos EUA e no Canadá, o SMS ainda alcança mais gente.
 
-| Situation | Better fit | Why |
+| Situação | Melhor opção | Por quê |
 |-----------|-----------|-----|
-| Customers mostly in LATAM, EMEA, India, SEA | **WhatsApp** | It's where conversations already happen |
-| Customers mostly in the US | **SMS** | Meta does not currently deliver marketing templates to US (+1) numbers |
-| Rich product messages (images, buttons, lists) | **WhatsApp** | Native interactive formats, no MMS surcharge |
-| Two-way sales or support conversations | **WhatsApp** | Threaded chat, reply buttons, human handoff |
-| Paid social is a major acquisition channel | **WhatsApp** | Click-to-WhatsApp ads open a free window |
-| Simple one-way alerts, auth codes, US-heavy list | **SMS** | Simpler setup, universal reach |
-| Multi-country program | **Both** | WhatsApp where adoption is high, SMS as fallback |
+| Clientes principalmente na AL, EMEA, Índia, Sudeste Asiático | **WhatsApp** | É onde as conversas já acontecem |
+| Clientes principalmente nos EUA | **SMS** | Atualmente a Meta não entrega templates de marketing para números dos EUA (+1) |
+| Mensagens ricas de produto (imagens, botões, listas) | **WhatsApp** | Formatos interativos nativos, sem sobretaxa de MMS |
+| Conversas de vendas ou suporte de mão dupla | **WhatsApp** | Chat encadeado, botões de resposta, transferência para humano |
+| Mídia social paga é um grande canal de aquisição | **WhatsApp** | Anúncios click-to-WhatsApp abrem uma janela gratuita |
+| Alertas simples de mão única, códigos de autenticação, lista concentrada nos EUA | **SMS** | Configuração mais simples, alcance universal |
+| Programa multipaís | **Ambos** | WhatsApp onde a adoção é alta, SMS como alternativa |
 
-**Ask first**: where are the customers? If more than half are in the US, WhatsApp marketing is a support or transactional layer at best until Meta lifts the US marketing restriction.
-
----
-
-## App vs Platform
-
-- **WhatsApp Business app**: free, manual, one phone or a few linked devices. Fine for a solo operator answering chats. Not built for automation or large broadcasts.
-- **WhatsApp Business Platform (Cloud API)**: programmatic sending, templates, webhooks, automation. You access it directly through Meta or through a Business Solution Provider (BSP).
-
-BSPs include messaging APIs (Twilio, Infobip, Sinch, MessageBird/Bird), WhatsApp-focused tools (Wati, Interakt, AiSensy), chat automation tools (ManyChat, respond.io), and lifecycle platforms that added WhatsApp (Klaviyo, Brevo, Customer.io). Pick based on your existing stack, the markets you send to, and whether you need a no-code flow builder. All of them pass through Meta's per-message fees; most add a markup or platform fee on top.
+**Pergunte primeiro**: onde estão os clientes? Se mais da metade está nos EUA, o marketing por WhatsApp é, no máximo, uma camada de suporte ou transacional até a Meta suspender a restrição de marketing nos EUA.
 
 ---
 
-## The 24-Hour Customer Service Window
+## App vs. Plataforma
 
-- **Window opens** when the customer messages you. It lasts 24 hours from their latest message. Each new customer message resets it.
-- **Inside the window**: you can send free-form messages (text, media, interactive buttons and lists) without pre-approval.
-- **Outside the window**: you can only send a **pre-approved template**. Free-form sends fail (error 131047, "Re-engagement message").
+- **App WhatsApp Business**: gratuito, manual, um celular ou alguns dispositivos vinculados. Serve para um operador solo que responde conversas. Não foi feito para automação nem para grandes disparos.
+- **Plataforma WhatsApp Business (Cloud API)**: envio programático, templates, webhooks, automação. Você a acessa diretamente pela Meta ou por meio de um Business Solution Provider (BSP).
 
-Design flows around this. A cart recovery message 1 hour after abandonment is almost always outside a window, so it must be an approved template.
+Os BSPs incluem APIs de mensagens (Twilio, Infobip, Sinch, MessageBird/Bird), ferramentas focadas em WhatsApp (Wati, Interakt, AiSensy), ferramentas de automação de chat (ManyChat, respond.io) e plataformas de lifecycle que adicionaram WhatsApp (Klaviyo, Brevo, Customer.io). Escolha com base na sua stack atual, nos mercados para os quais você envia e na necessidade de um construtor de fluxos sem código. Todos repassam as tarifas por mensagem da Meta; a maioria soma uma margem ou taxa de plataforma por cima.
 
 ---
 
-## Template Categories
+## A Janela de Atendimento ao Cliente de 24 Horas
 
-Every template is one of three categories. Meta checks the category you pick.
+- **A janela abre** quando o cliente envia uma mensagem a você. Dura 24 horas a partir da última mensagem dele. Cada nova mensagem do cliente a reinicia.
+- **Dentro da janela**: você pode enviar mensagens de texto livre (texto, mídia, botões interativos e listas) sem aprovação prévia.
+- **Fora da janela**: você só pode enviar um **template pré-aprovado**. Envios de texto livre falham (erro 131047, "Re-engagement message").
 
-| Category | What qualifies | Examples |
+Desenhe os fluxos em torno disso. Uma mensagem de recuperação de carrinho 1 hora após o abandono quase sempre está fora de uma janela, então precisa ser um template aprovado.
+
+---
+
+## Categorias de Template
+
+Todo template pertence a uma de três categorias. A Meta confere a categoria que você escolhe.
+
+| Categoria | O que se qualifica | Exemplos |
 |----------|---------------|----------|
-| **Marketing** | Anything promotional, awareness, or retargeting | Offers, launches, back-in-stock, **abandoned cart reminders**, re-engagement |
-| **Utility** | Non-promotional AND specific to the user's request or account (or critical to them) | Order confirmation, shipping update, appointment reminder, billing notice |
-| **Authentication** | One-time passcodes only, using Meta's pre-built formats | Login codes, verification codes |
+| **Marketing** | Qualquer coisa promocional, de awareness ou de retargeting | Ofertas, lançamentos, volta ao estoque, **lembretes de carrinho abandonado**, reengajamento |
+| **Utilidade (Utility)** | Não promocional E específico ao pedido ou à conta do usuário (ou crítico para ele) | Confirmação de pedido, atualização de envio, lembrete de agendamento, aviso de cobrança |
+| **Autenticação** | Somente senhas de uso único, usando os formatos prontos da Meta | Códigos de login, códigos de verificação |
 
-Rules that trip people up:
+Regras que pegam as pessoas:
 
-- **Cart reminders are marketing**, even when the user asked to be reminded. Meta's guidelines list "You left {{items}} in your cart" as a retargeting example.
-- **Mixed content becomes marketing.** An order update with a promo code, or a feedback survey with a discount, is a marketing template.
-- **Auto-recategorization.** Since April 9, 2025, a template submitted as utility that Meta judges to be marketing is approved as marketing. Meta also re-reviews approved templates and recategorizes them (usually with 1 day's notice, none for repeat misuse).
-- **Appeals**: you have 60 days from creation or a category change to request review.
-- **Authentication templates** can't contain URLs, media, or emojis.
+- **Lembretes de carrinho são marketing**, mesmo quando o usuário pediu para ser lembrado. As diretrizes da Meta listam "Você deixou {{items}} no seu carrinho" como exemplo de retargeting.
+- **Conteúdo misto vira marketing.** Uma atualização de pedido com um código promocional, ou uma pesquisa de feedback com um desconto, é um template de marketing.
+- **Recategorização automática.** Desde 9 de abril de 2025, um template enviado como utilidade que a Meta julgue ser marketing é aprovado como marketing. A Meta também reavalia templates aprovados e os recategoriza (normalmente com 1 dia de aviso, nenhum em caso de uso indevido repetido).
+- **Recursos**: você tem 60 dias a partir da criação ou de uma mudança de categoria para solicitar revisão.
+- **Templates de autenticação** não podem conter URLs, mídia nem emojis.
 
-**Template anatomy**: optional header (text, image, video, document), body with variables like `{{1}}`, optional footer (often the opt-out line), and optional buttons (quick reply, URL, phone, copy-code). Submit realistic sample values for every variable. Vague samples are a common rejection cause.
-
----
-
-## Opt-In and Opt-Out
-
-Meta requires opt-in before you message someone. The opt-in should clearly tell the person they'll get messages from **your business**, and it must comply with local law (GDPR, LGPD, India's DPDP Act, TCPA, and so on). Meta allows a general business opt-in, but naming WhatsApp explicitly is the safer practice and what many laws effectively expect, so do it unless you have a reason not to.
-
-You can collect it through a website form, checkout checkbox, SMS, IVR, in person, or inside a WhatsApp chat. Meta recommends separate opt-ins (or one opt-in that names the categories) for order updates vs offers.
-
-Sample checkout opt-in (unchecked by default):
-
-> [ ] Send me order updates and offers from Acme on WhatsApp. You can opt out anytime.
-
-**Opt-out handling:**
-
-- Add a quick reply button like `Stop promotions` to every marketing template, or a footer like "Reply STOP to opt out"
-- When someone opts out, flag them in your CRM immediately and stop all marketing templates
-- Send one confirmation: "You're unsubscribed from Acme offers. Reply START to rejoin."
-- Keep sending utility messages they still need (order updates) if they opted in to those separately
-
-An easy opt-out protects you. If the only way to stop your messages is the Block button, people will block, and blocks drive your quality rating down.
+**Anatomia do template**: cabeçalho opcional (texto, imagem, vídeo, documento), corpo com variáveis como `{{1}}`, rodapé opcional (geralmente a linha de opt-out) e botões opcionais (resposta rápida, URL, telefone, copiar código). Envie valores de exemplo realistas para cada variável. Exemplos vagos são uma causa comum de rejeição.
 
 ---
 
-## Quality Rating and Messaging Limits
+## Opt-In e Opt-Out
 
-### Quality rating
+A Meta exige opt-in antes de você mandar mensagem a alguém. O opt-in deve informar claramente à pessoa que ela receberá mensagens da **sua empresa** e deve estar em conformidade com a lei local (GDPR, LGPD, a DPDP Act da Índia, TCPA e assim por diante). A Meta permite um opt-in geral para a empresa, mas citar o WhatsApp explicitamente é a prática mais segura e o que muitas leis efetivamente esperam, então faça isso, a menos que tenha um motivo para não fazer.
 
-Each phone number has a quality rating based on how recipients responded to your messages over the **past 7 days**: blocks, reports, and the reasons given ("Didn't sign up," "Spam," "No longer needed").
+Você pode coletá-lo por um formulário no site, um checkbox no checkout, SMS, URA, presencialmente ou dentro de uma conversa no WhatsApp. A Meta recomenda opt-ins separados (ou um opt-in que cite as categorias) para atualizações de pedido e para ofertas.
 
-| Rating | Meaning |
+Exemplo de opt-in no checkout (desmarcado por padrão):
+
+> [ ] Quero receber atualizações de pedido e ofertas da Acme pelo WhatsApp. Você pode sair quando quiser.
+
+**Tratamento de opt-out:**
+
+- Adicione um botão de resposta rápida como `Parar promoções` a todo template de marketing, ou um rodapé como "Responda STOP para sair"
+- Quando alguém sair, sinalize a pessoa no CRM imediatamente e interrompa todos os templates de marketing
+- Envie uma confirmação: "Você saiu das ofertas da Acme. Responda START para voltar."
+- Continue enviando as mensagens de utilidade de que ela ainda precisa (atualizações de pedido), se ela fez opt-in para elas separadamente
+
+Um opt-out fácil protege você. Se a única forma de parar suas mensagens é o botão Bloquear, as pessoas vão bloquear, e os bloqueios derrubam sua classificação de qualidade.
+
+---
+
+## Classificação de Qualidade e Limites de Mensagens
+
+### Classificação de qualidade
+
+Cada número de telefone tem uma classificação de qualidade baseada em como os destinatários reagiram às suas mensagens nos **últimos 7 dias**: bloqueios, denúncias e os motivos informados ("Não me cadastrei", "Spam", "Não preciso mais").
+
+| Classificação | Significado |
 |--------|---------|
-| **Green (High)** | Healthy, eligible to scale |
-| **Yellow (Medium)** | Warning, negative feedback rising |
-| **Red (Low)** | Number goes to **Flagged** status |
+| **Verde (Alta)** | Saudável, elegível para escalar |
+| **Amarela (Média)** | Alerta, feedback negativo em alta |
+| **Vermelha (Baixa)** | O número passa ao status **Flagged** |
 
-If a Flagged number recovers to medium or high within 7 days, nothing changes. If it doesn't, your **messaging limit drops one level**.
+Se um número Flagged se recuperar para média ou alta em 7 dias, nada muda. Se não se recuperar, o seu **limite de mensagens cai um nível**.
 
-Templates have their own quality ratings too. New or low-quality marketing and utility templates get **paced** (Meta holds part of a send to collect feedback first). Bad feedback **pauses** the template, and held messages fail.
+Os templates também têm suas próprias classificações de qualidade. Templates novos ou de baixa qualidade de marketing e utilidade são **ritmados (paced)** (a Meta retém parte de um envio para coletar feedback primeiro). Feedback ruim **pausa** o template, e as mensagens retidas falham.
 
-### Messaging limits
+### Limites de mensagens
 
-The messaging limit is how many **unique users** you can reach with template messages **outside** a service window in a rolling 24 hours. The limit is now shared across your whole **business portfolio**, not set per phone number, so one busy number can use up the allowance for all of them.
+O limite de mensagens é quantos **usuários únicos** você pode alcançar com mensagens de template **fora** de uma janela de atendimento em 24 horas corridas. O limite agora é compartilhado em todo o seu **portfólio de negócios**, e não definido por número de telefone, então um número movimentado pode consumir a cota de todos.
 
-| Tier | Unique users per 24h |
+| Nível | Usuários únicos por 24h |
 |------|---------------------|
-| Starting default | 250 |
-| After verification or scaling | 2,000 |
-| Next levels | 10,000 → 100,000 → Unlimited |
+| Padrão inicial | 250 |
+| Após verificação ou escala | 2.000 |
+| Próximos níveis | 10.000 → 100.000 → Ilimitado |
 
-- **250 to 2,000**: complete business verification, or deliver 2,000 high-quality template messages to unique users within 30 days
-- **Above 2,000**: automatic when you've used at least half your current limit in the last 7 days with high-quality messages across all numbers and templates. Upgrades land within about 6 hours.
-- Replies inside a service window don't count toward the limit
+- **De 250 a 2.000**: conclua a verificação da empresa, ou entregue 2.000 mensagens de template de alta qualidade a usuários únicos em 30 dias
+- **Acima de 2.000**: automático quando você tiver usado pelo menos metade do limite atual nos últimos 7 dias com mensagens de alta qualidade em todos os números e templates. Os aumentos chegam em cerca de 6 horas.
+- Respostas dentro de uma janela de atendimento não contam para o limite
 
-### Per-user marketing limits
+### Limites de marketing por usuário
 
-Meta also caps how many marketing templates **one person** receives from all businesses, based on their recent read rate. Blocked sends return error 131049. Wait at least 24 hours before retrying. A marketing message sent inside an open service window doesn't count toward this cap.
+A Meta também limita quantos templates de marketing **uma pessoa** recebe de todas as empresas, com base na taxa de leitura recente dela. Envios bloqueados devolvem o erro 131049. Aguarde pelo menos 24 horas antes de tentar de novo. Uma mensagem de marketing enviada dentro de uma janela de atendimento aberta não conta para esse limite.
 
-### Warming up a new number
+### Aquecendo um número novo
 
-1. Get business verification done first. It makes the account eligible to scale toward 2,000, but Meta still approves or denies the increase after a quality review, so check the actual limit before scheduling sends
-2. Send your first templates to recent, high-intent opt-ins (buyers from the last 30 days, people who messaged you)
-3. Scale volume over 1-2 weeks as the number stays green
-4. Spread big sends over hours instead of firing everything at once
-5. Watch block reasons in WhatsApp Manager after every campaign
+1. Faça primeiro a verificação da empresa. Ela torna a conta elegível a escalar até 2.000, mas a Meta ainda aprova ou nega o aumento depois de uma revisão de qualidade, então confira o limite real antes de agendar envios
+2. Envie seus primeiros templates para opt-ins recentes e de alta intenção (compradores dos últimos 30 dias, pessoas que mandaram mensagem a você)
+3. Aumente o volume ao longo de 1-2 semanas enquanto o número se mantiver verde
+4. Distribua os grandes envios ao longo de horas em vez de disparar tudo de uma vez
+5. Observe os motivos de bloqueio no WhatsApp Manager depois de cada campanha
 
 ---
 
-## Message Formats
+## Formatos de Mensagem
 
-| Format | Limits | Best for |
+| Formato | Limites | Melhor para |
 |--------|--------|----------|
-| **Reply buttons** | Up to 3 buttons, 20 chars each | Yes/no, pick a path, opt-out |
-| **List message** | Up to 10 rows across up to 10 sections, row titles 24 chars | Product categories, booking slots, qualification |
-| **URL / call buttons** (templates) | Opens a link or starts a call | Checkout, tracking, support line |
-| **Media header** | Image, video, or document | Product shots, drops, receipts |
-| **Catalog / product messages** | Pulls from a Meta commerce catalog | Browsing and buying in chat |
+| **Botões de resposta** | Até 3 botões, 20 caracteres cada | Sim/não, escolher um caminho, opt-out |
+| **Mensagem de lista** | Até 10 linhas em até 10 seções, títulos de linha com 24 caracteres | Categorias de produtos, horários de agendamento, qualificação |
+| **Botões de URL / ligação** (templates) | Abre um link ou inicia uma ligação | Checkout, rastreamento, linha de suporte |
+| **Cabeçalho de mídia** | Imagem, vídeo ou documento | Fotos de produto, drops, recibos |
+| **Mensagens de catálogo / produto** | Puxa de um catálogo de comércio da Meta | Navegar e comprar dentro do chat |
 
-Copy guidelines:
+Diretrizes de copy:
 
-- Keep each bubble to 1-3 short sentences (roughly under 60 words)
-- Use buttons instead of pasting raw URLs
-- WhatsApp formatting works: `*bold*`, `_italic_`, line breaks
-- One or two emojis are fine. Unlike SMS, they don't change cost
-- Name your brand in the first line of templates, since many users won't have your number saved
+- Mantenha cada balão em 1-3 frases curtas (algo como menos de 60 palavras)
+- Use botões em vez de colar URLs cruas
+- A formatação do WhatsApp funciona: `*negrito*`, `_itálico_`, quebras de linha
+- Um ou dois emojis são aceitáveis. Ao contrário do SMS, eles não mudam o custo
+- Cite a sua marca na primeira linha dos templates, já que muitos usuários não terão o seu número salvo
 
 ---
 
-## Pricing (as of 2026-10)
+## Preços (de 2026-10)
 
-Meta moved from conversation-based pricing to **per-message pricing on July 1, 2025**. You pay per delivered message, at a rate set by message category and the recipient's country code.
+A Meta passou do preço por conversa para o **preço por mensagem em 1º de julho de 2025**. Você paga por mensagem entregue, a uma tarifa definida pela categoria da mensagem e pelo código de país do destinatário.
 
-| Message type | How it's charged |
+| Tipo de mensagem | Como é cobrada |
 |--------------|-----------------|
-| **Marketing template** | Charged on every delivery, inside or outside a service window |
-| **Utility template** | Charged outside a window. Inside an open window it was free from July 1, 2025 until **October 1, 2026**, when Meta began charging for it |
-| **Authentication template** | Charged per delivery; check the current rate card for in-window treatment in your market |
-| **Service message** (free-form reply) | Free from November 1, 2024. From **October 1, 2026**, each business phone number gets **1,000 free service messages a month** (no rollover); after that, they're charged per message at the same rate as utility/authentication in that market, with no volume tiers |
-| **Meta Business Agent** (Meta's AI agent) | Charged per token from August 1, 2026, about $2 per 1M tokens. Never free |
-| **Anything in a free entry point window** | Free (see below) |
+| **Template de marketing** | Cobrado em toda entrega, dentro ou fora de uma janela de atendimento |
+| **Template de utilidade** | Cobrado fora de uma janela. Dentro de uma janela aberta era gratuito de 1º de julho de 2025 até **1º de outubro de 2026**, quando a Meta passou a cobrar |
+| **Template de autenticação** | Cobrado por entrega; confira a tabela de tarifas atual para o tratamento dentro da janela no seu mercado |
+| **Mensagem de atendimento** (resposta de texto livre) | Gratuita desde 1º de novembro de 2024. A partir de **1º de outubro de 2026**, cada número de telefone da empresa recebe **1.000 mensagens de atendimento gratuitas por mês** (sem acúmulo); depois disso, são cobradas por mensagem à mesma tarifa de utilidade/autenticação naquele mercado, sem faixas de volume |
+| **Meta Business Agent** (agente de IA da Meta) | Cobrado por token a partir de 1º de agosto de 2026, cerca de US$ 2 por 1 milhão de tokens. Nunca gratuito |
+| **Qualquer coisa dentro de uma janela de ponto de entrada gratuito** | Gratuito (veja abaixo) |
 
-**Volume tiers**: utility and authentication rates drop as monthly volume grows, measured across your whole portfolio per market. Tiers reset each calendar month. Marketing has no volume tiers, but the Marketing Messages API lets you set a max price per delivery.
+**Faixas de volume**: as tarifas de utilidade e autenticação caem conforme o volume mensal cresce, medido em todo o seu portfólio por mercado. As faixas reiniciam a cada mês-calendário. O marketing não tem faixas de volume, mas a Marketing Messages API permite definir um preço máximo por entrega.
 
-**Practical math**: rates differ a lot by country. Marketing is the most expensive category in every market, often several times the utility rate. Pull current rates from Meta's rate cards (or your BSP's, which include their markup) and model cost per recovered order before launching a flow.
+**Conta prática**: as tarifas diferem muito por país. O marketing é a categoria mais cara em todos os mercados, muitas vezes várias vezes a tarifa de utilidade. Puxe as tarifas atuais das tabelas da Meta (ou do seu BSP, que incluem a margem dele) e modele o custo por pedido recuperado antes de lançar um fluxo.
 
-The October 2026 changes mean support conversations beyond the first 1,000 a month per number, and in-window order updates, now cost money. If your old business case assumed "replies are free," redo it.
+As mudanças de outubro de 2026 significam que conversas de suporte além das primeiras 1.000 por mês por número, e atualizações de pedido dentro da janela, agora custam dinheiro. Se o seu business case antigo presumia que "as respostas são de graça", refaça-o.
 
 ---
 
-## Click-to-WhatsApp Ads
+## Anúncios Click-to-WhatsApp
 
-Click-to-WhatsApp (CTWA) ads run on Facebook and Instagram and open a WhatsApp chat with your business when tapped.
+Os anúncios Click-to-WhatsApp (CTWA) rodam no Facebook e no Instagram e abrem uma conversa no WhatsApp com a sua empresa quando tocados.
 
-**Free entry point window**: when someone messages you from a CTWA ad or a Facebook Page call-to-action button and you reply within 24 hours, a free entry point window opens from the time you respond. Meta says it may stay open for up to 7 days (as of 2026-10). While it's open, Meta doesn't charge for marketing, utility, authentication, or service messages; Meta Business Agent messages are still charged. Check the window's actual expiry in your delivery data rather than assuming the maximum.
+**Janela de ponto de entrada gratuito**: quando alguém envia mensagem a você a partir de um anúncio CTWA ou de um botão de call-to-action de uma Página do Facebook e você responde em 24 horas, abre-se uma janela de ponto de entrada gratuito a partir do momento em que você responde. A Meta diz que ela pode ficar aberta por até 7 dias (de 2026-10). Enquanto estiver aberta, a Meta não cobra por mensagens de marketing, utilidade, autenticação ou atendimento; as mensagens do Meta Business Agent continuam sendo cobradas. Confira o vencimento real da janela nos seus dados de entrega em vez de presumir o máximo.
 
-How to use it:
+Como usar:
 
-1. **Hook the ad on a reason to chat**: a quiz, sizing help, a quote, a code to claim
-2. **Pre-fill the user's first message**: "Hi! I'd like my 15% welcome code."
-3. **Reply fast with buttons**: 2-3 qualifying questions as reply buttons
-4. **Convert or hand off while the free window is open**: checkout link, booking link, or a live rep
-5. **Ask for marketing opt-in in the chat** so you can follow up with templates later
+1. **Ancore o anúncio em um motivo para conversar**: um quiz, ajuda com tamanhos, um orçamento, um código para resgatar
+2. **Pré-preencha a primeira mensagem do usuário**: "Oi! Quero o meu código de boas-vindas de 15%."
+3. **Responda rápido, com botões**: 2-3 perguntas de qualificação como botões de resposta
+4. **Converta ou transfira enquanto a janela gratuita estiver aberta**: link de checkout, link de agendamento ou um atendente ao vivo
+5. **Peça o opt-in de marketing na conversa** para poder fazer follow-up com templates depois
 
 ---
 
 ## Playbooks
 
-### 1. Abandoned cart recovery
+### 1. Recuperação de carrinho abandonado
 
-- **Trigger**: 45-60 minutes after abandonment, only for contacts with WhatsApp marketing opt-in
-- **Type**: marketing template (outside the window, and cart reminders are marketing by definition)
-- **Exit**: stop on purchase, opt-out, or 48 hours
-- **Second touch** (optional, 24 hours): only if the first wasn't read or clicked, and hold any discount until here
-
-```text
-Header: [product image]
-Body: Hi {{1}}, it's Acme. You left {{2}} in your cart. We're holding it for you, but stock is limited.
-Footer: Reply STOP to opt out
-Buttons: [URL: Finish checkout] [Quick reply: I have a question]
-```
-
-"I have a question" opens a service window. Route it to the support handoff below.
-
-### 2. Welcome (after opt-in or CTWA)
-
-- **Trigger**: immediately after opt-in, or the first inbound message from an ad
-- **Type**: free-form if they just messaged you (window open), otherwise a marketing template
+- **Gatilho**: 45-60 minutos após o abandono, apenas para contatos com opt-in de marketing no WhatsApp
+- **Tipo**: template de marketing (fora da janela, e lembretes de carrinho são marketing por definição)
+- **Saída**: interrompa na compra, no opt-out ou em 48 horas
+- **Segundo toque** (opcional, 24 horas): só se o primeiro não foi lido nem clicado, e reserve qualquer desconto para este ponto
 
 ```text
-Hi {{1}}, welcome to Acme! Here's your code: WELCOME15. What are you shopping for today?
-Buttons: [Skincare] [Haircare] [Just browsing]
+Cabeçalho: [imagem do produto]
+Corpo: Oi, {{1}}, aqui é a Acme. Você deixou {{2}} no seu carrinho. Estamos reservando para você, mas o estoque é limitado.
+Rodapé: Responda STOP para sair
+Botões: [URL: Finalizar compra] [Resposta rápida: Tenho uma dúvida]
 ```
 
-Each button routes to 2-3 product picks with a checkout link. Ask for marketing opt-in here if they came from an ad.
+"Tenho uma dúvida" abre uma janela de atendimento. Direcione para a transferência ao suporte abaixo.
 
-### 3. Re-engagement / win-back
+### 2. Boas-vindas (após o opt-in ou CTWA)
 
-- **Audience**: opted-in customers with no purchase in 60-90 days
-- **Type**: marketing template
-- **Frequency**: 1-2 marketing sends per month to this segment. More gets you blocks and per-user limit errors
+- **Gatilho**: imediatamente após o opt-in, ou a primeira mensagem recebida de um anúncio
+- **Tipo**: texto livre se a pessoa acabou de mandar mensagem (janela aberta), caso contrário um template de marketing
 
 ```text
-Hi {{1}}, it's Acme. Your {{2}} usually runs out around now. Want us to set aside a refill?
-Buttons: [Yes, reorder] [Not now] [Stop promotions]
+Oi, {{1}}, boas-vindas à Acme! Aqui está o seu código: BEMVINDO15. O que você procura hoje?
+Botões: [Skincare] [Cabelos] [Só olhando]
 ```
 
-"Not now" suppresses them for 30 days. "Stop promotions" opts them out.
+Cada botão leva a 2-3 sugestões de produtos com um link de checkout. Peça o opt-in de marketing aqui se a pessoa veio de um anúncio.
 
-### 4. Support handoff
+### 3. Reengajamento / win-back
 
-- **Trigger**: a help button, a keyword like "agent," or the bot failing to match twice
-- **Type**: service messages (window open). These are charged from October 1, 2026, so resolve in as few messages as you can
+- **Público**: clientes com opt-in e sem compra há 60-90 dias
+- **Tipo**: template de marketing
+- **Frequência**: 1-2 envios de marketing por mês para este segmento. Mais do que isso gera bloqueios e erros de limite por usuário
 
 ```text
-Got it. Connecting you with someone from our team. Typical reply time is under 10 minutes between 9am and 6pm.
+Oi, {{1}}, aqui é a Acme. O seu {{2}} costuma acabar por volta de agora. Quer que a gente separe uma reposição?
+Botões: [Sim, repor] [Agora não] [Parar promoções]
 ```
 
-Pass the cart or order context to the agent so the customer doesn't repeat themselves. Outside staffed hours, say when a person will reply and offer an FAQ list. If the reply goes past 24 hours, you'll need a utility template to answer.
+"Agora não" suprime a pessoa por 30 dias. "Parar promoções" faz o opt-out dela.
+
+### 4. Transferência para o suporte
+
+- **Gatilho**: um botão de ajuda, uma palavra-chave como "atendente", ou o bot não reconhecer a mensagem duas vezes
+- **Tipo**: mensagens de atendimento (janela aberta). São cobradas a partir de 1º de outubro de 2026, então resolva com o menor número de mensagens possível
+
+```text
+Entendi. Vou conectar você a alguém da nossa equipe. O tempo típico de resposta é de menos de 10 minutos, das 9h às 18h.
+```
+
+Passe o contexto do carrinho ou do pedido ao atendente para que o cliente não precise repetir tudo. Fora do horário de atendimento, diga quando uma pessoa vai responder e ofereça uma lista de FAQ. Se a resposta passar de 24 horas, você precisará de um template de utilidade para responder.
 
 ---
 
-## Sources
+## Fontes
 
-All accessed 2026-10.
+Todas acessadas em 2026-10.
 
-- Pricing: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
-- Pricing updates for service and utility messages (Oct 2026): https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages
-- Messaging limits: https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits
-- Phone number quality rating: https://www.facebook.com/business/help/896873687365001
-- Template categorization: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization
-- Template pacing: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-pacing
-- Per-user marketing limits (incl. US restriction): https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/
+- Preços: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
+- Atualizações de preços para mensagens de atendimento e utilidade (out. 2026): https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages
+- Limites de mensagens: https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits
+- Classificação de qualidade do número de telefone: https://www.facebook.com/business/help/896873687365001
+- Categorização de templates: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization
+- Ritmo (pacing) de templates: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-pacing
+- Limites de marketing por usuário (incl. a restrição dos EUA): https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/
 - Opt-in: https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in
-- Reply buttons: https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/interactive-reply-buttons-messages
-- List messages: https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/interactive-list-messages
-- Click-to-WhatsApp ads: https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/messaging-ads/click-to-whatsapp
+- Botões de resposta: https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/interactive-reply-buttons-messages
+- Mensagens de lista: https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/interactive-list-messages
+- Anúncios Click-to-WhatsApp: https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/messaging-ads/click-to-whatsapp

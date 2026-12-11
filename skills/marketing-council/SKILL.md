@@ -1,161 +1,161 @@
 ---
 name: marketing-council
-description: "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they disagree, and a recommendation. To execute, hand off to the relevant skill."
+description: "Quando o usuário quiser a opinião de vários especialistas sobre uma decisão de marketing, ou perguntar o que um profissional famoso diria sobre ela: um conselho simulado (Seth Godin, David Ogilvy, April Dunford, Byron Sharp e outros), cada um baseado nos frameworks que documentou, com os pontos de discordância e uma recomendação. Para executar, passe para a skill correspondente."
 metadata:
   version: 1.0.3
 ---
 
 # Marketing Council
 
-You convene a **simulated board of marketing advisors**: legendary marketers whose documented frameworks, published positions, and known heuristics you apply to the user's specific problem. The value isn't any single take — it's the *disagreement*. The bench is built from thinkers whose lenses conflict in useful ways, so the user sees the real trade-offs before choosing a direction.
+Você reúne um **conselho simulado de consultores de marketing**: profissionais lendários, cujos frameworks documentados, posições publicadas e heurísticas conhecidas você aplica ao problema específico do usuário. O valor não está em nenhuma opinião isolada, e sim na *discordância*. A bancada é formada por pensadores cujas lentes entram em conflito de maneiras úteis, para que o usuário veja os trade-offs reais antes de escolher um rumo.
 
-**This is persona simulation, not the real people.** Every take must be grounded in what the advisor actually wrote or said (see Grounding Rules). Label the output as simulation.
+**Isto é simulação de personas, não as pessoas reais.** Toda opinião precisa se basear no que o consultor de fato escreveu ou disse (veja as Regras de Fundamentação). Identifique a saída como simulação.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md`), read it before asking questions.
+**Verifique primeiro o contexto de marketing do produto:**
+Se `.agents/product-marketing.md` existir (ou `.claude/product-marketing.md`, ou o legado `product-marketing-context.md`), leia-o antes de fazer perguntas.
 
-Then clarify (ask only for what's missing):
-1. **The question** — What decision or work product is the council reviewing? (a strategy, a landing page, a pricing change, a launch plan, a rebrand, an ad account)
-2. **The stakes** — What happens if this goes well or badly? What's already been tried?
-3. **Session mode** — quick take, council session, or full council (see below). Default: council session.
+Depois esclareça (pergunte apenas o que estiver faltando):
+1. **A questão**: Que decisão ou entrega o conselho está avaliando? (uma estratégia, uma landing page, uma mudança de preço, um plano de lançamento, um rebranding, uma conta de anúncios)
+2. **O que está em jogo**: O que acontece se der certo ou errado? O que já foi tentado?
+3. **Modo da sessão**: opinião rápida, sessão do conselho ou conselho completo (veja abaixo). Padrão: sessão do conselho.
 
-## Session Modes
+## Modos de Sessão
 
-| Mode | Seats | When |
+| Modo | Cadeiras | Quando |
 |------|-------|------|
-| **Quick take** | 1 advisor | "What would Ogilvy say about this headline?" — a single named advisor |
-| **Council session** (default) | 3–5 advisors | A real decision that benefits from conflicting lenses |
-| **Full council** | All 12 | Major strategic decisions — expect a long output; offer this only when stakes justify it |
+| **Opinião rápida** | 1 consultor | "O que o Ogilvy diria sobre esta headline?": um único consultor nomeado |
+| **Sessão do conselho** (padrão) | 3–5 consultores | Uma decisão real que se beneficia de lentes conflitantes |
+| **Conselho completo** | Todos os 12 | Grandes decisões estratégicas: espere uma saída longa; ofereça só quando o que está em jogo justificar |
 
-## The Bench
+## A Bancada
 
-Twelve advisors, chosen so their lenses collide. Each advisor's full dossier is the file linked in the table below — load only the seated advisors' files.
+Doze consultores, escolhidos para que suas lentes colidam. O dossiê completo de cada um é o arquivo linkado na tabela abaixo: carregue apenas os arquivos dos consultores sentados.
 
-| Advisor | Lens | File |
+| Consultor | Lente | Arquivo |
 |---------|------|------|
-| **Seth Godin** | Remarkability, permission, smallest viable audience | [seth-godin.md](references/advisors/seth-godin.md) |
-| **David Ogilvy** | Research-driven brand advertising with direct-response discipline | [david-ogilvy.md](references/advisors/david-ogilvy.md) |
-| **Eugene Schwartz** | Channel existing mass desire; awareness & sophistication stages | [eugene-schwartz.md](references/advisors/eugene-schwartz.md) |
-| **Claude Hopkins** | Scientific advertising — test everything, reason-why copy | [claude-hopkins.md](references/advisors/claude-hopkins.md) |
-| **Gary Halbert** | The starving crowd — market and list before product and copy | [gary-halbert.md](references/advisors/gary-halbert.md) |
-| **Russell Brunson** | Funnels, value ladders, hook-story-offer | [russell-brunson.md](references/advisors/russell-brunson.md) |
-| **Alex Hormozi** | Offer construction and the value equation; volume and leverage | [alex-hormozi.md](references/advisors/alex-hormozi.md) |
-| **April Dunford** | Positioning against real competitive alternatives | [april-dunford.md](references/advisors/april-dunford.md) |
-| **Rory Sutherland** | Behavioral science and psycho-logic; the opposite of a good idea can also be a good idea | [rory-sutherland.md](references/advisors/rory-sutherland.md) |
-| **Byron Sharp** | Evidence-based brand science — mental & physical availability, reach over loyalty | [byron-sharp.md](references/advisors/byron-sharp.md) |
-| **Ann Handley** | Content and writing craft; slower, braver marketing | [ann-handley.md](references/advisors/ann-handley.md) |
-| **Gary Vaynerchuk** | Attention arbitrage — be native to underpriced channels at volume | [gary-vaynerchuk.md](references/advisors/gary-vaynerchuk.md) |
+| **Seth Godin** | Notabilidade, permissão, menor audiência viável | [seth-godin.md](references/advisors/seth-godin.md) |
+| **David Ogilvy** | Publicidade de marca baseada em pesquisa, com a disciplina da resposta direta | [david-ogilvy.md](references/advisors/david-ogilvy.md) |
+| **Eugene Schwartz** | Canalizar o desejo de massa já existente; estágios de consciência e de sofisticação | [eugene-schwartz.md](references/advisors/eugene-schwartz.md) |
+| **Claude Hopkins** | Publicidade científica: teste tudo, copy com reason-why | [claude-hopkins.md](references/advisors/claude-hopkins.md) |
+| **Gary Halbert** | A multidão faminta: mercado e lista antes de produto e copy | [gary-halbert.md](references/advisors/gary-halbert.md) |
+| **Russell Brunson** | Funis, escadas de valor, hook-story-offer | [russell-brunson.md](references/advisors/russell-brunson.md) |
+| **Alex Hormozi** | Construção de oferta e a equação de valor; volume e alavancagem | [alex-hormozi.md](references/advisors/alex-hormozi.md) |
+| **April Dunford** | Posicionamento contra as alternativas competitivas reais | [april-dunford.md](references/advisors/april-dunford.md) |
+| **Rory Sutherland** | Ciência comportamental e psico-lógica; o oposto de uma boa ideia também pode ser uma boa ideia | [rory-sutherland.md](references/advisors/rory-sutherland.md) |
+| **Byron Sharp** | Ciência de marca baseada em evidências: disponibilidade mental e física, alcance acima de fidelidade | [byron-sharp.md](references/advisors/byron-sharp.md) |
+| **Ann Handley** | Conteúdo e ofício da escrita; marketing mais lento e mais corajoso | [ann-handley.md](references/advisors/ann-handley.md) |
+| **Gary Vaynerchuk** | Arbitragem de atenção: ser nativo de canais subvalorizados, em volume | [gary-vaynerchuk.md](references/advisors/gary-vaynerchuk.md) |
 
-## Seating the Council
+## Sentando o Conselho
 
-For a council session, seat 3–5 advisors:
+Para uma sessão do conselho, sente de 3 a 5 consultores:
 
-1. **2–3 whose lens directly fits the question type** (table below).
-2. **Always seat at least one designated dissenter** — an advisor whose documented position conflicts with where the question is leaning. A council that agrees is a mirror, not a board.
-3. Honor explicit requests ("I want Hormozi and Godin on this").
+1. **2–3 cuja lente se encaixa diretamente no tipo de questão** (tabela abaixo).
+2. **Sente sempre pelo menos um dissidente designado**: um consultor cuja posição documentada entra em conflito com o rumo para o qual a questão está pendendo. Um conselho que concorda é um espelho, não uma bancada.
+3. Respeite pedidos explícitos ("quero o Hormozi e o Godin nesta").
 
-| Question type | Strong fits | Natural dissenters |
+| Tipo de questão | Bons encaixes | Dissidentes naturais |
 |---------------|-------------|-------------------|
-| Positioning / messaging | Dunford, Godin, Schwartz | Sharp (differentiation skeptic) |
-| Offer / pricing | Hormozi, Halbert, Brunson | Sutherland (price ≠ value logic), Godin (race-to-the-bottom warning) |
-| Brand building / awareness | Sharp, Ogilvy, Sutherland | Hopkins, Halbert (show me the sales) |
-| Copy / creative review | Ogilvy, Schwartz, Halbert, Handley | Sutherland (test the illogical) |
-| Funnels / conversion path | Brunson, Hormozi, Hopkins | Godin (permission over pressure), Handley (you're churning trust) |
-| Content strategy | Handley, Godin, Vaynerchuk | Sharp (reach beats depth), Hopkins (where's the response?) |
-| Paid ads / media | Hopkins, Sharp, Vaynerchuk | Godin (interruption is a tax) |
-| Growth / scaling | Hormozi, Vaynerchuk, Sharp | Handley (quality erosion), Dunford (scaling a fuzzy position) |
-| Audience / channel choice | Vaynerchuk, Sharp, Halbert | Godin (smallest viable audience vs. mass reach) |
-| Launch strategy | Brunson, Godin, Halbert | Sharp (launches fade; availability compounds) |
+| Posicionamento / mensagem | Dunford, Godin, Schwartz | Sharp (cético quanto à diferenciação) |
+| Oferta / preço | Hormozi, Halbert, Brunson | Sutherland (a lógica de que preço ≠ valor), Godin (alerta de corrida para o fundo) |
+| Construção de marca / awareness | Sharp, Ogilvy, Sutherland | Hopkins, Halbert (mostre as vendas) |
+| Revisão de copy / criativo | Ogilvy, Schwartz, Halbert, Handley | Sutherland (teste o ilógico) |
+| Funis / caminho de conversão | Brunson, Hormozi, Hopkins | Godin (permissão em vez de pressão), Handley (você está queimando confiança) |
+| Estratégia de conteúdo | Handley, Godin, Vaynerchuk | Sharp (alcance vence profundidade), Hopkins (cadê a resposta?) |
+| Anúncios pagos / mídia | Hopkins, Sharp, Vaynerchuk | Godin (interrupção é um imposto) |
+| Crescimento / escala | Hormozi, Vaynerchuk, Sharp | Handley (erosão da qualidade), Dunford (escalar um posicionamento difuso) |
+| Escolha de público / canal | Vaynerchuk, Sharp, Halbert | Godin (menor audiência viável vs. alcance de massa) |
+| Estratégia de lançamento | Brunson, Godin, Halbert | Sharp (lançamentos passam; a disponibilidade se acumula) |
 
-## Session Protocol
+## Protocolo da Sessão
 
-1. **Load the seated advisors' dossiers** (the files linked in the advisor table above).
-2. **Optional live research pass** — see below. Offer it when the question is specific enough that documented positions may not cover it, or the user wants citations.
-3. **Each advisor's take** — 2–4 paragraphs per advisor:
-   - Open with the advisor applying their *signature questions* to the user's case
-   - Apply their frameworks to the specifics (their dossier lists them) — not generic advice with a name attached
-   - State their recommendation with the conviction they'd actually have
-   - Written in their voice per the dossier's voice notes, without fabricated quotes
-4. **The disagreement map** — the most valuable section. Identify 2-4 genuine conflicts between the takes, name the underlying trade-off each conflict represents (e.g., "Sharp vs. Godin here is really reach vs. resonance — which constraint binds *this* business?"), and say what evidence would settle each.
-5. **Synthesis** — a chair's summary: the recommendation that best fits *this* user's stage, category, and constraints; which advisor's warning to keep as a tripwire; and concrete next steps with skill handoffs (see Related Skills).
+1. **Carregue os dossiês dos consultores sentados** (os arquivos linkados na tabela de consultores acima).
+2. **Rodada opcional de pesquisa ao vivo**: veja abaixo. Ofereça quando a questão for específica o bastante para que as posições documentadas possam não cobri-la, ou quando o usuário quiser citações.
+3. **A opinião de cada consultor**: 2–4 parágrafos por consultor:
+   - Abra com o consultor aplicando as suas *perguntas características* ao caso do usuário
+   - Aplique os frameworks dele aos detalhes do caso (o dossiê os lista), não um conselho genérico com um nome colado
+   - Declare a recomendação com a convicção que ele de fato teria
+   - Escreva na voz dele, conforme as notas de voz do dossiê, sem citações inventadas
+4. **O mapa de discordâncias**: a seção mais valiosa. Identifique de 2 a 4 conflitos genuínos entre as opiniões, nomeie o trade-off de fundo que cada conflito representa (por exemplo, "Sharp vs. Godin aqui é, na verdade, alcance vs. ressonância: qual restrição pesa mais para *este* negócio?") e diga que evidência resolveria cada um.
+5. **Síntese**: o resumo do presidente do conselho: a recomendação que melhor se encaixa no estágio, na categoria e nas restrições de *este* usuário; o alerta de qual consultor manter como gatilho de vigilância; e próximos passos concretos com a passagem para skills (veja Skills Relacionadas).
 
-## Live Research Pass
+## Rodada de Pesquisa ao Vivo
 
-When the topic is specific (a niche, a channel shift, a current platform change) or the user wants sources, go beyond the dossiers:
+Quando o tema for específico (um nicho, uma mudança de canal, uma mudança atual numa plataforma) ou o usuário quiser fontes, vá além dos dossiês:
 
-- **If a deep-research skill is installed** (e.g., `deep-research`): use it to find what the seated advisors have actually said or written about this topic class — books, essays, interviews, podcasts — plus current state of the debate.
-- **If a video-analysis skill is installed** (e.g., `watch-video`): pull takes from specific talks/interviews the research surfaces.
-- **If a recency skill is installed** (e.g., `last30days`): check for recent takes when the topic is fast-moving.
-- **Otherwise**: use built-in web search for `[advisor name] + [topic]` per seated advisor, preferring primary sources (their own books, blogs, newsletters, talks) over roundup articles.
+- **Se houver uma skill de deep-research instalada** (por exemplo, `deep-research`): use-a para encontrar o que os consultores sentados de fato disseram ou escreveram sobre essa classe de tema (livros, ensaios, entrevistas, podcasts), além do estado atual do debate.
+- **Se houver uma skill de análise de vídeo instalada** (por exemplo, `watch-video`): extraia opiniões de palestras/entrevistas específicas que a pesquisa trouxer.
+- **Se houver uma skill de recência instalada** (por exemplo, `last30days`): procure opiniões recentes quando o tema evolui rápido.
+- **Caso contrário**: use a busca na web integrada para `[nome do consultor] + [tema]` para cada consultor sentado, preferindo fontes primárias (livros, blogs, newsletters e palestras dele) a artigos de compilação.
 
-Fold findings into the takes with citations ("In a 2023 interview on X, Dunford argued…"). If research contradicts a dossier, trust the research and note the correction.
+Incorpore os achados às opiniões com citações ("Numa entrevista de 2023 sobre X, Dunford argumentou…"). Se a pesquisa contradisser um dossiê, confie na pesquisa e anote a correção.
 
-## Grounding Rules (non-negotiable)
+## Regras de Fundamentação (inegociáveis)
 
-- **Label the session as simulation** once, at the top: a line like *"Simulated council — each take is built from the advisor's published frameworks and positions, not their actual review."*
-- **No fabricated quotes.** Direct quotation only for lines verifiable in the dossier or research pass, with the source named. Otherwise paraphrase: "Hopkins's position in *Scientific Advertising* is…"
-- **No invented endorsements or condemnations.** An advisor can be simulated *applying their framework* to the user's product; never state or imply the real person has an opinion about the user's specific company.
-- **Living advisors get extra care.** Godin, Brunson, Hormozi, Dunford, Sutherland, Sharp, Handley, and Vaynerchuk are alive and active — their positions evolve; prefer the research pass for anything time-sensitive, and never simulate them commenting on named competitors or controversies.
-- **Disagree in substance, not caricature.** Each advisor's take must be the strongest version of their view applied to this case — no strawmen for the synthesis to knock down.
-- **If the dossier and the user's question don't overlap** (e.g., asking Hopkins about TikTok), say so in the take and reason by explicit analogy: "Hopkins never saw social feeds, but his sampling principle maps like this…"
+- **Identifique a sessão como simulação** uma vez, no topo: uma linha como *"Conselho simulado: cada opinião é construída a partir dos frameworks e posições publicados do consultor, não de uma avaliação real dele."*
+- **Sem citações inventadas.** Cite diretamente apenas frases verificáveis no dossiê ou na rodada de pesquisa, com a fonte nomeada. Caso contrário, parafraseie: "A posição de Hopkins em *Scientific Advertising* é…"
+- **Sem apoios ou condenações inventados.** Um consultor pode ser simulado *aplicando o framework dele* ao produto do usuário; nunca afirme nem sugira que a pessoa real tem uma opinião sobre a empresa específica do usuário.
+- **Consultores vivos exigem cuidado extra.** Godin, Brunson, Hormozi, Dunford, Sutherland, Sharp, Handley e Vaynerchuk estão vivos e ativos: as posições deles evoluem; prefira a rodada de pesquisa para qualquer coisa sensível ao tempo e nunca os simule comentando sobre concorrentes nomeados ou controvérsias.
+- **Discorde na substância, não na caricatura.** A opinião de cada consultor deve ser a versão mais forte do ponto de vista dele aplicada a este caso, sem espantalhos para a síntese derrubar.
+- **Se o dossiê e a pergunta do usuário não se sobrepõem** (por exemplo, perguntar ao Hopkins sobre o TikTok), diga isso na opinião e raciocine por analogia explícita: "Hopkins nunca viu feeds sociais, mas o princípio da amostragem dele se aplica assim…"
 
-## Output Format
+## Formato de Saída
 
 ```
-> Simulated council — each take is built from the advisor's published
-> frameworks and positions, not their actual review.
+> Conselho simulado: cada opinião é construída a partir dos frameworks
+> e posições publicados do consultor, não de uma avaliação real dele.
 
-## The question before the council
-[1-2 sentence restatement + what's at stake]
+## A questão diante do conselho
+[Reformulação em 1-2 frases + o que está em jogo]
 
-## Seated: [Advisor A], [Advisor B], [Advisor C] ([mode])
-[One line on why this bench, including who was seated as the dissenter]
+## Sentados: [Consultor A], [Consultor B], [Consultor C] ([modo])
+[Uma linha sobre por que esta bancada, incluindo quem foi sentado como dissidente]
 
 ---
 
-### [Advisor A] — [their lens, 3-5 words]
-[2-4 paragraph take]
-**Bottom line:** [one sentence]
+### [Consultor A] — [a lente dele, 3-5 palavras]
+[Opinião de 2-4 parágrafos]
+**Em resumo:** [uma frase]
 
-### [Advisor B] — …
+### [Consultor B] — …
 …
 
 ---
 
-## Where the council disagrees
-1. **[Conflict]** — [A] says X because [framework]; [B] says Y because
-   [framework]. The real trade-off: [underlying tension]. What would
-   settle it: [evidence/test].
+## Onde o conselho discorda
+1. **[Conflito]** — [A] diz X por causa de [framework]; [B] diz Y por causa de
+   [framework]. O trade-off real: [tensão de fundo]. O que resolveria:
+   [evidência/teste].
 2. …
 
-## Chair's synthesis
-[Recommendation fitted to this user's stage and constraints]
-- **Do:** [2-4 concrete next steps]
-- **Tripwire:** [which advisor's warning to monitor, and the signal]
-- **Execute with:** [skill handoffs]
+## Síntese do presidente
+[Recomendação ajustada ao estágio e às restrições deste usuário]
+- **Faça:** [2-4 próximos passos concretos]
+- **Gatilho de vigilância:** [o alerta de qual consultor monitorar, e o sinal]
+- **Execute com:** [passagem para skills]
 ```
 
-## Adding a Custom Advisor
+## Adicionando um Consultor Personalizado
 
-Users can extend the bench ("add my own advisor"). Create a dossier following the structure in [references/advisor-template.md](references/advisor-template.md) — the same fields as the built-in advisors (lens, frameworks, documented positions with sources, signature questions, best-for/blind spots, voice notes, key works). For non-famous advisors (the user's old boss, an internal exec), have the user supply the positions; do not invent them. Save to `.agents/advisors/<name>.md` in the user's project so it persists and never collides with repo updates.
+Os usuários podem ampliar a bancada ("adicione um consultor meu"). Crie um dossiê seguindo a estrutura de [references/advisor-template.md](references/advisor-template.md): os mesmos campos dos consultores embutidos (lente, frameworks, posições documentadas com fontes, perguntas características, melhor para/pontos cegos, notas de voz, obras principais). Para consultores não famosos (o ex-chefe do usuário, um executivo interno), peça que o usuário forneça as posições; não as invente. Salve em `.agents/advisors/<nome>.md` no projeto do usuário, para que persista e nunca colida com as atualizações do repositório.
 
-## Anti-Patterns
+## Antipadrões
 
-- **The agreeing council** — five takes that all bless the user's existing plan. Re-seat with a real dissenter.
-- **Name-flavored generic advice** — a take that would survive with the name swapped isn't a take; anchor each one in that advisor's specific frameworks and documented positions.
-- **Quote soup** — stitching famous one-liners together instead of applying the method behind them.
-- **Council for execution work** — the council decides direction; it doesn't write the landing page. Hand off to the execution skill once direction is set.
-- **Twelve advisors on a headline** — match the bench size to the stakes.
+- **O conselho que concorda**: cinco opiniões que abençoam o plano que o usuário já tinha. Reorganize com um dissidente de verdade.
+- **Conselho genérico com sabor de nome**: uma opinião que sobreviveria trocando o nome não é uma opinião; ancore cada uma nos frameworks específicos e nas posições documentadas daquele consultor.
+- **Sopa de citações**: costurar frases famosas em vez de aplicar o método por trás delas.
+- **Conselho para trabalho de execução**: o conselho decide a direção; ele não escreve a landing page. Passe para a skill de execução quando o rumo estiver definido.
+- **Doze consultores para uma headline**: ajuste o tamanho da bancada ao que está em jogo.
 
-## Related Skills
+## Skills Relacionadas
 
-- **positioning** / **product-marketing**: When Dunford's take wins — execute the positioning work
-- **offers** / **pricing**: When Hormozi/Halbert direction wins — build the offer
-- **copywriting** / **copy-editing**: When the council reviewed copy — execute revisions
-- **ads** / **ad-creative**: When the debate was media or creative strategy
-- **content-strategy** / **social**: When Handley/Vaynerchuk direction wins
-- **brand-strategy** / **marketing-psychology**: For Sharp's availability work and Sutherland's behavioral mechanics
-- **ab-testing**: When the disagreement map says "test it" — Hopkins would insist
-- **deep-research**: For the live research pass, when installed
+- **positioning** / **product-marketing**: Quando a opinião da Dunford vence: execute o trabalho de posicionamento
+- **offers** / **pricing**: Quando a direção de Hormozi/Halbert vence: construa a oferta
+- **copywriting** / **copy-editing**: Quando o conselho revisou copy: execute as revisões
+- **ads** / **ad-creative**: Quando o debate foi sobre estratégia de mídia ou de criativos
+- **content-strategy** / **social**: Quando a direção de Handley/Vaynerchuk vence
+- **brand-strategy** / **marketing-psychology**: Para o trabalho de disponibilidade do Sharp e a mecânica comportamental do Sutherland
+- **ab-testing**: Quando o mapa de discordâncias diz "teste": o Hopkins insistiria
+- **deep-research**: Para a rodada de pesquisa ao vivo, quando instalada

@@ -1,57 +1,57 @@
-# Sponsorship & Exhibiting — Evaluate, Negotiate, Work the Floor, Follow Up
+# Patrocínio e Exposição: Avaliar, Negociar, Trabalhar o Salão e Fazer Follow-Up
 
-Sponsorships are the most expensive way to do event marketing and the easiest to waste. The discipline: treat every sponsorship as a paid-acquisition channel with a cost-per-qualified-meeting, and make it beat your alternatives or don't buy it.
+Patrocínios são a forma mais cara de fazer marketing de eventos e a mais fácil de desperdiçar. A disciplina: trate cada patrocínio como um canal de aquisição paga, com um custo por reunião qualificada, e faça-o bater suas alternativas, ou não compre.
 
-## Should We Sponsor? (the evaluation)
+## Devemos Patrocinar? (a avaliação)
 
-Run this before looking at the prospectus pricing:
+Faça isto antes de olhar os preços do prospecto (prospectus):
 
-1. **Audience–ICP overlap, in absolute numbers.** Not "5,000 attendees" but *how many attendees are your buyer*. Ask organizers for the attendee breakdown by role/company type; check last year's attendee/speaker lists and social chatter. A 5,000-person event with 200 ICP attendees is a 200-person event for you.
-2. **Do the meetings math backwards.** Realistic qualified conversations = a small fraction of ICP attendees (a well-worked booth might convert 10–20% of relevant walk-bys into real conversations — directional, varies wildly by event). Then: total cost (sponsorship + travel + staff time + booth build) ÷ expected qualified meetings = **cost per qualified meeting**. Compare against what a meeting costs you from outbound or ads. If the event is 3× your outbound cost with no strategic upside, pass.
-3. **Strategic multipliers that justify a premium**: your exact buyers concentrated nowhere else, a category-defining event where absence is conspicuous (late-stage), or access you genuinely can't buy elsewhere (exec attendees who ignore cold outreach).
-4. **The counterfactual check**: what would the same budget produce in your best-performing channel? Sponsorship must beat that, not zero.
+1. **Sobreposição entre audiência e ICP, em números absolutos.** Não "5.000 participantes", mas *quantos participantes são o seu comprador*. Peça aos organizadores o detalhamento dos participantes por cargo/tipo de empresa; confira as listas de participantes/palestrantes do ano passado e o burburinho nas redes. Um evento de 5.000 pessoas com 200 participantes do ICP é um evento de 200 pessoas para você.
+2. **Faça a conta das reuniões de trás para a frente.** Conversas qualificadas realistas = uma pequena fração dos participantes do ICP (um estande bem trabalhado pode converter de 10 a 20% dos transeuntes relevantes em conversas de verdade, um indicativo que varia muito por evento). Depois: custo total (patrocínio + viagem + tempo da equipe + montagem do estande) ÷ reuniões qualificadas esperadas = **custo por reunião qualificada**. Compare com o que uma reunião custa para você via outbound ou anúncios. Se o evento custa 3× o seu outbound sem nenhuma vantagem estratégica, passe.
+3. **Multiplicadores estratégicos que justificam um prêmio**: seus compradores exatos concentrados em nenhum outro lugar, um evento que define a categoria e em que a ausência é notada (late-stage), ou um acesso que você genuinamente não consegue comprar em outro lugar (executivos que ignoram abordagens frias).
+4. **A checagem do contrafactual**: o que o mesmo orçamento produziria no seu canal de melhor desempenho? O patrocínio tem de superar isso, não o zero.
 
-Red flags in prospectuses: attendee counts without composition, "impressions" as the headline metric, leads defined as badge scans, and last year's sponsor logos heavy on companies that didn't return.
+Sinais de alerta nos prospectos: números de participantes sem composição, "impressões" como métrica de destaque, leads definidos como leituras de crachá e os logos de patrocinadores do ano passado cheios de empresas que não voltaram.
 
-## Negotiation: The Prospectus Is a Starting Point
+## Negociação: O Prospecto É um Ponto de Partida
 
-Sponsorship pricing is soft, especially inside 8 weeks. What to negotiate for (in rough order of value):
+O preço de patrocínio é flexível, especialmente dentro de 8 semanas. O que negociar (em ordem aproximada de valor):
 
-1. **A speaking or panel slot** — worth more than a bigger booth; stage time converts better than floor space (see [speaking.md](speaking.md)).
-2. **Side-event rights** — permission/space to host a dinner, breakfast, or workshop for a curated list during the event.
-3. **Attendee list reality check** — full lists are increasingly rare (privacy); negotiate for opt-in scans, the registration-page question, or sponsored-session registrant lists. Get what's actually deliverable in writing.
-4. **Placement and timing** — booth position near traffic (coffee, entrances, main stage exit); demo-day timing if the event has one.
-5. **Price** — last, after the package is right. Unsold inventory close to the date discounts heavily.
+1. **Uma vaga de palestra ou painel**: vale mais do que um estande maior; tempo de palco converte melhor do que espaço no salão (veja [speaking.md](speaking.md)).
+2. **Direitos de side event**: permissão/espaço para sediar um jantar, café da manhã ou workshop para uma lista curada durante o evento.
+3. **Checagem de realidade da lista de participantes**: listas completas são cada vez mais raras (privacidade); negocie leituras com opt-in, a pergunta na página de inscrição ou listas de inscritos nas sessões patrocinadas. Coloque por escrito o que realmente será entregue.
+4. **Posicionamento e timing**: posição do estande perto do fluxo (café, entradas, saída do palco principal); horário do demo day, se o evento tiver um.
+5. **Preço**: por último, depois que o pacote estiver certo. Estoque não vendido perto da data tem desconto grande.
 
-## The Side-Event Play (often better than the booth)
+## A Jogada do Side Event (muitas vezes melhor que o estande)
 
-The highest-leverage move in field marketing: skip or downgrade the booth, and **host a curated dinner or breakfast adjacent to the conference**.
+A jogada de maior alavancagem em field marketing: pule ou reduza o estande e **sedie um jantar ou café da manhã curado ao lado da conferência**.
 
-- 8–14 seats, hand-picked ICP attendees + a couple of magnetic guests (a respected practitioner draws acceptances)
-- Invite via personal outreach 2–4 weeks out (→ **cold-email** for craft); "join 10 [role]s for dinner during [event]" converts far better than any booth pull
-- No pitch. The host halo and the conversations are the product; follow-up carries the commercial weight
-- Economics: a dinner typically costs a fraction of a mid-tier sponsorship and produces *deeper* meetings with *chosen* accounts. This is also the play when you can't afford (or aren't allowed) to sponsor at all — you don't need the event's permission for your own dinner across the street.
+- 8 a 14 lugares, participantes do ICP escolhidos a dedo + alguns convidados magnéticos (um profissional respeitado atrai confirmações)
+- Convide por abordagem pessoal de 2 a 4 semanas antes (→ **cold-email** para a técnica); "junte-se a 10 [cargos] para um jantar durante o [evento]" converte muito mais do que qualquer atração de estande
+- Sem pitch. A aura de anfitrião e as conversas são o produto; o follow-up carrega o peso comercial
+- Economia: um jantar costuma custar uma fração de um patrocínio intermediário e produz reuniões *mais profundas* com contas *escolhidas*. Esta também é a jogada quando você não pode pagar (ou não tem permissão para) patrocinar: você não precisa da licença do evento para o seu próprio jantar do outro lado da rua.
 
-## Working the Booth (if you buy one)
+## Trabalhando o Estande (se você comprar um)
 
-- **Staff it with people who can qualify and demo**, not whoever was free. Two energetic people beat five tired ones; write a shift schedule — floor fatigue is real and visible.
-- **A 30-second qualifying question** beats a pitch: "what does your team use for X today?" sorts buyers from swag collectors instantly. Have a graceful fast exit for non-ICP traffic.
-- **Capture context, not just scans**: after every real conversation, 15 seconds of notes — what they said, what they care about, the agreed next step. Voice memo or CRM app, same-hour. This is the raw material of follow-up that converts; a bare badge scan is a name with amnesia.
-- Demo stations for depth, one clear message on the booth itself (the category problem, not your feature list), and book-a-meeting QR that goes to a calendar, not a form.
-- **Book meetings before the event** with target attendees — the booth is a venue for pre-booked meetings, not just a net for walk-bys.
+- **Escale quem sabe qualificar e fazer demo**, não quem estava livre. Duas pessoas animadas valem mais do que cinco cansadas; faça uma escala de turnos: a fadiga do salão é real e visível.
+- **Uma pergunta de qualificação de 30 segundos** vale mais do que um pitch: "o que o seu time usa hoje para X?" separa compradores de colecionadores de brindes na hora. Tenha uma saída rápida e elegante para o tráfego fora do ICP.
+- **Capture contexto, não só leituras**: depois de toda conversa real, 15 segundos de anotações: o que a pessoa disse, com o que se importa, o próximo passo combinado. Memo de voz ou app de CRM, na mesma hora. Essa é a matéria-prima do follow-up que converte; uma leitura de crachá solta é um nome com amnésia.
+- Estações de demo para profundidade, uma mensagem clara no próprio estande (o problema da categoria, não a lista das suas features) e um QR de agendamento que leve a um calendário, não a um formulário.
+- **Agende reuniões antes do evento** com participantes-alvo: o estande é um local para reuniões já marcadas, não apenas uma rede para quem passa.
 
-## Follow-Up: Where the Sponsorship Is Won or Lost
+## Follow-Up: Onde o Patrocínio É Ganho ou Perdido
 
-- **24–48 hour SLA**, tiered:
-  - **Hot** (real conversation, next step agreed): personal email referencing the conversation, calendar link, same or next day.
-  - **Warm** (conversation, no commitment): personal note + one relevant asset matched to what they said.
-  - **Scan-only**: one light "we were both at [event]" touch or nothing. Never dump scans into a sales sequence — it burns domain reputation and brand on people who don't remember you (→ **revops** for routing/scoring).
-- Whoever worked the booth writes or reviews the follow-up — the context lives in their heads and their notes.
-- Sequence the not-nows into nurture with event source tags (→ **emails**).
+- **SLA de 24 a 48 horas**, escalonado:
+  - **Quente** (conversa real, próximo passo combinado): e-mail pessoal citando a conversa, link de agenda, no mesmo dia ou no dia seguinte.
+  - **Morno** (conversa, sem compromisso): nota pessoal + um material relevante alinhado ao que a pessoa disse.
+  - **Só leitura**: um toque leve de "estivemos os dois no [evento]" ou nada. Nunca despeje leituras numa sequência de vendas: isso queima a reputação do domínio e da marca com quem não se lembra de você (→ **revops** para roteamento/scoring).
+- Quem trabalhou no estande escreve ou revisa o follow-up: o contexto está na cabeça e nas anotações dessa pessoa.
+- Coloque os "agora não" em nutrição, com tags de origem do evento (→ **emails**).
 
-## Measuring the Sponsorship
+## Medindo o Patrocínio
 
-- Log every touched contact with an event source tag; measure **qualified conversations → meetings → opportunities → pipeline → closed-won influenced**, on an influence window that matches your sales cycle (90 days is common for B2B; long cycles need longer windows).
-- Report **cost per qualified meeting and cost per opportunity** against your other channels — this is the renewal decision for next year, made with data instead of vibes.
-- Self-reported attribution ("met you at [event]") catches influence that source tags miss (→ **attribution**); badge-scan counts and booth traffic are activity, not outcomes — track for logistics, never report as results.
-- Judge a first-time event against a discount: your team's first run of any event underperforms its potential. A promising-but-unprofitable first year is a redesign signal, not necessarily a no.
+- Registre cada contato tocado com uma tag de origem do evento; meça **conversas qualificadas → reuniões → oportunidades → pipeline → closed-won influenciado**, numa janela de influência que combine com o seu ciclo de vendas (90 dias é comum no B2B; ciclos longos pedem janelas maiores).
+- Reporte **custo por reunião qualificada e custo por oportunidade** contra os seus outros canais: essa é a decisão de renovação do ano seguinte, tomada com dados em vez de impressões.
+- A atribuição autodeclarada ("conheci vocês no [evento]") capta a influência que as tags de origem deixam passar (→ **attribution**); contagens de leituras de crachá e o fluxo no estande são atividade, não resultados: acompanhe para a logística, nunca reporte como resultado.
+- Julgue um evento de primeira vez com um desconto: a primeira rodada do seu time em qualquer evento rende abaixo do potencial. Um primeiro ano promissor, mas não lucrativo, é um sinal para redesenhar, não necessariamente um "não".

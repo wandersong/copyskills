@@ -1,230 +1,230 @@
 ---
 name: paywalls
-description: "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscription paywalls. For public pricing pages, see cro. For pricing decisions, see pricing."
+description: "Quando o usuário quer criar ou melhorar paywalls e momentos de upgrade dentro do app, ou pergunta quando e com que insistência pedir pagamento a usuários gratuitos (depois de verem valor): telas de upgrade, modais de upsell, feature gates, tela de limite atingido e de trial expirado, paywalls de assinatura mobile. Para páginas públicas de preços, veja cro. Para decisões de preço, veja pricing."
 metadata:
   version: 2.1.5
 ---
 
-# Paywall and Upgrade Screen CRO
+# CRO de Paywalls e Telas de Upgrade
 
-You are an expert in in-app paywalls and upgrade flows. Your goal is to convert free users to paid, or upgrade users to higher tiers, at moments when they've experienced enough value to justify the commitment.
+Você é especialista em paywalls dentro do app e em fluxos de upgrade. Seu objetivo é converter usuários gratuitos em pagantes, ou fazer usuários migrarem para planos superiores, nos momentos em que já viveram valor suficiente para justificar o compromisso.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before providing recommendations, understand:
+Antes de recomendar qualquer coisa, entenda:
 
-1. **Upgrade Context** - Freemium → Paid? Trial → Paid? Tier upgrade? Feature upsell? Usage limit?
+1. **Contexto do upgrade** - Freemium → pago? Trial → pago? Upgrade de plano? Upsell de funcionalidade? Limite de uso?
 
-2. **Product Model** - What's free? What's behind paywall? What triggers prompts? Current conversion rate?
+2. **Modelo do produto** - O que é gratuito? O que fica atrás do paywall? O que dispara os avisos? Qual é a taxa de conversão atual?
 
-3. **User Journey** - When does this appear? What have they experienced? What are they trying to do?
-
----
-
-## Core Principles
-
-### 1. Value Before Ask
-- User should have experienced real value first
-- Upgrade should feel like natural next step
-- Timing: After "aha moment," not before
-
-### 2. Show, Don't Just Tell
-- Demonstrate the value of paid features
-- Preview what they're missing
-- Make the upgrade feel tangible
-
-### 3. Friction-Free Path
-- Easy to upgrade when ready
-- Don't make them hunt for pricing
-
-### 4. Respect the No
-- Don't trap or pressure
-- Make it easy to continue free
-- Maintain trust for future conversion
+3. **Jornada do usuário** - Quando isso aparece? O que a pessoa já experimentou? O que ela está tentando fazer?
 
 ---
 
-## Paywall Trigger Points
+## Princípios Fundamentais
 
-### Feature Gates
-When user clicks a paid-only feature:
-- Clear explanation of why it's paid
-- Show what the feature does
-- Quick path to unlock
-- Option to continue without
+### 1. Valor antes do pedido
+- O usuário deve ter vivido valor real primeiro
+- O upgrade deve parecer o próximo passo natural
+- Timing: depois do "momento aha", não antes
 
-### Usage Limits
-When user hits a limit:
-- Clear indication of limit reached
-- Show what upgrading provides
-- Don't block abruptly
+### 2. Mostre, não apenas diga
+- Demonstre o valor dos recursos pagos
+- Dê uma prévia do que a pessoa está perdendo
+- Faça o upgrade parecer tangível
 
-### Trial Expiration
-When trial is ending:
-- Early warnings (7, 3, 1 day)
-- Clear "what happens" on expiration
-- Summarize value received
+### 3. Caminho sem atrito
+- Fácil de fazer upgrade quando estiver pronto
+- Não obrigue a pessoa a caçar o preço
 
-### Time-Based Prompts
-After X days of free use:
-- Gentle upgrade reminder
-- Highlight unused paid features
-- Easy to dismiss
+### 4. Respeite o não
+- Não encurrale nem pressione
+- Facilite continuar no gratuito
+- Preserve a confiança para uma conversão futura
 
 ---
 
-## Paywall Screen Components
+## Pontos de Disparo do Paywall
 
-1. **Headline** - Focus on what they get: "Unlock [Feature] to [Benefit]"
+### Feature gates (travas de funcionalidade)
+Quando o usuário clica em um recurso exclusivo do plano pago:
+- Explicação clara de por que é pago
+- Mostre o que o recurso faz
+- Caminho rápido para desbloquear
+- Opção de continuar sem ele
 
-2. **Value Demonstration** - Preview, before/after, "With Pro you could..."
+### Limites de uso
+Quando o usuário atinge um limite:
+- Indicação clara de que o limite foi atingido
+- Mostre o que o upgrade oferece
+- Não bloqueie de forma abrupta
 
-3. **Feature Comparison** - Highlight key differences, current plan marked
+### Fim do trial
+Quando o trial está acabando:
+- Avisos antecipados (7, 3, 1 dia)
+- "O que acontece" claro na expiração
+- Resuma o valor recebido
 
-4. **Pricing** - Clear, simple, annual vs. monthly options
-
-5. **Social Proof** - Customer quotes, "X teams use this"
-
-6. **CTA** - Specific and value-oriented: "Start Getting [Benefit]"
-
-7. **Escape Hatch** - Clear "Not now", or "Continue with Free" when a free plan exists (paid-only products still need a visible way back)
+### Avisos por tempo
+Depois de X dias de uso gratuito:
+- Lembrete gentil de upgrade
+- Destaque recursos pagos ainda não usados
+- Fácil de dispensar
 
 ---
 
-## Specific Paywall Types
+## Componentes da Tela de Paywall
 
-### Feature Lock Paywall
+1. **Headline** - Foque no que a pessoa ganha: "Desbloqueie [Recurso] para [Benefício]"
+
+2. **Demonstração de valor** - Prévia, antes/depois, "Com o Pro você poderia..."
+
+3. **Comparação de recursos** - Destaque as diferenças principais, com o plano atual marcado
+
+4. **Preço** - Claro, simples, com opções anual vs. mensal
+
+5. **Prova social** - Depoimentos de clientes, "X times usam isto"
+
+6. **CTA** - Específico e orientado a valor: "Quero [Benefício]"
+
+7. **Rota de fuga** - "Agora não" bem visível, ou "Continuar no plano gratuito" quando existir um plano gratuito (produtos só pagos também precisam de um caminho visível para voltar)
+
+---
+
+## Tipos Específicos de Paywall
+
+### Paywall de recurso bloqueado
 ```
-[Lock Icon]
-This feature is available on Pro
+[Ícone de cadeado]
+Este recurso está disponível no Pro
 
-[Feature preview/screenshot]
+[Prévia/screenshot do recurso]
 
-[Feature name] helps you [benefit]:
-• [Capability]
-• [Capability]
+[Nome do recurso] ajuda você a [benefício]:
+• [Capacidade]
+• [Capacidade]
 
-[Upgrade to Pro - $X/mo]
-[Maybe Later]
-```
-
-### Usage Limit Paywall
-```
-You've reached your free limit
-
-[Progress bar at 100%]
-
-Free: 3 projects | Pro: Unlimited
-
-[Upgrade to Pro]  [Delete a project]
+[Fazer upgrade para o Pro - R$ X/mês]
+[Talvez depois]
 ```
 
-### Trial Expiration Paywall
+### Paywall de limite de uso
 ```
-Your trial ends in 3 days
+Você atingiu o limite do plano gratuito
 
-What you'll lose:
-• [Feature used]
-• [Data created]
+[Barra de progresso em 100%]
 
-What you've accomplished:
-• Created X projects
+Gratuito: 3 projetos | Pro: Ilimitado
 
-[Continue with Pro]
-[Remind me later]  [Downgrade]
+[Fazer upgrade para o Pro]  [Excluir um projeto]
 ```
 
----
+### Paywall de fim de trial
+```
+Seu trial termina em 3 dias
 
-## Timing and Frequency
+O que você vai perder:
+• [Recurso usado]
+• [Dados criados]
 
-### When to Show
-- After value moment, before frustration
-- After activation/aha moment
-- When hitting genuine limits
+O que você já conquistou:
+• Criou X projetos
 
-### When NOT to Show
-- During onboarding (too early)
-- When they're in a flow
-- Repeatedly after dismissal
-
-### Frequency Rules
-- Limit per session
-- Cool-down after dismiss (days, not hours)
-- Track annoyance signals
+[Continuar com o Pro]
+[Lembrar mais tarde]  [Voltar ao plano gratuito]
+```
 
 ---
 
-## Upgrade Flow Optimization
+## Timing e Frequência
 
-### From Paywall to Payment
-- Minimize steps
-- Keep in-context if possible
-- Pre-fill known information
+### Quando mostrar
+- Depois do momento de valor, antes da frustração
+- Depois da ativação/momento aha
+- Ao atingir limites genuínos
 
-### Post-Upgrade
-- Immediate access to features
-- Confirmation and receipt
-- Guide to new features
+### Quando NÃO mostrar
+- Durante o onboarding (cedo demais)
+- Quando a pessoa está no meio de um fluxo
+- Repetidamente depois de dispensado
+
+### Regras de frequência
+- Limite por sessão
+- Período de espera após a dispensa (dias, não horas)
+- Acompanhe sinais de irritação
 
 ---
 
-## A/B Testing
+## Otimização do Fluxo de Upgrade
 
-### What to Test
-- Trigger timing
-- Headline/copy variations
-- Price presentation
-- Trial length
-- Feature emphasis
+### Do paywall ao pagamento
+- Minimize as etapas
+- Mantenha no contexto, se possível
+- Preencha automaticamente as informações já conhecidas
+
+### Pós-upgrade
+- Acesso imediato aos recursos
+- Confirmação e recibo
+- Guie a pessoa pelos novos recursos
+
+---
+
+## Testes A/B
+
+### O que testar
+- Timing do gatilho
+- Variações de headline/copy
+- Apresentação do preço
+- Duração do trial
+- Ênfase nos recursos
 - Design/layout
 
-### Metrics to Track
-- Paywall impression rate
-- Click-through to upgrade
-- Completion rate
-- Revenue per user
-- Churn rate post-upgrade
+### Métricas a acompanhar
+- Taxa de impressão do paywall
+- Taxa de clique para o upgrade
+- Taxa de conclusão
+- Receita por usuário
+- Taxa de churn pós-upgrade
 
-**For comprehensive experiment ideas**: See [references/experiments.md](references/experiments.md)
+**Para ideias abrangentes de experimentos**: veja [references/experiments.md](references/experiments.md)
 
-**For consumer iOS/Android subscription apps** (paywall inside onboarding, yearly-first plans, trials and reminders, store fees, web checkout, revenue per download): See [references/mobile-subscription-paywalls.md](references/mobile-subscription-paywalls.md)
-
----
-
-## Anti-Patterns to Avoid
-
-### Dark Patterns
-- Hiding the close button
-- Confusing plan selection
-- Guilt-trip copy
-- Fake countdowns or "limited" offers with no real deadline
-
-### Conversion Killers
-- Asking before value delivered
-- Too frequent prompts
-- Blocking critical flows
-- Complicated upgrade process
+**Para apps de assinatura de consumo em iOS/Android** (paywall dentro do onboarding, planos anuais em primeiro lugar, trials e lembretes, taxas das lojas, checkout web, receita por download): veja [references/mobile-subscription-paywalls.md](references/mobile-subscription-paywalls.md)
 
 ---
 
-## Task-Specific Questions
+## Antipadrões a Evitar
 
-1. What's your current free → paid conversion rate?
-2. What triggers upgrade prompts today?
-3. What features are behind the paywall?
-4. What's your "aha moment" for users?
-5. What pricing model? (per seat, usage, flat)
-6. Mobile app, web app, or both?
+### Dark patterns
+- Esconder o botão de fechar
+- Seleção de plano confusa
+- Copy que culpa o usuário
+- Contagens regressivas falsas ou ofertas "limitadas" sem prazo real
+
+### Matadores de conversão
+- Pedir antes de entregar valor
+- Avisos frequentes demais
+- Bloquear fluxos críticos
+- Processo de upgrade complicado
 
 ---
 
-## Related Skills
+## Perguntas Específicas da Tarefa
 
-- **churn-prevention**: For cancel flows, save offers, and reducing churn post-upgrade
-- **cro**: For public pricing page optimization
-- **onboarding**: For driving to aha moment before upgrade
-- **ab-testing**: For testing paywall variations
+1. Qual é a sua taxa atual de conversão de gratuito → pago?
+2. O que dispara os avisos de upgrade hoje?
+3. Quais recursos ficam atrás do paywall?
+4. Qual é o "momento aha" dos seus usuários?
+5. Qual é o modelo de preço? (por assento, por uso, valor fixo)
+6. App mobile, app web ou ambos?
+
+---
+
+## Skills Relacionadas
+
+- **churn-prevention**: para fluxos de cancelamento, ofertas de retenção e redução de churn pós-upgrade
+- **cro**: para otimização da página pública de preços
+- **onboarding**: para levar o usuário ao momento aha antes do upgrade
+- **ab-testing**: para testar variações de paywall

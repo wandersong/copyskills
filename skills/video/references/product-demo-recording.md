@@ -1,82 +1,82 @@
-# Product Demo Recording
+# Gravação de Demo de Produto
 
-Adapted from a contribution by @klepfish (PR #345).
+Adaptado de uma contribuição de @klepfish (PR #345).
 
-How to record a scripted, repeatable demo of a web app feature (signup, onboarding, a settings flow, a dashboard interaction) by driving the app in headless Chromium with Playwright. The output is an MP4 with a title card, scene subtitles, a visible cursor, and optional TTS narration.
+Como gravar uma demo roteirizada e repetível de uma funcionalidade de um app web (cadastro, onboarding, um fluxo de configurações, uma interação no dashboard), conduzindo o app no Chromium headless com o Playwright. A saída é um MP4 com cartela de título, legendas por cena, um cursor visível e narração TTS opcional.
 
-## When to Use This Format
+## Quando Usar Este Formato
 
-| Situation | Format |
+| Situação | Formato |
 |-----------|--------|
-| Feature flow you'll re-record every release | **Scripted in-app recording** (this guide) |
-| Narrated walkthrough where personality matters | Live screen recording (Loom, Screen Studio, Tella) |
-| Homepage hero or launch video with motion design | Programmatic (Hyperframes/Remotion) over screen captures |
-| Talking-head explainer with UI cutaways | AI avatar plus screen recording |
-| Sales demo tailored to one prospect | Live recording, or an interactive demo tool |
+| Fluxo de funcionalidade que você vai regravar a cada versão | **Gravação roteirizada dentro do app** (este guia) |
+| Walkthrough narrado em que a personalidade importa | Gravação de tela ao vivo (Loom, Screen Studio, Tella) |
+| Hero de homepage ou vídeo de lançamento com motion design | Programático (Hyperframes/Remotion) sobre capturas de tela |
+| Explicativo talking head com cortes para a interface | Avatar de IA mais gravação de tela |
+| Demo de vendas sob medida para um prospect | Gravação ao vivo, ou uma ferramenta de demo interativa |
 
-Scripted recording pays off when:
-- The UI changes often and you need to regenerate the video in minutes
-- You want pixel-identical runs (same data, same pacing, no mouse jitter)
-- The demo must run against a local or staging build before launch
-- Several flows need the same branded look
+A gravação roteirizada compensa quando:
+- A interface muda com frequência e você precisa regenerar o vídeo em minutos
+- Você quer execuções idênticas pixel a pixel (mesmos dados, mesmo ritmo, sem tremor de mouse)
+- A demo precisa rodar contra um build local ou de staging antes do lançamento
+- Vários fluxos precisam do mesmo visual de marca
 
-Skip it for a one-off video where a human recording would take ten minutes.
+Pule para um vídeo pontual em que uma gravação humana levaria dez minutos.
 
-## Reference Implementation
+## Implementação de Referência
 
-The contributor's working scripts (a recorder template and a narrator) live at a fixed commit in this repo's history:
+Os scripts funcionais do contribuidor (um template de gravador e um narrador) ficam num commit fixo do histórico deste repositório:
 
 https://github.com/coreyhaines31/marketingskills/tree/37cb655f4017ccec2680f9fa5f3c13e6eed36a7d/skills/feature-demo/scripts
 
-They need Node 18+, Playwright, and ffmpeg. Treat them as a reference implementation to copy and adapt. The workflow below is written so you can rebuild it without them.
+Eles exigem Node 18+, Playwright e ffmpeg. Trate-os como uma implementação de referência para copiar e adaptar. O fluxo abaixo foi escrito para que você possa reconstruí-lo sem eles.
 
-## Before Recording
+## Antes de Gravar
 
-Gather:
-1. **Audience and product** — prospects, existing customers, developers, or internal QA. This sets caption tone (jargon-light for prospects, implementation detail for developers) and pacing.
-2. **Entry URL and scene list** — one line per scene. The scene list doubles as the subtitle captions, so write each line as the caption you want on screen.
-3. **Auth state** — does the demo start logged in? Plan a seeded user plus a programmatic login or injected cookies.
-4. **Narration** — default to silent with subtitles. Add voiceover only if asked.
-5. **Brand** — app name, demo domain for the fake URL bar, title-card background and accent colors, optional logo SVG. Pull these from product marketing context when it exists.
+Reúna:
+1. **Público e produto**: prospects, clientes atuais, desenvolvedores ou QA interno. Isso define o tom das legendas (pouco jargão para prospects, detalhe de implementação para desenvolvedores) e o ritmo.
+2. **URL de entrada e lista de cenas**: uma linha por cena. A lista de cenas serve também como as legendas, então escreva cada linha como a legenda que você quer na tela.
+3. **Estado de autenticação**: a demo começa logada? Planeje um usuário de teste mais um login programático ou cookies injetados.
+4. **Narração**: o padrão é silencioso com legendas. Adicione locução só se pedirem.
+5. **Marca**: nome do app, domínio da demo para a barra de URL falsa, cores de fundo e de destaque da cartela de título, SVG de logo opcional. Puxe isso do contexto de marketing do produto quando ele existir.
 
-## Recording Workflow
+## Fluxo de Gravação
 
-### 1. Bring the app up locally
+### 1. Suba o app localmente
 
-Run the app at a stable URL (e.g. `http://127.0.0.1:8000`). Any stack works since the recorder only needs HTTP and a page that renders in headless Chromium. Open it in a real browser first and click through the flow once. Read the gotchas section below before your first run.
+Rode o app numa URL estável (ex.: `http://127.0.0.1:8000`). Qualquer stack serve, já que o gravador só precisa de HTTP e de uma página que renderize no Chromium headless. Abra-o primeiro num navegador de verdade e percorra o fluxo uma vez. Leia a seção de armadilhas abaixo antes da primeira execução.
 
-### 2. Install tooling
+### 2. Instale as ferramentas
 
 ```bash
 npx playwright install chromium --with-deps
 which ffmpeg || brew install ffmpeg   # or apt-get install ffmpeg
 ```
 
-### 3. Set up the browser context
+### 3. Configure o contexto do navegador
 
-Create a context with:
-- `viewport` and `recordVideo.size` set to the same size (1280×800 is a good default)
-- `bypassCSP: true` so injected overlays aren't blocked
-- `ignoreHTTPSErrors: true` if you serve a self-signed cert
-- An `addInitScript` that injects the overlay (subtitle bar, step badge, fake cursor) on every page load
+Crie um contexto com:
+- `viewport` e `recordVideo.size` definidos com o mesmo tamanho (1280×800 é um bom padrão)
+- `bypassCSP: true` para que as sobreposições injetadas não sejam bloqueadas
+- `ignoreHTTPSErrors: true` se você servir um certificado autoassinado
+- Um `addInitScript` que injeta a sobreposição (barra de legendas, selo de passo, cursor falso) a cada carregamento de página
 
-Record `Date.now()` when the context starts. Every subtitle logs its offset from that moment, which is what lets narration line up later.
+Registre `Date.now()` quando o contexto iniciar. Cada legenda registra o deslocamento (offset) a partir desse momento, o que permite alinhar a narração depois.
 
-### 4. Script the flow as steps
+### 4. Roteirize o fluxo em passos
 
-Wrap each scene in a `step(label, caption, fn, { mode })` helper that:
-1. Shows the caption in the subtitle bar and logs `{ step, text, offsetMs }` to a timings array
-2. Waits for the narration duration (see step modes)
-3. Runs the Playwright actions in `fn`
-4. On failure, saves a screenshot named after the label for triage
+Envolva cada cena num helper `step(label, caption, fn, { mode })` que:
+1. Mostra a legenda na barra de legendas e registra `{ step, text, offsetMs }` num array de tempos
+2. Espera a duração da narração (veja os modos de passo)
+3. Executa as ações do Playwright em `fn`
+4. Em caso de falha, salva uma captura de tela com o nome do label para triagem
 
-Guidelines:
-- **Captions of 50-80 characters** read well and keep pauses short
-- **Show a "STEP N / TOTAL" badge** so viewers know how long the demo runs
-- **Reset backend state at the top** if the demo uses a fixed account (see gotchas)
-- **Use explicit waits** (`waitForURL`, `getByRole(...).waitFor()`) rather than fixed sleeps
+Diretrizes:
+- **Legendas de 50-80 caracteres** leem bem e mantêm as pausas curtas
+- **Mostre um selo "STEP N / TOTAL"** para que os espectadores saibam quanto tempo a demo dura
+- **Reinicie o estado do backend no início** se a demo usa uma conta fixa (veja as armadilhas)
+- **Use esperas explícitas** (`waitForURL`, `getByRole(...).waitFor()`) em vez de pausas fixas
 
-Before adding the cursor or narration, wait for visible evidence that the action completed. A settings demo can show the new option while the saved value is still old. Check the result after the Save action.
+Antes de adicionar o cursor ou a narração, espere por uma evidência visível de que a ação foi concluída. Uma demo de configurações pode mostrar a nova opção enquanto o valor salvo ainda é o antigo. Confira o resultado depois da ação de Salvar.
 
 ```js
 await page.getByRole('combobox', { name: 'Digest schedule' }).selectOption('Weekly');
@@ -84,24 +84,24 @@ await page.getByRole('button', { name: 'Save changes' }).click();
 await page.getByRole('status').filter({ hasText: /^Saved schedule: Weekly$/ }).waitFor({ state: 'visible' });
 ```
 
-For a persistent setting, reload and check the saved value again. In the final MP4, play the passage after the click and confirm that the result is readable at the delivery size.
+Para uma configuração persistente, recarregue a página e confira o valor salvo de novo. No MP4 final, reproduza o trecho depois do clique e confirme que o resultado é legível no tamanho de entrega.
 
-### 5. Make the cursor visible
+### 5. Torne o cursor visível
 
-Playwright fires DOM events with no visible pointer, so viewers can't see what got clicked. Inject a fake cursor element and wrap clicks and fills in helpers:
-- `clickWithCursor(locator)` scrolls the target into view, animates the cursor to its center (~500 ms), plays a click ripple, then clicks
-- `fillWithCursor(locator, value)` does the same, then types
+O Playwright dispara eventos do DOM sem ponteiro visível, então os espectadores não veem o que foi clicado. Injete um elemento de cursor falso e envolva cliques e preenchimentos em helpers:
+- `clickWithCursor(locator)` rola até o alvo, anima o cursor até o centro dele (~500 ms), toca uma ondulação de clique e então clica
+- `fillWithCursor(locator, value)` faz o mesmo e depois digita
 
-Keep targets above the subtitle bar so it never covers the element being clicked.
+Mantenha os alvos acima da barra de legendas, para que ela nunca cubra o elemento clicado.
 
-### 6. Add a title card and browser chrome
+### 6. Adicione uma cartela de título e o chrome do navegador
 
-- **Title card** — render a full-frame PNG with the logo (or a text wordmark) on the brand background with an accent underline. Hold it at the start of the video. It also becomes the preview thumbnail.
-- **Browser chrome** — render a tab strip and URL bar showing `demoDomain + path` as a separate PNG, then stack it on top of the recording with ffmpeg. This keeps the real localhost URL out of the video.
+- **Cartela de título**: renderize um PNG de quadro inteiro com o logo (ou um wordmark em texto) sobre o fundo da marca com um sublinhado de destaque. Segure-a no início do vídeo. Ela também vira a miniatura de pré-visualização.
+- **Chrome do navegador**: renderize uma faixa de abas e uma barra de URL mostrando `demoDomain + path` como um PNG separado e empilhe-o sobre a gravação com o ffmpeg. Isso mantém o localhost real fora do vídeo.
 
-### 7. Export
+### 7. Exporte
 
-Write the timings array to a JSON sidecar next to the `.webm`. For a silent version with subtitles and chrome:
+Grave o array de tempos num arquivo JSON auxiliar ao lado do `.webm`. Para uma versão silenciosa com legendas e chrome:
 
 ```bash
 ffmpeg -y -i recording.webm -i browser-frame.png \
@@ -109,79 +109,79 @@ ffmpeg -y -i recording.webm -i browser-frame.png \
   -c:v libx264 -crf 23 out.mp4
 ```
 
-Trim the blank first-paint frames from the front (start about 150 ms before the first subtitle's offset). Export at the target platform's aspect ratio.
+Corte os frames em branco da primeira renderização no início (comece cerca de 150 ms antes do deslocamento da primeira legenda). Exporte na proporção de tela da plataforma de destino.
 
-## Step Modes
+## Modos de Passo
 
-Each step picks when narration plays relative to its action. This is what keeps audio and visuals aligned.
+Cada passo escolhe quando a narração toca em relação à sua ação. É isso que mantém áudio e imagem alinhados.
 
-| Mode | Order | Use for |
+| Modo | Ordem | Use para |
 |------|-------|---------|
-| **before** (default) | Caption and narration finish, then the action runs | Transitions: a click that navigates to a new page |
-| **during** | Narration and action run in parallel; both must finish | In-place visible actions: filling a form, dragging, opening a menu |
-| **after** | Action runs, then caption and narration | Describing a state the action just produced (rare) |
+| **before** (padrão) | A legenda e a narração terminam, depois a ação roda | Transições: um clique que navega para uma nova página |
+| **during** | Narração e ação rodam em paralelo; ambas precisam terminar | Ações visíveis no mesmo lugar: preencher um formulário, arrastar, abrir um menu |
+| **after** | A ação roda, depois a legenda e a narração | Descrever um estado que a ação acabou de produzir (raro) |
 
-**Why before is the default:** if a navigating click fires early, the speaker keeps describing the old page while the viewer is already on the new one. The whole video then reads one scene off.
+**Por que before é o padrão:** se um clique que navega disparar cedo demais, o narrador continua descrevendo a página antiga enquanto o espectador já está na nova. O vídeo inteiro fica então uma cena fora de sincronia.
 
-**Picking a mode:**
+**Escolhendo um modo:**
 
-| Scene | Mode |
+| Cena | Modo |
 |-------|------|
-| Click a button and the page navigates | `before` |
-| Fill a form or type in a field | `during` |
-| Skip or dismiss, then navigate | `before` |
-| Hover or open a menu without navigating | `during` |
-| Land on a final state (dashboard, success screen) | `during` |
-| Click that opens a modal you want to describe | `before` |
+| Clicar num botão e a página navegar | `before` |
+| Preencher um formulário ou digitar num campo | `during` |
+| Pular ou dispensar, depois navegar | `before` |
+| Passar o mouse ou abrir um menu sem navegar | `during` |
+| Chegar a um estado final (dashboard, tela de sucesso) | `during` |
+| Clique que abre um modal que você quer descrever | `before` |
 
-Narration clips usually run 3-7 seconds, while actions take 1.5-2 seconds. With one fixed mode for every step, the two drift apart over a long demo.
+Os clipes de narração costumam durar 3-7 segundos, enquanto as ações levam 1,5-2 segundos. Com um único modo fixo para todos os passos, os dois se afastam ao longo de uma demo longa.
 
-## Local-App Gotchas
+## Armadilhas de App Local
 
-### `Secure; SameSite=None` cookies are rejected over HTTP
+### Cookies `Secure; SameSite=None` são rejeitados em HTTP
 
-Browsers won't set `Secure` cookies over plain HTTP on a non-localhost host (for example a LAN IP or a custom dev domain), so the session never sticks and every navigation bounces to login. `http://localhost` is usually treated as secure and is fine. Otherwise, either drop the `Secure` flag for the recording run (`SameSite=None` requires `Secure`, so switch to `SameSite=Lax` at the same time; often an env flag), or serve HTTPS with a self-signed cert and `ignoreHTTPSErrors: true`.
+Os navegadores não definem cookies `Secure` em HTTP puro num host que não seja localhost (por exemplo, um IP de LAN ou um domínio de desenvolvimento personalizado), então a sessão nunca se mantém e toda navegação volta para o login. `http://localhost` costuma ser tratado como seguro e funciona. Caso contrário, ou remova o flag `Secure` durante a gravação (`SameSite=None` exige `Secure`, então mude para `SameSite=Lax` ao mesmo tempo; muitas vezes é uma flag de ambiente), ou sirva HTTPS com um certificado autoassinado e `ignoreHTTPSErrors: true`.
 
-### Strict CSP blocks the overlay
+### CSP estrita bloqueia a sobreposição
 
-A `style-src 'self'` policy without `unsafe-inline` blocks the inline styles on the subtitle bar and cursor. Keep `bypassCSP: true` on the context.
+Uma política `style-src 'self'` sem `unsafe-inline` bloqueia os estilos inline da barra de legendas e do cursor. Mantenha `bypassCSP: true` no contexto.
 
-### SPA crashes on boot produce a blank video
+### Falhas do SPA na inicialização produzem um vídeo em branco
 
-A missing env var that throws during bootstrap (a realtime client or analytics constructor given an empty key) leaves the page blank, and the recorder captures it without complaint. Confirm the page renders in a real browser first. Front-trimming can't rescue a broken page.
+Uma variável de ambiente ausente que causa erro durante o bootstrap (um cliente de realtime ou um construtor de analytics que recebeu uma chave vazia) deixa a página em branco, e o gravador captura isso sem reclamar. Confirme primeiro que a página renderiza num navegador de verdade. Cortar o início não salva uma página quebrada.
 
-### State accumulates across runs
+### O estado se acumula entre execuções
 
-Re-runs against a fixed account leave extra rows behind, which make text selectors ambiguous (the new modal option and a leftover card both match). Add a reset at the top of the script that clears only the rows the demo touches, using your stack's tool (`rails runner`, `php artisan tinker`, a SQL one-liner, an admin API call). When shelling out, use the array form of `spawnSync` so the shell doesn't expand variables. Demos that sign up a fresh random email each run can skip this.
+Reexecuções contra uma conta fixa deixam linhas extras para trás, o que torna ambíguos os seletores de texto (a nova opção do modal e um cartão que sobrou correspondem ao mesmo seletor). Adicione um reset no início do script que limpe apenas as linhas que a demo toca, usando a ferramenta da sua stack (`rails runner`, `php artisan tinker`, uma linha de SQL, uma chamada à API de admin). Ao chamar o shell, use a forma de array do `spawnSync` para que o shell não expanda variáveis. Demos que cadastram um e-mail aleatório novo a cada execução podem dispensar isso.
 
-### Env vars pointing at production
+### Variáveis de ambiente apontando para produção
 
-Some agent sessions export `DB_HOST` or `DB_PASSWORD` for a production database. Any reset or seed command that inherits the shell environment will hit prod. Pass an explicit env to child processes with the local database host instead of forwarding `process.env`.
+Algumas sessões de agente exportam `DB_HOST` ou `DB_PASSWORD` de um banco de produção. Qualquer comando de reset ou seed que herde o ambiente do shell vai atingir a produção. Passe um env explícito aos processos filhos com o host do banco local, em vez de repassar `process.env`.
 
-### Revert recording-only config
+### Reverta a configuração feita só para gravar
 
-Put cookie flags and env overrides changed for the recording back before committing, so the diff contains only the recorder script.
+Volte atrás nos flags de cookie e nos overrides de env alterados para a gravação antes de fazer commit, para que o diff contenha apenas o script do gravador.
 
-## Optional Narration
+## Narração Opcional
 
-Narration reuses the subtitle captions as the script.
+A narração reaproveita as legendas como roteiro.
 
-1. **Generate one clip per caption** with a TTS provider. Neutral options include ElevenLabs (expressive voices, wide voice library) and OpenAI's TTS API (simple, inexpensive). Cache clips by step so re-records skip the API.
-2. **Use real clip durations as step waits.** Measure each clip with `ffprobe` and feed that into `before`/`during` timing. Without TTS, estimate about 12 characters per second.
-3. **Narrate the title card** with a one-sentence intro in the same voice.
-4. **Mux with ffmpeg** — delay each clip to its subtitle offset (`adelay`), push back any clip that would overlap the previous one, mix with `amix`, and pad the video tail (`tpad=stop_mode=clone`) if audio runs past the visuals.
+1. **Gere um clipe por legenda** com um provedor de TTS. Opções neutras incluem ElevenLabs (vozes expressivas, ampla biblioteca de vozes) e a API de TTS da OpenAI (simples, barata). Armazene os clipes em cache por passo para que regravações pulem a API.
+2. **Use as durações reais dos clipes como esperas dos passos.** Meça cada clipe com `ffprobe` e alimente isso na temporização de `before`/`during`. Sem TTS, estime cerca de 12 caracteres por segundo.
+3. **Narre a cartela de título** com uma introdução de uma frase, na mesma voz.
+4. **Faça o mux com o ffmpeg**: atrase cada clipe até o deslocamento da sua legenda (`adelay`), empurre para depois qualquer clipe que se sobreponha ao anterior, misture com `amix` e preencha o final do vídeo (`tpad=stop_mode=clone`) se o áudio passar do visual.
 
-**API keys:** the TTS key belongs in an environment variable (e.g. `ELEVENLABS_API_KEY`) or a secret manager, loaded by the script at runtime. Never ask the user to paste a key into chat, and never write one into the repo or a committed `.env` file. If the key isn't set, tell the user which variable to set in their own shell and fall back to a silent recording in the meantime. If a user pastes a key into chat anyway, don't use it: tell them to rotate it, since chat logs aren't a safe place for secrets.
+**Chaves de API:** a chave do TTS pertence a uma variável de ambiente (ex.: `ELEVENLABS_API_KEY`) ou a um gerenciador de segredos, carregada pelo script em tempo de execução. Nunca peça ao usuário para colar uma chave no chat e nunca grave uma no repositório nem num arquivo `.env` commitado. Se a chave não estiver definida, diga ao usuário qual variável definir no próprio shell e, enquanto isso, volte para uma gravação silenciosa. Se um usuário colar uma chave no chat mesmo assim, não a use: diga a ele para rotacioná-la, já que logs de chat não são um lugar seguro para segredos.
 
-## Delivery Checklist
+## Checklist de Entrega
 
-- [ ] Page renders correctly in a real browser before recording
-- [ ] Session persists across navigations (cookie check)
-- [ ] Each step uses the right mode
-- [ ] Cursor visible on every click and fill
-- [ ] Each consequential action's result is readable in the delivered MP4
-- [ ] Subtitles readable and never covering the active element
-- [ ] Fake URL bar shows the public domain
-- [ ] Title card works as a thumbnail
-- [ ] Recording-only config reverted
-- [ ] MP4 handed back with a one-line summary of what it shows
+- [ ] A página renderiza corretamente num navegador de verdade antes de gravar
+- [ ] A sessão persiste entre as navegações (checagem de cookie)
+- [ ] Cada passo usa o modo certo
+- [ ] Cursor visível em cada clique e preenchimento
+- [ ] O resultado de cada ação importante é legível no MP4 entregue
+- [ ] Legendas legíveis e nunca cobrindo o elemento ativo
+- [ ] A barra de URL falsa mostra o domínio público
+- [ ] A cartela de título funciona como miniatura
+- [ ] Configuração só de gravação revertida
+- [ ] MP4 devolvido com um resumo de uma linha do que ele mostra

@@ -1,196 +1,196 @@
-# Lead Magnet Format Guide
+# Guia de Formatos de Isca Digital
 
-Detailed creation guidance for each lead magnet format.
+Orientações detalhadas de criação para cada formato de isca digital.
 
-## Contents
-- Ebooks & Guides
+## Conteúdo
+- Ebooks e Guias
 - Checklists
 - Cheat Sheets
-- Templates & Spreadsheets
+- Templates e Planilhas
 - Swipe Files
-- Mini-Courses
-- Quizzes & Assessments
-- Webinars & Workshops
+- Minicursos
+- Quizzes e Avaliações
+- Webinars e Workshops
 
 ---
 
-## Ebooks & Guides
+## Ebooks e Guias
 
-**Best for**: Building authority, deep education, awareness-stage leads
+**Melhor para**: construir autoridade, educação profunda, leads em etapa de awareness
 
-**Structure**:
-1. Title page with professional design
-2. Table of contents
-3. Introduction — frame the problem, set expectations
-4. 3-7 chapters — one key concept per chapter
-5. Summary — recap key takeaways
-6. CTA — next step toward your product
+**Estrutura**:
+1. Página de título com design profissional
+2. Sumário
+3. Introdução — enquadre o problema, alinhe as expectativas
+4. 3 a 7 capítulos — um conceito-chave por capítulo
+5. Resumo — recapitule os principais aprendizados
+6. CTA — próximo passo em direção ao seu produto
 
-**Guidelines**:
-- Ideal length: 10-25 pages (shorter is fine if valuable)
-- Include visuals: charts, diagrams, screenshots
-- Use callout boxes for key stats or quotes
-- End each chapter with a quick takeaway
-- Don't pad — density beats length
+**Diretrizes**:
+- Extensão ideal: 10 a 25 páginas (menor serve, se for valioso)
+- Inclua elementos visuais: gráficos, diagramas, screenshots
+- Use caixas de destaque para estatísticas ou citações importantes
+- Termine cada capítulo com um aprendizado rápido
+- Não encha linguiça: densidade vence extensão
 
-**Tools**: Canva, Google Docs → PDF, Notion export, Designrr, Beacon.by
+**Ferramentas**: Canva, Google Docs → PDF, exportação do Notion, Designrr, Beacon.by
 
 ---
 
 ## Checklists
 
-**Best for**: Process-oriented tasks, quick wins, implementation help
+**Melhor para**: tarefas orientadas a processo, ganhos rápidos, ajuda na implementação
 
-**Structure**:
-- Title: "[Number]-Point [Topic] Checklist"
-- Numbered or checkbox items
-- Group into logical sections if 10+ items
-- Brief explanation per item (1-2 sentences)
+**Estrutura**:
+- Título: "Checklist de [Tema] em [Número] Pontos"
+- Itens numerados ou com caixa de seleção
+- Agrupe em seções lógicas se houver 10+ itens
+- Breve explicação por item (1 a 2 frases)
 
-**Guidelines**:
-- Keep to 1-2 pages
-- Use actionable language ("Verify X", "Set up Y", "Remove Z")
-- Order by workflow sequence or priority
-- Make it printable — clean layout, generous spacing
-- Include a "done" checkbox for each item
+**Diretrizes**:
+- Mantenha em 1 a 2 páginas
+- Use linguagem acionável ("Verifique X", "Configure Y", "Remova Z")
+- Ordene pela sequência do fluxo de trabalho ou por prioridade
+- Deixe imprimível: layout limpo, espaçamento generoso
+- Inclua uma caixa de "feito" para cada item
 
-**What works**: Step-by-step processes, audit criteria, launch checklists, setup guides
+**O que funciona**: processos passo a passo, critérios de auditoria, checklists de lançamento, guias de configuração
 
 ---
 
 ## Cheat Sheets
 
-**Best for**: Reference material, shortcuts, quick-lookup information
+**Melhor para**: material de referência, atalhos, informação de consulta rápida
 
-**Structure**:
-- One page (two pages max)
-- Organized by category or workflow
-- Dense but scannable
-- Visual hierarchy with headers and grouping
+**Estrutura**:
+- Uma página (no máximo duas)
+- Organizado por categoria ou fluxo de trabalho
+- Denso, mas escaneável
+- Hierarquia visual com títulos e agrupamentos
 
-**Guidelines**:
-- Optimize for quick reference, not reading
-- Use tables, grids, or columns
-- Include formulas, shortcuts, or code snippets
-- Design for printing or saving as desktop reference
-- Bold the most important items
+**Diretrizes**:
+- Otimize para consulta rápida, não para leitura
+- Use tabelas, grades ou colunas
+- Inclua fórmulas, atalhos ou trechos de código
+- Projete para impressão ou para salvar como referência na área de trabalho
+- Destaque em negrito os itens mais importantes
 
-**What works**: Keyboard shortcuts, formula references, terminology glossaries, decision matrices
+**O que funciona**: atalhos de teclado, referências de fórmulas, glossários de terminologia, matrizes de decisão
 
 ---
 
-## Templates & Spreadsheets
+## Templates e Planilhas
 
-**Best for**: Repeatable processes, planning, tracking
+**Melhor para**: processos repetíveis, planejamento, acompanhamento
 
-### Spreadsheet Templates (Google Sheets / Excel)
-- Include a "How to Use" tab with instructions
-- Pre-fill with example data
-- Use data validation for dropdown fields
-- Add conditional formatting for visual cues
-- Lock formula cells, leave input cells editable
-- Include a "Make a Copy" link (Google Sheets)
+### Templates de Planilha (Google Sheets / Excel)
+- Inclua uma aba "Como Usar" com instruções
+- Preencha previamente com dados de exemplo
+- Use validação de dados em campos suspensos
+- Adicione formatação condicional como sinal visual
+- Bloqueie as células de fórmula e deixe as de entrada editáveis
+- Inclua um link de "Fazer uma Cópia" (Google Sheets)
 
-### Notion Templates
-- Provide a duplicate link
-- Include a getting-started guide
-- Pre-populate with example content
-- Use Notion's database features (views, filters, relations)
-- Keep it simple — don't over-engineer
+### Templates do Notion
+- Forneça um link de duplicação
+- Inclua um guia de primeiros passos
+- Preencha previamente com conteúdo de exemplo
+- Use os recursos de banco de dados do Notion (visualizações, filtros, relações)
+- Mantenha simples: não faça engenharia demais
 
-### Document Templates
-- Provide in multiple formats (Google Doc, Word, PDF)
-- Include placeholder text with [BRACKETS] for customization
-- Add inline instructions in a different color
-- Make it immediately usable with minimal editing
+### Templates de Documento
+- Forneça em vários formatos (Google Doc, Word, PDF)
+- Inclua texto provisório com [COLCHETES] para personalização
+- Acrescente instruções inline em outra cor
+- Deixe utilizável de imediato, com o mínimo de edição
 
-**Key principle**: Templates should be usable within 5 minutes of downloading.
+**Princípio-chave**: templates devem ser utilizáveis em até 5 minutos depois do download.
 
 ---
 
 ## Swipe Files
 
-**Best for**: Inspiration, examples, learning from others
+**Melhor para**: inspiração, exemplos, aprender com os outros
 
-**Structure**:
-- Curated collection of 15-50 examples
-- Organized by category, type, or use case
-- Each example includes:
-  - The example itself (screenshot, text, link)
-  - Why it works (2-3 bullet annotations)
-  - How to adapt it (1-2 sentences)
+**Estrutura**:
+- Coleção curada de 15 a 50 exemplos
+- Organizada por categoria, tipo ou caso de uso
+- Cada exemplo inclui:
+  - O próprio exemplo (screenshot, texto, link)
+  - Por que funciona (2 a 3 anotações em tópicos)
+  - Como adaptá-lo (1 a 2 frases)
 
-**Guidelines**:
-- Quality over quantity — curate ruthlessly
-- Add your analysis, don't just collect
-- Organize for browsing (categories, tags)
-- Update periodically with fresh examples
-- Credit original sources
+**Diretrizes**:
+- Qualidade acima de quantidade: faça uma curadoria rigorosa
+- Acrescente sua análise, não apenas colecione
+- Organize para navegação (categorias, tags)
+- Atualize periodicamente com exemplos novos
+- Credite as fontes originais
 
-**What works**: Email subject lines, landing pages, ad copy, CTAs, onboarding flows, pricing pages
-
----
-
-## Mini-Courses
-
-### Email-Based Mini-Courses
-- 3-5 emails delivered over 5-7 days
-- One lesson per email, one concept per lesson
-- Each email: teach → example → exercise
-- Progressive difficulty (build on previous lessons)
-- Final email: summary + CTA for product or next step
-
-### Video-Based Mini-Courses
-- 3-5 videos, 5-15 minutes each
-- Host on unlisted YouTube, Loom, or course platform
-- Deliver links via email drip
-- Include worksheets or exercises per lesson
-- More personal — builds stronger connection
-
-**Cadence**: Every 1-2 days. Don't stretch too thin or compress too tight.
-
-**Key principle**: Each lesson should deliver standalone value. If someone only watches lesson 2, they should still learn something useful.
+**O que funciona**: linhas de assunto de e-mail, landing pages, copy de anúncios, CTAs, fluxos de onboarding, páginas de preços
 
 ---
 
-## Quizzes & Assessments
+## Minicursos
 
-**Best for**: Engagement, segmentation, personalized results
+### Minicursos por E-mail
+- 3 a 5 e-mails entregues ao longo de 5 a 7 dias
+- Uma lição por e-mail, um conceito por lição
+- Cada e-mail: ensinar → exemplo → exercício
+- Dificuldade progressiva (construa sobre as lições anteriores)
+- Último e-mail: resumo + CTA para o produto ou o próximo passo
 
-**Question Design**:
-- 5-10 questions (sweet spot: 7)
-- Multiple choice only — no open-ended
-- Questions should feel insightful, not obvious
-- Progress indicator ("Question 3 of 7")
+### Minicursos em Vídeo
+- 3 a 5 vídeos de 5 a 15 minutos cada
+- Hospede no YouTube como não listado, no Loom ou numa plataforma de cursos
+- Entregue os links por uma sequência de e-mails (drip)
+- Inclua planilhas de atividades ou exercícios por lição
+- Mais pessoal: cria uma conexão mais forte
 
-**Result Segmentation**:
-- 3-5 result categories
-- Each result: name, description, personalized recommendations
-- Tailor follow-up emails by result type
-- Share-worthy result format ("I got: Growth Stage Marketer!")
+**Cadência**: a cada 1 a 2 dias. Não estique demais nem comprima demais.
 
-**Implementation**: Gate results behind email capture. The quiz itself is ungated — the personalized results require an email.
-
-**For building interactive quizzes**: See **free-tools** skill for technical implementation guidance.
+**Princípio-chave**: cada lição deve entregar valor por si só. Se alguém assistir só à lição 2, ainda assim deve aprender algo útil.
 
 ---
 
-## Webinars & Workshops
+## Quizzes e Avaliações
 
-### Live Webinars
-- 30-45 minutes teaching + 15 minutes Q&A
-- Structure: Hook → Teach (3 key points) → Demo/example → CTA
-- Promote 1-2 weeks in advance
-- Send 3 reminder emails (confirmation, day before, 1 hour before)
-- Record for replay (extends value)
+**Melhor para**: engajamento, segmentação, resultados personalizados
 
-### Evergreen Webinars
-- Pre-recorded, available on demand
-- Same structure as live but tighter editing
-- Always-on lead generation
-- Gate with email registration
-- Automated follow-up sequence
+**Desenho das Perguntas**:
+- 5 a 10 perguntas (ponto ideal: 7)
+- Só múltipla escolha, sem perguntas abertas
+- As perguntas devem soar perspicazes, não óbvias
+- Indicador de progresso ("Pergunta 3 de 7")
 
-**Follow-up**: Send replay link + summary + CTA within 24 hours. Continue with nurture sequence.
+**Segmentação dos Resultados**:
+- 3 a 5 categorias de resultado
+- Cada resultado: nome, descrição, recomendações personalizadas
+- Adapte os e-mails de follow-up por tipo de resultado
+- Formato de resultado que dê vontade de compartilhar ("Meu resultado: Profissional de Marketing em Fase de Crescimento!")
 
-**Key principle**: Teach something genuinely useful. A webinar that's just a sales pitch will damage trust.
+**Implementação**: coloque o gate nos resultados, atrás da captura de e-mail. O quiz em si fica sem gate; os resultados personalizados exigem um e-mail.
+
+**Para construir quizzes interativos**: veja a skill **free-tools** para orientação de implementação técnica.
+
+---
+
+## Webinars e Workshops
+
+### Webinars ao Vivo
+- 30 a 45 minutos de conteúdo + 15 minutos de perguntas e respostas
+- Estrutura: gancho → ensino (3 pontos-chave) → demo/exemplo → CTA
+- Promova com 1 a 2 semanas de antecedência
+- Envie 3 e-mails de lembrete (confirmação, véspera, 1 hora antes)
+- Grave para reprise (estende o valor)
+
+### Webinars Evergreen
+- Pré-gravados, disponíveis sob demanda
+- Mesma estrutura do ao vivo, com edição mais enxuta
+- Geração de leads sempre ativa
+- Gate com cadastro por e-mail
+- Sequência de follow-up automatizada
+
+**Follow-up**: envie o link da reprise + resumo + CTA em até 24 horas. Continue com a sequência de nutrição.
+
+**Princípio-chave**: ensine algo genuinamente útil. Um webinar que é só uma apresentação de vendas prejudica a confiança.

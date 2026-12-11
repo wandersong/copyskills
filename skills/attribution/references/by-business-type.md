@@ -1,54 +1,54 @@
-# Attribution by Business Type
+# Atribuição por tipo de negócio
 
-Attribution defaults differ sharply by business model. The same "which channel drives revenue?" question wants a different source of truth, model, and paradigm depending on how long your cycle is, how many people are involved, and where your budget goes. Two playbooks: B2B SaaS and Ecommerce/DTC. Match the user's product to one (or blend, for PLG-with-sales).
-
----
-
-## B2B SaaS (long cycle, sales-assisted)
-
-**Shape of the problem:** journeys run weeks to months, span multiple people (champion, economic buyer, users), and include touches that never appear in web analytics — a conference conversation, a sales call, a Slack-community mention, a peer recommendation. Deal values are high and volume is low, so every deal matters and averages are noisy.
-
-**Why single-touch models mislead badly here:** with 15 touches over 3 months across 4 people, "last-touch = direct" and "first-touch = one LinkedIn ad" are both almost useless. The middle — and the offline — is where the deal was actually won.
-
-### The B2B playbook
-
-1. **Source of truth = the CRM**, not any analytics tool. Revenue is real in the CRM (closed-won, ARR); everything else explains where those deals came from. Pipeline and revenue attribution live in **revops** — attribution feeds it the "source" dimension.
-2. **Models: first-touch + position-based, shown together.** First-touch values demand creation (which channel *started* the accounts that became pipeline). Position-based credits the created-and-closed bookends, the two decisions you actually make. Last-touch alone will defund your top of funnel — don't lead with it.
-3. **Self-reported attribution is your strongest signal, not a nice-to-have.** Ask "How did you first hear about us?" on the **demo request / signup form** and again qualitatively on sales calls. For high word-of-mouth and dark-social-heavy B2B, this catches what tracking structurally can't (podcasts, communities, "my old coworker used you"). Weight it heavily.
-4. **Attribute to pipeline stages, not just the conversion.** The useful B2B question isn't "what drove the form fill" — it's "what drove *qualified pipeline* and *closed revenue*." Break down MQL→SQL→closed-won by first-touch channel; a channel that fills forms but never closes is a trap. (Stage mechanics → revops.)
-5. **MTA is weakest here; incrementality is awkward but valuable.** Low volume makes data-driven attribution unreliable and geo-tests hard. Use **on/off tests** for big-ticket programs (turn off a channel for a quarter, watch pipeline) and lean on self-reported + first-touch for the rest.
-6. **Account-level, not just lead-level.** Attribution should roll touches up to the *account* (all the people at the buying company), or you'll credit whichever individual happened to fill the form. In practice one org is several people signing up with **mixed work *and* personal emails**, so person-level attribution scatters the story across records — match contacts to the account (email domain, enrichment, or your CRM's contact→account link) and attribute at the **account** level. That's where the signal has to land to be useful to a rep working the whole buying committee. Exclude free-mail domains (gmail/yahoo/outlook) from domain matching — they can't identify a company; fall back to enrichment or manual matching for personal-email signups. *(Production emphasis from Tessa Kriesel; the CRM-sync mechanics live in `first-party-tracking.md` Step 5.)*
-
-**Tooling:** CRM (HubSpot/Salesforce) as truth; a product-analytics tool identifying by user/account UUID for first-party first-touch (see `first-party-tracking.md`); self-reported fields written to the CRM; RB2B-style de-anonymization to catch un-formed account visits.
-
-**The B2B trap to name for the user:** branded search and direct will look like your best "channels" because that's where researched buyers convert. They're not channels — they're where demand *created elsewhere* cashes out. Segment branded vs. non-branded search and treat a big direct share as evidence your top-of-funnel is working, not as a channel to invest in.
+Os padrões de atribuição diferem bastante conforme o modelo de negócio. A mesma pergunta, "qual canal gera receita?", pede uma fonte de verdade, um modelo e um paradigma diferentes dependendo da duração do ciclo, de quantas pessoas estão envolvidas e de para onde vai o orçamento. Dois playbooks: B2B SaaS e E-commerce/DTC. Encaixe o produto do usuário em um deles (ou misture, no caso de PLG com vendas).
 
 ---
 
-## Ecommerce / DTC (short cycle, self-serve)
+## B2B SaaS (ciclo longo, vendas assistidas)
 
-**Shape of the problem:** journeys are fast (minutes to a few days), high-volume, and almost entirely digital and self-serve. Budget concentrates in paid social + paid search + email/SMS. The conversion is a purchase you fully control (your checkout or a hosted one). The dominant lie is **platform over-attribution** — Meta and Google each claiming the same sales.
+**Formato do problema:** as jornadas duram semanas a meses, envolvem várias pessoas (champion, comprador econômico, usuários) e incluem toques que nunca aparecem no analytics web: uma conversa em conferência, uma call de vendas, uma menção em comunidade de Slack, uma indicação de colega. Os valores dos negócios são altos e o volume é baixo, então cada negócio importa e as médias são ruidosas.
 
-### The DTC playbook
+**Por que modelos de toque único enganam muito aqui:** com 15 toques em 3 meses entre 4 pessoas, "último toque = direto" e "primeiro toque = um anúncio no LinkedIn" são ambos quase inúteis. O meio, e o offline, é onde o negócio de fato foi ganho.
 
-1. **Source of truth = your store/backend** (Shopify, your payments system) — the count of actual orders. Platform-reported conversions get de-duped *against* that total; they never define it and are never summed.
-2. **Distrust platform ROAS by default.** Post-iOS ATT, platforms model and estimate conversions, count view-through, and use generous windows — reported ROAS runs well above incremental ROAS. Use it for in-platform optimization (it's fine for the algorithm) but not for cross-channel budget truth.
-3. **Last-touch is defensible for quick-turn, impulse SKUs** — the closing click really is most of the story for a $30 impulse buy. It gets dangerous as consideration lengthens (higher AOV, considered purchases), where it over-credits retargeting and branded search.
-4. **MMM once spend is material.** When you're spending real money across paid social, search, and offline (podcasts, TV, influencers, OOH), MMM is how you allocate — it's the only paradigm that sees the untrackable channels and the saturation curves. Below ~six figures/month of blended spend, MMM is overkill; good UTMs + a survey do more.
-5. **Incrementality on your biggest channels — especially the "always credited" ones.** Geo-holdouts and on/off tests earn their keep on retargeting, branded search, and Meta prospecting, which platform reporting flatters most. Incremental CPA (spend ÷ *incremental* orders) is the number that should move budget. (See `measurement-paradigms.md`.)
-6. **Post-purchase survey to catch the dark-social + brand demand.** A one-question "How did you hear about us?" on the order-confirmation page consistently reveals that podcasts, TikTok organic, and word-of-mouth drive far more than pixels credit — because those touches convert later as "direct" or branded search. Kickstarter-era DTC brands run this as standard for exactly this reason.
+### O playbook B2B
 
-**Tooling:** store/backend as truth; platform pixels + CAPI for optimization (setup → conversion-tracking); Supermetrics/Coupler to pull platform numbers into one place for de-duping; a post-purchase survey app; MMM tooling (Robyn/Meridian or a vendor) once spend justifies it.
+1. **Fonte de verdade = o CRM**, não qualquer ferramenta de analytics. A receita é real no CRM (closed-won, ARR); todo o resto explica de onde vieram esses negócios. A atribuição de pipeline e de receita mora no **revops**: a atribuição lhe fornece a dimensão de "origem".
+2. **Modelos: primeiro toque + baseado em posição, mostrados juntos.** O primeiro toque valora a criação de demanda (qual canal *iniciou* as contas que viraram pipeline). O baseado em posição credita as pontas de criação e fechamento, as duas decisões que você de fato toma. O último toque sozinho vai desfinanciar seu topo de funil: não comece por ele.
+3. **A atribuição autodeclarada é seu sinal mais forte, não um extra desejável.** Pergunte "Como você ouviu falar de nós pela primeira vez?" no **formulário de pedido de demo / cadastro** e de novo, de forma qualitativa, nas calls de vendas. Em B2B com muito boca a boca e dark social, isso captura o que o rastreamento estruturalmente não consegue (podcasts, comunidades, "meu ex-colega usava vocês"). Dê muito peso a isso.
+4. **Atribua às etapas do pipeline, não só à conversão.** A pergunta B2B útil não é "o que gerou o preenchimento do formulário", e sim "o que gerou *pipeline qualificado* e *receita fechada*". Detalhe MQL→SQL→closed-won por canal de primeiro toque; um canal que enche formulários mas nunca fecha é uma armadilha. (Mecânica das etapas → revops.)
+5. **O MTA é o mais fraco aqui; a incrementalidade é desajeitada, mas valiosa.** O volume baixo torna a atribuição data-driven pouco confiável e os geo-testes difíceis. Use **testes liga/desliga** em programas de ticket alto (desligue um canal por um trimestre e observe o pipeline) e apoie-se na autodeclarada + primeiro toque para o resto.
+6. **No nível da conta, não só do lead.** A atribuição deve consolidar os toques na *conta* (todas as pessoas da empresa compradora), ou você creditará o indivíduo que por acaso preencheu o formulário. Na prática, uma organização são várias pessoas se cadastrando com **e-mails de trabalho *e* pessoais misturados**, então a atribuição por pessoa espalha a história por vários registros: associe os contatos à conta (domínio de e-mail, enriquecimento ou o vínculo contato→conta do seu CRM) e atribua no nível da **conta**. É aí que o sinal precisa chegar para ser útil a um vendedor que trabalha todo o comitê de compra. Exclua domínios de e-mail gratuito (gmail/yahoo/outlook) da correspondência por domínio, pois eles não identificam uma empresa; recorra a enriquecimento ou correspondência manual para cadastros com e-mail pessoal. *(Ênfase de produção de Tessa Kriesel; a mecânica de sincronização com o CRM está em `first-party-tracking.md`, Passo 5.)*
 
-**The DTC trap to name for the user:** summing platform-reported conversions. If Meta claims 100 and Google claims 80 but you had 120 orders, you do **not** have 180 conversions — you have 120 with overlapping claims. Anchor on the 120 and allocate the overlap with incrementality, not by trusting whichever platform shouts loudest.
+**Ferramentas:** CRM (HubSpot/Salesforce) como verdade; uma ferramenta de product analytics identificando por UUID de usuário/conta para o primeiro toque first-party (veja `first-party-tracking.md`); campos autodeclarados gravados no CRM; desanonimização no estilo RB2B para capturar visitas de contas sem formulário.
+
+**A armadilha B2B para apontar ao usuário:** a busca de marca e o direto vão parecer seus melhores "canais" porque é onde compradores que pesquisaram convertem. Eles não são canais: são onde a demanda *criada em outro lugar* se realiza. Segmente busca de marca vs. não marca e trate uma grande fatia de direto como evidência de que seu topo de funil funciona, não como um canal para investir.
 
 ---
 
-## Blended / PLG-with-sales
+## E-commerce / DTC (ciclo curto, self-serve)
 
-Many modern SaaS businesses are both: self-serve signups *and* a sales-assisted motion for larger accounts. Blend the playbooks:
+**Formato do problema:** as jornadas são rápidas (de minutos a poucos dias), de alto volume e quase inteiramente digitais e self-serve. O orçamento se concentra em social pago + busca paga + e-mail/SMS. A conversão é uma compra que você controla por completo (seu checkout ou um hospedado). A mentira dominante é a **sobreatribuição das plataformas**: Meta e Google reivindicando as mesmas vendas.
 
-- Use the **DTC approach for the self-serve funnel** (fast, high-volume, first-party first-touch → conversion, defensible last-non-direct + survey).
-- Use the **B2B approach for the sales-assisted funnel** (CRM as truth, position-based, pipeline-stage attribution, self-reported at demo).
-- **Alias identities across the two** so a self-serve signup who later becomes a sales-assisted expansion keeps one journey (email↔UUID alias at signup — see `first-party-tracking.md`).
-- Report them **separately.** Blending a $50 self-serve signup and a $50k enterprise deal into one "attribution" number hides both stories.
+### O playbook DTC
+
+1. **Fonte de verdade = sua loja/backend** (Shopify, seu sistema de pagamentos): a contagem de pedidos reais. As conversões reportadas pelas plataformas são deduplicadas *contra* esse total; nunca o definem e nunca são somadas.
+2. **Desconfie do ROAS da plataforma por padrão.** Depois do ATT do iOS, as plataformas modelam e estimam conversões, contam view-through e usam janelas generosas: o ROAS reportado fica bem acima do ROAS incremental. Use-o para otimização dentro da plataforma (serve para o algoritmo), mas não como verdade de orçamento entre canais.
+3. **O último toque é defensável para SKUs de giro rápido e por impulso**: o clique de fechamento é de fato a maior parte da história numa compra por impulso de US$ 30. Ele fica perigoso à medida que a consideração se alonga (ticket médio maior, compras ponderadas), pois credita demais o retargeting e a busca de marca.
+4. **MMM quando o investimento for relevante.** Quando você gasta dinheiro de verdade em social pago, busca e offline (podcasts, TV, influenciadores, mídia exterior), o MMM é como você aloca: é o único paradigma que enxerga os canais não rastreáveis e as curvas de saturação. Abaixo de seis dígitos por mês de investimento combinado, o MMM é exagero; UTMs bem feitas + uma pesquisa rendem mais.
+5. **Incrementalidade nos seus maiores canais, especialmente nos "sempre creditados".** Geo-holdouts e testes liga/desliga mostram valor em retargeting, busca de marca e prospecção no Meta, que o relatório das plataformas mais favorece. O CPA incremental (investimento ÷ pedidos *incrementais*) é o número que deve mover o orçamento. (Veja `measurement-paradigms.md`.)
+6. **Pesquisa pós-compra para capturar o dark social + a demanda de marca.** Um "Como você ficou sabendo de nós?" de uma pergunta na página de confirmação do pedido revela, consistentemente, que podcasts, TikTok orgânico e boca a boca impulsionam muito mais do que os pixels creditam, porque esses toques convertem depois como "direto" ou busca de marca. Marcas DTC da era Kickstarter rodam isso como padrão exatamente por esse motivo.
+
+**Ferramentas:** loja/backend como verdade; pixels de plataforma + CAPI para otimização (configuração → conversion-tracking); Supermetrics/Coupler para reunir os números das plataformas em um só lugar e deduplicar; um app de pesquisa pós-compra; ferramentas de MMM (Robyn/Meridian ou um fornecedor) quando o investimento justificar.
+
+**A armadilha DTC para apontar ao usuário:** somar as conversões reportadas pelas plataformas. Se o Meta reivindica 100 e o Google reivindica 80, mas você teve 120 pedidos, você **não** tem 180 conversões: tem 120 com reivindicações sobrepostas. Ancore nos 120 e aloque a sobreposição com incrementalidade, não confiando em quem grita mais alto.
+
+---
+
+## Misto / PLG com vendas
+
+Muitos negócios SaaS modernos são os dois: cadastros self-serve *e* uma operação assistida por vendas para contas maiores. Misture os playbooks:
+
+- Use a **abordagem DTC para o funil self-serve** (rápido, alto volume, primeiro toque first-party → conversão, last-non-direct defensável + pesquisa).
+- Use a **abordagem B2B para o funil assistido por vendas** (CRM como verdade, baseado em posição, atribuição por etapa do pipeline, autodeclarada na demo).
+- **Crie alias de identidades entre os dois** para que um cadastro self-serve que depois vira uma expansão assistida por vendas mantenha uma única jornada (alias e-mail↔UUID no cadastro; veja `first-party-tracking.md`).
+- Reporte-os **separadamente.** Misturar um cadastro self-serve de US$ 50 e um negócio enterprise de US$ 50 mil em um único número de "atribuição" esconde as duas histórias.

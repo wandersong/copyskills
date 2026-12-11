@@ -1,126 +1,126 @@
-# Google Ads Audit Checklist (Ecommerce)
+# Checklist de auditoria do Google Ads (e-commerce)
 
-An itemized, ecommerce-oriented audit of a live Google Ads + Merchant Center account: 34 checks, built to find wasted spend, uncover prospecting opportunities, and surface incremental revenue before scaling.
+Uma auditoria item a item, orientada a e-commerce, de uma conta ativa de Google Ads + Merchant Center: 34 checagens, feitas para achar desperdício de verba, descobrir oportunidades de prospecção e revelar receita incremental antes de escalar.
 
-**Load [audit-guardrails.md](audit-guardrails.md) first — it governs how every item below is scored.** Each check resolves to exactly one of **pass / fail / unknown / not applicable**. An *unknown* (evidence unavailable) reduces coverage, never health. *Not applicable* (e.g. Shopping checks on a lead-gen account) affects neither. Do not grade what you couldn't see, don't invent negative keywords, and draft every change before touching a live account.
+**Carregue primeiro o [audit-guardrails.md](audit-guardrails.md): ele rege como cada item abaixo é pontuado.** Cada checagem resolve para exatamente um entre **aprovado / reprovado / desconhecido / não aplicável**. Um *desconhecido* (evidência indisponível) reduz a cobertura, nunca a saúde. *Não aplicável* (ex.: checagens de Shopping em uma conta de geração de leads) não afeta nenhum dos dois. Não dê nota ao que você não viu, não invente palavras-chave negativas e redija toda mudança antes de tocar em uma conta ativa.
 
-Work top to bottom. For each item, record the result, the evidence you saw (or the missing source), and — on a fail — a draft fix, not an applied one.
+Trabalhe de cima para baixo. Para cada item, registre o resultado, a evidência que você viu (ou a fonte que faltou) e, em caso de reprovação, uma correção em rascunho, não aplicada.
 
 ---
 
-## Tracking
+## Rastreamento
 
-1. **Conversion tracking configuration** — Confirm a single source of truth for purchases. Two systems counting the same order (GA4 import + native tag, or a duplicate gtag) inflates conversions and makes the bidder optimize toward phantom volume. *Fail if double-counting or missing purchase value; pass on a verified test conversion with the right value + currency.* Deep dive: the **conversion-tracking** skill.
+1. **Configuração do rastreamento de conversão**: confirme uma única fonte de verdade para as compras. Dois sistemas contando o mesmo pedido (importação do GA4 + tag nativa, ou um gtag duplicado) inflam as conversões e fazem o algoritmo de lances otimizar para um volume fantasma. *Reprovado se houver contagem dupla ou falta do valor da compra; aprovado se houver uma conversão de teste verificada com o valor + moeda corretos.* Aprofundamento: a skill **conversion-tracking**.
 
-## Targeting
+## Segmentação
 
-2. **Customer list for audience targeting** — Check that a hashed customer email list is uploaded and *actively used* — as a signal/lookalike source for prospecting and as an exclusion where it should be (existing buyers on non-upsell campaigns). Uploaded-but-unused is a fail. Deep dive: Customer Match in [audience-targeting.md](audience-targeting.md).
-3. **Negative keyword lists** *(Search, Shopping)* — Review shared and campaign-level negatives for irrelevant, out-of-market, or unprofitable queries draining budget. **No search-terms report → unknown, not fail.** Never name candidate negatives from imagination; request the report and run the overblocking review (see audit-guardrails).
+2. **Lista de clientes para segmentação de público**: confira se uma lista hasheada de e-mails de clientes foi enviada e está sendo *ativamente usada*, como sinal/origem de lookalike para prospecção e como exclusão onde deve ser (compradores existentes em campanhas que não são de upsell). Enviada, mas sem uso, é reprovação. Aprofundamento: Customer Match em [audience-targeting.md](audience-targeting.md).
+3. **Listas de palavras-chave negativas** *(Search, Shopping)*: revise as negativas compartilhadas e no nível de campanha atrás de buscas irrelevantes, fora de mercado ou não lucrativas drenando a verba. **Sem relatório de termos de busca → desconhecido, não reprovado.** Nunca nomeie negativas candidatas por imaginação; peça o relatório e rode a revisão de bloqueio excessivo (veja audit-guardrails).
 
-## Campaign Structure
+## Estrutura de campanha
 
-4. **Branded vs. non-branded split** — Isolate brand traffic into its own campaign. Brand terms buried inside "generic" or catch-all campaigns inflate blended ROAS and hide non-brand inefficiency. Fail if brand and non-brand share a campaign with no way to read them apart.
+4. **Separação marca vs. não marca**: isole o tráfego de marca em uma campanha própria. Termos de marca enterrados em campanhas "genéricas" ou pega-tudo inflam o ROAS blended e escondem a ineficiência do não marca. Reprovado se marca e não marca dividem uma campanha sem como lê-las separadamente.
 
 ## Merchant Center (GMC)
 
-5. **Shipping settings** — Confirm configured shipping speeds/costs match real fulfillment. Understated speed loses the auction; overstated speed risks disapproval. Free-shipping thresholds should be reflected.
-6. **Promotions** — Check that live sales, discounts, and evergreen offers are set up as GMC promotions so they render as promotion links on Shopping ads. Missing = leaving CTR on the table.
-7. **Product feed titles** — The title's first ~70 characters do the ranking and the clicking. Verify the highest-intent keyword, then key feature/benefit, sit *before* truncation — brand-first titles waste that space unless the brand is the query.
-8. **Product images** — Assess whether images stand out in the Shopping carousel (clean, on-white where required, but distinct from competitors). Weak imagery caps CTR no matter the bid.
-9. **Store quality overview** — Read the Merchant Center diagnostics: disapprovals, missing/invalid attributes (GTIN, availability, price mismatches), and feed warnings. Disapproved products = silent zero-impression revenue leak.
-10. **Product ratings** — Verify individual product ratings sync from the review source and render as star annotations. A configured feed that isn't showing stars is a fail worth chasing.
-11. **Impressions on eligible products** — Check the full catalog is actually getting served, not a head of hero SKUs soaking all impressions. Zero-impression eligible products are untested inventory.
+5. **Configurações de frete**: confirme que as velocidades/custos de frete configurados batem com o atendimento real. Velocidade subestimada perde o leilão; velocidade superestimada arrisca reprovação. Os limites de frete grátis devem estar refletidos.
+6. **Promoções**: confira se vendas, descontos e ofertas evergreen ativos estão configurados como promoções do GMC para aparecerem como links de promoção nos anúncios do Shopping. Ausência = deixar CTR na mesa.
+7. **Títulos do feed de produtos**: os primeiros ~70 caracteres do título fazem o ranqueamento e o clique. Verifique se a palavra-chave de maior intenção e depois a principal característica/benefício estão *antes* do truncamento: títulos que começam pela marca desperdiçam esse espaço, a menos que a marca seja a busca.
+8. **Imagens dos produtos**: avalie se as imagens se destacam no carrossel do Shopping (limpas, em fundo branco quando exigido, mas distintas dos concorrentes). Imagens fracas limitam o CTR, não importa o lance.
+9. **Visão geral da qualidade da loja**: leia os diagnósticos do Merchant Center: reprovações, atributos ausentes/inválidos (GTIN, disponibilidade, divergências de preço) e avisos de feed. Produtos reprovados = vazamento silencioso de receita com zero impressões.
+10. **Avaliações de produtos**: verifique se as notas individuais dos produtos sincronizam da fonte de reviews e aparecem como estrelas. Um feed configurado que não mostra estrelas é uma reprovação que vale perseguir.
+11. **Impressões nos produtos elegíveis**: confira se o catálogo inteiro está de fato sendo exibido, e não só um punhado de SKUs-herói absorvendo todas as impressões. Produtos elegíveis com zero impressões são estoque não testado.
 
 ## Shopping
 
-12. **Campaign segmentation** — Confirm each Shopping/PMax segment has enough conversion volume (~30–50+/month) to let the bidder learn. Over-segmentation starves every bucket; consolidate before adding structure.
-13. **Budget allocation across products** — Trace whether spend flows to positive-ROI SKUs. If losers eat budget while winners are capped, that's a reallocation fail (draft the shift; don't restructure a learning campaign as a reflex).
+12. **Segmentação de campanhas**: confirme que cada segmento de Shopping/PMax tem volume de conversão suficiente (~30–50+/mês) para o algoritmo aprender. A supersegmentação deixa todos os grupos sem dados; consolide antes de acrescentar estrutura.
+13. **Alocação de verba entre produtos**: rastreie se a verba flui para SKUs de ROI positivo. Se os perdedores comem o orçamento enquanto os vencedores estão limitados, é uma reprovação de realocação (redija a transferência; não reestruture uma campanha em aprendizado por reflexo).
 
-## Bidding & Budget
+## Lances e orçamento
 
-14. **Bidding strategy — branded** *(Search)* — On brand, high-intent clicks are cheap and near-certain; basic tROAS/Max-conversion-value can let Google overpay for volume you'd win anyway. Prefer manual/portfolio control or a tight target on brand.
-15. **Campaign bidding targets** — Sanity-check every Target ROAS/CPA against campaign type (brand vs. non-brand, hero vs. long-tail). A single blanket target across mismatched economics is a fail — and per audit-guardrails, one budget-to-CPA ratio doesn't fit all objectives.
-16. **Non-branded terms in brand campaigns** — Read the brand campaign's search terms for generic, non-branded queries that leaked in. Move them to non-brand so brand ROAS isn't propped up by prospecting spend.
-17. **Bidding strategy — non-branded** *(Search, PMax, Shopping, Demand Gen)* — Match strategy to volume and goal: value-based bidding needs conversion data; thin campaigns may need manual/tCPA first. Mismatched strategy on low volume never exits learning.
+14. **Estratégia de lances: marca** *(Search)*: na marca, cliques de alta intenção são baratos e quase certos; tROAS básico/Maximizar valor de conversão pode fazer o Google pagar demais por um volume que você ganharia de qualquer jeito. Prefira controle manual/de portfólio ou uma meta apertada na marca.
+15. **Metas de lance das campanhas**: faça uma checagem de sanidade em cada ROAS/CPA-alvo conforme o tipo de campanha (marca vs. não marca, herói vs. cauda longa). Uma única meta genérica sobre economias díspares é reprovação, e, segundo o audit-guardrails, uma única razão verba-CPA não serve a todos os objetivos.
+16. **Termos não de marca em campanhas de marca**: leia os termos de busca da campanha de marca atrás de buscas genéricas, não de marca, que vazaram para lá. Mova-os para o não marca, para que o ROAS de marca não seja sustentado por gasto de prospecção.
+17. **Estratégia de lances: não marca** *(Search, PMax, Shopping, Demand Gen)*: combine a estratégia com o volume e o objetivo: lances baseados em valor exigem dados de conversão; campanhas magras podem precisar primeiro de manual/tCPA. Uma estratégia incompatível com baixo volume nunca sai do aprendizado.
 
 ## Search
 
-18. **New search terms for expansion** — Mine the search-terms report for converting queries not yet directly targeted; expand into keywords, and feed the language back into product titles and content. (Same report gates item 3 — pull once, use for both.)
-19. **Ad copy performance** — Check CTR relative to impressions, ad strength, and whether underperformers are being refreshed. Weak copy raises CPC via Quality Score before it ever costs a conversion.
-20. **Brand keyword match types** — Brand-protection keywords should run exact or phrase only. Broad on brand invites Google to spend brand budget on loosely related, lower-intent queries.
-21. **Brand ad copy quality** — Verify brand ads use consistent formatting, lead with USPs, and track the promotional calendar. Brand is your highest-intent surface; generic brand copy underconverts a captive audience.
-22. **Quality Score** — Low QS means higher CPC and lower rank for the same bid. Read it as a diagnostic (expected CTR / ad relevance / landing-page experience components), not a metric to game.
+18. **Novos termos de busca para expansão**: garimpe o relatório de termos de busca atrás de buscas que convertem e ainda não são segmentadas diretamente; expanda para palavras-chave e devolva a linguagem para os títulos de produtos e o conteúdo. (O mesmo relatório libera o item 3: puxe uma vez, use nos dois.)
+19. **Performance da copy dos anúncios**: confira o CTR em relação às impressões, a força do anúncio e se os de pior desempenho estão sendo renovados. Uma copy fraca eleva o CPC via Quality Score antes mesmo de custar uma conversão.
+20. **Tipos de correspondência das palavras-chave de marca**: as palavras-chave de proteção de marca devem rodar apenas em exata ou de frase. Ampla na marca convida o Google a gastar a verba de marca em buscas vagamente relacionadas e de menor intenção.
+21. **Qualidade da copy de marca**: verifique se os anúncios de marca usam formatação consistente, abrem com os diferenciais (USPs) e acompanham o calendário promocional. A marca é a sua superfície de maior intenção; uma copy de marca genérica converte abaixo do que poderia com um público cativo.
+22. **Quality Score**: um QS baixo significa CPC mais alto e posição pior para o mesmo lance. Leia-o como diagnóstico (componentes de CTR esperado / relevância do anúncio / experiência da landing page), não como uma métrica a manipular.
 
 ## Performance Max
 
-23. **PMax signals** — Check asset groups actually carry audience signals — search themes plus the customer list — rather than empty signal fields. Signals are advisory, not deterministic, but empty ones forfeit a real optimization lever.
-24. **PMax budget on Shopping** — Shopping is usually the money placement inside PMax. Confirm a meaningful share of PMax spend lands there (via the account report or product-level data) rather than bleeding into low-intent display/video.
+23. **Sinais do PMax**: confira se os grupos de recursos realmente carregam sinais de público (temas de busca mais a lista de clientes) em vez de campos de sinal vazios. Os sinais são consultivos, não determinísticos, mas sinais vazios abrem mão de uma alavanca real de otimização.
+24. **Verba do PMax no Shopping**: o Shopping costuma ser o posicionamento que rende dinheiro dentro do PMax. Confirme que uma parcela significativa do gasto do PMax cai ali (pelo relatório da conta ou por dados no nível do produto), em vez de vazar para display/vídeo de baixa intenção.
 
-## Landing Page
+## Landing page
 
-25. **Comparison page funnel** — Look for a listicle-style review page on an independent domain that positions the brand as #1 — a proven cold-traffic funnel Shopping/PMax can point to.
-26. **Head-to-head competitor pages** — "Us vs. them" pages that capture comparison-stage demand. Absence is an opportunity, not a defect.
-27. **Advertorials** — Check whether cold Google traffic is met with advertorial (story-led, editorial-feel) landers, not just a raw PDP.
-28. **Landing page optimization** — Confirm the ad's promise (offer, price, hero product) appears clearly above the fold on the lander. Ad-to-page scent mismatch wastes the click regardless of bid — the highest-leverage post-click fix.
+25. **Funil de página comparativa**: procure uma página de review em estilo listicle, em um domínio independente, que posicione a marca como nº 1: um funil comprovado de tráfego frio para o qual Shopping/PMax podem apontar.
+26. **Páginas de confronto direto com concorrentes**: páginas "nós vs. eles" que capturam a demanda da fase de comparação. A ausência é uma oportunidade, não um defeito.
+27. **Advertorials**: confira se o tráfego frio do Google encontra landers de advertorial (guiados por história, com cara editorial), e não só uma PDP crua.
+28. **Otimização da landing page**: confirme que a promessa do anúncio (oferta, preço, produto-herói) aparece com clareza acima da dobra no lander. O descompasso de "cheiro" entre anúncio e página desperdiça o clique, não importa o lance: é a correção pós-clique de maior alavancagem.
 
 ## Demand Gen
 
-29. **Performance by format** — Segment Demand Gen results by network (Shorts, In-Stream, In-Feed + Discovery, Gmail, Display) to find which format actually drives efficient conversions; a blended DG number hides the winner and the drain.
-30. **Quiz funnel for cold traffic** *(Landing Page)* — A quiz funnel warms and segments cold Google/Demand-Gen traffic through a personalized path. Its absence is a prospecting-funnel gap to flag.
-31. **Demand Gen demographics** — Analyze performance by age, gender, parental status, and household-income bands to catch mis-serving and inform exclusions/bid adjustments.
-32. **Top-of-funnel campaign** *(Search)* — Confirm something is reaching cold audiences who don't yet know the product — with a conversion goal, not a bare awareness objective. All-bottom-funnel accounts cap out at existing demand.
+29. **Performance por formato**: segmente os resultados do Demand Gen por rede (Shorts, In-Stream, In-Feed + Discovery, Gmail, Display) para achar qual formato de fato gera conversões eficientes; um número blended de DG esconde o vencedor e o ralo.
+30. **Funil de quiz para tráfego frio** *(Landing Page)*: um funil de quiz aquece e segmenta o tráfego frio do Google/Demand Gen por um caminho personalizado. A ausência é uma lacuna no funil de prospecção a sinalizar.
+31. **Demografia do Demand Gen**: analise a performance por idade, gênero, situação parental e faixas de renda domiciliar para pegar entregas desalinhadas e orientar exclusões/ajustes de lance.
+32. **Campanha de topo de funil** *(Search)*: confirme que algo está alcançando públicos frios que ainda não conhecem o produto, com uma meta de conversão, não um objetivo puro de awareness. Contas só de fundo de funil esbarram no teto da demanda existente.
 
 ---
 
-## December 2026 Change Checks
+## Checagens de mudanças de dezembro de 2026
 
-**Checked December 6, 2026.** Recheck the official notices before acting; record the account's actual settings and affected markets.
+**Verificado em 6 de dezembro de 2026.** Reconfira os avisos oficiais antes de agir; registre as configurações reais da conta e os mercados afetados.
 
-33. **PMax landing-page image extraction** — From **December 4, 2026**, newly created PMax campaigns default to image extraction on across the UI, Editor, and API, even with account-level Dynamic images off. Existing campaigns retain their configuration. Audit new-campaign templates, actual campaign settings, landing-page image rights, and outdated offers. Record the owner's intended choice; enabled automation is not inherently a failure. For an opt-out, use campaign Settings → Asset optimization → Images → Landing page images, or explicitly set `GENERATE_IMAGE_EXTRACTION` to `OPTED_OUT` in `asset_automation_settings`. API updates replace that entire settings array: retrieve and preserve the other intended entries. Do not infer opt-out from the account toggle or an unread campaign setting. Sources: [dated developer notice](https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in), [UI instructions](https://support.google.com/google-ads/answer/16189810?hl=en).
-34. **Italy Shopping disruption** — Google's [official notice](https://support.google.com/google-ads/answer/2454022?hl=en) says Merchant, CSS Shopping, and Local Inventory ads on Search, Image Search, and Lens in **Italy** are temporarily removed by the morning of **December 16, 2026, Italy local time**. Identify Italy-targeted feeds, Shopping/PMax exposure, country budgets and forecasts; draft any channel/budget response for approval. Free listings and Shopping delivery in other markets are unaffected by this notice. Keep feeds maintained for eligible uses; do not delete Italy products or stop global Shopping by default. Recheck current availability rather than promise a reopening date.
-
----
-
-## Deep dives for items 1 and 3
-
-These two checks find the most money on most accounts. When either fails, run the deeper version.
-
-### Conversion signal audit (item 1)
-
-Item 1 asks whether conversions are counted correctly. This asks whether the bidder is learning from the right actions. Smart Bidding optimizes toward whatever is included in the "Conversions" column, so a cheap action included there trains the account to buy more of it. Setup mechanics live in the [conversion-tracking skill](../../conversion-tracking/SKILL.md); this is the audit.
-
-Pull every active conversion action with its category, count setting (one or every), value (static or dynamic), primary or secondary status, and recent volume. Then check:
-
-1. **Low-intent actions feeding bidding.** Newsletter signups, page views, scroll depth, add-to-cart on a lead-gen account, or any form fill that sales would not call a lead. If one is primary, the bidder is optimizing toward it.
-2. **Double counting.** The same event tracked twice (GA4 import plus the native tag, two tags on one thank-you page), or a lead action set to count "every" when a person can submit more than once.
-3. **Value mismatches.** A static value on an action whose real value varies (purchases with different order sizes, leads that close at different deal sizes), or values that don't reflect margin or close rate.
-4. **Primary vs secondary.** Only actions that track revenue or qualified pipeline should be primary. Keep the rest as secondary (observation only) so you can still report on them.
-5. **Lead quality, for lead gen.** Join a sample of recent conversions to CRM outcomes. If one action's leads rarely become opportunities, it shouldn't be teaching the bidder.
-
-End with the single change most likely to improve lead or revenue quality, and what to verify before making it. Changing which actions are primary resets learning on every campaign that uses them, so draft it for approval and time it outside a peak period.
-
-### Wasted spend and negatives (item 3)
-
-With a search-terms report (and a placement report for Display, PMax, or Demand Gen) for the last 30–60 days:
-
-1. **Flag terms and placements with spend above target CPA and zero conversions.** Use the break-even CVR math in [reading-google-ads-data.md](reading-google-ads-data.md) before calling low-spend terms wasted.
-2. **Group them by reason:** irrelevant intent, wrong geography, junk placements, competitor terms you don't want, job seekers, and so on.
-3. **Split the list in two:**
-   - **Safe to add now:** clearly irrelevant to anything you sell.
-   - **Check before excluding:** brand-adjacent terms, upper-funnel research queries, and anything that might assist a later conversion. These need a human call.
-4. **Total the spend each list would have saved last period.** That number is what gets the list reviewed.
-
-The negatives stay a draft for approval. Run the overblocking review in [audit-guardrails.md](audit-guardrails.md) on every candidate, and check match-type mechanics (a negative broad needs all its words present) in [google-search-playbook.md](google-search-playbook.md).
+33. **Extração de imagens da landing page no PMax**: a partir de **4 de dezembro de 2026**, campanhas PMax recém-criadas passam a ter a extração de imagens ativada por padrão na UI, no Editor e na API, mesmo com Dynamic images desligado no nível da conta. As campanhas existentes mantêm a configuração. Audite templates de novas campanhas, configurações reais das campanhas, direitos de uso das imagens da landing page e ofertas desatualizadas. Registre a escolha pretendida pelo dono; automação ativada não é, por si só, uma falha. Para desativar, use Configurações da campanha → Otimização de recursos → Imagens → Imagens da landing page, ou defina explicitamente `GENERATE_IMAGE_EXTRACTION` como `OPTED_OUT` em `asset_automation_settings`. Atualizações via API substituem todo esse array de configurações: recupere e preserve as outras entradas pretendidas. Não deduza a desativação a partir do toggle da conta nem de uma configuração de campanha não lida. Fontes: [aviso datado para desenvolvedores](https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in), [instruções da UI](https://support.google.com/google-ads/answer/16189810?hl=en).
+34. **Interrupção do Shopping na Itália**: o [aviso oficial](https://support.google.com/google-ads/answer/2454022?hl=en) do Google diz que os anúncios de Merchant, CSS Shopping e Local Inventory na Busca, na Busca de Imagens e no Lens na **Itália** estão temporariamente removidos até a manhã de **16 de dezembro de 2026, horário local da Itália**. Identifique feeds voltados à Itália, a exposição de Shopping/PMax, orçamentos e previsões por país; redija qualquer resposta de canal/verba para aprovação. Listagens gratuitas e a entrega do Shopping em outros mercados não são afetadas por esse aviso. Mantenha os feeds atualizados para os usos elegíveis; não exclua produtos da Itália nem pare o Shopping global por padrão. Reconfira a disponibilidade atual em vez de prometer uma data de reabertura.
 
 ---
 
-## Rolling it up
+## Aprofundamentos dos itens 1 e 3
 
-- Score only verified items. Present **health** (pass/fail ratio on verified checks) and **evidence coverage** (share of applicable checks you could verify) as two separate numbers — never blend them.
-- Below 60% coverage, report findings and unknowns instead of a single health score (see audit-guardrails coverage bands).
-- List every unknown with the exact evidence you'd need to resolve it (usually: search-terms report, Merchant Center access, conversion-action settings, or account-level PMax/DG reports).
-- Deliver fails as draft fixes — current state → proposed change → expected effect → rollback — and apply only with explicit approval.
+Essas duas checagens acham mais dinheiro na maioria das contas. Quando uma delas reprovar, rode a versão mais profunda.
+
+### Auditoria do sinal de conversão (item 1)
+
+O item 1 pergunta se as conversões estão sendo contadas corretamente. Esta pergunta se o algoritmo de lances está aprendendo com as ações certas. O Smart Bidding otimiza para o que estiver incluído na coluna "Conversões", então uma ação barata incluída ali treina a conta a comprar mais dela. A mecânica de configuração está na [skill conversion-tracking](../../conversion-tracking/SKILL.md); esta é a auditoria.
+
+Puxe todas as ações de conversão ativas com a categoria, a configuração de contagem (uma ou todas), o valor (estático ou dinâmico), o status primário ou secundário e o volume recente. Depois confira:
+
+1. **Ações de baixa intenção alimentando os lances.** Inscrições em newsletter, visualizações de página, profundidade de rolagem, adicionar ao carrinho em uma conta de geração de leads ou qualquer preenchimento de formulário que vendas não chamaria de lead. Se uma for primária, o algoritmo está otimizando para ela.
+2. **Contagem dupla.** O mesmo evento rastreado duas vezes (importação do GA4 mais a tag nativa, duas tags na mesma página de agradecimento), ou uma ação de lead configurada para contar "todas" quando uma pessoa pode enviar mais de uma vez.
+3. **Valores incompatíveis.** Um valor estático em uma ação cujo valor real varia (compras com tamanhos de pedido diferentes, leads que fecham com tickets diferentes) ou valores que não refletem margem ou taxa de fechamento.
+4. **Primária vs. secundária.** Apenas ações que rastreiam receita ou pipeline qualificado devem ser primárias. Mantenha o resto como secundárias (somente observação) para ainda poder reportar sobre elas.
+5. **Qualidade do lead, para geração de leads.** Cruze uma amostra de conversões recentes com os resultados do CRM. Se os leads de uma ação raramente viram oportunidades, ela não deveria estar ensinando o algoritmo.
+
+Termine com a única mudança com mais probabilidade de melhorar a qualidade dos leads ou da receita e com o que verificar antes de fazê-la. Mudar quais ações são primárias reinicia o aprendizado de toda campanha que as usa, então redija-a para aprovação e programe-a fora de um período de pico.
+
+### Desperdício de verba e negativas (item 3)
+
+Com um relatório de termos de busca (e um relatório de posicionamentos para Display, PMax ou Demand Gen) dos últimos 30–60 dias:
+
+1. **Sinalize termos e posicionamentos com gasto acima do CPA-alvo e zero conversões.** Use a conta de CVR de equilíbrio em [reading-google-ads-data.md](reading-google-ads-data.md) antes de chamar termos de baixo gasto de desperdício.
+2. **Agrupe por motivo:** intenção irrelevante, geografia errada, posicionamentos lixo, termos de concorrentes que você não quer, quem busca emprego e assim por diante.
+3. **Divida a lista em duas:**
+   - **Seguro para adicionar agora:** claramente irrelevante para qualquer coisa que você venda.
+   - **Confira antes de excluir:** termos adjacentes à marca, buscas de pesquisa de topo de funil e qualquer coisa que possa assistir uma conversão posterior. Exigem decisão humana.
+4. **Some o gasto que cada lista teria economizado no período passado.** Esse número é o que faz a lista ser revisada.
+
+As negativas continuam como rascunho para aprovação. Rode a revisão de bloqueio excessivo do [audit-guardrails.md](audit-guardrails.md) em cada candidata e confira a mecânica de tipos de correspondência (uma negativa ampla exige que todas as suas palavras estejam presentes) em [google-search-playbook.md](google-search-playbook.md).
 
 ---
 
-*Adapted into this skill's framing from ECHELONN's public Google Ads Audit Checklist (Jackson Blackledge, ECHELONN.IO). Item structure credited; descriptions and scoring are rewritten to this skill's voice and paired with the four-state audit model in [audit-guardrails.md](audit-guardrails.md). The deep dives for items 1 and 3 re-express the conversion signal audit and wasted-spend finder from Marek Dąbrowski's "The Paid Ads Operator's Guide to Claude" (Adlume, 2026-07-16).*
+## Consolidando
+
+- Pontue apenas itens verificados. Apresente a **saúde** (proporção de aprovados/reprovados nas checagens verificadas) e a **cobertura de evidências** (parcela das checagens aplicáveis que você conseguiu verificar) como dois números separados, nunca os misture.
+- Abaixo de 60% de cobertura, reporte achados e desconhecidos em vez de uma nota única de saúde (veja as faixas de cobertura do audit-guardrails).
+- Liste cada desconhecido com a evidência exata de que você precisaria para resolvê-lo (em geral: relatório de termos de busca, acesso ao Merchant Center, configurações das ações de conversão ou relatórios de PMax/DG no nível da conta).
+- Entregue as reprovações como correções em rascunho (estado atual → mudança proposta → efeito esperado → rollback) e aplique somente com aprovação explícita.
+
+---
+
+*Adaptado ao enquadramento desta skill a partir do Google Ads Audit Checklist público da ECHELONN (Jackson Blackledge, ECHELONN.IO). A estrutura dos itens tem crédito; as descrições e a pontuação foram reescritas na voz desta skill e combinadas com o modelo de auditoria de quatro estados do [audit-guardrails.md](audit-guardrails.md). Os aprofundamentos dos itens 1 e 3 reexpressam a auditoria de sinal de conversão e o localizador de desperdício de verba de "The Paid Ads Operator's Guide to Claude", de Marek Dąbrowski (Adlume, 2026-07-16).*

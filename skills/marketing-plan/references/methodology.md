@@ -1,379 +1,379 @@
-# Methodology — How a Marketing Plan Gets Made
+# Metodologia — Como um plano de marketing é feito
 
-The three-phase workflow that produces a comprehensive marketing plan. SKILL.md is the orchestration layer; this is the operational detail.
+O fluxo de trabalho em três fases que produz um plano de marketing abrangente. O SKILL.md é a camada de orquestração; este documento traz o detalhe operacional.
 
-## Contents
-- [Phase 1: INIT (research + intake)](#phase-1--init-research--intake)
-- [Phase 2: REVIEW (section-by-section drafting)](#phase-2--review-section-by-section-drafting)
-- [Phase 3: FINALIZE (compile + verify + publish)](#phase-3--finalize-compile--verify--publish)
-- [Resuming a plan](#resuming-a-plan)
-- [Failure modes to watch for](#failure-modes-to-watch-for)
+## Conteúdo
+- [Fase 1: INIT (pesquisa + intake)](#fase-1--init-pesquisa--intake)
+- [Fase 2: REVIEW (redação seção a seção)](#fase-2--review-redação-seção-a-seção)
+- [Fase 3: FINALIZE (compilar + verificar + publicar)](#fase-3--finalize-compilar--verificar--publicar)
+- [Retomando um plano](#retomando-um-plano)
+- [Modos de falha a observar](#modos-de-falha-a-observar)
 
-## Phase 1 — INIT (research + intake)
+## Fase 1 — INIT (pesquisa + intake)
 
-**Goal:** Walk into Phase 2 with enough context to draft every section without guessing.
+**Objetivo:** Chegar à Fase 2 com contexto suficiente para redigir cada seção sem chutar.
 
-### Step 1.1 — Set up the plan folder
+### Passo 1.1 — Montar a pasta do plano
 
-Canonical file layout for every plan:
+Estrutura canônica de arquivos de todo plano:
 
 ```
 ~/marketing-plans/{client-slug}/
-├── materials/         # Client-provided files (decks, audit output, brand-voice doc, etc.)
-├── research.md        # Written in Phase 1 (INIT)
-├── progress.md        # State machine — see Step 1.1.1 for schema
+├── materials/         # Arquivos fornecidos pelo cliente (decks, saída de auditoria, doc de tom de voz etc.)
+├── research.md        # Escrito na Fase 1 (INIT)
+├── progress.md        # Máquina de estados — veja o Passo 1.1.1 para o esquema
 ├── sections/
-│   ├── 01.md          # Executive summary (written last, ordered first)
-│   ├── 02.md          # Strategic frame
+│   ├── 01.md          # Resumo executivo (escrito por último, ordenado primeiro)
+│   ├── 02.md          # Quadro estratégico
 │   ├── ...
-│   └── 13.md          # Measurement, RACI, open decisions, appendix
-└── final_plan.md      # Compiled deliverable (Phase 3 output)
+│   └── 13.md          # Mensuração, RACI, decisões em aberto, apêndice
+└── final_plan.md      # Entrega compilada (saída da Fase 3)
 ```
 
-### Step 1.1.1 — `progress.md` state schema
+### Passo 1.1.1 — Esquema de estado do `progress.md`
 
-Every plan tracks a single `progress.md` file at the plan root. It's the source of truth for resumption. Schema:
+Todo plano acompanha um único arquivo `progress.md` na raiz do plano. Ele é a fonte da verdade para a retomada. Esquema:
 
 ```markdown
 # {Client} — Marketing Plan Progress
 
 phase: init | review | finalize | finalized
-current_section: <number, only meaningful during review phase>
+current_section: <número, só faz sentido durante a fase review>
 plan_version: v1
 last_updated: YYYY-MM-DD HH:MM
 
 ## Sections completed
-- [ ] 2. Strategic frame
-- [ ] 3. Current state
-- [ ] 4. Acquisition
-- [ ] 5. Activation
-- [ ] 6. Retention
+- [ ] 2. Quadro estratégico
+- [ ] 3. Estado atual
+- [ ] 4. Aquisição
+- [ ] 5. Ativação
+- [ ] 6. Retenção
 - [ ] 7. Referral
-- [ ] 8. Revenue
-- [ ] 9. 90-day roadmap
-- [ ] 10. 12-month outlook
-- [ ] 11. Marketing operations stack
-- [ ] 12. Tactical idea bank
-- [ ] 13. Measurement, RACI, open decisions, appendix
-- [ ] 1. Executive summary (synthesized last)
+- [ ] 8. Receita
+- [ ] 9. Roadmap de 90 dias
+- [ ] 10. Visão de 12 meses
+- [ ] 11. Stack de operações de marketing
+- [ ] 12. Banco de ideias táticas
+- [ ] 13. Mensuração, RACI, decisões em aberto, apêndice
+- [ ] 1. Resumo executivo (sintetizado por último)
 
 ## Approved artifacts
-sections/02.md, sections/03.md, ... (list as they're written)
+sections/02.md, sections/03.md, ... (liste conforme forem escritos)
 
 ## Notes
-<any open decisions, blockers, or out-of-band context that aren't in research.md>
+<decisões em aberto, bloqueios ou contexto fora de banda que não estejam no research.md>
 ```
 
-### Step 1.1.2 — Resumption decision tree
+### Passo 1.1.2 — Árvore de decisão de retomada
 
-**Path safety (applies to every step below).** `{client-slug}` is the client name slugified to lowercase `[a-z0-9-]` only — reject `..`, `/`, and absolute paths, and never read, create, or delete outside `~/marketing-plans/`.
+**Segurança de caminho (vale para todos os passos abaixo).** `{client-slug}` é o nome do cliente transformado em slug apenas com minúsculas `[a-z0-9-]` — rejeite `..`, `/` e caminhos absolutos, e nunca leia, crie ou apague fora de `~/marketing-plans/`.
 
-On every invocation, check state in this order:
+A cada invocação, verifique o estado nesta ordem:
 
-1. **No `{client-slug}/` folder** → fresh plan. Create folder + `materials/` + empty `sections/`. Start INIT (Step 1.2).
-2. **Folder exists, no `research.md`** → INIT was interrupted. Resume from Step 1.2.
-3. **`research.md` exists, no `progress.md`** → INIT done, REVIEW not started. Create `progress.md`, start REVIEW from Section 2.
-4. **`progress.md` exists, `phase: review`** → REVIEW in progress. Resume from `current_section` (or first unchecked box).
-5. **`progress.md` exists, `phase: finalize`** → FINALIZE was interrupted. Re-run Phase 3.
-6. **`progress.md` exists, `phase: finalized`** → plan is done. **Do not silently overwrite.** Ask the user: *"This plan is finalized (v{N}). Want to (a) revise it as v{N+1}, (b) start a fresh plan in a new folder, or (c) re-open a specific section?"*
+1. **Sem pasta `{client-slug}/`** → plano novo. Crie a pasta + `materials/` + `sections/` vazia. Comece o INIT (Passo 1.2).
+2. **A pasta existe, sem `research.md`** → o INIT foi interrompido. Retome a partir do Passo 1.2.
+3. **`research.md` existe, sem `progress.md`** → INIT concluído, REVIEW não iniciado. Crie o `progress.md` e comece o REVIEW pela Seção 2.
+4. **`progress.md` existe, `phase: review`** → REVIEW em andamento. Retome a partir de `current_section` (ou da primeira caixa desmarcada).
+5. **`progress.md` existe, `phase: finalize`** → o FINALIZE foi interrompido. Rode de novo a Fase 3.
+6. **`progress.md` existe, `phase: finalized`** → o plano está pronto. **Não sobrescreva em silêncio.** Pergunte ao usuário: *"Este plano está finalizado (v{N}). Quer (a) revisá-lo como v{N+1}, (b) começar um plano novo em outra pasta, ou (c) reabrir uma seção específica?"*
 
-Update `phase` and `last_updated` whenever state changes.
+Atualize `phase` e `last_updated` sempre que o estado mudar.
 
-### Step 1.2 — Read existing materials
+### Passo 1.2 — Ler os materiais existentes
 
-If `materials/` has files, read all of them. Common drops:
-- Pitch deck / investor deck
-- Positioning doc / brand voice doc
-- Customer research / ICP doc
-- App Store metrics / analytics snapshot
-- Lifecycle email inventory
-- Prior audit output (any scored current-state assessment the team has run)
-- SEO research (`seo/plan.md`, `seo/keyword-shortlist.md`)
-- Kickoff call transcript
-- Founder Slack / async notes
+Se `materials/` tiver arquivos, leia todos. Itens comuns:
+- Pitch deck / deck para investidores
+- Documento de posicionamento / tom de voz da marca
+- Pesquisa com clientes / documento de ICP
+- Métricas da App Store / snapshot de analytics
+- Inventário de e-mails de lifecycle
+- Saída de auditorias anteriores (qualquer avaliação pontuada do estado atual que o time já tenha feito)
+- Pesquisa de SEO (`seo/plan.md`, `seo/keyword-shortlist.md`)
+- Transcrição da call de kickoff
+- Anotações do fundador no Slack / assíncronas
 
-Read everything. Capture key facts to `research.md` as you go.
+Leia tudo. Registre os fatos-chave no `research.md` conforme avança.
 
-### Step 1.3 — Pull live data where wired
+### Passo 1.3 — Puxar dados ao vivo onde houver integração
 
-If MCPs/APIs are wired for this client, pull:
+Se há MCPs/APIs integrados para este cliente, puxe:
 
-- **Ahrefs** → domain rating, organic keywords, backlinks, top pages, ref domains (per `/seo-audit` skill)
-- **GA4 MCP** → traffic by channel, conversion events, retention curves
-- **Stripe MCP** → MRR, ARR, churn, plan mix, blended LTV by cohort
-- **App Store Connect** (manual or `dev-browser`) → install → trial → paid funnel; cohort retention
-- **Customer.io MCP** → flow inventory, send / open / click / unsubscribe rates
-- **Shopify** → product page conversion, AOV, repeat rate
-- **GitHub MCP** → repos inventory, last commit dates, what's stale
-- **Notion** → internal knowledge directory if exposed
+- **Ahrefs** → domain rating, palavras-chave orgânicas, backlinks, páginas principais, domínios de referência (conforme a skill `/seo-audit`)
+- **GA4 MCP** → tráfego por canal, eventos de conversão, curvas de retenção
+- **Stripe MCP** → MRR, ARR, churn, mix de planos, LTV combinado por coorte
+- **App Store Connect** (manual ou `dev-browser`) → funil instalação → trial → pago; retenção por coorte
+- **Customer.io MCP** → inventário de fluxos, taxas de envio / abertura / clique / descadastro
+- **Shopify** → conversão da página de produto, AOV, taxa de recompra
+- **GitHub MCP** → inventário de repositórios, datas dos últimos commits, o que está parado
+- **Notion** → diretório interno de conhecimento, se exposto
 
-Don't ask the user to copy/paste data that can be pulled directly.
+Não peça ao usuário para copiar/colar dados que podem ser puxados diretamente.
 
-### Step 1.4 — Conduct structured intake
+### Passo 1.4 — Conduzir o intake estruturado
 
-For every gap in the materials, ask the user. The minimum intake covers ten topics:
+Para cada lacuna nos materiais, pergunte ao usuário. O intake mínimo cobre dez tópicos:
 
-#### Intake 1 — Client overview
-- What does the company do, in one sentence (founder's words)?
-- What's the primary product?
-- What other products / SKUs / tiers exist?
-- Is the product live, beta, or pre-launch?
-- If beta: throttling? GA timeline?
+#### Intake 1 — Visão geral do cliente
+- O que a empresa faz, em uma frase (nas palavras do fundador)?
+- Qual é o produto principal?
+- Que outros produtos / SKUs / tiers existem?
+- O produto está no ar, em beta ou em pré-lançamento?
+- Se em beta: há limitação de acesso? Qual o cronograma de GA?
 
 #### Intake 2 — ICP
-- Who are you for, in one sentence?
-- What do they say they want?
-- What do they actually want?
-- What's their stated problem? Their real problem?
-- Demographics / firmographics: who fits the ICP exactly?
+- Para quem vocês são, em uma frase?
+- O que eles dizem que querem?
+- O que eles realmente querem?
+- Qual é o problema declarado? E o problema real?
+- Demografia / firmografia: quem se encaixa exatamente no ICP?
 
-#### Intake 3 — Funnel state today
-- What are the current funnel numbers? (signups, activations, paid, retention)
-- What's the funnel *shape* — is it bottle-necked at top, middle, or bottom?
-- What's the biggest leak?
+#### Intake 3 — Estado do funil hoje
+- Quais são os números atuais do funil? (cadastros, ativações, pagantes, retenção)
+- Qual é o *formato* do funil — o gargalo está no topo, no meio ou no fundo?
+- Qual é o maior vazamento?
 
-#### Intake 4 — Funding state
-- Current round (pre-seed / seed / Series A / etc.)?
-- Total raised to date?
-- Current burn / runway?
-- Active raise? Closing when?
-- Investors of note?
-- Permission to mention fCMO engagement in pitches?
+#### Intake 4 — Situação de funding
+- Rodada atual (pré-seed / seed / Série A / etc.)?
+- Total captado até hoje?
+- Burn / runway atuais?
+- Captação ativa? Fecha quando?
+- Investidores de destaque?
+- Permissão para mencionar o trabalho de fCMO em pitches?
 
-#### Intake 5 — Team
-- Founders and what each owns (product, marketing, sales, etc.)?
-- Other roles on the team and their marketing surface area?
-- Advisors who touch marketing?
-- Agencies / contractors / fractionals?
-- Where are the obvious gaps?
-- For the team's current marketing owner (if there is one): is the shape π-shaped (two deep skill sets), T-shaped (one deep, broad), or tactical-only? See `team-and-agency-model.md` for the framework that informs Section 11 RACI and the first-hire recommendation in Section 9.
+#### Intake 5 — Time
+- Fundadores e o que cada um é dono (produto, marketing, vendas etc.)?
+- Outros papéis no time e sua superfície de atuação em marketing?
+- Advisors que tocam em marketing?
+- Agências / freelancers / fracionados?
+- Onde estão as lacunas óbvias?
+- Para o dono atual de marketing do time (se houver): o formato é π (duas competências profundas), T (uma profunda, ampla) ou só tático? Veja `team-and-agency-model.md` para o framework que embasa o RACI da Seção 11 e a recomendação da primeira contratação na Seção 9.
 
-#### Intake 6 — Budget
-- Current monthly marketing spend, broken down: paid acquisition, tools, retainers, headcount?
-- Budget tier this maps to (see `funding-stage-unlocks.md`)?
-- What budget unlocks when the next round closes?
-- Blended CAC if known (including salaries, content costs, tools, retainers — not just paid ad spend). If unknown, flag as the top Section 13 open decision — every revenue projection depends on it.
-- ARPC, annual retention rate (or churn rate), so the budget math in `budget-planning.md` can be applied to Section 8 (Revenue) and Section 10 (12-month outlook).
+#### Intake 6 — Orçamento
+- Gasto mensal atual de marketing, aberto: aquisição paga, ferramentas, retainers, headcount?
+- A que tier de orçamento isso corresponde (veja `funding-stage-unlocks.md`)?
+- O que o orçamento libera quando a próxima rodada fechar?
+- CAC combinado, se conhecido (incluindo salários, custos de conteúdo, ferramentas, retainers — não só o gasto com anúncios). Se desconhecido, sinalize como a principal decisão em aberto da Seção 13 — toda projeção de receita depende dele.
+- ARPC, taxa anual de retenção (ou taxa de churn), para que a conta de orçamento do `budget-planning.md` possa ser aplicada à Seção 8 (Receita) e à Seção 10 (Visão de 12 meses).
 
-#### Intake 7 — Channels currently active
-- Acquisition: organic SEO, paid search, paid social, content, social, partnerships, events, PR, ambassadors, etc. — for each, status (live / paused / never tried)
-- Activation: onboarding state, signup flow, paywall, first-session experience, app store listing
-- Retention: lifecycle email state, in-app upsells, churn cohort
-- Referral: program existence, attribution, inbound interest
-- Revenue: pricing structure, plan mix, recent experiments
+#### Intake 7 — Canais atualmente ativos
+- Aquisição: SEO orgânico, busca paga, social pago, conteúdo, social, parcerias, eventos, PR, embaixadores etc. — para cada um, o status (no ar / pausado / nunca testado)
+- Ativação: estado do onboarding, fluxo de cadastro, paywall, experiência da primeira sessão, listagem na loja de apps
+- Retenção: estado do e-mail de lifecycle, upsells in-app, coorte de churn
+- Referral: existência de programa, atribuição, interesse inbound
+- Receita: estrutura de preço, mix de planos, experimentos recentes
 
-#### Intake 8 — Already done
-What past work should this plan acknowledge?
-- Major launches and dates
-- PR moments and who covered
-- Content pillars / hubs / cornerstone pieces
-- Partnerships
-- Awards / certifications
-- Notable customers / users (if consumer-named users)
-- Past advisors / fractionals
+#### Intake 8 — O que já foi feito
+Qual trabalho passado este plano deve reconhecer?
+- Grandes lançamentos e datas
+- Momentos de PR e quem cobriu
+- Pilares de conteúdo / hubs / peças-pilar
+- Parcerias
+- Prêmios / certificações
+- Clientes / usuários notáveis (se forem usuários consumidores nomeados)
+- Advisors / fracionados anteriores
 
-#### Intake 9 — In-flight and stuck
-- What's drafted but not shipped? Why?
-- What's been "almost ready" for months?
-- What's blocking each?
-- What's broken or actively harmful?
+#### Intake 9 — Em andamento e travado
+- O que está rascunhado mas não foi publicado? Por quê?
+- O que está "quase pronto" há meses?
+- O que bloqueia cada item?
+- O que está quebrado ou ativamente prejudicial?
 
-#### Intake 10 — Strategic posture
-- The most important thing to fix this quarter (founder's read)
-- The most important thing to ignore this quarter (founder's read)
-- What investors / board are asking about most
-- Any constraints not visible elsewhere (legal, partnership-related, brand-related)
+#### Intake 10 — Postura estratégica
+- A coisa mais importante a consertar neste trimestre (a leitura do fundador)
+- A coisa mais importante a ignorar neste trimestre (a leitura do fundador)
+- O que investidores / conselho mais perguntam
+- Quaisquer restrições não visíveis em outro lugar (legais, ligadas a parcerias, ligadas à marca)
 
-### Step 1.5 — Score current state against the rubric
+### Passo 1.5 — Pontuar o estado atual contra a rubrica
 
-Use the 17-section rubric in `references/current-state-rubric.md` as your scoring lens. Two modes:
+Use a rubrica de 17 seções em `references/current-state-rubric.md` como sua lente de pontuação. Dois modos:
 
-- **From rich materials.** When the team has shared decks, prior content audits, an existing brand voice doc, recent positioning work, or a kickoff call transcript — score from those. Mark "scored from materials" in the section heading.
-- **From a separately scored audit.** If the team already has a scored current-state assessment (in any format), ingest those numbers directly. Don't redo the work.
+- **A partir de material rico.** Quando o time compartilhou decks, auditorias de conteúdo anteriores, um documento de tom de voz existente, trabalho recente de posicionamento ou a transcrição de uma call de kickoff — pontue a partir deles. Marque "pontuado a partir dos materiais" no título da seção.
+- **A partir de uma auditoria já pontuada.** Se o time já tem uma avaliação pontuada do estado atual (em qualquer formato), incorpore esses números diretamente. Não refaça o trabalho.
 
-Either way, the output is the scored 17-row table that becomes Section 3 of the plan, followed by a 2–4 sentence "shape interpretation" calling out where strengths and gaps cluster.
+De qualquer forma, a saída é a tabela pontuada de 17 linhas que vira a Seção 3 do plano, seguida de uma "interpretação do formato" de 2 a 4 frases apontando onde os pontos fortes e as lacunas se concentram.
 
-### Step 1.6 — Write research.md
+### Passo 1.6 — Escrever o research.md
 
-Compile everything into `research.md` with this structure:
+Compile tudo no `research.md` com esta estrutura:
 
 ```markdown
-# {Client} — Marketing Plan Research Record
+# {Client} — Registro de Pesquisa do Plano de Marketing
 
-**Date:** YYYY-MM-DD
-**Author:** (fCMO / planner name)
+**Data:** AAAA-MM-DD
+**Autor:** (nome do fCMO / de quem planeja)
 
-## Company snapshot
-- One-sentence description
-- Stage (pre-seed / seed / Series A / etc.)
-- Product status (beta / GA)
+## Panorama da empresa
+- Descrição em uma frase
+- Estágio (pré-seed / seed / Série A / etc.)
+- Status do produto (beta / GA)
 
 ## ICP
-- Primary ICP
-- Stated vs. actual problem
-- Demographics / firmographics
+- ICP principal
+- Problema declarado vs. real
+- Demografia / firmografia
 
-## Funnel state today
-- Current numbers
-- Funnel shape
-- Biggest leak
+## Estado do funil hoje
+- Números atuais
+- Formato do funil
+- Maior vazamento
 
 ## Funding
-- Total raised
-- Current round status
+- Total captado
+- Status da rodada atual
 - Runway
 
-## Team
-- Founders and ownership
-- Marketing surface area by person
-- Gaps
+## Time
+- Fundadores e responsabilidades
+- Superfície de atuação em marketing por pessoa
+- Lacunas
 
-## Current marketing budget
-- $/mo total
-- Breakdown
-- Tier mapping
+## Orçamento atual de marketing
+- US$/mês total
+- Abertura
+- Mapeamento de tier
 
-## Channels currently active
-[By AARRR stage]
+## Canais atualmente ativos
+[Por estágio do AARRR]
 
-## Already done (acknowledge in plan)
-[List]
+## Já feito (reconhecer no plano)
+[Lista]
 
-## In-flight and stuck
-[List with blockers]
+## Em andamento e travado
+[Lista com bloqueios]
 
-## Strategic posture
-- Founder's top priority
-- Founder's top de-prioritization
-- Investor pressure points
-- Constraints
+## Postura estratégica
+- Principal prioridade do fundador
+- Principal despriorização do fundador
+- Pontos de pressão dos investidores
+- Restrições
 
-## Current-state rubric scores
-[17 section scores using `references/current-state-rubric.md`. If a prior scored audit exists, paste those scores. Otherwise mark "scored from materials."]
+## Notas da rubrica do estado atual
+[Notas das 17 seções usando `references/current-state-rubric.md`. Se existir uma auditoria pontuada anterior, cole essas notas. Caso contrário, marque "pontuado a partir dos materiais".]
 
-## Materials read
-[List of files in materials/ + when read]
+## Materiais lidos
+[Lista de arquivos em materials/ + quando foram lidos]
 ```
 
-Save. Move to Phase 2.
+Salve. Passe para a Fase 2.
 
 ---
 
-## Phase 2 — REVIEW (section-by-section drafting)
+## Fase 2 — REVIEW (redação seção a seção)
 
-**Goal:** Walk through all 13 sections of the plan template (`references/plan-template.md`), drafting each, getting user confirmation, saving as you go.
+**Objetivo:** Percorrer as 13 seções do template do plano (`references/plan-template.md`), redigindo cada uma, obtendo a confirmação do usuário e salvando conforme avança.
 
-### Step 2.1 — Initialize progress.md
+### Passo 2.1 — Inicializar o progress.md
 
-Use the schema defined in Step 1.1.1 above. Set `phase: review`, `current_section: 2`, `plan_version: v1`, and stamp `last_updated`.
+Use o esquema definido no Passo 1.1.1 acima. Defina `phase: review`, `current_section: 2`, `plan_version: v1` e carimbe `last_updated`.
 
-### Step 2.2 — Walk each section in this order: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, then 1
+### Passo 2.2 — Percorrer cada seção nesta ordem: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, depois 1
 
-Section 1 (Executive Summary) is drafted **last** because it depends on every other section's conclusions. Walk Sections 2 → 13 in numeric order, then synthesize Section 1 from the others. The final compiled `final_plan.md` is always presented in canonical order 1 → 13.
+A Seção 1 (Resumo executivo) é redigida **por último** porque depende das conclusões de todas as outras seções. Percorra as Seções 2 → 13 em ordem numérica e depois sintetize a Seção 1 a partir das outras. O `final_plan.md` compilado é sempre apresentado na ordem canônica 1 → 13.
 
-For each section, use the template at `references/plan-template.md` to draft. Then in chat:
+Para cada seção, use o template em `references/plan-template.md` para redigir. Depois, no chat:
 
-1. Present the draft (or key bullets — short sections inline, long sections as bullet outline first)
-2. Ask: *"Approve, adjust, or expand?"*
-3. Iterate until user confirms
-4. Save the confirmed text to `sections/01.md` ... `sections/13.md` (one file per section, zero-padded for sort order). This is the canonical persisted artifact — recovery depends on it.
-5. Check the box in `progress.md`
-6. Move to next section
+1. Apresente o rascunho (ou os pontos-chave — seções curtas inline, seções longas primeiro como esboço em tópicos)
+2. Pergunte: *"Aprovar, ajustar ou aprofundar?"*
+3. Itere até o usuário confirmar
+4. Salve o texto confirmado em `sections/01.md` ... `sections/13.md` (um arquivo por seção, com zeros à esquerda para ordenar). Este é o artefato persistido canônico — a recuperação depende dele.
+5. Marque a caixa no `progress.md`
+6. Passe para a próxima seção
 
-### Step 2.3 — Section-specific guidance
+### Passo 2.3 — Orientação específica por seção
 
-**Section 1 (Executive summary)** is synthesized from Sections 2–13 after they're all approved. Draft it last; present it first in the output document.
+**Seção 1 (Resumo executivo)** é sintetizada a partir das Seções 2–13 depois que todas estiverem aprovadas. Redija por último; apresente primeiro no documento de saída.
 
-**Section 3 (Current state)** uses the embedded 17-section rubric in `references/current-state-rubric.md`. If a prior scored audit exists, paste those scores in. If not, score from available materials.
+**Seção 3 (Estado atual)** usa a rubrica embutida de 17 seções em `references/current-state-rubric.md`. Se existir uma auditoria pontuada anterior, cole essas notas. Se não, pontue a partir dos materiais disponíveis.
 
-**Sections 4–8 (AARRR)** each follow the same internal structure: current state, the plan (numbered moves), 90-day moves, 12-month outlook, skills + tools. Don't skip the skills + tools sub-section — it's what makes the plan operationally honest.
+**Seções 4–8 (AARRR)** seguem todas a mesma estrutura interna: estado atual, o plano (movimentos numerados), movimentos de 90 dias, visão de 12 meses, skills + ferramentas. Não pule a subseção de skills + ferramentas — é ela que torna o plano operacionalmente honesto.
 
-**Section 11 (Marketing operations stack)** is auto-generatable from `references/ops-stack-mapping.md` plus the specific moves named in Sections 4–8.
+**Seção 11 (Stack de operações de marketing)** pode ser gerada automaticamente a partir de `references/ops-stack-mapping.md` mais os movimentos específicos nomeados nas Seções 4–8.
 
-**Section 12 (Idea bank)** is auto-generatable from `references/idea-cross-reference.md` plus client-specific filters (skip ideas that conflict with brand voice; status moves based on funding-stage timing).
+**Seção 12 (Banco de ideias)** pode ser gerada automaticamente a partir de `references/idea-cross-reference.md` mais filtros específicos do cliente (descarte ideias que conflitam com o tom de voz da marca; os status mudam conforme o timing do estágio de funding).
 
-**Section 13** lives at the end. Open decisions should be ranked by impact. Appendix should reference only files the team can access (warn about machine-local paths).
+**Seção 13** fica no final. As decisões em aberto devem ser ranqueadas por impacto. O apêndice deve referenciar apenas arquivos que o time consegue acessar (avise sobre caminhos locais da máquina).
 
-### Step 2.4 — Brand voice consistency
+### Passo 2.4 — Consistência do tom de voz da marca
 
-If the client has documented brand voice rules (captured in research.md / Section 2), every section must respect them. Common voice constraints:
-- Vocabulary rules (YES / NO lists)
-- CTA rules (e.g., "never pressure")
-- Initiatory vs. explanatory framing
-- Tone (e.g., authoritative-yet-accessible, intimate-yet-professional)
+Se o cliente tem regras documentadas de tom de voz (capturadas no research.md / Seção 2), toda seção deve respeitá-las. Restrições de voz comuns:
+- Regras de vocabulário (listas do que SIM / NÃO)
+- Regras de CTA (ex.: "nunca pressionar")
+- Enquadramento iniciático vs. explicativo
+- Tom (ex.: autoritativo porém acessível, íntimo porém profissional)
 
-If a section's draft violates the brand voice, redo it before showing it to the user.
+Se o rascunho de uma seção viola o tom de voz da marca, refaça antes de mostrar ao usuário.
 
 ---
 
-## Phase 3 — FINALIZE (compile + verify + publish)
+## Fase 3 — FINALIZE (compilar + verificar + publicar)
 
-**Goal:** Produce `final_plan.md` and optionally publish to a shared repo.
+**Objetivo:** Produzir o `final_plan.md` e, opcionalmente, publicar em um repositório compartilhado.
 
-### Step 3.1 — Compile
+### Passo 3.1 — Compilar
 
-Set `phase: finalize` in `progress.md` before starting. Concatenate `sections/01.md` through `sections/13.md` into `final_plan.md` (canonical order 1 → 13, regardless of drafting order). Add:
-- Title header with date and "v1" version marker
-- "Prepared by / For / Date / Status" frontmatter
-- Section anchors that work in Notion paste
+Defina `phase: finalize` no `progress.md` antes de começar. Concatene `sections/01.md` até `sections/13.md` em `final_plan.md` (ordem canônica 1 → 13, independentemente da ordem de redação). Acrescente:
+- Cabeçalho de título com a data e um marcador de versão "v1"
+- Frontmatter "Preparado por / Para / Data / Status"
+- Âncoras de seção que funcionem ao colar no Notion
 
-### Step 3.2 — Verification pass
+### Passo 3.2 — Verificação
 
-Before printing:
+Antes de imprimir:
 
-- **Cross-reference check** — every marketing-ideas number (e.g., "idea #17") matches the actual idea in `references/idea-cross-reference.md`. Every related-skill mention either exists in the `marketingskills` repo or is documented as an external dependency (see ops-stack-mapping note on cross-marketplace skills).
-- **MCP/API check** — every tool mentioned in Section 11 actually exists in the user's stack (per research.md intake) OR is flagged as "future / not yet wired."
-- **Path check** — no machine-specific paths (`/Users/...`, `/home/...`) in the output. Replace with descriptive references.
-- **Voice check** — final read against brand voice rules. Flag and fix violations.
-- **Open-decisions check** — every "TBD" or unanswered question from intake is listed in Section 13's open decisions, not hidden in the body.
-- **Acknowledge check** — every item from "already done" in research.md is acknowledged somewhere in the plan.
+- **Checagem de referências cruzadas** — todo número do marketing-ideas (ex.: "ideia #17") bate com a ideia real em `references/idea-cross-reference.md`. Toda menção a skill relacionada ou existe no repositório `marketingskills` ou está documentada como dependência externa (veja a nota do ops-stack-mapping sobre skills entre marketplaces).
+- **Checagem de MCP/API** — toda ferramenta mencionada na Seção 11 de fato existe na stack do usuário (conforme o intake do research.md) OU está sinalizada como "futura / ainda não integrada".
+- **Checagem de caminhos** — nenhum caminho específico da máquina (`/Users/...`, `/home/...`) na saída. Substitua por referências descritivas.
+- **Checagem de voz** — leitura final contra as regras de tom de voz da marca. Sinalize e corrija violações.
+- **Checagem de decisões em aberto** — todo "TBD" ou pergunta sem resposta do intake está listado nas decisões em aberto da Seção 13, não escondido no corpo.
+- **Checagem de reconhecimento** — todo item de "já feito" do research.md é reconhecido em algum lugar do plano.
 
-### Step 3.3 — Print
+### Passo 3.3 — Imprimir
 
-Output `final_plan.md` to the plan folder. Print a summary to chat:
+Grave o `final_plan.md` na pasta do plano. Imprima um resumo no chat:
 
-> *"Marketing Plan v1 saved to `~/marketing-plans/{client-slug}/final_plan.md`. ~X,XXX words across 13 sections. Ready to paste into Notion or share with the team."*
+> *"Plano de Marketing v1 salvo em `~/marketing-plans/{client-slug}/final_plan.md`. ~X.XXX palavras em 13 seções. Pronto para colar no Notion ou compartilhar com o time."*
 
-### Step 3.4 — Publish (optional)
+### Passo 3.4 — Publicar (opcional)
 
-Client plans contain confidential budgets, metrics, and funding details. Publish only to a **verified private repository**, and only with **explicit client authorization** to share this plan with that repository's members.
+Planos de clientes contêm orçamentos, métricas e dados de funding confidenciais. Publique apenas em um **repositório privado verificado**, e somente com **autorização explícita do cliente** para compartilhar este plano com os membros desse repositório.
 
-Ask the user:
-> *"Want me to publish this to a private GitHub repo so the team can access it? If yes, what's the target repo and path (e.g., `{client-org}/{client-context}/marketing/plan.md`), and has the client explicitly authorized sharing this plan with that repo's members?"*
+Pergunte ao usuário:
+> *"Quer que eu publique isto em um repositório privado do GitHub para o time acessar? Se sim, qual é o repositório de destino e o caminho (ex.: `{client-org}/{client-context}/marketing/plan.md`), e o cliente autorizou explicitamente o compartilhamento deste plano com os membros desse repositório?"*
 
-Before cloning, copying, committing, or pushing:
-- Confirm explicit client authorization for this plan and repository audience. A generic "yes, publish" is not enough.
-- Verify private visibility using read-only repository metadata; do not infer it from the repo name or organization.
-- If the repo is public, visibility cannot be verified, or client authorization is missing, keep `final_plan.md` local, explain the blocker, and ask for a private destination or the missing confirmation. Do not clone, copy, commit, or push while either condition is unmet.
+Antes de clonar, copiar, fazer commit ou push:
+- Confirme a autorização explícita do cliente para este plano e para o público do repositório. Um "sim, publique" genérico não basta.
+- Verifique a visibilidade privada por metadados somente leitura do repositório; não infira pelo nome do repositório ou da organização.
+- Se o repositório for público, se a visibilidade não puder ser verificada ou se faltar a autorização do cliente, mantenha o `final_plan.md` local, explique o bloqueio e peça um destino privado ou a confirmação que falta. Não clone, copie, faça commit nem push enquanto uma das duas condições não for atendida.
 
-Only when both conditions are met:
-- Clone (or assume cloned) target repo
-- Check out a feature branch or push direct to main per user's preference
-- Copy `final_plan.md` to the target path
-- Adjust the appendix to use repo-relative paths (not machine paths)
+Somente quando as duas condições forem atendidas:
+- Clone (ou presuma clonado) o repositório de destino
+- Crie uma feature branch ou faça push direto na main, conforme a preferência do usuário
+- Copie o `final_plan.md` para o caminho de destino
+- Ajuste o apêndice para usar caminhos relativos ao repositório (não caminhos da máquina)
 - Commit + push
-- Confirm with commit URL
+- Confirme com a URL do commit
 
-If no: leave it local. Done.
+Se não: deixe local. Pronto.
 
-### Step 3.5 — Mark finalized
+### Passo 3.5 — Marcar como finalizado
 
-Set `phase: finalized` in `progress.md` and stamp `last_updated`. This is the terminal state and prevents future `/marketing-plan` invocations from silently overwriting the plan (see Step 1.1.2 case 6).
+Defina `phase: finalized` no `progress.md` e carimbe `last_updated`. Este é o estado terminal e impede que futuras invocações de `/marketing-plan` sobrescrevam o plano em silêncio (veja o Passo 1.1.2, caso 6).
 
 ---
 
-## Resuming a plan
+## Retomando um plano
 
-Resumption is governed entirely by the decision tree in Step 1.1.2 above — always check state in that order on every invocation.
+A retomada é governada inteiramente pela árvore de decisão do Passo 1.1.2 acima — verifique sempre o estado nessa ordem a cada invocação.
 
-If the user says *"start over"* → ask whether they want to delete the existing folder or move it to `archive/` first; don't silently overwrite.
-If the user says *"redo Section X"* → uncheck that box in `progress.md`, delete `sections/0X.md`, and re-draft.
+Se o usuário disser *"começar de novo"* → pergunte se ele quer apagar a pasta existente ou movê-la antes para `archive/`; não sobrescreva em silêncio.
+Se o usuário disser *"refazer a Seção X"* → desmarque essa caixa no `progress.md`, apague `sections/0X.md` e redija de novo.
 
-## Failure modes to watch for
+## Modos de falha a observar
 
-- **Skipping intake.** A plan written without proper intake is generic and won't survive contact with the founder. Always do the full ten-topic intake unless the user explicitly waives it.
-- **Pretending data exists.** If you can't confirm a number (current MRR, retention rate, etc.), don't guess. Mark it `[TBD — to confirm with team]` in the plan and add to open decisions.
-- **Ignoring the brand voice.** If the client has a strong voice (most do), every section must respect it. Read the voice rules before drafting any copy-adjacent text.
-- **Padding the idea bank.** Section 12 is comprehensive only if it includes the skip list with reasons. Don't pad with ideas that clearly don't fit just to hit the 139.
-- **Glossing over uncomfortable metrics.** If churn is high or activation is low, name it in Current State. Founders read past sugar-coating.
-- **Forgetting funding-stage logic.** If the client is mid-raise, the plan must explain what changes when the round closes. Skipping this turns a plan into a wish-list.
+- **Pular o intake.** Um plano escrito sem intake adequado é genérico e não sobrevive ao contato com o fundador. Faça sempre o intake completo de dez tópicos, a menos que o usuário dispense explicitamente.
+- **Fingir que os dados existem.** Se você não consegue confirmar um número (MRR atual, taxa de retenção etc.), não chute. Marque `[TBD — a confirmar com o time]` no plano e acrescente às decisões em aberto.
+- **Ignorar o tom de voz da marca.** Se o cliente tem uma voz forte (a maioria tem), toda seção deve respeitá-la. Leia as regras de voz antes de redigir qualquer texto próximo de copy.
+- **Encher o banco de ideias.** A Seção 12 só é abrangente se incluir a lista de descartes com os motivos. Não encha com ideias que claramente não se encaixam só para chegar às 139.
+- **Passar por cima de métricas desconfortáveis.** Se o churn é alto ou a ativação é baixa, nomeie isso no Estado atual. Fundadores enxergam além de açúcar.
+- **Esquecer a lógica de estágio de funding.** Se o cliente está no meio de uma captação, o plano deve explicar o que muda quando a rodada fechar. Pular isso transforma um plano em lista de desejos.

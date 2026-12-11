@@ -1,86 +1,86 @@
-# Automotive: Teardown Pack
+# Automotivo: Pacote de Teardown
 
-Load this pack for dealers and dealer groups, automakers (OEMs), EV brands, auto service and repair, and parts retailers. Auto marketing is split between the brand, which builds demand, and dealers, who capture it locally, and much of the evidence sits in inventory listings and third-party marketplaces.
+Carregue este pacote para concessionárias e grupos de concessionárias, montadoras (OEMs), marcas de EV, serviços e oficinas automotivas e varejistas de autopeças. O marketing automotivo se divide entre a marca, que constrói a demanda, e as concessionárias, que a capturam localmente, e boa parte da evidência está em listagens de estoque e marketplaces de terceiros.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Inventory pages with VINs, stock numbers, "new", "used", and "certified pre-owned" filters
-- Dealer website platforms (Dealer.com, DealerOn, Dealer Inspire, Dealer eProcess), named in the footer. `teardown.mjs stack` flags Dealer.com and Dealer Inspire
-- Chat and lead tools common to dealers (CarNow, Gubagoo, ActivEngage), plus trade-in tools, in the page source
-- "Schedule service", "Value your trade", "Get pre-approved", and "Build and price" pages
-- Phone tracking on every page, often per department (sales, service, parts); check with `teardown.mjs phones <url>`
-- `teardown.mjs detect <domain>` flags dealer platforms and inventory patterns
+- Páginas de estoque com VINs, números de estoque e filtros de "novo", "usado" e "seminovo certificado"
+- Plataformas de sites de concessionárias (Dealer.com, DealerOn, Dealer Inspire, Dealer eProcess), citadas no rodapé. O `teardown.mjs stack` sinaliza Dealer.com e Dealer Inspire
+- Ferramentas de chat e de leads comuns em concessionárias (CarNow, Gubagoo, ActivEngage), além de ferramentas de avaliação de troca, no código-fonte da página
+- Páginas "Agende uma revisão", "Avalie seu carro na troca", "Obtenha pré-aprovação" e "Monte e simule"
+- Rastreamento de telefone em todas as páginas, muitas vezes por departamento (vendas, serviços, peças); verifique com `teardown.mjs phones <url>`
+- `teardown.mjs detect <domain>` sinaliza plataformas de concessionárias e padrões de estoque
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Inventory is the product page.** The number of vehicles listed, how fast they turn, and how well each listing ranks and syndicates drives leads.
-- **Third-party marketplaces carry much of the shopping.** Cars.com, Autotrader, CarGurus, and Facebook Marketplace are where many buyers start. Dealers pay for placement and badges there.
-- **Co-op money shapes dealer ads.** OEMs reimburse part of dealer advertising if it follows brand rules, so dealer ad patterns often follow OEM programs.
-- **Service drives profit and loyalty.** The service lane brings customers back, and service marketing (reminders, specials, recalls) is a growth engine on its own.
-- **EV brands sell direct.** Without dealers, they rely on reservations, referral programs, test-drive events, and owner communities.
+- **O estoque é a página de produto.** O número de veículos listados, a rapidez do giro e o quanto cada listagem ranqueia e é distribuída geram leads.
+- **Marketplaces de terceiros carregam boa parte da pesquisa de compra.** Cars.com, Autotrader, CarGurus e Facebook Marketplace são onde muitos compradores começam. As concessionárias pagam por posicionamento e selos ali.
+- **O dinheiro de co-op molda os anúncios das concessionárias.** As OEMs reembolsam parte da publicidade da concessionária se ela seguir as regras da marca, então os padrões de anúncios das concessionárias costumam seguir os programas das OEMs.
+- **Serviços geram lucro e fidelidade.** A oficina traz os clientes de volta, e o marketing de serviços (lembretes, promoções, recalls) é um motor de crescimento por si só.
+- **Marcas de EV vendem direto.** Sem concessionárias, dependem de reservas, programas de indicação, eventos de test drive e comunidades de proprietários.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Inventory count over time | Wayback captures of inventory pages; marketplace listing counts | Inventory size and mix (new vs used) by month. Big changes become moves in moves.csv |
-| ★ Marketplace placement and badges | Their listings on Cars.com, Autotrader, CarGurus | Which marketplaces they pay for, deal ratings, and review counts |
-| Pricing language | Inventory pages and listings | "No-haggle" pricing, market-based pricing, or add-ons, which shape conversion |
-| Service specials | `teardown.mjs history <url>` on the service specials page | Service offers by month and how often they rotate |
-| Dealer reviews | Dealer review sites (DealerRater) and Google reviews through the Places API | Review volume and themes by department |
-| Phone tracking per department | `teardown.mjs phones <url>` | Which channels and departments they track |
-| Group footprint | The dealer group's locations page over time | Acquisitions of rooftops, dated |
-| ★ Referral and reservation programs (EV) | Referral pages, owner forums, Wayback of reservation pages | Rewards and reservation deposits that drove direct sales |
-| Test-drive and event programs | Events pages, local event listings | Direct-to-consumer demand generation |
-| Recall and service campaigns | NHTSA recall database | Service-lane opportunities and brand risk, dated |
-| Local search pages | `teardown.mjs site` for model, city, and service page families | Programmatic pages per model and location |
-| ★ Vehicle listing ads | Google search results for "[model] for sale near [city]" (vehicle ads carousel) and Meta automotive inventory ads in the ad library | Whether their live inventory feeds paid listings, and on which platforms |
-| Incentive and lease specials | `teardown.mjs history <url>` on the specials page; OEM incentive pages | Which offers come from the OEM and which the dealer adds, by month |
-| Hiring | Careers pages | BDC (business development center) staffing, digital roles, new stores |
+| ★ Quantidade de estoque ao longo do tempo | Capturas do Wayback das páginas de estoque; contagens de listagens em marketplaces | Tamanho e mix do estoque (novos vs. usados) por mês. Grandes mudanças viram movimentos no moves.csv |
+| ★ Posicionamento e selos em marketplaces | As listagens deles no Cars.com, Autotrader, CarGurus | Em quais marketplaces eles pagam, avaliações de preço e contagem de reviews |
+| Linguagem de preço | Páginas de estoque e listagens | Preço "sem barganha", preço baseado no mercado ou adicionais, que moldam a conversão |
+| Promoções de serviços | `teardown.mjs history <url>` na página de promoções de serviços | Ofertas de serviços por mês e a frequência com que rotacionam |
+| Reviews da concessionária | Sites de reviews de concessionárias (DealerRater) e reviews do Google pela API do Places | Volume de reviews e temas por departamento |
+| Rastreamento de telefone por departamento | `teardown.mjs phones <url>` | Quais canais e departamentos eles rastreiam |
+| Pegada do grupo | A página de unidades do grupo de concessionárias ao longo do tempo | Aquisições de unidades, datadas |
+| ★ Programas de indicação e reserva (EV) | Páginas de indicação, fóruns de proprietários, Wayback de páginas de reserva | Recompensas e depósitos de reserva que impulsionaram vendas diretas |
+| Programas de test drive e eventos | Páginas de eventos, listagens de eventos locais | Geração de demanda direto ao consumidor |
+| Campanhas de recall e serviços | Base de recalls da NHTSA | Oportunidades para a oficina e risco de marca, datados |
+| Páginas de busca local | `teardown.mjs site` para famílias de páginas de modelo, cidade e serviço | Páginas programáticas por modelo e localidade |
+| ★ Anúncios de listagens de veículos | Resultados de busca do Google para "[modelo] à venda perto de [cidade]" (carrossel de anúncios de veículos) e anúncios de estoque automotivo da Meta na biblioteca de anúncios | Se o estoque ao vivo deles alimenta listagens pagas e em quais plataformas |
+| Promoções de incentivo e leasing | `teardown.mjs history <url>` na página de promoções; páginas de incentivos da OEM | Quais ofertas vêm da OEM e quais a concessionária acrescenta, por mês |
+| Contratação | Páginas de carreiras | Equipe de BDC (business development center), cargos digitais, novas lojas |
 
-## Going Inside
+## Entrando por Dentro
 
-- **No fake leads.** Dealers pay for leads and staff respond fast. Submit a lead form only if the user is actually shopping.
-- If the user is shopping, record the response time, the channels used (call, text, email), and the follow-up cadence.
-- Screenshot the trade-in, financing pre-approval, and online purchase flows. A credit application can mean a hard pull, so get explicit approval and prefer pre-qualification.
-- For service, book a real appointment only if the user needs one.
+- **Nada de leads falsos.** As concessionárias pagam por leads e a equipe responde rápido. Envie um formulário de lead apenas se o usuário estiver de fato comprando.
+- Se o usuário estiver comprando, registre o tempo de resposta, os canais usados (ligação, mensagem, e-mail) e a cadência de follow-up.
+- Tire screenshot dos fluxos de avaliação de troca, pré-aprovação de financiamento e compra online. Uma proposta de crédito pode gerar uma consulta rígida, então obtenha aprovação explícita e prefira a pré-qualificação.
+- Para serviços, agende um horário real apenas se o usuário precisar de um.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **FTC rules on auto advertising:** the FTC's CARS Rule was vacated by the Fifth Circuit on January 27, 2025, before it took effect, but the FTC still enforces Section 5 against misleading prices, junk add-on fees, and financing claims, and several states have their own rules on advertised and offered prices. Check current guidance before copying price language.
-- **State dealer advertising laws** often require specific disclosures for advertised prices, fees, and incentives.
-- **Truth in Lending (Regulation Z) and the Consumer Leasing Act (Regulation M):** payment and lease ads trigger disclosure requirements.
-- **OEM co-op rules** limit what dealers can say and show if they want reimbursement.
-- **Direct sales laws:** some states restrict automakers from selling directly, which limits copying EV direct models.
+- **Regras da FTC sobre publicidade automotiva:** a CARS Rule da FTC foi anulada pelo Quinto Circuito em 27 de janeiro de 2025, antes de entrar em vigor, mas a FTC ainda aplica a Seção 5 contra preços enganosos, taxas adicionais indevidas e alegações de financiamento, e vários estados têm regras próprias sobre preços anunciados e oferecidos. Confira a orientação atual antes de copiar a linguagem de preço.
+- **Leis estaduais de publicidade de concessionárias** muitas vezes exigem divulgações específicas para preços, taxas e incentivos anunciados.
+- **Truth in Lending (Regulation Z) e Consumer Leasing Act (Regulation M):** anúncios de parcelas e de leasing acionam exigências de divulgação.
+- **As regras de co-op das OEMs** limitam o que as concessionárias podem dizer e mostrar se quiserem o reembolso.
+- **Leis de venda direta:** alguns estados restringem a venda direta pelas montadoras, o que limita a cópia de modelos diretos de EV.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Model, trim, and city page families that rank for local shopping searches | **programmatic-seo** |
-| A fast lead response process across call, text, and email | **revops**, **sms** |
-| Service reminders and specials that bring owners back | **emails**, **sms** |
-| Review requests after sales and service | **referrals** |
-| An owner referral program | **referrals** |
-| Test-drive and owner events | **events** |
-| Inventory and service ads tied to live stock | **ads** |
+| Famílias de páginas de modelo, versão e cidade que ranqueiam em buscas locais de compra | **programmatic-seo** |
+| Um processo rápido de resposta a leads por ligação, mensagem e e-mail | **revops**, **sms** |
+| Lembretes e promoções de serviços que trazem os proprietários de volta | **emails**, **sms** |
+| Pedidos de review após vendas e serviços | **referrals** |
+| Um programa de indicação para proprietários | **referrals** |
+| Eventos de test drive e para proprietários | **events** |
+| Anúncios de estoque e serviços atrelados ao estoque ao vivo | **ads** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Leads per vehicle in stock** and lead-to-sale rate
-- **Speed to lead:** minutes to first response
-- **Days to turn:** how long inventory sits
-- **Cost per sale** by source (marketplaces, paid search, social)
-- **Service retention:** share of buyers who come back for service
-- **Customer pay repair orders:** service revenue per month
+- **Leads por veículo em estoque** e taxa de lead para venda
+- **Velocidade de resposta ao lead:** minutos até a primeira resposta
+- **Dias de giro:** quanto tempo o estoque fica parado
+- **Custo por venda** por origem (marketplaces, busca paga, social)
+- **Retenção em serviços:** parcela dos compradores que voltam para a revisão
+- **Ordens de reparo pagas pelo cliente:** receita de serviços por mês

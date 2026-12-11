@@ -1,85 +1,85 @@
-# Gambling and Betting: Teardown Pack
+# Jogos de Azar e Apostas: Pacote de Teardown
 
-Load this pack for sportsbooks, online casinos, sweepstakes and social casinos, daily fantasy, poker, and lotteries. Growth here is gated by law: a company can only grow where it holds a license or where its model is legal, so state and country launches are the biggest moves on the timeline, and every marketing tactic sits under advertising and responsible gambling rules that change often.
+Carregue este pacote para casas de apostas esportivas, cassinos online, cassinos de sorteio (sweepstakes) e sociais, daily fantasy, pôquer e loterias. O crescimento aqui é limitado pela lei: uma empresa só pode crescer onde tem licença ou onde seu modelo é legal, então os lançamentos por estado e por país são os maiores movimentos da linha do tempo, e toda tática de marketing está sujeita a regras de publicidade e de jogo responsável que mudam com frequência.
 
-Legal status varies by jurisdiction and product and changes frequently. Treat everything in this pack as a starting point, confirm current status with the regulator, and check with counsel before copying any tactic.
+O status legal varia por jurisdição e produto e muda com frequência. Trate tudo neste pacote como ponto de partida, confirme o status atual com o regulador e consulte um advogado antes de copiar qualquer tática.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Odds, "bet", "spins", "promo code", or "sign-up bonus" as the main call to action, often with a state selector or geolocation check.
-- Responsible gambling footers: age limits (21+ or 18+), a helpline number, license numbers, and regulator names.
-- Geolocation and age verification tools in the page or app flow, and state-specific subdomains or paths (`nj.`, `/pa/`).
-- Sweepstakes and social casinos show "no purchase necessary" language and two currencies (one for play, one redeemable).
-- `teardown.mjs detect <domain>` flags sportsbook and odds language, deposit-match offers, problem-gambling helplines, and sweepstakes terms. Confirm the industry with the user.
+- Odds, "aposte", "giros", "código promocional" ou "bônus de cadastro" como principal chamada para ação, muitas vezes com um seletor de estado ou verificação de geolocalização.
+- Rodapés de jogo responsável: limites de idade (21+ ou 18+), um número de linha de ajuda, números de licença e nomes de reguladores.
+- Ferramentas de geolocalização e verificação de idade na página ou no fluxo do app e subdomínios ou caminhos específicos por estado (`nj.`, `/pa/`).
+- Cassinos de sweepstakes e sociais mostram a linguagem "no purchase necessary" e duas moedas (uma para jogar, outra resgatável).
+- `teardown.mjs detect <domain>` sinaliza linguagem de apostas esportivas e odds, ofertas de match de depósito, linhas de ajuda para jogo problemático e termos de sweepstakes. Confirme o setor com o usuário.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Launches are the growth.** Each new state, province, or country license opens a market at once, usually with a launch-day bonus war. Line up the curve with launch dates first.
-- **Acquisition is bonus-led and expensive.** New-customer offers, odds boosts, and deposit matches drive sign-ups, so customer acquisition cost and bonus abuse shape the economics. Watch how offers shrink as a market matures.
-- **Affiliates are a primary channel.** Review, odds comparison, and picks sites earn commissions per depositor or revenue share. Placement on those sites is often bought, and affiliates may need their own license or registration.
-- **Retention is product and promos.** Same-game parlays, live betting, loyalty tiers, and personalized promos keep players. Cross-selling from sportsbook to casino is a major lever where casino is legal.
-- **Sweepstakes and prediction-market models grew where licensed products were not legal,** and both face fast-moving legal challenges, with several US states banning sweepstakes casinos in 2025.
+- **Os lançamentos são o crescimento.** Cada nova licença de estado, província ou país abre um mercado de uma vez, geralmente com uma guerra de bônus no dia do lançamento. Alinhe primeiro a curva com as datas de lançamento.
+- **A aquisição é guiada por bônus e cara.** Ofertas para novos clientes, odds turbinadas e matches de depósito impulsionam os cadastros, então o custo de aquisição de clientes e o abuso de bônus moldam a economia. Observe como as ofertas encolhem à medida que um mercado amadurece.
+- **Afiliados são um canal primário.** Sites de reviews, de comparação de odds e de palpites ganham comissões por depositante ou participação na receita. O posicionamento nesses sites muitas vezes é comprado, e os afiliados podem precisar da própria licença ou registro.
+- **A retenção é produto e promoções.** Same-game parlays, apostas ao vivo, níveis de fidelidade e promoções personalizadas mantêm os jogadores. A venda cruzada de apostas esportivas para cassino é uma grande alavanca onde o cassino é legal.
+- **Modelos de sweepstakes e de mercados de previsão cresceram onde os produtos licenciados não eram legais,** e ambos enfrentam contestações jurídicas em rápida evolução, com vários estados americanos banindo cassinos de sweepstakes em 2025.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ License and launch dates by jurisdiction | State and country regulator license lists and press releases, their "where we operate" page, and `teardown.mjs history <url>` on it | The real growth timeline; each launch becomes a move in moves.csv |
-| ★ Regulator revenue and handle reports | Monthly reports many US state regulators publish by operator | Real, dated revenue, handle, and market share, not estimates |
-| Welcome offer history | `teardown.mjs history <url>` and `teardown.mjs hero <url>` on promo pages; affiliate sites' archived offer listings | Offer size and structure by month and market; changes become moves |
-| ★ Affiliate footprint | Odds comparison and review sites, their affiliate program page, and affiliate links with tracking parameters | How much acquisition runs through affiliates and which sites rank them first |
-| Promo code campaigns | Codes in their ads, sponsorships, and creator content | Which partners get trackable codes, which shows the channels they measure |
-| Sponsorships and partnerships | Team, league, media, and venue partnership announcements | Brand spend by market, often timed to launches |
-| Paid ads | `teardown.mjs sc-ads <name> --domain <domain>` and ad libraries | Creative, offers, and which markets they target; ad platforms only allow gambling ads from certified advertisers |
-| App store presence | Store pages by country and state availability notes | Where the real-money app is live, and rating trends |
-| Product launches | Changelogs, app release notes, press | Same-game parlays, live betting, casino add-ons, and new sports; dated moves |
-| Responsible gambling features | Deposit limits, time-outs, self-exclusion pages | Compliance posture, which regulators and partners check |
-| Public company filings | `teardown.mjs filings <company>` | Customer counts, promo spend, and market-by-market results for listed operators |
+| ★ Datas de licença e lançamento por jurisdição | Listas de licenças de reguladores estaduais e nacionais e press releases, a página "onde operamos" deles e `teardown.mjs history <url>` nela | A verdadeira linha do tempo de crescimento; cada lançamento vira um movimento no moves.csv |
+| ★ Relatórios de receita e handle dos reguladores | Relatórios mensais que muitos reguladores estaduais dos EUA publicam por operador | Receita, handle e participação de mercado reais e datados, não estimativas |
+| Histórico da oferta de boas-vindas | `teardown.mjs history <url>` e `teardown.mjs hero <url>` em páginas de promoção; listagens de ofertas arquivadas em sites de afiliados | Tamanho e estrutura da oferta por mês e mercado; as mudanças viram movimentos |
+| ★ Pegada de afiliados | Sites de comparação de odds e de reviews, a página do programa de afiliados deles e links de afiliados com parâmetros de rastreamento | Quanto da aquisição passa por afiliados e quais sites os colocam em primeiro |
+| Campanhas de códigos promocionais | Códigos em anúncios, patrocínios e conteúdo de criadores | Quais parceiros recebem códigos rastreáveis, o que mostra os canais que eles medem |
+| Patrocínios e parcerias | Anúncios de parcerias com times, ligas, mídia e locais | Gasto de marca por mercado, muitas vezes cronometrado com os lançamentos |
+| Anúncios pagos | `teardown.mjs sc-ads <name> --domain <domain>` e bibliotecas de anúncios | Criativos, ofertas e quais mercados eles miram; as plataformas de anúncios só aceitam anúncios de jogos de anunciantes certificados |
+| Presença nas lojas de apps | Páginas nas lojas por país e observações de disponibilidade por estado | Onde o app de dinheiro real está no ar e as tendências de notas |
+| Lançamentos de produtos | Changelogs, notas de versão do app, imprensa | Same-game parlays, apostas ao vivo, complementos de cassino e novos esportes; movimentos datados |
+| Funcionalidades de jogo responsável | Limites de depósito, pausas, páginas de autoexclusão | Postura de conformidade, que reguladores e parceiros verificam |
+| Documentos de empresas de capital aberto | `teardown.mjs filings <company>` | Número de clientes, gasto promocional e resultados mercado a mercado de operadores listados |
 
-## Going Inside
+## Entrando por Dentro
 
-- Only with the user's approval, under their real identity, and only if the user is of legal age and located where the product is legal. Geolocation checks exist for a reason; never use a VPN or false location to get past them.
-- Walk the sign-up to the point of identity verification and stop unless the user approves going further. Screenshot the offer terms, wagering requirements, and the responsible gambling prompts shown.
-- Don't deposit or bet without explicit approval and a set amount. Never claim bonuses with multiple accounts; that's bonus abuse and breaks the terms.
-- Log promotional emails, texts, and pushes for 30 days if the user opts in, noting how fast they arrive after sign-up.
+- Apenas com a aprovação do usuário, sob a identidade real dele e só se o usuário tiver a idade legal e estiver localizado onde o produto é legal. As verificações de geolocalização existem por um motivo; nunca use uma VPN ou uma localização falsa para contorná-las.
+- Percorra o cadastro até o ponto da verificação de identidade e pare, a menos que o usuário aprove ir além. Tire screenshot dos termos da oferta, dos requisitos de apostas (wagering) e dos avisos de jogo responsável exibidos.
+- Não deposite nem aposte sem aprovação explícita e um valor definido. Nunca resgate bônus com várias contas; isso é abuso de bônus e viola os termos.
+- Registre e-mails, mensagens e pushes promocionais por 30 dias, se o usuário aceitar, anotando a rapidez com que chegam após o cadastro.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Licensing:** real-money products and their marketing are legal only where the operator is licensed. Marketing into a market where it isn't legal can breach state or national law. Check with counsel.
-- **Advertising codes:** in the US, state regulators set advertising rules (age limits, "risk-free" claims, college targeting), and the American Gaming Association's Responsible Marketing Code sets industry standards. In the UK, the Gambling Commission and the CAP and BCAP codes apply, and bonus wagering requirements are capped at 10 times the bonus since January 2026.
-- **Never target minors or vulnerable people.** No marketing to people under the legal age, on college campuses, or to self-excluded players. Don't copy any tactic that relies on targeting people with gambling problems.
-- **Ad platforms:** Google requires gambling advertisers to be certified, Meta requires prior written permission, and both limit targeting by country and state.
-- **Affiliates and promo terms:** many regulators hold operators responsible for affiliate claims, and some require affiliates to register. Offer terms must be clear and not misleading.
-- **Sweepstakes and social casinos:** legal status differs by state and is changing quickly. Don't copy the model without current legal advice.
+- **Licenciamento:** produtos de dinheiro real e o marketing deles só são legais onde o operador é licenciado. Fazer marketing em um mercado onde não é legal pode violar a lei estadual ou nacional. Consulte um advogado.
+- **Códigos de publicidade:** nos EUA, os reguladores estaduais definem as regras de publicidade (limites de idade, alegações de "sem risco", segmentação de universitários), e o Responsible Marketing Code da American Gaming Association estabelece padrões do setor. No Reino Unido, aplicam-se a Gambling Commission e os códigos CAP e BCAP, e os requisitos de apostas dos bônus estão limitados a 10 vezes o bônus desde janeiro de 2026.
+- **Nunca mire menores ou pessoas vulneráveis.** Nada de marketing para menores da idade legal, em campi universitários ou para jogadores autoexcluídos. Não copie nenhuma tática que dependa de mirar pessoas com problemas de jogo.
+- **Plataformas de anúncios:** o Google exige que anunciantes de jogos sejam certificados, a Meta exige permissão prévia por escrito e ambos limitam a segmentação por país e estado.
+- **Afiliados e termos promocionais:** muitos reguladores responsabilizam os operadores pelas alegações dos afiliados, e alguns exigem que os afiliados se registrem. Os termos das ofertas devem ser claros e não enganosos.
+- **Sweepstakes e cassinos sociais:** o status legal difere por estado e está mudando rápido. Não copie o modelo sem assessoria jurídica atual.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A launch playbook per new market, with a dated offer and partner plan | **launch**, **offers** |
-| An affiliate program with clear, compliant terms | **referrals** |
-| Market-specific landing pages with local teams and events | **programmatic-seo**, **site-architecture** |
-| Partnership and sponsorship activations with trackable codes | **co-marketing**, **attribution** |
-| Lifecycle promos tied to the sports calendar | **emails**, **sms** |
-| Comparison and review site presence | **competitors**, **link-building** |
+| Um playbook de lançamento por novo mercado, com oferta datada e plano de parceiros | **launch**, **offers** |
+| Um programa de afiliados com termos claros e em conformidade | **referrals** |
+| Landing pages específicas por mercado com equipes e eventos locais | **programmatic-seo**, **site-architecture** |
+| Ativações de parcerias e patrocínios com códigos rastreáveis | **co-marketing**, **attribution** |
+| Promoções de ciclo de vida atreladas ao calendário esportivo | **emails**, **sms** |
+| Presença em sites de comparação e de reviews | **competitors**, **link-building** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **First-time depositors:** new players who deposit, by market and channel.
-- **Customer acquisition cost:** including bonus cost, not just media.
-- **Handle and hold:** total amount wagered, and the share the operator keeps.
-- **Net gaming revenue:** revenue after promotional credits.
-- **Promo intensity:** promotional spend as a share of gross revenue.
-- **Retention and cross-sell:** players active after 30 and 90 days, and the share using more than one product.
-- **Affiliate share of acquisition.**
+- **Primeiros depositantes:** novos jogadores que depositam, por mercado e canal.
+- **Custo de aquisição de clientes:** incluindo o custo do bônus, não só mídia.
+- **Handle e hold:** valor total apostado e a parcela que o operador retém.
+- **Receita líquida de jogo:** receita após os créditos promocionais.
+- **Intensidade promocional:** gasto promocional como parcela da receita bruta.
+- **Retenção e venda cruzada:** jogadores ativos após 30 e 90 dias e a parcela que usa mais de um produto.
+- **Parcela de afiliados na aquisição.**

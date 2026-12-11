@@ -1,84 +1,84 @@
-# Manufacturing and Industrial: Teardown Pack
+# Manufatura e Indústria: Pacote de Teardown
 
-Load this pack for manufacturers, industrial B2B suppliers, component makers, and distributors. Growth here runs through engineers and buyers who specify parts, through distributors and dealers, and through long sales cycles, so the evidence lives in catalogs, trade records, and channel partners more than in ads.
+Carregue este pacote para fabricantes, fornecedores industriais B2B, fabricantes de componentes e distribuidores. O crescimento aqui passa por engenheiros e compradores que especificam peças, por distribuidores e revendedores e por ciclos de venda longos, então a evidência está em catálogos, registros comerciais e parceiros de canal mais do que em anúncios.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Product catalogs with part numbers, spec sheets, datasheets, and CAD downloads (STEP, DWG)
-- "Request a quote", "Find a distributor", "Where to buy", and "Become a dealer" pages
-- Certifications in the footer or about page: ISO 9001, AS9100, ITAR registration, UL listings
-- Industry pages (aerospace, food and beverage, automotive, medical) and application pages
-- CAD and catalog platforms (CADENAS PARTcommunity, TraceParts, Thomasnet listings) linked from the site
-- `teardown.mjs detect <domain>` flags catalog, RFQ, and distributor-locator patterns
+- Catálogos de produtos com códigos de peças, fichas técnicas (spec sheets), datasheets e downloads de CAD (STEP, DWG)
+- Páginas "Solicite uma cotação", "Encontre um distribuidor", "Onde comprar" e "Torne-se um revendedor"
+- Certificações no rodapé ou na página institucional: ISO 9001, AS9100, registro ITAR, listagens UL
+- Páginas de setores (aeroespacial, alimentos e bebidas, automotivo, médico) e páginas de aplicações
+- Plataformas de CAD e catálogo (CADENAS PARTcommunity, TraceParts, listagens na Thomasnet) com link no site
+- `teardown.mjs detect <domain>` sinaliza padrões de catálogo, RFQ e localizador de distribuidores
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Getting specified wins the order.** An engineer who puts a part number in a design creates years of orders. CAD files, spec sheets, and configurators exist to win that moment.
-- **Distributors and dealers carry much of the volume.** Adding a distributor, a territory, or a dealer program often explains growth better than marketing does.
-- **Trade shows still drive pipeline.** Booth size, show choice, and product launches timed to shows are dated, visible moves.
-- **Search intent is narrow and technical.** Part numbers, materials, and specs carry high intent. Page families per product, material, or application often drive most organic traffic.
-- **Capacity limits growth.** New plants, lines, and acquisitions show where demand is expected.
+- **Ser especificado ganha o pedido.** Um engenheiro que coloca um código de peça em um projeto cria anos de pedidos. Arquivos CAD, fichas técnicas e configuradores existem para ganhar esse momento.
+- **Distribuidores e revendedores carregam boa parte do volume.** Adicionar um distribuidor, um território ou um programa de revendedores muitas vezes explica o crescimento melhor do que o marketing.
+- **Feiras do setor ainda geram pipeline.** O tamanho do estande, a escolha da feira e lançamentos de produtos cronometrados com as feiras são movimentos datados e visíveis.
+- **A intenção de busca é estreita e técnica.** Códigos de peças, materiais e especificações carregam alta intenção. Famílias de páginas por produto, material ou aplicação muitas vezes geram a maior parte do tráfego orgânico.
+- **A capacidade limita o crescimento.** Novas fábricas, linhas e aquisições mostram onde se espera demanda.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ US import records | Bill-of-lading databases such as ImportYeti (free) or Panjiva (paid) | Ocean shipments into the US over time, their overseas suppliers, and for some companies, their buyers. Air freight, domestic sourcing, and shippers who file for confidentiality don't show. Volume changes are moves in moves.csv |
-| ★ Distributor and dealer locator over time | Wayback captures of the locator page; count entries per capture | When the channel grew, and in which regions |
-| ★ CAD and spec downloads | Product pages, CAD platforms, gating on downloads | Whether they capture engineers as leads, and how |
-| Catalog and page families | `teardown.mjs site` and `teardown.mjs sitemap-growth` | Product, material, and application page rollout by month |
-| Trade show presence | Exhibitor lists on show websites, their events page | Which shows, how often, and launches timed to them |
-| Industrial directory listings | Thomasnet, GlobalSpec, industry association directories | Paid placement and categories they compete in |
-| ★ Distributor catalog presence | Their part numbers on the big catalog distributors for their category (Grainger, McMaster-Carr, MSC for MRO; Digi-Key, Mouser, Arrow for electronics) | Which distributors stock them, when listings appeared, and how many SKUs each carries |
-| ★ Government contracts | USAspending.gov for awards; SAM.gov for registrations and open opportunities | Federal contract awards, dated, with amounts and the buying agency |
-| ★ Patents | Google Patents and the USPTO | Product direction, dated by filing |
-| Certifications added | Wayback of the quality or certifications page | New markets opened (aerospace, medical, defense) |
-| Job posts for plants and territories | Careers page and job boards | New plants, lines, sales territories, and channel managers |
-| Trade publication coverage | Industry magazines and their sponsored content | Paid content programs and product launch PR |
-| Acquisitions and new facilities | Press releases, local news, state economic development announcements | Capacity and market expansion, dated |
+| ★ Registros de importação dos EUA | Bases de bill of lading como a ImportYeti (gratuita) ou a Panjiva (paga) | Embarques marítimos para os EUA ao longo do tempo, os fornecedores no exterior e, para algumas empresas, os compradores. Frete aéreo, compras domésticas e embarcadores que pedem confidencialidade não aparecem. Mudanças de volume são movimentos no moves.csv |
+| ★ Localizador de distribuidores e revendedores ao longo do tempo | Capturas do Wayback da página do localizador; conte as entradas por captura | Quando o canal cresceu e em quais regiões |
+| ★ Downloads de CAD e fichas técnicas | Páginas de produto, plataformas de CAD, bloqueio de downloads por formulário | Se captam engenheiros como leads e como |
+| Catálogo e famílias de páginas | `teardown.mjs site` e `teardown.mjs sitemap-growth` | Lançamento de páginas de produtos, materiais e aplicações por mês |
+| Presença em feiras | Listas de expositores nos sites das feiras, a página de eventos deles | Quais feiras, com que frequência e lançamentos cronometrados com elas |
+| Listagens em diretórios industriais | Thomasnet, GlobalSpec, diretórios de associações do setor | Posicionamento pago e categorias em que competem |
+| ★ Presença em catálogos de distribuidores | Os códigos de peças deles nos grandes distribuidores de catálogo da categoria (Grainger, McMaster-Carr, MSC para MRO; Digi-Key, Mouser, Arrow para eletrônicos) | Quais distribuidores os têm em estoque, quando as listagens apareceram e quantos SKUs cada um carrega |
+| ★ Contratos governamentais | USAspending.gov para adjudicações; SAM.gov para registros e oportunidades abertas | Adjudicações de contratos federais, datadas, com valores e o órgão comprador |
+| ★ Patentes | Google Patents e o USPTO | Direção de produto, datada pelo depósito |
+| Certificações adicionadas | Wayback da página de qualidade ou certificações | Novos mercados abertos (aeroespacial, médico, defesa) |
+| Vagas para fábricas e territórios | Página de carreiras e portais de vagas | Novas fábricas, linhas, territórios de vendas e gerentes de canal |
+| Cobertura em publicações do setor | Revistas do setor e o conteúdo patrocinado delas | Programas de conteúdo pago e PR de lançamento de produtos |
+| Aquisições e novas instalações | Press releases, notícias locais, anúncios de desenvolvimento econômico estaduais | Expansão de capacidade e de mercado, datada |
 
-## Going Inside
+## Entrando por Dentro
 
-- **No fake RFQs.** A quote request costs a sales team real hours. Submit one only if the user genuinely needs the part.
-- Download a gated CAD file or spec sheet under the user's real identity with approval, then log the follow-up: who calls, how fast, and what they send.
-- Screenshot product configurators and how they capture the lead.
-- Sign up for the distributor or dealer program pages only to read terms that are public. Don't apply as a fake dealer.
+- **Nada de RFQs falsos.** Um pedido de cotação custa horas reais a uma equipe de vendas. Envie um apenas se o usuário realmente precisar da peça.
+- Baixe um arquivo CAD ou ficha técnica com bloqueio sob a identidade real do usuário, com aprovação, e depois registre o follow-up: quem liga, com que rapidez e o que enviam.
+- Tire screenshot de configuradores de produtos e de como eles captam o lead.
+- Cadastre-se nas páginas de programas de distribuidores ou revendedores apenas para ler termos que sejam públicos. Não se candidate como um revendedor falso.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Export controls:** ITAR and EAR limit what technical data can be published or sent abroad. Don't copy a CAD-download play for controlled items. Check with counsel.
-- **Product claims:** safety, performance, and certification claims need evidence. UL, CE, and other marks have usage rules. "Made in USA" claims fall under the FTC's Made in USA Labeling Rule, which requires all or virtually all of the product to be made in the US.
-- **Distributor agreements** may restrict direct online sales or pricing, so a competitor's direct-to-buyer tactic might break the user's own channel terms.
-- **Government contracts:** agencies don't endorse vendors, and many contracts have publicity clauses that limit naming the agency or using its logo. Read the clause before copying a "trusted by the US Air Force" claim.
+- **Controles de exportação:** ITAR e EAR limitam quais dados técnicos podem ser publicados ou enviados ao exterior. Não copie um play de download de CAD para itens controlados. Consulte um advogado.
+- **Alegações de produto:** alegações de segurança, desempenho e certificação precisam de evidência. UL, CE e outras marcas têm regras de uso. Alegações "Made in USA" estão sujeitas à Made in USA Labeling Rule da FTC, que exige que todo ou virtualmente todo o produto seja feito nos EUA.
+- **Acordos com distribuidores** podem restringir vendas diretas online ou preços, então a tática de venda direta ao comprador de um concorrente pode violar os termos de canal do próprio usuário.
+- **Contratos governamentais:** os órgãos não endossam fornecedores, e muitos contratos têm cláusulas de publicidade que limitam citar o órgão ou usar o logo dele. Leia a cláusula antes de copiar uma alegação do tipo "confiado pela Força Aérea dos EUA".
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Product, material, and application page families for technical searches | **programmatic-seo** |
-| Gated CAD and spec downloads with a fast sales follow-up | **lead-magnets**, **revops** |
-| A distributor and dealer program with co-marketing support | **co-marketing** |
-| Trade show launches with pre-show outreach and post-show follow-up | **events**, **cold-email** |
-| Directory and catalog platform listings | **directory-submissions** |
-| Account-based outreach to engineering and procurement teams | **prospecting**, **ads** |
-| Application case studies by industry | **sales-enablement**, **content-strategy** |
+| Famílias de páginas de produto, material e aplicação para buscas técnicas | **programmatic-seo** |
+| Downloads de CAD e fichas técnicas com bloqueio e follow-up rápido de vendas | **lead-magnets**, **revops** |
+| Um programa de distribuidores e revendedores com apoio de co-marketing | **co-marketing** |
+| Lançamentos em feiras com contato pré-feira e follow-up pós-feira | **events**, **cold-email** |
+| Listagens em diretórios e plataformas de catálogo | **directory-submissions** |
+| Abordagem baseada em contas (ABM) para equipes de engenharia e compras | **prospecting**, **ads** |
+| Cases de aplicação por setor | **sales-enablement**, **content-strategy** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Quote requests (RFQs)** and quote-to-order rate
-- **Spec-in wins:** designs that name the part
-- **CAD downloads** and download-to-opportunity rate
-- **Distributor sell-through:** what distributors sell, not what they stock
-- **Sales cycle length** and win rate by industry
-- **Revenue per distributor** and active distributor count
+- **Pedidos de cotação (RFQs)** e taxa de cotação para pedido
+- **Vitórias de especificação (spec-in):** projetos que citam a peça
+- **Downloads de CAD** e taxa de download para oportunidade
+- **Sell-through dos distribuidores:** o que os distribuidores vendem, não o que mantêm em estoque
+- **Duração do ciclo de vendas** e taxa de vitória por setor
+- **Receita por distribuidor** e número de distribuidores ativos

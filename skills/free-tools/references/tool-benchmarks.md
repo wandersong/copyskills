@@ -1,36 +1,36 @@
-# Free Tool Case Examples
+# Exemplos de Casos de Ferramentas Gratuitas
 
-Use these sourced examples to study product design and distribution. They are not transferable conversion benchmarks: a tool's existence or later acquisition does not establish its visitor-to-lead rate, CAC, or incremental revenue.
+Use estes exemplos com fontes para estudar design de produto e distribuição. Eles não são benchmarks de conversão transferíveis: a existência de uma ferramenta ou a aquisição posterior dela não estabelece a taxa de visitante para lead, o CAC nem a receita incremental.
 
-## Framing: "Your product is my marketing opportunity"
+## Enquadramento: "O seu produto é a minha oportunidade de marketing"
 
-Give away a useful capability that others sell, and test whether it attracts the audience for your product. [Unsplash's founder describes](https://unsplash.com/blog/hello-unsplash-inc/) launching a Tumblr blog with Dropbox links: 20,000 people signed up on day one, and a few months later it had 80,000 members and over one million downloads. Selecting ten featured photos every ten days took about an hour; the post does not give a build time. [Unsplash later announced its acquisition by Getty Images](https://unsplash.com/blog/unsplash-getty/). These are historical facts, not a promise of similar acquisition outcomes.
+Distribua de graça uma capacidade útil que outros vendem e teste se isso atrai o público do seu produto. [O fundador do Unsplash descreve](https://unsplash.com/blog/hello-unsplash-inc/) o lançamento de um blog no Tumblr com links do Dropbox: 20.000 pessoas se cadastraram no primeiro dia e, alguns meses depois, havia 80.000 membros e mais de um milhão de downloads. Selecionar dez fotos em destaque a cada dez dias levava cerca de uma hora; o post não informa o tempo de construção. [O Unsplash anunciou depois a aquisição pela Getty Images](https://unsplash.com/blog/unsplash-getty/). São fatos históricos, não a promessa de resultados de aquisição semelhantes.
 
-## Case Library
+## Biblioteca de Casos
 
-| Tool | Company | What the primary source establishes | Design lesson to test |
-|------|---------|-------------------------------------|-----------------------|
-| Unsplash | Crew | Founder account: 20,000 day-one signups, 80,000 members and 1M+ downloads after a few months; later Getty acquisition | A useful byproduct can become a resource library |
-| [Website Grader](https://blog.hubspot.com/marketing/website-grader) | HubSpot | A free website assessment tool | An analyzer can demonstrate expertise before a sales conversation |
-| [SaaS business calculators](https://changelog.baremetrics.com/saas-business-calculators-25uoes) | Baremetrics | A free calculator suite including startup runway | Solve a calculation adjacent to your paid product |
-| [Headline Analyzer](https://coschedule.com/headline-analyzer) | CoSchedule | A free headline analysis entry point | Repeatable feedback can introduce a broader product |
-| [Salary Calculator](https://buffer.com/resources/transparent-salaries/) | Buffer | A public calculator based on Buffer's salary formula | A shareable resource can communicate company values |
-| [Logo Maker](https://www.shopify.com/tools/logo-maker) | Shopify | A free logo creation tool | Solve a task prospective merchants face while starting a business |
+| Ferramenta | Empresa | O que a fonte primária estabelece | Lição de design a testar |
+|------------|---------|-----------------------------------|--------------------------|
+| Unsplash | Crew | Relato do fundador: 20.000 cadastros no primeiro dia, 80.000 membros e mais de 1 milhão de downloads após alguns meses; depois, aquisição pela Getty | Um subproduto útil pode virar uma biblioteca de recursos |
+| [Website Grader](https://blog.hubspot.com/marketing/website-grader) | HubSpot | Uma ferramenta gratuita de avaliação de sites | Um analisador pode demonstrar expertise antes de uma conversa de vendas |
+| [Calculadoras de negócios SaaS](https://changelog.baremetrics.com/saas-business-calculators-25uoes) | Baremetrics | Uma suíte gratuita de calculadoras, incluindo runway de startup | Resolva um cálculo adjacente ao seu produto pago |
+| [Headline Analyzer](https://coschedule.com/headline-analyzer) | CoSchedule | Uma porta de entrada gratuita de análise de headlines | Um feedback repetível pode apresentar um produto mais amplo |
+| [Calculadora de Salários](https://buffer.com/resources/transparent-salaries/) | Buffer | Uma calculadora pública baseada na fórmula salarial da Buffer | Um recurso compartilhável pode comunicar os valores da empresa |
+| [Logo Maker](https://www.shopify.com/tools/logo-maker) | Shopify | Uma ferramenta gratuita de criação de logos | Resolva uma tarefa que lojistas em potencial enfrentam ao abrir um negócio |
 
-The sources above do not establish comparable trial-conversion or signup rates. Do not quote the former unsourced rates as benchmarks. If you add a quantitative case, attach its primary source, reporting date, cohort, numerator and denominator, funnel stage, and attribution limits. Distinguish visitors, leads, trials, paying customers, and incremental outcomes.
+As fontes acima não estabelecem taxas comparáveis de conversão em trial ou de cadastro. Não cite as antigas taxas sem fonte como benchmarks. Se você adicionar um caso quantitativo, anexe a fonte primária, a data do relatório, a coorte, o numerador e o denominador, a etapa do funil e os limites de atribuição. Distinga visitantes, leads, trials, clientes pagantes e resultados incrementais.
 
-## What each case teaches
+## O que cada caso ensina
 
-- **Crew → Unsplash** — A small photo library can attract an audience before a custom platform is needed. The founder describes starting with Tumblr and Dropbox links, then investing in a standalone site after demand emerged. Give away something useful and validate demand before expanding.
-- **HubSpot Website Grader** — An analyzer can demonstrate expertise and introduce a sales conversation; its inputs can help identify customer fit. Measure qualification in your own funnel rather than borrowing an unsupported rate.
-- **Baremetrics Forecasting** — A calculation adjacent to revenue analytics can make the paid product's value easier to understand. Test whether that connection helps prospective customers.
-- **CoSchedule Headline Analyzer** — Repeat-use feedback can keep the brand in front of an audience and introduce a broader product. Measure repeat use and downstream customer contribution.
-- **[Moz Keyword Explorer](https://moz.com/products/pro/pricing)** — Moz describes limited Keyword Explorer access through its free Community account. A limited free surface of a paid product can work as its demonstration. Test that path without assuming a trial-conversion rate or CAC reduction.
-- **Buffer Salary Calculator** — A shareable resource can express company values even when it is not adjacent to the paid product. Distinguish reach from qualified customer demand.
-- **Shopify Hatchful** — A logo generator solves a task prospective merchants face during onboarding. Test whether that helpful entry point carries into product adoption.
+- **Crew → Unsplash** — Uma pequena biblioteca de fotos pode atrair uma audiência antes de ser preciso uma plataforma própria. O fundador descreve ter começado com Tumblr e links do Dropbox e só depois investido num site independente, quando a demanda apareceu. Distribua algo útil e valide a demanda antes de expandir.
+- **HubSpot Website Grader** — Um analisador pode demonstrar expertise e abrir uma conversa de vendas; os dados informados nele podem ajudar a identificar o fit do cliente. Meça a qualificação no seu próprio funil em vez de tomar emprestada uma taxa sem fonte.
+- **Baremetrics Forecasting** — Um cálculo adjacente à análise de receita pode tornar o valor do produto pago mais fácil de entender. Teste se essa conexão ajuda os clientes em potencial.
+- **CoSchedule Headline Analyzer** — Um feedback de uso repetido pode manter a marca diante do público e apresentar um produto mais amplo. Meça o uso recorrente e a contribuição posterior para a base de clientes.
+- **[Moz Keyword Explorer](https://moz.com/products/pro/pricing)** — A Moz descreve um acesso limitado ao Keyword Explorer por meio da conta gratuita Community. Uma superfície gratuita e limitada de um produto pago pode funcionar como demonstração dele. Teste esse caminho sem presumir uma taxa de conversão de trial nem redução de CAC.
+- **Buffer Salary Calculator** — Um recurso compartilhável pode expressar os valores da empresa mesmo quando não é adjacente ao produto pago. Distinga alcance de demanda qualificada de clientes.
+- **Shopify Hatchful** — Um gerador de logos resolve uma tarefa que lojistas em potencial enfrentam durante o onboarding. Teste se essa porta de entrada útil se converte em adoção do produto.
 
-## How to use these examples
+## Como usar estes exemplos
 
-- **Pattern-match**: Borrow a useful mechanism, such as grading, calculating, or generating. Treat the proposed effect on your funnel as a hypothesis.
-- **Forecast explicitly**: Use your own baseline or label low/base/high conversion assumptions. Do not substitute another company's traffic or lifetime revenue for your expected outcome.
-- **Justify the build**: Compare expected qualified-customer contribution against build, distribution, and ongoing maintenance costs. Track tool use → qualified lead → customer by cohort, then test incremental contribution where feasible.
+- **Reconheça padrões**: tome emprestado um mecanismo útil, como avaliar, calcular ou gerar. Trate o efeito proposto no seu funil como hipótese.
+- **Projete de forma explícita**: use a sua própria linha de base ou rotule premissas de conversão baixa/base/alta. Não substitua o resultado esperado pelo tráfego ou pela receita vitalícia de outra empresa.
+- **Justifique a construção**: compare a contribuição esperada de clientes qualificados com os custos de construção, distribuição e manutenção contínua. Acompanhe uso da ferramenta → lead qualificado → cliente por coorte e, quando possível, teste a contribuição incremental.

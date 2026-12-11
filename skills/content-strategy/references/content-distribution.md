@@ -1,83 +1,83 @@
-# Content Distribution Spine
+# Espinha Dorsal de Distribuição de Conteúdo
 
-The "distribute" half of content strategy. Creating a great piece is table stakes; the leverage is in getting it seen. This reference expands the **Create Once, Distribute Twice** section of the skill.
+A metade de "distribuir" da estratégia de conteúdo. Criar uma ótima peça é o mínimo; a alavanca está em fazer com que ela seja vista. Esta referência expande a seção **Crie Uma Vez, Distribua Duas** da skill.
 
-Cross-links: ORB channel-type playbook lives in **launch**; atomization/repurposing workflows (podcast → clips, blog → thread) live in **social**. This file consolidates the strategy that ties them together—don't re-derive ORB from scratch here.
+Referências cruzadas: o playbook de tipos de canal do ORB está em **launch**; os fluxos de atomização/reaproveitamento (podcast → clipes, blog → thread) estão em **social**. Este arquivo consolida a estratégia que os une — não rederive o ORB do zero aqui.
 
-## Create Once, Distribute Twice
+## Crie Uma Vez, Distribua Duas
 
-One exceptional piece, reformatted across channels—not a fresh piece per platform. The math is simple: a flagship piece plus ten repurposed cuts reaches far more people than eleven mediocre native posts, at a fraction of the effort.
+Uma peça excepcional, reformatada nos canais — não uma peça nova por plataforma. A conta é simples: uma peça carro-chefe mais dez cortes reaproveitados alcançam muito mais gente do que onze posts nativos medíocres, com uma fração do esforço.
 
-The discipline is **designing the piece to be distributed**:
-- Write subheads that read as standalone social posts.
-- Structure sections modularly so they can be lifted out and stand alone.
-- Pre-identify the pull quotes, stats, and frames you'll turn into graphics or short clips.
-- Know the atomized outputs before you write, so the source piece contains them.
+A disciplina é **desenhar a peça para ser distribuída**:
+- Escreva subtítulos que funcionem como posts sociais independentes.
+- Estruture as seções de forma modular para que possam ser extraídas e se sustentar sozinhas.
+- Identifique de antemão as citações, estatísticas e enquadramentos que você vai transformar em gráficos ou clipes curtos.
+- Conheça os produtos atomizados antes de escrever, para que a peça-fonte os contenha.
 
-Treat the flagship as the master; every channel gets a cut derived from it.
+Trate o carro-chefe como o master; cada canal recebe um corte derivado dele.
 
-## The ORB Framework as a Funnel
+## O Framework ORB como Funil
 
-Own, Rent, Borrow—read as a discovery → engagement → conversion funnel:
+Owned, Rented, Borrowed (próprio, alugado, emprestado) — lido como um funil de descoberta → engajamento → conversão:
 
-| Layer | Channels | Funnel role | You control |
+| Camada | Canais | Papel no funil | O que você controla |
 |---|---|---|---|
-| **Borrowed** | Podcasts, guest posts, partnerships, PR, other people's audiences | Discovery / breakthrough | Nothing—it's a loan |
-| **Rented** | Social platforms, ad networks, marketplaces | Engagement / reach | The content, not the audience or algorithm |
-| **Owned** | Email list, blog, community, app | Conversion / retention | Everything—the durable asset |
+| **Emprestado (Borrowed)** | Podcasts, guest posts, parcerias, PR, audiências de outras pessoas | Descoberta / ruptura | Nada — é um empréstimo |
+| **Alugado (Rented)** | Redes sociais, redes de anúncios, marketplaces | Engajamento / alcance | O conteúdo, não a audiência nem o algoritmo |
+| **Próprio (Owned)** | Lista de e-mail, blog, comunidade, app | Conversão / retenção | Tudo — o ativo duradouro |
 
-The strategic move: use borrowed and rented reach to funnel strangers into owned channels where you can convert and retain them. Borrowed and rented are rented land; owned is the only asset you keep.
+A jogada estratégica: use o alcance emprestado e alugado para funilar desconhecidos para os canais próprios, onde você consegue convertê-los e retê-los. Emprestado e alugado são terra alugada; o próprio é o único ativo que você mantém.
 
-## The Ownership Paradox
+## O Paradoxo da Propriedade
 
-Most teams invert the priority: they spend ~90% of effort on borrowed and rented channels they don't control, and neglect the owned assets that actually convert. The paradox is that the channels getting the least attention (email, blog, community) are the ones that compound and can't be revoked. Rebalance toward owned as the destination for all upstream effort.
+A maioria dos times inverte a prioridade: gasta ~90% do esforço em canais emprestados e alugados que não controla e negligencia os ativos próprios que de fato convertem. O paradoxo é que os canais que recebem menos atenção (e-mail, blog, comunidade) são justamente os que se acumulam e não podem ser revogados. Reequilibre rumo ao próprio como destino de todo o esforço a montante.
 
-## Failure Modes
+## Modos de Falha
 
-- **Spray-and-pray** — publishing across every platform with no flagship and no repurposing system. Effort scatters; nothing compounds; each post starts from zero.
-- **Platform dependency** — building your audience on rented land. Facebook organic reach collapsed from ~20% to under 2% as the platform monetized. Any rented channel can throttle, deprioritize, or de-platform you with no recourse. The lesson isn't "avoid rented"—it's "never let rented be the endpoint."
+- **Atirar para todos os lados (spray-and-pray)** — publicar em toda plataforma sem carro-chefe e sem sistema de reaproveitamento. O esforço se dispersa; nada se acumula; cada post começa do zero.
+- **Dependência de plataforma** — construir a sua audiência em terra alugada. O alcance orgânico do Facebook despencou de ~20% para menos de 2% à medida que a plataforma se monetizou. Qualquer canal alugado pode estrangular, despriorizar ou banir você sem direito a recurso. A lição não é "evite o alugado" — é "nunca deixe o alugado ser o ponto final".
 
-## Platform Half-Lives
+## Meias-Vidas das Plataformas
 
-Content decays at wildly different rates by channel. Match the piece to the channel's shelf life:
+O conteúdo decai em velocidades muito diferentes conforme o canal. Combine a peça com a vida útil do canal:
 
-| Channel | Rough half-life | Implication |
+| Canal | Meia-vida aproximada | Implicação |
 |---|---|---|
-| Twitter/X post | Minutes–hours | Post often; repost; thread for reach |
-| Instagram / Facebook | ~a day | Frequent cadence; stories are ephemeral by design |
-| LinkedIn post | ~a day, longer for strong performers | Fewer, higher-effort posts |
-| TikTok / Reels / Shorts | Days–weeks (algorithmic resurfacing) | Evergreen hooks can re-surface long after posting |
-| YouTube video | Months–years | Search-driven; compounds like a blog post |
-| Blog post / SEO | Years | The long tail; the compounding asset |
-| Email | Sent once, but archived / repurposable | One-shot attention; harvest into other formats |
+| Post no Twitter/X | Minutos a horas | Poste com frequência; repostе; faça thread para alcance |
+| Instagram / Facebook | ~um dia | Cadência frequente; stories são efêmeros por desenho |
+| Post no LinkedIn | ~um dia, mais para os de bom desempenho | Menos posts, de maior esforço |
+| TikTok / Reels / Shorts | Dias a semanas (ressurgimento algorítmico) | Ganchos evergreen podem ressurgir muito depois da publicação |
+| Vídeo no YouTube | Meses a anos | Guiado por busca; se acumula como um post de blog |
+| Post de blog / SEO | Anos | A cauda longa; o ativo que se acumula |
+| E-mail | Enviado uma vez, mas arquivado / reaproveitável | Atenção de uma só vez; colha em outros formatos |
 
-Short half-life channels reward frequency and repetition; long half-life channels reward depth and evergreen framing. Owned, long-half-life formats (blog, YouTube, email archive) are where distribution effort compounds.
+Canais de meia-vida curta recompensam frequência e repetição; canais de meia-vida longa recompensam profundidade e enquadramento evergreen. Os formatos próprios e de meia-vida longa (blog, YouTube, arquivo de e-mails) são onde o esforço de distribuição se acumula.
 
-## The Content Distribution Flywheel
+## O Flywheel de Distribuição de Conteúdo
 
-Distribution isn't a linear checklist—it's a loop that feeds itself:
+A distribuição não é um checklist linear — é um ciclo que se alimenta sozinho:
 
-1. **Create** one exceptional flagship piece (guide, video, podcast, original research), with distribution hooks built in.
-2. **Atomize** it into channel-native cuts—clips, threads, carousels, quote graphics, email, subhead-posts.
-3. **Distribute** across owned → rented → borrowed, routing everything back to owned.
-4. **Engage** with the responses; capture the questions, objections, and reactions.
-5. **Feed back** — the engagement surfaces the next flagship topic (what resonated, what got asked), and top-performing atoms signal what to make more of.
+1. **Crie** uma peça carro-chefe excepcional (guia, vídeo, podcast, pesquisa original), com ganchos de distribuição embutidos.
+2. **Atomize-a** em cortes nativos de cada canal — clipes, threads, carrosséis, gráficos de citações, e-mail, posts de subtítulos.
+3. **Distribua** de próprio → alugado → emprestado, encaminhando tudo de volta ao próprio.
+4. **Engaje** com as respostas; capture as perguntas, objeções e reações.
+5. **Realimente** — o engajamento revela o tema do próximo carro-chefe (o que ressoou, o que foi perguntado), e os átomos de melhor desempenho indicam o que fazer mais.
 
-Each turn of the loop lowers the cost of the next piece (you learn what lands) and grows the owned audience that amplifies it. The flywheel is why consistent distributors pull away from one-off publishers over time.
+Cada volta do ciclo reduz o custo da próxima peça (você aprende o que funciona) e amplia a audiência própria que a amplifica. O flywheel é o motivo pelo qual quem distribui com consistência se descola, com o tempo, de quem publica de forma pontual.
 
-## Atomization Checklist (per flagship)
+## Checklist de Atomização (por carro-chefe)
 
-For each major piece, produce (see **social** for the platform-native execution):
-- [ ] 3–5 standalone social posts from the subheads/key points
-- [ ] 1 thread (Twitter/X) or carousel (LinkedIn/Instagram) of the core argument
-- [ ] 2–4 short-form video clips (if source is video/podcast)
-- [ ] 1–2 quote or stat graphics
-- [ ] 1 email to the owned list linking the flagship
-- [ ] Repost/reshare schedule across the piece's half-life (don't post once and move on)
+Para cada peça importante, produza (veja **social** para a execução nativa de cada plataforma):
+- [ ] 3–5 posts sociais independentes a partir dos subtítulos/pontos-chave
+- [ ] 1 thread (Twitter/X) ou carrossel (LinkedIn/Instagram) do argumento central
+- [ ] 2–4 clipes de vídeo curtos (se a fonte for vídeo/podcast)
+- [ ] 1–2 gráficos de citação ou de estatística
+- [ ] 1 e-mail para a lista própria linkando o carro-chefe
+- [ ] Cronograma de repostagem/recompartilhamento ao longo da meia-vida da peça (não poste uma vez e siga em frente)
 
-## Related
+## Relacionados
 
-- **launch** — ORB channel-type playbook and launch-day distribution
-- **social** — atomization/repurposing workflows and platform-native execution
-- **emails** — the owned channel that converts distributed attention
-- **ai-seo** — making owned content citable by LLMs (another distribution surface)
+- **launch** — playbook de tipos de canal do ORB e distribuição no dia do lançamento
+- **social** — fluxos de atomização/reaproveitamento e execução nativa de cada plataforma
+- **emails** — o canal próprio que converte a atenção distribuída
+- **ai-seo** — tornar o conteúdo próprio citável por LLMs (outra superfície de distribuição)

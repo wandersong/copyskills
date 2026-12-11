@@ -1,263 +1,263 @@
-# Sales Deck Frameworks
+# Frameworks de deck de vendas
 
-Detailed slide-by-slide guidance for building sales decks that tell a story and close deals.
+Orientação detalhada, slide a slide, para montar decks de vendas que contam uma história e fecham negócios.
 
-## The Storytelling Arc
+## O arco da narrativa
 
-Every great deck follows a narrative structure: **Situation → Complication → Resolution.**
+Todo grande deck segue uma estrutura narrativa: **Situação → Complicação → Resolução.**
 
-- **Situation** (Slides 1-3): The world your buyer lives in. Establish shared understanding.
-- **Complication** (Slides 2-3): Why the status quo is no longer sustainable. Create urgency.
-- **Resolution** (Slides 4-11): Your approach, proof, and path forward.
+- **Situação** (slides 1-3): o mundo em que seu comprador vive. Estabeleça entendimento compartilhado.
+- **Complicação** (slides 2-3): por que o status quo não é mais sustentável. Crie urgência.
+- **Resolução** (slides 4-11): sua abordagem, as provas e o caminho adiante.
 
-The goal is not to present features. The goal is to make the buyer feel understood, then show them a better way.
-
----
-
-## Slide-by-Slide Template
-
-### Slide 1: Current World Problem
-
-**What to include:**
-- The challenge your buyer faces daily
-- A stat or data point that quantifies the problem
-- Visual: simple graphic or striking number
-
-**What to avoid:**
-- Starting with your company or product
-- Generic industry trends that don't connect to pain
-- More than one core problem
-
-**Copy prompt:** "What is the one problem that, if you could describe it perfectly, would make your buyer say 'that's exactly my situation'?"
+O objetivo não é apresentar funcionalidades. O objetivo é fazer o comprador se sentir compreendido e, depois, mostrar um caminho melhor.
 
 ---
 
-### Slide 2: Cost of the Problem
+## Template slide a slide
 
-**What to include:**
-- Financial impact (revenue lost, costs incurred)
-- Time impact (hours wasted, delays)
-- Risk impact (what happens if they do nothing)
-- Specific numbers wherever possible
+### Slide 1: O problema do mundo atual
 
-**What to avoid:**
-- Vague claims without data
-- Fear-mongering without substance
-- Too many metrics (pick 2-3 that hit hardest)
+**O que incluir:**
+- O desafio que seu comprador enfrenta todo dia
+- Uma estatística ou dado que quantifica o problema
+- Visual: gráfico simples ou número marcante
 
-**Copy prompt:** "If your buyer does nothing for the next 12 months, what does it cost them?"
+**O que evitar:**
+- Começar pela sua empresa ou produto
+- Tendências genéricas do setor que não se conectam à dor
+- Mais de um problema central
 
----
-
-### Slide 3: The Shift Happening
-
-**What to include:**
-- Market trend or technology change creating a new opportunity
-- Why "the old way" no longer works
-- Why now is the right time to act
-
-**What to avoid:**
-- Hype-driven trends without substance
-- Making it about your product yet
-- Overly technical explanations
-
-**Copy prompt:** "What has changed in the market that makes the old approach unsustainable?"
+**Prompt de copy:** "Qual é o único problema que, se você o descrevesse com perfeição, faria seu comprador dizer 'essa é exatamente a minha situação'?"
 
 ---
 
-### Slide 4: Your Approach
+### Slide 2: O custo do problema
 
-**What to include:**
-- Your philosophy or unique point of view
-- How your approach differs from conventional solutions
-- The "aha" insight that led to your product
+**O que incluir:**
+- Impacto financeiro (receita perdida, custos gerados)
+- Impacto em tempo (horas desperdiçadas, atrasos)
+- Impacto em risco (o que acontece se não fizerem nada)
+- Números específicos sempre que possível
 
-**What to avoid:**
-- Feature lists (too early)
-- Jargon or acronyms
-- Claiming to be "the only" or "the first" unless provably true
+**O que evitar:**
+- Afirmações vagas sem dados
+- Terrorismo sem substância
+- Métricas demais (escolha as 2 ou 3 que mais pesam)
 
-**Copy prompt:** "What do you believe about solving this problem that most people get wrong?"
-
----
-
-### Slide 5: Product Walkthrough
-
-**What to include:**
-- 3-4 key workflows that map to the pain from Slide 1
-- Screenshots or product visuals
-- Brief description of what each workflow accomplishes
-
-**What to avoid:**
-- Showing every feature
-- Dense UI screenshots without callouts
-- Talking about technology instead of outcomes
-
-**Copy prompt:** "Walk through 3 things the buyer would do in your product in their first week."
+**Prompt de copy:** "Se seu comprador não fizer nada pelos próximos 12 meses, quanto isso custa a ele?"
 
 ---
 
-### Slide 6: Proof Points
+### Slide 3: A mudança em curso
 
-**What to include:**
-- Customer logos (aim for recognizable names in their industry)
-- Key metrics: "X% improvement," "Y hours saved," "Z% increase"
-- Analyst recognition, awards, or certifications if relevant
+**O que incluir:**
+- Tendência de mercado ou mudança tecnológica que cria uma nova oportunidade
+- Por que "o jeito antigo" não funciona mais
+- Por que agora é a hora certa de agir
 
-**What to avoid:**
-- Unsubstantiated claims
-- Too many logos without context
-- Vanity metrics that don't relate to the buyer's pain
+**O que evitar:**
+- Tendências de hype sem substância
+- Falar do seu produto já neste ponto
+- Explicações técnicas demais
 
-**Copy prompt:** "What are 3 numbers that prove your product works?"
-
----
-
-### Slide 7: Case Study
-
-**What to include:**
-- One customer story told well: challenge, solution, results
-- Specific metrics (before and after)
-- Customer quote if available
-- Choose a customer similar to the prospect
-
-**What to avoid:**
-- Multiple case studies crammed into one slide
-- Generic outcomes without specifics
-- Customers from irrelevant industries
-
-**Copy prompt:** "Tell the story of one customer who went from struggling to succeeding with your product."
+**Prompt de copy:** "O que mudou no mercado que torna a abordagem antiga insustentável?"
 
 ---
 
-### Slide 8: Implementation / Timeline
+### Slide 4: Sua abordagem
 
-**What to include:**
-- Clear phases with timeline (e.g., Week 1: Setup, Week 2-3: Integration, Week 4: Live)
-- What's required from their side vs. yours
-- Support resources available
+**O que incluir:**
+- Sua filosofia ou ponto de vista único
+- Como sua abordagem difere das soluções convencionais
+- O insight "aha" que levou ao seu produto
 
-**What to avoid:**
-- Overcomplicating the process
-- Hiding time requirements
-- Skipping the "what do I need to do?" question
+**O que evitar:**
+- Listas de funcionalidades (cedo demais)
+- Jargão ou siglas
+- Dizer que é "o único" ou "o primeiro" sem poder provar
 
-**Copy prompt:** "How does a customer get from signing to live? What does each week look like?"
-
----
-
-### Slide 9: ROI / Value
-
-**What to include:**
-- Expected return based on their inputs or industry benchmarks
-- Payback period
-- Total value over 1-3 years
-- Comparison to cost of inaction
-
-**What to avoid:**
-- Unrealistic projections
-- ROI without showing your math
-- Generic numbers not tied to their situation
-
-**Copy prompt:** "If they buy today, what does the next 12 months look like in dollars and hours?"
+**Prompt de copy:** "No que você acredita sobre resolver esse problema que a maioria das pessoas erra?"
 
 ---
 
-### Slide 10: Pricing Overview
+### Slide 5: Walkthrough do produto
 
-**What to include:**
-- Pricing tiers or structure
-- What's included at each level
-- Recommended plan for their situation
+**O que incluir:**
+- 3 a 4 fluxos-chave que correspondem à dor do slide 1
+- Screenshots ou visuais do produto
+- Breve descrição do que cada fluxo realiza
 
-**What to avoid:**
-- Burying the price or being cagey
-- Too many options (3 tiers max)
-- Surprising them with hidden costs
+**O que evitar:**
+- Mostrar todas as funcionalidades
+- Screenshots densas de interface sem destaques
+- Falar de tecnologia em vez de resultados
 
-**Copy prompt:** "What does it cost, what do they get, and which plan is right for them?"
-
----
-
-### Slide 11: Next Steps / CTA
-
-**What to include:**
-- Specific next action with timeline ("Start a pilot next week")
-- What happens after they say yes
-- Your contact information
-
-**What to avoid:**
-- Vague CTAs ("Let's stay in touch")
-- Multiple competing next steps
-- Ending without energy
-
-**Copy prompt:** "What is the one thing you want them to do after this meeting?"
+**Prompt de copy:** "Percorra 3 coisas que o comprador faria no seu produto na primeira semana."
 
 ---
 
-## Persona Customization Guide
+### Slide 6: Provas
 
-### Technical Buyer Deck
+**O que incluir:**
+- Logos de clientes (priorize nomes reconhecíveis no setor deles)
+- Métricas-chave: "X% de melhoria", "Y horas economizadas", "Z% de aumento"
+- Reconhecimento de analistas, prêmios ou certificações, se relevante
 
-**Add:**
-- Architecture diagram slide after Product Walkthrough
-- Security and compliance details
-- Integration ecosystem and API capabilities
-- Technical implementation requirements
+**O que evitar:**
+- Afirmações sem comprovação
+- Logos demais sem contexto
+- Métricas de vaidade que não se relacionam com a dor do comprador
 
-**Remove or minimize:**
-- ROI calculations (they care about capability, not cost)
-- High-level market trends (they want specifics)
-
-**Adjust tone:** Precise, no fluff, respect their expertise. Avoid marketing superlatives.
-
-### Economic Buyer Deck
-
-**Add:**
-- Detailed ROI slide with calculations shown
-- Total cost of ownership comparison
-- Risk mitigation and compliance
-- Executive summary slide up front
-
-**Remove or minimize:**
-- Technical details and architecture
-- Feature-level walkthroughs
-- Implementation specifics (they'll delegate)
-
-**Adjust tone:** Business-focused, outcome-driven. Speak in dollars and percentages.
-
-### Champion Deck
-
-**Add:**
-- "Internal selling" slide — key points for them to present to their team
-- Quick-win slide — what success looks like in 30 days
-- Peer proof — companies like theirs who succeeded
-- Objection pre-handling — common pushback they'll face internally
-
-**Remove or minimize:**
-- Deep technical or financial detail
-- Anything that requires context they can't relay
-
-**Adjust tone:** Empowering, equipping. Make them look smart to their boss.
+**Prompt de copy:** "Quais são 3 números que provam que seu produto funciona?"
 
 ---
 
-## Anti-Patterns
+### Slide 7: Case
 
-### The Feature Dump
-Every slide is a feature with a screenshot. No story, no "so what," no connection to the buyer's world. Reps click through it; prospects tune out.
+**O que incluir:**
+- A história de um cliente bem contada: desafio, solução, resultados
+- Métricas específicas (antes e depois)
+- Citação do cliente, se houver
+- Escolha um cliente parecido com o prospect
 
-### The Wall of Text
-Slides with 200+ words. Nobody reads them during a presentation. If the slide requires reading, it belongs in a leave-behind.
+**O que evitar:**
+- Vários cases espremidos em um slide
+- Resultados genéricos sem especificidade
+- Clientes de setores irrelevantes
 
-### The Missing Story Arc
-Slides exist in isolation — no narrative flow from problem to solution to proof. The deck feels like a brochure, not a conversation.
+**Prompt de copy:** "Conte a história de um cliente que saiu de uma situação difícil para o sucesso com seu produto."
 
-### The Generic Screenshot
-Product screenshots without callouts, annotations, or context. The prospect can't tell what they're looking at or why it matters.
+---
 
-### The Premature Demo
-Jumping to product features before establishing the problem. The buyer has no frame of reference for why your features matter.
+### Slide 8: Implementação / cronograma
 
-### The Kitchen Sink
-Trying to address every persona, every use case, every feature in one deck. The result is a 40-slide monster that nobody wants to sit through.
+**O que incluir:**
+- Fases claras com cronograma (por ex.: Semana 1: configuração, Semanas 2-3: integração, Semana 4: no ar)
+- O que é preciso do lado deles e do seu
+- Recursos de suporte disponíveis
+
+**O que evitar:**
+- Complicar demais o processo
+- Esconder as exigências de tempo
+- Pular a pergunta "o que eu preciso fazer?"
+
+**Prompt de copy:** "Como um cliente vai da assinatura ao go-live? Como é cada semana?"
+
+---
+
+### Slide 9: ROI / valor
+
+**O que incluir:**
+- Retorno esperado com base nos dados deles ou em benchmarks do setor
+- Payback
+- Valor total em 1 a 3 anos
+- Comparação com o custo da inação
+
+**O que evitar:**
+- Projeções irreais
+- ROI sem mostrar a conta
+- Números genéricos que não se ligam à situação deles
+
+**Prompt de copy:** "Se eles comprarem hoje, como ficam os próximos 12 meses em reais e em horas?"
+
+---
+
+### Slide 10: Visão geral de preços
+
+**O que incluir:**
+- Planos ou estrutura de preço
+- O que está incluído em cada nível
+- O plano recomendado para a situação deles
+
+**O que evitar:**
+- Esconder o preço ou ser evasivo
+- Opções demais (3 planos no máximo)
+- Surpreendê-los com custos ocultos
+
+**Prompt de copy:** "Quanto custa, o que eles recebem e qual plano é o certo para eles?"
+
+---
+
+### Slide 11: Próximos passos / CTA
+
+**O que incluir:**
+- Próxima ação específica com prazo ("Comece um piloto na semana que vem")
+- O que acontece depois que dizem sim
+- Suas informações de contato
+
+**O que evitar:**
+- CTAs vagos ("Vamos manter contato")
+- Vários próximos passos concorrendo entre si
+- Terminar sem energia
+
+**Prompt de copy:** "Qual é a única coisa que você quer que eles façam depois desta reunião?"
+
+---
+
+## Guia de personalização por persona
+
+### Deck para comprador técnico
+
+**Adicione:**
+- Slide de diagrama de arquitetura depois do Walkthrough do produto
+- Detalhes de segurança e compliance
+- Ecossistema de integrações e capacidades de API
+- Requisitos técnicos de implementação
+
+**Remova ou minimize:**
+- Cálculos de ROI (eles se importam com capacidade, não com custo)
+- Tendências de mercado de alto nível (eles querem especificidades)
+
+**Ajuste o tom:** preciso, sem enrolação, respeitando a expertise deles. Evite superlativos de marketing.
+
+### Deck para comprador econômico
+
+**Adicione:**
+- Slide detalhado de ROI com os cálculos à mostra
+- Comparação de custo total de propriedade (TCO)
+- Mitigação de risco e compliance
+- Slide de sumário executivo logo no início
+
+**Remova ou minimize:**
+- Detalhes técnicos e arquitetura
+- Walkthroughs em nível de funcionalidade
+- Especificidades de implementação (eles vão delegar)
+
+**Ajuste o tom:** focado em negócio, orientado a resultado. Fale em reais e percentuais.
+
+### Deck para champion
+
+**Adicione:**
+- Slide de "venda interna": pontos-chave para ele apresentar ao time
+- Slide de quick win: como é o sucesso em 30 dias
+- Prova de pares: empresas parecidas com a dele que tiveram sucesso
+- Tratamento prévio de objeções: a resistência comum que ele vai enfrentar internamente
+
+**Remova ou minimize:**
+- Detalhe técnico ou financeiro profundo
+- Qualquer coisa que exija contexto que ele não consegue repassar
+
+**Ajuste o tom:** que empodere e equipe. Faça-o parecer inteligente para o chefe.
+
+---
+
+## Antipadrões
+
+### O despejo de funcionalidades
+Todo slide é uma funcionalidade com um screenshot. Sem história, sem "e daí?", sem conexão com o mundo do comprador. Os vendedores passam clicando; os prospects desligam.
+
+### A parede de texto
+Slides com mais de 200 palavras. Ninguém lê durante uma apresentação. Se o slide exige leitura, o lugar dele é num leave-behind.
+
+### A falta de arco narrativo
+Os slides existem isolados, sem fluxo narrativo do problema à solução e à prova. O deck parece um folheto, não uma conversa.
+
+### O screenshot genérico
+Screenshots do produto sem destaques, anotações ou contexto. O prospect não consegue dizer o que está vendo nem por que importa.
+
+### A demo prematura
+Pular para as funcionalidades antes de estabelecer o problema. O comprador não tem referência para entender por que suas funcionalidades importam.
+
+### A pia de cozinha
+Tentar atender todas as personas, todos os casos de uso e todas as funcionalidades em um só deck. O resultado é um monstro de 40 slides que ninguém quer encarar.

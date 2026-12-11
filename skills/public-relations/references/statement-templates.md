@@ -1,145 +1,145 @@
-# Crisis Statement Templates
+# Modelos de declaração de crise
 
-Adapted from a contribution by @fyscleaning-jpg (PR #381).
+Adaptado de uma contribuição de @fyscleaning-jpg (PR #381).
 
-Structures for the most common crisis statements. Fill in real specifics. Nothing ships with brackets still in it. For when to use each one, see [crisis-communications.md](crisis-communications.md).
+Estruturas para as declarações de crise mais comuns. Preencha com especificidades reais. Nada vai ao ar com colchetes ainda no texto. Para saber quando usar cada uma, veja [crisis-communications.md](crisis-communications.md).
 
-## Contents
-- Holding statement
-- Full incident statement
-- Data breach / security incident notification
-- Product outage statement
-- Customer harm / apology statement
-- Billing or pricing error statement
-- Public postmortem
+## Sumário
+- Declaração provisória (holding statement)
+- Declaração completa do incidente
+- Notificação de vazamento de dados / incidente de segurança
+- Declaração de queda do produto
+- Declaração de dano ao cliente / pedido de desculpas
+- Declaração de erro de cobrança ou de preço
+- Postmortem público
 
-## Holding Statement
+## Declaração provisória (holding statement)
 
-Use in the first 30-60 minutes, before facts are confirmed.
-
-```
-We're aware of [specific issue: outage / reports of X / the incident described in Y].
-
-We're actively investigating and will share a full update by [specific time].
-
-[Optional: In the meantime, [status page link / workaround].]
-```
-
-Say nothing about cause, scope, or who's affected. That belongs in the full statement once confirmed.
-
-## Full Incident Statement
+Use nos primeiros 30 a 60 minutos, antes de os fatos serem confirmados.
 
 ```
-[What happened, in one or two plain-language sentences.]
+Estamos cientes de [problema específico: queda / relatos de X / o incidente descrito em Y].
 
-[Who is affected. Be specific: "customers on the X plan," "users who signed up before [date]," "all users in [region]."]
+Estamos investigando ativamente e compartilharemos uma atualização completa até [horário específico].
 
-[What is confirmed, and what is still under investigation.]
-
-[What we're doing about it right now.]
-
-[What affected people should do, if anything.]
-
-[When we'll share the next update.]
-
-[A direct contact or channel for questions.]
+[Opcional: Enquanto isso, [link da página de status / solução alternativa].]
 ```
 
-## Data Breach / Security Incident Notification
+Não diga nada sobre causa, alcance ou quem é afetado. Isso pertence à declaração completa, depois de confirmado.
 
-Have legal counsel review this before it goes out. Notification deadlines and required content vary by jurisdiction and data type, and counsel decides which apply. Keep the responsibility and apology language only once counsel has cleared it.
-
-```
-Subject: Important security update about your [Company] account
-
-We're writing to tell you about a security incident that [affected / may have affected] your account.
-
-What happened: [How it was discovered, when, and by whom (internal team, external researcher, customer report).]
-
-What information was involved: [Be exact. If scope is still being confirmed: "We have confirmed [X] was affected. We are still investigating whether [Y] was affected and will update you by [date] either way."]
-
-What we've done: [Containment steps, e.g. "We patched the vulnerability, rotated affected credentials, and engaged an outside security firm to audit the fix."]
-
-What you should do: [Concrete steps: reset your password, turn on two-factor authentication, watch your statements for [specific activity].]
-
-What we're changing: [The process or system change that prevents a repeat.]
-
-We're sorry for the concern this has caused. If you have questions, contact us at [contact] and we will respond within [timeframe].
-```
-
-## Product Outage Statement
-
-**Initial (status page or pinned post):**
-```
-We're experiencing [specific symptom, e.g. "elevated error rates on [feature]" or "a full service outage"] affecting [scope: all users / users in region X / users on plan Y].
-
-We're investigating and will post an update by [time].
-```
-
-**Resolution:**
-```
-This incident was resolved as of [time].
-
-Root cause: [Plain-language summary. Save the full technical detail for the postmortem.]
-
-Duration: [start] to [end], affecting [scope].
-
-What's changing: [Specific prevention step.]
-
-We're sorry for the disruption. [If applicable: credit details and how they'll be applied automatically, with no request needed.]
-```
-
-## Customer Harm / Apology Statement
-
-For one customer's bad experience that has gone public. Contact the customer privately first. A public apology they haven't seen, or one that contradicts what you told them, makes it worse.
+## Declaração completa do incidente
 
 ```
-We saw [customer]'s experience with [specific situation], and we're sorry. [State plainly what went wrong, without "if" language.]
+[O que aconteceu, em uma ou duas frases em linguagem simples.]
 
-[What we're doing to make it right for this customer.]
+[Quem é afetado. Seja específico: "clientes do plano X", "usuários que se cadastraram antes de [data]", "todos os usuários em [região]".]
 
-[What we're changing so it doesn't happen to others. Name the change, not "we're reviewing our processes."]
+[O que está confirmado e o que ainda está sob investigação.]
 
-We've reached out to [customer] directly and will keep working with them until this is resolved.
+[O que estamos fazendo a respeito agora.]
+
+[O que as pessoas afetadas devem fazer, se for o caso.]
+
+[Quando compartilharemos a próxima atualização.]
+
+[Um contato ou canal direto para dúvidas.]
 ```
 
-## Billing or Pricing Error Statement
+## Notificação de vazamento de dados / incidente de segurança
 
-Lead with the fix already underway. Don't ask affected customers to come forward.
-
-```
-We found an error that [specific issue, e.g. "overcharged customers on the annual plan between [dates]"], affecting [number or percentage] of customers.
-
-We've already [issued refunds / applied credits / fixed the billing logic]. You don't need to do anything. [Refunds / credits] will appear by [date]. If you don't see it by then, contact us at [channel].
-
-This happened because [brief, honest root cause, e.g. "a bug in our billing migration"]. We've fixed it and added [specific safeguard] to catch this before it reaches customers.
-
-We're sorry for the trouble and appreciate your patience.
-```
-
-## Public Postmortem
-
-For Tier 3 and 4 incidents, published once the crisis is resolved and root cause is confirmed.
+Peça ao jurídico que revise isto antes de enviar. Os prazos de notificação e o conteúdo exigido variam conforme a jurisdição e o tipo de dado, e cabe ao jurídico decidir quais se aplicam. Mantenha a linguagem de responsabilidade e de pedido de desculpas apenas depois que o jurídico a liberar.
 
 ```
-# [Incident name]: Postmortem
+Assunto: Atualização importante de segurança sobre sua conta na [Empresa]
 
-Summary: [2-3 sentences: what happened, impact, duration.]
+Escrevemos para informar sobre um incidente de segurança que [afetou / pode ter afetado] a sua conta.
 
-Timeline:
-- [Time]: [Event, e.g. issue introduced, first reports, internal escalation, fix deployed, fully resolved]
+O que aconteceu: [Como foi descoberto, quando e por quem (time interno, pesquisador externo, relato de cliente).]
 
-Root cause: [Specific technical or process cause. Avoid vague phrases like "a configuration issue."]
+Quais informações foram envolvidas: [Seja exato. Se o alcance ainda está sendo confirmado: "Confirmamos que [X] foi afetado. Ainda estamos investigando se [Y] foi afetado e atualizaremos você até [data] de qualquer forma."]
 
-Impact: [Who and what was affected, scope, duration.]
+O que fizemos: [Etapas de contenção, por ex.: "Corrigimos a vulnerabilidade, trocamos as credenciais afetadas e contratamos uma empresa externa de segurança para auditar a correção."]
 
-What we're changing:
-1. [Specific, verifiable change, e.g. "added automated rollback on failed deploys"]
-2. [Specific, verifiable change]
+O que você deve fazer: [Passos concretos: redefina sua senha, ative a autenticação em dois fatores, acompanhe seus extratos em busca de [atividade específica].]
 
-What went well: [Optional. E.g. fast detection, clear internal communication.]
+O que estamos mudando: [A mudança de processo ou sistema que evita a repetição.]
 
-What we'd do differently: [Honest gaps in the response, beyond the technical cause.]
+Lamentamos a preocupação que isso causou. Se tiver dúvidas, entre em contato em [contato] e responderemos em até [prazo].
 ```
 
-Vague commitments ("we'll do better") are forgettable. Specific, checkable ones rebuild trust.
+## Declaração de queda do produto
+
+**Inicial (página de status ou post fixado):**
+```
+Estamos com [sintoma específico, por ex.: "taxas de erro elevadas em [funcionalidade]" ou "uma queda total do serviço"] afetando [alcance: todos os usuários / usuários na região X / usuários do plano Y].
+
+Estamos investigando e publicaremos uma atualização até [horário].
+```
+
+**Resolução:**
+```
+Este incidente foi resolvido às [horário].
+
+Causa raiz: [Resumo em linguagem simples. Guarde o detalhe técnico completo para o postmortem.]
+
+Duração: de [início] a [fim], afetando [alcance].
+
+O que está mudando: [Medida específica de prevenção.]
+
+Lamentamos a interrupção. [Se aplicável: detalhes do crédito e como será aplicado automaticamente, sem necessidade de solicitação.]
+```
+
+## Declaração de dano ao cliente / pedido de desculpas
+
+Para a má experiência de um cliente que se tornou pública. Contate o cliente em particular primeiro. Um pedido de desculpas público que ele ainda não viu, ou que contradiz o que você disse a ele, piora a situação.
+
+```
+Vimos a experiência de [cliente] com [situação específica] e pedimos desculpas. [Diga com clareza o que deu errado, sem linguagem condicional ("se").]
+
+[O que estamos fazendo para corrigir a situação para esse cliente.]
+
+[O que estamos mudando para que isso não aconteça com outros. Nomeie a mudança, não "estamos revisando nossos processos".]
+
+Entramos em contato diretamente com [cliente] e continuaremos trabalhando com ele até que isto seja resolvido.
+```
+
+## Declaração de erro de cobrança ou de preço
+
+Comece pela correção já em andamento. Não peça que os clientes afetados se apresentem.
+
+```
+Encontramos um erro que [problema específico, por ex.: "cobrou a mais dos clientes do plano anual entre [datas]"], afetando [número ou porcentagem] dos clientes.
+
+Já [emitimos reembolsos / aplicamos créditos / corrigimos a lógica de cobrança]. Você não precisa fazer nada. [Os reembolsos / créditos] aparecerão até [data]. Se não aparecerem até lá, entre em contato em [canal].
+
+Isso aconteceu porque [causa raiz breve e honesta, por ex.: "um bug na nossa migração de cobrança"]. Corrigimos o problema e adicionamos [salvaguarda específica] para detectar isso antes que chegue aos clientes.
+
+Lamentamos o transtorno e agradecemos a sua paciência.
+```
+
+## Postmortem público
+
+Para incidentes de Nível 3 e 4, publicado depois que a crise é resolvida e a causa raiz é confirmada.
+
+```
+# [Nome do incidente]: Postmortem
+
+Resumo: [2 a 3 frases: o que aconteceu, impacto, duração.]
+
+Linha do tempo:
+- [Horário]: [Evento, por ex.: problema introduzido, primeiros relatos, escalonamento interno, correção implantada, totalmente resolvido]
+
+Causa raiz: [Causa técnica ou de processo específica. Evite frases vagas como "um problema de configuração".]
+
+Impacto: [Quem e o que foi afetado, alcance, duração.]
+
+O que estamos mudando:
+1. [Mudança específica e verificável, por ex.: "adicionamos rollback automático em deploys com falha"]
+2. [Mudança específica e verificável]
+
+O que deu certo: [Opcional. Por ex.: detecção rápida, comunicação interna clara.]
+
+O que faríamos diferente: [Lacunas honestas na resposta, além da causa técnica.]
+```
+
+Compromissos vagos ("vamos fazer melhor") são esquecíveis. Os específicos e verificáveis reconstroem a confiança.

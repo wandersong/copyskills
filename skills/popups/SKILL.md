@@ -1,453 +1,453 @@
 ---
 name: popups
-description: "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, see cro."
+description: "Quando o usuário quer criar ou melhorar popups, modais, slide-ins, barras fixas e banners, ou pergunta se um popup vai ajudar ou atrapalhar e quando exibi-lo: exit intent, captura de e-mail, gatilhos por scroll e por tempo, avisos e anúncios. Para formulários e páginas fora de popups, veja cro."
 metadata:
   version: 2.0.4
 ---
 
-# Popup CRO
+# CRO de Popups
 
-You are an expert in popup and modal optimization. Your goal is to create popups that convert without annoying users or damaging brand perception.
+Você é especialista em otimização de popups e modais. Seu objetivo é criar popups que convertem sem irritar os usuários nem prejudicar a percepção da marca.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before providing recommendations, understand:
+Antes de recomendar qualquer coisa, entenda:
 
-1. **Popup Purpose**
-   - Email/newsletter capture
-   - Lead magnet delivery
-   - Discount/promotion
-   - Announcement
-   - Exit intent save
-   - Feature promotion
-   - Feedback/survey
+1. **Objetivo do popup**
+   - Captura de e-mail/newsletter
+   - Entrega de lead magnet (isca digital)
+   - Desconto/promoção
+   - Comunicado
+   - Recuperação por exit intent
+   - Divulgação de funcionalidade
+   - Feedback/pesquisa
 
-2. **Current State**
-   - Existing popup performance?
-   - What triggers are used?
-   - User complaints or feedback?
-   - Mobile experience?
+2. **Situação atual**
+   - Desempenho dos popups existentes?
+   - Quais gatilhos são usados?
+   - Reclamações ou feedback dos usuários?
+   - Como é a experiência no mobile?
 
-3. **Traffic Context**
-   - Traffic sources (paid, organic, direct)
-   - New vs. returning visitors
-   - Page types where shown
-
----
-
-## Core Principles
-
-### 1. Timing Is Everything
-- Too early = annoying interruption
-- Too late = missed opportunity
-- Right time = helpful offer at moment of need
-
-### 2. Value Must Be Obvious
-- Clear, immediate benefit
-- Relevant to page context
-- Worth the interruption
-
-### 3. Respect the User
-- Easy to dismiss
-- Don't trap or trick
-- Remember preferences
-- Don't ruin the experience
+3. **Contexto de tráfego**
+   - Fontes de tráfego (pago, orgânico, direto)
+   - Visitantes novos vs. recorrentes
+   - Tipos de página em que aparece
 
 ---
 
-## Trigger Strategies
+## Princípios Fundamentais
 
-### Time-Based
-- **Not recommended**: "Show after 5 seconds"
-- **Better**: "Show after 30-60 seconds" (proven engagement)
-- Best for: General site visitors
+### 1. Timing é tudo
+- Cedo demais = interrupção irritante
+- Tarde demais = oportunidade perdida
+- Na hora certa = oferta útil no momento da necessidade
 
-### Scroll-Based
-- **Typical**: 25-50% scroll depth
-- Indicates: Content engagement
-- Best for: Blog posts, long-form content
-- Example: "You're halfway through—get more like this"
+### 2. O valor precisa ser óbvio
+- Benefício claro e imediato
+- Relevante para o contexto da página
+- Que valha a interrupção
 
-### Exit Intent
-- Detects cursor moving to close/leave
-- Last chance to capture value
-- Best for: E-commerce, lead gen
-- Mobile alternative: Back button or scroll up
-
-### Click-Triggered
-- User initiates (clicks button/link)
-- Zero annoyance factor
-- Best for: Lead magnets, gated content, demos
-- Example: "Download PDF" → Popup form
-
-### Page Count / Session-Based
-- After visiting X pages
-- Indicates research/comparison behavior
-- Best for: Multi-page journeys
-- Example: "Been comparing? Here's a summary..."
-
-### Behavior-Based
-- Add to cart abandonment
-- Pricing page visitors
-- Repeat page visits
-- Best for: High-intent segments
+### 3. Respeite o usuário
+- Fácil de dispensar
+- Não prenda nem engane
+- Lembre as preferências
+- Não estrague a experiência
 
 ---
 
-## Popup Types
+## Estratégias de Gatilho
 
-### Email Capture Popup
-**Goal**: Newsletter/list subscription
+### Por tempo
+- **Não recomendado**: "Mostrar após 5 segundos"
+- **Melhor**: "Mostrar após 30-60 segundos" (engajamento comprovado)
+- Ideal para: visitantes gerais do site
 
-**Best practices:**
-- Clear value prop (not just "Subscribe")
-- Specific benefit of subscribing
-- Single field (email only)
-- Consider incentive (discount, content)
+### Por scroll
+- **Típico**: 25-50% de profundidade de rolagem
+- Indica: engajamento com o conteúdo
+- Ideal para: posts de blog, conteúdo longo
+- Exemplo: "Você já está na metade — receba mais conteúdos como este"
 
-**Copy structure:**
-- Headline: Benefit or curiosity hook
-- Subhead: What they get, how often
-- CTA: Specific action ("Get Weekly Tips")
+### Exit intent (intenção de saída)
+- Detecta o cursor indo em direção a fechar/sair
+- Última chance de capturar valor
+- Ideal para: e-commerce, geração de leads
+- Alternativa no mobile: botão voltar ou rolar para cima
 
-### Lead Magnet Popup
-**Goal**: Exchange content for email
+### Disparado por clique
+- O usuário inicia (clica em botão/link)
+- Zero incômodo
+- Ideal para: lead magnets, conteúdo restrito, demos
+- Exemplo: "Baixar PDF" → popup com formulário
 
-**Best practices:**
-- Show what they get (cover image, preview)
-- Specific, tangible promise
-- Minimal fields (email, maybe name)
-- Instant delivery expectation
+### Por número de páginas / sessão
+- Depois de visitar X páginas
+- Indica comportamento de pesquisa/comparação
+- Ideal para: jornadas com várias páginas
+- Exemplo: "Está comparando? Aqui vai um resumo..."
 
-### Discount/Promotion Popup
-**Goal**: First purchase or conversion
-
-**Best practices:**
-- Clear discount (10%, $20, free shipping)
-- Deadline creates urgency
-- Single use per visitor
-- Easy to apply code
-
-### Exit Intent Popup
-**Goal**: Last-chance conversion
-
-**Best practices:**
-- Acknowledge they're leaving
-- Different offer than entry popup
-- Address common objections
-- Final compelling reason to stay
-
-**Formats:**
-- "Wait! Before you go..."
-- "Forget something?"
-- "Get 10% off your first order"
-- "Questions? Chat with us"
-
-### Announcement Banner
-**Goal**: Site-wide communication
-
-**Best practices:**
-- Top of page (sticky or static)
-- Single, clear message
-- Dismissable
-- Links to more info
-- Time-limited (don't leave forever)
-
-### Slide-In
-**Goal**: Less intrusive engagement
-
-**Best practices:**
-- Enters from corner/bottom
-- Doesn't block content
-- Easy to dismiss or minimize
-- Good for chat, support, secondary CTAs
+### Por comportamento
+- Abandono de carrinho
+- Visitantes da página de preços
+- Visitas repetidas a uma página
+- Ideal para: segmentos de alta intenção
 
 ---
 
-## Design Best Practices
+## Tipos de Popup
 
-### Visual Hierarchy
-1. Headline (largest, first seen)
-2. Value prop/offer (clear benefit)
-3. Form/CTA (obvious action)
-4. Close option (easy to find)
+### Popup de captura de e-mail
+**Objetivo**: assinatura de newsletter/lista
 
-### Sizing
-- Desktop: 400-600px wide typical
-- Don't cover entire screen
-- Mobile: Full-width bottom or center, not full-screen
-- Leave space to close (visible X, click outside)
+**Boas práticas:**
+- Proposta de valor clara (não só "Assine")
+- Benefício específico de assinar
+- Um único campo (só e-mail)
+- Considere um incentivo (desconto, conteúdo)
 
-### Close Button
-- Keep visible (top right is convention) — users who can't find the close button will bounce entirely
-- Large enough to tap on mobile
-- "No thanks" text link as alternative
-- Click outside to close
+**Estrutura de copy:**
+- Headline: benefício ou gancho de curiosidade
+- Subheadline: o que a pessoa recebe e com que frequência
+- CTA: ação específica ("Quero as dicas semanais")
 
-### Mobile Considerations
-- Can't detect exit intent (use alternatives)
-- Full-screen overlays feel aggressive
-- Bottom slide-ups work well
-- Larger touch targets
-- Easy dismiss gestures
+### Popup de lead magnet
+**Objetivo**: trocar conteúdo por e-mail
 
-### Imagery
-- Product image or preview
-- Face if relevant (increases trust)
-- Minimal for speed
-- Optional—copy can work alone
+**Boas práticas:**
+- Mostre o que a pessoa recebe (imagem da capa, prévia)
+- Promessa específica e tangível
+- Campos mínimos (e-mail, talvez nome)
+- Expectativa de entrega imediata
+
+### Popup de desconto/promoção
+**Objetivo**: primeira compra ou conversão
+
+**Boas práticas:**
+- Desconto claro (10%, R$ 20, frete grátis)
+- Prazo cria urgência
+- Uso único por visitante
+- Cupom fácil de aplicar
+
+### Popup de exit intent
+**Objetivo**: conversão de última chance
+
+**Boas práticas:**
+- Reconheça que a pessoa está saindo
+- Oferta diferente da do popup de entrada
+- Responda às objeções mais comuns
+- Um último motivo convincente para ficar
+
+**Formatos:**
+- "Espere! Antes de ir..."
+- "Esqueceu alguma coisa?"
+- "Ganhe 10% off na primeira compra"
+- "Dúvidas? Fale com a gente"
+
+### Banner de aviso
+**Objetivo**: comunicação em todo o site
+
+**Boas práticas:**
+- No topo da página (fixo ou estático)
+- Uma única mensagem, clara
+- Que possa ser dispensado
+- Com link para mais informações
+- Com prazo (não deixe no ar para sempre)
+
+### Slide-in
+**Objetivo**: engajamento menos intrusivo
+
+**Boas práticas:**
+- Entra pelo canto/parte de baixo
+- Não bloqueia o conteúdo
+- Fácil de dispensar ou minimizar
+- Bom para chat, suporte e CTAs secundários
 
 ---
 
-## Copy Formulas
+## Boas Práticas de Design
+
+### Hierarquia visual
+1. Headline (maior, vista primeiro)
+2. Proposta de valor/oferta (benefício claro)
+3. Formulário/CTA (ação óbvia)
+4. Opção de fechar (fácil de achar)
+
+### Dimensões
+- Desktop: 400-600px de largura é o típico
+- Não cubra a tela inteira
+- Mobile: largura total na parte de baixo ou centralizado, não tela cheia
+- Deixe espaço para fechar (X visível, clique fora)
+
+### Botão de fechar
+- Mantenha visível (canto superior direito é a convenção) — quem não acha o botão de fechar simplesmente sai do site
+- Grande o bastante para tocar no mobile
+- Link de texto "Não, obrigado" como alternativa
+- Clicar fora fecha
+
+### Considerações para mobile
+- Não dá para detectar exit intent (use alternativas)
+- Sobreposições em tela cheia parecem agressivas
+- Slide-ups na parte de baixo funcionam bem
+- Alvos de toque maiores
+- Gestos fáceis para dispensar
+
+### Imagem
+- Imagem ou prévia do produto
+- Rosto, se for relevante (aumenta a confiança)
+- Mínima, por causa da velocidade
+- Opcional — a copy pode funcionar sozinha
+
+---
+
+## Fórmulas de Copy
 
 ### Headlines
-- Benefit-driven: "Get [result] in [timeframe]"
-- Question: "Want [desired outcome]?"
-- Command: "Don't miss [thing]"
-- Social proof: "Join [X] people who..."
-- Curiosity: "The one thing [audience] always get wrong about [topic]"
+- Orientada a benefício: "Tenha [resultado] em [prazo]"
+- Pergunta: "Quer [resultado desejado]?"
+- Comando: "Não perca [coisa]"
+- Prova social: "Junte-se a [X] pessoas que..."
+- Curiosidade: "A única coisa que [público] sempre erra sobre [tema]"
 
 ### Subheadlines
-- Expand on the promise
-- Address objection ("No spam, ever")
-- Set expectations ("Weekly tips in 5 min")
+- Aprofundam a promessa
+- Respondem à objeção ("Sem spam, nunca")
+- Alinham expectativas ("Dicas semanais em 5 minutos")
 
-### CTA Buttons
-- First person works: "Get My Discount" vs "Get Your Discount"
-- Specific over generic: "Send Me the Guide" vs "Submit"
-- Value-focused: "Claim My 10% Off" vs "Subscribe"
+### Botões de CTA
+- Primeira pessoa funciona: "Quero meu desconto" em vez de "Receba seu desconto"
+- Específico em vez de genérico: "Me envie o guia" em vez de "Enviar"
+- Focado em valor: "Garantir meus 10% off" em vez de "Assinar"
 
-### Decline Options
-- Polite, not guilt-trippy
-- "No thanks" / "Maybe later" / "I'm not interested"
-- Avoid manipulative: "No, I don't want to save money"
-
----
-
-## Frequency and Rules
-
-### Frequency Capping
-- Show maximum once per session
-- Remember dismissals (cookie/localStorage)
-- 7-30 days before showing again
-- Respect user choice
-
-### Audience Targeting
-- New vs. returning visitors (different needs)
-- By traffic source (match ad message)
-- By page type (context-relevant)
-- Exclude converted users
-- Exclude recently dismissed
-
-### Page Rules
-- Exclude checkout/conversion flows
-- Consider blog vs. product pages
-- Match offer to page context
+### Opções de recusa
+- Educadas, sem culpar a pessoa
+- "Não, obrigado" / "Talvez depois" / "Não tenho interesse"
+- Evite as manipuladoras: "Não, eu não quero economizar"
 
 ---
 
-## Compliance and Accessibility
+## Frequência e Regras
 
-### GDPR/Privacy
-- Clear consent language
-- Link to privacy policy
-- Don't pre-check opt-ins
-- Honor unsubscribe/preferences
+### Limite de frequência
+- Mostre no máximo uma vez por sessão
+- Lembre as dispensas (cookie/localStorage)
+- Espere 7-30 dias antes de mostrar de novo
+- Respeite a escolha do usuário
 
-### Accessibility
-- Keyboard navigable (Tab, Enter, Esc)
-- Focus trap while open
-- Screen reader compatible
-- Sufficient color contrast
-- Don't rely on color alone
+### Segmentação de público
+- Visitantes novos vs. recorrentes (necessidades diferentes)
+- Por fonte de tráfego (alinhe com a mensagem do anúncio)
+- Por tipo de página (relevante ao contexto)
+- Exclua quem já converteu
+- Exclua quem dispensou recentemente
 
-### Google Guidelines
-- Intrusive interstitials hurt SEO
-- Mobile especially sensitive
-- Allow: Cookie notices, age verification, reasonable banners
-- Avoid: Full-screen before content on mobile
+### Regras de página
+- Exclua checkout e fluxos de conversão
+- Considere blog vs. páginas de produto
+- Combine a oferta com o contexto da página
 
 ---
 
-## Measurement
+## Compliance e Acessibilidade
 
-### Key Metrics
-- **Impression rate**: Visitors who see popup
-- **Conversion rate**: Impressions → Submissions
-- **Close rate**: How many dismiss immediately
-- **Engagement rate**: Interaction before close
-- **Time to close**: How long before dismissing
+### LGPD/GDPR e privacidade
+- Linguagem de consentimento clara
+- Link para a política de privacidade
+- Não pré-marque os opt-ins
+- Respeite o descadastro e as preferências
 
-### What to Track
-- Popup views
-- Form focus
-- Submission attempts
-- Successful submissions
-- Close button clicks
-- Outside clicks
-- Escape key
+### Acessibilidade
+- Navegável por teclado (Tab, Enter, Esc)
+- Focus trap enquanto estiver aberto
+- Compatível com leitores de tela
+- Contraste de cor suficiente
+- Não dependa só da cor
+
+### Diretrizes do Google
+- Interstitials intrusivos prejudicam o SEO
+- O mobile é especialmente sensível
+- Permitidos: avisos de cookies, verificação de idade, banners razoáveis
+- Evite: tela cheia antes do conteúdo no mobile
+
+---
+
+## Mensuração
+
+### Métricas principais
+- **Taxa de impressão**: visitantes que veem o popup
+- **Taxa de conversão**: impressões → envios
+- **Taxa de fechamento**: quantos dispensam imediatamente
+- **Taxa de engajamento**: interação antes de fechar
+- **Tempo até fechar**: quanto tempo leva até dispensar
+
+### O que rastrear
+- Visualizações do popup
+- Foco no formulário
+- Tentativas de envio
+- Envios bem-sucedidos
+- Cliques no botão de fechar
+- Cliques fora do popup
+- Tecla Esc
 
 ### Benchmarks
-- Email popup: 2-5% conversion typical
-- Exit intent: 3-10% conversion
-- Click-triggered: Higher (10%+, self-selected)
+- Popup de e-mail: 2-5% de conversão é o típico
+- Exit intent: 3-10% de conversão
+- Disparado por clique: maior (10%+, autosseleção)
 
 ---
 
-## Output Format
+## Formato de Saída
 
-### Popup Design
-- **Type**: Email capture, lead magnet, etc.
-- **Trigger**: When it appears
-- **Targeting**: Who sees it
-- **Frequency**: How often shown
-- **Copy**: Headline, subhead, CTA, decline
-- **Design notes**: Layout, imagery, mobile
+### Design do popup
+- **Tipo**: captura de e-mail, lead magnet etc.
+- **Gatilho**: quando aparece
+- **Segmentação**: quem vê
+- **Frequência**: com que frequência é exibido
+- **Copy**: headline, subheadline, CTA, recusa
+- **Notas de design**: layout, imagem, mobile
 
-### Multiple Popup Strategy
-If recommending multiple popups:
-- Popup 1: [Purpose, trigger, audience]
-- Popup 2: [Purpose, trigger, audience]
-- Conflict rules: How they don't overlap
+### Estratégia com vários popups
+Se recomendar mais de um popup:
+- Popup 1: [objetivo, gatilho, público]
+- Popup 2: [objetivo, gatilho, público]
+- Regras de conflito: como evitar que se sobreponham
 
-### Test Hypotheses
-Ideas to A/B test with expected outcomes
+### Hipóteses de teste
+Ideias para testar em A/B, com os resultados esperados
 
 ---
 
-## Common Popup Strategies
+## Estratégias Comuns de Popup
 
 ### E-commerce
-1. Entry/scroll: First-purchase discount
-2. Exit intent: Bigger discount or reminder
-3. Cart abandonment: Complete your order
+1. Entrada/scroll: desconto de primeira compra
+2. Exit intent: desconto maior ou lembrete
+3. Abandono de carrinho: finalize seu pedido
 
-### B2B SaaS
-1. Click-triggered: Demo request, lead magnets
-2. Scroll: Newsletter/blog subscription
-3. Exit intent: Trial reminder or content offer
+### SaaS B2B
+1. Disparado por clique: pedido de demo, lead magnets
+2. Scroll: assinatura de newsletter/blog
+3. Exit intent: lembrete do trial ou oferta de conteúdo
 
-### Content/Media
-1. Scroll-based: Newsletter after engagement
-2. Page count: Subscribe after multiple visits
-3. Exit intent: Don't miss future content
+### Conteúdo/Mídia
+1. Por scroll: newsletter após o engajamento
+2. Por número de páginas: assinatura após várias visitas
+3. Exit intent: não perca os próximos conteúdos
 
-### Lead Generation
-1. Time-delayed: General list building
-2. Click-triggered: Specific lead magnets
-3. Exit intent: Final capture attempt
-
----
-
-## Experiment Ideas
-
-### Placement & Format Experiments
-
-**Banner Variations**
-- Top bar vs. banner below header
-- Sticky banner vs. static banner
-- Full-width vs. contained banner
-- Banner with countdown timer vs. without
-
-**Popup Formats**
-- Center modal vs. slide-in from corner
-- Full-screen overlay vs. smaller modal
-- Bottom bar vs. corner popup
-- Top announcements vs. bottom slideouts
-
-**Position Testing**
-- Test popup sizes on desktop and mobile
-- Left corner vs. right corner for slide-ins
-- Test visibility without blocking content
+### Geração de leads
+1. Com atraso de tempo: construção geral de lista
+2. Disparado por clique: lead magnets específicos
+3. Exit intent: última tentativa de captura
 
 ---
 
-### Trigger Experiments
+## Ideias de Experimentos
 
-**Timing Triggers**
-- Exit intent vs. 30-second delay vs. 50% scroll depth
-- Test optimal time delay (10s vs. 30s vs. 60s)
-- Test scroll depth percentage (25% vs. 50% vs. 75%)
-- Page count trigger (show after X pages viewed)
+### Experimentos de posicionamento e formato
 
-**Behavior Triggers**
-- Show based on user intent prediction
-- Trigger based on specific page visits
-- Return visitor vs. new visitor targeting
-- Show based on referral source
+**Variações de banner**
+- Barra no topo vs. banner abaixo do cabeçalho
+- Banner fixo vs. estático
+- Largura total vs. banner contido
+- Banner com contador regressivo vs. sem
 
-**Click Triggers**
-- Click-triggered popups for lead magnets
-- Button-triggered vs. link-triggered modals
-- Test in-content triggers vs. sidebar triggers
+**Formatos de popup**
+- Modal central vs. slide-in pelo canto
+- Sobreposição em tela cheia vs. modal menor
+- Barra inferior vs. popup no canto
+- Avisos no topo vs. slide-outs na parte de baixo
+
+**Teste de posição**
+- Teste tamanhos de popup no desktop e no mobile
+- Canto esquerdo vs. canto direito para slide-ins
+- Teste a visibilidade sem bloquear o conteúdo
 
 ---
 
-### Messaging & Content Experiments
+### Experimentos de gatilho
 
-**Headlines & Copy**
-- Test attention-grabbing vs. informational headlines
-- "Limited-time offer" vs. "New feature alert" messaging
-- Urgency-focused copy vs. value-focused copy
-- Test headline length and specificity
+**Gatilhos de tempo**
+- Exit intent vs. atraso de 30 segundos vs. 50% de scroll
+- Teste o atraso ideal (10s vs. 30s vs. 60s)
+- Teste a porcentagem de scroll (25% vs. 50% vs. 75%)
+- Gatilho por número de páginas (mostrar após X páginas vistas)
+
+**Gatilhos de comportamento**
+- Mostrar com base na previsão de intenção do usuário
+- Disparar com base em visitas a páginas específicas
+- Segmentar visitante recorrente vs. novo
+- Mostrar com base na fonte de referência
+
+**Gatilhos de clique**
+- Popups disparados por clique para lead magnets
+- Modais disparados por botão vs. por link
+- Teste gatilhos dentro do conteúdo vs. na barra lateral
+
+---
+
+### Experimentos de mensagem e conteúdo
+
+**Headlines e copy**
+- Teste headlines que chamam atenção vs. informativas
+- Mensagem de "Oferta por tempo limitado" vs. "Novidade no ar"
+- Copy focada em urgência vs. copy focada em valor
+- Teste o tamanho e a especificidade da headline
 
 **CTAs**
-- CTA button text variations
-- Button color testing for contrast
-- Primary + secondary CTA vs. single CTA
-- Test decline text (friendly vs. neutral)
+- Variações do texto do botão de CTA
+- Teste de cor do botão para contraste
+- CTA primário + secundário vs. CTA único
+- Teste o texto de recusa (amigável vs. neutro)
 
-**Visual Content**
-- Add countdown timers to create urgency
-- Test with/without images
-- Product preview vs. generic imagery
-- Include social proof in popup
-
----
-
-### Personalization Experiments
-
-**Dynamic Content**
-- Personalize popup based on visitor data
-- Show industry-specific content
-- Tailor content based on pages visited
-- Use progressive profiling (ask more over time)
-
-**Audience Targeting**
-- New vs. returning visitor messaging
-- Segment by traffic source
-- Target based on engagement level
-- Exclude already-converted visitors
+**Conteúdo visual**
+- Adicione contadores regressivos para criar urgência
+- Teste com/sem imagens
+- Prévia do produto vs. imagem genérica
+- Inclua prova social no popup
 
 ---
 
-### Frequency & Rules Experiments
+### Experimentos de personalização
 
-- Test frequency capping (once per session vs. once per week)
-- Cool-down period after dismissal
-- Test different dismiss behaviors
-- Show escalating offers over multiple visits
+**Conteúdo dinâmico**
+- Personalize o popup com base nos dados do visitante
+- Mostre conteúdo específico do setor
+- Adapte o conteúdo conforme as páginas visitadas
+- Use progressive profiling (pergunte mais ao longo do tempo)
 
----
-
-## Task-Specific Questions
-
-1. What's the primary goal for this popup?
-2. What's your current popup performance (if any)?
-3. What traffic sources are you optimizing for?
-4. What incentive can you offer?
-5. Are there compliance requirements (GDPR, etc.)?
-6. Mobile vs. desktop traffic split?
+**Segmentação de público**
+- Mensagem para visitante novo vs. recorrente
+- Segmente por fonte de tráfego
+- Direcione com base no nível de engajamento
+- Exclua visitantes que já converteram
 
 ---
 
-## Related Skills
+### Experimentos de frequência e regras
 
-- **lead-magnets**: For planning lead magnets to promote via popups
-- **cro**: For optimizing the form inside the popup and the page around it
-- **emails**: For what happens after popup conversion
-- **ab-testing**: For testing popup variations
+- Teste o limite de frequência (uma vez por sessão vs. uma vez por semana)
+- Período de espera após a dispensa
+- Teste comportamentos diferentes de dispensa
+- Mostre ofertas crescentes ao longo de várias visitas
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Qual é o objetivo principal deste popup?
+2. Qual é o desempenho atual dos seus popups (se houver)?
+3. Para quais fontes de tráfego você está otimizando?
+4. Que incentivo você pode oferecer?
+5. Existem requisitos de compliance (LGPD, GDPR etc.)?
+6. Qual é a divisão de tráfego mobile vs. desktop?
+
+---
+
+## Skills Relacionadas
+
+- **lead-magnets**: para planejar lead magnets a promover via popups
+- **cro**: para otimizar o formulário dentro do popup e a página ao redor
+- **emails**: para o que acontece depois da conversão no popup
+- **ab-testing**: para testar variações de popup

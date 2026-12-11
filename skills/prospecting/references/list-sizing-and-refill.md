@@ -1,91 +1,91 @@
-# List Sizing and Refill
+# Dimensionamento de lista e reposição
 
-How to size and segment a list when outbound runs as experiments, and how to keep a running campaign stocked without letting unvalidated or mismatched leads in.
+Como dimensionar e segmentar uma lista quando o outbound roda como experimento, e como manter uma campanha em andamento abastecida sem deixar entrar leads não validados ou que não combinam.
 
-For testing whether a signal works, see [signal-testing.md](signal-testing.md). For validation and dedupe, see [sourcing-and-enrichment.md](sourcing-and-enrichment.md).
+Para testar se um sinal funciona, veja [signal-testing.md](signal-testing.md). Para validação e deduplicação, veja [sourcing-and-enrichment.md](sourcing-and-enrichment.md).
 
-## Segment first, then source
+## Primeiro o segmento, depois a fonte
 
-Build one list per segment or signal, not one big list. In one project, the narrow, specific segment got about 3× the human replies per contacted lead of the broad one (5.9% against 2.1%). A segment is narrow when one problem fits all of it.
+Monte uma lista por segmento ou por sinal, não uma lista grande. Em um projeto, o segmento estreito e específico teve cerca de 3× mais respostas humanas por lead contatado do que o amplo (5,9% contra 2,1%). Um segmento é estreito quando um único problema serve para todo ele.
 
-Before pulling a single lead, write the segment's pain in one line: "[Who] struggles with [problem] because [reason]." If two parts of the list need different lines, they are two segments.
+Antes de puxar um único lead, escreva a dor do segmento em uma linha: "[Quem] tem dificuldade com [problema] porque [motivo]." Se duas partes da lista precisam de linhas diferentes, são dois segmentos.
 
-## Cohort size
+## Tamanho da coorte
 
-| Motion | Default cohort | Why |
+| Motion | Coorte padrão | Por quê |
 |--------|----------------|-----|
-| SaaS / B2B | About 80 leads | Big enough to read, small enough to kill |
-| Local SMB | About 100 leads | Lower reply rates need more sends per read |
+| SaaS / B2B | Cerca de 80 leads | Grande o bastante para ler, pequena o bastante para descartar |
+| Local SMB | Cerca de 100 leads | Taxas de resposta menores exigem mais envios por leitura |
 
-Under about 25 leads, a cohort can't say anything on its own. In one set of runs, lists of 1, 17, 19, 26, 37, 54, and 73 leads were built across different signals; the ones under 25 could only be read together with others. For a list that small:
+Abaixo de cerca de 25 leads, uma coorte não consegue dizer nada sozinha. Em um conjunto de rodadas, foram montadas listas de 1, 17, 19, 26, 37, 54 e 73 leads para sinais diferentes; as que ficaram abaixo de 25 só puderam ser lidas junto com outras. Para uma lista tão pequena:
 
-- **Merge** it with another list that shares the same pain line and offer, keeping `signal_name` so the readout can still split them, or
-- **Wait** for the next wave to fill it.
+- **Una** com outra lista que compartilhe a mesma linha de dor e a mesma oferta, mantendo o `signal_name` para que a leitura ainda consiga separá-las, ou
+- **Espere** a próxima onda para completá-la.
 
-A campaign of 1 to 20 leads is not worth running alone. Write the lead count per segment down before launch, next to the readout date. A pilot split between a signal and a control arm is the exception: run it small to catch a large effect, and say that up front (see [signal-testing.md](signal-testing.md)).
+Uma campanha de 1 a 20 leads não vale a pena sozinha. Anote a quantidade de leads por segmento antes do lançamento, ao lado da data da leitura. Um piloto dividido entre um sinal e um braço de controle é a exceção: rode-o pequeno para captar um efeito grande e diga isso de antemão (veja [signal-testing.md](signal-testing.md)).
 
-## Order of operations
+## Ordem das operações
 
-Validation costs credits, so cut before you validate:
+A validação consome créditos, então corte antes de validar:
 
-1. **Source** candidates for one segment.
-2. **Cut obvious non-fits**: competitors, wrong persona, out of ICP, and anyone on the do-not-contact list.
-3. **Dedupe** in this order: the sending workspace, the blocklist, prior campaigns, and any sister brand sharing the workspace. Keep one contact per company per campaign.
-4. **Validate** what's left (see the catch-all policy in [sourcing-and-enrichment.md](sourcing-and-enrichment.md)).
-5. **Tag and route**: persona, wave, source tool, signal, signal date.
+1. **Levante** candidatos de um segmento.
+2. **Corte os não-fits óbvios**: concorrentes, persona errada, fora do ICP e qualquer pessoa na lista de não contatar.
+3. **Deduplique** nesta ordem: o workspace de envio, a blocklist, campanhas anteriores e qualquer marca irmã que divida o workspace. Mantenha um contato por empresa por campanha.
+4. **Valide** o que sobrou (veja a política de catch-all em [sourcing-and-enrichment.md](sourcing-and-enrichment.md)).
+5. **Etiquete e roteie**: persona, onda, ferramenta de origem, sinal, data do sinal.
 
-## Weekly refill
+## Reposição semanal
 
-A running campaign needs fresh leads. Refill it the same way every week:
+Uma campanha em andamento precisa de leads novos. Reponha-a do mesmo jeito toda semana:
 
-1. **Pull** new candidates from the same sources and filters.
-2. **Dedupe** against the workspace, blocklist, prior campaigns, and sister brands.
-3. **Tag each lead with a persona** using the persona signal packs below.
-4. **Validate**, then re-validate anything that sat more than 7 days before upload.
-5. **Route** each lead to the campaign for its persona.
-6. **Hold the rest.** Leads whose persona has no campaign yet go in a hold file, not into the nearest campaign. When the hold file reaches cohort size, it becomes a campaign.
-7. **Set the `wave` variable** (`w1`, `w2`, ...) on every lead, so refills inside one campaign stay separable in the readout.
+1. **Puxe** novos candidatos das mesmas fontes e filtros.
+2. **Deduplique** contra o workspace, a blocklist, campanhas anteriores e marcas irmãs.
+3. **Etiquete cada lead com uma persona** usando os pacotes de sinais de persona abaixo.
+4. **Valide** e revalide tudo que ficou parado por mais de 7 dias antes do upload.
+5. **Roteie** cada lead para a campanha da sua persona.
+6. **Segure o resto.** Leads cuja persona ainda não tem campanha vão para um arquivo de espera, não para a campanha mais próxima. Quando o arquivo de espera atinge o tamanho de uma coorte, ele vira uma campanha.
+7. **Defina a variável `wave`** (`w1`, `w2`, ...) em todo lead, para que as reposições dentro de uma mesma campanha continuem separáveis na leitura.
 
-## Gated vs ungated top-up
+## Reposição com gate vs. sem gate
 
-| | Gated refill | Ungated auto top-up |
+| | Reposição com gate | Top-up automático sem gate |
 |---|---|---|
-| What it is | The weekly recipe above | The sending tool's built-in lead finder adds leads to the campaign |
-| Validation | Your validator and policy | Skips your validator |
-| Persona routing | Yes | No |
-| Use it for | The main supply | A volume backup only |
+| O que é | A receita semanal acima | O localizador de leads embutido na ferramenta de envio adiciona leads à campanha |
+| Validação | Seu validador e sua política | Pula o seu validador |
+| Roteamento por persona | Sim | Não |
+| Use para | O abastecimento principal | Apenas como reserva de volume |
 
-**Pause the ungated top-up first** when bounces rise, before touching anything else. Its leads are the ones that skipped validation. Tag its leads with their own `source_tool` and `wave` so they can be read and cut separately.
+**Pause primeiro o top-up sem gate** quando os bounces subirem, antes de mexer em qualquer outra coisa. Os leads dele são os que pularam a validação. Etiquete os leads dele com `source_tool` e `wave` próprios para que possam ser lidos e cortados separadamente.
 
-## Persona signal packs
+## Pacotes de sinais de persona
 
-A persona signal pack is the written rule set for tagging a lead to one persona. It makes tagging fast and consistent, and lets the weekly refill run without judgment calls.
+Um pacote de sinais de persona é o conjunto de regras escritas para etiquetar um lead em uma persona. Ele deixa a etiquetagem rápida e consistente e permite que a reposição semanal rode sem decisões subjetivas.
 
 ```markdown
-## Persona: [name, e.g. founder_agency]
+## Persona: [nome, ex.: founder_agency]
 
-**Title rules:** [include: Founder, Owner, Managing Director] [exclude: Intern, Assistant]
-**Company rules:** [industry, size band, geography, business model] [exclude: competitors, agencies we partner with]
-**Signal rules:** [which signals qualify, with the freshness window for each]
-**Pain line:** [one line: who struggles with what, and why]
-**Target campaign:** [campaign name, or "hold" if none yet]
+**Regras de cargo:** [incluir: Founder, Owner, Managing Director] [excluir: Intern, Assistant]
+**Regras de empresa:** [setor, faixa de porte, geografia, modelo de negócio] [excluir: concorrentes, agências parceiras]
+**Regras de sinal:** [quais sinais qualificam, com a janela de atualidade de cada um]
+**Linha de dor:** [uma linha: quem tem dificuldade com o quê e por quê]
+**Campanha-alvo:** [nome da campanha, ou "hold" se ainda não houver]
 ```
 
-One pack per persona. A lead that matches no pack goes to the hold file; a lead that matches two goes to the one with the stronger signal.
+Um pacote por persona. Um lead que não combina com nenhum pacote vai para o arquivo de espera; um lead que combina com dois vai para o de sinal mais forte.
 
-## Lead sheet columns
+## Colunas da planilha de leads
 
-Add these to every lead sheet for experiment-run outbound, alongside the standard columns in SKILL.md:
+Acrescente estas a toda planilha de leads de outbound rodado como experimento, junto com as colunas padrão do SKILL.md:
 
 ```csv
 persona,wave,source_tool,signal,signal_date
 ```
 
-## Common mistakes
+## Erros comuns
 
-- Sourcing one broad list and segmenting it after the fact.
-- Running a 15-lead campaign and reading its reply rate as a result.
-- Validating before cutting competitors and duplicates, and paying for leads you'll drop.
-- Pushing an unmatched persona into the nearest campaign instead of the hold file.
-- Leaving the ungated top-up running while bounces climb.
-- Mixing refill waves with no `wave` field, so the readout can't tell week 1 from week 4.
+- Levantar uma lista ampla e segmentá-la depois.
+- Rodar uma campanha de 15 leads e ler a taxa de resposta dela como resultado.
+- Validar antes de cortar concorrentes e duplicados, pagando por leads que vão ser descartados.
+- Empurrar uma persona sem correspondência para a campanha mais próxima em vez de para o arquivo de espera.
+- Deixar o top-up sem gate rodando enquanto os bounces sobem.
+- Misturar ondas de reposição sem o campo `wave`, de modo que a leitura não distingue a semana 1 da semana 4.

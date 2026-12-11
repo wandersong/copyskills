@@ -1,226 +1,226 @@
-# Section Templates for Competitor Pages
+# Templates de Seção para Páginas de Concorrentes
 
-Ready-to-use templates for each section of competitor comparison pages.
+Templates prontos para usar em cada seção das páginas de comparação com concorrentes.
 
-## Contents
-- TL;DR Summary
-- Paragraph Comparison (Not Just Tables)
-- Feature Comparison Section
-- Pricing Comparison Section
-- Service & Support Comparison
-- Who It's For Section
-- Migration Section
-- Social Proof Section
-- Comparison Table Best Practices (beyond checkmarks, organize by category, include ratings where useful)
+## Conteúdo
+- Resumo TL;DR
+- Comparação em Parágrafos (Não Apenas Tabelas)
+- Seção de Comparação de Funcionalidades
+- Seção de Comparação de Preços
+- Comparação de Serviço e Suporte
+- Seção "Para Quem É"
+- Seção de Migração
+- Seção de Prova Social
+- Boas Práticas de Tabelas de Comparação (além dos checkmarks, organize por categoria, inclua notas quando útil)
 
-## TL;DR Summary
+## Resumo TL;DR
 
-Start every page with a quick summary for scanners:
+Comece toda página com um resumo rápido para quem lê na diagonal:
 
 ```markdown
-**TL;DR**: [Competitor] excels at [strength] but struggles with [weakness].
-[Your product] is built for [your focus], offering [key differentiator].
-Choose [Competitor] if [their ideal use case]. Choose [You] if [your ideal use case].
+**TL;DR**: o [Concorrente] se destaca em [ponto forte], mas tem dificuldade com [ponto fraco].
+O [Seu produto] foi feito para [seu foco], oferecendo [diferencial principal].
+Escolha o [Concorrente] se [caso de uso ideal dele]. Escolha o [Você] se [seu caso de uso ideal].
 ```
 
 ---
 
-## Paragraph Comparison (Not Just Tables)
+## Comparação em Parágrafos (Não Apenas Tabelas)
 
-For each major dimension, write a paragraph:
+Para cada dimensão importante, escreva um parágrafo:
 
 ```markdown
-## Features
+## Funcionalidades
 
-[Competitor] offers [description of their feature approach].
-Their strength is [specific strength], which works well for [use case].
-However, [limitation] can be challenging for [user type].
+O [Concorrente] oferece [descrição da abordagem de funcionalidades dele].
+O ponto forte dele é [ponto forte específico], que funciona bem para [caso de uso].
+No entanto, [limitação] pode ser um desafio para [tipo de usuário].
 
-[Your product] takes a different approach with [your approach].
-This means [benefit], though [honest tradeoff].
-Teams who [specific need] often find this more effective.
+O [Seu produto] adota uma abordagem diferente, com [sua abordagem].
+Isso significa [benefício], embora [trade-off honesto].
+Times que [necessidade específica] costumam achar isso mais eficaz.
 ```
 
 ---
 
-## Feature Comparison Section
+## Seção de Comparação de Funcionalidades
 
-Go beyond checkmarks:
+Vá além dos checkmarks:
 
 ```markdown
-## Feature Comparison
+## Comparação de Funcionalidades
 
-### [Feature Category]
+### [Categoria de Funcionalidade]
 
-**[Competitor]**: [2-3 sentence description of how they handle this]
-- Strengths: [specific]
-- Limitations: [specific]
+**[Concorrente]**: [descrição de 2-3 frases de como ele lida com isso]
+- Pontos fortes: [específicos]
+- Limitações: [específicas]
 
-**[Your product]**: [2-3 sentence description]
-- Strengths: [specific]
-- Limitations: [specific]
+**[Seu produto]**: [descrição de 2-3 frases]
+- Pontos fortes: [específicos]
+- Limitações: [específicas]
 
-**Bottom line**: Choose [Competitor] if [scenario]. Choose [You] if [scenario].
+**Resumindo**: escolha o [Concorrente] se [cenário]. Escolha o [Você] se [cenário].
 ```
 
 ---
 
-## Pricing Comparison Section
+## Seção de Comparação de Preços
 
 ```markdown
-## Pricing
+## Preços
 
-| | [Competitor] | [Your Product] |
+| | [Concorrente] | [Seu Produto] |
 |---|---|---|
-| Free tier | [Details] | [Details] |
-| Starting price | $X/user/mo | $X/user/mo |
-| Business tier | $X/user/mo | $X/user/mo |
-| Enterprise | Custom | Custom |
+| Plano gratuito | [Detalhes] | [Detalhes] |
+| Preço inicial | $X/usuário/mês | $X/usuário/mês |
+| Plano Business | $X/usuário/mês | $X/usuário/mês |
+| Enterprise | Sob consulta | Sob consulta |
 
-**What's included**: [Competitor]'s $X plan includes [features], while
-[Your product]'s $X plan includes [features].
+**O que está incluído**: o plano de $X do [Concorrente] inclui [funcionalidades], enquanto
+o plano de $X do [Seu produto] inclui [funcionalidades].
 
-**Total cost consideration**: Beyond per-seat pricing, consider [hidden costs,
-add-ons, implementation]. [Competitor] charges extra for [X], while
-[Your product] includes [Y] in base pricing.
+**Considerações sobre o custo total**: além do preço por assento, considere [custos ocultos,
+complementos, implementação]. O [Concorrente] cobra à parte por [X], enquanto
+o [Seu produto] inclui [Y] no preço base.
 
-**Value comparison**: For a 10-person team, [Competitor] costs approximately
-$X/year while [Your product] costs $Y/year, with [key differences in what you get].
+**Comparação de valor**: para um time de 10 pessoas, o [Concorrente] custa aproximadamente
+$X/ano, enquanto o [Seu produto] custa $Y/ano, com [principais diferenças no que você recebe].
 ```
 
 ---
 
-## Service & Support Comparison
+## Comparação de Serviço e Suporte
 
 ```markdown
-## Service & Support
+## Serviço e Suporte
 
-| | [Competitor] | [Your Product] |
+| | [Concorrente] | [Seu Produto] |
 |---|---|---|
-| Documentation | [Quality assessment] | [Quality assessment] |
-| Response time | [SLA if known] | [Your SLA] |
-| Support channels | [List] | [List] |
-| Onboarding | [What they offer] | [What you offer] |
-| CSM included | [At what tier] | [At what tier] |
+| Documentação | [Avaliação de qualidade] | [Avaliação de qualidade] |
+| Tempo de resposta | [SLA, se conhecido] | [Seu SLA] |
+| Canais de suporte | [Lista] | [Lista] |
+| Onboarding | [O que eles oferecem] | [O que você oferece] |
+| CSM incluído | [Em qual plano] | [Em qual plano] |
 
-**Support quality**: Based on [G2/Capterra reviews, your research],
-[Competitor] support is described as [assessment]. Common feedback includes
-[quotes or themes].
+**Qualidade do suporte**: com base em [avaliações do G2/Capterra, sua pesquisa],
+o suporte do [Concorrente] é descrito como [avaliação]. Os feedbacks comuns incluem
+[citações ou temas].
 
-[Your product] offers [your support approach]. [Specific differentiator like
-response time, dedicated CSM, implementation help].
+O [Seu produto] oferece [sua abordagem de suporte]. [Diferencial específico, como
+tempo de resposta, CSM dedicado, ajuda na implementação].
 ```
 
 ---
 
-## Who It's For Section
+## Seção "Para Quem É"
 
 ```markdown
-## Who Should Choose [Competitor]
+## Quem Deve Escolher o [Concorrente]
 
-[Competitor] is the right choice if:
-- [Specific use case or need]
-- [Team type or size]
-- [Workflow or requirement]
-- [Budget or priority]
+O [Concorrente] é a escolha certa se:
+- [Caso de uso ou necessidade específica]
+- [Tipo ou tamanho de time]
+- [Fluxo de trabalho ou requisito]
+- [Orçamento ou prioridade]
 
-**Ideal [Competitor] customer**: [Persona description in 1-2 sentences]
+**Cliente ideal do [Concorrente]**: [Descrição da persona em 1-2 frases]
 
-## Who Should Choose [Your Product]
+## Quem Deve Escolher o [Seu Produto]
 
-[Your product] is built for teams who:
-- [Specific use case or need]
-- [Team type or size]
-- [Workflow or requirement]
-- [Priority or value]
+O [Seu produto] foi feito para times que:
+- [Caso de uso ou necessidade específica]
+- [Tipo ou tamanho de time]
+- [Fluxo de trabalho ou requisito]
+- [Prioridade ou valor]
 
-**Ideal [Your product] customer**: [Persona description in 1-2 sentences]
+**Cliente ideal do [Seu produto]**: [Descrição da persona em 1-2 frases]
 ```
 
 ---
 
-## Migration Section
+## Seção de Migração
 
 ```markdown
-## Switching from [Competitor]
+## Migrando do [Concorrente]
 
-### What transfers
-- [Data type]: [How easily, any caveats]
-- [Data type]: [How easily, any caveats]
+### O que é transferido
+- [Tipo de dado]: [Quão fácil, eventuais ressalvas]
+- [Tipo de dado]: [Quão fácil, eventuais ressalvas]
 
-### What needs reconfiguration
-- [Thing]: [Why and effort level]
-- [Thing]: [Why and effort level]
+### O que precisa ser reconfigurado
+- [Item]: [Por quê e nível de esforço]
+- [Item]: [Por quê e nível de esforço]
 
-### Migration support
+### Apoio à migração
 
-We offer [migration support details]:
-- [Free data import tool / white-glove migration]
-- [Documentation / migration guide]
-- [Timeline expectation]
-- [Support during transition]
+Oferecemos [detalhes do apoio à migração]:
+- [Ferramenta gratuita de importação de dados / migração white-glove]
+- [Documentação / guia de migração]
+- [Expectativa de prazo]
+- [Suporte durante a transição]
 
-### What customers say about switching
+### O que os clientes dizem sobre a troca
 
-> "[Quote from customer who switched]"
-> — [Name], [Role] at [Company]
+> "[Depoimento de um cliente que trocou]"
+> — [Nome], [Cargo] na [Empresa]
 ```
 
 ---
 
-## Social Proof Section
+## Seção de Prova Social
 
-Focus on switchers:
+Foque em quem trocou:
 
 ```markdown
-## What Customers Say
+## O que os Clientes Dizem
 
-### Switched from [Competitor]
+### Trocaram do [Concorrente]
 
-> "[Specific quote about why they switched and outcome]"
-> — [Name], [Role] at [Company]
+> "[Depoimento específico sobre por que trocaram e o resultado]"
+> — [Nome], [Cargo] na [Empresa]
 
-> "[Another quote]"
-> — [Name], [Role] at [Company]
+> "[Outro depoimento]"
+> — [Nome], [Cargo] na [Empresa]
 
-### Results after switching
-- [Company] saw [specific result]
-- [Company] reduced [metric] by [amount]
+### Resultados depois da troca
+- A [Empresa] obteve [resultado específico]
+- A [Empresa] reduziu [métrica] em [valor]
 ```
 
 ---
 
-## Comparison Table Best Practices
+## Boas Práticas de Tabelas de Comparação
 
-### Beyond Checkmarks
+### Além dos checkmarks
 
-Instead of:
-| Feature | You | Competitor |
-|---------|-----|-----------|
-| Feature A | ✓ | ✓ |
-| Feature B | ✓ | ✗ |
+Em vez de:
+| Funcionalidade | Você | Concorrente |
+|----------------|------|-------------|
+| Funcionalidade A | ✓ | ✓ |
+| Funcionalidade B | ✓ | ✗ |
 
-Do this:
-| Feature | You | Competitor |
-|---------|-----|-----------|
-| Feature A | Full support with [detail] | Basic support, [limitation] |
-| Feature B | [Specific capability] | Not available |
-| Feature C | [Specific capability] | Not listed on pricing page (as of [Mon YYYY]) |
+Faça assim:
+| Funcionalidade | Você | Concorrente |
+|----------------|------|-------------|
+| Funcionalidade A | Suporte completo com [detalhe] | Suporte básico, [limitação] |
+| Funcionalidade B | [Capacidade específica] | Indisponível |
+| Funcionalidade C | [Capacidade específica] | Não listado na página de preços (em [mês/AAAA]) |
 
-Only write "Not available" when the competitor's docs or a trial confirm it. If the evidence is just that their site doesn't mention it, say that.
+Só escreva "Indisponível" quando a documentação do concorrente ou um teste confirmar. Se a evidência for apenas que o site dele não menciona, diga isso.
 
-### Organize by Category
+### Organize por categoria
 
-Group features into meaningful categories:
-- Core functionality
-- Collaboration
-- Integrations
-- Security & compliance
-- Support & service
+Agrupe as funcionalidades em categorias significativas:
+- Funcionalidades essenciais
+- Colaboração
+- Integrações
+- Segurança e compliance
+- Suporte e serviço
 
-### Include Ratings Where Useful
+### Inclua notas quando forem úteis
 
-| Category | You | Competitor | Notes |
-|----------|-----|-----------|-------|
-| Ease of use | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | [Brief note] |
-| Feature depth | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | [Brief note] |
+| Categoria | Você | Concorrente | Observações |
+|-----------|------|-------------|-------------|
+| Facilidade de uso | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | [Breve nota] |
+| Profundidade de funcionalidades | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | [Breve nota] |

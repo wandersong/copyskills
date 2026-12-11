@@ -1,310 +1,323 @@
-# AI Tells: The Copy Blacklist
+# Vícios de IA: A Lista Negra do Copy
 
-Patterns that make marketing copy read as machine-written. Clients and buyers spot these fast, and a reader who decides a page was generated starts doubting its claims too.
+Padrões que fazem um texto de marketing parecer escrito por máquina. Clientes e compradores percebem isso rápido, e um leitor que conclui que uma página foi gerada passa a duvidar das afirmações dela também.
 
-Most of these are old human rhetoric. AI copy gives itself away by using them **by default**, **stacked**, and **with nothing specific behind them**. So the rules below are a mix of hard bans (for patterns that are tells even once) and frequency caps (for devices that are fine when chosen on purpose).
+A maioria destes recursos é retórica humana antiga. O texto de IA se denuncia por usá-los **por padrão**, **empilhados** e **sem nada específico por trás**. Por isso, as regras abaixo misturam proibições firmes (para padrões que são vícios mesmo uma única vez) e limites de frequência (para recursos que são aceitáveis quando escolhidos de propósito).
 
-**Confidence key**
-- **Ban**: a tell even once. Don't write it.
-- **Cap**: fine once, a tell when repeated or stacked. Stay under the cap.
+**Legenda de confiança**
+- **Proibido (Ban)**: um vício mesmo uma única vez. Não escreva.
+- **Limite (Cap)**: aceitável uma vez, um vício quando repetido ou empilhado. Fique abaixo do limite.
 
-**What the scopes mean**
-- **Short copy**: headlines, subheads, the hero, CTAs, ads, social posts, email subject lines.
-- **Long copy**: body sections of a page, articles, long emails.
-- **Section**: one hero, one page section, or one whole short post.
-- CTA microcopy ("No card required") doesn't count toward the fragment cap.
+**O que significam os escopos**
+- **Texto curto**: headlines, subheadlines, o hero, CTAs, anúncios, posts em redes sociais, linhas de assunto de e-mail.
+- **Texto longo**: corpo das seções de uma página, artigos, e-mails longos.
+- **Seção**: um hero, uma seção de página ou um post curto inteiro.
+- O microcopy de CTA ("Sem cartão de crédito") não conta para o limite de fragmentos.
 
-**Still fine:** FAQ questions, a single "No card required," a list of three when there really are three features, a single "without" headline, and a formal brand voice that makes specific claims.
-
----
-
-## Contents
-- Structural Patterns (the worst offenders)
-- Openers, Closers, and Setups
-- Marketing Phrases
-- Vocabulary
-- Hedges, Puffery, and Weasels
-- Tone
-- Formatting
-- Second-Generation Tells
-- Build a Writer
-- Rewrite Rules
-- The Self-Check
-- Sources
+**Continuam aceitáveis:** perguntas de FAQ, um único "Sem cartão de crédito", uma lista de três quando de fato há três funcionalidades, uma única headline com "sem", e uma voz de marca formal que faz afirmações específicas.
 
 ---
 
-## Structural Patterns
-
-These matter more than any word list. A draft can avoid every banned word and still read as AI because of its shape.
-
-### 1. The contrast reveal: "Not X. Y." (Ban)
-
-Sets up an assumption nobody stated, denies it, then gives the "real" answer.
-
-Variants: "It's not X, it's Y." "Not because X. Because Y." "This isn't X. This is Y." "Not just X, but Y." "Less X, more Y." "The question isn't X, it's Y." "X? Think again."
-
-- ✗ Most marketing teams have a list of campaign ideas that never launch. Not because they're bad. Because each one needs a developer.
-- ✓ Most marketing teams have a list of campaign ideas that never launch, because each one needs a developer they can't get.
-
-**Why it's a tell:** It's one of the most frequently cited AI patterns. Wikipedia's AI-cleanup guide calls it "negative parallelism," and EQ-Bench's Slop Score gives "not X, but Y" patterns their own weighted category.
-
-**Rewrite:** State Y directly and attach the concrete reason or cost. If the reader holds a wrong belief you need to correct, state the correct fact and the evidence; don't stage the denial.
-
-### 2. The negation list: "No X, no Y, no Z." (Ban)
-
-Defines the product by what's absent, usually in threes, often with a fragment tacked on.
-
-Variants: "No X. No Y. Just Z." "Without X, without Y." "Zero X, zero Y."
-
-- ✗ No setup call, no templates to fill in, no waiting on IT. No contract.
-- ✓ Install it from the app store and it's running on your data in five minutes.
-
-**Rewrite:** Say what does happen, in the order it happens. If an absence really is a selling point (no card required, no install), state it once, plainly, next to the CTA: "Free to start. No card required." A brief with several absences doesn't need a list: turn the rest into what happens ("no signup form" becomes "Log in with your Shopify account").
-
-A single "without" or "Never X again" headline is fine. Don't follow it with a negation list in the subhead.
-
-### 3. The trailing pile-on (Ban)
-
-A complete claim, then a comma, then a run of add-ons: a negation list, an "-ing" clause, or a string of extra benefits.
-
-- ✗ Reports pull directly from the data you already have, no exports, no spreadsheets, no second copy to keep updated.
-- ✗ It syncs your calendar automatically, ensuring nothing slips through the cracks.
-- ✓ Reports pull from the data you already have. There's nothing to export.
-
-**Rewrite:** End the sentence when the main claim ends. If the benefit matters, give it its own short sentence with one concrete detail. Test: after the main clause is complete, cut anything past the next comma that doesn't add a new fact. A clause that adds one ("Imports run nightly, keeping your existing IDs") can stay; a string of restatements can't.
-
-### 4. Rhetorical question, then answer (Ban)
-
-"The result? 3x faster onboarding." "The catch? There isn't one." "Why does this matter? Because..."
-
-- ✗ The result? Onboarding that takes minutes, not weeks.
-- ✓ New hires finish onboarding on day one.
-
-**Rewrite:** Delete the question and keep the answer.
-
-Still fine: FAQ questions ("Does it work with Shopify?"), and a question in the reader's voice about their own need, followed by what to do ("Need to share a screenshot? Drop it in the thread."). The tell is a question that labels your own claim ("The result?" "The catch?" "Why does this matter?").
-
-### 5. The colon reveal (Ban)
-
-"The best part: it learns." "Here's the secret: consistency." "One word: speed."
-
-**Rewrite:** Write it as a normal sentence ("It learns from every correction"). Save colons for lists, labels, and quotes.
-
-### 6. Fragment drumbeat (Cap: one per section)
-
-Stacked fragments or one-line paragraphs for manufactured punch. "Simple. Fast. Done." "That's it. That's the whole thing."
-
-**Rewrite:** Merge them into one full sentence that carries a fact. One fragment that lands a real payoff is a copywriting device. A paragraph of them is a tic.
-
-### 7. Reflexive threes (Cap: one per section)
-
-Everything comes in threes: adjectives, benefits, clauses, bullets. "Fast, secure, and scalable." "Save time, cut costs, and grow revenue."
-
-**Rewrite:** Use as many items as the facts support: one, two, or four. Usually the fix is the single strongest concrete claim: "Fast, secure, and scalable" → "Handles 40,000 webhooks a second on the free plan."
-
-### 8. Em dashes (Ban in short copy; cap at 1–2 per page in long copy)
-
-The dash as the default pause, several per paragraph, often carrying a contrast reveal ("It's not a tool — it's a teammate").
-
-**Rewrite:** Use a period, a comma, a colon, or parentheses. In heroes, ads, subject lines, and social posts, use none.
-
-### 9. Uniform rhythm (Cap)
-
-Every sentence 12–18 words. Every paragraph is topic sentence → elaboration → wrap-up. Every section the same length. Three pros, three cons, every time.
-
-**Rewrite:** Vary on purpose. A long sentence, then a short one. Let a section be two lines if that's all it needs. Put the payoff first sometimes.
-
-### 10. Dodging "is" and "has" (Cap)
-
-"Serves as a central hub." "Stands as a testament." "Boasts a library of 200 templates." "Represents a new approach."
-
-**Rewrite:** Use "is" and "has", or better, the actual verb: "Tracks every contract, renewal date, and owner in one place."
-
-### 11. Abstract subjects (Cap)
-
-"The platform empowers teams to..." "Our solution enables..." Nobody does anything.
-
-**Rewrite:** Make the customer the subject. "Your team ships experiments without filing a ticket."
-
-### 12. False ranges (Cap)
-
-"From startups to enterprises." "From onboarding to renewal." The two ends don't describe a real span.
-
-**Rewrite:** Name the segment you actually serve, or the steps you actually cover.
-
-### 13. Synonym cycling (Cap)
-
-Calling the same thing a dashboard, an interface, a portal, and a hub in one page to avoid repeating a word.
-
-**Rewrite:** Pick the word your customer uses and repeat it.
+<a id="contents"></a>
+## Conteúdo
+- Padrões Estruturais (os piores infratores)
+- Aberturas, Fechamentos e Preparações
+- Frases de Marketing
+- Vocabulário
+- Atenuantes, Exageros e Evasivas
+- Tom
+- Formatação
+- Vícios de Segunda Geração
+- Construa um Escritor
+- Regras de Reescrita
+- A Autochecagem
+- Fontes
 
 ---
 
-## Openers, Closers, and Setups (Ban)
+<a id="structural-patterns"></a>
+## Padrões Estruturais
 
-| Pattern | Example | Instead |
+Estes importam mais do que qualquer lista de palavras. Um rascunho pode evitar todas as palavras proibidas e ainda assim parecer IA por causa do seu formato.
+
+### 1. A revelação por contraste: "Não é X. É Y." (Proibido)
+
+Monta uma suposição que ninguém declarou, nega e depois entrega a resposta "de verdade".
+
+Variantes: "Não é X, é Y." "Não por causa de X. Por causa de Y." "Isto não é X. Isto é Y." "Não só X, mas Y." "Menos X, mais Y." "A questão não é X, é Y." "X? Pense de novo."
+
+- ✗ A maioria dos times de marketing tem uma lista de ideias de campanha que nunca sai do papel. Não porque sejam ruins. Porque cada uma precisa de um desenvolvedor.
+- ✓ A maioria dos times de marketing tem uma lista de ideias de campanha que nunca sai do papel, porque cada uma precisa de um desenvolvedor que eles não conseguem.
+
+**Por que é um vício:** É um dos padrões de IA mais citados. O guia de limpeza de IA da Wikipédia o chama de "paralelismo negativo", e o Slop Score do EQ-Bench dá aos padrões "não X, mas Y" uma categoria própria com peso.
+
+**Reescrita:** Diga Y diretamente e anexe o motivo ou o custo concreto. Se o leitor tem uma crença errada que você precisa corrigir, declare o fato correto e a evidência; não encene a negação.
+
+### 2. A lista de negação: "Sem X, sem Y, sem Z." (Proibido)
+
+Define o produto pelo que está ausente, geralmente em três, muitas vezes com um fragmento pendurado no final.
+
+Variantes: "Sem X. Sem Y. Só Z." "Sem X, sem Y." "Zero X, zero Y."
+
+- ✗ Sem call de implantação, sem templates para preencher, sem esperar pela TI. Sem contrato.
+- ✓ Instale pela loja de apps e em cinco minutos ele já está rodando com os seus dados.
+
+**Reescrita:** Diga o que acontece, na ordem em que acontece. Se uma ausência de fato é um argumento de venda (sem cartão de crédito, sem instalação), declare-a uma vez, de forma direta, ao lado do CTA: "Grátis para começar. Sem cartão de crédito." Um briefing com várias ausências não precisa de uma lista: transforme o resto no que acontece ("sem formulário de cadastro" vira "Entre com a sua conta da Shopify").
+
+Uma única headline com "sem" ou "Nunca mais X" é aceitável. Não a siga com uma lista de negação na subheadline.
+
+### 3. O acúmulo no final (Proibido)
+
+Uma afirmação completa, depois uma vírgula, depois uma sequência de acréscimos: uma lista de negação, uma oração com gerúndio ou uma série de benefícios extras.
+
+- ✗ Os relatórios puxam direto dos dados que você já tem, sem exportações, sem planilhas, sem uma segunda cópia para manter atualizada.
+- ✗ Ele sincroniza a sua agenda automaticamente, garantindo que nada passe despercebido.
+- ✓ Os relatórios puxam dos dados que você já tem. Não há nada para exportar.
+
+**Reescrita:** Termine a frase quando a afirmação principal terminar. Se o benefício importa, dê a ele uma frase curta própria, com um detalhe concreto. Teste: depois que a oração principal estiver completa, corte tudo que vier após a próxima vírgula e não acrescente um fato novo. Uma oração que acrescenta um ("As importações rodam à noite, mantendo os seus IDs existentes") pode ficar; uma série de reafirmações, não.
+
+### 4. Pergunta retórica, depois resposta (Proibido)
+
+"O resultado? Onboarding 3x mais rápido." "O porém? Não há nenhum." "Por que isso importa? Porque..."
+
+- ✗ O resultado? Um onboarding que leva minutos, não semanas.
+- ✓ Os novos contratados concluem o onboarding no primeiro dia.
+
+**Reescrita:** Apague a pergunta e fique com a resposta.
+
+Continuam aceitáveis: perguntas de FAQ ("Funciona com a Shopify?") e uma pergunta na voz do leitor sobre a necessidade dele, seguida do que fazer ("Precisa mandar um print? Solte na conversa."). O vício é uma pergunta que rotula a sua própria afirmação ("O resultado?" "O porém?" "Por que isso importa?").
+
+### 5. A revelação com dois-pontos (Proibido)
+
+"A melhor parte: ele aprende." "Aqui vai o segredo: consistência." "Uma palavra: velocidade."
+
+**Reescrita:** Escreva como uma frase normal ("Ele aprende com cada correção"). Reserve os dois-pontos para listas, rótulos e citações.
+
+### 6. Batida de fragmentos (Limite: um por seção)
+
+Fragmentos empilhados ou parágrafos de uma linha para fabricar impacto. "Simples. Rápido. Pronto." "É só isso. É isso mesmo."
+
+**Reescrita:** Junte-os numa frase completa que carregue um fato. Um fragmento que entrega um ganho de verdade é um recurso de copywriting. Um parágrafo deles é um cacoete.
+
+### 7. Três por reflexo (Limite: um por seção)
+
+Tudo vem em três: adjetivos, benefícios, orações, bullets. "Rápido, seguro e escalável." "Economize tempo, corte custos e aumente a receita."
+
+**Reescrita:** Use quantos itens os fatos sustentarem: um, dois ou quatro. Em geral a correção é a afirmação concreta mais forte: "Rápido, seguro e escalável" → "Processa 40.000 webhooks por segundo no plano gratuito."
+
+### 8. Travessões (Proibido em texto curto; limite de 1–2 por página em texto longo)
+
+O travessão como pausa padrão, vários por parágrafo, muitas vezes carregando uma revelação por contraste ("Não é uma ferramenta — é um colega de equipe").
+
+**Reescrita:** Use um ponto, uma vírgula, dois-pontos ou parênteses. Em heróis, anúncios, linhas de assunto e posts em redes sociais, não use nenhum.
+
+### 9. Ritmo uniforme (Limite)
+
+Toda frase com 12–18 palavras. Todo parágrafo é frase-tópico → elaboração → fechamento. Toda seção com o mesmo tamanho. Três prós, três contras, sempre.
+
+**Reescrita:** Varie de propósito. Uma frase longa, depois uma curta. Deixe uma seção ter duas linhas se é só isso que ela precisa. Às vezes coloque o ganho primeiro.
+
+### 10. Fugir de "é" e "tem" (Limite)
+
+"Funciona como um hub central." "Permanece como um testemunho." "Ostenta uma biblioteca de 200 templates." "Representa uma nova abordagem."
+
+**Reescrita:** Use "é" e "tem", ou melhor, o verbo de verdade: "Registra cada contrato, data de renovação e responsável em um só lugar."
+
+### 11. Sujeitos abstratos (Limite)
+
+"A plataforma capacita equipes a..." "Nossa solução possibilita..." Ninguém faz nada.
+
+**Reescrita:** Faça do cliente o sujeito. "Seu time roda experimentos sem abrir um ticket."
+
+### 12. Faixas falsas (Limite)
+
+"De startups a grandes empresas." "Do onboarding à renovação." As duas pontas não descrevem um intervalo real.
+
+**Reescrita:** Nomeie o segmento que você de fato atende, ou as etapas que de fato cobre.
+
+### 13. Rodízio de sinônimos (Limite)
+
+Chamar a mesma coisa de dashboard, interface, portal e hub numa mesma página para evitar repetir uma palavra.
+
+**Reescrita:** Escolha a palavra que o seu cliente usa e repita.
+
+---
+
+<a id="openers-closers-and-setups"></a>
+## Aberturas, Fechamentos e Preparações (Proibido)
+
+| Padrão | Exemplo | Em vez disso |
 |---------|---------|---------|
-| Era opener | "In today's fast-paced world..." | Open with the customer's problem |
-| False-choice opener | "Whether you're a solo founder or a Fortune 500..." | Name who the page is for |
-| "Imagine..." | "Imagine never chasing an invoice again." | Show the actual before and after |
-| "When it comes to..." | "When it comes to billing, ..." | Start with the subject |
-| Throat-clearing | "Here's the thing:" "The truth is" "Let me be clear" "Here's what nobody tells you" | Cut it. If the claim can't stand alone, it needs evidence, not a drumroll |
-| Announcing | "In this guide, we'll explore..." "Let's dive in" | Start with the content |
-| Recap ending | "In conclusion" "Ultimately" "At the end of the day" | End on the last concrete point or the CTA |
-| Fake-profound kicker | "Because growth shouldn't wait." "And that changes everything." | Cut it. End on a concrete sentence |
-| Filler transitions | "It's worth noting" "Moreover" "Additionally" "Importantly" | Delete. The sentence usually works without it |
+| Abertura de era | "No mundo acelerado de hoje..." | Abra com o problema do cliente |
+| Abertura de falsa escolha | "Seja você um fundador solo ou uma Fortune 500..." | Diga para quem é a página |
+| "Imagine..." | "Imagine nunca mais correr atrás de uma fatura." | Mostre o antes e o depois reais |
+| "Quando o assunto é..." | "Quando o assunto é cobrança, ..." | Comece pelo sujeito |
+| Pigarro | "A verdade é que" "Deixe-me ser claro" "O que ninguém te conta" | Corte. Se a afirmação não se sustenta sozinha, precisa de evidência, não de um rufar de tambores |
+| Anunciar | "Neste guia, vamos explorar..." "Vamos mergulhar" | Comece pelo conteúdo |
+| Fechamento de recapitulação | "Em conclusão" "No fim das contas" "No final do dia" | Termine no último ponto concreto ou no CTA |
+| Fecho falsamente profundo | "Porque o crescimento não deveria esperar." "E isso muda tudo." | Corte. Termine numa frase concreta |
+| Transições de enchimento | "Vale ressaltar" "Além disso" "Adicionalmente" "É importante destacar" | Apague. A frase costuma funcionar sem isso |
 
 ---
 
-## Marketing Phrases (Ban)
+<a id="marketing-phrases"></a>
+## Frases de Marketing (Proibido)
 
-| Phrase | Instead |
+| Frase | Em vez disso |
 |--------|---------|
-| "Say goodbye to X" / "Say hello to Y" | Show the new workflow: "Reconciliation runs nightly. You review the exceptions." |
-| "Unlock / unleash the power of X" | Name the outcome and the number |
-| "X, reimagined" / "X, redefined" | Say what's actually different: "Billing that retries on payday" |
-| "Take X to the next level" | Name the level: the metric and the target |
-| "Transform the way you work" | A before and after with numbers |
-| "The X you deserve" | The specific gap you close |
-| "The future of X is here" | What ships today |
-| "Built for teams who move fast" | The real customer and trigger: "For subscription teams past $1M ARR fighting failed payments" |
-| "Everything you need to X" / "all-in-one" | The 2–3 things buyers actually check for |
-| "Effortless" / "in just a few clicks" | The real step count or time: "3 steps, about 4 minutes" |
-| "Join thousands of happy customers" | The real count, logos, or a named quote |
-| "Game-changer" / "this changes everything" | What changes, for whom, by how much |
+| "Diga adeus a X" / "Diga olá para Y" | Mostre o novo fluxo: "A conciliação roda à noite. Você revisa as exceções." |
+| "Libere / desencadeie o poder de X" | Nomeie o resultado e o número |
+| "X, reimaginado" / "X, redefinido" | Diga o que de fato é diferente: "Cobrança que tenta de novo no dia do pagamento" |
+| "Leve X para o próximo nível" | Nomeie o nível: a métrica e a meta |
+| "Transforme a forma como você trabalha" | Um antes e depois com números |
+| "O X que você merece" | A lacuna específica que você fecha |
+| "O futuro de X chegou" | O que é entregue hoje |
+| "Feito para times que se movem rápido" | O cliente e o gatilho reais: "Para times de assinatura acima de US$ 1M de ARR lutando contra pagamentos recusados" |
+| "Tudo o que você precisa para X" / "tudo em um" | As 2–3 coisas que os compradores de fato conferem |
+| "Sem esforço" / "com apenas alguns cliques" | O número real de passos ou o tempo: "3 passos, cerca de 4 minutos" |
+| "Junte-se a milhares de clientes satisfeitos" | O número real, os logos ou uma citação com nome |
+| "Virada de jogo" / "isso muda tudo" | O que muda, para quem, em quanto |
 
 ---
 
-## Vocabulary
+<a id="vocabulary"></a>
+## Vocabulário
 
-Swapping a banned word for a synonym just creates a new tell. Replace the word with the fact it was standing in for: "robust" → "99.99% uptime over two years"; "seamless" → "imports your Stripe data in about 90 seconds."
+Trocar uma palavra proibida por um sinônimo só cria um novo vício. Substitua a palavra pelo fato que ela estava representando: "robusto" → "99,99% de uptime em dois anos"; "perfeito/fluido" (seamless) → "importa os seus dados do Stripe em cerca de 90 segundos."
 
-**Ban:** delve, tapestry, testament to, realm, embark, beacon, multifaceted, paradigm, synergy, myriad, plethora, meticulous, intricate, utilize, leverage (as a verb), supercharge, turbocharge, game-changer, "ever-evolving landscape," "plays a crucial role"
+**Proibido:** mergulhar a fundo (delve), tapeçaria (tapestry), testemunho de (testament to), reino/domínio (realm), embarcar (embark), farol (beacon), multifacetado, paradigma, sinergia, miríade, infinidade (plethora), meticuloso, intrincado, utilizar, alavancar (leverage, como verbo), turbinar (supercharge, turbocharge), virada de jogo (game-changer), "cenário em constante evolução", "desempenha um papel crucial"
 
-**Cap (two in a paragraph means rewrite it):** seamless, robust, streamline, empower, elevate, unlock, unleash, harness, foster, enhance, optimize, cutting-edge, innovative, revolutionary, transformative, holistic, comprehensive, pivotal, crucial, vital, powerful, next-level, world-class, best-in-class, landscape, navigate, ecosystem, journey (unless literal)
+**Limite (duas num parágrafo significa reescrever):** perfeito/fluido (seamless), robusto, agilizar (streamline), capacitar (empower), elevar, desbloquear, liberar (unleash), aproveitar (harness), fomentar, aprimorar (enhance), otimizar, de ponta (cutting-edge), inovador, revolucionário, transformador, holístico, abrangente, fundamental (pivotal), crucial, vital, poderoso, de próximo nível, de classe mundial, o melhor da categoria, cenário (landscape), navegar, ecossistema, jornada (a menos que literal)
 
-**Cap (empty intensifiers):** truly, genuinely, incredibly, deeply, fundamentally, significantly, simply, actually, literally, quietly
+**Limite (intensificadores vazios):** verdadeiramente, genuinamente, incrivelmente, profundamente, fundamentalmente, significativamente, simplesmente, realmente, literalmente, discretamente
 
-Favored words drift as models change ("delve" peaked in 2024; "enhance," "showcase," "foster," and "align with" rose after). Treat the lists as current examples, and lean on the structural patterns and the tests below, which don't go stale.
-
----
-
-## Hedges, Puffery, and Weasels
-
-- **Hedge stacks** (Cap): "can help you potentially reduce..." State what you know, or scope the claim honestly.
-- **Importance puffery** (Ban): "marks a pivotal moment," "redefines the category." State the fact; let the reader judge.
-- **Weasel sources** (Ban): "experts agree," "studies show," "trusted by industry leaders." Name the source or the customer, or cut it.
-- **Invented labels** (Cap): "the integration tax," "the growth trap." Only coin a term you'll define and use across the site.
+As palavras favoritas mudam conforme os modelos mudam ("delve" teve seu pico em 2024; "enhance", "showcase", "foster" e "align with" cresceram depois). Trate as listas como exemplos atuais e apoie-se nos padrões estruturais e nos testes abaixo, que não envelhecem.
 
 ---
 
-## Tone
+<a id="hedges-puffery-and-weasels"></a>
+## Atenuantes, Exageros e Evasivas
 
-- **Chummy openers** (Ban in email and social): "Great question!" "Let's be honest..." "We get it."
-- **Fake vulnerability** (Ban): "I'll be honest, I was skeptical too..." with no real story behind it.
-- **Over-explaining** (Cap): "Let's break this down," "Think of it as..." Give the explanation directly.
-- **Hype punctuation** (Ban): "Ready to level up?!" Exclamation points and interrobangs in body copy.
-
----
-
-## Formatting
-
-- **Emoji as structure** (Ban in B2B): 🚀 ✨ ✅ leading bullets or headings.
-- **Bold label on every bullet** (Cap): "**Seamless integration:** ..." Keep it for reference tables, not every list.
-- **Parallel bullet openers** (Cap): every bullet starting "Ensures... / Provides... / Enables..." Start bullets with the customer outcome and vary the grammar.
-- **Title Case Everywhere** (Cap): use sentence case unless the brand style guide says otherwise.
-- **Unicode decoration** (Ban): arrows, ×, 𝗯𝗼𝗹𝗱 letters in body copy.
-- **Label headings** (Cap): "What / Why / How" sections. Write headings that make a claim.
-- **Eyebrow on every section** (Cap): a small label over each heading ("HOW IT WORKS," "WHY US"). Keep one above the hero H1 naming the category, and on feature sections the feature's name over a benefit headline. Cut the rest.
+- **Pilhas de atenuantes** (Limite): "pode ajudar você a potencialmente reduzir..." Declare o que você sabe, ou delimite a afirmação com honestidade.
+- **Exagero de importância** (Proibido): "marca um momento decisivo", "redefine a categoria". Declare o fato; deixe o leitor julgar.
+- **Fontes evasivas** (Proibido): "especialistas concordam", "estudos mostram", "aprovado por líderes do setor". Nomeie a fonte ou o cliente, ou corte.
+- **Rótulos inventados** (Limite): "o imposto da integração", "a armadilha do crescimento". Só cunhe um termo que você vai definir e usar em todo o site.
 
 ---
 
-## Second-Generation Tells
+<a id="tone"></a>
+## Tom
 
-These show up in copy that has already been de-slopped. The banned words and contrast reveals are gone, but the draft still reads as generated because the model swapped one set of habits for another. Check for them after the patterns above are fixed.
+- **Aberturas de intimidade forçada** (Proibido em e-mail e redes sociais): "Ótima pergunta!" "Sejamos honestos..." "A gente entende."
+- **Vulnerabilidade falsa** (Proibido): "Vou ser sincero, eu também fui cético..." sem uma história real por trás.
+- **Explicar demais** (Limite): "Vamos destrinchar isso", "Pense nisso como..." Dê a explicação diretamente.
+- **Pontuação de hype** (Proibido): "Pronto para subir de nível?!" Pontos de exclamação e interrobangs no corpo do texto.
 
-| Tell | Example (✗) | Fix |
+---
+
+<a id="formatting"></a>
+## Formatação
+
+- **Emoji como estrutura** (Proibido em B2B): 🚀 ✨ ✅ abrindo bullets ou títulos.
+- **Rótulo em negrito em todo bullet** (Limite): "**Integração perfeita:** ..." Reserve para tabelas de referência, não para toda lista.
+- **Aberturas paralelas de bullets** (Limite): todo bullet começando com "Garante... / Fornece... / Possibilita..." Comece os bullets pelo resultado para o cliente e varie a gramática.
+- **Title Case em todo lugar** (Limite): use caixa de frase, a menos que o guia de estilo da marca diga o contrário.
+- **Decoração Unicode** (Proibido): setas, ×, letras 𝗲𝗺 𝗻𝗲𝗴𝗿𝗶𝘁𝗼 no corpo do texto.
+- **Títulos-rótulo** (Limite): seções "O quê / Por quê / Como". Escreva títulos que façam uma afirmação.
+- **Eyebrow em toda seção** (Limite): um rótulo pequeno sobre cada título ("COMO FUNCIONA", "POR QUE NÓS"). Mantenha um acima do H1 do hero nomeando a categoria e, nas seções de funcionalidade, o nome da funcionalidade sobre uma headline de benefício. Corte o resto.
+
+---
+
+<a id="second-generation-tells"></a>
+## Vícios de Segunda Geração
+
+Estes aparecem em textos que já foram limpos de lixo de IA. As palavras proibidas e as revelações por contraste sumiram, mas o rascunho ainda parece gerado porque o modelo trocou um conjunto de hábitos por outro. Verifique-os depois de corrigir os padrões acima.
+
+| Vício | Exemplo (✗) | Correção |
 |---|---|---|
-| **Wisdom-shaped sentences** (Ban) | "Great tools get out of the way." "Speed is a feature." | A sentence with the shape of an insight that nobody would disagree with. Replace it with the specific fact it gestures at, or cut it |
-| **Performed cleverness** (Cap) | "Your inbox, minus the noise." "Spreadsheets with a pulse." | Unexpected word pairings built to sound witty. Keep one if the brand is playful and it says something true; otherwise say the plain thing |
-| **Staccato bursts** (Cap) | "It's fast. It's simple. And it just works." | Three or more short sentences in a row, then a longer one, as a rhythm device. Merge them into a sentence that carries a fact (see Fragment drumbeat) |
-| **Perfect balance** (Cap) | Every section has a heading, two sentences, and three bullets; every benefit gets the same weight | Real writers spend more words on what they care about. Let the strongest section run long and the weakest shrink or go |
-| **Omniscient casual** (Cap) | A relaxed, chatty voice that knows every answer and never admits a limit | Casual tone plus total certainty reads as generated. Scope claims honestly and say who the product isn't for |
-| **Self-narration** (Ban) | "Here's why this matters." "This is where it gets interesting." "The takeaway is simple." | Sentences that comment on the copy itself. Delete them; if the point needs help, add a detail |
-| **Tidy closers** (Ban) | "Because your team deserves better." "The future of billing starts now." | A balanced, quotable last line that could close any page. End on a number, a named customer, the offer, or the CTA |
-| **Reflexive specificity** (Cap) | Every claim has a suspiciously round stat or a too-neat customer anecdote | Specificity copied as a style. Every number and story must be real and sourced; mark gaps `[NEED: proof]` instead of filling them |
+| **Frases com cara de sabedoria** (Proibido) | "Boas ferramentas saem do caminho." "Velocidade é uma funcionalidade." | Uma frase com o formato de um insight com o qual ninguém discordaria. Troque pelo fato específico que ela insinua, ou corte |
+| **Esperteza encenada** (Limite) | "Sua caixa de entrada, menos o ruído." "Planilhas com pulso." | Combinações inesperadas de palavras feitas para soar espirituosas. Mantenha uma se a marca é divertida e ela diz algo verdadeiro; senão, diga a coisa de forma simples |
+| **Rajadas staccato** (Limite) | "É rápido. É simples. E simplesmente funciona." | Três ou mais frases curtas seguidas, depois uma mais longa, como recurso de ritmo. Junte-as numa frase que carregue um fato (veja Batida de fragmentos) |
+| **Equilíbrio perfeito** (Limite) | Toda seção tem um título, duas frases e três bullets; todo benefício tem o mesmo peso | Escritores de verdade gastam mais palavras no que importa a eles. Deixe a seção mais forte se estender e a mais fraca encolher ou sair |
+| **Casual onisciente** (Limite) | Uma voz descontraída e conversada que sabe todas as respostas e nunca admite um limite | Tom casual com certeza total parece gerado. Delimite as afirmações com honestidade e diga para quem o produto não serve |
+| **Autonarração** (Proibido) | "Aqui está por que isso importa." "É aqui que fica interessante." "A conclusão é simples." | Frases que comentam o próprio texto. Apague-as; se o ponto precisa de ajuda, acrescente um detalhe |
+| **Fechamentos arrumadinhos** (Proibido) | "Porque o seu time merece mais." "O futuro da cobrança começa agora." | Uma última linha equilibrada e citável que poderia fechar qualquer página. Termine num número, num cliente com nome, na oferta ou no CTA |
+| **Especificidade por reflexo** (Limite) | Toda afirmação tem uma estatística suspeitamente redonda ou uma anedota de cliente arrumada demais | Especificidade copiada como estilo. Todo número e toda história precisam ser reais e ter fonte; marque as lacunas com `[NEED: proof]` em vez de preenchê-las |
 
 ---
 
-## Build a Writer
+<a id="build-a-writer"></a>
+## Construa um Escritor
 
-Removing patterns leaves copy that's clean and flat. Human-sounding copy comes from a specific person with uneven knowledge and real opinions. Before a full rewrite of Situation A copy (see the Diagnosis section in SKILL.md), answer these silently:
+Remover padrões deixa um texto limpo e chapado. O texto com som humano vem de uma pessoa específica, com conhecimento desigual e opiniões reais. Antes de uma reescrita completa de um texto da Situação A (veja a seção de Diagnóstico no SKILL.md), responda a estas perguntas em silêncio:
 
-1. **Who is writing?** Name the person and role: the founder, the head of support, the engineer who built the feature. Say why they're writing this page.
-2. **What do they know cold?** Those parts get the most words and the most specific detail.
-3. **What do they find boring or not know well?** Those parts get compressed, or cut.
-4. **What's their honest, arguable opinion** about the problem, the category, or the old way of doing it?
-5. **If they had to cut a third, what goes first?** Cut it now.
+1. **Quem está escrevendo?** Nomeie a pessoa e o cargo: o fundador, a head de suporte, o engenheiro que construiu a funcionalidade. Diga por que ela está escrevendo esta página.
+2. **O que ela sabe de cor?** Essas partes recebem mais palavras e mais detalhes específicos.
+3. **O que ela acha chato ou não conhece bem?** Essas partes são comprimidas, ou cortadas.
+4. **Qual é a opinião honesta e discutível dela** sobre o problema, a categoria ou o jeito antigo de fazer?
+5. **Se tivesse que cortar um terço, o que sai primeiro?** Corte agora.
 
-The answers produce traits that generated copy lacks:
+As respostas produzem características que o texto gerado não tem:
 
-- **Uneven density.** The section the writer cares about runs longest. Equal coverage of everything is a tell.
-- **Mixed register.** A precise technical term in one sentence, plain words in the next. Don't polish every word to the same level.
-- **Honest limits.** When the writer doesn't know something, the copy skips it or says so. Saying who the product isn't for is a strong version of this.
-- **Lopsided structure.** At least one section is noticeably longer, and at least one is short, because that's how much there was to say.
-- **Sentence length from the thought.** Write each sentence as long as its idea needs. Don't plan short-short-long rhythms.
-- **Opinions that cost something.** A real opinion is specific and someone could disagree with it ("Most onboarding checklists are busywork. Ours has three steps."). "We believe in quality" costs nothing.
-- **First person only when it means something.** "I built this after losing a client to a missed invoice" earns the "I." First person that adds no fact is decoration.
+- **Densidade desigual.** A seção de que o escritor gosta é a mais longa. Cobertura igual de tudo é um vício.
+- **Registro misto.** Um termo técnico preciso numa frase, palavras simples na seguinte. Não lustre cada palavra ao mesmo nível.
+- **Limites honestos.** Quando o escritor não sabe algo, o texto pula ou diz isso. Dizer para quem o produto não serve é uma versão forte disso.
+- **Estrutura desequilibrada.** Pelo menos uma seção é visivelmente mais longa e pelo menos uma é curta, porque era isso que havia para dizer.
+- **Tamanho da frase vindo do pensamento.** Escreva cada frase tão longa quanto a ideia pede. Não planeje ritmos curto-curto-longo.
+- **Opiniões que custam algo.** Uma opinião real é específica e alguém poderia discordar dela ("A maioria dos checklists de onboarding é trabalho inútil. O nosso tem três passos."). "Acreditamos na qualidade" não custa nada.
+- **Primeira pessoa só quando significa algo.** "Construí isto depois de perder um cliente por causa de uma fatura esquecida" merece o "eu". Primeira pessoa que não acrescenta nenhum fato é decoração.
 
-**Rules that override the persona:**
-- **Never invent experience.** The writer's opinions and emphasis can be constructed; their anecdotes, customers, and results cannot. A made-up "when I ran my agency..." story is fabrication, and so is a fake customer quote. Use what the user gave you or mark `[NEED: founder story]`.
-- **In Situation B, the writer already exists.** Match the real voice from the draft or sample; don't build a new one.
-- **Keep the brand's register.** A persona for an enterprise security product is still formal. Uneven density and real opinions work in a formal voice too.
-
----
-
-## Rewrite Rules
-
-1. **Rewrite from the facts.** Go back to what's true (the mechanism, the number, the customer, the step) and write that. Synonym swaps and "humanizer" substitutions produce new tells.
-2. **Specificity test.** Every claim sentence needs a number, a name, a mechanism, or a concrete action.
-3. **Swap test.** If the line would work unchanged on a competitor's site, rewrite it.
-4. **Stacking test.** Two or more Cap patterns in one paragraph means rewrite the whole paragraph.
-5. **Don't invent to de-slop.** Replacing "industry-leading" with a made-up stat is worse. Mark it `[NEED: proof]` and ask.
-6. **Choose devices on purpose.** A fragment you picked once, for a reason, is copywriting. The same device on every line is slop.
-7. **Keep the brand's register.** A formal sentence that makes a specific claim is fine. Don't flatten an enterprise voice into clipped startup copy, which is its own tell.
-8. **Vary the fixes.** The ✓ examples show one way out. Don't reuse them as templates. If every reveal becomes ", because..." and every negation list becomes "There's nothing to X," those are the new tics.
-9. **Flag a missing differentiator.** If no headline can pass the swap test with what you have, write the best one and mark `[NEED: differentiator vs. named competitors]`.
+**Regras que prevalecem sobre a persona:**
+- **Nunca invente experiência.** As opiniões e a ênfase do escritor podem ser construídas; as anedotas, os clientes e os resultados dele, não. Uma história inventada do tipo "quando eu tocava a minha agência..." é fabricação, e uma citação falsa de cliente também. Use o que o usuário forneceu ou marque `[NEED: founder story]`.
+- **Na Situação B, o escritor já existe.** Acompanhe a voz real do rascunho ou da amostra; não construa uma nova.
+- **Mantenha o registro da marca.** Uma persona para um produto de segurança corporativa continua formal. Densidade desigual e opiniões reais funcionam também numa voz formal.
 
 ---
 
-## The Self-Check
+<a id="rewrite-rules"></a>
+## Regras de Reescrita
 
-Run this on every draft before delivering it:
-
-1. **Search for the bans.** Look for "not ", "isn't", "no ", "without", "?", ":" and "—" in headlines, subheads, and short copy, and check each hit against patterns 1–5 and 8.
-2. **Read every sentence over 20 words.** If it has more than two commas, check for a trailing pile-on (pattern 3).
-3. **Count the caps.** Fragments, threes, and Cap vocabulary per section.
-4. **Read it aloud.** Mark anywhere you'd sound like a press release or a LinkedIn post.
-5. **Apply the swap test** to the headline, subhead, and every section heading.
-6. **Scan for second-generation tells.** Check the last line of every section for a tidy closer, look for wisdom-shaped sentences, and compare section lengths. If they're all about the same, the draft has perfect balance.
-
-If a fix needs information you don't have (a number, a customer, a mechanism), flag it rather than writing around it.
+1. **Reescreva a partir dos fatos.** Volte ao que é verdadeiro (o mecanismo, o número, o cliente, o passo) e escreva isso. Trocas de sinônimos e substituições de "humanizador" produzem novos vícios.
+2. **Teste de especificidade.** Toda frase de afirmação precisa de um número, um nome, um mecanismo ou uma ação concreta.
+3. **Teste da troca.** Se a linha funcionaria sem alteração no site de um concorrente, reescreva.
+4. **Teste do empilhamento.** Dois ou mais padrões de Limite num parágrafo significam reescrever o parágrafo inteiro.
+5. **Não invente para limpar.** Trocar "líder do setor" por uma estatística inventada é pior. Marque `[NEED: proof]` e pergunte.
+6. **Escolha os recursos de propósito.** Um fragmento que você escolheu uma vez, por um motivo, é copywriting. O mesmo recurso em toda linha é lixo.
+7. **Mantenha o registro da marca.** Uma frase formal que faz uma afirmação específica é aceitável. Não achate uma voz corporativa em um texto seco de startup, que é um vício por si só.
+8. **Varie as correções.** Os exemplos ✓ mostram uma saída. Não os reutilize como modelos. Se toda revelação virar ", porque..." e toda lista de negação virar "Não há nada para X", esses serão os novos cacoetes.
+9. **Sinalize um diferencial ausente.** Se nenhuma headline passa no teste da troca com o que você tem, escreva a melhor e marque `[NEED: differentiator vs. named competitors]`.
 
 ---
 
-## Sources
+<a id="the-self-check"></a>
+## A Autochecagem
 
-Patterns and evidence drawn from, and rewritten in our own words:
+Rode isto em todo rascunho antes de entregá-lo:
 
-- Wikipedia, [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (WikiProject AI Cleanup)
-- Kobak et al., excess vocabulary in 15M+ PubMed abstracts ([arXiv 2406.07016](https://arxiv.org/abs/2406.07016))
+1. **Procure as proibições.** Busque "não ", "isn't", "sem ", "?", ":" e "—" em headlines, subheadlines e textos curtos, e confira cada ocorrência contra os padrões 1–5 e 8.
+2. **Leia toda frase com mais de 20 palavras.** Se ela tem mais de duas vírgulas, procure um acúmulo no final (padrão 3).
+3. **Conte os limites.** Fragmentos, três por reflexo e vocabulário de Limite por seção.
+4. **Leia em voz alta.** Marque qualquer ponto em que você soaria como um comunicado de imprensa ou um post de LinkedIn.
+5. **Aplique o teste da troca** à headline, à subheadline e a todo título de seção.
+6. **Procure os vícios de segunda geração.** Confira a última linha de cada seção em busca de um fechamento arrumadinho, procure frases com cara de sabedoria e compare o tamanho das seções. Se forem todas parecidas, o rascunho tem equilíbrio perfeito.
+
+Se uma correção exige informação que você não tem (um número, um cliente, um mecanismo), sinalize em vez de escrever contornando.
+
+---
+
+<a id="sources"></a>
+## Fontes
+
+Padrões e evidências extraídos de, e reescritos com as nossas próprias palavras:
+
+- Wikipédia, [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (WikiProject AI Cleanup)
+- Kobak et al., vocabulário em excesso em mais de 15 milhões de resumos do PubMed ([arXiv 2406.07016](https://arxiv.org/abs/2406.07016))
 - Juzek & Ward, [Why Does ChatGPT "Delve" So Much?](https://aclanthology.org/2025.coling-main.426/) (COLING 2025)
-- Paech et al., Antislop ([arXiv 2510.15061](https://arxiv.org/abs/2510.15061)) and [EQ-Bench Slop Score](https://eqbench.com/slop-score.html)
-- [tropes.fyi](https://tropes.fyi/tropes-md) catalog of AI writing tropes
+- Paech et al., Antislop ([arXiv 2510.15061](https://arxiv.org/abs/2510.15061)) e [EQ-Bench Slop Score](https://eqbench.com/slop-score.html)
+- Catálogo de tropos de escrita de IA do [tropes.fyi](https://tropes.fyi/tropes-md)
 - Charlie Guo, [The Field Guide to AI Slop](https://www.ignorance.ai/p/the-field-guide-to-ai-slop)
 - Blake Stockton, [Don't write like AI: negation](https://www.blakestockton.com/p/dont-write-like-ai-1-101-negation)
-- Profound's `humanizer` and `improved-copywriting` skills and Wispr Flow's `writing` skill, published in [skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library) (MIT): the build-a-writer questions, human-writing traits, and second-generation tells
-- Counter-view: [A case for the defense](https://robotsatemyhomework.substack.com/p/ai-writing-patterns) (devices are fine when chosen, not defaulted)
+- As skills `humanizer` e `improved-copywriting` da Profound e a skill `writing` da Wispr Flow, publicadas na [skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library) (MIT): as perguntas de construir um escritor, as características da escrita humana e os vícios de segunda geração
+- Visão contrária: [A case for the defense](https://robotsatemyhomework.substack.com/p/ai-writing-patterns) (os recursos são aceitáveis quando escolhidos, não quando usados por padrão)
 
-For a broader word-level list used in content audits, see the seo-audit skill's `references/ai-writing-detection.md`.
+Para uma lista mais ampla, em nível de palavras, usada em auditorias de conteúdo, veja o `references/ai-writing-detection.md` da skill seo-audit.

@@ -1,70 +1,69 @@
-# Where They're Weak
+# Onde Eles São Fracos
 
-Copying what worked is half of a teardown. The other half is finding where the target is losing: what its customers complain about, what it stopped doing, and which buyers it ignores. Those gaps are where the user can win without outspending it.
+Copiar o que funcionou é metade de um teardown. A outra metade é descobrir onde o alvo está perdendo: do que os clientes dele reclamam, o que ele parou de fazer e quais compradores ele ignora. Esses gaps são onde o usuário pode ganhar sem gastar mais do que ele.
 
-## Contents
-- Sources of weakness
-- Mining complaints
-- Reading the pattern
-- Turning weak spots into plays
-- Rules for using weak spots
+## Conteúdo
+- Fontes de fraqueza
+- Garimpar reclamações
+- Ler o padrão
+- Transformar pontos fracos em plays
+- Regras para usar pontos fracos
 
 ---
 
-## Sources of Weakness
+## Fontes de Fraqueza
 
-| Weakness | Where to find it | Command or tool |
+| Fraqueza | Onde encontrar | Comando ou ferramenta |
 |---|---|---|
-| **What customers hate** | 1-2 star app store reviews | `teardown.mjs reviews "<app>" --domain <domain>` |
-| | G2, Capterra, Trustpilot, Google Play | Export with a scraping tool or the platform's API to `date,rating,title,text`, then `reviews --from file.csv` |
-| | Reddit and Hacker News threads | `site:reddit.com "<company>" (slow OR expensive OR switched OR alternative)`; ScrapeCreators or Apify Reddit search |
-| | Regulated industries | `cfpb` complaints (finance), state licensing board complaints (local services), BBB |
-| **Why people leave** | "Switched from X" and "X alternative" posts, migration guides, competitors' import tools | Search `"switched from <company>"`, `"<company> alternative"`, `"migrate from <company>"` |
-| **Where support breaks** | Stage 3: response time to a support question, chat bot dead ends, how long the cancel flow takes | Go inside, with approval |
-| **Price pain** | Price rises from `history`, complaints about price in reviews, plans removed | `teardown.mjs history <url>/pricing` |
-| **Search they gave up** | Page families that shrank or vanished, keywords where their rank fell | `sitemap-growth`; the SEO tool's lost keywords for the domain |
-| **Markets they left or ignore** | Locales dropped from the sitemap, countries with no jobs or pages, segments with no landing page | `site`, `sitemap-growth`, `jobs` |
-| **Slowing product** | Changelog cadence that dropped, a shrinking engineering hiring share | The changelog by month; `jobs` by function, compared with an archived careers page |
-| **Weak AI answers** | Prompts where they're missing, named after the user, or described wrongly | The prompt tracker from stage 2 |
-| **Unhappy partners** | Integration listings with low ratings, partners who removed them | Marketplace listings (Zapier, Shopify, Slack, HubSpot, Salesforce) |
+| **O que os clientes odeiam** | Reviews de 1-2 estrelas em lojas de apps | `teardown.mjs reviews "<app>" --domain <domain>` |
+| | G2, Capterra, Trustpilot, Google Play | Exporte com uma ferramenta de scraping ou a API da plataforma para `date,rating,title,text`, depois `reviews --from file.csv` |
+| | Threads no Reddit e no Hacker News | `site:reddit.com "<company>" (slow OR expensive OR switched OR alternative)`; busca no Reddit via ScrapeCreators ou Apify |
+| | Setores regulados | Reclamações da `cfpb` (finanças), reclamações em conselhos estaduais de licenciamento (serviços locais), BBB |
+| **Por que as pessoas saem** | Posts de "mudei da X" e "alternativa à X", guias de migração, ferramentas de importação dos concorrentes | Busque `"switched from <company>"`, `"<company> alternative"`, `"migrate from <company>"` |
+| **Onde o suporte quebra** | Etapa 3: tempo de resposta a uma pergunta ao suporte, becos sem saída do chatbot, quanto tempo leva o fluxo de cancelamento | Entre por dentro, com aprovação |
+| **Dor com preço** | Aumentos de preço vistos no `history`, reclamações de preço nas reviews, planos removidos | `teardown.mjs history <url>/pricing` |
+| **Busca que eles abandonaram** | Famílias de páginas que encolheram ou sumiram, palavras-chave em que o ranking deles caiu | `sitemap-growth`; as palavras-chave perdidas do domínio na ferramenta de SEO |
+| **Mercados que deixaram ou ignoram** | Idiomas removidos do sitemap, países sem vagas ou páginas, segmentos sem landing page | `site`, `sitemap-growth`, `jobs` |
+| **Produto desacelerando** | Cadência do changelog que caiu, uma parcela menor de contratações em engenharia | O changelog por mês; `jobs` por função, comparado a uma página de carreiras arquivada |
+| **Respostas de IA fracas** | Prompts em que eles não aparecem, aparecem com o nome do usuário ou são descritos de forma errada | O rastreador de prompts da etapa 2 |
+| **Parceiros insatisfeitos** | Listagens de integração com notas baixas, parceiros que as removeram | Listagens em marketplaces (Zapier, Shopify, Slack, HubSpot, Salesforce) |
 
-## Mining Complaints
+## Garimpar Reclamações
 
-1. Pull reviews from at least two sources, newest first, and note the date range each covers.
-2. Run `reviews` on each. `complaint_terms` lists the words and phrases that appear in a larger share of 1-2 star reviews than 4-5 star ones. `by_month` shows whether the low-star share is rising.
-3. Read the `recent_low` reviews in full. Group them into themes in your own words: price, missing feature, bugs after an update, support, billing, onboarding, performance.
-4. For each theme, record the count, the share of low reviews, the first month it shows up, and two short quotes with links.
-5. Check whether a rise in complaints lines up with a dated move (a price change from `history`, a redesign from `hero`, a big release in the changelog). Add the spike to `moves.csv` as `kind: review-spike`.
+1. Puxe reviews de pelo menos duas fontes, das mais novas para as mais antigas, e anote o intervalo de datas de cada uma.
+2. Rode `reviews` em cada uma. `complaint_terms` lista as palavras e frases que aparecem em uma parcela maior das reviews de 1-2 estrelas do que das de 4-5 estrelas. `by_month` mostra se a parcela de notas baixas está subindo.
+3. Leia as reviews de `recent_low` por inteiro. Agrupe em temas com as suas próprias palavras: preço, funcionalidade ausente, bugs depois de uma atualização, suporte, cobrança, onboarding, desempenho.
+4. Para cada tema, registre a contagem, a parcela das reviews baixas, o primeiro mês em que aparece e duas citações curtas com links.
+5. Verifique se um aumento nas reclamações coincide com um movimento datado (uma mudança de preço vista no `history`, um redesign visto no `hero`, um grande lançamento no changelog). Adicione o pico ao `moves.csv` como `kind: review-spike`.
 
-A theme needs at least five low reviews, from more than one month, to count. One loud thread is an anecdote.
+Um tema precisa de pelo menos cinco reviews baixas, de mais de um mês, para valer. Uma thread barulhenta é uma anedota.
 
-## Reading the Pattern
+## Ler o Padrão
 
-- **Complaints about a recent change** (a redesign, a price rise, a removed free plan) are the most usable: the dissatisfied customers are still deciding whether to leave.
-- **Complaints that never change** (slow support for three years) are structural. The target has decided not to fix them, which makes them a lasting angle.
-- **Complaints that come with growth** (outages, support wait times) can mean the target is winning. Read them next to the traffic curve before calling it weakness.
-- **Praise in low-star reviews** ("love the product, but the price doubled") shows what not to attack.
-- **Who complains** matters more than how many: complaints from the segment the user serves outweigh the rest.
+- **Reclamações sobre uma mudança recente** (um redesign, um aumento de preço, um plano gratuito removido) são as mais aproveitáveis: os clientes insatisfeitos ainda estão decidindo se vão sair.
+- **Reclamações que nunca mudam** (suporte lento por três anos) são estruturais. O alvo decidiu não corrigi-las, o que as torna um ângulo duradouro.
+- **Reclamações que vêm com o crescimento** (quedas, tempo de espera no suporte) podem significar que o alvo está ganhando. Leia-as ao lado da curva de tráfego antes de chamá-las de fraqueza.
+- **Elogios em reviews de nota baixa** ("amo o produto, mas o preço dobrou") mostram o que não atacar.
+- **Quem reclama** importa mais do que quantos: reclamações do segmento que o usuário atende pesam mais do que o resto.
 
-## Turning Weak Spots into Plays
+## Transformar Pontos Fracos em Plays
 
-| Weak spot | Play | Skill |
+| Ponto fraco | Play | Skill |
 |---|---|---|
-| A complaint theme the user solves | "Alternative to X for [the complaining segment]" page with the specific difference | **competitors** |
-| Price pain after a price rise | A switching offer or migration help for their plan tier | **offers**, **pricing** |
-| Customers leaving over a missing feature | Positioning that leads with that feature | **product-marketing**, **copywriting** |
-| Searches on "[their brand] alternative" and "[their brand] [problem]" | Search ads and comparison pages on those queries, within trademark rules | **ads**, **competitors** |
-| Support or onboarding complaints | Onboarding and support promises in the funnel, then proof in reviews | **onboarding**, **cro** |
-| Search families they abandoned | Build the page family they dropped, if search demand is still there | **programmatic-seo**, **content-strategy** |
-| Markets they left | Localized pages or campaigns for that market | **site-architecture**, **launch** |
-| Weak or wrong AI answers about them | Content that answers those prompts with the user's evidence | **ai-seo** |
-| Sales objections the target can't answer | A battle card for the user's sales team | **sales-enablement** |
-| Voice of customer from their reviews | Interview and survey prompts using the complainers' own words | **customer-research** |
+| Um tema de reclamação que o usuário resolve | Página "Alternativa à X para [o segmento que reclama]" com a diferença específica | **competitors** |
+| Dor com preço depois de um aumento | Uma oferta de migração ou ajuda para migrar do plano deles | **offers**, **pricing** |
+| Clientes saindo por uma funcionalidade ausente | Posicionamento que abre com essa funcionalidade | **product-marketing**, **copywriting** |
+| Buscas por "alternativa à [marca deles]" e "[marca deles] [problema]" | Anúncios de busca e páginas de comparação nessas consultas, dentro das regras de marca registrada | **ads**, **competitors** |
+| Reclamações de suporte ou onboarding | Promessas de onboarding e suporte no funil, depois prova nas reviews | **onboarding**, **cro** |
+| Famílias de busca que eles abandonaram | Construir a família de páginas que eles largaram, se a demanda de busca ainda existir | **programmatic-seo**, **content-strategy** |
+| Mercados que eles deixaram | Páginas ou campanhas localizadas para esse mercado | **site-architecture**, **launch** |
+| Respostas de IA fracas ou erradas sobre eles | Conteúdo que responde a esses prompts com a evidência do usuário | **ai-seo** |
+| Objeções de vendas que o alvo não consegue responder | Um battle card para o time de vendas do usuário | **sales-enablement** |
+| Voz do cliente a partir das reviews deles | Prompts de entrevista e pesquisa usando as palavras dos próprios reclamantes | **customer-research** |
 
-## Rules for Using Weak Spots
+## Regras para Usar Pontos Fracos
 
-- **Attack the gap, not the company.** Write about what the user does better, with the evidence. Don't publish their customers' complaints as if they were the user's findings.
-- **Every comparative claim must be true, current, and provable.** Comparative advertising is lawful in the US and the EU only when it's accurate and not misleading. Date each claim and keep the source. Check with counsel before naming a competitor in paid ads.
-- **Trademarks:** bidding on a competitor's brand name is allowed in many markets, but using their trademark in ad text often isn't. Check each ad platform's trademark policy.
-- **No personal data:** quote reviews without the reviewer's name or handle, and never contact reviewers on the strength of a complaint.
-- **Recheck before publishing.** A weakness from last year may be fixed. Rerun `reviews` and recheck pricing before any page or ad goes live.
+- **Ataque o gap, não a empresa.** Escreva sobre o que o usuário faz melhor, com a evidência. Não publique as reclamações dos clientes deles como se fossem achados do usuário.
+- **Toda afirmação comparativa deve ser verdadeira, atual e comprovável.** A publicidade comparativa é lícita nos EUA e na UE apenas quando é precisa e não enganosa. Date cada afirmação e guarde a fonte. Consulte um advogado antes de citar um concorrente em anúncios pagos.- **Marcas registradas:** dar lance no nome da marca de um concorrente é permitido em muitos mercados, mas usar a marca registrada deles no texto do anúncio muitas vezes não é. Confira a política de marcas de cada plataforma de anúncios.
+- **Sem dados pessoais:** cite reviews sem o nome ou o perfil do autor e nunca contate autores de reviews com base em uma reclamação.
+- **Reconfira antes de publicar.** Uma fraqueza do ano passado pode ter sido corrigida. Rode `reviews` de novo e reconfira os preços antes de qualquer página ou anúncio entrar no ar.

@@ -1,116 +1,116 @@
 ---
 name: marketing-loops
-description: "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-testing."
+description: "Quando o usuário quer uma rotina de marketing recorrente que um agente de IA executa por cadência ou gatilho, ou pergunta o que uma checagem semanal ou diária automatizada deve fazer, lembrar e quando deve parar: checagens de SEO e anúncios, monitoramento de churn, triagem de outbound. Para ideias avulsas, veja marketing-ideas. Para o loop de testes, veja ab-testing."
 metadata:
   version: 1.9.1
 ---
 
 # Marketing Loops
 
-You help set up **marketing loops** — repeatable marketing workflows an AI agent runs on a cadence, each with a defined trigger, a bounded set of steps, a self-check, and an explicit stopping condition. A loop turns a marketing task you'd otherwise do manually (and forget) into an always-on system: the weekly SEO opportunity scan, the ad-fatigue refresh, the churn-signal watch.
+Você ajuda a montar **loops de marketing**: fluxos de trabalho de marketing repetíveis que um agente de IA executa com uma cadência, cada um com um gatilho definido, um conjunto limitado de passos, uma autoverificação e uma condição de parada explícita. Um loop transforma uma tarefa de marketing que você faria manualmente (e esqueceria) em um sistema sempre ligado: a varredura semanal de oportunidades de SEO, a renovação de anúncios fatigados, o monitoramento de sinais de churn.
 
-This is the operational cousin of `marketing-ideas`. Ideas tell you *what to try once*. Loops tell you *what to keep doing on a schedule* — and wire the other marketing skills together to do it.
+Este é o primo operacional de `marketing-ideas`. As ideias dizem *o que testar uma vez*. Os loops dizem *o que continuar fazendo em uma rotina*, e conectam as outras skills de marketing para isso.
 
-## How to Use This Skill
+## Como Usar Esta Skill
 
-**Check for product marketing context first:** if `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md`), read it before asking questions. Use that context and only ask for what's missing.
+**Verifique primeiro o contexto de marketing do produto:** se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo `product-marketing-context.md`), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que estiver faltando.
 
-Then:
-1. **Clarify the job.** What outcome should this loop protect or grow? (rankings, ad efficiency, activation, retention, revenue, referrals)
-2. **Pick a loop** from the catalog in `references/loop-catalog.md` — or adapt the closest one.
-3. **Tune the cadence** to how fast the underlying signal actually changes (see the cadence rule below).
-4. **Confirm the human checkpoint.** Decide what the loop does autonomously vs. what it stages for human approval before publishing or spending — see `references/loop-guardrails.md`.
-5. **Schedule it** (see "Scheduling a loop" below).
+Depois:
+1. **Esclareça o trabalho.** Que resultado este loop deve proteger ou fazer crescer? (rankings, eficiência de anúncios, ativação, retenção, receita, indicações)
+2. **Escolha um loop** do catálogo em `references/loop-catalog.md`, ou adapte o mais próximo.
+3. **Ajuste a cadência** à velocidade real com que o sinal muda (veja a regra de cadência abaixo).
+4. **Confirme o checkpoint humano.** Decida o que o loop faz sozinho e o que ele deixa preparado para aprovação humana antes de publicar ou gastar, veja `references/loop-guardrails.md`.
+5. **Agende** (veja "Agendando um loop" abaixo).
 
-Building more than one loop, or a whole marketing operating system? See `references/loop-orchestration.md` for how loops compose and the order to adopt them (start with tracking + a weekly review; don't build them all at once).
+Vai montar mais de um loop, ou um sistema operacional de marketing inteiro? Veja `references/loop-orchestration.md` para saber como os loops se combinam e em que ordem adotá-los (comece com tracking + uma revisão semanal; não monte todos de uma vez).
 
-## Anatomy of a Marketing Loop
+## Anatomia de um Loop de Marketing
 
-Every loop in the catalog has these nine parts. When you author or adapt one, fill all of them — a loop missing a stop condition, a self-check, or its state handling is a liability, not an asset.
+Todo loop do catálogo tem estas nove partes. Ao criar ou adaptar um, preencha todas: um loop sem condição de parada, sem autoverificação ou sem tratamento de estado é um passivo, não um ativo.
 
-| Part | What it defines |
+| Parte | O que define |
 |------|-----------------|
-| **Check cadence** | How often the loop *looks* (weekly / daily / on-trigger). Match it to signal speed. |
-| **Acts when** | The action condition — what must be true to actually *do* something, vs. just check and skip. Most runs of a good loop are "checked, nothing to do." |
-| **Purpose** | The one outcome this loop exists to move. |
-| **Skills used** | Which marketing skills the loop orchestrates each iteration. |
-| **Loop body** | The ordered steps run each iteration. |
-| **Self-check** | The verification done *before* acting — so the loop doesn't act on noise, seasonality, or a tracking bug. |
-| **State / idempotency** | What the loop remembers between runs: last-run marker, dedupe key, cooldown window, "already handled" set. Without this, loops double-act, re-nag the same people, or re-alert the same thing. Non-negotiable for anything scheduled — see `references/loop-state.md` for where state lives and the idempotency patterns. |
-| **Stop / bail-out** | When the loop skips, halts, escalates to a human, or disables itself — plus what it does on error. Every loop needs one, including heartbeat loops (their stop is "manual disable + error-halt," never "n/a"). |
-| **Output** | Where results go: a file, a PR, a staged draft, a notification, a report. |
+| **Cadência de checagem** | Com que frequência o loop *olha* (semanal / diária / sob gatilho). Combine com a velocidade do sinal. |
+| **Age quando** | A condição de ação: o que precisa ser verdade para realmente *fazer* algo, em vez de só checar e pular. A maioria das execuções de um bom loop termina em "checado, nada a fazer". |
+| **Propósito** | O único resultado que este loop existe para mover. |
+| **Skills usadas** | Quais skills de marketing o loop orquestra a cada iteração. |
+| **Corpo do loop** | Os passos ordenados executados a cada iteração. |
+| **Autoverificação** | A verificação feita *antes* de agir, para que o loop não aja sobre ruído, sazonalidade ou um bug de tracking. |
+| **Estado / idempotência** | O que o loop lembra entre execuções: marcador da última execução, chave de deduplicação, janela de cooldown, conjunto de "já tratados". Sem isso, os loops agem em dobro, incomodam as mesmas pessoas de novo ou repetem o mesmo alerta. Inegociável para qualquer coisa agendada; veja `references/loop-state.md` para saber onde o estado fica e os padrões de idempotência. |
+| **Parada / saída de emergência** | Quando o loop pula, interrompe, escala para um humano ou se desativa, e o que ele faz em caso de erro. Todo loop precisa de uma, inclusive os loops de heartbeat (a parada deles é "desativação manual + interrupção por erro", nunca "n/a"). |
+| **Saída** | Para onde vão os resultados: um arquivo, um PR, um rascunho preparado, uma notificação, um relatório. |
 
-The **Check cadence / Acts when** split matters: a churn-signal loop might *check* daily but only *act* when an account crosses a risk threshold it hasn't been contacted about inside the cooldown window. Conflating the two produces loops that either miss the window or spam.
+A separação entre **Cadência de checagem / Age quando** importa: um loop de sinais de churn pode *checar* todo dia, mas só *agir* quando uma conta cruza um limite de risco sobre o qual ela não foi contatada dentro da janela de cooldown. Misturar as duas coisas produz loops que perdem a janela ou fazem spam.
 
-## The cadence rule
+## A regra de cadência
 
-Match cadence to how fast the signal actually changes — not to how often you'd *like* an update.
+Combine a cadência com a velocidade real com que o sinal muda, não com a frequência com que você *gostaria* de receber uma atualização.
 
-| Signal | Realistic cadence | Why |
+| Sinal | Cadência realista | Por quê |
 |--------|-------------------|-----|
-| Rankings, backlinks, domain authority | Weekly | Move slowly; daily checks are noise |
-| Ad creative fatigue, CPA drift | Every 2–3 days | Meta/Google feedback loops are days, not hours |
-| Activation / onboarding funnel | Weekly | Needs enough signups to be significant |
-| Churn signals | Daily or on-trigger | Early intervention window is short |
-| Content / copy decay | Monthly | Traffic erosion is gradual |
-| Competitor changes | Weekly | Pricing/positioning shifts are infrequent but matter |
-| Social listening / mentions | Daily | Engagement windows close fast |
+| Rankings, backlinks, autoridade de domínio | Semanal | Mudam devagar; checagens diárias são ruído |
+| Fadiga de criativos de anúncio, deriva de CPA | A cada 2 a 3 dias | Os ciclos de feedback de Meta/Google são de dias, não de horas |
+| Funil de ativação / onboarding | Semanal | Precisa de cadastros suficientes para ser significativo |
+| Sinais de churn | Diária ou sob gatilho | A janela de intervenção precoce é curta |
+| Decaimento de conteúdo / copy | Mensal | A erosão de tráfego é gradual |
+| Mudanças de concorrentes | Semanal | Mudanças de preço/posicionamento são raras, mas importam |
+| Social listening / menções | Diária | As janelas de engajamento se fecham rápido |
 
-Over-frequent loops are the most common failure mode: they generate busywork, burn budget, and train you to ignore the output.
+Loops frequentes demais são o modo de falha mais comum: geram trabalho inútil, queimam orçamento e treinam você a ignorar a saída.
 
-## When NOT to loop
+## Quando NÃO usar um loop
 
-Not everything should be automated on a cadence. Skip a loop — or add a mandatory human checkpoint — when:
+Nem tudo deve ser automatizado em uma cadência. Pule um loop, ou adicione um checkpoint humano obrigatório, quando:
 
-- **Strategy or creative direction is the real work.** Loops maintain and optimize; they don't set positioning, invent campaigns, or make brand calls.
-- **The action publishes or spends without review.** Auto-*drafting* an ad, email, or post is fine. Auto-*publishing* or auto-*shifting budget* needs a human checkpoint unless the user has explicitly authorized autonomous action and set guardrails (caps, allowlists).
-- **The signal is too sparse to be significant.** A weekly conversion-rate loop on 40 visitors/week is measuring noise.
-- **It's a vanity loop.** If nobody acts on the output, delete the loop. A loop that emails a dashboard nobody reads is worse than nothing.
+- **Estratégia ou direção criativa é o trabalho de verdade.** Loops mantêm e otimizam; não definem posicionamento, não inventam campanhas nem tomam decisões de marca.
+- **A ação publica ou gasta sem revisão.** *Redigir* automaticamente um anúncio, e-mail ou post é aceitável. *Publicar* ou *remanejar orçamento* automaticamente exige um checkpoint humano, a menos que o usuário tenha autorizado explicitamente a ação autônoma e definido limites (tetos, allowlists).
+- **O sinal é esparso demais para ser significativo.** Um loop semanal de taxa de conversão com 40 visitantes por semana está medindo ruído.
+- **É um loop de vaidade.** Se ninguém age sobre a saída, apague o loop. Um loop que envia por e-mail um dashboard que ninguém lê é pior que nada.
 
-For any loop that sends, spends, publishes, or touches personal data, apply `references/loop-guardrails.md` — the two-tier action model (autonomous-safe vs. gated), spend/send caps, CAN-SPAM/GDPR/FTC/ToS rules, the always-escalate list, and a required kill switch.
+Para qualquer loop que envia, gasta, publica ou toca em dados pessoais, aplique `references/loop-guardrails.md`: o modelo de ação em dois níveis (seguro para autonomia vs. com aprovação), tetos de gasto/envio, regras de CAN-SPAM/GDPR/FTC/Termos de Uso, a lista de escalonamento obrigatório e um kill switch obrigatório.
 
-## Scheduling a loop
+## Agendando um loop
 
-These loops are agent-agnostic — the *body* works in any agent. The *scheduling* depends on your environment:
+Estes loops são agnósticos de agente: o *corpo* funciona em qualquer agente. O *agendamento* depende do seu ambiente:
 
-- **Claude Code** — native options: `/loop` (self-paced, until a condition), `ScheduleWakeup` (dynamic pacing that reacts to state), and `CronCreate` (fixed cron schedule). If you have a loop-mechanics skill such as `loopify` installed, use it to choose between them and tune delays; otherwise the guidance below is enough.
-- **Any agent + cron** — wrap the loop body as a scheduled prompt/script (`0 9 * * 1` for Mondays 9am, etc.).
-- **Manual cadence** — for high-judgment loops, "run this skill every Monday" is a perfectly good loop. The value is the repeatable *body*, not the automation.
+- **Claude Code**: opções nativas: `/loop` (ritmo próprio, até uma condição), `ScheduleWakeup` (ritmo dinâmico que reage ao estado) e `CronCreate` (agenda cron fixa). Se você tiver instalada uma skill de mecânica de loops como `loopify`, use-a para escolher entre elas e ajustar os intervalos; caso contrário, a orientação abaixo é suficiente.
+- **Qualquer agente + cron**: encapsule o corpo do loop como um prompt/script agendado (`0 9 * * 1` para segundas às 9h, etc.).
+- **Cadência manual**: para loops que exigem muito julgamento, "rode esta skill toda segunda" é um loop perfeitamente bom. O valor está no *corpo* repetível, não na automação.
 
-Default to time-of-day cron for review-style loops (weekly review, ranking watch) and dynamic pacing for monitor-until-threshold loops (churn watch, launch-day tracking).
+Use cron por horário do dia como padrão para loops no estilo de revisão (revisão semanal, monitoramento de rankings) e ritmo dinâmico para loops de monitorar-até-o-limite (monitoramento de churn, acompanhamento do dia de lançamento).
 
-## The Catalog
+## O Catálogo
 
-`references/loop-catalog.md` holds the full library — 61 marketing loops with thorough funnel coverage: SEO & Content, Paid, Earned/Social/Partnerships, Outbound, Activation, Retention, Revenue, Referral & Advocacy, and Ongoing Ops. Each is a complete, adaptable spec. Start there, pick the closest match, and tune it to the user's product, stage, and tooling.
+`references/loop-catalog.md` guarda a biblioteca completa: 61 loops de marketing com cobertura ampla do funil: SEO e Conteúdo, Mídia Paga, Mídia Conquistada/Social/Parcerias, Outbound, Ativação, Retenção, Receita, Indicação e Advocacy, e Operações Contínuas. Cada um é uma especificação completa e adaptável. Comece por lá, escolha a correspondência mais próxima e ajuste ao produto, ao estágio e às ferramentas do usuário.
 
-## Running a whole channel: the SEO operator
+## Operando um canal inteiro: o operador de SEO
 
-When the user wants an agent to own SEO for a site rather than run one loop, use `references/seo-operator.md`. It bundles the SEO loops (site health, claim drift, striking-distance push, AI-answer check, keyword gap, content decay, competitor watch, and more) into one schedule with shared memory in `.agents/seo/`, a first-run checklist, operating rules, a writing gate, and a one-screen weekly report.
+Quando o usuário quer que um agente assuma o SEO de um site, em vez de rodar um único loop, use `references/seo-operator.md`. Ele reúne os loops de SEO (saúde do site, deriva de claims, empurrão de striking distance, checagem de respostas de IA, lacuna de palavras-chave, decaimento de conteúdo, monitoramento de concorrentes e outros) em uma única agenda, com memória compartilhada em `.agents/seo/`, uma checklist da primeira execução, regras de operação, um portão de escrita e um relatório semanal de uma tela.
 
-## Running outbound: the outbound operator
+## Operando outbound: o operador de outbound
 
-For an agent running day-to-day outbound (signal sweeps, staged outreach, reply triage, sending-domain health, weekly sequence retros), use `references/outbound-operator.md`. It sets the brief, approved claims, approval rules by tier, shared memory in `.agents/outbound/`, and a weekly report.
+Para um agente que cuida do outbound do dia a dia (varreduras de sinais, outreach preparado, triagem de respostas, saúde dos domínios de envio, retrospectivas semanais de sequências), use `references/outbound-operator.md`. Ele define o briefing, os claims aprovados, as regras de aprovação por nível, a memória compartilhada em `.agents/outbound/` e um relatório semanal.
 
-## Authoring a new loop
+## Criando um novo loop
 
-When nothing in the catalog fits, author a new loop from `references/loop-template.md` — a copy-paste template with fill-in prompts, a worked before/after example, and a ship checklist. Fill all nine anatomy parts; if you can't answer the self-check, state/idempotency, and stop/bail-out concretely, the loop isn't ready to run.
+Quando nada no catálogo serve, crie um novo loop a partir de `references/loop-template.md`: um template de copiar e colar com perguntas de preenchimento, um exemplo prático de antes/depois e uma checklist de lançamento. Preencha as nove partes da anatomia; se você não consegue responder de forma concreta à autoverificação, ao estado/idempotência e à parada/saída de emergência, o loop não está pronto para rodar.
 
-## Anti-patterns
+## Antipadrões
 
-- Looping without a stop condition → runaway spend or infinite churn.
-- Same cadence for every loop → most run too often and get ignored.
-- No self-check → the loop acts on noise, seasonality, or a tracking bug.
-- No human checkpoint on spend/publish actions.
-- Building 10 loops at once → start with one, prove it earns its keep, then add the next.
+- Loop sem condição de parada → gasto descontrolado ou agitação infinita.
+- A mesma cadência para todos os loops → a maioria roda com frequência demais e é ignorada.
+- Sem autoverificação → o loop age sobre ruído, sazonalidade ou um bug de tracking.
+- Sem checkpoint humano em ações de gasto/publicação.
+- Montar 10 loops de uma vez → comece com um, prove que ele se paga e só então adicione o próximo.
 
-## Banned vocabulary
+## Vocabulário proibido
 
-Avoid: "set it and forget it," "fully autonomous marketing," "AI does everything," "10x on autopilot," "growth hacking machine." Loops are disciplined systems with checkpoints, not magic. Describe them honestly.
+Evite: "configure e esqueça", "marketing totalmente autônomo", "a IA faz tudo", "10x no piloto automático", "máquina de growth hacking". Loops são sistemas disciplinados com checkpoints, não mágica. Descreva-os com honestidade.
 
-## Related Skills
+## Skills Relacionadas
 
-- **marketing-ideas** — one-off tactics and inspiration (what to try). Loops operationalize the ones worth repeating.
-- **ab-testing** — the experimentation loop specifically (hypothesis → test → promote winner → repeat).
-- **analytics** — most loops read from analytics to decide whether to act.
-- **reverse-engineer-marketing** — the growth-move watch loop keeps a competitor teardown current, and teardown plays name the loop that sustains each one.
-- Individual channel skills (`ads`, `seo-audit`, `emails`, `social`, `churn-prevention`, `pricing`, `referrals`) — the loop bodies orchestrate these.
+- **marketing-ideas**: táticas avulsas e inspiração (o que testar). Os loops operacionalizam as que valem ser repetidas.
+- **ab-testing**: especificamente o loop de experimentação (hipótese → teste → promover o vencedor → repetir).
+- **analytics**: a maioria dos loops lê do analytics para decidir se deve agir.
+- **reverse-engineer-marketing**: o loop de monitoramento de movimentos de growth mantém atualizada a análise de um concorrente, e as jogadas dessa análise nomeiam o loop que sustenta cada uma.
+- Skills de canais individuais (`ads`, `seo-audit`, `emails`, `social`, `churn-prevention`, `pricing`, `referrals`): os corpos dos loops orquestram estas.

@@ -1,84 +1,84 @@
-# PC and Console Games: Teardown Pack
+# Jogos de PC e Console: Pacote de Teardown
 
-Load this pack for PC and console games and the studios and publishers behind them. Growth is concentrated around a few dated moments (the store page going live, festivals, the demo, launch, updates, sales), and the store's own algorithm amplifies whatever momentum a game brings to those moments. Mobile games use [mobile-apps-games.md](mobile-apps-games.md).
+Carregue este pacote para jogos de PC e console e os estúdios e publishers por trás deles. O crescimento se concentra em alguns momentos datados (a página da loja entrando no ar, festivais, a demo, o lançamento, atualizações, promoções), e o próprio algoritmo da loja amplifica o impulso que um jogo traz a esses momentos. Jogos mobile usam o [mobile-apps-games.md](mobile-apps-games.md).
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Wishlist on Steam" as the main call to action, with Steam, PlayStation, Xbox, Nintendo eShop, or Epic Games Store badges.
-- A press kit page, a Discord invite as the second call to action, and a trailer embedded above the fold.
-- Links to `store.steampowered.com/app/<id>` that give you the Steam app ID for every later lookup.
-- A publisher or studio site that lists several games, each with its own store links.
-- `teardown.mjs detect <domain>` flags Steam store links, wishlist calls to action, and `VideoGame` schema. Sites heavy on news or trailers can also score as media; confirm the industry with the user.
+- "Adicione à lista de desejos na Steam" como principal chamada para ação, com selos da Steam, PlayStation, Xbox, Nintendo eShop ou Epic Games Store.
+- Uma página de press kit, um convite do Discord como segundo CTA e um trailer incorporado acima da dobra.
+- Links para `store.steampowered.com/app/<id>` que dão o ID do app na Steam para todas as consultas seguintes.
+- Um site de publisher ou estúdio que lista vários jogos, cada um com seus links de lojas.
+- `teardown.mjs detect <domain>` sinaliza links da loja Steam, CTAs de lista de desejos e schema `VideoGame`. Sites com muitas notícias ou trailers também podem ser pontuados como mídia; confirme o setor com o usuário.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Wishlists before launch decide launch week.** Steam notifies wishlisters at launch and on discounts, and strong early sales feed Steam's own visibility features. Most of the marketing happens before release.
-- **Festivals and events are scheduled moves.** Steam Next Fest runs three times a year, and themed Steam festivals and seasonal sales give games dated visibility windows. Which events a game joined, and what it shipped for each, explains its wishlist steps.
-- **Demos and playtests are acquisition.** A demo during Next Fest, a public playtest, or an early access launch turns attention into wishlists and reviews.
-- **Creators move the curve.** Streamer and YouTuber coverage often precedes the biggest jumps, and the studio's key distribution to creators is a deliberate campaign.
-- **Updates relaunch the game.** Major updates, DLC, and console ports bring players back and get fresh visibility, so a live game has several curves, not one.
+- **Listas de desejos antes do lançamento decidem a semana de lançamento.** A Steam notifica quem tem o jogo na lista de desejos no lançamento e em descontos, e boas vendas iniciais alimentam os recursos de visibilidade da própria Steam. A maior parte do marketing acontece antes do lançamento.
+- **Festivais e eventos são movimentos agendados.** A Steam Next Fest acontece três vezes por ano, e festivais temáticos da Steam e promoções sazonais dão aos jogos janelas de visibilidade datadas. Quais eventos um jogo disputou e o que entregou em cada um explicam os degraus de listas de desejos dele.
+- **Demos e playtests são aquisição.** Uma demo durante a Next Fest, um playtest público ou um lançamento em early access transformam atenção em listas de desejos e reviews.
+- **Criadores movem a curva.** A cobertura de streamers e YouTubers costuma anteceder os maiores saltos, e a distribuição de keys do estúdio para criadores é uma campanha deliberada.
+- **Atualizações relançam o jogo.** Grandes atualizações, DLCs e portes para console trazem os jogadores de volta e dão visibilidade nova, então um jogo ao vivo tem várias curvas, não uma só.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Follower and player history | Public Steam data sites such as SteamDB for follower counts, concurrent players, and price history by app ID | The real demand curve before and after launch; follower count is a common public proxy for wishlists, so label it Inferred |
-| ★ Store page history | `teardown.mjs hero <url>` (title and short description) and `history <url>` (price) on the Steam store page, plus archived captures read by hand for capsule art, tags, and trailers | When the capsule art, short description, tags, trailer, and price changed; each change becomes a move in moves.csv |
-| Store page coming-soon date | Wayback captures of the Steam page, SteamDB's app history | How long the page collected wishlists before launch |
-| ★ Festival and event participation | Steam event pages, the game's own announcement posts on Steam, Next Fest demo listings | Which events they joined and what they shipped for each (a demo, a trailer, a discount); dated moves |
-| Demo and playtest | The Steam page's demo listing, playtest sign-ups, and their dates | When they opened the game to players, and the demo's own follower and review counts |
-| Review count and score over time | The Steam review histogram on the store page | Launch momentum, review spikes after updates, and review bombing |
-| ★ Creator coverage | ScrapeCreators YouTube and TikTok pulls for the game name, and public Twitch viewership trackers | Which creators covered it, when, and which video lined up with a follower jump |
-| Creator key programs | Their press kit, "for creators" page, and key-distribution platform listings | Whether they run an organized key campaign and to which tier of creators |
-| Discord community | Member count from the public invite page, sampled over time | Community growth and how they gather playtesters |
-| Social and trailer performance | ScrapeCreators pulls on their channels; trailer views on YouTube and IGN-style channels | Which trailer or clip broke out |
-| Console and platform launches | PlayStation, Xbox, Nintendo, and Epic store pages and announcement dates | Ports and timed exclusives as separate growth moves |
-| Publisher and funding | Press releases, publisher sites, `teardown.mjs filings <company>` for public publishers | Who funds marketing, and when a publisher took over |
-| Sales and discount history | Price history on public Steam data sites | Discount depth and cadence, and how much each sale moved players |
+| ★ Histórico de seguidores e jogadores | Sites públicos de dados da Steam como o SteamDB para contagem de seguidores, jogadores simultâneos e histórico de preços por ID do app | A verdadeira curva de demanda antes e depois do lançamento; a contagem de seguidores é um indicador público comum das listas de desejos, então rotule como Inferido |
+| ★ Histórico da página da loja | `teardown.mjs hero <url>` (título e descrição curta) e `history <url>` (preço) na página da loja Steam, além de capturas arquivadas lidas manualmente para capsule art, tags e trailers | Quando a capsule art, a descrição curta, as tags, o trailer e o preço mudaram; cada mudança vira um movimento no moves.csv |
+| Data de "em breve" da página da loja | Capturas do Wayback da página da Steam, o histórico do app no SteamDB | Por quanto tempo a página coletou listas de desejos antes do lançamento |
+| ★ Participação em festivais e eventos | Páginas de eventos da Steam, os posts de anúncio do próprio jogo na Steam, listagens de demos da Next Fest | Quais eventos disputaram e o que entregaram em cada um (uma demo, um trailer, um desconto); movimentos datados |
+| Demo e playtest | A listagem de demo da página da Steam, cadastros de playtest e suas datas | Quando abriram o jogo aos jogadores e as contagens de seguidores e reviews da própria demo |
+| Número e nota de reviews ao longo do tempo | O histograma de reviews da Steam na página da loja | Impulso de lançamento, picos de reviews após atualizações e review bombing |
+| ★ Cobertura de criadores | Coletas do ScrapeCreators no YouTube e TikTok pelo nome do jogo e rastreadores públicos de audiência da Twitch | Quais criadores cobriram, quando e qual vídeo coincidiu com um salto de seguidores |
+| Programas de keys para criadores | O press kit, a página "para criadores" e listagens em plataformas de distribuição de keys | Se rodam uma campanha organizada de keys e para qual faixa de criadores |
+| Comunidade no Discord | Número de membros na página pública de convite, amostrado ao longo do tempo | Crescimento da comunidade e como reúnem playtesters |
+| Desempenho social e de trailers | Coletas do ScrapeCreators nos canais deles; visualizações de trailers no YouTube e em canais no estilo IGN | Qual trailer ou clipe explodiu |
+| Lançamentos em consoles e plataformas | Páginas de loja da PlayStation, Xbox, Nintendo e Epic e datas de anúncio | Portes e exclusividades temporárias como movimentos de crescimento separados |
+| Publisher e financiamento | Press releases, sites de publishers, `teardown.mjs filings <company>` para publishers de capital aberto | Quem financia o marketing e quando um publisher assumiu |
+| Histórico de vendas e descontos | Histórico de preços em sites públicos de dados da Steam | Profundidade e cadência dos descontos e o quanto cada promoção moveu jogadores |
 
-## Going Inside
+## Entrando por Dentro
 
-- With approval, follow and wishlist the game on Steam under the user's real account, join the Discord, and subscribe to the newsletter. Log every Steam notification, Discord announcement, and email for 30 days.
-- Play the demo or playtest and record the first 15 minutes: the hook, the tutorial, where the demo ends, and the wishlist prompt at the end.
-- Don't buy the full game without approval. Don't request creator or press keys unless the user is a real creator or press outlet.
-- Never join playtests or betas with extra accounts, and never leave reviews you didn't earn by playing.
+- Com aprovação, siga o jogo e adicione-o à lista de desejos na Steam com a conta real do usuário, entre no Discord e assine a newsletter. Registre toda notificação da Steam, anúncio no Discord e e-mail por 30 dias.
+- Jogue a demo ou o playtest e registre os primeiros 15 minutos: o hook, o tutorial, onde a demo termina e o convite para a lista de desejos no final.
+- Não compre o jogo completo sem aprovação. Não peça keys de criador ou de imprensa a menos que o usuário seja de fato um criador ou um veículo de imprensa.
+- Nunca entre em playtests ou betas com contas extras e nunca deixe reviews que você não conquistou jogando.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Steamworks rules:** Valve's documentation governs store page assets, review policies, key distribution, and event participation. Steam bans offering incentives for reviews, and keys sold off Steam have their own rules. Read the current Steamworks documentation before copying a key or review tactic.
-- **Console certification:** PlayStation, Xbox, and Nintendo each have submission, age rating, and marketing-asset rules, and store features (like pre-order placement) depend on platform deals.
-- **Age ratings:** ESRB, PEGI, and other rating bodies limit how and to whom a game can be advertised.
-- **Creator disclosure:** sponsored streams and videos follow the FTC's Endorsement Guides in the US and similar rules elsewhere, and a free key can count as a material connection that needs disclosure.
-- **Loot boxes and in-game purchases:** several countries regulate paid random rewards, and platforms require odds disclosure.
+- **Regras do Steamworks:** a documentação da Valve rege os assets da página da loja, as políticas de reviews, a distribuição de keys e a participação em eventos. A Steam proíbe oferecer incentivos por reviews, e keys vendidas fora da Steam têm regras próprias. Leia a documentação atual do Steamworks antes de copiar uma tática de keys ou de reviews.
+- **Certificação em consoles:** PlayStation, Xbox e Nintendo têm, cada uma, regras de submissão, classificação etária e assets de marketing, e os recursos da loja (como o destaque em pré-venda) dependem de acordos com a plataforma.
+- **Classificações etárias:** ESRB, PEGI e outros órgãos de classificação limitam como e para quem um jogo pode ser anunciado.
+- **Divulgação de criadores:** streams e vídeos patrocinados seguem o Endorsement Guides da FTC nos EUA e regras semelhantes em outros lugares, e uma key gratuita pode configurar um vínculo material que exige divulgação.
+- **Loot boxes e compras no jogo:** vários países regulam recompensas aleatórias pagas, e as plataformas exigem a divulgação das probabilidades.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A coming-soon store page live months before launch, with tested capsule art | **aso**, **ad-creative** |
-| A Next Fest demo that ends on a wishlist prompt | **launch**, **cro** |
-| A creator key campaign by tier and timing | **influencer-marketing** |
-| A Discord-led playtest that feeds reviews at launch | **community-marketing** |
-| A trailer and short-clip formula per channel | **video**, **social** |
-| An update or DLC treated as a relaunch | **launch**, **emails** |
+| Uma página de loja "em breve" no ar meses antes do lançamento, com capsule art testada | **aso**, **ad-creative** |
+| Uma demo na Next Fest que termina com um convite para a lista de desejos | **launch**, **cro** |
+| Uma campanha de keys para criadores por faixa e timing | **influencer-marketing** |
+| Um playtest liderado pelo Discord que alimenta as reviews no lançamento | **community-marketing** |
+| Uma fórmula de trailer e clipes curtos por canal | **video**, **social** |
+| Uma atualização ou DLC tratada como relançamento | **launch**, **emails** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Wishlists and wishlist conversion:** wishlists before launch, and the share that buy in the first weeks.
-- **Follower to wishlist ratio:** how the public number relates to the private one for their own games.
-- **Concurrent players:** peak and average, by week after launch and after each update.
-- **Review count and positive share:** the first-week count matters for visibility.
-- **Demo players and demo-to-wishlist rate.**
-- **Revenue by platform:** Steam vs consoles vs other stores.
-- **Discount lift:** units sold during a sale vs the weeks before.
+- **Listas de desejos e conversão delas:** listas de desejos antes do lançamento e a parcela que compra nas primeiras semanas.
+- **Razão de seguidores para listas de desejos:** como o número público se relaciona com o privado nos jogos deles.
+- **Jogadores simultâneos:** pico e média, por semana após o lançamento e após cada atualização.
+- **Número de reviews e parcela positiva:** a contagem da primeira semana importa para a visibilidade.
+- **Jogadores da demo e taxa de demo para lista de desejos.**
+- **Receita por plataforma:** Steam vs. consoles vs. outras lojas.
+- **Lift de desconto:** unidades vendidas durante uma promoção vs. nas semanas anteriores.

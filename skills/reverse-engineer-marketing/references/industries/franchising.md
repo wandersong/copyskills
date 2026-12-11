@@ -1,84 +1,84 @@
-# Franchising: Teardown Pack
+# Franquias: Pacote de Teardown
 
-Load this pack when the target grows by selling franchises: restaurant, fitness, home service, care, education, and retail brands with franchised units. Franchise brands run two funnels at once. Franchise development sells territories to investors, and local marketing fills each unit with customers. The franchise disclosure document makes much of this growth public.
+Carregue este pacote quando o alvo cresce vendendo franquias: marcas de restaurantes, fitness, serviços residenciais, cuidado, educação e varejo com unidades franqueadas. As marcas de franquia operam dois funis ao mesmo tempo. O desenvolvimento de franquias vende territórios a investidores, e o marketing local enche cada unidade de clientes. A circular de oferta de franquia (franchise disclosure document) torna pública boa parte desse crescimento.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- An "own a franchise", "franchise opportunities", or "become a franchisee" link, often to a separate franchise development site or subdomain (`franchise.`, `ownafranchise.`), found by `teardown.mjs subdomains <domain>`.
-- A location finder with per-unit pages (`/locations/<city>`), sometimes with per-unit phone numbers, hours, and reviews.
-- "Independently owned and operated" lines in the footer or on location pages.
-- Franchise development pages with investment ranges, "available markets" maps, and webinar or Discovery Day signups.
-- Local listing platforms behind location pages, found by `teardown.mjs stack <domain>`. Load the industry pack for the brand's category too.
+- Um link "seja dono de uma franquia", "oportunidades de franquia" ou "torne-se um franqueado", muitas vezes para um site ou subdomínio separado de desenvolvimento de franquias (`franchise.`, `ownafranchise.`), encontrado pelo `teardown.mjs subdomains <domain>`.
+- Um localizador de unidades com páginas por unidade (`/locations/<city>`), às vezes com telefones, horários e reviews por unidade.
+- Frases "de propriedade e operação independentes" no rodapé ou nas páginas de unidades.
+- Páginas de desenvolvimento de franquias com faixas de investimento, mapas de "mercados disponíveis" e cadastros em webinars ou Discovery Days.
+- Plataformas de listagem local por trás das páginas de unidades, encontradas pelo `teardown.mjs stack <domain>`. Carregue também o pacote do setor da categoria da marca.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Two funnels, two buyers.** Investors buy territories; consumers buy the service. Unit growth comes from the development funnel. Revenue per unit comes from local marketing and operations. Read both.
-- **Signed is not open.** Brands announce units sold, but the development pipeline (signed but not open) can stall or fail. Openings, closures, and transfers tell the real story.
-- **Brokers and portals drive development.** Franchise brokers and consultant networks, franchise portals, and expos send many investor leads, usually for a fee on each sale.
-- **Brand funds pay for marketing.** Franchisees pay into a brand fund and often must spend a set amount locally. That fund decides national advertising, and local spend varies by franchisee.
-- **Unit economics sell franchises.** Financial performance figures, when the brand publishes them, are the main sales argument. Any such claim, wherever it appears, must have a reasonable basis and be included in Item 19 of the disclosure document.
+- **Dois funis, dois compradores.** Investidores compram territórios; consumidores compram o serviço. O crescimento de unidades vem do funil de desenvolvimento. A receita por unidade vem do marketing e da operação locais. Leia os dois.
+- **Assinado não é aberto.** As marcas anunciam unidades vendidas, mas o pipeline de desenvolvimento (assinadas, mas não abertas) pode travar ou fracassar. Aberturas, fechamentos e transferências contam a história real.
+- **Brokers e portais impulsionam o desenvolvimento.** Brokers e redes de consultores de franquias, portais de franquias e feiras enviam muitos leads de investidores, geralmente por uma taxa em cada venda.
+- **Fundos da marca pagam o marketing.** Os franqueados contribuem para um fundo da marca e muitas vezes precisam gastar um valor definido localmente. Esse fundo decide a publicidade nacional, e o gasto local varia por franqueado.
+- **A economia da unidade vende franquias.** Os números de desempenho financeiro, quando a marca os publica, são o principal argumento de vendas. Qualquer alegação desse tipo, onde quer que apareça, deve ter uma base razoável e constar no Item 19 da circular.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Franchise disclosure documents | Free state databases: Wisconsin DFI's franchise search, California DFPI's franchise search, the Minnesota FDD search, and NASAA's multi-state search | The official record: fees, investment, unit counts, and financial performance, by year |
-| ★ Item 20 unit tables | Item 20 in each year's FDD | Openings, closures, terminations, transfers, and projected openings for three years: the real growth curve, add each year to moves.csv |
-| ★ Item 19 financial performance | Item 19, if the brand includes it | Average or median unit revenue, which the brand uses to sell franchises; compare across years |
-| Fees and marketing obligations | Items 5, 6, 7, and 11 | Initial fee, royalty, brand fund and local advertising requirements, and initial investment; changes are moves |
-| ★ SBA loan data | SBA 7(a) and 504 FOIA data on data.sba.gov, which includes franchise codes | Loan volume by brand and year, a check on how many units actually got financed |
-| Location count over time | Wayback captures of the location finder; `teardown.mjs sitemap-growth <domain>` | Public unit growth between FDD years |
-| Franchise development marketing | The development site, webinars, Discovery Days, `teardown.mjs sc-ads <name> --domain <domain>` | How they sell to investors and which markets they push |
-| Broker and portal presence | Franchise portals, franchise rankings, and broker network listings | Which development channels they pay for |
-| Local marketing system | Location pages, per-unit social accounts, local ads in the ad libraries | How much local marketing is centralized vs left to franchisees |
-| Franchisee reviews and sentiment | Franchisee forums, news coverage, and court filings | Franchisee health, a leading signal for closures |
-| Per-unit consumer reviews | Official Places API or manual reads across locations | Consistency across units, and which units underperform |
-| Ownership changes | Press releases, `teardown.mjs filings <company>` for public franchisors and their parents | Private equity ownership and multi-brand platforms |
+| ★ Franchise disclosure documents | Bases estaduais gratuitas: a busca de franquias do Wisconsin DFI, a busca de franquias do California DFPI, a busca de FDDs de Minnesota e a busca multiestadual da NASAA | O registro oficial: taxas, investimento, número de unidades e desempenho financeiro, por ano |
+| ★ Tabelas de unidades do Item 20 | Item 20 do FDD de cada ano | Aberturas, fechamentos, rescisões, transferências e aberturas projetadas para três anos: a verdadeira curva de crescimento; adicione cada ano ao moves.csv |
+| ★ Desempenho financeiro do Item 19 | Item 19, se a marca o incluir | Receita média ou mediana por unidade, que a marca usa para vender franquias; compare entre os anos |
+| Taxas e obrigações de marketing | Itens 5, 6, 7 e 11 | Taxa inicial, royalty, fundo da marca e exigências de publicidade local e investimento inicial; mudanças são movimentos |
+| ★ Dados de empréstimos da SBA | Dados FOIA SBA 7(a) e 504 em data.sba.gov, que incluem códigos de franquias | Volume de empréstimos por marca e ano, uma conferência de quantas unidades realmente foram financiadas |
+| Número de unidades ao longo do tempo | Capturas do Wayback do localizador; `teardown.mjs sitemap-growth <domain>` | Crescimento público de unidades entre os anos do FDD |
+| Marketing de desenvolvimento de franquias | O site de desenvolvimento, webinars, Discovery Days, `teardown.mjs sc-ads <name> --domain <domain>` | Como vendem a investidores e quais mercados impulsionam |
+| Presença em brokers e portais | Portais de franquias, rankings de franquias e listagens em redes de brokers | Quais canais de desenvolvimento eles pagam |
+| Sistema de marketing local | Páginas de unidades, contas sociais por unidade, anúncios locais nas bibliotecas de anúncios | O quanto do marketing local é centralizado vs. deixado a cargo dos franqueados |
+| Reviews e sentimento dos franqueados | Fóruns de franqueados, cobertura de imprensa e processos judiciais | Saúde dos franqueados, um sinal antecedente de fechamentos |
+| Reviews de consumidores por unidade | API oficial do Places ou leitura manual em várias unidades | Consistência entre unidades e quais unidades têm desempenho abaixo |
+| Mudanças de controle acionário | Press releases, `teardown.mjs filings <company>` para franqueadores de capital aberto e suas controladoras | Controle por private equity e plataformas multimarca |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Request franchise information only if the user is genuinely exploring buying a franchise.** A development inquiry goes to a sales team and often to a broker. If the user isn't a prospective franchisee, use the public FDD, development pages, and webinars that don't need a sales call.
-- With approval and genuine interest: register for the investor webinar or Discovery Day under the user's real name, then log the follow-up sequence, the qualification questions, and how quickly they move to the FDD.
-- **Don't contact franchisees listed in Item 20 for research.** Prospective buyers call them for due diligence; a teardown shouldn't use that list for outreach.
-- For the consumer side, the category pack's first-hand checks apply at a single unit.
+- **Solicite informações de franquia apenas se o usuário estiver de fato explorando a compra de uma franquia.** Uma consulta de desenvolvimento vai para um time de vendas e, muitas vezes, para um broker. Se o usuário não é um franqueado em potencial, use o FDD público, as páginas de desenvolvimento e os webinars que não exigem uma ligação de vendas.
+- Com aprovação e interesse genuíno: inscreva-se no webinar para investidores ou no Discovery Day sob o nome real do usuário e depois registre a sequência de follow-up, as perguntas de qualificação e a rapidez com que avançam para o FDD.
+- **Não contate franqueados listados no Item 20 para pesquisa.** Compradores em potencial ligam para eles em sua due diligence; um teardown não deve usar essa lista para abordagem.
+- Para o lado do consumidor, as verificações de primeira mão do pacote da categoria se aplicam a uma única unidade.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **FTC Franchise Rule:** the franchisor must give the FDD at least 14 calendar days before the buyer signs or pays. Financial performance claims are only allowed if they're in Item 19, so a competitor's earnings claims in ads may not be allowed for the user.
-- **State registration:** about a dozen states, including California, Illinois, Maryland, Minnesota, New York, Virginia, Washington, and Wisconsin, require registration before offering franchises, and some require franchise sales ads to be filed before use.
-- **FTC guidance from July 2024:** franchisors can't charge fees that weren't disclosed in the FDD, and clauses that stop franchisees from talking to regulators are treated as unfair practices.
-- **Brokers:** some states require franchise brokers or sellers to register. Check before paying for broker-sourced sales.
-- **Consumer side:** the category's own rules apply (healthcare, food, home services), and franchisees' local ads still follow brand and legal standards.
+- **FTC Franchise Rule:** o franqueador deve entregar o FDD pelo menos 14 dias corridos antes de o comprador assinar ou pagar. Alegações de desempenho financeiro só são permitidas se estiverem no Item 19, então as alegações de ganhos de um concorrente em anúncios podem não ser permitidas para o usuário.
+- **Registro estadual:** cerca de uma dúzia de estados, incluindo Califórnia, Illinois, Maryland, Minnesota, Nova York, Virgínia, Washington e Wisconsin, exigem registro antes de oferecer franquias, e alguns exigem que os anúncios de venda de franquias sejam protocolados antes do uso.
+- **Orientação da FTC de julho de 2024:** os franqueadores não podem cobrar taxas que não tenham sido divulgadas no FDD, e cláusulas que impedem franqueados de falar com reguladores são tratadas como práticas desleais.
+- **Brokers:** alguns estados exigem que brokers ou vendedores de franquias se registrem. Confira antes de pagar por vendas originadas por brokers.
+- **Lado do consumidor:** valem as regras do próprio setor da categoria (saúde, alimentos, serviços residenciais), e os anúncios locais dos franqueados ainda seguem os padrões da marca e os legais.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Location page system with per-unit content and reviews | **programmatic-seo**, **schema** |
-| Investor webinar and Discovery Day program | **events**, **emails** |
-| Franchise development site built around unit economics | **copywriting**, **cro** |
-| Local marketing playbook and templates for franchisees | **marketing-plan**, **ad-creative** |
-| Broker and portal channel with tracked cost per sale | **revops**, **attribution** |
-| Franchisee referral program for new owners | **referrals** |
-| Review consistency program across units | **referrals**, **social** |
+| Sistema de páginas de unidades com conteúdo e reviews por unidade | **programmatic-seo**, **schema** |
+| Programa de webinars para investidores e Discovery Days | **events**, **emails** |
+| Site de desenvolvimento de franquias construído em torno da economia da unidade | **copywriting**, **cro** |
+| Playbook e templates de marketing local para franqueados | **marketing-plan**, **ad-creative** |
+| Canal de brokers e portais com custo por venda rastreado | **revops**, **attribution** |
+| Programa de indicação de franqueados para novos donos | **referrals** |
+| Programa de consistência de reviews entre unidades | **referrals**, **social** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Net unit growth:** openings minus closures and terminations per year.
-- **Signed-not-open pipeline:** units sold that haven't opened, and how long they've waited.
-- **Average unit volume:** revenue per unit, and its spread across units.
-- **Cost per franchise sale:** development marketing and broker fees per signed agreement.
-- **Lead to signed agreement rate:** for investor leads, by source.
-- **Same-store sales growth:** existing units' revenue growth.
-- **Franchisee turnover:** transfers and terminations as a share of units.
+- **Crescimento líquido de unidades:** aberturas menos fechamentos e rescisões por ano.
+- **Pipeline de assinadas e não abertas:** unidades vendidas que não abriram e há quanto tempo esperam.
+- **Volume médio por unidade:** receita por unidade e sua dispersão entre as unidades.
+- **Custo por venda de franquia:** marketing de desenvolvimento e taxas de brokers por contrato assinado.
+- **Taxa de lead para contrato assinado:** para leads de investidores, por origem.
+- **Crescimento das vendas nas mesmas lojas:** crescimento da receita das unidades existentes.
+- **Rotatividade de franqueados:** transferências e rescisões como parcela das unidades.

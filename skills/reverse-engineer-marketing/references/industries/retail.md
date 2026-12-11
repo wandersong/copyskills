@@ -1,88 +1,88 @@
-# Retail: Teardown Pack
+# Varejo: Pacote de Teardown
 
-Load this pack when the target sells through physical stores, alone or alongside online: chains, omnichannel retailers, and franchise retail. Growth here comes from opening the right stores, filling them, and linking online and in-store behavior through loyalty and local search.
+Carregue este pacote quando o alvo vende por lojas físicas, sozinho ou junto com o online: redes de lojas, varejistas omnichannel e varejo franqueado. O crescimento aqui vem de abrir as lojas certas, enchê-las e conectar o comportamento online e em loja por meio de fidelidade e busca local.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- A store locator with many locations and a page per store (`/stores/<city>`, `/locations/<state>/<city>`).
-- "Buy online, pick up in store", store inventory checks, or "in stock at your store" on product pages.
-- A loyalty program and a mobile app linked from the site.
-- Job posts for store managers, district managers, and real estate or site selection roles.
-- For franchises: a `/franchise` or "Own a franchise" page.
-- `teardown.mjs detect <domain>` flags store locators and location page families.
+- Um localizador de lojas com muitas unidades e uma página por loja (`/stores/<city>`, `/locations/<state>/<city>`).
+- "Compre online e retire na loja", consultas de estoque da loja ou "em estoque na sua loja" nas páginas de produto.
+- Um programa de fidelidade e um app mobile com link no site.
+- Vagas para gerentes de loja, gerentes regionais e cargos de imóveis ou seleção de pontos.
+- Para franquias: uma página `/franchise` ou "Seja dono de uma franquia".
+- `teardown.mjs detect <domain>` sinaliza localizadores de lojas e famílias de páginas de unidades.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Store openings:** new locations are the main growth lever, so the store count over time is the growth curve. Pace, regions, and formats (small format, outlet) matter.
-- **Same-store sales:** growth in existing stores comes from traffic and basket size, driven by promotions, assortment, and loyalty.
-- **Local search:** shoppers search "near me". Store pages, Google Business Profiles, and local inventory decide who gets the visit.
-- **Loyalty and the app:** loyalty data drives personalized offers and repeat visits. App installs and loyalty sign-ups are key moves.
-- **Franchising:** growth may be franchise sales, so the franchise recruitment funnel is a second marketing engine.
+- **Aberturas de lojas:** novas unidades são a principal alavanca de crescimento, então o número de lojas ao longo do tempo é a curva de crescimento. O ritmo, as regiões e os formatos (formato pequeno, outlet) importam.
+- **Vendas nas mesmas lojas:** o crescimento nas lojas existentes vem de tráfego e do tamanho da cesta, impulsionados por promoções, sortimento e fidelidade.
+- **Busca local:** os compradores buscam "perto de mim". Páginas de lojas, Perfis da Empresa no Google e estoque local decidem quem recebe a visita.
+- **Fidelidade e o app:** os dados de fidelidade impulsionam ofertas personalizadas e visitas recorrentes. Instalações do app e cadastros de fidelidade são movimentos-chave.
+- **Franquias:** o crescimento pode ser venda de franquias, então o funil de recrutamento de franqueados é um segundo motor de marketing.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Store count over time | The store locator and its archived captures; `teardown.mjs sitemap-growth <domain>` on the location pages | Opening pace and regions. Each batch of openings becomes a move |
-| ★ Store openings in job posts | Job posts for new store staff, by city, dated | Openings before they're announced |
-| Location page quality | A sample of store pages: hours, inventory, events, schema | The local SEO engine (see **schema**) |
-| Google Business Profiles | Review counts, ratings, and reply rate per location, via the official Google Places API or by hand | Local reputation by store; never use a Maps scraper |
-| Weekly circular cadence | The circular or deals page and its archive | The promotion calendar and discount depth; promotions become moves |
-| Loyalty program | The loyalty page and its archived versions | Rewards structure and when it changed |
-| App store rank and reviews | App Store and Google Play pages (see **aso**) | How hard they push the app and how it's received |
-| Local inventory ads | Google Shopping results with "in store" labels | Whether they push store pickup through search |
-| ★ Store closures | Locator captures and FDD Item 20 tables | Closures hide behind net store counts; gross openings and closures show the real pace |
-| ★ Retail media network | A "media" or "advertise with us" page aimed at brands | Whether they run a retail media business, which funds discounts |
-| Events and in-store experiences | Store event pages and social posts | Traffic drivers beyond price |
-| ★ Franchise disclosure documents | The franchise page, plus the FDD from state franchise databases (California, Wisconsin, Minnesota, and others publish them) | Item 19 financial performance representations (if included), unit counts and openings and closures by year (Item 20), and fees. Real numbers, often for years back |
-| Real estate and expansion news | Press, local news on new leases, real estate job posts | Where they're heading next |
+| ★ Número de lojas ao longo do tempo | O localizador de lojas e suas capturas arquivadas; `teardown.mjs sitemap-growth <domain>` nas páginas de unidades | Ritmo de aberturas e regiões. Cada lote de aberturas vira um movimento |
+| ★ Aberturas de lojas em vagas | Vagas para a equipe de novas lojas, por cidade, datadas | Aberturas antes de serem anunciadas |
+| Qualidade das páginas de unidades | Uma amostra de páginas de lojas: horários, estoque, eventos, schema | O motor de SEO local (veja **schema**) |
+| Perfis da Empresa no Google | Número de reviews, notas e taxa de resposta por unidade, pela API oficial do Google Places ou manualmente | Reputação local por loja; nunca use um scraper do Maps |
+| Cadência do encarte semanal | A página do encarte ou de ofertas e seu arquivo | O calendário de promoções e a profundidade de desconto; promoções viram movimentos |
+| Programa de fidelidade | A página de fidelidade e suas versões arquivadas | Estrutura de recompensas e quando mudou |
+| Ranking e reviews nas lojas de apps | Páginas da App Store e do Google Play (veja **aso**) | O quanto empurram o app e como é recebido |
+| Anúncios de estoque local | Resultados do Google Shopping com rótulos "na loja" | Se empurram a retirada em loja pela busca |
+| ★ Fechamentos de lojas | Capturas do localizador e tabelas do Item 20 do FDD | Os fechamentos se escondem atrás do número líquido de lojas; aberturas e fechamentos brutos mostram o ritmo real |
+| ★ Rede de retail media | Uma página de "mídia" ou "anuncie conosco" voltada a marcas | Se operam um negócio de retail media, que financia descontos |
+| Eventos e experiências em loja | Páginas de eventos das lojas e posts sociais | Geradores de tráfego além do preço |
+| ★ Franchise disclosure documents | A página de franquias, além do FDD de bases estaduais de franquias (Califórnia, Wisconsin, Minnesota e outros os publicam) | Declarações de desempenho financeiro do Item 19 (se incluídas), número de unidades e aberturas e fechamentos por ano (Item 20) e taxas. Números reais, muitas vezes de anos atrás |
+| Notícias de imóveis e expansão | Imprensa, notícias locais sobre novos aluguéis, vagas de imóveis | Para onde vão a seguir |
 
-## Going Inside
+## Entrando por Dentro
 
-With approval, under the user's real identity:
-- **Loyalty sign-up:** join with the dedicated inbox. Log the welcome offer, points rules, and the email and push cadence.
-- **App:** install, screenshot onboarding, permission requests (location, notifications), and the first offer.
-- **Buy online, pick up in store:** within budget, test the flow and the pickup experience.
-- **Store visit:** if the user or their team visits in person, photograph public displays only where store policy allows. Note signage, QR codes, and loyalty prompts at checkout.
-- Don't photograph staff or customers, and don't question store staff under false pretenses.
+Com aprovação, sob a identidade real do usuário:
+- **Cadastro de fidelidade:** entre com a caixa de entrada dedicada. Registre a oferta de boas-vindas, as regras de pontos e a cadência de e-mails e pushes.
+- **App:** instale, tire screenshot do onboarding, dos pedidos de permissão (localização, notificações) e da primeira oferta.
+- **Compre online e retire na loja:** dentro do orçamento, teste o fluxo e a experiência de retirada.
+- **Visita à loja:** se o usuário ou a equipe dele visitar presencialmente, fotografe exposições públicas apenas onde a política da loja permitir. Anote sinalização, QR codes e convites de fidelidade no caixa.
+- Não fotografe funcionários nem clientes e não interrogue a equipe da loja sob falsos pretextos.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Pricing and promotions:** "was" prices and sale claims must follow FTC guidance and state law on reference pricing. Check with counsel before copying claims.
-- **Loyalty and data:** state privacy laws (CCPA and CPRA in California, and others) cover loyalty data and financial-incentive notices. Copy the program with the notices.
-- **SMS and app push:** TCPA rules apply to marketing texts.
-- **Franchise sales:** the FTC Franchise Rule requires a disclosure document, and some states require registration. A competitor's franchise marketing can't be copied without the same disclosures.
-- **Accessibility:** US courts have applied the ADA to retail websites and apps, and accessibility lawsuits against retailers are common. Build to WCAG; check with counsel.
+- **Preços e promoções:** preços "de" e alegações de promoção devem seguir a orientação da FTC e a lei estadual sobre preços de referência. Consulte um advogado antes de copiar alegações.
+- **Fidelidade e dados:** as leis estaduais de privacidade (CCPA e CPRA na Califórnia e outras) cobrem dados de fidelidade e avisos de incentivos financeiros. Copie o programa com os avisos.
+- **SMS e push do app:** as regras do TCPA se aplicam a mensagens de marketing.
+- **Venda de franquias:** a FTC Franchise Rule exige um documento de divulgação e alguns estados exigem registro. O marketing de franquias de um concorrente não pode ser copiado sem as mesmas divulgações.
+- **Acessibilidade:** os tribunais dos EUA aplicaram o ADA a sites e apps de varejo, e ações de acessibilidade contra varejistas são comuns. Construa conforme o WCAG; consulte um advogado.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Store and location page family | **programmatic-seo**, **schema** |
-| Local reviews program per location | **referrals** |
-| Loyalty program and its email flows | **emails**, **offers** |
-| App install and onboarding push | **aso**, **onboarding** |
-| Promotion and event calendar | **marketing-plan**, **events** |
-| Grand opening launches per store | **launch**, **public-relations** |
-| SMS offers with compliant opt-in | **sms** |
+| Família de páginas de lojas e unidades | **programmatic-seo**, **schema** |
+| Programa de reviews locais por unidade | **referrals** |
+| Programa de fidelidade e seus fluxos de e-mail | **emails**, **offers** |
+| Investida de instalação do app e onboarding | **aso**, **onboarding** |
+| Calendário de promoções e eventos | **marketing-plan**, **events** |
+| Lançamentos de inauguração por loja | **launch**, **public-relations** |
+| Ofertas por SMS com opt-in em conformidade | **sms** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Same-store sales growth:** sales growth in stores open more than a year.
-- **Store traffic and conversion:** visits per store and share of visits that buy.
-- **Average basket:** spend per transaction.
-- **Loyalty penetration:** share of sales from loyalty members.
-- **Online to store share:** share of online orders picked up in store, and store visits driven by online.
-- **New store ramp:** months for a new store to reach its target sales.
-- **Local search actions:** calls, direction requests, and visits from Business Profiles per store.
+- **Crescimento das vendas nas mesmas lojas:** crescimento de vendas em lojas abertas há mais de um ano.
+- **Tráfego e conversão nas lojas:** visitas por loja e parcela das visitas que compram.
+- **Cesta média:** gasto por transação.
+- **Penetração da fidelidade:** parcela das vendas vinda de membros do programa.
+- **Parcela online para loja:** parcela dos pedidos online retirados na loja e visitas à loja impulsionadas pelo online.
+- **Maturação de novas lojas:** meses para uma nova loja atingir a meta de vendas.
+- **Ações de busca local:** ligações, pedidos de rotas e visitas vindos dos Perfis da Empresa por loja.

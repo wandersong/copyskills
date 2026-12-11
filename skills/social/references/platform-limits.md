@@ -1,8 +1,8 @@
-# Platform Limits Reference
+# Referência de Limites das Plataformas
 
-Quick reference for hashtag limits, character counts, and visible text thresholds on each major social platform.
+Referência rápida de limites de hashtags, contagens de caracteres e limiares de texto visível em cada grande plataforma social.
 
-## Contents
+## Conteúdo
 - [Instagram](#instagram)
 - [Facebook](#facebook)
 - [TikTok](#tiktok)
@@ -11,111 +11,111 @@ Quick reference for hashtag limits, character counts, and visible text threshold
 - [YouTube](#youtube)
 - [Pinterest](#pinterest)
 - [Threads (Meta)](#threads-meta)
-- [Usage Tips](#usage-tips)
+- [Dicas de Uso](#dicas-de-uso)
 
 ---
 
 ## Instagram
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | 5 (official limit) |
-| Recommended hashtags | 3 – 5 |
-| Max caption chars | 2,200 |
-| Visible before "more" | ~125 chars |
+| Máx. de hashtags | 5 (limite oficial) |
+| Hashtags recomendadas | 3 – 5 |
+| Máx. de caracteres da legenda | 2.200 |
+| Visível antes do "mais" | ~125 caracteres |
 
 ---
 
 ## Facebook
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | No official limit |
-| Recommended hashtags | 1 – 2 |
-| Max post chars | 63,206 |
-| Ideal for engagement | 40 – 80 chars |
+| Máx. de hashtags | Sem limite oficial |
+| Hashtags recomendadas | 1 – 2 |
+| Máx. de caracteres do post | 63.206 |
+| Ideal para engajamento | 40 – 80 caracteres |
 
 ---
 
 ## TikTok
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | 5 (since August 2025) |
-| Recommended hashtags | 3 – 5 |
-| Max caption chars | 4,000 |
-| Visible before "more" | ~150 chars |
+| Máx. de hashtags | 5 (desde agosto de 2025) |
+| Hashtags recomendadas | 3 – 5 |
+| Máx. de caracteres da legenda | 4.000 |
+| Visível antes do "mais" | ~150 caracteres |
 
 ---
 
 ## LinkedIn
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | No official limit |
-| Recommended hashtags | 3 – 5 |
-| Max post chars | 3,000 |
-| Visible before "more" | ~210 chars |
+| Máx. de hashtags | Sem limite oficial |
+| Hashtags recomendadas | 3 – 5 |
+| Máx. de caracteres do post | 3.000 |
+| Visível antes do "ver mais" | ~210 caracteres |
 
 ---
 
 ## Twitter/X
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | No official limit |
-| Recommended hashtags | 1 – 2 |
-| Max tweet chars | 280 (standard) / 25,000 (Premium+) |
-| Visible before "more" | Full tweet (280 standard) |
+| Máx. de hashtags | Sem limite oficial |
+| Hashtags recomendadas | 1 – 2 |
+| Máx. de caracteres do tweet | 280 (padrão) / 25.000 (Premium+) |
+| Visível antes do "mais" | O tweet inteiro (280 no padrão) |
 
 ---
 
 ## YouTube
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | 15 (exceeding this causes YouTube to ignore ALL hashtags) |
-| Recommended hashtags | 3 – 5 |
-| Max title chars | 100 (visible before truncation: ~70) |
-| Max description chars | 5,000 |
-| Visible before "Show more" | ~100 chars |
+| Máx. de hashtags | 15 (passar disso faz o YouTube ignorar TODAS as hashtags) |
+| Hashtags recomendadas | 3 – 5 |
+| Máx. de caracteres do título | 100 (visíveis antes de truncar: ~70) |
+| Máx. de caracteres da descrição | 5.000 |
+| Visível antes do "Mostrar mais" | ~100 caracteres |
 
-> The first 3 hashtags in the description automatically appear above the title as clickable links. For Shorts, use 1 – 5 hashtags.
+> As 3 primeiras hashtags da descrição aparecem automaticamente acima do título como links clicáveis. Para Shorts, use de 1 a 5 hashtags.
 
 ---
 
 ## Pinterest
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | 20 per pin |
-| Recommended hashtags | 2 – 5 |
-| Max pin title chars | 100 |
-| Max description chars | 500 |
-| Visible before "More" | ~50 chars (desktop) |
+| Máx. de hashtags | 20 por pin |
+| Hashtags recomendadas | 2 – 5 |
+| Máx. de caracteres do título do pin | 100 |
+| Máx. de caracteres da descrição | 500 |
+| Visível antes do "Mais" | ~50 caracteres (desktop) |
 
-> Pinterest has deprioritized hashtags. Focus on keywords as natural sentences within the description for better SEO instead of relying on hashtags.
+> O Pinterest despriorizou as hashtags. Foque em palavras-chave como frases naturais dentro da descrição, para um SEO melhor, em vez de depender de hashtags.
 
 ---
 
 ## Threads (Meta)
 
-| Element | Limit |
+| Elemento | Limite |
 |---------|-------|
-| Max hashtags | 1 per post (topic tag) |
-| Recommended hashtags | 1 |
-| Max post chars | 500 |
-| Max with text attachment | 10,500 (500 + 10,000 expandable) |
-| Visible without expanding | First ~1 – 2 lines |
+| Máx. de hashtags | 1 por post (tag de tópico) |
+| Hashtags recomendadas | 1 |
+| Máx. de caracteres do post | 500 |
+| Máx. com anexo de texto | 10.500 (500 + 10.000 expansíveis) |
+| Visível sem expandir | As primeiras ~1 – 2 linhas |
 
-> Threads limits topic tags to one per post. The platform is not hashtag-driven — the algorithm prioritizes content from followed accounts mixed with recommendations.
+> O Threads limita as tags de tópico a uma por post. A plataforma não é guiada por hashtags: o algoritmo prioriza conteúdo de contas seguidas misturado a recomendações.
 
 ---
 
-## Usage Tips
+## Dicas de Uso
 
-- **Hashtags count against character limits** on all platforms
-- **Front-load your message** before the "more" truncation point
-- On Instagram and TikTok, fewer hashtags now outperform hashtag-stuffing
-- On LinkedIn, hashtags at the end of the post perform better than inline
-- On Facebook, hashtags have minimal impact on reach — use sparingly
+- **As hashtags contam contra os limites de caracteres** em todas as plataformas
+- **Coloque a mensagem no início**, antes do ponto de truncamento do "mais"
+- No Instagram e no TikTok, poucas hashtags hoje superam o excesso de hashtags
+- No LinkedIn, hashtags no fim do post têm desempenho melhor que no meio do texto
+- No Facebook, as hashtags têm impacto mínimo no alcance: use com moderação

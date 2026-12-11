@@ -1,162 +1,162 @@
-# How Each AI Platform Picks Sources
+# Como cada plataforma de IA escolhe as fontes
 
-Each AI search platform has its own search index, ranking logic, and content preferences. This guide covers what matters for getting cited on each one.
+Cada plataforma de busca por IA tem o próprio índice de busca, a própria lógica de ranqueamento e as próprias preferências de conteúdo. Este guia cobre o que importa para ser citado em cada uma.
 
-Sources cited throughout: Princeton GEO study (KDD 2024), SE Ranking's domain study (Nov 2025), Sellm.io's ranking-factor model, and Profound's citation data (2025). Most are vendor research with correlational methods.
+Fontes citadas ao longo do texto: estudo GEO de Princeton (KDD 2024), estudo de domínios da SE Ranking (nov/2025), modelo de fatores de ranqueamento da Sellm.io e dados de citações da Profound (2025). A maioria é pesquisa de fornecedores com métodos correlacionais.
 
-**Evidence order.** Weigh claims in this order: (1) official engine documentation and webmaster guidance, (2) controlled experiments and primary research, (3) large observational datasets, (4) practitioner case studies and commentary. When official guidance and observational data conflict, follow the documentation for eligibility and crawler controls and test the observation. Every number below is a dated snapshot of a moving system; re-check it before quoting it to a client.
+**Ordem de evidência.** Pese as afirmações nesta ordem: (1) documentação oficial dos mecanismos e orientações para webmasters, (2) experimentos controlados e pesquisa primária, (3) grandes conjuntos de dados observacionais, (4) estudos de caso e comentários de profissionais. Quando a orientação oficial e os dados observacionais conflitarem, siga a documentação para elegibilidade e controles de crawlers e teste a observação. Todo número abaixo é um retrato datado de um sistema em movimento; reconfira antes de citá-lo a um cliente.
 
-## Contents
-- [The Fundamentals](#the-fundamentals)
+## Conteúdo
+- [Os fundamentos](#os-fundamentos)
 - [Google AI Overviews](#google-ai-overviews)
-- [EEA Aggregator and Supplier Features](#eea-aggregator-and-supplier-features)
+- [Recursos de agregadores e fornecedores no EEE](#recursos-de-agregadores-e-fornecedores-no-eee)
 - [ChatGPT](#chatgpt)
 - [Perplexity](#perplexity)
 - [Microsoft Copilot](#microsoft-copilot)
 - [Claude](#claude)
-- [Meta AI and Muse](#meta-ai-and-muse)
-- [Allowing AI Bots in robots.txt](#allowing-ai-bots-in-robotstxt)
-- [Where to Start](#where-to-start)
+- [Meta AI e Muse](#meta-ai-e-muse)
+- [Permitindo bots de IA no robots.txt](#permitindo-bots-de-ia-no-robotstxt)
+- [Por onde começar](#por-onde-começar)
 
 ---
 
-## The Fundamentals
+## Os fundamentos
 
-Every AI platform shares three baseline requirements:
+Toda plataforma de IA compartilha três requisitos básicos:
 
-1. **Your content must be in their index** — Each platform uses a different search backend (Google, Bing, Brave, or their own). If you're not indexed, you can't be cited.
-2. **Your content must be crawlable for discovery** — Allow the relevant search-discovery path through robots.txt and your WAF; model-training controls are separate.
-3. **Your content must be extractable** — AI systems pull passages, not pages. Clear structure and self-contained paragraphs win.
+1. **O seu conteúdo precisa estar no índice delas**: cada plataforma usa um backend de busca diferente (Google, Bing, Brave ou o próprio). Se você não está indexado, não pode ser citado.
+2. **O seu conteúdo precisa ser rastreável para descoberta**: permita o caminho de descoberta de busca relevante pelo robots.txt e pelo WAF; os controles de treinamento de modelos são separados.
+3. **O seu conteúdo precisa ser extraível**: os sistemas de IA puxam trechos, não páginas. Estrutura clara e parágrafos autossuficientes vencem.
 
-Beyond these basics, each platform weights different signals. Here's what matters and where.
+Além do básico, cada plataforma pesa sinais diferentes. Eis o que importa e onde.
 
 ---
 
 ## Google AI Overviews
 
-Google AI Overviews pull from Google's own index and lean heavily on E-E-A-T signals (Experience, Expertise, Authoritativeness, Trustworthiness). BrightEdge measured them on about 48% of its tracked queries in February 2026, with wide swings by industry (most B2B tech and healthcare queries, few shopping queries).
+Os Google AI Overviews puxam do índice do próprio Google e se apoiam muito nos sinais de E-E-A-T (Experiência, Expertise, Autoridade, Confiabilidade). A BrightEdge os mediu em cerca de 48% das consultas que acompanha em fevereiro de 2026, com grandes variações por setor (a maioria das consultas de tecnologia B2B e de saúde, poucas de compras).
 
-**What makes Google AI Overviews different:** They already have your traditional SEO signals — backlinks, page authority, topical relevance. The additional AI layer adds a preference for content with cited sources and structured data. The GEO study (Aggarwal et al., 2023) found that adding citations, quotations, and statistics raised visibility by roughly 30–40% on its own metric; individual examples in the paper show much larger jumps, but those aren't typical or additive.
+**O que torna o Google AI Overviews diferente:** eles já têm os seus sinais de SEO tradicional: backlinks, autoridade de página, relevância temática. A camada adicional de IA acrescenta uma preferência por conteúdo com fontes citadas e dados estruturados. O estudo GEO (Aggarwal et al., 2023) achou que adicionar citações, quotations e estatísticas elevou a visibilidade em cerca de 30–40% na métrica dele; exemplos individuais no artigo mostram saltos muito maiores, mas não são típicos nem aditivos.
 
-**AI Overviews don't just recycle the traditional Top 10.** Some studies have put the overlap between AI Overview sources and conventional organic results as low as ~15%, though figures vary widely by study, date, and query set. Pages that wouldn't crack page 1 can still get cited with clear, extractable answers. Even so, practitioners consistently find that better organic rankings mean better AI visibility, so don't treat the low-overlap stat as permission to skip SEO.
+**Os AI Overviews não reciclam apenas o Top 10 tradicional.** Alguns estudos colocaram a sobreposição entre as fontes dos AI Overviews e os resultados orgânicos convencionais em apenas ~15%, embora os números variem muito por estudo, data e conjunto de consultas. Páginas que não chegariam à página 1 ainda podem ser citadas com respostas claras e extraíveis. Mesmo assim, os profissionais constatam de forma consistente que melhores rankings orgânicos significam melhor visibilidade em IA, então não trate a estatística de baixa sobreposição como licença para pular o SEO.
 
-**What to focus on:**
-- Schema markup gives AI Overviews structured context (Article, HowTo, Product). It's one lever among several, and Google says no special markup is required for AI features. Google limited FAQ rich results to government and health sites in 2023, so don't promise an AI lift from FAQPage schema
-- Build topical authority through content clusters with strong internal linking
-- Include named, sourced citations in your content (not just claims)
-- Author bios with real credentials matter — E-E-A-T is weighted heavily
-- Get into Google's Knowledge Graph where possible (an accurate Wikipedia entry helps)
-- Target "how to" and "what is" query patterns — these trigger AI Overviews most often
+**No que focar:**
+- O schema markup dá aos AI Overviews contexto estruturado (Article, HowTo, Product). É uma alavanca entre várias, e o Google diz que nenhuma marcação especial é necessária para os recursos de IA. O Google limitou os rich results de FAQ a sites governamentais e de saúde em 2023, então não prometa um ganho de IA com o schema de FAQPage
+- Construa autoridade temática com clusters de conteúdo e forte linkagem interna
+- Inclua citações nomeadas e com fonte no seu conteúdo (não só afirmações)
+- Bios de autores com credenciais reais importam: o E-E-A-T tem peso grande
+- Entre no Knowledge Graph do Google sempre que possível (um verbete correto na Wikipedia ajuda)
+- Mire padrões de consulta "como fazer" e "o que é": são os que mais disparam AI Overviews
 
-**Watch for OKF.** In June 2026 Google introduced the [Open Knowledge Format](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing) — a markdown spec for agent-readable site bundles. There is no confirmed signal that AI Overviews factor it in today, but the spec is published, the GitHub repo lives under `GoogleCloudPlatform`, and it ships inside Knowledge Catalog. For protocol-layer "register early" plays, it has the same shape as early schema.org adoption did a decade ago. See **Machine-Readable Files for AI Agents** in the main `SKILL.md` for how to generate and serve a bundle.
+**Fique de olho no OKF.** Em junho de 2026 o Google apresentou o [Open Knowledge Format](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing), uma especificação em markdown para pacotes de site legíveis por agentes. Não há sinal confirmado de que os AI Overviews o considerem hoje, mas a especificação está publicada, o repositório do GitHub fica sob `GoogleCloudPlatform` e ele é entregue dentro do Knowledge Catalog. Para jogadas de "registrar cedo" na camada de protocolo, tem o mesmo formato que a adoção antecipada do schema.org teve há uma década. Veja **Arquivos legíveis por máquina para agentes de IA** no `SKILL.md` principal para saber como gerar e servir um pacote.
 
 ---
 
-## EEA Aggregator and Supplier Features
+## Recursos de agregadores e fornecedores no EEE
 
-**Checked December 6, 2026.** Google's December 4 [aggregator](https://developers.google.com/search/docs/appearance/aggregator-feature) and [supplier](https://developers.google.com/search/docs/appearance/supplier-feature) guidance extends those units into AI Mode and AI Overviews **for users in the EEA**, where those AI features are available. Approved aggregators still need the relevant eligibility/data requirements; suppliers must meet their participation requirements. This does not guarantee placement. Standard aggregator/supplier units also exist in South Africa, but the documented AI extension is EEA-only.
+**Conferido em 6 de dezembro de 2026.** A orientação do Google de 4 de dezembro sobre [agregadores](https://developers.google.com/search/docs/appearance/aggregator-feature) e [fornecedores](https://developers.google.com/search/docs/appearance/supplier-feature) estende essas unidades ao AI Mode e aos AI Overviews **para usuários no EEE**, onde esses recursos de IA estão disponíveis. Os agregadores aprovados ainda precisam dos requisitos relevantes de elegibilidade/dados; os fornecedores precisam cumprir os requisitos de participação. Isso não garante colocação. Unidades padrão de agregador/fornecedor também existem na África do Sul, mas a extensão documentada para IA é só do EEE.
 
-**Control versus visibility:** eligibility in these AI units requires inclusion in Search generative AI features. The [Search Console control](https://support.google.com/webmasters/answer/16908024) has been available worldwide since August 31, 2026; the December change did not introduce a separate EEA-only opt-out. Under Settings → Search generative AI, excluding the property removes its links and content from the covered AI features, including AI Overviews, AI Mode, and generative AI in Discover, and prevents the content from grounding those responses. This gives control over that use while giving up its impressions and traffic. Other Search inclusion/ranking is unaffected, and the control does not govern training.
+**Controle versus visibilidade:** a elegibilidade nessas unidades de IA exige inclusão nos recursos de IA generativa da Busca. O [controle do Search Console](https://support.google.com/webmasters/answer/16908024) está disponível no mundo todo desde 31 de agosto de 2026; a mudança de dezembro não introduziu uma exclusão (opt-out) separada só para o EEE. Em Configurações → IA generativa da Busca, excluir a propriedade remove os links e o conteúdo dela dos recursos de IA cobertos, incluindo AI Overviews, AI Mode e IA generativa no Discover, e impede que o conteúdo fundamente (grounding) essas respostas. Isso dá controle sobre esse uso ao custo de abrir mão das impressões e do tráfego dele. A demais inclusão/ranqueamento na Busca não é afetada, e o controle não rege o treinamento.
 
-Before recommending a change, check parent/child property inheritance and the affected URL scope. Record the current setting and baseline AI impressions, clicks, and downstream conversions. Explain the visibility trade-off to the owner and agree on the intended scope before changing it. Keep training choices under `Google-Extended` separate.
+Antes de recomendar uma mudança, confira a herança entre propriedades pai/filha e o escopo de URLs afetado. Registre a configuração atual e a linha de base de impressões de IA, cliques e conversões posteriores. Explique o trade-off de visibilidade ao responsável e combine o escopo pretendido antes de mudar. Mantenha separadas as escolhas de treinamento sob `Google-Extended`.
 
 ---
 
 ## ChatGPT
 
-ChatGPT's web search draws from a Bing-based index, and OpenAI runs its own search crawler (`OAI-SearchBot`). It combines this with its training knowledge to generate answers, then cites the web sources it relied on.
+A busca na web do ChatGPT puxa de um índice baseado no Bing, e a OpenAI roda o próprio crawler de busca (`OAI-SearchBot`). Ele combina isso com o seu conhecimento de treinamento para gerar respostas e depois cita as fontes da web em que se apoiou.
 
-**What makes ChatGPT different:** Link authority correlates strongly with citation. SE Ranking's study of 129,000 domains (Nov 2025) found referring domains were the single strongest predictor: sites with up to 2,500 referring domains averaged 1.6–1.8 citations, sites with more than 350,000 averaged 8.4, and citations nearly doubled past about 32,000. It's a correlation, and big brands have both links and everything else.
+**O que torna o ChatGPT diferente:** a autoridade de links tem forte correlação com a citação. O estudo da SE Ranking com 129.000 domínios (nov/2025) achou que os domínios de referência foram o preditor individual mais forte: sites com até 2.500 domínios de referência tiveram em média 1,6–1,8 citação, sites com mais de 350.000 tiveram 8,4, e as citações quase dobraram acima de cerca de 32.000. É uma correlação, e as grandes marcas têm tanto links quanto todo o resto.
 
-**Freshness is a major differentiator.** Several vendor studies report that recently updated pages earn several times more ChatGPT citations than stale ones. The multipliers vary by study and none is well documented, so treat freshness as a strong lean and don't forecast with any one multiplier.
+**A atualidade é um grande diferencial.** Vários estudos de fornecedores reportam que páginas atualizadas recentemente ganham várias vezes mais citações do ChatGPT do que as defasadas. Os multiplicadores variam por estudo e nenhum é bem documentado, então trate a atualidade como uma forte tendência e não faça previsões com um único multiplicador.
 
-**Content-answer fit matters most among page-level signals.** Sellm.io trained a model on 400,000+ URLs across 10,000 queries (undated vendor study) and found that how closely a page's substance and structure match ChatGPT's own answer was its strongest predictor of citation, well ahead of domain authority and on-page structure. Write the direct answer the question deserves, and you're more likely to be the source it cites.
+**A adequação conteúdo-resposta é o que mais importa entre os sinais no nível da página.** A Sellm.io treinou um modelo com mais de 400.000 URLs em 10.000 consultas (estudo de fornecedor sem data) e achou que o quanto a substância e a estrutura de uma página combinam com a própria resposta do ChatGPT foi o preditor mais forte de citação, bem à frente da autoridade de domínio e da estrutura on-page. Escreva a resposta direta que a pergunta merece e você tem mais chance de ser a fonte que ele cita.
 
-**Where ChatGPT looks beyond your site:** In Profound's data from Aug 2024 to Jun 2025 (680 million citations), Wikipedia took 7.8% of ChatGPT citations, Reddit 1.8%, and Forbes 1.1%. Those shares have moved since: ChatGPT's August 2026 retrieval changes nearly removed Reddit as a source (see the volatility section in [agent-readiness.md](agent-readiness.md)). Company sites took most citations in Profound's later dataset (see [citations-vs-recommendations.md](citations-vs-recommendations.md)), and third-party mentions still shape recommendations.
+**Onde o ChatGPT olha além do seu site:** nos dados da Profound de ago/2024 a jun/2025 (680 milhões de citações), a Wikipedia ficou com 7,8% das citações do ChatGPT, o Reddit com 1,8% e a Forbes com 1,1%. Essas parcelas mudaram desde então: as mudanças de recuperação do ChatGPT de agosto de 2026 quase eliminaram o Reddit como fonte (veja a seção de volatilidade em [agent-readiness.md](agent-readiness.md)). Os sites de empresas ficaram com a maioria das citações no conjunto de dados mais recente da Profound (veja [citations-vs-recommendations.md](citations-vs-recommendations.md)), e as menções de terceiros ainda moldam as recomendações.
 
-**What to focus on:**
-- Invest in earned links and authority; referring domains were the strongest correlate in SE Ranking's study
-- Update competitive content at least monthly
-- Structure your content the way ChatGPT structures its answers (conversational, direct, well-organized)
-- Include verifiable statistics with named sources
-- Clean heading hierarchy (H1 > H2 > H3) with descriptive headings
+**No que focar:**
+- Invista em links conquistados e autoridade; os domínios de referência foram o correlato mais forte no estudo da SE Ranking
+- Atualize o conteúdo competitivo pelo menos mensalmente
+- Estruture o seu conteúdo do jeito que o ChatGPT estrutura as respostas dele (conversacional, direto, bem organizado)
+- Inclua estatísticas verificáveis com fontes nomeadas
+- Hierarquia de títulos limpa (H1 > H2 > H3) com títulos descritivos
 
 ---
 
 ## Perplexity
 
-Perplexity always cites its sources with clickable links, making it the most transparent AI search platform. It combines its own index with Google's and runs results through multiple reranking passes — initial relevance retrieval, then traditional ranking factor scoring, then ML-based quality evaluation that can discard entire result sets if they don't meet quality thresholds.
+O Perplexity sempre cita as fontes com links clicáveis, o que o torna a plataforma de busca por IA mais transparente. Ele combina o próprio índice com o do Google e passa os resultados por várias etapas de reranqueamento: recuperação inicial por relevância, depois pontuação por fatores tradicionais de ranqueamento e depois uma avaliação de qualidade baseada em ML que pode descartar conjuntos inteiros de resultados que não atingem os limiares de qualidade.
 
-**What makes Perplexity different:** It's the most "research-oriented" AI search engine, and its citation behavior reflects that. Third-party analyses (2025, unconfirmed by Perplexity) report curated lists of authoritative domains (Amazon, GitHub, major academic sites) that get ranking boosts, and a time-decay factor that gives fresh content a real shot at citation.
+**O que torna o Perplexity diferente:** é o mecanismo de busca por IA mais "orientado à pesquisa", e o comportamento de citação dele reflete isso. Análises de terceiros (2025, não confirmadas pelo Perplexity) reportam listas curadas de domínios com autoridade (Amazon, GitHub, grandes sites acadêmicos) que recebem impulsos de ranqueamento, e um fator de decaimento temporal que dá ao conteúdo novo uma chance real de citação.
 
-**Perplexity has unique content preferences:**
-- **FAQ Schema (JSON-LD)** — Pages with FAQ structured data get cited noticeably more often
-- **PDF documents** — Publicly accessible PDFs (whitepapers, research reports) are prioritized. If you have authoritative PDF content gated behind a form, consider making a version public.
-- **Publishing velocity** — How frequently you publish matters more than keyword targeting
-- **Self-contained paragraphs** — Perplexity prefers atomic, semantically complete paragraphs it can extract cleanly
+**O Perplexity tem preferências de conteúdo próprias:**
+- **FAQ Schema (JSON-LD)**: páginas com dados estruturados de FAQ são citadas de forma perceptivelmente mais frequente
+- **Documentos PDF**: PDFs acessíveis publicamente (whitepapers, relatórios de pesquisa) são priorizados. Se você tem conteúdo em PDF com autoridade atrás de um formulário, considere tornar uma versão pública.
+- **Velocidade de publicação**: a frequência com que você publica importa mais do que o direcionamento por palavras-chave
+- **Parágrafos autossuficientes**: o Perplexity prefere parágrafos atômicos e semanticamente completos que ele extrai com limpeza
 
-**What to focus on:**
-- Allow PerplexityBot in robots.txt
-- Implement FAQPage schema on any page with Q&A content
-- Host PDF resources publicly (whitepapers, guides, reports)
-- Add Article schema with publication and modification timestamps
-- Write in clear, self-contained paragraphs that work as standalone answers
-- Build deep topical authority in your specific niche
+**No que focar:**
+- Permita o PerplexityBot no robots.txt
+- Implemente o schema FAQPage em qualquer página com conteúdo de perguntas e respostas
+- Hospede recursos em PDF publicamente (whitepapers, guias, relatórios)
+- Adicione o schema Article com carimbos de data de publicação e modificação
+- Escreva em parágrafos claros e autossuficientes que funcionem como respostas independentes
+- Construa autoridade temática profunda no seu nicho específico
 
 ---
 
 ## Microsoft Copilot
 
-Copilot is embedded across Microsoft's ecosystem — Edge, Windows, Microsoft 365, and Bing Search. It relies entirely on Bing's index, so if Bing hasn't indexed your content, Copilot can't cite it.
+O Copilot está embutido no ecossistema da Microsoft: Edge, Windows, Microsoft 365 e Bing Search. Ele depende inteiramente do índice do Bing, então se o Bing não indexou o seu conteúdo, o Copilot não consegue citá-lo.
 
-**What makes Copilot different:** The Microsoft ecosystem connection creates unique optimization opportunities. Copilot cites LinkedIn heavily (its LinkedIn citations more than doubled May → Oct 2026 and run about 6.5× its Reddit citations, per Ahrefs data), and GitHub content is a natural fit too. Copilot also puts more weight on page speed — sub-2-second load times are a clear threshold.
+**O que torna o Copilot diferente:** a conexão com o ecossistema da Microsoft cria oportunidades únicas de otimização. O Copilot cita muito o LinkedIn (as citações dele ao LinkedIn mais que dobraram de maio a outubro de 2026 e correspondem a cerca de 6,5× as citações dele ao Reddit, segundo dados da Ahrefs), e o conteúdo do GitHub também é um encaixe natural. O Copilot também dá mais peso à velocidade da página: tempos de carregamento abaixo de 2 segundos são um limiar claro.
 
-**What to focus on:**
-- Submit your site to Bing Webmaster Tools (many sites only submit to Google Search Console)
-- Read its **AI Performance** report (beta since February 2026): how often your pages are cited in Copilot and Bing's AI answers, plus the **grounding queries** Bing used to retrieve them. Grounding queries are Bing's interpretation of the request, not what the user typed, so they show what the engine is actually searching for. No click data, and no mapping from a query to a specific citation.
-- Use IndexNow protocol for faster indexing of new and updated content
-- Optimize page speed to under 2 seconds
-- Write clear entity definitions — when your content defines a term or concept, make the definition explicit and extractable
-- Build presence on LinkedIn (articles, posts, and a complete company page; see [linkedin-ai-citations.md](linkedin-ai-citations.md)) and GitHub if relevant
-- Ensure Bingbot has full crawl access
+**No que focar:**
+- Envie o seu site ao Bing Webmaster Tools (muitos sites só enviam ao Google Search Console)
+- Leia o relatório **AI Performance** dele (beta desde fevereiro de 2026): com que frequência as suas páginas são citadas nas respostas de IA do Copilot e do Bing, mais as **grounding queries** que o Bing usou para recuperá-las. As grounding queries são a interpretação do Bing para a requisição, não o que o usuário digitou, então mostram o que o mecanismo está de fato buscando. Sem dados de cliques e sem mapeamento de uma consulta para uma citação específica.
+- Use o protocolo IndexNow para indexar mais rápido conteúdo novo e atualizado
+- Otimize a velocidade da página para menos de 2 segundos
+- Escreva definições de entidade claras: quando o seu conteúdo define um termo ou conceito, torne a definição explícita e extraível
+- Construa presença no LinkedIn (artigos, posts e uma página de empresa completa; veja [linkedin-ai-citations.md](linkedin-ai-citations.md)) e no GitHub, se for relevante
+- Garanta que o Bingbot tenha acesso total de rastreamento
 
 ---
 
 ## Claude
 
-Brave Search was reported added to Anthropic's subprocessor list for web search in March 2025 (TechCrunch, Simon Willison), and independent tests matched Claude's citations to Brave's results. Anthropic does not document Brave as the only source, and it runs its own search crawler (`Claude-SearchBot`), so treat Brave visibility as a strong signal to check, not the whole picture.
+O Brave Search foi reportado como adicionado à lista de subprocessadores da Anthropic para a busca na web em março de 2025 (TechCrunch, Simon Willison), e testes independentes casaram as citações do Claude com os resultados do Brave. A Anthropic não documenta o Brave como a única fonte e roda o próprio crawler de busca (`Claude-SearchBot`), então trate a visibilidade no Brave como um forte sinal a conferir, não o quadro todo.
 
-**What makes Claude different:** Claude is extremely selective about what it cites. While it processes enormous amounts of content, its citation rate is very low — it's looking for the most factually accurate, well-sourced content on a given topic. Data-rich content with specific numbers and clear attribution performs significantly better than general-purpose content.
+**O que torna o Claude diferente:** o Claude é extremamente seletivo no que cita. Embora processe quantidades enormes de conteúdo, a taxa de citação dele é muito baixa: ele busca o conteúdo mais factualmente correto e bem fundamentado sobre um dado tema. Conteúdo rico em dados, com números específicos e atribuição clara, rende de forma significativamente melhor do que conteúdo de propósito geral.
 
-**What to focus on:**
-- Verify your content appears in Brave Search results (search for your brand and key terms at search.brave.com)
-- If it's missing, request a crawl at search.brave.com/submit-url. It only alerts Brave's crawler: there's no webmaster console or sitemap submission, so check referrals from search.brave.com in your analytics to see whether it worked
-- Decide separately whether to allow `Claude-SearchBot` for search discovery, `Claude-User` for user-directed retrieval, and `ClaudeBot` for potential model training
-- Maximize factual density — specific numbers, named sources, dated statistics
-- Use clear, extractable structure with descriptive headings
-- Cite authoritative sources within your content
-- Aim to be the most factually accurate source on your topic — Claude rewards precision
-- Don't rely on self-ranked "best X" lists. In a live test (Sep 2026), Claude noted that results for a "best [category]" query were dominated by vendors ranking themselves #1 and leaned on juried awards and practitioner reputation instead
-
----
-
-## Meta AI and Muse
-
-Meta AI answers questions across Facebook, Instagram, WhatsApp, Messenger, and Meta's glasses. Muse, Meta's personal agent built on the Muse Spark model, launched in September 2026 and acts for the user: it connects to apps, recommends products, and buys them. Muse can search the full Shopify product catalog and check out with Link by Stripe, Shop Pay, and PayPal, plus retail connectors such as Walmart, Best Buy, Sephora, and Wayfair (TechCrunch, Sep 2026). Meta makes Muse free and expects to earn a fee on transactions, so shopping is the surface to watch.
-
-Meta hasn't documented which search index Meta AI uses or how it picks sources. Early hands-on tests found Muse unreliable at shopping tasks (Tom's Guide and CNN, Sep 2026). Treat practitioner claims about "ranking in Muse" as unverified.
-
-**What to focus on:**
-- Allow `meta-webindexer`. Meta says it crawls to improve Meta AI search results and so Meta can cite and link your content. Decide on `meta-externalagent` (training) separately
-- For physical products, make sure your Shopify catalog data is complete and current: titles, attributes, variants, price, and availability (see [multilingual-and-commerce.md](multilingual-and-commerce.md))
-- Apply the agent-readability basics in SKILL.md's Agentic Experiences section, since Muse reads and acts on pages for the user
-- Test with real prompts in the Meta AI app and log results with dates; there's no Meta citation report to rely on
+**No que focar:**
+- Verifique se o seu conteúdo aparece nos resultados do Brave Search (busque a sua marca e os termos-chave em search.brave.com)
+- Se estiver ausente, peça um rastreamento em search.brave.com/submit-url. Isso só avisa o crawler do Brave: não há console de webmaster nem envio de sitemap, então confira as referências de search.brave.com no seu analytics para ver se funcionou
+- Decida separadamente se vai permitir o `Claude-SearchBot` para descoberta de busca, o `Claude-User` para recuperação dirigida pelo usuário e o `ClaudeBot` para potencial treinamento de modelos
+- Maximize a densidade factual: números específicos, fontes nomeadas, estatísticas datadas
+- Use estrutura clara e extraível com títulos descritivos
+- Cite fontes com autoridade no seu conteúdo
+- Busque ser a fonte mais factualmente precisa sobre o seu tema: o Claude recompensa a precisão
+- Não conte com listas "melhores X" em que você mesmo se ranqueia. Em um teste ao vivo (set/2026), o Claude observou que os resultados de uma consulta "melhor [categoria]" eram dominados por fornecedores que se ranqueiam em 1º e se apoiou em prêmios com júri e na reputação entre profissionais
 
 ---
 
-## Allowing AI Bots in robots.txt
+## Meta AI e Muse
 
-Do not copy one blanket allowlist. Choose controls by documented purpose, then check WAF and CDN rules as well as `robots.txt`.
+O Meta AI responde a perguntas no Facebook, Instagram, WhatsApp, Messenger e nos óculos da Meta. O Muse, o agente pessoal da Meta construído sobre o modelo Muse Spark, foi lançado em setembro de 2026 e age pelo usuário: conecta-se a apps, recomenda produtos e os compra. O Muse consegue pesquisar o catálogo completo de produtos da Shopify e finalizar compras com Link by Stripe, Shop Pay e PayPal, além de conectores de varejo como Walmart, Best Buy, Sephora e Wayfair (TechCrunch, set/2026). A Meta oferece o Muse de graça e espera ganhar uma taxa sobre as transações, então as compras são a superfície a observar.
+
+A Meta não documentou qual índice de busca o Meta AI usa nem como escolhe as fontes. Testes práticos iniciais acharam o Muse pouco confiável em tarefas de compras (Tom's Guide e CNN, set/2026). Trate como não verificadas as afirmações de profissionais sobre "ranquear no Muse".
+
+**No que focar:**
+- Permita o `meta-webindexer`. A Meta diz que ele rastreia para melhorar os resultados de busca do Meta AI e para que a Meta possa citar e linkar o seu conteúdo. Decida separadamente sobre o `meta-externalagent` (treinamento)
+- Para produtos físicos, garanta que os dados do seu catálogo Shopify estejam completos e atuais: títulos, atributos, variantes, preço e disponibilidade (veja [multilingual-and-commerce.md](multilingual-and-commerce.md))
+- Aplique o básico de legibilidade por agentes da seção Experiências com agentes do SKILL.md, já que o Muse lê e age em páginas pelo usuário
+- Teste com prompts reais no app do Meta AI e registre os resultados com datas; não há relatório de citações da Meta em que se apoiar
+
+---
+
+## Permitindo bots de IA no robots.txt
+
+Não copie uma única lista de permissão genérica. Escolha os controles pela finalidade documentada e confira também as regras de WAF e CDN, além do `robots.txt`.
 
 ```text
 # Automatic search discovery
@@ -179,31 +179,31 @@ User-agent: Google-Extended
 Disallow: /
 ```
 
-User-triggered fetchers such as `ChatGPT-User`, `Claude-User`, and `Perplexity-User` are separate from automatic discovery. Vendor behavior can differ: OpenAI says `robots.txt` rules may not apply to `ChatGPT-User`, and Perplexity says `Perplexity-User` generally ignores them because these fetches are user-requested; Meta says `meta-externalfetcher` may bypass them. Meta also runs `facebookexternalhit` for link previews when a URL is shared on its apps; leave it allowed or shared links lose their title and image. Use `OAI-SearchBot`, not `ChatGPT-User`, to manage ChatGPT Search inclusion. `Google-Extended` is a standalone product token rather than a separate HTTP crawler; Google says it controls certain Gemini training and grounding uses and does not affect Google Search inclusion or ranking.
+Os fetchers acionados pelo usuário, como `ChatGPT-User`, `Claude-User` e `Perplexity-User`, são separados da descoberta automática. O comportamento dos fornecedores pode diferir: a OpenAI diz que as regras do `robots.txt` podem não valer para o `ChatGPT-User`, e a Perplexity diz que o `Perplexity-User` em geral as ignora porque essas buscas são solicitadas pelo usuário; a Meta diz que o `meta-externalfetcher` pode contorná-las. A Meta também roda o `facebookexternalhit` para as prévias de link quando uma URL é compartilhada nos apps dela; deixe-o permitido, senão os links compartilhados perdem o título e a imagem. Use o `OAI-SearchBot`, não o `ChatGPT-User`, para gerenciar a inclusão na ChatGPT Search. O `Google-Extended` é um token de produto independente, não um crawler HTTP separado; o Google diz que ele controla certos usos de treinamento e grounding do Gemini e não afeta a inclusão nem o ranqueamento na Busca do Google.
 
-Verify the current names and consequences in the vendors' maintained documentation: [OpenAI](https://developers.openai.com/api/docs/bots), [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers), [Anthropic](https://privacy.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler), [Meta](https://developers.facebook.com/docs/sharing/webmasters/web-crawlers), and [Google](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers).
+Verifique os nomes e as consequências atuais na documentação mantida pelos fornecedores: [OpenAI](https://developers.openai.com/api/docs/bots), [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers), [Anthropic](https://privacy.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler), [Meta](https://developers.facebook.com/docs/sharing/webmasters/web-crawlers) e [Google](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers).
 
-For implementation, inspect `/robots.txt` manually first. Optional helpers include each vendor's own crawler documentation and robots.txt testing tools.
+Para a implementação, inspecione primeiro o `/robots.txt` manualmente. Auxiliares opcionais incluem a documentação de crawlers de cada fornecedor e ferramentas de teste de robots.txt.
 
 ---
 
-## Where to Start
+## Por onde começar
 
-If you're optimizing for AI search for the first time, focus your effort where your audience actually is:
+Se você está otimizando para a busca por IA pela primeira vez, concentre o esforço onde o seu público realmente está:
 
-**Start with Google AI Overviews** — They reach the most users (about 48% of BrightEdge-tracked queries, Feb 2026) and you likely already have Google SEO foundations in place. Add schema markup, include cited sources in your content, and strengthen E-E-A-T signals.
+**Comece pelo Google AI Overviews**: eles alcançam mais usuários (cerca de 48% das consultas acompanhadas pela BrightEdge, fev/2026) e você provavelmente já tem as bases de SEO do Google. Adicione schema markup, inclua fontes citadas no seu conteúdo e fortaleça os sinais de E-E-A-T.
 
-**Then address ChatGPT** — It's the most-used standalone AI search tool for tech and business audiences. Focus on freshness (update content monthly), domain authority, and matching your content structure to how ChatGPT formats its responses.
+**Depois, o ChatGPT**: é a ferramenta de busca por IA independente mais usada por públicos de tecnologia e negócios. Foque na atualidade (atualize o conteúdo mensalmente), na autoridade de domínio e em combinar a estrutura do seu conteúdo com o jeito como o ChatGPT formata as respostas.
 
-**Then expand to Perplexity** — Especially valuable if your audience includes researchers, early adopters, or tech professionals. Add FAQ schema, publish PDF resources, and write in clear, self-contained paragraphs.
+**Depois, expanda para o Perplexity**: especialmente valioso se o seu público inclui pesquisadores, early adopters ou profissionais de tecnologia. Adicione FAQ schema, publique recursos em PDF e escreva em parágrafos claros e autossuficientes.
 
-**Copilot, Claude, and Meta AI are lower priority** unless your audience skews enterprise/Microsoft (Copilot), developer/analyst (Claude), or consumer shopping on Meta's apps (Meta AI and Muse). But the fundamentals — structured content, cited sources, schema markup — help across all platforms.
+**Copilot, Claude e Meta AI são menor prioridade**, a menos que o seu público tenda para enterprise/Microsoft (Copilot), desenvolvedor/analista (Claude) ou compras de consumo nos apps da Meta (Meta AI e Muse). Mas os fundamentos (conteúdo estruturado, fontes citadas, schema markup) ajudam em todas as plataformas.
 
-**Actions that help everywhere:**
-1. Set an explicit, purpose-specific robots policy: allow relevant discovery crawlers while deciding training and user-triggered retrieval separately
-2. Implement schema markup (FAQPage, Article, Organization at minimum)
-3. Include statistics with named sources in your content
-4. Update content regularly — monthly for competitive topics
-5. Use clear heading structure (H1 > H2 > H3)
-6. Keep page load time under 2 seconds
-7. Add author bios with credentials
+**Ações que ajudam em todo lugar:**
+1. Defina uma política de robots explícita e específica por finalidade: permita os crawlers de descoberta relevantes e decida separadamente o treinamento e a recuperação acionada pelo usuário
+2. Implemente schema markup (FAQPage, Article, Organization, no mínimo)
+3. Inclua estatísticas com fontes nomeadas no seu conteúdo
+4. Atualize o conteúdo regularmente: mensalmente nos temas competitivos
+5. Use uma estrutura de títulos clara (H1 > H2 > H3)
+6. Mantenha o tempo de carregamento da página abaixo de 2 segundos
+7. Adicione bios de autores com credenciais

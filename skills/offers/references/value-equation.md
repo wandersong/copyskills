@@ -1,134 +1,134 @@
-# The Value Equation
+# A equação de valor (The Value Equation)
 
-The single most useful frame for offer design. Originated in Alex Hormozi's *$100M Offers*; the underlying idea (multiply benefits, divide costs) is much older — direct-response copywriters have been doing it for a century.
+O enquadramento mais útil para o design de ofertas. Surgiu no livro *$100M Offers*, de Alex Hormozi; a ideia por trás dele (multiplicar benefícios, dividir custos) é muito mais antiga: os copywriters de resposta direta fazem isso há um século.
 
-## The formula
+## A fórmula
 
 ```
-              Dream Outcome  ×  Perceived Likelihood of Achievement
-  Value  =  ─────────────────────────────────────────────────────────
-              Time Delay     ×   Effort & Sacrifice
+              Resultado dos sonhos  ×  Probabilidade percebida de alcançá-lo
+  Valor  =  ─────────────────────────────────────────────────────────────────
+              Tempo até o resultado  ×   Esforço e sacrifício
 ```
 
-The customer compares the *Value* score to the *Price*. If Value > Price, they buy. If not, they don't, no matter how good the copy is.
+O cliente compara a nota de *Valor* com o *Preço*. Se Valor > Preço, ele compra. Se não, não compra, por melhor que seja a copy.
 
-**Price is the comparison, not the value.** Most "lower the price" requests are actually "raise the numerator or lower the denominator" requests.
+**O preço é a comparação, não o valor.** A maioria dos pedidos de "baixar o preço" são, na verdade, pedidos de "aumentar o numerador ou reduzir o denominador".
 
 ---
 
-## Lever 1: Dream Outcome (numerator)
+## Alavanca 1: resultado dos sonhos (numerador)
 
-What the customer *actually* wants — usually one or two levels above the surface ask.
+O que o cliente *realmente* quer, geralmente um ou dois níveis acima do pedido superficial.
 
-### Surface ask → dream outcome
+### Pedido superficial → resultado dos sonhos
 
-| Surface ask | Dream outcome |
+| Pedido superficial | Resultado dos sonhos |
 |-------------|---------------|
-| "I want a website" | "I want more qualified leads I can close" |
-| "I want to learn copywriting" | "I want to write copy clients pay me $5K+ per project for" |
-| "I want a meal plan" | "I want to feel confident in a swimsuit on a beach in 12 weeks" |
-| "I want fitness coaching" | "I want my back pain gone so I can pick up my kids without thinking about it" |
-| "I want a Notion template" | "I want to feel in control of my work for the first time in years" |
-| "I want to lower CAC" | "I want a marketing engine I can step away from for two weeks without things breaking" |
+| "Quero um site" | "Quero mais leads qualificados que eu consiga fechar" |
+| "Quero aprender copywriting" | "Quero escrever copy pela qual clientes me paguem $5K+ por projeto" |
+| "Quero um plano alimentar" | "Quero me sentir confiante de maiô em uma praia daqui a 12 semanas" |
+| "Quero coaching de fitness" | "Quero acabar com a dor nas costas para pegar meus filhos no colo sem pensar nisso" |
+| "Quero um template de Notion" | "Quero me sentir no controle do meu trabalho pela primeira vez em anos" |
+| "Quero baixar o CAC" | "Quero uma máquina de marketing da qual eu possa me afastar por duas semanas sem que as coisas quebrem" |
 
-### How to increase
+### Como aumentar
 
-- **Name it specifically.** "Feel confident in a swimsuit" beats "lose weight." The specific name is the offer.
-- **Connect to the bigger goal.** The dream outcome behind the surface ask is almost always emotional or identity-based.
-- **Show the future state in concrete sensory terms.** What does the morning of day one *after they have it* actually look like?
+- **Nomeie de forma específica.** "Sentir-se confiante de maiô" vence "emagrecer". O nome específico é a oferta.
+- **Conecte ao objetivo maior.** O resultado dos sonhos por trás do pedido superficial é quase sempre emocional ou ligado à identidade.
+- **Mostre o estado futuro em termos sensoriais concretos.** Como é, de fato, a manhã do primeiro dia *depois de ter isso*?
 
-### Common mistake
+### Erro comum
 
-Pitching the surface ask. ("Get a website" instead of "get a website that brings you 5 qualified leads a week.") The bigger the buyer's pain, the more important this is — they're not buying a deliverable, they're buying a future.
-
----
-
-## Lever 2: Perceived Likelihood of Achievement (numerator)
-
-Do they actually believe they'll get the dream outcome? This is the single most underweighted lever — most offers are perfectly fine on the dream outcome side but the buyer just doesn't think it'll work *for them*.
-
-### How to increase
-
-- **Proof** — case studies with names, numbers, before/after metrics, photos. Specific > glossy.
-- **Methodology specificity** — name your process. "The 5-step VAULT framework" beats "our proprietary system." Even if the substance is the same, naming it raises perceived likelihood.
-- **Guarantees** — risk reversal directly raises perceived likelihood (more in [guarantee-design.md](guarantee-design.md)).
-- **Reduce sample-of-one objection** — show people *like them* who got results. "Other people get results but I'm different" is the universal objection.
-- **Pre-empt the failure path** — explicitly address what could go wrong and how you handle it. Builds trust faster than hiding the risk.
-
-### Common mistake
-
-Stacking more features ("we also include X, Y, Z") instead of stacking more proof. Features address dream outcome. Proof addresses likelihood. Most stuck offers need proof, not features.
+Vender o pedido superficial. ("Ter um site" em vez de "ter um site que traz 5 leads qualificados por semana".) Quanto maior a dor do comprador, mais isso importa: ele não está comprando um entregável, está comprando um futuro.
 
 ---
 
-## Lever 3: Time Delay (denominator)
+## Alavanca 2: probabilidade percebida de alcançá-lo (numerador)
 
-How long from purchase to result. The denominator is doing a lot of work here — slow results don't just feel slow, they erode perceived likelihood (the longer it takes, the less the buyer believes it'll work).
+Eles realmente acreditam que vão alcançar o resultado dos sonhos? Esta é a alavanca mais subestimada: a maioria das ofertas está perfeitamente bem no lado do resultado dos sonhos, mas o comprador simplesmente não acha que vai funcionar *para ele*.
 
-### How to decrease
+### Como aumentar
 
-- **Faster first win** — find the smallest possible early result and engineer it into the first 7 days
-- **Onboarding velocity** — replace a 60-minute kickoff with a 10-minute async intake + Loom send
-- **Front-load the assets** — give the templates / swipe files / decks on day 1, not "throughout the program"
-- **Faster end-to-end timeline** — "in 8 weeks" beats "in 6 months." If you can credibly compress, do.
-- **Quick-start path** — explicit "first thing to do today" so they don't lose momentum
+- **Prova**: cases com nomes, números, métricas de antes/depois, fotos. Específico > polido.
+- **Especificidade da metodologia**: nomeie seu processo. "O framework VAULT de 5 passos" vence "nosso sistema proprietário". Mesmo que a substância seja a mesma, dar nome eleva a probabilidade percebida.
+- **Garantias**: a reversão de risco eleva diretamente a probabilidade percebida (mais em [guarantee-design.md](guarantee-design.md)).
+- **Reduza a objeção de amostra de um**: mostre pessoas *como eles* que tiveram resultado. "Outras pessoas têm resultado, mas eu sou diferente" é a objeção universal.
+- **Antecipe o caminho do fracasso**: trate explicitamente o que pode dar errado e como você lida com isso. Constrói confiança mais rápido do que esconder o risco.
 
-### Common mistake
+### Erro comum
 
-Promising a faster timeline than you can deliver. The first time you miss it, perceived likelihood for every future buyer drops permanently as the failure story spreads.
-
----
-
-## Lever 4: Effort & Sacrifice (denominator)
-
-What the buyer pays *besides money* — time, learning curve, decisions, willpower, social risk, opportunity cost.
-
-### How to decrease
-
-- **Done-for-you over do-it-yourself** — DFY tiers move the effort to you. Charge accordingly.
-- **Fewer decisions** — every decision the buyer makes is friction. Bundle, default, recommend.
-- **Lower learning curve** — pre-built templates, examples, defaults. "We did the thinking, you do the executing."
-- **Removed risk** — emotional risk (am I dumb if this doesn't work?), social risk (what will my team think?), opportunity cost (what am I not doing while I do this?). Address all three explicitly.
-- **Async over live** — for many buyers (founders, executives), removing synchronous commitments is huge value
-- **Less willpower required** — automation, accountability, environmental design
-
-### Common mistake
-
-Overestimating how much your buyer *enjoys* the work. They want the outcome, not the process. (Exception: identity-buyers — fitness, learning, mastery. For those, the process *is* part of the dream outcome. Read your buyer.)
+Empilhar mais funcionalidades ("também incluímos X, Y, Z") em vez de empilhar mais prova. Funcionalidades tratam o resultado dos sonhos. Prova trata a probabilidade. A maioria das ofertas travadas precisa de prova, não de funcionalidades.
 
 ---
 
-## Diagnostic: scoring the levers
+## Alavanca 3: tempo até o resultado (denominador)
 
-When an offer is stuck, score each lever 1–10 honestly. The lowest is the binding constraint.
+Quanto tempo da compra até o resultado. O denominador faz muito trabalho aqui: resultados lentos não só parecem lentos, eles corroem a probabilidade percebida (quanto mais demora, menos o comprador acredita que vai funcionar).
 
-### Quick scoring prompts
+### Como reduzir
 
-- **Dream outcome (1–10)**: Can the buyer picture, in concrete sensory terms, the day after this works? Is the outcome named specifically enough that they can repeat it back to a friend?
-- **Perceived likelihood (1–10)**: Do they have at least three named, comparable proof points? Is the methodology specific enough to repeat? Have you addressed the "but my situation is different" objection?
-- **Time delay (1–10)**: What's the first concrete win, and how soon do they get it? What's the end-to-end timeline? Are there any "delay surfaces" (onboarding lag, asset drip, week-1 friction)?
-- **Effort & sacrifice (1–10)**: How much work does the buyer do? How many decisions? How much learning curve? How much synchronous time? How much emotional/social/opportunity-cost risk?
+- **Primeira vitória mais rápida**: encontre o menor resultado inicial possível e projete-o para os primeiros 7 dias
+- **Velocidade de onboarding**: troque um kickoff de 60 minutos por um intake assíncrono de 10 minutos + envio de um Loom
+- **Antecipe os ativos**: entregue os templates / swipe files / decks no dia 1, não "ao longo do programa"
+- **Cronograma ponta a ponta mais rápido**: "em 8 semanas" vence "em 6 meses". Se você consegue comprimir com credibilidade, comprima.
+- **Caminho de quick-start**: um explícito "primeira coisa a fazer hoje" para que não percam o ritmo
 
-### Worked example: a stuck $3K copywriting course
+### Erro comum
 
-Initial scoring:
-- Dream outcome: 6 (`become a better copywriter` — too vague)
-- Perceived likelihood: 4 (one testimonial, no methodology name)
-- Time delay: 5 (6-month course, no first-win mechanic)
-- Effort & sacrifice: 4 (lots of homework, live calls, weekly assignments)
-
-Lowest: effort & sacrifice and perceived likelihood are tied. Pick one (perceived likelihood — easier to move and unblocks more downstream work):
-
-- Name the methodology: "The VAULT framework — 5 angles every winning sales page uses"
-- Add 8 named-customer case studies with before/after copy + revenue numbers
-- Add an "even if you've never written before" cohort with 3 named graduates
-
-After: perceived likelihood goes 4 → 8. Course converts at ~3x baseline. Two months later, attack effort & sacrifice (replace weekly live calls with async + 1 live Q&A).
+Prometer um prazo mais rápido do que você consegue entregar. Na primeira vez que você erra, a probabilidade percebida de todo comprador futuro cai para sempre, à medida que a história do fracasso se espalha.
 
 ---
 
-## Key idea to internalize
+## Alavanca 4: esforço e sacrifício (denominador)
 
-**The price-vs-value comparison happens in the buyer's head, not yours.** You only know it's working when the buyer can articulate the dream outcome back to you in their own words, and when they don't need to ask "but does this actually work?"
+O que o comprador paga *além do dinheiro*: tempo, curva de aprendizado, decisões, força de vontade, risco social, custo de oportunidade.
 
-If they're asking either of those questions, you have a value equation problem, not a copy problem.
+### Como reduzir
+
+- **Done-for-you em vez de do-it-yourself**: os planos DFY transferem o esforço para você. Cobre de acordo.
+- **Menos decisões**: cada decisão que o comprador toma é atrito. Agrupe, defina padrões, recomende.
+- **Menor curva de aprendizado**: templates prontos, exemplos, padrões. "Nós pensamos, você executa."
+- **Risco removido**: risco emocional (sou burro se isso não funcionar?), risco social (o que meu time vai pensar?), custo de oportunidade (o que deixo de fazer enquanto faço isso?). Trate os três de forma explícita.
+- **Assíncrono em vez de ao vivo**: para muitos compradores (fundadores, executivos), remover compromissos síncronos é um valor enorme
+- **Menos força de vontade necessária**: automação, accountability, design do ambiente
+
+### Erro comum
+
+Superestimar o quanto seu comprador *gosta* do trabalho. Ele quer o resultado, não o processo. (Exceção: compradores de identidade: fitness, aprendizado, maestria. Para eles, o processo *faz parte* do resultado dos sonhos. Leia seu comprador.)
+
+---
+
+## Diagnóstico: dando nota às alavancas
+
+Quando uma oferta está travada, dê uma nota de 1 a 10, com honestidade, a cada alavanca. A mais baixa é a restrição limitante.
+
+### Perguntas rápidas para a nota
+
+- **Resultado dos sonhos (1 a 10)**: O comprador consegue visualizar, em termos sensoriais concretos, o dia seguinte ao momento em que isso funciona? O resultado está nomeado de forma específica o bastante para ele repetir a um amigo?
+- **Probabilidade percebida (1 a 10)**: Eles têm pelo menos três pontos de prova nomeados e comparáveis? A metodologia é específica o bastante para ser repetida? Você tratou a objeção "mas minha situação é diferente"?
+- **Tempo até o resultado (1 a 10)**: Qual é a primeira vitória concreta e em quanto tempo ela chega? Qual é o cronograma ponta a ponta? Existem "superfícies de atraso" (demora no onboarding, liberação gradual de ativos, atrito na semana 1)?
+- **Esforço e sacrifício (1 a 10)**: Quanto trabalho o comprador faz? Quantas decisões? Quanta curva de aprendizado? Quanto tempo síncrono? Quanto risco emocional/social/de custo de oportunidade?
+
+### Exemplo prático: um curso de copywriting de $3K travado
+
+Notas iniciais:
+- Resultado dos sonhos: 6 (`become a better copywriter`: vago demais)
+- Probabilidade percebida: 4 (um depoimento, sem nome de metodologia)
+- Tempo até o resultado: 5 (curso de 6 meses, sem mecânica de primeira vitória)
+- Esforço e sacrifício: 4 (muito dever de casa, calls ao vivo, tarefas semanais)
+
+Mais baixa: esforço e sacrifício e probabilidade percebida estão empatados. Escolha uma (probabilidade percebida: mais fácil de mover e destrava mais trabalho adiante):
+
+- Nomeie a metodologia: "O framework VAULT: 5 ângulos que toda página de vendas vencedora usa"
+- Adicione 8 cases de clientes nomeados com copy de antes/depois + números de receita
+- Adicione uma turma "mesmo que você nunca tenha escrito antes" com 3 formados nomeados
+
+Depois: a probabilidade percebida vai de 4 para 8. O curso converte a ~3x a linha de base. Dois meses depois, ataque esforço e sacrifício (troque as calls semanais ao vivo por assíncrono + 1 Q&A ao vivo).
+
+---
+
+## Ideia-chave para internalizar
+
+**A comparação preço vs. valor acontece na cabeça do comprador, não na sua.** Você só sabe que está funcionando quando o comprador consegue articular o resultado dos sonhos de volta para você com as próprias palavras, e quando ele não precisa perguntar "mas isso realmente funciona?".
+
+Se ele está fazendo qualquer uma dessas perguntas, você tem um problema de equação de valor, não um problema de copy.

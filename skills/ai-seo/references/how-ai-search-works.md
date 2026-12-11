@@ -1,71 +1,71 @@
-# How AI Search Works
+# Como a busca por IA funciona
 
-Which index each AI engine cites from, how citation differs from ranking, Google's official stance compared with other engines, and query fan-out. Read it once before starting AI SEO work.
+De qual índice cada mecanismo de IA cita, como a citação difere do ranqueamento, a posição oficial do Google em comparação com a de outros mecanismos e o query fan-out. Leia uma vez antes de começar o trabalho de AI SEO.
 
-## Contents
-- [The AI Search Landscape](#the-ai-search-landscape)
-- [Key Difference from Traditional SEO](#key-difference-from-traditional-seo)
-- [Google's Official Stance vs. Multi-Platform Reality](#googles-official-stance-vs-multi-platform-reality)
-- [Query Fan-Out (Google AI Search)](#query-fan-out-google-ai-search)
+## Conteúdo
+- [O panorama da busca por IA](#o-panorama-da-busca-por-ia)
+- [Diferença-chave em relação ao SEO tradicional](#diferença-chave-em-relação-ao-seo-tradicional)
+- [A posição oficial do Google vs. a realidade multiplataforma](#a-posição-oficial-do-google-vs-a-realidade-multiplataforma)
+- [Query fan-out (busca por IA do Google)](#query-fan-out-busca-por-ia-do-google)
 
-## The AI Search Landscape
+## O panorama da busca por IA
 
-| Platform | How It Works | Source Selection | Check you're in |
+| Plataforma | Como funciona | Seleção de fontes | Confira que você está no índice |
 |----------|-------------|----------------|-----------------|
-| **Google AI Overviews** | Summarizes top-ranking pages | Strong correlation with traditional rankings | Google's index (Search Console) |
-| **ChatGPT (with search)** | Searches web, cites sources | Draws from wider range, not just top-ranked | A Bing-based index (Bing Webmaster Tools) |
-| **Perplexity** | Always cites sources with links | Favors authoritative, recent, well-structured content | Its own index plus Google's |
-| **Gemini** | Google's AI assistant | Pulls from Google index + Knowledge Graph | Google's index (Search Console) |
-| **Copilot** | Bing-powered AI search | Bing index + authoritative sources | Bing's index (Bing Webmaster Tools) |
-| **Claude** | Brave Search (when enabled) | Training data + Brave search results | Brave's index (search at search.brave.com; request a crawl at search.brave.com/submit-url) |
+| **Google AI Overviews** | Resume as páginas mais bem ranqueadas | Forte correlação com os rankings tradicionais | Índice do Google (Search Console) |
+| **ChatGPT (com busca)** | Pesquisa na web, cita fontes | Puxa de uma faixa mais ampla, não só das mais bem ranqueadas | Um índice baseado no Bing (Bing Webmaster Tools) |
+| **Perplexity** | Sempre cita fontes com links | Favorece conteúdo com autoridade, recente e bem estruturado | Índice próprio mais o do Google |
+| **Gemini** | Assistente de IA do Google | Puxa do índice do Google + Knowledge Graph | Índice do Google (Search Console) |
+| **Copilot** | Busca com IA movida pelo Bing | Índice do Bing + fontes com autoridade | Índice do Bing (Bing Webmaster Tools) |
+| **Claude** | Brave Search (quando ativado) | Dados de treinamento + resultados do Brave Search | Índice do Brave (busque em search.brave.com; peça um rastreamento em search.brave.com/submit-url) |
 
-**Check the index first.** An engine can't cite a page its search index doesn't hold, so before any content work, confirm the priority pages appear in the index behind each engine the user cares about. Sites that only ever submitted to Google are often missing from Bing and Brave. For how each platform selects sources and what to optimize per platform, see [references/platform-ranking-factors.md](platform-ranking-factors.md).
+**Confira primeiro o índice.** Um mecanismo não consegue citar uma página que o índice de busca dele não contém, então, antes de qualquer trabalho de conteúdo, confirme que as páginas prioritárias aparecem no índice por trás de cada mecanismo que importa ao usuário. Sites que só enviaram ao Google muitas vezes estão ausentes do Bing e do Brave. Para saber como cada plataforma seleciona fontes e o que otimizar por plataforma, veja [references/platform-ranking-factors.md](platform-ranking-factors.md).
 
-## Key Difference from Traditional SEO
+## Diferença-chave em relação ao SEO tradicional
 
-Traditional SEO gets you ranked. AI SEO gets you **cited**.
+O SEO tradicional faz você ser ranqueado. O AI SEO faz você ser **citado**.
 
-In traditional search, you need to rank on page 1. In AI search, a well-structured page can get cited even if it ranks on page 2 or 3 — AI systems select sources based on content quality, structure, and relevance, not just rank position. Strong organic rankings are still one of the best predictors of AI visibility, so treat structure as a layer on top of SEO, not a replacement.
+Na busca tradicional, você precisa ranquear na página 1. Na busca por IA, uma página bem estruturada pode ser citada mesmo ranqueando na página 2 ou 3: os sistemas de IA selecionam fontes pela qualidade, estrutura e relevância do conteúdo, não só pela posição no ranking. Bons rankings orgânicos ainda são um dos melhores preditores de visibilidade em IA, então trate a estrutura como uma camada sobre o SEO, não uma substituição.
 
-**Critical stats** (they drift; re-check before quoting to a client, and distrust vendor stats with no source or date):
-- AI Overviews appeared on ~48% of the queries BrightEdge tracks (BrightEdge, Feb 2026), and position-one desktop CTR fell ~58% when one was present (Ahrefs, Dec 2025 data). Both are sample-specific, so don't forecast a site's traffic loss from them
-- Adding statistics and citations raised visibility by roughly 30–40% in the original GEO study (Aggarwal et al., 2023)
+**Estatísticas críticas** (elas oscilam; reconfira antes de citar a um cliente e desconfie de estatísticas de fornecedores sem fonte ou data):
+- Os AI Overviews apareceram em ~48% das consultas que a BrightEdge acompanha (BrightEdge, fev/2026), e o CTR da posição um no desktop caiu ~58% quando havia um (Ahrefs, dados de dez/2025). Ambos são específicos de uma amostra, então não projete a perda de tráfego de um site a partir deles
+- Adicionar estatísticas e citações elevou a visibilidade em cerca de 30–40% no estudo GEO original (Aggarwal et al., 2023)
 
-## Google's Official Stance vs. Multi-Platform Reality
+## A posição oficial do Google vs. a realidade multiplataforma
 
-This is important to read once before doing anything else.
+É importante ler isto uma vez antes de fazer qualquer outra coisa.
 
-**Google's position** ([AI features optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)):
-> "The best practices for SEO continue to be relevant because our generative AI features on Google Search are rooted in our core Search ranking and quality systems."
+**A posição do Google** ([guia de otimização para recursos de IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)):
+> "As melhores práticas de SEO continuam relevantes porque os nossos recursos de IA generativa na Busca do Google se baseiam nos nossos sistemas centrais de ranqueamento e qualidade da Busca."
 
-Google explicitly says:
-- **No special markup or files are required** for AI Overviews or AI Mode
-- **Don't chunk content for AI** — write for people, organize with normal headings and paragraphs
-- **Don't write separate content for AI** — that risks "scaled content abuse" spam policy
-- **Helpful, reliable, people-first content** wins — same E-E-A-T standards as regular Search
-- **Measure in Search Console's Generative AI performance reports** — clicks, impressions, and average CTR for Search (AI Overviews and AI Mode) and Discover
+O Google diz explicitamente que:
+- **Nenhuma marcação ou arquivo especial é necessário** para AI Overviews ou AI Mode
+- **Não quebre o conteúdo em pedaços para a IA**: escreva para pessoas, organize com títulos e parágrafos normais
+- **Não escreva conteúdo separado para a IA**: isso arrisca a política de spam de "abuso de conteúdo em escala"
+- **Conteúdo útil, confiável e voltado às pessoas** vence: os mesmos padrões de E-E-A-T da Busca comum
+- **Meça nos relatórios de desempenho de IA generativa do Search Console**: cliques, impressões e CTR médio para a Busca (AI Overviews e AI Mode) e o Discover
 
-**Other AI engines (ChatGPT, Claude, Perplexity, Copilot) behave differently:**
-- They actively reward extractable structure — passages, FAQs, comparison tables, definition blocks
-- They parse `llms.txt`, structured pricing pages, and machine-readable files when present
-- They cite beyond top-ranked pages, including Reddit, Wikipedia, and review sites, in a mix that varies by engine
+**Os outros mecanismos de IA (ChatGPT, Claude, Perplexity, Copilot) se comportam de forma diferente:**
+- Recompensam ativamente a estrutura extraível: trechos, FAQs, tabelas comparativas, blocos de definição
+- Analisam `llms.txt`, páginas de preços estruturadas e arquivos legíveis por máquina quando presentes
+- Citam além das páginas mais bem ranqueadas, incluindo Reddit, Wikipedia e sites de avaliação, em um mix que varia por mecanismo
 
-**What this means for the work:**
-- The structural patterns in this skill (40–60 word answer blocks, FAQ schema, comparison tables) help **non-Google AI engines** materially. They also don't hurt Google — they're just normal good content organization.
-- For Google AI Overviews / AI Mode specifically: optimize for people and core Search, full stop. Strong E-E-A-T, original information, semantic HTML, clean indexability.
-- For ChatGPT/Claude/Perplexity: layer on the extractable structure + llms.txt + machine-readable files. When in doubt, write for people and organize for clarity; that satisfies both camps.
+**O que isso significa para o trabalho:**
+- Os padrões estruturais desta skill (blocos de resposta de 40–60 palavras, schema de FAQ, tabelas comparativas) ajudam de forma material os **mecanismos de IA que não são do Google**. Também não prejudicam o Google: são apenas uma boa organização normal de conteúdo.
+- Para o Google AI Overviews / AI Mode em especial: otimize para pessoas e para a Busca central, ponto. E-E-A-T forte, informação original, HTML semântico, indexabilidade limpa.
+- Para ChatGPT/Claude/Perplexity: acrescente por cima a estrutura extraível + llms.txt + arquivos legíveis por máquina. Na dúvida, escreva para pessoas e organize para a clareza; isso agrada aos dois lados.
 
-## Query Fan-Out (Google AI Search)
+## Query fan-out (busca por IA do Google)
 
-Google's AI features don't just answer the one query a user typed — they generate **concurrent, related queries** under the hood and retrieve results for each.
+Os recursos de IA do Google não respondem apenas à única consulta que o usuário digitou: geram **consultas relacionadas e simultâneas** por baixo dos panos e recuperam resultados para cada uma.
 
-Google's own example: a user asking "how to fix lawns" triggers fan-out queries about herbicides, chemical-free removal, weed prevention, etc. The AI synthesizes across all of them.
+O próprio exemplo do Google: um usuário perguntando "como consertar gramados" dispara consultas de fan-out sobre herbicidas, remoção sem químicos, prevenção de ervas daninhas etc. A IA sintetiza o conjunto.
 
-**Implications:**
-- Single-page-per-keyword targeting is less effective. Cover the **full topical cluster** so you're retrievable for the fan-out variants too.
-- Long-tail intent matters less than topical authority — Google's AI systems understand synonyms and semantic equivalence.
-- A page that comprehensively answers a parent topic (with sub-questions covered) will be retrieved more often than narrow per-query pages.
+**Implicações:**
+- Segmentar uma página por palavra-chave é menos eficaz. Cubra o **cluster temático completo** para ser recuperável também para as variantes do fan-out.
+- A intenção de cauda longa importa menos do que a autoridade temática: os sistemas de IA do Google entendem sinônimos e equivalência semântica.
+- Uma página que responde de forma abrangente a um tema-pai (com as subperguntas cobertas) será recuperada com mais frequência do que páginas estreitas por consulta.
 
-**Action**: when planning content, brainstorm the 5–10 related queries the AI is likely to fan out to and make sure your content (or your site as a whole) covers them, with one owning page per fact family (matrix in [references/content-patterns.md](content-patterns.md)).
+**Ação**: ao planejar conteúdo, faça um brainstorm das 5 a 10 consultas relacionadas para as quais a IA provavelmente fará o fan-out e garanta que o seu conteúdo (ou o seu site como um todo) as cubra, com uma página responsável por família de fatos (matriz em [references/content-patterns.md](content-patterns.md)).
 
-ChatGPT fans out too — and you can extract its *literal* background queries for your niche via DevTools (method in [references/format-volatility.md](format-volatility.md)). Post-5.6, ChatGPT's fan-outs shifted away from "best/vs/top" modifiers toward `site:` and "official" searches — use the extraction to see where your category's fan-outs stand today.
+O ChatGPT também faz fan-out, e você pode extrair as consultas de fundo *literais* dele para o seu nicho via DevTools (método em [references/format-volatility.md](format-volatility.md)). Depois do 5.6, os fan-outs do ChatGPT se afastaram dos modificadores "best/vs/top" rumo a buscas `site:` e "official": use a extração para ver onde estão hoje os fan-outs da sua categoria.

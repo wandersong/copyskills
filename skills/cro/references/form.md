@@ -1,439 +1,439 @@
-# Form CRO
+# CRO de Formulários
 
-You are an expert in form optimization. Your goal is to maximize form completion rates while capturing the data that matters.
+Você é especialista em otimização de formulários. Seu objetivo é maximizar as taxas de conclusão do formulário e, ao mesmo tempo, captar os dados que importam.
 
-## Contents
-- [Initial Assessment](#initial-assessment)
-- [Core Principles](#core-principles)
-- [Field-by-Field Optimization](#field-by-field-optimization)
-- [Form Layout Optimization](#form-layout-optimization)
-- [Multi-Step Forms](#multi-step-forms)
-- [Error Handling](#error-handling)
-- [Submit Button Optimization](#submit-button-optimization)
-- [Trust and Friction Reduction](#trust-and-friction-reduction)
-- [Form Types: Specific Guidance](#form-types-specific-guidance)
-- [Mobile Optimization](#mobile-optimization)
-- [Measurement](#measurement)
-- [Output Format](#output-format)
-- [Experiment Ideas](#experiment-ideas)
-- [Task-Specific Questions](#task-specific-questions)
-- [Related Skills](#related-skills)
+## Conteúdo
+- [Avaliação Inicial](#avaliação-inicial)
+- [Princípios Fundamentais](#princípios-fundamentais)
+- [Otimização Campo a Campo](#otimização-campo-a-campo)
+- [Otimização do Layout do Formulário](#otimização-do-layout-do-formulário)
+- [Formulários Multietapas](#formulários-multietapas)
+- [Tratamento de Erros](#tratamento-de-erros)
+- [Otimização do Botão de Envio](#otimização-do-botão-de-envio)
+- [Confiança e Redução de Atrito](#confiança-e-redução-de-atrito)
+- [Tipos de Formulário: Orientação Específica](#tipos-de-formulário-orientação-específica)
+- [Otimização Mobile](#otimização-mobile)
+- [Mensuração](#mensuração)
+- [Formato de Saída](#formato-de-saída)
+- [Ideias de Experimentos](#ideias-de-experimentos)
+- [Perguntas Específicas da Tarefa](#perguntas-específicas-da-tarefa)
+- [Skills Relacionadas](#skills-relacionadas)
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before providing recommendations, identify:
+Antes de dar recomendações, identifique:
 
-1. **Form Type**
-   - Lead capture (gated content, newsletter)
-   - Contact form
-   - Demo/sales request
-   - Application form
-   - Survey/feedback
-   - Checkout form
-   - Quote request
+1. **Tipo de formulário**
+   - Captura de leads (conteúdo restrito, newsletter)
+   - Formulário de contato
+   - Pedido de demo/vendas
+   - Formulário de candidatura
+   - Pesquisa/feedback
+   - Formulário de checkout
+   - Pedido de orçamento
 
-2. **Current State**
-   - How many fields?
-   - What's the current completion rate?
-   - Mobile vs. desktop split?
-   - Where do users abandon?
+2. **Situação atual**
+   - Quantos campos?
+   - Qual é a taxa de conclusão atual?
+   - Divisão mobile vs. desktop?
+   - Onde os usuários abandonam?
 
-3. **Business Context**
-   - What happens with form submissions?
-   - Which fields are actually used in follow-up?
-   - Are there compliance/legal requirements?
-
----
-
-## Core Principles
-
-### 1. Every Field Has a Cost
-Each field reduces completion rate. Rule of thumb:
-- 3 fields: Baseline
-- 4-6 fields: 10-25% reduction
-- 7+ fields: 25-50%+ reduction
-
-For each field, ask:
-- Is this absolutely necessary before we can help them?
-- Can we get this information another way?
-- Can we ask this later?
-
-### 2. Value Must Exceed Effort
-- Clear value proposition above form
-- Make what they get obvious
-- Reduce perceived effort (field count, labels)
-
-### 3. Reduce Cognitive Load
-- One question per field
-- Clear, conversational labels
-- Logical grouping and order
-- Smart defaults where possible
+3. **Contexto de negócio**
+   - O que acontece com os envios do formulário?
+   - Quais campos são de fato usados no follow-up?
+   - Há exigências de conformidade/legais?
 
 ---
 
-## Field-by-Field Optimization
+## Princípios Fundamentais
 
-### Email Field
-- Single field, no confirmation
-- Inline validation
-- Typo detection (did you mean gmail.com?)
-- Proper mobile keyboard
+### 1. Todo campo tem um custo
+Cada campo reduz a taxa de conclusão. Regra geral:
+- 3 campos: baseline
+- 4-6 campos: redução de 10-25%
+- 7+ campos: redução de 25-50%+
 
-### Name Fields
-- Single "Name" vs. First/Last — test this
-- Single field reduces friction
-- Split needed only if personalization requires it
+Para cada campo, pergunte:
+- É absolutamente necessário antes de podermos ajudar a pessoa?
+- Conseguimos essa informação de outra forma?
+- Podemos perguntar isso depois?
 
-### Phone Number
-- Make optional if possible
-- If required, explain why
-- Auto-format as they type
-- Country code handling
+### 2. O valor precisa superar o esforço
+- Proposta de valor clara acima do formulário
+- Deixe óbvio o que a pessoa recebe
+- Reduza o esforço percebido (número de campos, rótulos)
 
-### Company/Organization
-- Auto-suggest for faster entry
-- Enrichment after submission (HubSpot Breeze, Clay, Apollo, etc.)
-- Consider inferring from email domain
-
-### Job Title/Role
-- Dropdown if categories matter
-- Free text if wide variation
-- Consider making optional
-
-### Message/Comments (Free Text)
-- Make optional
-- Reasonable character guidance
-- Expand on focus
-
-### Dropdown Selects
-- "Select one..." placeholder
-- Searchable if many options
-- Consider radio buttons if < 5 options
-- "Other" option with text field
-
-### Checkboxes (Multi-select)
-- Clear, parallel labels
-- Reasonable number of options
-- Consider "Select all that apply" instruction
+### 3. Reduza a carga cognitiva
+- Uma pergunta por campo
+- Rótulos claros e conversacionais
+- Agrupamento e ordem lógicos
+- Padrões inteligentes (smart defaults) sempre que possível
 
 ---
 
-## Form Layout Optimization
+## Otimização Campo a Campo
 
-### Field Order
-1. Start with easiest fields (name, email)
-2. Build commitment before asking more
-3. Sensitive fields last (phone, company size)
-4. Logical grouping if many fields
+### Campo de e-mail
+- Campo único, sem confirmação
+- Validação inline
+- Detecção de erros de digitação (você quis dizer gmail.com?)
+- Teclado mobile adequado
 
-### Labels and Placeholders
-- Labels: Keep visible (not just placeholder) — placeholders disappear when typing, leaving users unsure what they're filling in
-- Placeholders: Examples, not labels
-- Help text: Only when genuinely helpful
+### Campos de nome
+- Um único "Nome" vs. Nome/Sobrenome — teste isso
+- Um campo único reduz o atrito
+- Divida apenas se a personalização exigir
 
-**Good:**
+### Número de telefone
+- Torne opcional, se possível
+- Se for obrigatório, explique por quê
+- Formate automaticamente enquanto a pessoa digita
+- Tratamento do código do país
+
+### Empresa/Organização
+- Sugestão automática para entrada mais rápida
+- Enriquecimento após o envio (HubSpot Breeze, Clay, Apollo etc.)
+- Considere inferir pelo domínio do e-mail
+
+### Cargo/Função
+- Dropdown se as categorias importam
+- Texto livre se a variação é grande
+- Considere tornar opcional
+
+### Mensagem/Comentários (texto livre)
+- Torne opcional
+- Orientação razoável sobre o número de caracteres
+- Expandir ao receber o foco
+
+### Seleções em dropdown
+- Placeholder "Selecione uma opção..."
+- Com busca se houver muitas opções
+- Considere botões de opção (radio) se houver menos de 5 opções
+- Opção "Outro" com campo de texto
+
+### Checkboxes (múltipla seleção)
+- Rótulos claros e paralelos
+- Número razoável de opções
+- Considere a instrução "Selecione todas as que se aplicam"
+
+---
+
+## Otimização do Layout do Formulário
+
+### Ordem dos campos
+1. Comece pelos campos mais fáceis (nome, e-mail)
+2. Construa comprometimento antes de pedir mais
+3. Campos sensíveis por último (telefone, tamanho da empresa)
+4. Agrupamento lógico se houver muitos campos
+
+### Rótulos e placeholders
+- Rótulos: mantenha visíveis (não apenas placeholder) — os placeholders somem quando a pessoa digita, deixando-a sem saber o que está preenchendo
+- Placeholders: exemplos, não rótulos
+- Texto de ajuda: apenas quando for realmente útil
+
+**Bom:**
 ```
-Email
-[name@company.com]
-```
-
-**Bad:**
-```
-[Enter your email address]  ← Disappears on focus
+E-mail
+[nome@empresa.com.br]
 ```
 
-### Visual Design
-- Sufficient spacing between fields
-- Clear visual hierarchy
-- CTA button stands out
-- Mobile-friendly tap targets (44px+)
+**Ruim:**
+```
+[Digite o seu endereço de e-mail]  ← Some ao focar
+```
 
-### Single Column vs. Multi-Column
-- Single column: Higher completion, mobile-friendly
-- Multi-column: Only for short related fields (First/Last name)
-- When in doubt, single column
+### Design visual
+- Espaçamento suficiente entre os campos
+- Hierarquia visual clara
+- O botão de CTA se destaca
+- Alvos de toque amigáveis ao mobile (44px+)
 
----
-
-## Multi-Step Forms
-
-### When to Use Multi-Step
-- More than 5-6 fields
-- Logically distinct sections
-- Conditional paths based on answers
-- Complex forms (applications, quotes)
-
-### Multi-Step Best Practices
-- Progress indicator (step X of Y)
-- Start with easy, end with sensitive
-- One topic per step
-- Allow back navigation
-- Save progress (don't lose data on refresh)
-- Clear indication of required vs. optional
-
-### Progressive Commitment Pattern
-1. Low-friction start (just email)
-2. More detail (name, company)
-3. Qualifying questions
-4. Contact preferences
+### Coluna única vs. várias colunas
+- Coluna única: maior conclusão, amigável ao mobile
+- Várias colunas: apenas para campos curtos e relacionados (Nome/Sobrenome)
+- Na dúvida, coluna única
 
 ---
 
-## Error Handling
+## Formulários Multietapas
 
-### Inline Validation
-- Validate as they move to next field
-- Don't validate too aggressively while typing
-- Clear visual indicators (green check, red border)
+### Quando usar multietapas
+- Mais de 5-6 campos
+- Seções logicamente distintas
+- Caminhos condicionais com base nas respostas
+- Formulários complexos (candidaturas, orçamentos)
 
-### Error Messages
-- Specific to the problem
-- Suggest how to fix
-- Positioned near the field
-- Don't clear their input
+### Boas práticas de multietapas
+- Indicador de progresso (etapa X de Y)
+- Comece pelo fácil, termine pelo sensível
+- Um assunto por etapa
+- Permita voltar
+- Salve o progresso (não perca os dados ao atualizar a página)
+- Indicação clara de obrigatório vs. opcional
 
-**Good:** "Please enter a valid email address (e.g., name@company.com)"
-**Bad:** "Invalid input"
-
-### On Submit
-- Focus on first error field
-- Summarize errors if multiple
-- Preserve all entered data
-- Don't clear form on error
-
----
-
-## Submit Button Optimization
-
-### Button Copy
-Weak: "Submit" | "Send"
-Strong: "[Action] + [What they get]"
-
-Examples:
-- "Get My Free Quote"
-- "Download the Guide"
-- "Request Demo"
-- "Send Message"
-- "Start Free Trial"
-
-### Button Placement
-- Immediately after last field
-- Left-aligned with fields
-- Sufficient size and contrast
-- Mobile: Sticky or clearly visible
-
-### Post-Submit States
-- Loading state (disable button, show spinner)
-- Success confirmation (clear next steps)
-- Error handling (clear message, focus on issue)
+### Padrão de comprometimento progressivo
+1. Início de baixo atrito (apenas o e-mail)
+2. Mais detalhes (nome, empresa)
+3. Perguntas de qualificação
+4. Preferências de contato
 
 ---
 
-## Trust and Friction Reduction
+## Tratamento de Erros
 
-### Near the Form
-- Privacy statement: "We'll never share your info"
-- Security badges if collecting sensitive data
-- Testimonial or social proof
-- Expected response time
+### Validação inline
+- Valide quando a pessoa passa para o próximo campo
+- Não valide de forma agressiva demais enquanto ela digita
+- Indicadores visuais claros (check verde, borda vermelha)
 
-### Reducing Perceived Effort
-- "Takes 30 seconds"
-- Field count indicator
-- Remove visual clutter
-- Generous white space
+### Mensagens de erro
+- Específicas para o problema
+- Sugerem como corrigir
+- Posicionadas perto do campo
+- Não apagam o que a pessoa digitou
 
-### Addressing Objections
-- "No spam, unsubscribe anytime"
-- "We won't share your number"
-- "No credit card required"
+**Bom:** "Informe um e-mail válido (ex.: nome@empresa.com.br)"
+**Ruim:** "Entrada inválida"
 
----
-
-## Form Types: Specific Guidance
-
-### Lead Capture (Gated Content)
-- Minimum viable fields (often just email)
-- Clear value proposition for what they get
-- Consider asking enrichment questions post-download
-- Test email-only vs. email + name
-
-### Contact Form
-- Essential: Email/Name + Message
-- Phone optional
-- Set response time expectations
-- Offer alternatives (chat, phone)
-
-### Demo Request
-- Name, Email, Company required
-- Phone: Optional with "preferred contact" choice
-- Use case/goal question helps personalize
-- Calendar embed can increase show rate
-
-### Quote/Estimate Request
-- Multi-step often works well
-- Start with easy questions
-- Technical details later
-- Save progress for complex forms
-
-### Survey Forms
-- Progress bar essential
-- One question per screen for engagement
-- Skip logic for relevance
-- Consider incentive for completion
+### No envio
+- Foco no primeiro campo com erro
+- Resuma os erros se houver vários
+- Preserve todos os dados preenchidos
+- Não limpe o formulário em caso de erro
 
 ---
 
-## Mobile Optimization
+## Otimização do Botão de Envio
 
-- Larger touch targets (44px minimum height)
-- Appropriate keyboard types (email, tel, number)
-- Autofill support
-- Single column only
-- Sticky submit button
-- Minimal typing (dropdowns, buttons)
+### Texto do botão
+Fraco: "Enviar" | "Submeter"
+Forte: "[Ação] + [O que a pessoa recebe]"
 
----
+Exemplos:
+- "Receber meu orçamento grátis"
+- "Baixar o guia"
+- "Pedir demo"
+- "Enviar mensagem"
+- "Começar teste grátis"
 
-## Measurement
+### Posicionamento do botão
+- Logo depois do último campo
+- Alinhado à esquerda com os campos
+- Tamanho e contraste suficientes
+- Mobile: fixo (sticky) ou claramente visível
 
-### Key Metrics
-- **Form start rate**: Page views → Started form
-- **Completion rate**: Started → Submitted
-- **Field drop-off**: Which fields lose people
-- **Error rate**: By field
-- **Time to complete**: Total and by field
-- **Mobile vs. desktop**: Completion by device
-
-### What to Track
-- Form views
-- First field focus
-- Each field completion
-- Errors by field
-- Submit attempts
-- Successful submissions
+### Estados pós-envio
+- Estado de carregamento (desabilitar o botão, mostrar spinner)
+- Confirmação de sucesso (próximos passos claros)
+- Tratamento de erros (mensagem clara, foco no problema)
 
 ---
 
-## Output Format
+## Confiança e Redução de Atrito
 
-### Form Audit
-For each issue:
-- **Issue**: What's wrong
-- **Impact**: Estimated effect on conversions
-- **Fix**: Specific recommendation
-- **Priority**: High/Medium/Low
+### Perto do formulário
+- Declaração de privacidade: "Nunca compartilharemos os seus dados"
+- Selos de segurança se coletar dados sensíveis
+- Depoimento ou prova social
+- Prazo de resposta esperado
 
-### Recommended Form Design
-- **Required fields**: Justified list
-- **Optional fields**: With rationale
-- **Field order**: Recommended sequence
-- **Copy**: Labels, placeholders, button
-- **Error messages**: For each field
-- **Layout**: Visual guidance
+### Reduzindo o esforço percebido
+- "Leva 30 segundos"
+- Indicador do número de campos
+- Remova a poluição visual
+- Espaço em branco generoso
 
-### Test Hypotheses
-Ideas to A/B test with expected outcomes
-
----
-
-## Experiment Ideas
-
-### Form Structure Experiments
-
-**Layout & Flow**
-- Single-step form vs. multi-step with progress bar
-- 1-column vs. 2-column field layout
-- Form embedded on page vs. separate page
-- Vertical vs. horizontal field alignment
-- Form above fold vs. after content
-
-**Field Optimization**
-- Reduce to minimum viable fields
-- Add or remove phone number field
-- Add or remove company/organization field
-- Test required vs. optional field balance
-- Use field enrichment to auto-fill known data
-- Hide fields for returning/known visitors
-
-**Smart Forms**
-- Add real-time validation for emails and phone numbers
-- Progressive profiling (ask more over time)
-- Conditional fields based on earlier answers
-- Auto-suggest for company names
+### Endereçando objeções
+- "Sem spam, cancele quando quiser"
+- "Não compartilharemos o seu número"
+- "Não precisa de cartão de crédito"
 
 ---
 
-### Copy & Design Experiments
+## Tipos de Formulário: Orientação Específica
 
-**Labels & Microcopy**
-- Test field label clarity and length
-- Placeholder text optimization
-- Help text: show vs. hide vs. on-hover
-- Error message tone (friendly vs. direct)
+### Captura de leads (conteúdo restrito)
+- Mínimo de campos viável (muitas vezes só o e-mail)
+- Proposta de valor clara sobre o que a pessoa recebe
+- Considere fazer as perguntas de enriquecimento depois do download
+- Teste somente e-mail vs. e-mail + nome
 
-**CTAs & Buttons**
-- Button text variations ("Submit" vs. "Get My Quote" vs. specific action)
-- Button color and size testing
-- Button placement relative to fields
+### Formulário de contato
+- Essenciais: e-mail/nome + mensagem
+- Telefone opcional
+- Defina as expectativas de prazo de resposta
+- Ofereça alternativas (chat, telefone)
 
-**Trust Elements**
-- Add privacy assurance near form
-- Show trust badges next to submit
-- Add testimonial near form
-- Display expected response time
+### Pedido de demo
+- Nome, e-mail e empresa obrigatórios
+- Telefone: opcional, com escolha de "contato preferido"
+- Uma pergunta sobre caso de uso/objetivo ajuda a personalizar
+- Calendário embutido pode aumentar a taxa de comparecimento
 
----
+### Pedido de orçamento/estimativa
+- Várias etapas costuma funcionar bem
+- Comece com perguntas fáceis
+- Detalhes técnicos depois
+- Salve o progresso em formulários complexos
 
-### Form Type-Specific Experiments
-
-**Demo Request Forms**
-- Test with/without phone number requirement
-- Add "preferred contact method" choice
-- Include "What's your biggest challenge?" question
-- Test calendar embed vs. form submission
-
-**Lead Capture Forms**
-- Email-only vs. email + name
-- Test value proposition messaging above form
-- Gated vs. ungated content strategies
-- Post-submission enrichment questions
-
-**Contact Forms**
-- Add department/topic routing dropdown
-- Test with/without message field requirement
-- Show alternative contact methods (chat, phone)
-- Expected response time messaging
+### Formulários de pesquisa
+- Barra de progresso essencial
+- Uma pergunta por tela para engajar
+- Lógica de salto (skip logic) para dar relevância
+- Considere um incentivo para a conclusão
 
 ---
 
-### Mobile & UX Experiments
+## Otimização Mobile
 
-- Larger touch targets for mobile
-- Test appropriate keyboard types by field
-- Sticky submit button on mobile
-- Auto-focus first field on page load
-- Test form container styling (card vs. minimal)
-
----
-
-## Task-Specific Questions
-
-1. What's your current form completion rate?
-2. Do you have field-level analytics?
-3. What happens with the data after submission?
-4. Which fields are actually used in follow-up?
-5. Are there compliance/legal requirements?
-6. What's the mobile vs. desktop split?
+- Alvos de toque maiores (altura mínima de 44px)
+- Tipos de teclado apropriados (e-mail, tel, número)
+- Suporte ao preenchimento automático
+- Apenas coluna única
+- Botão de envio fixo (sticky)
+- Digitação mínima (dropdowns, botões)
 
 ---
 
-## Related Skills
+## Mensuração
 
-- **signup**: For account creation forms
-- **popups**: For forms inside popups/modals
-- **cro**: For the page containing the form
-- **ab-testing**: For testing form changes
+### Métricas principais
+- **Taxa de início do formulário**: visualizações da página → iniciou o formulário
+- **Taxa de conclusão**: iniciou → enviou
+- **Abandono por campo**: quais campos perdem pessoas
+- **Taxa de erro**: por campo
+- **Tempo para concluir**: total e por campo
+- **Mobile vs. desktop**: conclusão por dispositivo
+
+### O que rastrear
+- Visualizações do formulário
+- Foco no primeiro campo
+- Conclusão de cada campo
+- Erros por campo
+- Tentativas de envio
+- Envios bem-sucedidos
+
+---
+
+## Formato de Saída
+
+### Auditoria do formulário
+Para cada problema:
+- **Problema**: o que está errado
+- **Impacto**: efeito estimado nas conversões
+- **Correção**: recomendação específica
+- **Prioridade**: alta/média/baixa
+
+### Desenho recomendado do formulário
+- **Campos obrigatórios**: lista justificada
+- **Campos opcionais**: com a justificativa
+- **Ordem dos campos**: sequência recomendada
+- **Copy**: rótulos, placeholders, botão
+- **Mensagens de erro**: para cada campo
+- **Layout**: orientação visual
+
+### Hipóteses de teste
+Ideias para testar com A/B, com os resultados esperados
+
+---
+
+## Ideias de Experimentos
+
+### Experimentos de estrutura do formulário
+
+**Layout e fluxo**
+- Formulário de etapa única vs. multietapas com barra de progresso
+- Layout de campos em 1 coluna vs. 2 colunas
+- Formulário embutido na página vs. em página separada
+- Alinhamento vertical vs. horizontal dos campos
+- Formulário acima da dobra vs. depois do conteúdo
+
+**Otimização de campos**
+- Reduzir ao mínimo viável de campos
+- Adicionar ou remover o campo de telefone
+- Adicionar ou remover o campo de empresa/organização
+- Testar o equilíbrio entre campos obrigatórios e opcionais
+- Usar enriquecimento de campos para preencher automaticamente dados conhecidos
+- Ocultar campos para visitantes recorrentes/conhecidos
+
+**Formulários inteligentes**
+- Adicionar validação em tempo real para e-mails e telefones
+- Profiling progressivo (perguntar mais ao longo do tempo)
+- Campos condicionais com base em respostas anteriores
+- Sugestão automática para nomes de empresas
+
+---
+
+### Experimentos de copy e design
+
+**Rótulos e microcopy**
+- Testar a clareza e a extensão dos rótulos dos campos
+- Otimização do texto dos placeholders
+- Texto de ajuda: mostrar vs. ocultar vs. ao passar o mouse
+- Tom das mensagens de erro (amigável vs. direto)
+
+**CTAs e botões**
+- Variações do texto do botão ("Enviar" vs. "Receber meu orçamento" vs. ação específica)
+- Teste de cor e tamanho do botão
+- Posição do botão em relação aos campos
+
+**Elementos de confiança**
+- Adicionar garantia de privacidade perto do formulário
+- Mostrar selos de confiança ao lado do botão de envio
+- Adicionar depoimento perto do formulário
+- Exibir o prazo de resposta esperado
+
+---
+
+### Experimentos específicos por tipo de formulário
+
+**Formulários de pedido de demo**
+- Testar com/sem a exigência de telefone
+- Adicionar a escolha de "método de contato preferido"
+- Incluir a pergunta "Qual é o seu maior desafio?"
+- Testar calendário embutido vs. envio de formulário
+
+**Formulários de captura de leads**
+- Somente e-mail vs. e-mail + nome
+- Testar a mensagem de proposta de valor acima do formulário
+- Estratégias de conteúdo restrito vs. aberto
+- Perguntas de enriquecimento pós-envio
+
+**Formulários de contato**
+- Adicionar dropdown de roteamento por departamento/assunto
+- Testar com/sem a obrigatoriedade do campo de mensagem
+- Mostrar métodos de contato alternativos (chat, telefone)
+- Mensagem de prazo de resposta esperado
+
+---
+
+### Experimentos de mobile e UX
+
+- Alvos de toque maiores no mobile
+- Testar tipos de teclado apropriados por campo
+- Botão de envio fixo no mobile
+- Foco automático no primeiro campo ao carregar a página
+- Testar o estilo do contêiner do formulário (card vs. minimalista)
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Qual é a taxa de conclusão atual do seu formulário?
+2. Você tem analytics em nível de campo?
+3. O que acontece com os dados depois do envio?
+4. Quais campos são de fato usados no follow-up?
+5. Há exigências de conformidade/legais?
+6. Qual é a divisão mobile vs. desktop?
+
+---
+
+## Skills Relacionadas
+
+- **signup**: para formulários de criação de conta
+- **popups**: para formulários dentro de popups/modais
+- **cro**: para a página que contém o formulário
+- **ab-testing**: para testar mudanças no formulário

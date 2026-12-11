@@ -1,122 +1,122 @@
-# The Hook System
+# O Sistema de Ganchos
 
-The first three seconds decide whether the rest of the ad exists. Hooks are the highest-leverage unit of paid creative work — and hook *diversity* is what earns incremental learning: distinct hooks reach distinct pockets of the audience, while near-identical openings mostly re-test what you already know about the same one. This reference is a complete system for generating, diagnosing, and iterating hooks — not a list of one-liners.
+Os três primeiros segundos decidem se o resto do anúncio vai existir. Ganchos são a unidade de maior alavancagem do trabalho criativo pago, e a *diversidade* de ganchos é o que gera aprendizado incremental: ganchos distintos alcançam bolsões distintos do público, enquanto aberturas quase idênticas apenas retestam o que você já sabe sobre o mesmo bolsão. Esta referência é um sistema completo para gerar, diagnosticar e iterar ganchos, e não uma lista de frases soltas.
 
-Use it inside Mode 1/3 generation (hooks for new concepts), Mode 2 iteration (diagnosing why an ad underperforms), and the creative strategy loop in [creative-roadmap.md](creative-roadmap.md).
+Use-a dentro da geração dos Modos 1/3 (ganchos para conceitos novos), na iteração do Modo 2 (diagnosticar por que um anúncio rende pouco) e no loop de estratégia criativa em [creative-roadmap.md](creative-roadmap.md).
 
 ---
 
-## A Hook Is Three Components, Not a Line
+## Um Gancho Tem Três Componentes, Não Uma Linha
 
-In video, the hook is the simultaneous combination of:
+Em vídeo, o gancho é a combinação simultânea de:
 
-| Component | What it is | Job |
+| Componente | O que é | Função |
 |---|---|---|
-| **Visual action** | What is literally happening on screen in seconds 0–3 | Stop the thumb |
-| **Spoken line** | The first words of VO or dialogue | Open the loop |
-| **Caption text** | On-screen header/overlay text | Anchor the claim for sound-off viewers |
+| **Ação visual** | O que está literalmente acontecendo na tela nos segundos 0–3 | Parar o dedo |
+| **Fala** | As primeiras palavras da locução ou do diálogo | Abrir o loop |
+| **Texto de legenda** | O título/texto sobreposto na tela | Ancorar a afirmação para quem assiste sem som |
 
-**The no-duplication rule:** the three components must complement, never repeat. If the VO says "I stopped paying $200/mo for my gym" while the caption reads "I stopped paying $200/mo" over a static talking head, two of the three slots are wasted. Strong hooks split the work — visual shows the cancellation email, VO says the line, caption names the alternative. When writing hooks, write all three columns explicitly; a hook spec with one column filled in is a third of a hook.
+**A regra da não duplicação:** os três componentes devem se complementar, nunca se repetir. Se a locução diz "Parei de pagar R$ 200 por mês na academia" e a legenda diz "Parei de pagar R$ 200 por mês" sobre uma pessoa falando parada, dois dos três espaços foram desperdiçados. Ganchos fortes dividem o trabalho: o visual mostra o e-mail de cancelamento, a locução diz a frase e a legenda nomeia a alternativa. Ao escrever ganchos, escreva as três colunas explicitamente; uma especificação de gancho com uma só coluna preenchida é um terço de gancho.
 
-Static ads collapse this to two components (visual + headline) — the same rule applies: the headline must not caption the image.
-
----
-
-## The Generation Pipeline
-
-Work top-down; hooks written without the upstream steps read like everyone else's ads.
-
-```
-Segment → Motivation → Format → Hook (three components)
-```
-
-1. **Segment** — which specific buyer this hook addresses. Not the whole ICP: a slice with a shared situation (from the Grounded Inputs corpus: reviews, comments, sales-call language). The narrower the segment, the sharper the hook.
-2. **Motivation** — the single pain, desire, or objection that moves this segment, in *their* words. Pull verbatim phrases from reviews and comments; the corpus language always outperforms marketing paraphrase.
-3. **Format** — the delivery vehicle: street interview, POV selfie, screen recording, unboxing, side-by-side demo, text-on-screen static, founder-to-camera, reaction stitch. Pick the format *before* writing the line — the same motivation reads completely differently as a street-interview answer vs. a confession-to-camera.
-4. **Hook** — now write the three components for this segment × motivation × format cell.
-
-**Output as a hook matrix** so coverage is visible:
-
-```
-| # | Segment | Motivation (verbatim source) | Format | Visual action | Spoken line | Caption |
-```
-
-Generate across the matrix, not down a single column — ten hooks for ten segment×motivation cells beat thirty rewordings of one cell. This is the same angle-diversity principle as the static template library: matrix diversity is audience diversity.
+Anúncios estáticos reduzem isso a dois componentes (visual + headline), e a mesma regra vale: a headline não deve legendar a imagem.
 
 ---
 
-## Hook Opening Moves
+## O Pipeline de Geração
 
-A menu of proven opening structures. Cycle through them like the static templates — don't cluster on favorites:
+Trabalhe de cima para baixo; ganchos escritos sem as etapas anteriores soam como os anúncios de todo mundo.
 
-| Move | Shape | Watch out |
+```
+Segmento → Motivação → Formato → Gancho (três componentes)
+```
+
+1. **Segmento**: a qual comprador específico este gancho se dirige. Não o ICP inteiro: uma fatia com uma situação em comum (do corpus de Insumos Embasados: avaliações, comentários, linguagem de ligações de vendas). Quanto mais estreito o segmento, mais afiado o gancho.
+2. **Motivação**: a dor, o desejo ou a objeção única que move esse segmento, nas palavras *dele*. Tire frases literais de avaliações e comentários; a linguagem do corpus sempre supera a paráfrase de marketing.
+3. **Formato**: o veículo de entrega: entrevista de rua, selfie POV, gravação de tela, unboxing, demo lado a lado, estático com texto na tela, fundador falando para a câmera, stitch de reação. Escolha o formato *antes* de escrever a frase: a mesma motivação soa completamente diferente como resposta de entrevista de rua e como confissão para a câmera.
+4. **Gancho**: agora escreva os três componentes para esta célula segmento × motivação × formato.
+
+**Entregue como uma matriz de ganchos**, para que a cobertura fique visível:
+
+```
+| # | Segmento | Motivação (fonte literal) | Formato | Ação visual | Fala | Legenda |
+```
+
+Gere ao longo da matriz, não descendo uma única coluna: dez ganchos para dez células segmento × motivação superam trinta reformulações de uma célula. É o mesmo princípio de diversidade de ângulos da biblioteca de templates estáticos: diversidade na matriz é diversidade de público.
+
+---
+
+## Movimentos de Abertura do Gancho
+
+Um cardápio de estruturas de abertura comprovadas. Alterne entre elas como nos templates estáticos; não se agrupe nas favoritas:
+
+| Movimento | Formato | Cuidado |
 |---|---|---|
-| **Curiosity gap** | Withhold the noun: "The ingredient behind most 3pm crashes" | Must pay off within the ad or it's clickbait that poisons CVR |
-| **Bold claim** | A specific, falsifiable statement: "This replaced my entire morning routine" | Needs substantiation on screen or in the on-ramp |
-| **First-person confession** | "I was doing [common thing] completely wrong" | Reads fake without lived-in detail |
-| **Contrast / before-after** | Two states shown or named in the first beat | The transformation must be visually honest — see compliance notes in SKILL.md |
-| **Relatability / POV** | Mirror a hyper-specific situation: "POV: it's 3pm and you're on your fourth coffee" | Specificity is the entire mechanic; generic POV is invisible |
-| **Question** | Ask the exact question the buyer types into search or ChatGPT | Use their phrasing verbatim from the corpus |
-| **Countdown / gamified** | A timer or on-screen challenge that promises a payoff at the end | Payoff must exist; hold-rate collapses on cheats |
-| **Proof-first** | Lead with the receipt — the result screenshot, the stat, the demo money-shot | Strongest when the proof brags by itself |
-| **Choice** | Put two options in front of the viewer: "Sandler or MEDDIC for a $50K deal?" | Both options must be real ones the audience weighs; viewers who know both stay to see who wins, viewers who know neither stay to learn |
-| **Old vs. new** | "We used to take elixirs. Now everyone drinks prebiotic soda. Which is better for your gut?" | Answer the question from expertise; the hook only works if the payoff takes a side |
-| **Us vs. them** | "Most [role]s do X. The ones who [result] do Y." | Name a behavior the audience will recognize as what "most" people really do |
-| **False assumption** | Challenge something the buyer believes they need: "You can cancel ClickFunnels" | Draws the strongest reactions, including angry ones; keep the body fair to the named product, and get legal review before naming a competitor in paid ads |
-| **Declaration, then question** | State what the audience already agrees with, then doubt it: "You need to spend $20K a month recruiting on Indeed. Or do you?" | The doubt needs a real answer in the body; still being tested by the practitioners who shared it (October 2026) |
+| **Lacuna de curiosidade** | Esconda o substantivo: "O ingrediente por trás da maioria das quedas de energia das 15h" | Precisa ser resolvido dentro do anúncio, ou vira clickbait que envenena a CVR |
+| **Afirmação ousada** | Uma declaração específica e falseável: "Isso substituiu toda a minha rotina da manhã" | Precisa de comprovação na tela ou na rampa de entrada |
+| **Confissão em primeira pessoa** | "Eu estava fazendo [coisa comum] completamente errado" | Parece falso sem detalhes de quem viveu aquilo |
+| **Contraste / antes e depois** | Dois estados mostrados ou nomeados no primeiro momento | A transformação precisa ser visualmente honesta; veja as notas de compliance no SKILL.md |
+| **Identificação / POV** | Espelhe uma situação hiperespecífica: "POV: são 15h e você está no quarto café" | A especificidade é toda a mecânica; um POV genérico é invisível |
+| **Pergunta** | Faça a pergunta exata que o comprador digita na busca ou no ChatGPT | Use a formulação dele, literal, tirada do corpus |
+| **Contagem regressiva / gamificado** | Um cronômetro ou desafio na tela que promete uma recompensa no final | A recompensa precisa existir; o hold rate desaba com enganação |
+| **Prova primeiro** | Abra com o comprovante: o print do resultado, a estatística, o momento-chave da demo | Mais forte quando a prova se exibe sozinha |
+| **Escolha** | Coloque duas opções diante do espectador: "SPIN Selling ou MEDDIC para um negócio de R$ 250 mil?" | As duas opções precisam ser reais, as que o público pesa; quem conhece as duas fica para ver quem vence, quem não conhece nenhuma fica para aprender |
+| **Velho vs. novo** | "Antigamente tomávamos elixires. Hoje todo mundo bebe refrigerante prebiótico. Qual é melhor para o seu intestino?" | Responda à pergunta com autoridade; o gancho só funciona se a resposta tomar um lado |
+| **Nós vs. eles** | "A maioria dos [cargo] faz X. Os que conseguem [resultado] fazem Y." | Nomeie um comportamento que o público reconheça como o que a "maioria" realmente faz |
+| **Falsa suposição** | Desafie algo que o comprador acredita precisar: "Você pode cancelar o ClickFunnels" | Provoca as reações mais fortes, inclusive as raivosas; mantenha o corpo justo com o produto citado e passe por revisão jurídica antes de nomear um concorrente em anúncios pagos |
+| **Declaração e depois pergunta** | Declare aquilo com que o público já concorda e depois duvide: "Você precisa gastar R$ 100 mil por mês recrutando no Indeed. Ou será que não?" | A dúvida precisa de uma resposta real no corpo; ainda está sendo testada pelos praticantes que a compartilharam (outubro de 2026) |
 
-The last five are one family: **contrast**. People understand a thing by comparing it with something else, so a hook that sets up two states, two options, or two groups gives the viewer a question to stay for. That is also why AI copy leans on "it's not X, it's Y." The difference is that a good contrast hook compares two things the audience actually weighs, while the AI tell negates a claim nobody made (see the copywriting skill's AI-tells reference). Contrast hooks work best for educational content and decisions; for impulse products, lead with proof or POV instead.
+Os cinco últimos formam uma família: **contraste**. As pessoas entendem uma coisa comparando-a com outra, então um gancho que monta dois estados, duas opções ou dois grupos dá ao espectador uma pergunta pela qual ficar. É também por isso que a copy de IA se apoia em "não é X, é Y". A diferença é que um bom gancho de contraste compara duas coisas que o público realmente pesa, enquanto o cacoete de IA nega uma afirmação que ninguém fez (veja a referência de cacoetes de IA da skill copywriting). Ganchos de contraste funcionam melhor em conteúdo educativo e em decisões; para produtos de impulso, abra com prova ou POV.
 
 ---
 
-## The Diagnostic Funnel
+## O Funil Diagnóstico
 
-Each metric in the delivery funnel isolates a different component. When an ad underperforms, read the funnel to find *which part* to fix instead of scrapping the whole ad:
+Cada métrica do funil de entrega isola um componente diferente. Quando um anúncio rende pouco, leia o funil para descobrir *qual parte* consertar em vez de descartar o anúncio inteiro:
 
-| Stage | Metric | If it's weak, the problem is | Fix |
+| Etapa | Métrica | Se estiver fraca, o problema é | Correção |
 |---|---|---|---|
-| Stop | Thumbstop / 3-sec view rate | **Visual action** (and caption) | New visual opening; same everything else |
-| Stay | Hold rate (3s → 15s / 50% view) | **The on-ramp** — what follows the hook | Rework seconds 3–15, not the hook |
-| Click | CTR | Desire/offer clarity mid-ad | Sharpen the promise, CTA, or proof |
-| Convert | CVR post-click | Congruence — the page doesn't continue the ad | Fix the landing page or the claim, per **cro** |
+| Parar | Thumbstop / taxa de visualização de 3 s | A **ação visual** (e a legenda) | Nova abertura visual; todo o resto igual |
+| Ficar | Hold rate (3 s → 15 s / 50% de visualização) | A **rampa de entrada**, o que vem depois do gancho | Retrabalhe os segundos 3–15, não o gancho |
+| Clicar | CTR | Clareza do desejo/oferta no meio do anúncio | Afie a promessa, o CTA ou a prova |
+| Converter | CVR pós-clique | Congruência: a página não dá continuidade ao anúncio | Corrija a landing page ou a afirmação, conforme **cro** |
 
-Two rules this table enforces:
+Duas regras que esta tabela impõe:
 
-- **A great thumbstop is not a great ad.** A clickbait visual that attracts the wrong viewers shows up as high thumbstop + collapsed hold/CVR. Read the whole funnel before declaring a winning hook.
-- **One component per iteration.** Change the visual OR the on-ramp OR the offer framing per test cycle — matching the one-variable rule in Common Mistakes.
-
----
-
-## The On-Ramp Rule
-
-The on-ramp is seconds ~3–15: the bridge from hook to body. **A good on-ramp logically extends the hook's premise; a bad one pivots to a product pitch that abandons it.** If the hook promises "what actually causes this," the next beat must start explaining the cause — not introduce the brand story.
-
-Corollary: **every hook test is also an on-ramp test.** Swapping a new hook onto an existing ad body usually breaks the premise-bridge; when testing hooks, re-write the on-ramp to match each one. Hold rate is the on-ramp's metric — diagnose it separately from thumbstop.
+- **Um ótimo thumbstop não é um ótimo anúncio.** Um visual clickbait que atrai os espectadores errados aparece como thumbstop alto + hold/CVR em colapso. Leia o funil inteiro antes de declarar um gancho vencedor.
+- **Um componente por iteração.** Mude o visual OU a rampa de entrada OU o enquadramento da oferta por ciclo de teste, em linha com a regra de uma variável em Erros Comuns.
 
 ---
 
-## Fidelity Laddering
+## A Regra da Rampa de Entrada
 
-Match production cost to evidence strength (production tiers are defined in [creative-roadmap.md](creative-roadmap.md)):
+A rampa de entrada são os segundos ~3–15: a ponte entre o gancho e o corpo. **Uma boa rampa estende logicamente a premissa do gancho; uma ruim desvia para um pitch de produto que a abandona.** Se o gancho promete "o que realmente causa isso", o momento seguinte deve começar a explicar a causa, e não apresentar a história da marca.
 
-- **Hunches ship low-fidelity within a day or two:** statics, text-on-screen video, voiceover-over-b-roll, remixes of existing footage. The goal is a cheap signal on the *angle*, not a polished ad.
-- **Validated angles earn high-fidelity:** creator shoots, street interviews, staged demos. Only spend production budget on hooks whose low-fi version already showed a funnel signal (even a single-metric win — a hold-rate spike on an ugly static is evidence).
-
-Testing a hunch with an expensive shoot and testing a proven angle with a throwaway static are both mistakes — the ladder runs in one direction.
+Corolário: **todo teste de gancho também é um teste de rampa de entrada.** Colocar um gancho novo sobre o corpo de um anúncio existente costuma quebrar a ponte da premissa; ao testar ganchos, reescreva a rampa para combinar com cada um. O hold rate é a métrica da rampa: diagnostique-o separadamente do thumbstop.
 
 ---
 
-## Grounding Rules (inherited, non-negotiable)
+## Escada de Fidelidade
 
-Hooks inherit every grounding rule from SKILL.md: every hook cites the corpus source its motivation came from; no invented claims, stats, or testimonials; verbatim customer language over paraphrase. Additionally, mine **organic content in the niche** (top-performing TikToks/Reels/posts, via the **scraping** skill or the social listening tooling in **social**) for the audience's actual vocabulary — the words the niche uses ("GLP-1" vs. the clinical term, the slang for the pain) belong in the caption and spoken line. Organic mining is language research, not copying: take the vocabulary and the visual conventions, never a creator's specific creative.
+Case o custo de produção com a força da evidência (os níveis de produção estão definidos em [creative-roadmap.md](creative-roadmap.md)):
+
+- **Palpites vão ao ar em baixa fidelidade em um ou dois dias:** estáticos, vídeo com texto na tela, locução sobre b-roll, remixes de filmagens existentes. O objetivo é um sinal barato sobre o *ângulo*, não um anúncio polido.
+- **Ângulos validados merecem alta fidelidade:** gravações com creators, entrevistas de rua, demos encenadas. Gaste orçamento de produção apenas em ganchos cuja versão de baixa fidelidade já mostrou sinal no funil (mesmo uma vitória em uma única métrica: um pico de hold rate em um estático feio é evidência).
+
+Testar um palpite com uma gravação cara e testar um ângulo comprovado com um estático descartável são ambos erros: a escada corre em um só sentido.
 
 ---
 
-## Common Failure Modes
+## Regras de Embasamento (herdadas, inegociáveis)
 
-- **Thirty rewordings of one cell** — variation without matrix coverage; diversity of segment×motivation is the point
-- **Components duplicating each other** — three slots saying one thing
-- **Hook tested, on-ramp inherited** — premise-bridge broken, hold rate blamed on the hook
-- **Funnel read stops at thumbstop** — clickbait winners scale into CVR craters
-- **Polished hunches** — high-fidelity production spent on unvalidated angles
-- **Marketing-voice captions** — the corpus and the niche's organic content define the vocabulary; "revolutionary formula" appears in neither
+Os ganchos herdam todas as regras de embasamento do SKILL.md: todo gancho cita a fonte do corpus de onde saiu sua motivação; nada de afirmações, estatísticas ou depoimentos inventados; linguagem literal do cliente em vez de paráfrase. Além disso, minere o **conteúdo orgânico do nicho** (TikToks/Reels/posts de melhor desempenho, via a skill **scraping** ou as ferramentas de social listening em **social**) para captar o vocabulário real do público: as palavras que o nicho usa ("GLP-1" em vez do termo clínico, a gíria para a dor) pertencem à legenda e à fala. Minerar conteúdo orgânico é pesquisa de linguagem, não cópia: leve o vocabulário e as convenções visuais, nunca o criativo específico de um creator.
+
+---
+
+## Modos de Falha Comuns
+
+- **Trinta reformulações de uma célula**: variação sem cobertura da matriz; a diversidade de segmento × motivação é o ponto
+- **Componentes que se duplicam**: três espaços dizendo a mesma coisa
+- **Gancho testado, rampa herdada**: ponte da premissa quebrada, hold rate atribuído ao gancho
+- **Leitura do funil que para no thumbstop**: vencedores clickbait escalam até crateras de CVR
+- **Palpites polidos**: produção de alta fidelidade gasta em ângulos não validados
+- **Legendas em voz de marketing**: o corpus e o conteúdo orgânico do nicho definem o vocabulário; "fórmula revolucionária" não aparece em nenhum dos dois

@@ -1,18 +1,18 @@
-# Content Architecture for Competitor Pages
+# Arquitetura de Conteúdo para Páginas de Concorrentes
 
-How to structure and maintain competitor data for scalable comparison pages.
+Como estruturar e manter os dados dos concorrentes para páginas de comparação escaláveis.
 
-## Contents
-- Centralized Competitor Data
-- Competitor Data Template
-- Your Product Data
-- Page Generation
-- Index Page Structure (alternatives index, vs comparisons index, index page best practices)
-- Footer Navigation
+## Conteúdo
+- Dados Centralizados dos Concorrentes
+- Template de Dados do Concorrente
+- Dados do Seu Produto
+- Geração de Páginas
+- Estrutura das Páginas de Índice (índice de alternativas, índice de comparações vs, boas práticas de páginas de índice)
+- Navegação no Rodapé
 
-## Centralized Competitor Data
+## Dados Centralizados dos Concorrentes
 
-Create a single source of truth for each competitor:
+Crie uma única fonte de verdade para cada concorrente:
 
 ```
 competitor_data/
@@ -24,9 +24,9 @@ competitor_data/
 
 ---
 
-## Competitor Data Template
+## Template de Dados do Concorrente
 
-Per competitor, document:
+Documente, por concorrente:
 
 ```yaml
 name: Notion
@@ -35,26 +35,26 @@ tagline: "The all-in-one workspace"
 founded: 2016
 headquarters: San Francisco
 
-# Positioning
-primary_use_case: "docs + light databases"
-target_audience: "teams wanting flexible workspace"
-market_position: "premium, feature-rich"
+# Posicionamento
+primary_use_case: "docs + bancos de dados leves"
+target_audience: "times que querem um workspace flexível"
+market_position: "premium, rico em funcionalidades"
 
-# Provenance (re-verify before republishing)
+# Procedência (reverifique antes de republicar)
 last_verified: 2026-03-14
 sources:
   pricing: notion.so/pricing
-  features: notion.so/help + hands-on trial
+  features: notion.so/help + teste prático
 
-# Pricing
+# Preços
 pricing_model: per-seat
 free_tier: true
-free_tier_limits: "limited blocks, 1 user"
+free_tier_limits: "blocos limitados, 1 usuário"
 starter_price: $8/user/month
 business_price: $15/user/month
 enterprise: custom
 
-# Features (rate 1-5 or describe)
+# Funcionalidades (dê nota de 1 a 5 ou descreva)
 features:
   documents: 5
   databases: 4
@@ -65,213 +65,213 @@ features:
   offline_mode: 2
   api: 4
 
-# Strengths (be honest)
+# Pontos fortes (seja honesto)
 strengths:
-  - Extremely flexible and customizable
-  - Beautiful, modern interface
-  - Strong template ecosystem
-  - Active community
+  - Extremamente flexível e personalizável
+  - Interface bonita e moderna
+  - Forte ecossistema de templates
+  - Comunidade ativa
 
-# Weaknesses (be fair)
+# Pontos fracos (seja justo)
 weaknesses:
-  - Can be slow with large databases
-  - Learning curve for advanced features
-  - Limited automations compared to dedicated tools
-  - Offline mode is limited
+  - Pode ficar lento com bancos de dados grandes
+  - Curva de aprendizado para funcionalidades avançadas
+  - Automações limitadas em comparação com ferramentas dedicadas
+  - O modo offline é limitado
 
-# Best for
+# Ideal para
 best_for:
-  - Teams wanting all-in-one workspace
-  - Content-heavy workflows
-  - Documentation-first teams
-  - Startups and small teams
+  - Times que querem um workspace tudo-em-um
+  - Fluxos de trabalho com muito conteúdo
+  - Times que priorizam documentação
+  - Startups e times pequenos
 
-# Not ideal for
+# Não ideal para
 not_ideal_for:
-  - Complex project management needs
-  - Large databases (1000s of rows)
-  - Teams needing robust offline
-  - Enterprise with strict compliance
+  - Necessidades complexas de gestão de projetos
+  - Bancos de dados grandes (milhares de linhas)
+  - Times que precisam de um offline robusto
+  - Empresas enterprise com compliance rigoroso
 
-# Common complaints (from reviews)
+# Reclamações comuns (das avaliações)
 common_complaints:
-  - "Gets slow with lots of content"
-  - "Hard to find things as workspace grows"
-  - "Mobile app is clunky"
+  - "Fica lento com muito conteúdo"
+  - "É difícil achar as coisas conforme o workspace cresce"
+  - "O app mobile é desajeitado"
 
-# Migration notes
+# Notas de migração
 migration_from:
   difficulty: medium
   data_export: "Markdown, CSV, HTML"
-  what_transfers: "Pages, databases"
-  what_doesnt: "Automations, integrations setup"
-  time_estimate: "1-3 days for small team"
+  what_transfers: "Páginas, bancos de dados"
+  what_doesnt: "Automações, configuração de integrações"
+  time_estimate: "1-3 dias para um time pequeno"
 ```
 
 ---
 
-## Your Product Data
+## Dados do Seu Produto
 
-Same structure for yourself—be honest:
+A mesma estrutura para você mesmo — seja honesto:
 
 ```yaml
-name: [Your Product]
-# ... same fields
+name: [Seu Produto]
+# ... mesmos campos
 
 strengths:
-  - [Your real strengths]
+  - [Seus pontos fortes reais]
 
 weaknesses:
-  - [Your honest weaknesses]
+  - [Suas fraquezas honestas]
 
 best_for:
-  - [Your ideal customers]
+  - [Seus clientes ideais]
 
 not_ideal_for:
-  - [Who should use something else]
+  - [Quem deveria usar outra coisa]
 ```
 
 ---
 
-## Page Generation
+## Geração de Páginas
 
-Each page pulls from centralized data:
+Cada página puxa dos dados centralizados:
 
-- **[Competitor] Alternative page**: Pulls competitor data + your data
-- **[Competitor] Alternatives page**: Pulls competitor data + your data + other alternatives
-- **You vs [Competitor] page**: Pulls your data + competitor data
-- **[A] vs [B] page**: Pulls both competitor data + your data
+- **Página Alternativa ao [Concorrente]**: puxa os dados do concorrente + os seus
+- **Página Alternativas ao [Concorrente]**: puxa os dados do concorrente + os seus + outras alternativas
+- **Página Você vs [Concorrente]**: puxa os seus dados + os do concorrente
+- **Página [A] vs [B]**: puxa os dados dos dois concorrentes + os seus
 
-**Benefits**:
-- Update competitor pricing once, updates everywhere
-- Add new feature comparison once, appears on all pages
-- Consistent accuracy across pages
-- Easier to maintain at scale
+**Benefícios**:
+- Atualize o preço do concorrente uma vez e ele se atualiza em todo lugar
+- Adicione uma nova comparação de funcionalidade uma vez e ela aparece em todas as páginas
+- Precisão consistente entre as páginas
+- Mais fácil de manter em escala
 
 ---
 
-## Index Page Structure
+## Estrutura das Páginas de Índice
 
-### Alternatives Index
+### Índice de Alternativas
 
-**URL**: `/alternatives` or `/alternatives/index`
+**URL**: `/alternatives` ou `/alternatives/index`
 
-**Purpose**: Lists all "[Competitor] Alternative" pages
+**Finalidade**: lista todas as páginas "Alternativa ao [Concorrente]"
 
-**Page structure**:
-1. Headline: "[Your Product] as an Alternative"
-2. Brief intro on why people switch to you
-3. List of all alternative pages with:
-   - Competitor name/logo
-   - One-line summary of key differentiator vs. that competitor
-   - Link to full comparison
-4. Common reasons people switch (aggregated)
+**Estrutura da página**:
+1. Headline: "[Seu Produto] como Alternativa"
+2. Breve introdução sobre por que as pessoas trocam para você
+3. Lista de todas as páginas de alternativas, com:
+   - Nome/logo do concorrente
+   - Resumo de uma linha do principal diferencial frente àquele concorrente
+   - Link para a comparação completa
+4. Motivos comuns pelos quais as pessoas trocam (agregados)
 5. CTA
 
-**Example**:
+**Exemplo**:
 ```markdown
-## Explore [Your Product] as an Alternative
+## Conheça o [Seu Produto] como Alternativa
 
-Looking to switch? See how [Your Product] compares to the tools you're evaluating:
+Quer trocar? Veja como o [Seu Produto] se compara às ferramentas que você está avaliando:
 
-- **[Notion Alternative](/alternatives/notion)** — Better for teams who need [X]
-- **[Airtable Alternative](/alternatives/airtable)** — Better for teams who need [Y]
-- **[Monday Alternative](/alternatives/monday)** — Better for teams who need [Z]
+- **[Alternativa ao Notion](/alternatives/notion)** — Melhor para times que precisam de [X]
+- **[Alternativa ao Airtable](/alternatives/airtable)** — Melhor para times que precisam de [Y]
+- **[Alternativa ao Monday](/alternatives/monday)** — Melhor para times que precisam de [Z]
 ```
 
 ---
 
-### Vs Comparisons Index
+### Índice de Comparações Vs
 
-**URL**: `/vs` or `/compare`
+**URL**: `/vs` ou `/compare`
 
-**Purpose**: Lists all "You vs [Competitor]" and "[A] vs [B]" pages
+**Finalidade**: lista todas as páginas "Você vs [Concorrente]" e "[A] vs [B]"
 
-**Page structure**:
-1. Headline: "Compare [Your Product]"
-2. Section: "[Your Product] vs Competitors" — list of direct comparisons
-3. Section: "Head-to-Head Comparisons" — list of [A] vs [B] pages
-4. Brief methodology note
+**Estrutura da página**:
+1. Headline: "Compare o [Seu Produto]"
+2. Seção: "[Seu Produto] vs Concorrentes" — lista de comparações diretas
+3. Seção: "Comparações Frente a Frente" — lista de páginas [A] vs [B]
+4. Breve nota de metodologia
 5. CTA
 
 ---
 
-### Index Page Best Practices
+### Boas Práticas das Páginas de Índice
 
-**Keep them updated**: When you add a new comparison page, add it to the relevant index.
+**Mantenha-as atualizadas**: ao adicionar uma nova página de comparação, inclua-a no índice correspondente.
 
-**Internal linking**:
-- Link from index → individual pages
-- Link from individual pages → back to index
-- Cross-link between related comparisons
+**Links internos**:
+- Link do índice → páginas individuais
+- Link das páginas individuais → de volta ao índice
+- Links cruzados entre comparações relacionadas
 
-**SEO value**:
-- Index pages can rank for broad terms like "project management tool comparisons"
-- Pass link equity to individual comparison pages
-- Help search engines discover all comparison content
+**Valor de SEO**:
+- As páginas de índice podem ranquear para termos amplos como "comparações de ferramentas de gestão de projetos"
+- Passam link equity para as páginas de comparação individuais
+- Ajudam os mecanismos de busca a descobrir todo o conteúdo de comparação
 
-**Sorting options**:
-- By popularity (search volume)
-- Alphabetically
-- By category/use case
-- By date added (show freshness)
+**Opções de ordenação**:
+- Por popularidade (volume de busca)
+- Em ordem alfabética
+- Por categoria/caso de uso
+- Por data de adição (mostra atualidade)
 
-**Include on index pages**:
-- Last updated date for credibility
-- Number of pages/comparisons available
-- Quick filters if you have many comparisons
+**Inclua nas páginas de índice**:
+- Data da última atualização, para dar credibilidade
+- Número de páginas/comparações disponíveis
+- Filtros rápidos, se houver muitas comparações
 
 ---
 
-## Footer Navigation
+## Navegação no Rodapé
 
-The site footer appears on all marketing pages, making it a powerful internal linking opportunity for competitor pages.
+O rodapé do site aparece em todas as páginas de marketing, o que o torna uma poderosa oportunidade de links internos para as páginas de concorrentes.
 
-### Option 1: Link to Index Pages (Minimum)
+### Opção 1: Linkar para as páginas de índice (mínimo)
 
-At minimum, add links to your comparison index pages in the footer:
+No mínimo, adicione ao rodapé links para as suas páginas de índice de comparação:
 
 ```
-Footer
+Rodapé
 ├── Compare
-│   ├── Alternatives →  /alternatives
-│   └── Comparisons →  /vs
+│   ├── Alternativas →  /alternatives
+│   └── Comparações →  /vs
 ```
 
-This ensures every marketing page passes link equity to your comparison content hub.
+Isso garante que toda página de marketing passe link equity ao seu hub de conteúdo de comparação.
 
-### Option 2: Footer Columns by Format (Recommended for SEO)
+### Opção 2: Colunas no rodapé por formato (recomendado para SEO)
 
-For stronger internal linking, create dedicated footer columns for each format you've built, linking directly to your top competitors:
+Para um link interno mais forte, crie colunas dedicadas no rodapé para cada formato que você construiu, linkando diretamente para os seus principais concorrentes:
 
 ```
-Footer
-├── [Product] vs               ├── Alternatives to            ├── Compare
-│   ├── vs Notion              │   ├── Notion Alternative     │   ├── Notion vs Airtable
-│   ├── vs Airtable            │   ├── Airtable Alternative   │   ├── Monday vs Asana
-│   ├── vs Monday              │   ├── Monday Alternative     │   ├── Notion vs Monday
-│   ├── vs Asana               │   ├── Asana Alternative      │   ├── ...
-│   ├── vs Clickup             │   ├── Clickup Alternative    │   └── View all →
+Rodapé
+├── [Produto] vs               ├── Alternativas a             ├── Compare
+│   ├── vs Notion              │   ├── Alternativa ao Notion  │   ├── Notion vs Airtable
+│   ├── vs Airtable            │   ├── Alternativa ao Airtable│   ├── Monday vs Asana
+│   ├── vs Monday              │   ├── Alternativa ao Monday  │   ├── Notion vs Monday
+│   ├── vs Asana               │   ├── Alternativa ao Asana   │   ├── ...
+│   ├── vs Clickup             │   ├── Alternativa ao Clickup │   └── Ver todas →
 │   ├── ...                    │   ├── ...                    │
-│   └── View all →             │   └── View all →             │
+│   └── Ver todas →            │   └── Ver todas →            │
 ```
 
-**Guidelines**:
-- Include up to 8 links per column (top competitors by search volume)
-- Add "View all" link to the full index page
-- Only create columns for formats you've actually built pages for
-- Prioritize competitors with highest search volume
+**Diretrizes**:
+- Inclua até 8 links por coluna (principais concorrentes por volume de busca)
+- Adicione um link "Ver todas" para a página de índice completa
+- Crie colunas apenas para os formatos em que você realmente construiu páginas
+- Priorize os concorrentes com maior volume de busca
 
-### Why Footer Links Matter
+### Por que os links no rodapé importam
 
-1. **Sitewide distribution**: Footer links appear on every marketing page, passing link equity from your entire site to comparison content
-2. **Crawl efficiency**: Search engines discover all comparison pages quickly
-3. **User discovery**: Visitors evaluating your product can easily find comparisons
-4. **Competitive positioning**: Signals to search engines that you're a key player in the space
+1. **Distribuição em todo o site**: os links do rodapé aparecem em todas as páginas de marketing, passando link equity de todo o seu site para o conteúdo de comparação
+2. **Eficiência de rastreamento**: os mecanismos de busca descobrem rapidamente todas as páginas de comparação
+3. **Descoberta pelo usuário**: visitantes que avaliam o seu produto encontram as comparações com facilidade
+4. **Posicionamento competitivo**: sinaliza aos mecanismos de busca que você é um player importante do setor
 
-### Implementation Notes
+### Notas de implementação
 
-- Update footer when adding new high-priority comparison pages
-- Keep footer clean—don't list every comparison, just the top ones
-- Match column headers to your URL structure (e.g., "vs" column → `/vs/` URLs)
-- Consider mobile: columns may stack, so order by priority
+- Atualize o rodapé ao adicionar novas páginas de comparação de alta prioridade
+- Mantenha o rodapé enxuto — não liste todas as comparações, apenas as principais
+- Combine os títulos das colunas com a sua estrutura de URL (ex.: a coluna "vs" → URLs `/vs/`)
+- Considere o mobile: as colunas podem empilhar, então ordene por prioridade

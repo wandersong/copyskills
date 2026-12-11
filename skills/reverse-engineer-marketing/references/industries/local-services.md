@@ -1,88 +1,88 @@
-# Local Services: Teardown Pack
+# Serviços Locais: Pacote de Teardown
 
-Load this pack when the target sells a service delivered at the customer's address or in a local office: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, garage doors, and multi-location franchises. Growth here is won on the phone and on the map. Most demand is urgent and local, so speed to answer, review volume, and Google's local surfaces matter more than brand.
+Carregue este pacote quando o alvo vende um serviço prestado no endereço do cliente ou em um escritório local: encanamento, ar-condicionado (HVAC), elétrica, telhados, limpeza, controle de pragas, paisagismo, portões de garagem e franquias com várias unidades. O crescimento aqui se ganha no telefone e no mapa. A maior parte da demanda é urgente e local, então a velocidade de atendimento, o volume de reviews e as superfícies locais do Google importam mais do que a marca.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- A phone number in the header, often with "24/7" or "same-day" copy, and click-to-call buttons on mobile.
-- City and service-area pages (`/locations/<city>`, `/service-areas/`, `/<service>-<city>`), usually found by `teardown.mjs site <domain>`.
-- Booking or estimate widgets from field-service software (ServiceTitan, Housecall Pro, Jobber, Workiz) and review widgets (Podium, Birdeye, NiceJob), found by `teardown.mjs stack <domain>`.
-- Call-tracking scripts (CallRail, CallTrackingMetrics, Invoca, WhatConverts), found by `teardown.mjs phones <url>`.
-- Financing badges (GreenSky, Synchrony, Wisetack, Service Finance) and "membership plan" or "maintenance club" pages.
-- Franchise signals: `/franchise` or `/own-a-franchise` pages, a location finder, and per-location subpages or subdomains. `teardown.mjs detect <domain>` flags most of these.
+- Um número de telefone no cabeçalho, muitas vezes com copy de "24 horas" ou "no mesmo dia", e botões de clique para ligar no mobile.
+- Páginas de cidades e áreas de atendimento (`/locations/<city>`, `/service-areas/`, `/<service>-<city>`), geralmente encontradas pelo `teardown.mjs site <domain>`.
+- Widgets de agendamento ou orçamento de software de serviços em campo (ServiceTitan, Housecall Pro, Jobber, Workiz) e widgets de reviews (Podium, Birdeye, NiceJob), encontrados pelo `teardown.mjs stack <domain>`.
+- Scripts de rastreamento de chamadas (CallRail, CallTrackingMetrics, Invoca, WhatConverts), encontrados pelo `teardown.mjs phones <url>`.
+- Selos de financiamento (GreenSky, Synchrony, Wisetack, Service Finance) e páginas de "plano de assinatura" ou "clube de manutenção".
+- Sinais de franquia: páginas `/franchise` ou `/own-a-franchise`, um localizador de unidades e subpáginas ou subdomínios por unidade. `teardown.mjs detect <domain>` sinaliza a maior parte disso.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Calls are the conversion.** Most revenue starts with a phone call, so a company's channel mix shows up in its call-tracking setup, not in its analytics.
-- **Google owns the top of the page.** Local Services Ads, the map pack, and Business Profile reviews take most clicks for "[service] near me". Review count, recency, and replies are a growth lever, not a vanity metric.
-- **Average ticket shapes the playbook.** Low-ticket recurring work (cleaning, pest) grows through memberships and route density. High-ticket work (roofing, HVAC replacement) grows through financing, in-home sales, and storm or seasonal surges.
-- **Roll-ups change the story.** Private equity platforms buy local brands, keep the old names, and centralize marketing. A sudden jump in locations or a rebrand is often an acquisition, not organic growth.
-- **Lead marketplaces are a tax and a signal.** Heavy presence on Angi, Thumbtack, or Yelp ads means owned channels aren't yet enough.
+- **Ligações são a conversão.** A maior parte da receita começa com uma ligação, então o mix de canais de uma empresa aparece na configuração de rastreamento de chamadas, não no analytics.
+- **O Google domina o topo da página.** Local Services Ads, o map pack e as reviews do Perfil da Empresa levam a maior parte dos cliques para "[serviço] perto de mim". Quantidade, recência e respostas às reviews são uma alavanca de crescimento, não uma métrica de vaidade.
+- **O ticket médio molda o playbook.** Trabalhos recorrentes de ticket baixo (limpeza, pragas) crescem por assinaturas e densidade de rotas. Trabalhos de ticket alto (telhados, troca de HVAC) crescem por financiamento, vendas em domicílio e picos sazonais ou de tempestades.
+- **Roll-ups mudam a história.** Plataformas de private equity compram marcas locais, mantêm os nomes antigos e centralizam o marketing. Um salto repentino no número de unidades ou um rebranding muitas vezes é uma aquisição, não crescimento orgânico.
+- **Marketplaces de leads são um imposto e um sinal.** Presença forte em anúncios do Angi, Thumbtack ou Yelp significa que os canais próprios ainda não bastam.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| Local Services Ads and the Google Verified badge | Search "[service] [city]" for each market, by hand or with a SERP API | Whether they pay per lead on Google, and in which cities. Google replaced the Google Guaranteed and Google Screened badges with one Google Verified badge on October 20, 2025, so older captures show the old badges |
-| Business Profile reviews per location | Official Places API or manual reads, monthly | Review velocity and reply rate; a spike is a review campaign, a move in moves.csv |
-| ★ Call-tracking number swaps | `teardown.mjs phones <url>`, then open the UTM test URLs in a browser | Which channels they track separately, and the tool they use; its first-seen date from `stack` becomes a move |
-| Service-area page rollout | `teardown.mjs sitemap-growth <domain>` | When city pages launched and how fast they scaled; each wave is a move |
-| City page quality | Read three to five city pages | Real local proof (techs, jobs, photos) vs swapped city names |
-| ★ Location count over time | Wayback captures of the location finder or franchise map | Expansion pace and acquisition waves; date each jump as a move |
-| Acquisitions and rebrands | Press releases, "now part of" footers, `teardown.mjs dns` mail and verification records shared with a parent company | PE ownership and centralized marketing |
-| Lead marketplace presence | Angi, Thumbtack, HomeAdvisor, Yelp, Nextdoor business pages | Paid lead dependence and review spread across platforms |
-| Financing and membership offers | Pricing, financing, and membership pages; `teardown.mjs history` on them | Ticket size strategy and recurring revenue push; changes are moves |
-| ★ Seasonal and storm surges | Ad library start dates, `hero` banner changes, landing pages per event (hail, freeze, heat wave) | How fast they react to demand spikes |
-| Field-service and booking tools | `teardown.mjs stack <domain>` | Online booking vs call-only, and how they capture leads after hours |
-| Truck wraps, yard signs, direct mail | Their social posts and job photos | Offline channels you can't measure but can see |
-| Hiring for techs vs marketing | Careers page and job boards | Whether capacity or demand is the constraint |
-| ★ Contractor license records | State contractor license lookups (for example, California's CSLB) | License issue dates, classifications added, bonds, and complaints. A new classification (adding solar or HVAC) dates a service-line launch |
+| Local Services Ads e o selo Google Verified | Busque "[serviço] [cidade]" para cada mercado, manualmente ou com uma API de SERP | Se pagam por lead no Google e em quais cidades. O Google substituiu os selos Google Guaranteed e Google Screened por um único selo Google Verified em 20 de outubro de 2025, então capturas mais antigas mostram os selos antigos |
+| Reviews do Perfil da Empresa por unidade | API oficial do Places ou leitura manual, mensal | Velocidade de reviews e taxa de resposta; um pico é uma campanha de reviews, um movimento no moves.csv |
+| ★ Trocas de números de rastreamento de chamadas | `teardown.mjs phones <url>`, depois abra as URLs de teste com UTM em um navegador | Quais canais rastreiam separadamente e a ferramenta que usam; a data da primeira aparição dela no `stack` vira um movimento |
+| Lançamento de páginas de áreas de atendimento | `teardown.mjs sitemap-growth <domain>` | Quando as páginas de cidades foram lançadas e com que rapidez escalaram; cada onda é um movimento |
+| Qualidade das páginas de cidades | Leia de três a cinco páginas de cidades | Prova local real (técnicos, serviços, fotos) vs. nomes de cidades trocados |
+| ★ Número de unidades ao longo do tempo | Capturas do Wayback do localizador de unidades ou do mapa de franquias | Ritmo de expansão e ondas de aquisição; date cada salto como um movimento |
+| Aquisições e rebrandings | Press releases, rodapés "agora parte de", registros de e-mail e verificação do `teardown.mjs dns` compartilhados com uma controladora | Controle por PE e marketing centralizado |
+| Presença em marketplaces de leads | Páginas de empresa no Angi, Thumbtack, HomeAdvisor, Yelp, Nextdoor | Dependência de leads pagos e dispersão de reviews entre plataformas |
+| Ofertas de financiamento e assinaturas | Páginas de preços, financiamento e assinaturas; `teardown.mjs history` nelas | Estratégia de ticket e investida em receita recorrente; mudanças são movimentos |
+| ★ Picos sazonais e de tempestades | Datas de início na biblioteca de anúncios, mudanças de banner no `hero`, landing pages por evento (granizo, congelamento, onda de calor) | Com que rapidez reagem a picos de demanda |
+| Ferramentas de serviço em campo e agendamento | `teardown.mjs stack <domain>` | Agendamento online vs. só por ligação e como captam leads fora do horário |
+| Adesivos em caminhões, placas de jardim, mala direta | Os posts sociais e fotos de serviços deles | Canais offline que você não consegue medir, mas consegue ver |
+| Contratação de técnicos vs. marketing | Página de carreiras e portais de vagas | Se a restrição é capacidade ou demanda |
+| ★ Registros de licenças de empreiteiros | Consultas estaduais de licenças de empreiteiros (por exemplo, o CSLB da Califórnia) | Datas de emissão de licenças, classificações adicionadas, garantias e reclamações. Uma nova classificação (adicionar solar ou HVAC) data o lançamento de uma linha de serviço |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Only contact them if the user would actually buy the service.** A fake quote request or booking costs a small business real money: a tech's time, a truck roll, a lost slot. If the user isn't a genuine customer, stay with public signals.
-- If the user is a genuine customer (for example, they need the service at their own address), with approval: call the tracked number and record how fast they answer, the greeting, and the booking flow. Submit an online form and time the response by call, text, and email.
-- Record the follow-up: estimate delivery, financing pitch, membership pitch, review request after the job.
-- Never record a call without consent where the law requires it. Take notes instead.
+- **Só os contate se o usuário de fato compraria o serviço.** Um pedido de orçamento ou agendamento falso custa dinheiro real a um pequeno negócio: o tempo de um técnico, o deslocamento de um caminhão, um horário perdido. Se o usuário não é um cliente genuíno, fique nos sinais públicos.
+- Se o usuário é um cliente genuíno (por exemplo, precisa do serviço no próprio endereço), com aprovação: ligue para o número rastreado e registre a rapidez com que atendem, a saudação e o fluxo de agendamento. Envie um formulário online e meça o tempo de resposta por ligação, mensagem e e-mail.
+- Registre o follow-up: entrega do orçamento, pitch de financiamento, pitch de assinatura, pedido de review depois do serviço.
+- Nunca grave uma ligação sem consentimento onde a lei exigir. Faça anotações.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Google Local Services Ads** require business verification, insurance, and, in many categories, license and background checks. The Google Verified badge replaced Google Guaranteed in October 2025, along with its money-back guarantee. You can't copy the badge, only qualify for it, and copy that still says "Google Guaranteed" is out of date.
-- **Google Business Profile guidelines** ban keyword-stuffed business names, fake addresses, and virtual offices as service locations. Copying a competitor's stuffed name risks a suspension.
-- **Reviews:** the FTC's rule on consumer reviews and testimonials (effective October 21, 2024) bans fake reviews, buying positive or negative reviews, and suppressing negative ones. Google also bans selectively asking only happy customers for reviews. Copy their request cadence, not shortcuts.
-- **Licensing and advertising rules** vary by state and trade. Many states require a license number in ads. Check with counsel.
-- **Financing ads** fall under the Truth in Lending Act. "0% financing" needs the required terms. Check with counsel.
-- **Telemarketing and texting** follow TCPA consent rules. The FCC's one-to-one consent rule for lead generators was struck down in January 2025, but prior express written consent is still required for marketing calls and texts made with an autodialer or a prerecorded or artificial voice. Do-not-call rules and state laws add their own limits. Getting written opt-in for every marketing text is the safe practice.
+- **Google Local Services Ads** exigem verificação da empresa, seguro e, em muitas categorias, licença e verificação de antecedentes. O selo Google Verified substituiu o Google Guaranteed em outubro de 2025, junto com a garantia de reembolso. Você não pode copiar o selo, só se qualificar para ele, e um copy que ainda diz "Google Guaranteed" está desatualizado.
+- **As diretrizes do Perfil da Empresa no Google** proíbem nomes de empresa lotados de palavras-chave, endereços falsos e escritórios virtuais como locais de serviço. Copiar o nome inflado de um concorrente arrisca uma suspensão.
+- **Reviews:** a regra da FTC sobre reviews e depoimentos de consumidores (em vigor desde 21 de outubro de 2024) proíbe reviews falsas, comprar reviews positivas ou negativas e suprimir as negativas. O Google também proíbe pedir reviews seletivamente apenas a clientes satisfeitos. Copie a cadência de pedidos deles, não atalhos.
+- **Regras de licenciamento e publicidade** variam por estado e por ofício. Muitos estados exigem um número de licença nos anúncios. Consulte um advogado.
+- **Anúncios de financiamento** estão sujeitos ao Truth in Lending Act. "Financiamento a 0%" exige os termos requeridos. Consulte um advogado.
+- **Telemarketing e mensagens** seguem as regras de consentimento do TCPA. A regra de consentimento um a um da FCC para geradores de leads foi derrubada em janeiro de 2025, mas o consentimento expresso prévio por escrito ainda é exigido para ligações e mensagens de marketing feitas com discador automático ou voz pré-gravada ou artificial. As regras de não perturbe (do-not-call) e as leis estaduais acrescentam seus próprios limites. Obter opt-in por escrito para toda mensagem de marketing é a prática segura.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| City and service page family with real local proof | **programmatic-seo**, **site-architecture** |
-| Review request flow after every job, with replies | **referrals**, **sms** |
-| Call tracking per channel with offline conversion import | **conversion-tracking**, **attribution** |
-| Membership or maintenance plan offer | **offers**, **pricing** |
-| Financing message on high-ticket pages | **cro**, **copywriting** |
-| Seasonal and storm-response landing pages and ads | **ads**, **ad-creative** |
-| Local schema on every location page | **schema** |
+| Família de páginas de cidades e serviços com prova local real | **programmatic-seo**, **site-architecture** |
+| Fluxo de pedido de review após todo serviço, com respostas | **referrals**, **sms** |
+| Rastreamento de chamadas por canal com importação de conversões offline | **conversion-tracking**, **attribution** |
+| Oferta de plano de assinatura ou manutenção | **offers**, **pricing** |
+| Mensagem de financiamento em páginas de ticket alto | **cro**, **copywriting** |
+| Landing pages e anúncios sazonais e de resposta a tempestades | **ads**, **ad-creative** |
+| Schema local em toda página de unidade | **schema** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Cost per booked job:** marketing spend divided by jobs actually scheduled, not leads.
-- **Booking rate:** share of calls and forms that become a scheduled job.
-- **Speed to lead:** minutes from inquiry to first human contact.
-- **Average ticket and close rate:** by service line and by channel.
-- **Review velocity:** new reviews per location per month, and reply rate.
-- **Membership attach rate:** share of customers on a recurring plan.
-- **Revenue per technician:** shows whether capacity or demand limits growth.
+- **Custo por serviço agendado:** gasto de marketing dividido pelos serviços realmente agendados, não por leads.
+- **Taxa de agendamento:** parcela das ligações e formulários que viram um serviço agendado.
+- **Velocidade de resposta ao lead:** minutos da consulta ao primeiro contato humano.
+- **Ticket médio e taxa de fechamento:** por linha de serviço e por canal.
+- **Velocidade de reviews:** novas reviews por unidade por mês e taxa de resposta.
+- **Taxa de adesão a assinaturas:** parcela dos clientes em um plano recorrente.
+- **Receita por técnico:** mostra se a capacidade ou a demanda limita o crescimento.

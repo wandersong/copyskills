@@ -1,36 +1,36 @@
-# Google Tag Manager Implementation Reference
+# Referência de Implementação do Google Tag Manager
 
-Detailed guide for implementing tracking via Google Tag Manager.
+Guia detalhado para implementar tracking via Google Tag Manager.
 
-## Contents
-- Container Structure (tags, triggers, variables)
-- Naming Conventions
-- Data Layer Patterns
-- Common Tag Configurations (GA4 configuration tag, GA4 event tag, Facebook pixel)
-- Preview and Debug
-- Workspaces and Versioning
-- Consent Management
-- Advanced Patterns (tag sequencing, exception handling, custom JavaScript variables)
+## Conteúdo
+- Estrutura do Container (tags, gatilhos, variáveis)
+- Convenções de Nomenclatura
+- Padrões de Data Layer
+- Configurações Comuns de Tags (tag de configuração do GA4, tag de evento do GA4, pixel do Facebook)
+- Preview e Debug
+- Workspaces e Versionamento
+- Gestão de Consentimento
+- Padrões Avançados (sequenciamento de tags, tratamento de exceções, variáveis JavaScript personalizadas)
 
-## Container Structure
+## Estrutura do Container
 
 ### Tags
 
-Tags are code snippets that execute when triggered.
+Tags são trechos de código que executam quando acionados.
 
-**Common tag types:**
-- GA4 Configuration (base setup)
-- GA4 Event (custom events)
+**Tipos de tag comuns:**
+- GA4 Configuration (configuração base)
+- GA4 Event (eventos personalizados)
 - Google Ads Conversion
 - Facebook Pixel
 - LinkedIn Insight Tag
-- Custom HTML (for other pixels)
+- Custom HTML (para outros pixels)
 
-### Triggers
+### Gatilhos (Triggers)
 
-Triggers define when tags fire.
+Os gatilhos definem quando as tags disparam.
 
-**Built-in triggers:**
+**Gatilhos nativos:**
 - Page View: All Pages, DOM Ready, Window Loaded
 - Click: All Elements, Just Links
 - Form Submission
@@ -38,35 +38,35 @@ Triggers define when tags fire.
 - Timer
 - Element Visibility
 
-**Custom triggers:**
-- Custom Event (from dataLayer)
-- Trigger Groups (multiple conditions)
+**Gatilhos personalizados:**
+- Custom Event (do dataLayer)
+- Trigger Groups (várias condições)
 
-### Variables
+### Variáveis (Variables)
 
-Variables capture dynamic values.
+As variáveis capturam valores dinâmicos.
 
-**Built-in (enable as needed):**
+**Nativas (ative conforme necessário):**
 - Click Text, Click URL, Click ID, Click Classes
 - Page Path, Page URL, Page Hostname
 - Referrer
 - Form Element, Form ID
 
-**User-defined:**
-- Data Layer variables
-- JavaScript variables
-- Lookup tables
-- RegEx tables
-- Constants
+**Definidas pelo usuário:**
+- Variáveis de Data Layer
+- Variáveis JavaScript
+- Tabelas de consulta (lookup)
+- Tabelas de RegEx
+- Constantes
 
 ---
 
-## Naming Conventions
+## Convenções de Nomenclatura
 
-### Recommended Format
+### Formato Recomendado
 
 ```
-[Type] - [Description] - [Detail]
+[Tipo] - [Descrição] - [Detalhe]
 
 Tags:
 GA4 - Event - Signup Completed
@@ -74,13 +74,13 @@ GA4 - Config - Base Configuration
 FB - Pixel - Page View
 HTML - LiveChat Widget
 
-Triggers:
+Gatilhos:
 Click - CTA Button
 Submit - Contact Form
 View - Pricing Page
 Custom - signup_completed
 
-Variables:
+Variáveis:
 DL - user_id
 JS - Current Timestamp
 LT - Campaign Source Map
@@ -88,15 +88,15 @@ LT - Campaign Source Map
 
 ---
 
-## Data Layer Patterns
+## Padrões de Data Layer
 
-### Basic Structure
+### Estrutura Básica
 
 ```javascript
-// Initialize (in <head> before GTM)
+// Inicialize (no <head>, antes do GTM)
 window.dataLayer = window.dataLayer || [];
 
-// Push event
+// Envie um evento
 dataLayer.push({
   'event': 'event_name',
   'property1': 'value1',
@@ -104,10 +104,10 @@ dataLayer.push({
 });
 ```
 
-### Page Load Data
+### Dados no Carregamento da Página
 
 ```javascript
-// Set on page load (before GTM container)
+// Defina no carregamento da página (antes do container do GTM)
 window.dataLayer = window.dataLayer || [];
 dataLayer.push({
   'pageType': 'product',
@@ -120,7 +120,7 @@ dataLayer.push({
 });
 ```
 
-### Form Submission
+### Envio de Formulário
 
 ```javascript
 document.querySelector('#contact-form').addEventListener('submit', function() {
@@ -132,7 +132,7 @@ document.querySelector('#contact-form').addEventListener('submit', function() {
 });
 ```
 
-### Button Click
+### Clique em Botão
 
 ```javascript
 document.querySelector('.cta-button').addEventListener('click', function() {
@@ -144,11 +144,11 @@ document.querySelector('.cta-button').addEventListener('click', function() {
 });
 ```
 
-### E-commerce Events
+### Eventos de E-commerce
 
 ```javascript
-// Product view
-dataLayer.push({ ecommerce: null }); // Clear previous
+// Visualização de produto
+dataLayer.push({ ecommerce: null }); // Limpa o anterior
 dataLayer.push({
   'event': 'view_item',
   'ecommerce': {
@@ -162,7 +162,7 @@ dataLayer.push({
   }
 });
 
-// Add to cart
+// Adicionar ao carrinho
 dataLayer.push({ ecommerce: null });
 dataLayer.push({
   'event': 'add_to_cart',
@@ -176,7 +176,7 @@ dataLayer.push({
   }
 });
 
-// Purchase
+// Compra
 dataLayer.push({ ecommerce: null });
 dataLayer.push({
   'event': 'purchase',
@@ -198,33 +198,33 @@ dataLayer.push({
 
 ---
 
-## Common Tag Configurations
+## Configurações Comuns de Tags
 
-### GA4 Configuration Tag
+### Tag de Configuração do GA4
 
-**Tag Type:** Google Analytics: GA4 Configuration
+**Tipo de Tag:** Google Analytics: GA4 Configuration
 
-**Settings:**
+**Configurações:**
 - Measurement ID: G-XXXXXXXX
-- Send page view: Checked (for pageviews)
-- User Properties: Add any user-level dimensions
+- Send page view: marcado (para pageviews)
+- User Properties: adicione quaisquer dimensões no nível do usuário
 
-**Trigger:** All Pages
+**Gatilho:** All Pages
 
-### GA4 Event Tag
+### Tag de Evento do GA4
 
-**Tag Type:** Google Analytics: GA4 Event
+**Tipo de Tag:** Google Analytics: GA4 Event
 
-**Settings:**
-- Configuration Tag: Select your config tag
-- Event Name: {{DL - event_name}} or hardcode
-- Event Parameters: Add parameters from dataLayer
+**Configurações:**
+- Configuration Tag: selecione a sua tag de configuração
+- Event Name: {{DL - event_name}} ou fixo no código
+- Event Parameters: adicione parâmetros do dataLayer
 
-**Trigger:** Custom Event with event name match
+**Gatilho:** Custom Event com correspondência do nome do evento
 
 ### Facebook Pixel - Base
 
-**Tag Type:** Custom HTML
+**Tipo de Tag:** Custom HTML
 
 ```html
 <script>
@@ -241,11 +241,11 @@ dataLayer.push({
 </script>
 ```
 
-**Trigger:** All Pages
+**Gatilho:** All Pages
 
-### Facebook Pixel - Event
+### Facebook Pixel - Evento
 
-**Tag Type:** Custom HTML
+**Tipo de Tag:** Custom HTML
 
 ```html
 <script>
@@ -255,83 +255,83 @@ dataLayer.push({
 </script>
 ```
 
-**Trigger:** Custom Event - form_submitted
+**Gatilho:** Custom Event - form_submitted
 
 ---
 
-## Preview and Debug
+## Preview e Debug
 
 ### Preview Mode
 
-1. Click "Preview" in GTM
-2. Enter site URL
-3. GTM debug panel opens at bottom
+1. Clique em "Preview" no GTM
+2. Informe a URL do site
+3. O painel de debug do GTM abre na parte inferior
 
-**What to check:**
-- Tags fired on this event
-- Tags not fired (and why)
-- Variables and their values
-- Data layer contents
+**O que verificar:**
+- Tags disparadas neste evento
+- Tags não disparadas (e por quê)
+- Variáveis e seus valores
+- Conteúdo do data layer
 
-### Debug Tips
+### Dicas de Debug
 
-**Tag not firing:**
-- Check trigger conditions
-- Verify data layer push
-- Check tag sequencing
+**Tag não dispara:**
+- Verifique as condições do gatilho
+- Confirme o push do data layer
+- Verifique o sequenciamento de tags
 
-**Wrong variable value:**
-- Check data layer structure
-- Verify variable path (nested objects)
-- Check timing (data may not exist yet)
+**Valor de variável errado:**
+- Verifique a estrutura do data layer
+- Confirme o caminho da variável (objetos aninhados)
+- Verifique o timing (o dado pode ainda não existir)
 
-**Multiple firings:**
-- Check trigger uniqueness
-- Look for duplicate tags
-- Check tag firing options
+**Disparos múltiplos:**
+- Verifique a unicidade do gatilho
+- Procure tags duplicadas
+- Verifique as opções de disparo da tag
 
 ---
 
-## Workspaces and Versioning
+## Workspaces e Versionamento
 
 ### Workspaces
 
-Use workspaces for team collaboration:
-- Default workspace for production
-- Separate workspaces for large changes
-- Merge when ready
+Use workspaces para colaboração em equipe:
+- Workspace padrão para produção
+- Workspaces separados para mudanças grandes
+- Faça o merge quando estiver pronto
 
-### Version Management
+### Gestão de Versões
 
-**Best practices:**
-- Name every version descriptively
-- Add notes explaining changes
-- Review changes before publish
-- Keep production version noted
+**Boas práticas:**
+- Dê um nome descritivo a cada versão
+- Acrescente notas explicando as mudanças
+- Revise as mudanças antes de publicar
+- Mantenha a versão de produção anotada
 
-**Version notes example:**
+**Exemplo de notas de versão:**
 ```
-v15: Added purchase conversion tracking
-- New tag: GA4 - Event - Purchase
-- New trigger: Custom Event - purchase
-- New variables: DL - transaction_id, DL - value
-- Tested: Chrome, Safari, Mobile
+v15: Adicionado tracking de conversão de compra
+- Nova tag: GA4 - Event - Purchase
+- Novo gatilho: Custom Event - purchase
+- Novas variáveis: DL - transaction_id, DL - value
+- Testado: Chrome, Safari, Mobile
 ```
 
 ---
 
-## Consent Management
+## Gestão de Consentimento
 
-### Consent Mode Integration
+### Integração com o Consent Mode
 
 ```javascript
-// Default state (before consent)
+// Estado padrão (antes do consentimento)
 gtag('consent', 'default', {
   'analytics_storage': 'denied',
   'ad_storage': 'denied'
 });
 
-// Update on consent
+// Atualização ao consentir
 function grantConsent() {
   gtag('consent', 'update', {
     'analytics_storage': 'granted',
@@ -340,50 +340,50 @@ function grantConsent() {
 }
 ```
 
-### GTM Consent Overview
+### Visão Geral de Consentimento do GTM
 
-1. Enable Consent Overview in Admin
-2. Configure consent for each tag
-3. Tags respect consent state automatically
+1. Ative o Consent Overview em Admin
+2. Configure o consentimento de cada tag
+3. As tags respeitam o estado de consentimento automaticamente
 
 ---
 
-## Advanced Patterns
+## Padrões Avançados
 
-### Tag Sequencing
+### Sequenciamento de Tags
 
-**Setup tags to fire in order:**
+**Configure tags para disparar em ordem:**
 Tag Configuration > Advanced Settings > Tag Sequencing
 
-**Use cases:**
-- Config tag before event tags
-- Pixel initialization before tracking
-- Cleanup after conversion
+**Casos de uso:**
+- Tag de configuração antes das tags de evento
+- Inicialização do pixel antes do tracking
+- Limpeza depois da conversão
 
-### Exception Handling
+### Tratamento de Exceções
 
-**Trigger exceptions** - Prevent tag from firing:
-- Exclude certain pages
-- Exclude internal traffic
-- Exclude during testing
+**Exceções de gatilho** - impedem a tag de disparar:
+- Excluir determinadas páginas
+- Excluir tráfego interno
+- Excluir durante testes
 
-### Custom JavaScript Variables
+### Variáveis JavaScript Personalizadas
 
 ```javascript
-// Get URL parameter
+// Obter parâmetro de URL
 function() {
   var params = new URLSearchParams(window.location.search);
   return params.get('campaign') || '(not set)';
 }
 
-// Get cookie value
+// Obter valor de cookie
 function() {
   var match = document.cookie.match('(^|;) ?user_id=([^;]*)(;|$)');
   return match ? match[2] : null;
 }
 
-// Read a machine-readable amount, not the localized display text.
-// Example: <span class="product-price" data-price="1234.56">$1,234.56</span>
+// Leia um valor legível por máquina, não o texto de exibição localizado.
+// Exemplo: <span class="product-price" data-price="1234.56">$1,234.56</span>
 function() {
   var el = document.querySelector('.product-price');
   var raw = el ? el.getAttribute('data-price') : null;
@@ -393,4 +393,4 @@ function() {
 }
 ```
 
-For monetary tracking, prefer the numeric amount and currency from the application data layer. If a DOM variable is needed, have the application render `data-price` as an unformatted, non-negative decimal in major currency units; pass its currency separately. Do not infer the amount or currency from presentation text: `parseFloat` turns `$1,234.56` into `1` after removing `$`, and localized separators have different meanings. A missing or invalid amount returns `null`, so skip that monetary event or diagnose it before sending; reserve `0` for an explicitly free item.
+Para tracking monetário, prefira o valor numérico e a moeda vindos do data layer da aplicação. Se uma variável do DOM for necessária, faça a aplicação renderizar o `data-price` como um decimal sem formatação, não negativo, em unidades principais da moeda; passe a moeda separadamente. Não infira o valor nem a moeda a partir do texto de apresentação: o `parseFloat` transforma `$1,234.56` em `1` depois de remover o `$`, e separadores localizados têm significados diferentes. Um valor ausente ou inválido retorna `null`, então pule esse evento monetário ou diagnostique antes de enviar; reserve o `0` para um item explicitamente gratuito.

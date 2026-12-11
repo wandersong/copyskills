@@ -1,116 +1,116 @@
-# SaaS Offers — the discount trap + worked examples
+# Ofertas de SaaS: a armadilha do desconto + exemplos práticos
 
-The rest of the offers library skews services, courses, and coaching. This reference covers the SaaS case specifically: why discounting is the wrong acquisition lever, and four worked offers that stack risk-reversal, bonuses, and scarcity for a software business.
+O resto da biblioteca de ofertas pende para serviços, cursos e coaching. Esta referência cobre o caso do SaaS especificamente: por que o desconto é a alavanca errada de aquisição e quatro ofertas práticas que combinam reversão de risco, bônus e escassez para um negócio de software.
 
-Read this alongside [offer-formats.md](offer-formats.md#self-serve-saas). For price level and tier structure, the `pricing` skill still does the heavier lifting — this covers the *offer* wrapped around the price.
+Leia junto com [offer-formats.md](offer-formats.md#self-serve-saas). Para nível de preço e estrutura de planos, a skill `pricing` continua fazendo o trabalho mais pesado; esta cobre a *oferta* que envolve o preço.
 
 ---
 
-## The discount trap
+## A armadilha do desconto
 
-The instinct when a SaaS isn't converting is to cut the price — a launch coupon, a "50% off first 3 months," a permanent lower tier. It's the most-reached-for lever and one of the worst.
+O instinto, quando um SaaS não está convertendo, é cortar o preço: um cupom de lançamento, um "50% off nos 3 primeiros meses", um plano permanente mais barato. É a alavanca mais usada e uma das piores.
 
-**Offers beat discounts.** A discount lowers the price. An offer raises the value — a guarantee, a done-for-you migration, a bonus that removes the switching cost. Same net price to the buyer, but one trains them to expect cheap and the other trains them to expect valuable.
+**Ofertas vencem descontos.** Um desconto baixa o preço. Uma oferta eleva o valor: uma garantia, uma migração done-for-you, um bônus que elimina o custo de troca. O preço líquido para o comprador é o mesmo, mas um treina o cliente a esperar barato e o outro o treina a esperar valor.
 
-### The data
+### Os dados
 
-**Discount-*askers* churn at roughly 2× the rate of full-price customers.** The buyer who negotiated their way in is signaling something: price was the reason they bought, not value. When a cheaper option appears — or when the renewal hits full price — they leave. You bought a customer who was never yours.
+**Quem *pede* desconto sofre churn a cerca de 2x a taxa dos clientes que pagam preço cheio.** O comprador que negociou para entrar está sinalizando algo: o preço foi o motivo da compra, não o valor. Quando aparece uma opção mais barata, ou quando a renovação chega ao preço cheio, ele vai embora. Você comprou um cliente que nunca foi seu.
 
-This compounds. Discounting to acquire also:
+Isso se acumula. Dar desconto para adquirir também:
 
-- **Anchors the product as cheap** — hard to raise later without churn spikes
-- **Attracts the wrong ICP** — price-shoppers, not value-buyers
-- **Trains the market to wait** — buyers learn there's always a sale coming, so they never pay full
-- Sits next to **trial fatigue and discount fatigue** — the same buyer who's seen a hundred "50% off" banners no longer feels urgency from yours
+- **Ancora o produto como barato**: difícil subir depois sem picos de churn
+- **Atrai o ICP errado**: caçadores de preço, não compradores de valor
+- **Treina o mercado a esperar**: os compradores aprendem que sempre vem uma promoção, então nunca pagam cheio
+- Convive com a **fadiga de testes e de descontos**: o mesmo comprador que já viu cem banners de "50% off" não sente mais urgência no seu
 
-### The rule
+### A regra
 
-**Never discount to acquire.** Discount only in two moments, where the mechanics actually work for you:
+**Nunca dê desconto para adquirir.** Dê desconto apenas em dois momentos, em que a mecânica realmente funciona a seu favor:
 
-| When | Why it works |
+| Quando | Por que funciona |
 |------|--------------|
-| **Upgrades / cross-sells** | The customer already values the product. A discount to move up a tier or add a product rewards commitment instead of buying a stranger. |
-| **Seasonal moments** | Black Friday, year-end, an annual-plan push — a real, time-bound, everyone-gets-it window. Not a permanent price cut wearing a costume. |
+| **Upgrades / cross-sells** | O cliente já valoriza o produto. Um desconto para subir de plano ou adicionar um produto recompensa o compromisso em vez de comprar um desconhecido. |
+| **Momentos sazonais** | Black Friday, fim de ano, uma campanha de plano anual: uma janela real, com prazo, aberta a todos. Não um corte permanente de preço fantasiado. |
 
-Everything else is an **offer**, not a discount. If conversion is stuck at the top of the funnel, reverse the risk and stack the value — don't cut the price. See the four examples below.
-
----
-
-## Four SaaS worked offers
-
-Each shows how to wrap a SaaS price in a real offer — risk-reversal, a switching-cost-killing bonus, and honest scarcity — instead of a coupon.
-
-### 1. AudienceTap — $297 fixed-price pilot
-
-**Business:** audience-analytics SaaS, self-serve, mid-market buyers hesitant to sign an annual before seeing value on their own data.
-
-**The offer instead of a discount:**
-
-| Component | What it is |
-|-----------|------------|
-| **Core** | A **$297 fixed-price 30-day pilot** — full product, run against the buyer's real audience, not a demo dataset |
-| **Risk reversal** | "If the pilot doesn't surface an insight your team acts on, the $297 is refunded — and it credits toward annual if you convert." |
-| **Bonus** | A done-with-you setup session (connect sources, first report) so time-to-value is days, not weeks |
-| **Scarcity** | Capacity-real: "We onboard 6 pilots a month so each gets the setup session." Not a fake counter. |
-
-**Why it beats a discount:** the pilot is a paid, low-risk *yes* that filters for value-buyers. The $297 isn't a price cut — it's a fee that credits forward, so full-price annual is the default next step, not a negotiation.
-
-### 2. SaberSim — $497 bundle
-
-**Business:** sports-analytics/optimizer SaaS. Individual tools convert fine alone but the full stack is where retention lives.
-
-**The offer instead of a discount:**
-
-| Component | What it is |
-|-----------|------------|
-| **Core** | A **$497 bundle** of the optimizer + sync + data feed — the tools that only pay off together |
-| **Risk reversal** | 14-day "run it on a real slate" guarantee — use it live, full refund if it doesn't beat the buyer's current workflow |
-| **Bonus** | Strategy walkthroughs + a starter template library so the bundle produces a result on day one |
-| **Scarcity** | Seasonal: bundle priced for the **start of the season**; after kickoff it unbundles to full à-la-carte |
-
-**Why it beats a discount:** the bundle raises perceived value (three tools, one decision) rather than lowering price on one. The season start is *real* seasonal scarcity — an allowed discount moment — not a permanent markdown.
-
-### 3. Teachable — $1,997 accelerator
-
-**Business:** course-platform SaaS. The subscription is cheap; the value (and the switching cost) is getting a course actually launched.
-
-**The offer instead of a discount:**
-
-| Component | What it is |
-|-----------|------------|
-| **Core** | A **$1,997 "Launch Accelerator"** — the platform plan **plus** a structured 6-week program to ship the buyer's first course |
-| **Risk reversal** | Outcome guarantee: "Publish your course in 6 weeks or we work with you free until you do." Tied to a completion condition. |
-| **Bonus** | Launch-email templates, a pricing-page teardown, and a cohort Slack — the pieces creators stall on |
-| **Scarcity** | Cohort-based: accelerator runs on a start date, capped seat count, next cohort later |
-
-**Why it beats a discount:** the accelerator sells the *outcome* (a launched course) at a price far above the raw subscription — the opposite of discounting. The guarantee de-risks the real fear ("I'll pay and never launch"), and the cohort cap is honest scarcity.
-
-### 4. Kit — "Painless Switch" $997 migration offer
-
-**Business:** email-platform SaaS. The blocker isn't price — it's the terror of migrating a list, sequences, and automations off the incumbent.
-
-**The offer instead of a discount:**
-
-| Component | What it is |
-|-----------|------------|
-| **Core** | A **$997 "Painless Switch"** — done-for-you migration of list, forms, sequences, and automations |
-| **Risk reversal** | "If your migration isn't live and verified in 14 days, it's free." The guarantee is on the *switching cost*, the actual objection |
-| **Bonus** | A deliverability audit + a re-warm plan so the switch doesn't tank open rates — removes the second-biggest fear |
-| **Scarcity** | Capacity-real: migration engineers handle a fixed number per month; the offer closes when the queue fills |
-
-**Why it beats a discount:** the entire barrier to a SaaS switch is effort and risk, not price. A discount does nothing about migration dread; a done-for-you offer with a switching-cost guarantee removes it. The buyer pays *more* up front and churns *less*, because they're a value-buyer who committed.
+Todo o resto é uma **oferta**, não um desconto. Se a conversão está travada no topo do funil, reverta o risco e empilhe valor; não corte o preço. Veja os quatro exemplos abaixo.
 
 ---
 
-## The pattern across all four
+## Quatro ofertas práticas de SaaS
 
-| Offer | Price | Risk reversal is on… | Scarcity type |
+Cada uma mostra como envolver o preço de um SaaS em uma oferta de verdade (reversão de risco, um bônus que mata o custo de troca e escassez honesta) em vez de um cupom.
+
+### 1. AudienceTap: piloto de preço fixo de $297
+
+**Negócio:** SaaS de análise de audiência, self-serve, compradores de mercado médio que hesitam em assinar um plano anual antes de ver valor nos próprios dados.
+
+**A oferta no lugar de um desconto:**
+
+| Componente | O que é |
+|-----------|------------|
+| **Principal** | Um **piloto de 30 dias de preço fixo de $297**: produto completo, rodando sobre a audiência real do comprador, não um conjunto de dados de demonstração |
+| **Reversão de risco** | "Se o piloto não trouxer um insight em que seu time aja, os $297 são reembolsados, e viram crédito no plano anual se você converter." |
+| **Bônus** | Uma sessão de configuração done-with-you (conectar fontes, primeiro relatório) para que o time-to-value seja de dias, não de semanas |
+| **Escassez** | Real, por capacidade: "Fazemos o onboarding de 6 pilotos por mês para que cada um tenha a sessão de configuração." Não é um contador falso. |
+
+**Por que vence um desconto:** o piloto é um *sim* pago e de baixo risco que filtra compradores de valor. Os $297 não são um corte de preço: são uma taxa que vira crédito, então o anual a preço cheio é o próximo passo padrão, não uma negociação.
+
+### 2. SaberSim: bundle de $497
+
+**Negócio:** SaaS de análise esportiva/otimizador. As ferramentas individuais convertem bem sozinhas, mas é no stack completo que mora a retenção.
+
+**A oferta no lugar de um desconto:**
+
+| Componente | O que é |
+|-----------|------------|
+| **Principal** | Um **bundle de $497** com o otimizador + sync + feed de dados: as ferramentas que só se pagam juntas |
+| **Reversão de risco** | Garantia de 14 dias "rode em uma rodada real": use ao vivo, reembolso integral se não superar o fluxo atual do comprador |
+| **Bônus** | Walkthroughs de estratégia + uma biblioteca inicial de templates para que o bundle produza resultado no primeiro dia |
+| **Escassez** | Sazonal: o bundle tem preço para o **início da temporada**; depois do pontapé inicial ele é desmembrado e vendido avulso a preço cheio |
+
+**Por que vence um desconto:** o bundle eleva o valor percebido (três ferramentas, uma decisão) em vez de baixar o preço de uma. O início da temporada é escassez sazonal *real*, um dos momentos de desconto permitidos, e não uma redução permanente.
+
+### 3. Teachable: acelerador de $1.997
+
+**Negócio:** SaaS de plataforma de cursos. A assinatura é barata; o valor (e o custo de troca) está em de fato lançar um curso.
+
+**A oferta no lugar de um desconto:**
+
+| Componente | O que é |
+|-----------|------------|
+| **Principal** | Um **"Launch Accelerator" de $1.997**: o plano da plataforma **mais** um programa estruturado de 6 semanas para lançar o primeiro curso do comprador |
+| **Reversão de risco** | Garantia de resultado: "Publique seu curso em 6 semanas ou trabalhamos com você de graça até você publicar." Atrelada a uma condição de conclusão. |
+| **Bônus** | Templates de e-mail de lançamento, uma análise detalhada da página de preços e um Slack da turma: as peças em que os criadores travam |
+| **Escassez** | Por turma: o acelerador roda em uma data de início, com número limitado de vagas, próxima turma mais adiante |
+
+**Por que vence um desconto:** o acelerador vende o *resultado* (um curso lançado) a um preço bem acima da assinatura pura: o oposto de dar desconto. A garantia reduz o medo real ("vou pagar e nunca lançar"), e o limite da turma é escassez honesta.
+
+### 4. Kit: oferta de migração "Painless Switch" de $997
+
+**Negócio:** SaaS de plataforma de e-mail. O bloqueio não é o preço: é o pavor de migrar lista, sequências e automações do concorrente atual.
+
+**A oferta no lugar de um desconto:**
+
+| Componente | O que é |
+|-----------|------------|
+| **Principal** | Um **"Painless Switch" de $997**: migração done-for-you de lista, formulários, sequências e automações |
+| **Reversão de risco** | "Se sua migração não estiver no ar e verificada em 14 dias, é de graça." A garantia recai sobre o *custo de troca*, a objeção real |
+| **Bônus** | Uma auditoria de deliverability + um plano de reaquecimento para que a troca não derrube as taxas de abertura: remove o segundo maior medo |
+| **Escassez** | Real, por capacidade: os engenheiros de migração atendem um número fixo por mês; a oferta fecha quando a fila enche |
+
+**Por que vence um desconto:** toda a barreira para trocar de SaaS é esforço e risco, não preço. Um desconto não faz nada pelo pavor da migração; uma oferta done-for-you com garantia sobre o custo de troca o elimina. O comprador paga *mais* na entrada e sofre *menos* churn, porque é um comprador de valor que se comprometeu.
+
+---
+
+## O padrão nos quatro
+
+| Oferta | Preço | A reversão de risco recai sobre… | Tipo de escassez |
 |-------|-------|----------------------|---------------|
-| AudienceTap pilot | $297 | Whether it surfaces an actionable insight | Capacity (setup sessions) |
-| SaberSim bundle | $497 | Whether it beats the current workflow | Seasonal (season start) |
-| Teachable accelerator | $1,997 | Whether the course actually launches | Cohort (start date + cap) |
-| Kit Painless Switch | $997 | Whether migration is live in 14 days | Capacity (engineer queue) |
+| Piloto AudienceTap | $297 | Se traz um insight acionável | Capacidade (sessões de configuração) |
+| Bundle SaberSim | $497 | Se supera o fluxo atual | Sazonal (início da temporada) |
+| Acelerador Teachable | $1.997 | Se o curso realmente é lançado | Turma (data de início + limite) |
+| Painless Switch Kit | $997 | Se a migração está no ar em 14 dias | Capacidade (fila de engenheiros) |
 
-Notice what's *not* here: a coupon, a "% off," a slashed sticker price. Every one raises value and reverses the real risk — and the scarcity is either capacity, cohort, or a genuine seasonal window, never a fake timer.
+Repare no que *não* está aqui: um cupom, um "% off", um preço de etiqueta cortado. Cada uma eleva o valor e reverte o risco real, e a escassez é de capacidade, de turma ou uma janela sazonal genuína, nunca um timer falso.
 
-**The SaaS takeaway:** when conversion is stuck, your instinct will be to discount. Build the offer instead. Discount only to reward existing customers (upgrades, cross-sells) or in a real seasonal window — never to acquire a stranger you'll watch churn at 2×.
+**A lição para SaaS:** quando a conversão trava, seu instinto será dar desconto. Construa a oferta. Dê desconto apenas para recompensar clientes existentes (upgrades, cross-sells) ou em uma janela sazonal real; nunca para adquirir um desconhecido que você vai ver sofrer churn a 2x.

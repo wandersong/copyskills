@@ -1,318 +1,318 @@
-# SMS Platform Reference
+# Referência de Plataformas de SMS
 
-Deep-dive on the major SMS marketing platforms — features, pricing, A2P 10DLC support, and integration paths.
+Análise aprofundada das principais plataformas de marketing por SMS: recursos, preços, suporte a A2P 10DLC e caminhos de integração.
 
-> Pricing is approximate and changes regularly. Always confirm at the vendor's site before committing.
+> Os preços são aproximados e mudam com frequência. Sempre confirme no site do fornecedor antes de se comprometer.
 
 ---
 
 ## Klaviyo SMS
 
-**Best for**: DTC ecom brands already using Klaviyo for email.
+**Melhor para**: marcas DTC de e-commerce que já usam o Klaviyo para e-mail.
 
-### Key features
-- Native integration with Klaviyo email and segmentation
-- Shared subscriber profile across email + SMS
-- Built-in A2P 10DLC registration
-- Flow builder shared with email flows
-- Conversational SMS (two-way) supported
+### Principais recursos
+- Integração nativa com o e-mail e a segmentação do Klaviyo
+- Perfil de assinante compartilhado entre e-mail + SMS
+- Registro A2P 10DLC embutido
+- Construtor de fluxos compartilhado com os fluxos de e-mail
+- SMS conversacional (de mão dupla) suportado
 
-### Pricing
-- Bundled with Klaviyo plans, billed per SMS credit
-- US: ~$0.0075–$0.015 per SMS; MMS ~$0.04
-- Free tier: 150 SMS credits/month on lower email tiers
+### Preços
+- Incluído nos planos do Klaviyo, cobrado por crédito de SMS
+- EUA: ~US$ 0,0075–US$ 0,015 por SMS; MMS ~US$ 0,04
+- Faixa gratuita: 150 créditos de SMS/mês nos planos de e-mail mais baixos
 
-### Integration paths
-- Direct Shopify, WooCommerce, BigCommerce, Magento integration
-- API for custom platforms
-- MCP server available
+### Caminhos de integração
+- Integração direta com Shopify, WooCommerce, BigCommerce, Magento
+- API para plataformas sob medida
+- Servidor MCP disponível
 
 ### Compliance
-- A2P 10DLC registration handled in-platform
-- Toll-free and short code provisioning available (short code adds $1,000+/mo)
-- Quiet hours enforced per recipient time zone (configurable)
+- Registro A2P 10DLC tratado dentro da plataforma
+- Provisionamento de toll-free e short code disponível (o short code acrescenta US$ 1.000+/mês)
+- Horário de silêncio aplicado por fuso horário do destinatário (configurável)
 
-### Watch out for
-- Email + SMS combined billing can spike fast on large lists
-- Short code costs are real overhead; only worthwhile for 100K+ active SMS subscribers
+### Atenção
+- A cobrança combinada de e-mail + SMS pode disparar rápido em listas grandes
+- Os custos de short code são um overhead real; só compensam com 100 mil+ assinantes ativos de SMS
 
 ---
 
 ## Postscript
 
-**Best for**: Shopify-native DTC brands wanting SMS-specific tooling and onboarding support.
+**Melhor para**: marcas DTC nativas da Shopify que querem ferramentas específicas de SMS e suporte no onboarding.
 
-### Key features
-- Deep Shopify integration (the deepest of any SMS platform)
-- Strong abandoned cart and browse abandonment automations
-- AI Reply (auto-reply trained on brand voice)
-- Conversational SMS / live agent
-- Audiences pulled from Shopify customer data
+### Principais recursos
+- Integração profunda com a Shopify (a mais profunda entre as plataformas de SMS)
+- Automações fortes de carrinho abandonado e abandono de navegação
+- AI Reply (resposta automática treinada na voz da marca)
+- SMS conversacional / atendente ao vivo
+- Públicos extraídos dos dados de clientes da Shopify
 
-### Pricing
-- Tiered plans: Starter (free, 1K msgs/mo), Growth ($100+/mo), Professional, Enterprise
-- Pay-per-send adds on top: ~$0.015 per SMS, ~$0.04 per MMS
+### Preços
+- Planos escalonados: Starter (grátis, 1 mil msgs/mês), Growth (US$ 100+/mês), Professional, Enterprise
+- Cobrança por envio somada ao plano: ~US$ 0,015 por SMS, ~US$ 0,04 por MMS
 
-### Integration paths
-- Shopify-first; limited support for non-Shopify
-- API + webhooks available
+### Caminhos de integração
+- Foco na Shopify; suporte limitado a outras plataformas
+- API + webhooks disponíveis
 
 ### Compliance
-- A2P 10DLC handled in-platform
-- Strong opt-in compliance tools (popup builder, keyword opt-in)
-- Quiet hours enforced
+- A2P 10DLC tratado dentro da plataforma
+- Ferramentas fortes de compliance de opt-in (construtor de popup, opt-in por palavra-chave)
+- Horário de silêncio aplicado
 
-### Watch out for
-- Steep cost increase past Starter tier
-- Less useful if you're not on Shopify
+### Atenção
+- Aumento acentuado de custo depois do plano Starter
+- Menos útil se você não está na Shopify
 
 ---
 
 ## Attentive
 
-**Best for**: Mid-market and enterprise DTC brands wanting full-service SMS.
+**Melhor para**: marcas DTC de médio e grande porte que querem SMS com serviço completo.
 
-### Key features
-- Full-service: dedicated CSM, copy support, strategy
-- Conversational SMS at scale
-- Concierge sales-via-SMS
-- Strong analytics and attribution
-- Identity resolution (matching anon site visitors to phone numbers)
+### Principais recursos
+- Serviço completo: CSM dedicado, apoio de copy, estratégia
+- SMS conversacional em escala
+- Vendas via SMS com concierge
+- Analytics e atribuição fortes
+- Resolução de identidade (associar visitantes anônimos do site a números de telefone)
 
-### Pricing
-- Custom contracts; typically $1K–$10K+/mo + per-send fees
-- Annual contracts standard
-- Pricing rarely makes sense for <50K SMS subscribers
+### Preços
+- Contratos sob medida; tipicamente US$ 1 mil–US$ 10 mil+/mês + tarifas por envio
+- Contratos anuais são o padrão
+- O preço raramente faz sentido com menos de 50 mil assinantes de SMS
 
-### Integration paths
-- Shopify, BigCommerce, Salesforce Commerce Cloud, custom
-- Robust API
+### Caminhos de integração
+- Shopify, BigCommerce, Salesforce Commerce Cloud, sob medida
+- API robusta
 
 ### Compliance
-- Full A2P 10DLC managed
-- Best-in-class compliance tooling and audit support
-- Short code provisioning included on most plans
+- A2P 10DLC totalmente gerenciado
+- Ferramentas de compliance e suporte a auditoria de primeira linha
+- Provisionamento de short code incluído na maioria dos planos
 
-### Watch out for
-- Contract terms can lock you in for 12+ months
-- Overkill for early-stage brands
+### Atenção
+- Os termos do contrato podem prendê-lo por 12+ meses
+- Exagero para marcas em estágio inicial
 
 ---
 
 ## Twilio
 
-**Best for**: Custom builds, transactional SMS, B2B SaaS embedding SMS into products, developers.
+**Melhor para**: construções sob medida, SMS transacional, SaaS B2B embutindo SMS em produtos, desenvolvedores.
 
-### Key features
-- Raw SMS API
-- Pay-per-send pricing, no platform fees
-- Massive global coverage (200+ countries)
-- Programmable Voice, WhatsApp Business, RCS available alongside
-- Studio (visual flow builder) for non-code automation
+### Principais recursos
+- API de SMS pura
+- Preço por envio, sem taxas de plataforma
+- Cobertura global enorme (200+ países)
+- Programmable Voice, WhatsApp Business e RCS disponíveis em conjunto
+- Studio (construtor visual de fluxos) para automação sem código
 
-### Pricing
-- US 10DLC SMS: $0.0079 per message
-- US toll-free SMS: $0.0079 per message
-- US short code SMS: $0.0079 per message + $1,000/mo lease
-- MMS: ~$0.02
-- Carrier surcharges layered on top (~$0.005 per US 10DLC)
-- A2P 10DLC registration: ~$15 brand + $10/mo per campaign
+### Preços
+- SMS 10DLC nos EUA: US$ 0,0079 por mensagem
+- SMS toll-free nos EUA: US$ 0,0079 por mensagem
+- SMS por short code nos EUA: US$ 0,0079 por mensagem + US$ 1.000/mês de aluguel
+- MMS: ~US$ 0,02
+- Sobretaxas das operadoras somadas (~US$ 0,005 por 10DLC nos EUA)
+- Registro A2P 10DLC: ~US$ 15 pela marca + US$ 10/mês por campanha
 
-### Integration paths
-- API-first (REST + SDKs in Node, Python, Ruby, Go, etc.)
-- No native ecom integrations — you build them
+### Caminhos de integração
+- API em primeiro lugar (REST + SDKs em Node, Python, Ruby, Go etc.)
+- Sem integrações nativas de e-commerce: você as constrói
 
 ### Compliance
-- A2P 10DLC registration in-platform but you do the work
-- TwilioSendGrid (separate product) handles email-side compliance
-- Quiet hours and STOP/HELP handling must be implemented by you
+- Registro A2P 10DLC dentro da plataforma, mas o trabalho é seu
+- O TwilioSendGrid (produto separado) cuida do compliance do lado do e-mail
+- Horário de silêncio e tratamento de STOP/HELP precisam ser implementados por você
 
-### Watch out for
-- You're responsible for compliance — no hand-holding
-- No native segmentation, deliverability dashboards, or marketing UI
-- Best paired with Customer.io, Segment, or a custom orchestration layer
+### Atenção
+- Você é responsável pelo compliance, sem ninguém para guiar
+- Sem segmentação nativa, painéis de entregabilidade nem interface de marketing
+- Funciona melhor combinado com Customer.io, Segment ou uma camada própria de orquestração
 
 ---
 
-## Brevo (formerly Sendinblue)
+## Brevo (antiga Sendinblue)
 
-**Best for**: EU-based brands, email + SMS combo, SMB-friendly.
+**Melhor para**: marcas sediadas na UE, combo de e-mail + SMS, amigável a PMEs.
 
-### Key features
-- Combined email + SMS + WhatsApp on one platform
-- EU-headquartered, GDPR-native
-- Generous free tier for email; SMS pay-per-send
-- Marketing automation flows
-- CRM included
+### Principais recursos
+- E-mail + SMS + WhatsApp combinados numa única plataforma
+- Sede na UE, nativa em GDPR
+- Faixa gratuita generosa para e-mail; SMS cobrado por envio
+- Fluxos de automação de marketing
+- CRM incluído
 
-### Pricing
-- Free tier: 300 emails/day; SMS pay-per-send
-- US SMS: ~$0.015 per message
-- EU SMS: varies by country, ~€0.04–€0.07
+### Preços
+- Faixa gratuita: 300 e-mails/dia; SMS cobrado por envio
+- SMS nos EUA: ~US$ 0,015 por mensagem
+- SMS na UE: varia por país, ~€ 0,04–€ 0,07
 
-### Integration paths
-- Direct integrations: Shopify, WooCommerce, WordPress, Magento
+### Caminhos de integração
+- Integrações diretas: Shopify, WooCommerce, WordPress, Magento
 - API + Zapier
-- MCP server available
+- Servidor MCP disponível
 
 ### Compliance
-- GDPR + ePrivacy built-in
-- A2P 10DLC for US (less polished than dedicated US platforms)
+- GDPR + ePrivacy embutidos
+- A2P 10DLC para os EUA (menos polido que as plataformas dedicadas aos EUA)
 
-### Watch out for
-- US SMS features lag behind Klaviyo/Postscript
-- Best if you're EU-first or already on Brevo for email
+### Atenção
+- Os recursos de SMS para os EUA ficam atrás do Klaviyo/Postscript
+- Melhor se você é UE em primeiro lugar ou já está no Brevo para e-mail
 
 ---
 
 ## SimpleTexting
 
-**Best for**: SMB, services businesses, simple campaign blasts, low-volume.
+**Melhor para**: PMEs, negócios de serviços, disparos simples de campanha, baixo volume.
 
-### Key features
-- Easy-to-use UI
-- Keyword opt-in for grassroots list building
-- Built-in landing pages for opt-in
-- Simple automation
+### Principais recursos
+- Interface fácil de usar
+- Opt-in por palavra-chave para construir listas de forma orgânica
+- Landing pages embutidas para opt-in
+- Automação simples
 
-### Pricing
-- Plans start ~$30/mo for 500 credits, scaling up
-- US SMS only
+### Preços
+- Planos a partir de ~US$ 30/mês por 500 créditos, escalando
+- Apenas SMS nos EUA
 
-### Integration paths
-- Zapier, Make, native to a few apps
-- API available but basic
+### Caminhos de integração
+- Zapier, Make, nativo em alguns apps
+- API disponível, mas básica
 
 ### Compliance
-- A2P 10DLC handled
-- TCPA tooling
+- A2P 10DLC tratado
+- Ferramentas de TCPA
 
-### Watch out for
-- Limited automation depth vs Klaviyo/Postscript
-- Best for low-complexity, low-volume use cases (gyms, salons, real estate)
+### Atenção
+- Profundidade de automação limitada em comparação com Klaviyo/Postscript
+- Melhor para casos de uso de baixa complexidade e baixo volume (academias, salões, imobiliárias)
 
 ---
 
 ## Plivo
 
-**Best for**: Custom SMS builds where per-send cost matters; Twilio-style API at a lower price point.
+**Melhor para**: construções sob medida de SMS em que o custo por envio importa; API no estilo Twilio por um preço menor.
 
-### Key features
-- Direct Twilio competitor with similar surface area
-- Powerpack for bulk sending with sticky sender across number pools
-- A2P 10DLC handled in-platform
-- WhatsApp, voice available alongside SMS
-- SDKs for major languages
+### Principais recursos
+- Concorrente direto da Twilio, com superfície semelhante
+- Powerpack para envio em massa com remetente fixo em pools de números
+- A2P 10DLC tratado dentro da plataforma
+- WhatsApp e voz disponíveis junto com o SMS
+- SDKs para as principais linguagens
 
-### Pricing
-- US 10DLC SMS: ~$0.0055/msg (typically 20–30% under Twilio)
-- US short code SMS: similar + monthly lease
-- MMS: ~$0.02
-- Phone number rental: ~$0.80/mo local, ~$1/mo toll-free
+### Preços
+- SMS 10DLC nos EUA: ~US$ 0,0055/msg (tipicamente 20–30% abaixo da Twilio)
+- SMS por short code nos EUA: semelhante + aluguel mensal
+- MMS: ~US$ 0,02
+- Aluguel de número: ~US$ 0,80/mês local, ~US$ 1/mês toll-free
 
-### Integration paths
-- API-first (REST + SDKs)
-- No native ecom integrations — you build them
+### Caminhos de integração
+- API em primeiro lugar (REST + SDKs)
+- Sem integrações nativas de e-commerce: você as constrói
 
 ### Compliance
-- A2P 10DLC managed in-platform
-- Compliance plumbing (STOP/HELP, quiet hours) is your responsibility — same model as Twilio
+- A2P 10DLC gerenciado dentro da plataforma
+- A parte hidráulica do compliance (STOP/HELP, horário de silêncio) é responsabilidade sua, no mesmo modelo da Twilio
 
-### Watch out for
-- Smaller ecosystem than Twilio (fewer ancillary products, integrations, community resources)
-- WhatsApp tooling less mature
+### Atenção
+- Ecossistema menor que o da Twilio (menos produtos complementares, integrações e recursos da comunidade)
+- Ferramentas de WhatsApp menos maduras
 
 ---
 
 ## AudienceTap
 
-**Best for**: DTC brands wanting AI-forward creative tooling or on-pack QR opt-in as a primary acquisition channel.
+**Melhor para**: marcas DTC que querem ferramentas criativas com foco em IA ou opt-in por QR na embalagem como principal canal de aquisição.
 
-> Newer platform — verify current capabilities, pricing, and API surface before committing.
+> Plataforma mais nova: verifique os recursos, os preços e a superfície da API atuais antes de se comprometer.
 
-### Key features
-- SMS + email on one platform (similar combined model to Klaviyo)
-- AI creative generation (SMS copy, subject lines, image variants)
-- On-pack QR code opt-in: insert cards in shipped orders that drive SMS list growth
-- Shopify, BigCommerce, headless commerce integrations
-- A2P 10DLC managed in-platform
-- Identity resolution and segmentation
+### Principais recursos
+- SMS + e-mail numa única plataforma (modelo combinado semelhante ao do Klaviyo)
+- Geração criativa por IA (texto de SMS, assuntos, variantes de imagem)
+- Opt-in por QR code na embalagem: cartões inseridos nos pedidos enviados que impulsionam o crescimento da lista de SMS
+- Integrações com Shopify, BigCommerce e e-commerce headless
+- A2P 10DLC gerenciado dentro da plataforma
+- Resolução de identidade e segmentação
 
-### Pricing
-- Tiered by subscriber count + send volume
-- Per-send pricing comparable to other DTC SMS platforms
+### Preços
+- Escalonado por número de assinantes + volume de envio
+- Preço por envio comparável ao de outras plataformas de SMS para DTC
 
-### Integration paths
-- API access on Growth+ tiers
-- Direct ecom integrations
-- Webhooks for events
+### Caminhos de integração
+- Acesso à API nos planos Growth+
+- Integrações diretas de e-commerce
+- Webhooks para eventos
 
 ### Compliance
-- A2P 10DLC handled in-platform
-- TCPA tooling — verify enterprise-scale depth before committing for large lists
+- A2P 10DLC tratado dentro da plataforma
+- Ferramentas de TCPA: verifique a profundidade em escala enterprise antes de se comprometer com listas grandes
 
-### Watch out for
-- Newer entrant — fewer reference customers, less battle-tested at high volume than incumbents
-- Some features rolled out recently — confirm what's GA vs beta before relying on them
+### Atenção
+- Entrante mais novo: menos clientes de referência, menos testado em alto volume do que os players estabelecidos
+- Alguns recursos foram lançados recentemente: confirme o que é GA e o que é beta antes de depender deles
 
 ---
 
 ## Customer.io
 
-**Best for**: B2B SaaS, behavior-based automation, multi-channel orchestration (email + SMS + push).
+**Melhor para**: SaaS B2B, automação baseada em comportamento, orquestração multicanal (e-mail + SMS + push).
 
-### Key features
-- Trigger SMS off product events (signup, milestone, churn risk)
-- Powerful audience segmentation
-- Workflow builder
-- Real-time data sync via API/webhooks
+### Principais recursos
+- Dispare SMS a partir de eventos do produto (cadastro, marco, risco de churn)
+- Segmentação de públicos poderosa
+- Construtor de workflows
+- Sincronização de dados em tempo real por API/webhooks
 
-### Pricing
-- Plans start ~$150/mo, scaling with profile count
-- SMS via Twilio integration or native (varies)
+### Preços
+- Planos a partir de ~US$ 150/mês, escalando com o número de perfis
+- SMS via integração com a Twilio ou nativo (varia)
 
-### Integration paths
-- API-first
-- Direct integrations with Segment, Heap, Mixpanel, etc.
+### Caminhos de integração
+- API em primeiro lugar
+- Integrações diretas com Segment, Heap, Mixpanel etc.
 
 ### Compliance
-- A2P 10DLC via Twilio if using native integration
-- Granular subscription/consent management
+- A2P 10DLC via Twilio se usar a integração nativa
+- Gestão granular de assinatura/consentimento
 
-### Watch out for
-- Less ecom-tailored than Klaviyo/Postscript
-- Best for product-led SaaS or apps with deep event tracking
+### Atenção
+- Menos voltado a e-commerce do que o Klaviyo/Postscript
+- Melhor para SaaS product-led ou apps com rastreamento profundo de eventos
 
 ---
 
-## Quick selection table
+## Tabela rápida de seleção
 
-| Stack / Goal | Recommended | Why |
+| Stack / Objetivo | Recomendado | Por quê |
 |--------------|------------|-----|
-| Shopify ecom, already on Klaviyo | **Klaviyo SMS** | One platform, one subscriber profile |
-| Shopify ecom, SMS-first focus | **Postscript** | Deepest Shopify + SMS-specific features |
-| Mid-market ecom, want concierge support | **Attentive** | Full-service team + tooling |
-| Custom platform, B2B SaaS, transactional | **Twilio** | API-first, full control |
-| Custom build, cost-sensitive | **Plivo** | ~20–30% cheaper than Twilio per send |
-| DTC wanting AI creative or on-pack QR opt-in | **AudienceTap** | AI-forward; insert-card opt-in is unique |
-| EU-based SMB | **Brevo** | GDPR-native, EU-friendly pricing |
-| Local services SMB, simple campaigns | **SimpleTexting** | Easy UI, low overhead |
-| Product-led SaaS with event tracking | **Customer.io** | Behavior-based triggers |
+| E-commerce na Shopify, já no Klaviyo | **Klaviyo SMS** | Uma plataforma, um perfil de assinante |
+| E-commerce na Shopify, foco em SMS | **Postscript** | Shopify mais profunda + recursos específicos de SMS |
+| E-commerce de médio porte, quer suporte concierge | **Attentive** | Equipe de serviço completo + ferramentas |
+| Plataforma própria, SaaS B2B, transacional | **Twilio** | API em primeiro lugar, controle total |
+| Construção sob medida, sensível a custo | **Plivo** | ~20–30% mais barato que a Twilio por envio |
+| DTC que quer criativo com IA ou opt-in por QR na embalagem | **AudienceTap** | Foco em IA; o opt-in por cartão inserido é único |
+| PME sediada na UE | **Brevo** | Nativa em GDPR, preço amigável na UE |
+| PME de serviços locais, campanhas simples | **SimpleTexting** | Interface fácil, baixo overhead |
+| SaaS product-led com rastreamento de eventos | **Customer.io** | Gatilhos baseados em comportamento |
 
 ---
 
-## A2P 10DLC: what your platform should handle
+## A2P 10DLC: o que a sua plataforma deve tratar
 
-Whatever you pick, confirm your platform handles:
+Seja qual for a sua escolha, confirme que a plataforma trata:
 
-- [ ] Brand and campaign registration with TCR
-- [ ] Sample message text aligned with what you actually send
-- [ ] Opt-in flow documentation submitted to carriers
-- [ ] Trust score visibility (and a path to improve it)
-- [ ] Throughput appropriate to your list size and send frequency
-- [ ] STOP/HELP keyword handling
-- [ ] Quiet hours by recipient time zone
-- [ ] Suppression list management
-- [ ] Consent record retention with timestamps
+- [ ] Registro da marca e da campanha na TCR
+- [ ] Texto das mensagens de exemplo alinhado ao que você realmente envia
+- [ ] Documentação do fluxo de opt-in enviada às operadoras
+- [ ] Visibilidade da nota de confiança (e um caminho para melhorá-la)
+- [ ] Throughput adequado ao tamanho da sua lista e à frequência de envio
+- [ ] Tratamento das palavras-chave STOP/HELP
+- [ ] Horário de silêncio por fuso horário do destinatário
+- [ ] Gestão de listas de supressão
+- [ ] Retenção de registros de consentimento com data e hora
 
-All major platforms above handle these. Twilio does the lowest-level work and pushes more responsibility onto you.
+Todas as principais plataformas acima tratam disso. A Twilio faz o trabalho de nível mais baixo e empurra mais responsabilidade para você.

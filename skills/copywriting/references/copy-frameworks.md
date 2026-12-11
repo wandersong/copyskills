@@ -1,432 +1,433 @@
-# Copy Frameworks Reference
+# Referência de Frameworks de Copy
 
-Headline formulas, page section types, and structural templates.
+Fórmulas de headline, tipos de seção de página e modelos estruturais.
 
-## Contents
-- Headline Formulas (outcome-focused, problem-focused, audience-focused, differentiation-focused, proof-focused, additional formulas)
-- Landing Page Section Types (core sections, supporting sections)
-- Page Structure Templates (feature-heavy page, varied engaging page, compact landing page, enterprise/B2B landing page, product launch page)
-- Section Writing Tips (problem section, benefits section, how it works section, testimonial selection)
-- Clarity & Message-Market Fit (the "Now you can" test, Human Action Model, the Perception Gap, the SavvyCal case, clarity metrics)
+## Conteúdo
+- Fórmulas de Headline (focadas em resultado, em problema, em público, em diferenciação, em prova, fórmulas adicionais)
+- Tipos de Seção de Landing Page (seções centrais, seções de apoio)
+- Modelos de Estrutura de Página (página cheia de funcionalidades, página variada e envolvente, landing page compacta, landing page enterprise/B2B, página de lançamento de produto)
+- Dicas para Escrever Cada Seção (seção de problema, seção de benefícios, seção de como funciona, seleção de depoimentos)
+- Clareza e Message-Market Fit (o teste "Agora você pode", Human Action Model, o Perception Gap, o caso SavvyCal, métricas de clareza)
 
-## Headline Formulas
+## Fórmulas de Headline
 
-These are starting points. Fill every slot with specifics, and check the result against [ai-tells.md](ai-tells.md): a "without" or "Never X again" headline is fine once, but don't follow it with a negation list.
+Estes são pontos de partida. Preencha cada espaço com especificidades e confira o resultado com o [ai-tells.md](ai-tells.md): uma headline com "sem" ou "Nunca mais X" é aceitável uma vez, mas não a siga com uma lista de negação.
 
-### Outcome-Focused
+### Focadas em Resultado
 
-**{Achieve desirable outcome} without {pain point}**
-> Understand how users are really experiencing your site without drowning in numbers
+**{Alcance o resultado desejável} sem {ponto de dor}**
+> Entenda como os usuários realmente vivem o seu site sem se afogar em números
 
-**{Achieve desirable outcome} by {how product makes it possible}**
-> Generate more leads by seeing which companies visit your site
+**{Alcance o resultado desejável} por meio de {como o produto torna possível}**
+> Gere mais leads vendo quais empresas visitam o seu site
 
-**Turn {input} into {outcome}**
-> Turn your hard-earned sales into repeat customers
+**Transforme {entrada} em {resultado}**
+> Transforme suas vendas conquistadas a duras penas em clientes recorrentes
 
-**[Achieve outcome] in [timeframe]**
-> Get your tax refund in 10 days
-
----
-
-### Problem-Focused
-
-**Never {unpleasant event} again**
-> Never miss a sales opportunity again
-
-**{Question highlighting the main pain point}**
-> Hate returning stuff to Amazon?
-
-**Stop [pain]. Start [pleasure].**
-> Stop chasing invoices. Start getting paid on time.
+**[Alcance o resultado] em [prazo]**
+> Receba a sua restituição do imposto em 10 dias
 
 ---
 
-### Audience-Focused
+### Focadas em Problema
 
-**{Key feature/product type} for {target audience}**
-> Advanced analytics for Shopify e-commerce
+**Nunca mais {evento desagradável}**
+> Nunca mais perca uma oportunidade de venda
 
-**{Key feature/product type} for {target audience} to {what it's used for}**
-> An online whiteboard for teams to ideate and brainstorm together
+**{Pergunta destacando a principal dor}**
+> Odeia devolver coisas na Amazon?
 
-**You don't have to {skills or resources} to {achieve desirable outcome}**
-> With Ahrefs, you don't have to be an SEO pro to rank higher and get more traffic
-
----
-
-### Differentiation-Focused
-
-**The {opposite of usual process} way to {achieve desirable outcome}**
-> The easiest way to turn your passion into income
-
-**The [category] that [key differentiator]**
-> The CRM that updates itself
+**Chega de [dor]. Comece a [prazer].**
+> Chega de correr atrás de faturas. Comece a receber em dia.
 
 ---
 
-### Proof-Focused
+### Focadas em Público
 
-**[Number] [people] use [product] to [outcome]**
-> 50,000 marketers use Drip to send better emails
+**{Principal funcionalidade/tipo de produto} para {público-alvo}**
+> Analytics avançado para e-commerce na Shopify
 
-**{Key benefit of your product}**
-> Sound clear in online meetings
+**{Principal funcionalidade/tipo de produto} para {público-alvo} {para que serve}**
+> Um quadro branco online para times idealizarem e fazerem brainstorming juntos
 
----
-
-### Additional Formulas
-
-**The simple way to {outcome}**
-> The simple way to track your time
-
-**Finally, {category} that {benefit}**
-> Finally, accounting software that doesn't suck
-
-**{Outcome} without {common pain}**
-> Build your website without writing code
-
-**Get {benefit} from your {thing}**
-> Get more revenue from your existing traffic
-
-**{Action verb} your {thing} like {admirable example}**
-> Market your SaaS like a Fortune 500
-
-**What if you could {desirable outcome}?**
-> What if you could close deals 30% faster?
-
-**The {adjective} {category} built for {audience}**
-> The lightweight CRM built for startups
+**Você não precisa {habilidades ou recursos} para {alcançar o resultado desejável}**
+> Com o Ahrefs, você não precisa ser um profissional de SEO para ranquear melhor e receber mais tráfego
 
 ---
 
-## Landing Page Section Types
+### Focadas em Diferenciação
 
-### Core Sections
+**O jeito {oposto do processo habitual} de {alcançar o resultado desejável}**
+> O jeito mais fácil de transformar a sua paixão em renda
 
-**Hero (Above the Fold)**
+**O [categoria] que [principal diferencial]**
+> O CRM que se atualiza sozinho
+
+---
+
+### Focadas em Prova
+
+**[Número] [pessoas] usam [produto] para [resultado]**
+> 50.000 profissionais de marketing usam o Drip para enviar e-mails melhores
+
+**{Principal benefício do seu produto}**
+> Fale com clareza em reuniões online
+
+---
+
+### Fórmulas Adicionais
+
+**O jeito simples de {resultado}**
+> O jeito simples de controlar o seu tempo
+
+**Finalmente, {categoria} que {benefício}**
+> Finalmente, um software de contabilidade que não é um tormento
+
+**{Resultado} sem {dor comum}**
+> Crie o seu site sem escrever código
+
+**Tire {benefício} do seu {coisa}**
+> Tire mais receita do tráfego que você já tem
+
+**{Verbo de ação} o seu {coisa} como {exemplo admirável}**
+> Faça o marketing do seu SaaS como uma Fortune 500
+
+**E se você pudesse {resultado desejável}?**
+> E se você pudesse fechar negócios 30% mais rápido?
+
+**O {categoria} {adjetivo} feito para {público}**
+> O CRM leve feito para startups
+
+---
+
+## Tipos de Seção de Landing Page
+
+### Seções Centrais
+
+**Hero (Acima da Dobra)**
 - Headline + subheadline
-- Primary CTA
-- Supporting visual (product screenshot, hero image)
-- Optional: Social proof bar
+- CTA principal
+- Visual de apoio (screenshot do produto, imagem de hero)
+- Opcional: barra de prova social
 
-**Social Proof Bar**
-- Customer logos (recognizable > many)
-- Key metric ("10,000+ teams")
-- Star rating with review count
-- Short testimonial snippet
+**Barra de Prova Social**
+- Logos de clientes (reconhecíveis > muitos)
+- Métrica principal ("10.000+ times")
+- Nota em estrelas com a contagem de avaliações
+- Trecho curto de depoimento
 
-**Problem/Pain Section**
-- Articulate their problem better than they can
-- Create recognition ("that's exactly my situation")
-- Hint at cost of not solving it
+**Seção de Problema/Dor**
+- Articule o problema deles melhor do que eles mesmos
+- Crie reconhecimento ("é exatamente a minha situação")
+- Sugira o custo de não resolver
 
-**Solution/Benefits Section**
-- Bridge from problem to your solution
-- 3-5 key benefits (not 10)
-- Each: headline + explanation + proof if available
+**Seção de Solução/Benefícios**
+- Faça a ponte do problema para a sua solução
+- 3-5 benefícios principais (não 10)
+- Cada um: headline + explicação + prova, se houver
 
-**How It Works**
-- 3-4 numbered steps
-- Reduces perceived complexity
-- Each step: action + outcome
+**Como Funciona**
+- 3-4 passos numerados
+- Reduz a complexidade percebida
+- Cada passo: ação + resultado
 
-**Final CTA Section**
-- Recap value proposition
-- Repeat primary CTA
-- Risk reversal (guarantee, free trial)
-
----
-
-### Supporting Sections
-
-**Testimonials**
-- Full quotes with names, roles, companies
-- Photos when possible
-- Specific results over vague praise
-- Formats: quote cards, video, tweet embeds
-
-**Case Studies**
-- Problem → Solution → Results
-- Specific metrics and outcomes
-- Customer name and context
-- Can be snippets with "Read more" links
-
-**Use Cases**
-- Different ways product is used
-- Helps visitors self-identify
-- "For marketers who need X" format
-
-**Personas / "Built For" Sections**
-- Explicitly call out target audience
-- "Perfect for [role]" blocks
-- Addresses "Is this for me?" question
-
-**FAQ Section**
-- Address common objections
-- Good for SEO
-- Reduces support burden
-- 5-10 most common questions
-
-**Comparison Section**
-- vs. competitors (name them or don't)
-- vs. status quo (spreadsheets, manual processes)
-- Tables or side-by-side format
-
-**Integrations / Partners**
-- Logos of tools you connect with
-- "Works with your stack" messaging
-- Builds credibility
-
-**Founder Story / Manifesto**
-- Why you built this
-- What you believe
-- Emotional connection
-- Differentiates from faceless competitors
-
-**Demo / Product Tour**
-- Interactive demos
-- Video walkthroughs
-- GIF previews
-- Shows product in action
-
-**Pricing Preview**
-- Teaser even on non-pricing pages
-- Starting price or "from $X/mo"
-- Moves decision-makers forward
-
-**Guarantee / Risk Reversal**
-- Money-back guarantee
-- Free trial terms
-- "Cancel anytime"
-- Reduces friction
-
-**Stats Section**
-- Key metrics that build credibility
-- "10,000+ customers"
-- "4.9/5 rating"
-- "$2M saved for customers"
+**Seção de CTA Final**
+- Recapitule a proposta de valor
+- Repita o CTA principal
+- Reversão de risco (garantia, teste grátis)
 
 ---
 
-## Page Structure Templates
+### Seções de Apoio
 
-### Feature-Heavy Page (Weak)
+**Depoimentos**
+- Citações completas com nomes, cargos e empresas
+- Fotos quando possível
+- Resultados específicos em vez de elogios vagos
+- Formatos: cards de citação, vídeo, embeds de tweets
+
+**Estudos de Caso**
+- Problema → Solução → Resultados
+- Métricas e resultados específicos
+- Nome e contexto do cliente
+- Podem ser trechos com links "Leia mais"
+
+**Casos de Uso**
+- Diferentes formas de usar o produto
+- Ajuda os visitantes a se identificarem
+- Formato "Para profissionais de marketing que precisam de X"
+
+**Personas / Seções "Feito Para"**
+- Chame explicitamente o público-alvo
+- Blocos "Perfeito para [cargo]"
+- Responde à pergunta "Isto é para mim?"
+
+**Seção de FAQ**
+- Trate as objeções comuns
+- Boa para SEO
+- Reduz a carga do suporte
+- As 5-10 perguntas mais comuns
+
+**Seção de Comparação**
+- vs. concorrentes (cite-os ou não)
+- vs. o status quo (planilhas, processos manuais)
+- Tabelas ou formato lado a lado
+
+**Integrações / Parceiros**
+- Logos das ferramentas com as quais você se conecta
+- Mensagem "Funciona com a sua stack"
+- Constrói credibilidade
+
+**História do Fundador / Manifesto**
+- Por que você construiu isto
+- Em que você acredita
+- Conexão emocional
+- Diferencia de concorrentes sem rosto
+
+**Demo / Tour do Produto**
+- Demos interativas
+- Vídeos de apresentação passo a passo
+- Prévias em GIF
+- Mostra o produto em ação
+
+**Prévia de Preços**
+- Um aperitivo, mesmo em páginas que não são de preços
+- Preço inicial ou "a partir de US$ X/mês"
+- Faz os tomadores de decisão avançarem
+
+**Garantia / Reversão de Risco**
+- Garantia de devolução do dinheiro
+- Termos do teste grátis
+- "Cancele quando quiser"
+- Reduz a fricção
+
+**Seção de Números**
+- Métricas-chave que constroem credibilidade
+- "10.000+ clientes"
+- "Nota 4,9/5"
+- "US$ 2 milhões economizados para clientes"
+
+---
+
+## Modelos de Estrutura de Página
+
+### Página Cheia de Funcionalidades (Fraca)
 
 ```
 1. Hero
-2. Feature 1
-3. Feature 2
-4. Feature 3
-5. Feature 4
+2. Funcionalidade 1
+3. Funcionalidade 2
+4. Funcionalidade 3
+5. Funcionalidade 4
 6. CTA
 ```
 
-This is a list, not a persuasive narrative.
+Isto é uma lista, não uma narrativa persuasiva.
 
 ---
 
-### Varied, Engaging Page (Strong)
+### Página Variada e Envolvente (Forte)
 
 ```
-1. Hero with clear value prop
-2. Social proof bar (logos or stats)
-3. Problem/pain section
-4. How it works (3 steps)
-5. Key benefits (2-3, not 10)
-6. Testimonial
-7. Use cases or personas
-8. Comparison to alternatives
-9. Case study snippet
+1. Hero com proposta de valor clara
+2. Barra de prova social (logos ou números)
+3. Seção de problema/dor
+4. Como funciona (3 passos)
+5. Principais benefícios (2-3, não 10)
+6. Depoimento
+7. Casos de uso ou personas
+8. Comparação com alternativas
+9. Trecho de estudo de caso
 10. FAQ
-11. Final CTA with guarantee
+11. CTA final com garantia
 ```
 
-This tells a story and addresses objections.
+Isto conta uma história e trata as objeções.
 
 ---
 
-### Compact Landing Page
+### Landing Page Compacta
 
 ```
-1. Hero (headline, subhead, CTA, image)
-2. Social proof bar
-3. 3 key benefits with icons
-4. Testimonial
-5. How it works (3 steps)
-6. Final CTA with guarantee
+1. Hero (headline, subheadline, CTA, imagem)
+2. Barra de prova social
+3. 3 benefícios principais com ícones
+4. Depoimento
+5. Como funciona (3 passos)
+6. CTA final com garantia
 ```
 
-Good for ad landing pages where brevity matters.
+Boa para landing pages de anúncios, onde a brevidade importa.
 
 ---
 
-### Enterprise/B2B Landing Page
+### Landing Page Enterprise/B2B
 
 ```
-1. Hero (outcome-focused headline)
-2. Logo bar (recognizable companies)
-3. Problem section (business pain)
-4. Solution overview
-5. Use cases by role/department
-6. Security/compliance section
-7. Integration logos
-8. Case study with metrics
-9. ROI/value section
-10. Contact/demo CTA
+1. Hero (headline focada em resultado)
+2. Barra de logos (empresas reconhecíveis)
+3. Seção de problema (dor do negócio)
+4. Visão geral da solução
+5. Casos de uso por cargo/departamento
+6. Seção de segurança/compliance
+7. Logos de integrações
+8. Estudo de caso com métricas
+9. Seção de ROI/valor
+10. CTA de contato/demo
 ```
 
-Addresses enterprise buyer concerns.
+Trata as preocupações do comprador corporativo.
 
 ---
 
-### Product Launch Page
+### Página de Lançamento de Produto
 
 ```
-1. Hero with launch announcement
-2. Video demo or walkthrough
-3. Feature highlights (3-5)
-4. Before/after comparison
-5. Early testimonials
-6. Launch pricing or early access offer
-7. CTA with urgency
+1. Hero com o anúncio do lançamento
+2. Demo em vídeo ou apresentação passo a passo
+3. Destaques de funcionalidades (3-5)
+4. Comparação antes/depois
+5. Primeiros depoimentos
+6. Preço de lançamento ou oferta de acesso antecipado
+7. CTA com urgência
 ```
 
-Good for ProductHunt, launches, or announcements.
+Boa para ProductHunt, lançamentos ou anúncios.
 
 ---
 
-## Section Writing Tips
+## Dicas para Escrever Cada Seção
 
-### Problem Section
+### Seção de Problema
 
-Start with phrases like:
-- "You know the feeling..."
-- "If you're like most [role]..."
-- "Every day, [audience] struggles with..."
-- "We've all been there..."
+Comece com frases como:
+- "Você conhece a sensação..."
+- "Se você é como a maioria dos [cargo]..."
+- "Todos os dias, [público] enfrenta..."
+- "Todos nós já passamos por isso..."
 
-Then describe:
-- The specific frustration
-- The time/money wasted
-- The impact on their work/life
+Depois descreva:
+- A frustração específica
+- O tempo/dinheiro desperdiçado
+- O impacto no trabalho/na vida deles
 
-### Benefits Section
+### Seção de Benefícios
 
-For each benefit, include:
-- **Headline**: The outcome they get
-- **Body**: How it works (1-2 sentences)
-- **Proof**: Number, testimonial, or example (optional)
+Para cada benefício, inclua:
+- **Headline**: O resultado que eles obtêm
+- **Corpo**: Como funciona (1-2 frases)
+- **Prova**: Número, depoimento ou exemplo (opcional)
 
-### How It Works Section
+### Seção de Como Funciona
 
-Each step should be:
-- **Numbered**: Creates sense of progress
-- **Simple verb**: "Connect," "Set up," "Get"
-- **Outcome-oriented**: What they get from this step
+Cada passo deve ser:
+- **Numerado**: Cria sensação de progresso
+- **Verbo simples**: "Conecte", "Configure", "Receba"
+- **Orientado a resultado**: O que eles ganham com este passo
 
-Example:
-1. Connect your tools (takes 2 minutes)
-2. Set your preferences
-3. Get automated reports every Monday
+Exemplo:
+1. Conecte as suas ferramentas (leva 2 minutos)
+2. Defina as suas preferências
+3. Receba relatórios automáticos toda segunda-feira
 
-### Testimonial Selection
+### Seleção de Depoimentos
 
-Best testimonials include:
-- Specific results ("increased conversions by 32%")
-- Before/after context ("We used to spend hours...")
-- Role + company for credibility
-- Something quotable and specific
+Os melhores depoimentos incluem:
+- Resultados específicos ("aumentou as conversões em 32%")
+- Contexto de antes/depois ("Antes a gente gastava horas...")
+- Cargo + empresa para dar credibilidade
+- Algo citável e específico
 
-Avoid testimonials that just say:
-- "Great product!"
-- "Love it!"
-- "Easy to use!"
+Evite depoimentos que só dizem:
+- "Ótimo produto!"
+- "Adorei!"
+- "Fácil de usar!"
 
 ---
 
-## Clarity & Message-Market Fit
+<a id="clarity--message-market-fit"></a>
+## Clareza e Message-Market Fit
 
-Headline formulas give you the shape of a line. These tools tell you whether the line is actually *working*: whether it's clear, whether it maps to how the reader already thinks, and whether it lands with the right person. Positioning is the prologue to your novel: it sets up everything that follows. Get it clear and the rest of the page writes itself.
+As fórmulas de headline dão a forma de uma linha. Estas ferramentas dizem se a linha realmente está *funcionando*: se é clara, se corresponde ao jeito como o leitor já pensa e se chega à pessoa certa. O posicionamento é o prólogo do seu romance: ele prepara tudo o que vem depois. Deixe-o claro e o resto da página se escreve sozinho.
 
-### The "Now you can" Test
+### O Teste "Agora Você Pode"
 
-A fast gut-check for any headline or benefit line. Mentally prefix it with **"Now you can…"**. If the result is both **compelling** and **true**, the line is doing its job. If it reads as vague, obvious, or a stretch, rewrite it.
+Uma checagem rápida de intuição para qualquer headline ou linha de benefício. Coloque mentalmente **"Agora você pode…"** na frente. Se o resultado for ao mesmo tempo **convincente** e **verdadeiro**, a linha está cumprindo o papel. Se parecer vago, óbvio ou forçado, reescreva.
 
-The test works because "Now you can…" forces the copy into the reader's world. It has to name a concrete new ability they didn't have before. Feature-speak and buzzwords collapse under it.
+O teste funciona porque "Agora você pode…" força o texto a entrar no mundo do leitor. Ele precisa nomear uma nova habilidade concreta que a pessoa não tinha antes. Linguagem de funcionalidade e palavras de efeito desmoronam diante dele.
 
-| Original line | "Now you can…" version | Verdict |
+| Linha original | Versão "Agora você pode…" | Veredito |
 |---------------|------------------------|---------|
-| "Powerful analytics platform" | Now you can… have a powerful analytics platform | Fails. not a new ability, just a description |
-| "See which companies visit your site" | Now you can… see which companies visit your site | Works. compelling + true |
-| "Streamline your workflow" | Now you can… streamline your workflow | Fails. vague, unfalsifiable |
-| "Send unlimited docs, images, and audio in one place" | Now you can… send unlimited docs, images, and audio in one place | Works. concrete + true |
+| "Plataforma de analytics poderosa" | Agora você pode… ter uma plataforma de analytics poderosa | Reprova. Não é uma nova habilidade, é só uma descrição |
+| "Veja quais empresas visitam o seu site" | Agora você pode… ver quais empresas visitam o seu site | Funciona. Convincente + verdadeiro |
+| "Agilize o seu fluxo de trabalho" | Agora você pode… agilizar o seu fluxo de trabalho | Reprova. Vago, não falseável |
+| "Envie documentos, imagens e áudios ilimitados em um só lugar" | Agora você pode… enviar documentos, imagens e áudios ilimitados em um só lugar | Funciona. Concreto + verdadeiro |
 
-Use it as a filter, not a formula: draft with the headline formulas above, then run each candidate through "Now you can…" and keep the survivors.
+Use como filtro, não como fórmula: redija com as fórmulas de headline acima, depois passe cada candidata pelo "Agora você pode…" e fique com as sobreviventes.
 
-### The Human Action Model (landing-page narrative spine)
+### O Human Action Model (a espinha narrativa da landing page)
 
-Ludwig von Mises' Human Action Model explains *why* anyone acts: a person acts only when three things line up. Every above-the-fold that converts follows the same three-beat spine:
+O Human Action Model, de Ludwig von Mises, explica *por que* alguém age: uma pessoa só age quando três coisas se alinham. Todo acima-da-dobra que converte segue a mesma espinha de três tempos:
 
-1. **Current discomfort**: the felt problem, named in the reader's own words. They have to recognize their situation ("that's exactly me").
-2. **Better vision**: a clearly imagined, more satisfying state. What life looks like once the discomfort is gone.
-3. **Path to action**: the belief that *this specific step* closes the gap between the two. The product is the bridge, and the CTA is how they cross it.
+1. **Desconforto atual**: o problema sentido, nomeado nas palavras do próprio leitor. Ele precisa reconhecer a situação dele ("é exatamente o meu caso").
+2. **Visão melhor**: um estado mais satisfatório, imaginado com clareza. Como fica a vida depois que o desconforto some.
+3. **Caminho para a ação**: a crença de que *este passo específico* fecha a distância entre os dois. O produto é a ponte, e o CTA é como se atravessa.
 
-Miss any beat and the reader stalls. No discomfort = no reason to move. No vision = no destination. No path = no reason to believe *you're* the way there.
+Faltando qualquer um dos tempos, o leitor trava. Sem desconforto, não há motivo para se mover. Sem visão, não há destino. Sem caminho, não há motivo para acreditar que *você* é o caminho.
 
-**Mapping it onto the hero:**
+**Mapeando no hero:**
 
-| Beat | Where it usually lives | Example |
+| Tempo | Onde costuma ficar | Exemplo |
 |------|------------------------|---------|
-| Current discomfort | Subhead or problem-framed headline | "You shouldn't have to feel awkward sending out your scheduling link" |
-| Better vision | Headline or subhead | "Scheduling that feels considerate, not one-sided" |
-| Path to action | CTA + supporting proof | "Start scheduling free" |
+| Desconforto atual | Subheadline ou headline em formato de problema | "Você não deveria se sentir constrangido ao enviar o seu link de agendamento" |
+| Visão melhor | Headline ou subheadline | "Agendamento que parece atencioso, não unilateral" |
+| Caminho para a ação | CTA + prova de apoio | "Começar a agendar de graça" |
 
-This is the transformation spine underneath the "6 essential sections" of a landing page (hero, social proof, problem, solution, how-it-works, and final CTA). The hero states the transformation; the rest of the page substantiates each beat.
+Esta é a espinha de transformação por baixo das "6 seções essenciais" de uma landing page (hero, prova social, problema, solução, como funciona e CTA final). O hero enuncia a transformação; o resto da página fundamenta cada tempo.
 
-### The Perception Gap
+### O Perception Gap
 
-The same benefit can read as a **selling point to one segment and a red flag to another**. The gap is between what *you* think you're saying and what a given reader hears through their own risk tolerance.
+O mesmo benefício pode ser lido como **um argumento de venda para um segmento e um sinal de alerta para outro**. A distância está entre o que *você* acha que está dizendo e o que um determinado leitor ouve através da própria tolerância a risco.
 
-The fix is **matching the value prop to the reader's risk tolerance**. Segment first, then swap the framing.
+A solução é **alinhar a proposta de valor à tolerância a risco do leitor**. Segmente primeiro, depois troque o enquadramento.
 
-| Benefit as written | Startup / early-adopter hears | Enterprise / risk-averse hears |
+| Benefício como escrito | O que a startup / early adopter ouve | O que a empresa avessa a risco ouve |
 |--------------------|-------------------------------|--------------------------------|
-| "Move fast. Ship in a weekend." | Speed, momentum (✅) | Immature, unstable (🚩) |
-| "Brand-new approach" | Innovative edge (✅) | Unproven, risky (🚩) |
-| "Enterprise-grade security & SLAs" | Bloated, slow, expensive (🚩) | Safe, trustworthy (✅) |
-| "Trusted by the Fortune 500" | Not built for me (🚩) | Proven, de-risked (✅) |
+| "Ande rápido. Entregue num fim de semana." | Velocidade, impulso (✅) | Imaturo, instável (🚩) |
+| "Abordagem totalmente nova" | Vantagem inovadora (✅) | Não comprovado, arriscado (🚩) |
+| "Segurança e SLAs de nível corporativo" | Inchado, lento, caro (🚩) | Seguro, confiável (✅) |
+| "Aprovado pelas Fortune 500" | Não foi feito para mim (🚩) | Comprovado, sem risco (✅) |
 
-**Value-prop swap in practice** (same product, two audiences):
+**Troca de proposta de valor na prática** (mesmo produto, dois públicos):
 
-- *Startup landing page:* "Ship your first integration this afternoon. Pay by card and skip the sales call."
-- *Enterprise landing page:* "SOC 2 Type II, 99.99% uptime SLA, and a named implementation lead. Roll out with confidence."
+- *Landing page para startups:* "Entregue a sua primeira integração ainda esta tarde. Pague no cartão e pule a conversa com vendas."
+- *Landing page para grandes empresas:* "SOC 2 Tipo II, SLA de 99,99% de uptime e um responsável de implantação nomeado. Implante com confiança."
 
-When a page has to serve both, don't average them into mush. Segment the traffic (separate pages, or a persona split) and let each read its own version of the truth.
+Quando uma página precisa atender aos dois, não faça uma média que vire papa. Segmente o tráfego (páginas separadas ou uma divisão por persona) e deixe cada um ler a própria versão da verdade.
 
-### Worked Example: SavvyCal (message-market fit)
+### Exemplo Prático: SavvyCal (message-market fit)
 
-SavvyCal (a scheduling tool) originally led with feature-forward copy. They rewrote the hero around a single felt discomfort:
+A SavvyCal (uma ferramenta de agendamento) começou com um texto centrado em funcionalidades. Eles reescreveram o hero em torno de um único desconforto sentido:
 
-> **"You shouldn't have to feel awkward sending out your scheduling link."**
+> **"Você não deveria se sentir constrangido ao enviar o seu link de agendamento."**
 
-That one line **roughly tripled (3×) conversions**. It works because it hits all three beats of the Human Action Model at once:
+Essa única linha **mais ou menos triplicou (3×) as conversões**. Ela funciona porque atinge os três tempos do Human Action Model ao mesmo tempo:
 
-- **Discomfort:** the small social awkwardness of "here's my link, pick a time," named exactly as users feel it.
-- **Vision:** scheduling that feels considerate to *both* people.
-- **Path:** SavvyCal's overlay-your-calendar mechanic is the bridge, so the CTA feels like the obvious next step.
+- **Desconforto:** o pequeno constrangimento social do "aqui está meu link, escolha um horário", nomeado exatamente como os usuários o sentem.
+- **Visão:** um agendamento que parece atencioso para *as duas* pessoas.
+- **Caminho:** a mecânica da SavvyCal de sobrepor a sua agenda é a ponte, então o CTA parece o próximo passo óbvio.
 
-The lesson: message-market fit beats feature lists. The winning line named a real feeling the reader hadn't heard a scheduling tool acknowledge before. Run your own hero through "Now you can…" and the Human Action Model to find that line.
+A lição: message-market fit vence listas de funcionalidades. A linha vencedora nomeou um sentimento real que o leitor nunca tinha visto uma ferramenta de agendamento reconhecer. Passe o seu próprio hero pelo "Agora você pode…" e pelo Human Action Model para encontrar essa linha.
 
-### Clarity Beats Cleverness (the metrics)
+### Clareza Vence Esperteza (as métricas)
 
-When teams measure it, clarity is what moves the numbers. Figures cited in Corey Haines's *Founding Marketing* (Ch. 3) associate clearer positioning and copy with:
+Quando as equipes medem, é a clareza que move os números. Os números citados no *Founding Marketing*, de Corey Haines (Cap. 3), associam posicionamento e copy mais claros a:
 
-- **+81% conversions**
-- **−38% sales cycle** (shorter time to close)
-- **−28% CAC** (lower customer acquisition cost)
-- **+175% referrals**
+- **+81% de conversões**
+- **−38% no ciclo de vendas** (menos tempo até fechar)
+- **−28% no CAC** (menor custo de aquisição de cliente)
+- **+175% de indicações**
 
-The mechanism: clear copy lets the *right* buyer self-qualify fast and the wrong one bounce early, so every downstream metric improves. Clever copy that requires decoding does the opposite. It adds a comprehension tax at the exact moment attention is scarcest.
+O mecanismo: um texto claro deixa o comprador *certo* se qualificar rápido e o errado ir embora cedo, então toda métrica seguinte melhora. Um texto esperto que exige decifração faz o oposto. Ele cobra um imposto de compreensão justamente quando a atenção é mais escassa.
 
-**Practical rule:** if a reader has to pause to figure out what you mean, you've already lost. When forced to choose between a clever line and a clear one, ship the clear one, then use the tests above ("Now you can…", the Human Action Model, the Perception Gap) to make the clear line compelling too.
+**Regra prática:** se o leitor precisa parar para entender o que você quer dizer, você já perdeu. Quando tiver que escolher entre uma linha esperta e uma clara, publique a clara, e depois use os testes acima ("Agora você pode…", o Human Action Model, o Perception Gap) para tornar a linha clara também convincente.

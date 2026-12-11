@@ -1,311 +1,311 @@
-# AEO and GEO Content Patterns
+# Padrões de conteúdo para AEO e GEO
 
-Reusable content block patterns optimized for answer engines and AI citation.
+Padrões reutilizáveis de blocos de conteúdo otimizados para mecanismos de resposta e citação por IA.
 
 ---
 
-## Contents
-- Answer Engine Optimization (AEO) Patterns (Definition Block, Step-by-Step Block, Comparison Table Block, Pros and Cons Block, FAQ Block, Listicle Block)
-- Generative Engine Optimization (GEO) Patterns (Statistic Citation Block, Expert Quote Block, Authoritative Claim Block, Self-Contained Answer Block, Evidence Sandwich Block)
-- Fact-Family Fan-Out Matrix
-- Domain-Specific GEO Tactics (Technology Content, Health/Medical Content, Financial Content, Legal Content, Business/Marketing Content)
-- Voice Search Optimization (Question Formats for Voice, Voice-Optimized Answer Structure)
+## Conteúdo
+- Padrões de Answer Engine Optimization (AEO) (bloco de definição, bloco passo a passo, bloco de tabela comparativa, bloco de prós e contras, bloco de FAQ, bloco de listicle)
+- Padrões de Generative Engine Optimization (GEO) (bloco de citação de estatística, bloco de citação de especialista, bloco de afirmação com autoridade, bloco de resposta autossuficiente, bloco sanduíche de evidência)
+- Matriz de fan-out por família de fatos
+- Táticas de GEO por domínio (conteúdo de tecnologia, de saúde/médico, financeiro, jurídico, de negócios/marketing)
+- Otimização para busca por voz (formatos de pergunta para voz, estrutura de resposta otimizada para voz)
 
-## Answer Engine Optimization (AEO) Patterns
+## Padrões de Answer Engine Optimization (AEO)
 
-These patterns help content appear in featured snippets, AI Overviews, voice search results, and answer boxes.
+Estes padrões ajudam o conteúdo a aparecer em featured snippets, AI Overviews, resultados de busca por voz e caixas de resposta.
 
-### Definition Block
+### Bloco de definição
 
-Use for "What is [X]?" queries.
+Use para consultas "O que é [X]?".
 
 ```markdown
-## What is [Term]?
+## O que é [termo]?
 
-[Term] is [concise 1-sentence definition]. [Expanded 1-2 sentence explanation with key characteristics]. [Brief context on why it matters or how it's used].
+[Termo] é [definição concisa em 1 frase]. [Explicação ampliada em 1-2 frases com as principais características]. [Breve contexto sobre por que importa ou como é usado].
 ```
 
-**Example:**
+**Exemplo:**
 ```markdown
-## What is Answer Engine Optimization?
+## O que é Answer Engine Optimization?
 
-Answer Engine Optimization (AEO) is the practice of structuring content so AI-powered systems can easily extract and present it as direct answers to user queries. Unlike traditional SEO that focuses on ranking in search results, AEO optimizes for featured snippets, AI Overviews, and voice assistant responses. This approach has become essential as over 60% of Google searches now end without a click.
+Answer Engine Optimization (AEO) é a prática de estruturar o conteúdo para que sistemas movidos por IA consigam extraí-lo e apresentá-lo com facilidade como respostas diretas às consultas dos usuários. Ao contrário do SEO tradicional, que busca ranquear nos resultados de busca, o AEO otimiza para featured snippets, AI Overviews e respostas de assistentes de voz. Essa abordagem se tornou essencial, já que mais de 60% das buscas no Google agora terminam sem um clique.
 ```
 
-### Step-by-Step Block
+### Bloco passo a passo
 
-Use for "How to [X]" queries. Optimal for list snippets.
+Use para consultas "Como fazer [X]". Ideal para snippets de lista.
 
 ```markdown
-## How to [Action/Goal]
+## Como [ação/objetivo]
 
-[1-sentence overview of the process]
+[Visão geral do processo em 1 frase]
 
-1. **[Step Name]**: [Clear action description in 1-2 sentences]
-2. **[Step Name]**: [Clear action description in 1-2 sentences]
-3. **[Step Name]**: [Clear action description in 1-2 sentences]
-4. **[Step Name]**: [Clear action description in 1-2 sentences]
-5. **[Step Name]**: [Clear action description in 1-2 sentences]
+1. **[Nome do passo]**: [Descrição clara da ação em 1-2 frases]
+2. **[Nome do passo]**: [Descrição clara da ação em 1-2 frases]
+3. **[Nome do passo]**: [Descrição clara da ação em 1-2 frases]
+4. **[Nome do passo]**: [Descrição clara da ação em 1-2 frases]
+5. **[Nome do passo]**: [Descrição clara da ação em 1-2 frases]
 
-[Optional: Brief note on expected outcome or time estimate]
+[Opcional: breve nota sobre o resultado esperado ou a estimativa de tempo]
 ```
 
-**Example:**
+**Exemplo:**
 ```markdown
-## How to Optimize Content for Featured Snippets
+## Como otimizar conteúdo para featured snippets
 
-Earning featured snippets requires strategic formatting and direct answers to search queries.
+Conquistar featured snippets exige formatação estratégica e respostas diretas às consultas de busca.
 
-1. **Identify snippet opportunities**: Use tools like Semrush or Ahrefs to find keywords where competitors have snippets you could capture.
-2. **Match the snippet format**: Analyze whether the current snippet is a paragraph, list, or table, and format your content accordingly.
-3. **Answer the question directly**: Provide a clear, concise answer (40-60 words for paragraph snippets) immediately after the question heading.
-4. **Add supporting context**: Expand on your answer with examples, data, and expert insights in the following paragraphs.
-5. **Use proper heading structure**: Place your target question as an H2 or H3, with the answer immediately following.
+1. **Identifique as oportunidades de snippet**: use ferramentas como Semrush ou Ahrefs para achar palavras-chave em que os concorrentes têm snippets que você poderia conquistar.
+2. **Combine com o formato do snippet**: analise se o snippet atual é um parágrafo, uma lista ou uma tabela e formate o seu conteúdo de acordo.
+3. **Responda à pergunta diretamente**: dê uma resposta clara e concisa (40-60 palavras para snippets de parágrafo) logo depois do título da pergunta.
+4. **Acrescente contexto de apoio**: aprofunde a resposta com exemplos, dados e insights de especialistas nos parágrafos seguintes.
+5. **Use uma estrutura de títulos adequada**: coloque a pergunta-alvo como H2 ou H3, com a resposta logo em seguida.
 
-Most featured snippets appear within 2-4 weeks of publishing well-optimized content.
+A maioria dos featured snippets aparece de 2 a 4 semanas depois da publicação de um conteúdo bem otimizado.
 ```
 
-### Comparison Table Block
+### Bloco de tabela comparativa
 
-Use for "[X] vs [Y]" queries. Optimal for table snippets.
+Use para consultas "[X] vs [Y]". Ideal para snippets de tabela.
 
 ```markdown
-## [Option A] vs [Option B]: [Brief Descriptor]
+## [Opção A] vs [Opção B]: [breve descritor]
 
-| Feature | [Option A] | [Option B] |
+| Característica | [Opção A] | [Opção B] |
 |---------|------------|------------|
-| [Criteria 1] | [Value/Description] | [Value/Description] |
-| [Criteria 2] | [Value/Description] | [Value/Description] |
-| [Criteria 3] | [Value/Description] | [Value/Description] |
-| [Criteria 4] | [Value/Description] | [Value/Description] |
-| Best For | [Use case] | [Use case] |
+| [Critério 1] | [Valor/descrição] | [Valor/descrição] |
+| [Critério 2] | [Valor/descrição] | [Valor/descrição] |
+| [Critério 3] | [Valor/descrição] | [Valor/descrição] |
+| [Critério 4] | [Valor/descrição] | [Valor/descrição] |
+| Melhor para | [Caso de uso] | [Caso de uso] |
 
-**Bottom line**: [1-2 sentence recommendation based on different needs]
+**Resumindo**: [recomendação em 1-2 frases conforme as diferentes necessidades]
 ```
 
-### Pros and Cons Block
+### Bloco de prós e contras
 
-Use for evaluation queries: "Is [X] worth it?", "Should I [X]?"
+Use para consultas de avaliação: "[X] vale a pena?", "Devo [X]?"
 
 ```markdown
-## Advantages and Disadvantages of [Topic]
+## Vantagens e desvantagens de [tema]
 
-[1-sentence overview of the evaluation context]
+[Visão geral do contexto da avaliação em 1 frase]
 
-### Pros
+### Prós
 
-- **[Benefit category]**: [Specific explanation]
-- **[Benefit category]**: [Specific explanation]
-- **[Benefit category]**: [Specific explanation]
+- **[Categoria do benefício]**: [Explicação específica]
+- **[Categoria do benefício]**: [Explicação específica]
+- **[Categoria do benefício]**: [Explicação específica]
 
-### Cons
+### Contras
 
-- **[Drawback category]**: [Specific explanation]
-- **[Drawback category]**: [Specific explanation]
-- **[Drawback category]**: [Specific explanation]
+- **[Categoria da desvantagem]**: [Explicação específica]
+- **[Categoria da desvantagem]**: [Explicação específica]
+- **[Categoria da desvantagem]**: [Explicação específica]
 
-**Verdict**: [1-2 sentence balanced conclusion with recommendation]
+**Veredito**: [conclusão equilibrada em 1-2 frases com uma recomendação]
 ```
 
-### FAQ Block
+### Bloco de FAQ
 
-Use for topic pages with multiple common questions. Essential for FAQ schema.
+Use para páginas de tema com várias perguntas comuns. Essencial para o schema de FAQ.
 
 ```markdown
-## Frequently Asked Questions
+## Perguntas frequentes
 
-### [Question phrased exactly as users search]?
+### [Pergunta formulada exatamente como os usuários pesquisam]?
 
-[Direct answer in first sentence]. [Supporting context in 2-3 additional sentences].
+[Resposta direta na primeira frase]. [Contexto de apoio em 2-3 frases adicionais].
 
-### [Question phrased exactly as users search]?
+### [Pergunta formulada exatamente como os usuários pesquisam]?
 
-[Direct answer in first sentence]. [Supporting context in 2-3 additional sentences].
+[Resposta direta na primeira frase]. [Contexto de apoio em 2-3 frases adicionais].
 
-### [Question phrased exactly as users search]?
+### [Pergunta formulada exatamente como os usuários pesquisam]?
 
-[Direct answer in first sentence]. [Supporting context in 2-3 additional sentences].
+[Resposta direta na primeira frase]. [Contexto de apoio em 2-3 frases adicionais].
 ```
 
-**Tips for FAQ questions:**
-- Use natural question phrasing ("How do I..." not "How does one...")
-- Include question words: what, how, why, when, where, who, which
-- Match "People Also Ask" queries from search results
-- Keep answers between 50-100 words
+**Dicas para as perguntas do FAQ:**
+- Use a formulação natural das perguntas ("Como eu faço..." e não "Como se faz...")
+- Inclua palavras interrogativas: o que, como, por que, quando, onde, quem, qual
+- Combine com as consultas de "As pessoas também perguntam" dos resultados de busca
+- Mantenha as respostas entre 50 e 100 palavras
 
-### Listicle Block
+### Bloco de listicle
 
-Use for "Best [X]", "Top [X]", "[Number] ways to [X]" queries.
+Use para consultas "Melhores [X]", "Top [X]", "[Número] jeitos de [X]".
 
-**Caveat for self-promotional listicles:** ranking yourself #1 in your own "best [category]" guide gets the page *cited* far more reliably than it gets your brand *recommended* — for emerging brands, AI answers often harvest the competitor names from the guide and recommend them instead. See [citations-vs-recommendations.md](citations-vs-recommendations.md) before building these at scale.
+**Ressalva sobre listicles autopromocionais:** se ranquear em 1º no seu próprio guia "melhor [categoria]" faz a página ser *citada* com muito mais confiabilidade do que faz a sua marca ser *recomendada*: para marcas emergentes, as respostas de IA muitas vezes colhem do guia os nomes dos concorrentes e os recomendam no lugar. Veja [citations-vs-recommendations.md](citations-vs-recommendations.md) antes de produzir esses guias em escala.
 
 ```markdown
-## [Number] Best [Items] for [Goal/Purpose]
+## [Número] melhores [itens] para [objetivo/finalidade]
 
-[1-2 sentence intro establishing context and selection criteria]
+[Introdução de 1-2 frases estabelecendo o contexto e os critérios de seleção]
 
-### 1. [Item Name]
+### 1. [Nome do item]
 
-[Why it's included in 2-3 sentences with specific benefits]
+[Por que está incluído, em 2-3 frases com benefícios específicos]
 
-### 2. [Item Name]
+### 2. [Nome do item]
 
-[Why it's included in 2-3 sentences with specific benefits]
+[Por que está incluído, em 2-3 frases com benefícios específicos]
 
-### 3. [Item Name]
+### 3. [Nome do item]
 
-[Why it's included in 2-3 sentences with specific benefits]
+[Por que está incluído, em 2-3 frases com benefícios específicos]
 ```
 
 ---
 
-## Generative Engine Optimization (GEO) Patterns
+## Padrões de Generative Engine Optimization (GEO)
 
-These patterns optimize content for citation by AI assistants like ChatGPT, Claude, Perplexity, and Gemini. The examples show the shape only: their numbers, quotes, and sources are illustrative, not citable facts. Replace them with real, dated sources.
+Estes padrões otimizam o conteúdo para citação por assistentes de IA como ChatGPT, Claude, Perplexity e Gemini. Os exemplos mostram apenas o formato: os números, as citações e as fontes deles são ilustrativos, não fatos citáveis. Substitua-os por fontes reais e datadas.
 
-### Statistic Citation Block
+### Bloco de citação de estatística
 
-Adding statistics raised visibility about 31% in the Princeton GEO study (KDD 2024). Always include sources.
+Acrescentar estatísticas elevou a visibilidade em cerca de 31% no estudo GEO de Princeton (KDD 2024). Inclua sempre as fontes.
 
 ```markdown
-[Claim statement]. According to [Source/Organization], [specific statistic with number and timeframe]. [Context for why this matters].
+[Afirmação]. Segundo [fonte/organização], [estatística específica com número e período]. [Contexto sobre por que isso importa].
 ```
 
-**Example (illustrative, not real data):**
+**Exemplo (ilustrativo, não são dados reais):**
 ```markdown
-Mobile optimization is no longer optional for SEO success. According to Google's 2024 Core Web Vitals report, 70% of web traffic now comes from mobile devices, and pages failing mobile usability standards see 24% higher bounce rates. This makes mobile-first indexing a critical ranking factor.
+A otimização para mobile deixou de ser opcional para o sucesso em SEO. Segundo o relatório de Core Web Vitals de 2024 do Google, 70% do tráfego da web agora vem de dispositivos móveis, e as páginas que não atendem aos padrões de usabilidade mobile têm taxas de rejeição 24% maiores. Isso faz da indexação mobile-first um fator de ranqueamento crítico.
 ```
 
-### Expert Quote Block
+### Bloco de citação de especialista
 
-Named expert attribution adds credibility and increases citation likelihood.
+A atribuição a um especialista nomeado acrescenta credibilidade e aumenta a chance de citação.
 
 ```markdown
-"[Direct quote from expert]," says [Expert Name], [Title/Role] at [Organization]. [1 sentence of context or interpretation].
+"[Citação direta do especialista]", diz [nome do especialista], [cargo/função] na [organização]. [1 frase de contexto ou interpretação].
 ```
 
-**Example (illustrative, not real data):**
+**Exemplo (ilustrativo, não são dados reais):**
 ```markdown
-"The shift from keyword-driven search to intent-driven discovery represents the most significant change in SEO since mobile-first indexing," says Rand Fishkin, Co-founder of SparkToro. This perspective highlights why content strategies must evolve beyond traditional keyword optimization.
+"A passagem da busca guiada por palavras-chave para a descoberta guiada por intenção representa a maior mudança no SEO desde a indexação mobile-first", diz Rand Fishkin, cofundador da SparkToro. Essa perspectiva mostra por que as estratégias de conteúdo precisam evoluir além da otimização tradicional por palavras-chave.
 ```
 
-### Authoritative Claim Block
+### Bloco de afirmação com autoridade
 
-Structure claims for easy AI extraction with clear attribution.
+Estruture as afirmações para facilitar a extração pela IA, com atribuição clara.
 
 ```markdown
-[Topic] [verb: is/has/requires/involves] [clear, specific claim]. [Source] [confirms/reports/found] that [supporting evidence]. This [explains/means/suggests] [implication or action].
+[Tema] [verbo: é/tem/exige/envolve] [afirmação clara e específica]. [Fonte] [confirma/reporta/constatou] que [evidência de apoio]. Isso [explica/significa/sugere] [implicação ou ação].
 ```
 
-**Example:**
+**Exemplo:**
 ```markdown
-E-E-A-T is the cornerstone of Google's content quality evaluation. Google's Search Quality Rater Guidelines confirm that trust is the most critical factor, stating that "untrustworthy pages have low E-E-A-T no matter how experienced, expert, or authoritative they may seem." This means content creators must prioritize transparency and accuracy above all other optimization tactics.
+O E-E-A-T é a pedra angular da avaliação de qualidade de conteúdo do Google. As Diretrizes para Avaliadores de Qualidade da Busca do Google confirmam que a confiança é o fator mais crítico, afirmando que "páginas não confiáveis têm E-E-A-T baixo, por mais experientes, especializadas ou autorizadas que pareçam". Isso significa que os criadores de conteúdo devem priorizar transparência e precisão acima de qualquer outra tática de otimização.
 ```
 
-### Self-Contained Answer Block
+### Bloco de resposta autossuficiente
 
-Create quotable, standalone statements that AI can extract directly.
+Crie enunciados citáveis e independentes que a IA possa extrair diretamente.
 
 ```markdown
-**[Topic/Question]**: [Complete, self-contained answer that makes sense without additional context. Include specific details, numbers, or examples in 2-3 sentences.]
+**[Tema/pergunta]**: [Resposta completa e autossuficiente que faz sentido sem contexto adicional. Inclua detalhes específicos, números ou exemplos em 2-3 frases.]
 ```
 
-**Example (illustrative, not real data):**
+**Exemplo (ilustrativo, não são dados reais):**
 ```markdown
-**Ideal blog post length for SEO**: The optimal length for SEO blog posts is 1,500-2,500 words for competitive topics. This range allows comprehensive topic coverage while maintaining reader engagement. HubSpot research shows long-form content earns 77% more backlinks than short articles, directly impacting search rankings.
+**Tamanho ideal de um post de blog para SEO**: o tamanho ideal para posts de blog voltados a SEO é de 1.500 a 2.500 palavras em temas competitivos. Essa faixa permite cobrir o tema de forma abrangente sem perder o engajamento do leitor. Uma pesquisa da HubSpot mostra que o conteúdo longo conquista 77% mais backlinks do que artigos curtos, o que impacta diretamente o ranqueamento.
 ```
 
-### Evidence Sandwich Block
+### Bloco sanduíche de evidência
 
-Structure claims with evidence for maximum credibility.
+Estruture as afirmações com evidências para máxima credibilidade.
 
 ```markdown
-[Opening claim statement].
+[Afirmação de abertura].
 
-Evidence supporting this includes:
-- [Data point 1 with source]
-- [Data point 2 with source]
-- [Data point 3 with source]
+As evidências que sustentam isso incluem:
+- [Dado 1 com fonte]
+- [Dado 2 com fonte]
+- [Dado 3 com fonte]
 
-[Concluding statement connecting evidence to actionable insight].
+[Conclusão ligando as evidências a um insight acionável].
 ```
 
 ---
 
-## Fact-Family Fan-Out Matrix
+## Matriz de fan-out por família de fatos
 
-Engines rewrite a prompt into several background searches before answering, and those searches are often plain fact lookups even when the prompt asked for advice. In Profound's 14-day tracking of 10,000 prompts, ChatGPT, Perplexity, and Copilot each ran roughly 1.4–2 searches per answer, but 91% of ChatGPT's search queries were unique across repeated runs, against 14% for Perplexity and 47% for Copilot (Profound, April 2026; observational, vendor research). Exact query strings won't repeat, so plan content around the stable **fact families** underneath them.
+Os mecanismos reescrevem um prompt em várias buscas de fundo antes de responder, e essas buscas costumam ser simples consultas de fatos mesmo quando o prompt pediu um conselho. No acompanhamento de 14 dias de 10.000 prompts da Profound, ChatGPT, Perplexity e Copilot rodaram cada um cerca de 1,4 a 2 buscas por resposta, mas 91% das consultas de busca do ChatGPT foram únicas entre execuções repetidas, contra 14% do Perplexity e 47% do Copilot (Profound, abril de 2026; observacional, pesquisa de fornecedor). As strings exatas de consulta não se repetem, então planeje o conteúdo em torno das **famílias de fatos** estáveis por baixo delas.
 
-1. **Pick a prompt family**, with its audience, buying stage, engine, and market.
-2. **List the fan-outs.** Use observed queries where you have them (ChatGPT's background queries can be extracted; see [format-volatility.md](format-volatility.md)). Otherwise infer them, and mark every inferred row as a hypothesis.
-3. **Break the job into fact families:** entities and category terms, factual sub-questions, comparison criteria, constraints (price, compatibility, location, recency), and the evidence that settles them (standards, definitions, reviews, primary data).
-4. **Fill the matrix**, one row per fact family:
+1. **Escolha uma família de prompts**, com o público, a etapa de compra, o mecanismo e o mercado dela.
+2. **Liste os fan-outs.** Use as consultas observadas onde tiver (as consultas de fundo do ChatGPT podem ser extraídas; veja [format-volatility.md](format-volatility.md)). Caso contrário, infira-as e marque cada linha inferida como hipótese.
+3. **Quebre o trabalho em famílias de fatos:** entidades e termos de categoria, subperguntas factuais, critérios de comparação, restrições (preço, compatibilidade, local, atualidade) e a evidência que as resolve (normas, definições, avaliações, dados primários).
+4. **Preencha a matriz**, uma linha por família de fatos:
 
-| Fact family | Observed or inferred | What the buyer needs | Current best source | Competitor source | Our owning page | Gap |
+| Família de fatos | Observada ou inferida | O que o comprador precisa | Melhor fonte atual | Fonte do concorrente | Nossa página responsável | Lacuna |
 |---|---|---|---|---|---|---|
-| Pricing for 10 seats | Observed | Monthly cost at 10 seats, annual discount | Third-party review (2025 prices) | Competitor pricing page | /pricing | Per-seat price not stated in text |
-| SOC 2 status | Inferred | Report type and date | None | Competitor trust page | /security | Page says "enterprise-grade," no report type |
+| Preço para 10 usuários | Observada | Custo mensal com 10 usuários, desconto anual | Avaliação de terceiros (preços de 2025) | Página de preços do concorrente | /pricing | Preço por usuário não declarado em texto |
+| Status do SOC 2 | Inferida | Tipo e data do relatório | Nenhuma | Página de confiança do concorrente | /security | A página diz "nível enterprise", sem o tipo de relatório |
 
-5. **Give each fact one owning page.** Improve or consolidate an existing page before creating a new one, and create one only when a real information gap exists. One strong page can answer several fact families. Never build a doorway page per fan-out query.
-6. **Retest across repeated runs and engines.** Expect different retrieval paths each time; judge by whether the fact family gets answered from your page.
+5. **Dê a cada fato uma página responsável.** Melhore ou consolide uma página existente antes de criar uma nova, e só crie quando existir uma lacuna de informação real. Uma página forte pode responder a várias famílias de fatos. Nunca crie uma doorway page por consulta de fan-out.
+6. **Reteste em execuções repetidas e em vários mecanismos.** Espere caminhos de recuperação diferentes a cada vez; julgue pelo fato de a família de fatos ser respondida a partir da sua página.
 
-Engine priors to verify before relying on them: ChatGPT ranges widely across vocabulary and adjacent questions; Perplexity stays close to the prompt's own terms; Copilot compresses prompts into short search-style queries.
+Premissas por mecanismo a verificar antes de confiar nelas: o ChatGPT varia muito em vocabulário e perguntas adjacentes; o Perplexity fica perto dos termos do próprio prompt; o Copilot comprime os prompts em consultas curtas no estilo de busca.
 
-*Adapted (re-expressed and restructured) from Profound's MIT-licensed ai-retrieval-fanout-mapper skill and its April 2026 study, credited.*
-
----
-
-## Domain-Specific GEO Tactics
-
-Different content domains benefit from different authority signals.
-
-### Technology Content
-- Emphasize technical precision and correct terminology
-- Include version numbers and dates for software/tools
-- Reference official documentation
-- Add code examples where relevant
-
-### Health/Medical Content
-- Cite peer-reviewed studies with publication details
-- Include expert credentials (MD, RN, etc.)
-- Note study limitations and context
-- Add "last reviewed" dates
-
-### Financial Content
-- Reference regulatory bodies (SEC, FTC, etc.)
-- Include specific numbers with timeframes
-- Note that information is educational, not advice
-- Cite recognized financial institutions
-
-### Legal Content
-- Cite specific laws, statutes, and regulations
-- Reference jurisdiction clearly
-- Include professional disclaimers
-- Note when professional consultation is advised
-
-### Business/Marketing Content
-- Include case studies with measurable results
-- Reference industry research and reports
-- Add percentage changes and timeframes
-- Quote recognized thought leaders
+*Adaptado (reexpresso e reestruturado) da skill ai-retrieval-fanout-mapper da Profound, licenciada sob MIT, e do estudo de abril de 2026 dela, com crédito.*
 
 ---
 
-## Voice Search Optimization
+## Táticas de GEO por domínio
 
-Voice queries are conversational and question-based. Optimize for these patterns:
+Domínios de conteúdo diferentes se beneficiam de sinais de autoridade diferentes.
 
-### Question Formats for Voice
-- "What is..."
-- "How do I..."
-- "Where can I find..."
-- "Why does..."
-- "When should I..."
-- "Who is..."
+### Conteúdo de tecnologia
+- Enfatize a precisão técnica e a terminologia correta
+- Inclua números de versão e datas de software/ferramentas
+- Referencie a documentação oficial
+- Acrescente exemplos de código onde for relevante
 
-### Voice-Optimized Answer Structure
-- Lead with direct answer (under 30 words ideal)
-- Use natural, conversational language
-- Avoid jargon unless targeting expert audience
-- Include local context where relevant
-- Structure for single spoken response
+### Conteúdo de saúde/médico
+- Cite estudos revisados por pares com os dados de publicação
+- Inclua as credenciais do especialista (médico, enfermeiro etc.)
+- Registre as limitações e o contexto do estudo
+- Acrescente datas de "última revisão"
+
+### Conteúdo financeiro
+- Referencie órgãos reguladores (CVM, Banco Central, SEC, FTC etc.)
+- Inclua números específicos com períodos
+- Registre que a informação é educacional, não um conselho
+- Cite instituições financeiras reconhecidas
+
+### Conteúdo jurídico
+- Cite leis, estatutos e regulamentos específicos
+- Indique a jurisdição com clareza
+- Inclua avisos legais profissionais
+- Registre quando uma consulta profissional é aconselhada
+
+### Conteúdo de negócios/marketing
+- Inclua estudos de caso com resultados mensuráveis
+- Referencie pesquisas e relatórios do setor
+- Acrescente variações percentuais e períodos
+- Cite líderes de opinião reconhecidos
+
+---
+
+## Otimização para busca por voz
+
+As consultas por voz são conversacionais e em formato de pergunta. Otimize para estes padrões:
+
+### Formatos de pergunta para voz
+- "O que é..."
+- "Como eu faço..."
+- "Onde posso encontrar..."
+- "Por que..."
+- "Quando devo..."
+- "Quem é..."
+
+### Estrutura de resposta otimizada para voz
+- Comece com a resposta direta (idealmente com menos de 30 palavras)
+- Use linguagem natural e conversacional
+- Evite jargão, a menos que o público seja de especialistas
+- Inclua contexto local onde for relevante
+- Estruture para uma única resposta falada

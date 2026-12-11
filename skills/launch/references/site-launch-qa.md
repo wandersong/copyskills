@@ -1,57 +1,57 @@
-# Site Launch QA
+# QA de Lançamento de Site
 
-The checks to run before and right after a website goes live: a new site, a redesign, a platform migration, or a big new section. Product launches fail quietly when the site underneath them breaks, and most of these failures are invisible from the homepage.
+As checagens a rodar antes e logo depois de um site ir ao ar: um site novo, um redesign, uma migração de plataforma ou uma grande seção nova. Lançamentos de produto falham em silêncio quando o site por baixo quebra, e a maioria dessas falhas é invisível a partir da home.
 
-Run it in three passes: before the switch, at the switch, and in the first two weeks after.
+Rode em três passadas: antes da virada, na virada e nas duas primeiras semanas depois.
 
-## Before the switch
+## Antes da virada
 
-**Content and links**
-- [ ] Every page in the plan exists, with final copy (no lorem ipsum, "TBD," or test prices)
-- [ ] Crawl the staging site for broken internal links and missing images
-- [ ] Legal pages (privacy, terms, cookie policy) are present and current
-- [ ] Contact details, pricing, and plan names match what sales and support say
+**Conteúdo e links**
+- [ ] Toda página do plano existe, com a copy final (sem lorem ipsum, "TBD" nem preços de teste)
+- [ ] Rastreie o site de staging em busca de links internos quebrados e imagens ausentes
+- [ ] As páginas legais (privacidade, termos, política de cookies) estão presentes e atualizadas
+- [ ] Dados de contato, preços e nomes de planos batem com o que vendas e suporte dizem
 
-**Forms and conversions**
-- [ ] Submit every form with a test entry and confirm it reaches the inbox, CRM, or tool it should
-- [ ] Confirmation messages and redirects work, and spam protection doesn't block real submissions
-- [ ] Conversion tracking fires on the confirmed submission, not the button click (the `conversion-tracking` skill covers the setup and the test)
-- [ ] Analytics is installed once, on every page, with internal traffic filtered
-- [ ] Consent banner works and tags respect it
+**Formulários e conversões**
+- [ ] Envie cada formulário com uma entrada de teste e confirme que chega à caixa de entrada, ao CRM ou à ferramenta certa
+- [ ] As mensagens de confirmação e os redirecionamentos funcionam, e a proteção contra spam não bloqueia envios reais
+- [ ] O rastreamento de conversão dispara no envio confirmado, não no clique do botão (a skill `conversion-tracking` cobre a configuração e o teste)
+- [ ] O analytics está instalado uma única vez, em todas as páginas, com o tráfego interno filtrado
+- [ ] O banner de consentimento funciona e as tags o respeitam
 
 **SEO**
-- [ ] Every page has a unique title, meta description, and one H1
-- [ ] Canonical tags point to the production domain, not staging
-- [ ] Staging is `noindex` or password-protected, and production is **not** (the most common launch-day SEO failure is shipping the staging `noindex`)
-- [ ] `robots.txt` allows the pages you want indexed; the XML sitemap lists production URLs
-- [ ] Structured data validates (Rich Results Test for Google features, Schema Markup Validator for everything else)
-- [ ] For a migration: the redirect map is loaded and tested on a sample of old URLs (see the `site-architecture` skill's platforms and migration reference)
+- [ ] Toda página tem título único, meta description e um único H1
+- [ ] As tags canonical apontam para o domínio de produção, não para o de staging
+- [ ] O staging está com `noindex` ou protegido por senha, e a produção **não** está (a falha de SEO mais comum no dia do lançamento é subir o `noindex` do staging)
+- [ ] O `robots.txt` permite as páginas que você quer indexadas; o sitemap XML lista URLs de produção
+- [ ] Os dados estruturados validam (Rich Results Test para recursos do Google, Schema Markup Validator para todo o resto)
+- [ ] Em uma migração: o mapa de redirecionamentos está carregado e testado em uma amostra de URLs antigas (veja a referência de plataformas e migração da skill `site-architecture`)
 
-**Performance and access**
-- [ ] Core Web Vitals are acceptable on the key templates, on mobile
-- [ ] Pages work on mobile, in Safari, and inside in-app browsers (LinkedIn, Instagram, Facebook)
-- [ ] Images have alt text; forms have labels; keyboard navigation works
-- [ ] Open Graph images and titles render correctly when the URL is shared
+**Performance e acesso**
+- [ ] Os Core Web Vitals estão aceitáveis nos templates principais, no mobile
+- [ ] As páginas funcionam no mobile, no Safari e dentro de navegadores in-app (LinkedIn, Instagram, Facebook)
+- [ ] As imagens têm texto alternativo; os formulários têm rótulos; a navegação por teclado funciona
+- [ ] As imagens e os títulos Open Graph são renderizados corretamente quando a URL é compartilhada
 
 **Rollback**
-- [ ] You know how to roll back on this platform, and someone has done it once. Examples: Vercel and Netlify promote a previous deployment; Webflow restores a site backup; WordPress restores from a backup plugin or host snapshot; Ploy ◆ promotes a previous deploy from its Deploys screen (its CLI always publishes to production, with no staging target, so preview before publishing).
-- [ ] DNS TTL lowered a day ahead if the switch involves DNS changes
+- [ ] Você sabe fazer rollback nesta plataforma, e alguém já fez isso uma vez. Exemplos: Vercel e Netlify promovem um deploy anterior; Webflow restaura um backup do site; WordPress restaura a partir de um plugin de backup ou de um snapshot da hospedagem; Ploy ◆ promove um deploy anterior na tela de Deploys (a CLI dele sempre publica em produção, sem alvo de staging; portanto, faça a prévia antes de publicar).
+- [ ] TTL do DNS reduzido um dia antes, se a virada envolver mudanças de DNS
 
-◆ marks a [Verified Partner](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#verified-partners) of this repository: disclosure, not endorsement.
+◆ marca um [Verified Partner](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#verified-partners) deste repositório: é uma divulgação, não um endosso.
 
-## At the switch
+## Na virada
 
-- [ ] Deploy redirects at the same moment as the new site
-- [ ] Confirm HTTPS works on every hostname (`www` and apex) and one redirects to the other
-- [ ] Load the top 10 pages by traffic and check content, title, canonical, and a 200 status
-- [ ] Submit one real form and confirm it arrives everywhere it should
-- [ ] Submit the sitemap in Search Console and Bing Webmaster Tools
-- [ ] Re-check that production isn't `noindex`
+- [ ] Publique os redirecionamentos no mesmo momento que o novo site
+- [ ] Confirme que o HTTPS funciona em todo hostname (`www` e apex) e que um redireciona para o outro
+- [ ] Carregue as 10 páginas com mais tráfego e confira conteúdo, título, canonical e status 200
+- [ ] Envie um formulário de verdade e confirme que ele chega em todos os lugares que deveria
+- [ ] Envie o sitemap no Search Console e no Bing Webmaster Tools
+- [ ] Confira de novo que a produção não está com `noindex`
 
-## The first two weeks
+## As duas primeiras semanas
 
-- [ ] Search Console: watch coverage and 404s daily for the first week, then weekly; fix missing redirects as they show up
-- [ ] Compare traffic and conversions to the same period before, page by page, not just in total
-- [ ] Confirm conversions are arriving in each ad platform at the expected rate
-- [ ] Fix internal links that still point at redirected URLs
-- [ ] Collect the bugs the team and customers report, and decide what's urgent
+- [ ] Search Console: acompanhe a cobertura e os 404 diariamente na primeira semana e depois semanalmente; corrija os redirecionamentos ausentes à medida que aparecerem
+- [ ] Compare tráfego e conversões com o mesmo período anterior, página a página, e não apenas no total
+- [ ] Confirme que as conversões estão chegando em cada plataforma de anúncios na taxa esperada
+- [ ] Corrija os links internos que ainda apontam para URLs redirecionadas
+- [ ] Reúna os bugs reportados pelo time e pelos clientes e decida o que é urgente

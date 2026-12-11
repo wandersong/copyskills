@@ -1,47 +1,47 @@
 # Meta
 
-## Part A: setup from zero
+## Parte A: configuração do zero
 
-Contents:
-1. Create the dataset and get your Pixel ID
-2. Install the base code (GTM path or direct paste)
-3. Fire the Lead event on the conversion moment
-4. Test with Test Events
-5. Event Match Quality and the Conversions API (the honest ceiling)
-6. Verification and common failures
+Conteúdo:
+1. Crie o dataset e obtenha o seu Pixel ID
+2. Instale o código base (caminho do GTM ou colagem direta)
+3. Dispare o evento Lead no momento da conversão
+4. Teste com o Test Events
+5. Event Match Quality e a Conversions API (o teto honesto)
+6. Verificação e falhas comuns
 
-How to use this guide. You usually cannot log into the user's Meta account, so ad-account steps are guided. Give the user the exact clicks and ask them to report back what they see. Website and GTM steps you can often do yourself if you have access.
+Como usar este guia. Você geralmente não consegue entrar na conta da Meta do usuário, então os passos da conta de anúncios são guiados. Dê ao usuário os cliques exatos e peça que ele relate o que vê. Os passos do site e do GTM você muitas vezes consegue fazer sozinho, se tiver acesso.
 
-Terminology. Meta renamed the pixel container. What used to be "a pixel" now lives inside a dataset in Events Manager. The website tag is still called the Meta Pixel and the ID works the same way, so treat Dataset ID and Pixel ID as the same number.
+Terminologia. A Meta renomeou o contêiner do pixel. O que antes era "um pixel" agora vive dentro de um dataset no Events Manager. A tag do site ainda se chama Meta Pixel e o ID funciona do mesmo jeito, então trate Dataset ID e Pixel ID como o mesmo número.
 
-### 1. Create the dataset
+### 1. Crie o dataset
 
-**Step 1 - Open Events Manager**
-- Goal. Get the user to the screen where datasets are created and listed.
-- Do this. Ask the user to go to business.facebook.com, click All tools in the left menu, and open Events Manager. Confirm the correct business portfolio is selected in the top-left corner.
-- Expect to see. A Data sources panel, either empty or listing existing datasets. Ask the user to read out any dataset names and IDs already there.
-- On error. If they land on a personal ad account with no business portfolio, they need to use the account that owns the ad campaigns. If a dataset for this site already exists, reuse it and skip Step 2. Creating a second dataset for the same site splits your data and invites duplicate installs.
+**Passo 1 - Abra o Events Manager**
+- Objetivo. Levar o usuário à tela em que os datasets são criados e listados.
+- Faça isto. Peça ao usuário que acesse business.facebook.com, clique em All tools no menu à esquerda e abra o Events Manager. Confirme que o portfólio de negócios correto está selecionado no canto superior esquerdo.
+- Espere ver. Um painel Data sources, vazio ou listando datasets existentes. Peça ao usuário que leia os nomes e IDs de qualquer dataset que já esteja lá.
+- Em caso de erro. Se ele cair em uma conta de anúncios pessoal sem portfólio de negócios, precisa usar a conta que é dona das campanhas de anúncios. Se já existe um dataset para este site, reutilize-o e pule o Passo 2. Criar um segundo dataset para o mesmo site divide os seus dados e convida instalações duplicadas.
 
-**Step 2 - Create the dataset**
-- Goal. Create the container that receives events and generates the Pixel ID.
-- Do this. Click the green Connect data button, choose Web, then click Connect. Name the dataset after the website (for example "acme.com website") and finish the creation flow. If Meta asks whether to set up "Conversions API and Meta Pixel" or "Meta Pixel only", choose Meta Pixel only for now. Decline any partner integration offers, since you will install the code directly.
-- Expect to see. A new dataset in Data sources.
-- On error. If the Connect data button is missing, the user's role lacks permission. They need Manage access to the business portfolio, or an admin can create the dataset for them. If the flow forces a partner integration screen, there is usually a skip or "do it manually" link near the bottom.
+**Passo 2 - Crie o dataset**
+- Objetivo. Criar o contêiner que recebe os eventos e gera o Pixel ID.
+- Faça isto. Clique no botão verde Connect data, escolha Web e clique em Connect. Dê ao dataset o nome do site (por exemplo "acme.com website") e conclua o fluxo de criação. Se a Meta perguntar se deve configurar "Conversions API and Meta Pixel" ou "Meta Pixel only", escolha Meta Pixel only por enquanto. Recuse quaisquer ofertas de integração com parceiros, já que você vai instalar o código diretamente.
+- Espere ver. Um novo dataset em Data sources.
+- Em caso de erro. Se o botão Connect data não aparece, o papel do usuário não tem permissão. Ele precisa de Manage access ao portfólio de negócios, ou um administrador pode criar o dataset por ele. Se o fluxo forçar uma tela de integração com parceiro, geralmente há um link de pular ou "do it manually" perto da parte de baixo.
 
-**Step 3 - Get the Pixel ID**
-- Goal. Capture the exact ID the code snippets need.
-- Do this. Open the new dataset and click its Settings tab. Ask the user to copy the Dataset ID and paste it back to you.
-- Expect to see. A 15 to 16 digit number.
-- On error. If the user pastes a short number or something with letters, they copied the wrong field (often the business ID). The Dataset ID sits at the top of Settings. If 2 datasets exist, confirm which one the ad campaigns optimize toward before wiring anything.
+**Passo 3 - Pegue o Pixel ID**
+- Objetivo. Capturar o ID exato de que os snippets de código precisam.
+- Faça isto. Abra o novo dataset e clique na aba Settings. Peça ao usuário que copie o Dataset ID e o cole de volta para você.
+- Espere ver. Um número de 15 a 16 dígitos.
+- Em caso de erro. Se o usuário cola um número curto ou algo com letras, copiou o campo errado (muitas vezes o ID do negócio). O Dataset ID fica no topo de Settings. Se existem 2 datasets, confirme para qual deles as campanhas de anúncios otimizam antes de ligar qualquer coisa.
 
-### 2. Install the base code
+### 2. Instale o código base
 
-The base code loads Meta's script on every page and records PageView. It does not record leads yet. Pick 1 install path, never both. A double install is the most common cause of duplicate events.
+O código base carrega o script da Meta em todas as páginas e registra o PageView. Ele ainda não registra leads. Escolha 1 caminho de instalação, nunca os dois. Uma instalação dupla é a causa mais comum de eventos duplicados.
 
-This is the standard base snippet. Replace YOUR_PIXEL_ID (both places) with the ID from Step 3.
+Este é o snippet base padrão. Substitua YOUR_PIXEL_ID (nos dois lugares) pelo ID do Passo 3.
 
 ```html
-<!-- Meta Pixel base code -->
+<!-- Código base do Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -59,27 +59,27 @@ src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"
 /></noscript>
 ```
 
-**Step 4 - Install via GTM (Path A)**
-- Goal. Load the base code on every page through Google Tag Manager.
-- Do this. In tagmanager.google.com, open the site's container. Click Tags, then New. Name it "Meta Pixel - Base Code". Choose Tag Configuration, then Custom HTML, and paste the snippet above without the noscript block (GTM injects with JavaScript, so the noscript part does nothing there). Under Triggering choose All Pages. Save, then click Submit and Publish.
-- Expect to see. A new published container version listing the tag. On any page of the live site, the browser's Network tab shows a request to connect.facebook.net.
-- On error. The classic miss is saving without publishing. GTM Preview will show the tag while the live site stays silent until Submit is clicked. The other is a second base code already in the site theme or a plugin, which later shows as "pixel activated multiple times" in Meta Ads Data Advisor (formerly Pixel Helper). Keep exactly 1.
+**Passo 4 - Instale pelo GTM (Caminho A)**
+- Objetivo. Carregar o código base em todas as páginas pelo Google Tag Manager.
+- Faça isto. Em tagmanager.google.com, abra o contêiner do site. Clique em Tags, depois New. Dê o nome "Meta Pixel - Base Code". Escolha Tag Configuration, depois Custom HTML, e cole o snippet acima sem o bloco noscript (o GTM injeta com JavaScript, então a parte noscript não faz nada ali). Em Triggering escolha All Pages. Salve, depois clique em Submit e Publish.
+- Espere ver. Uma nova versão publicada do contêiner listando a tag. Em qualquer página do site no ar, a aba Network do navegador mostra uma requisição para connect.facebook.net.
+- Em caso de erro. O deslize clássico é salvar sem publicar. O GTM Preview mostrará a tag enquanto o site no ar fica em silêncio até que Submit seja clicado. O outro é um segundo código base já presente no tema do site ou em um plugin, o que depois aparece como "pixel activated multiple times" no Meta Ads Data Advisor (antes Pixel Helper). Mantenha exatamente 1.
 
-**Step 5 - Paste into the site head (Path B)**
-- Goal. Load the base code sitewide without GTM.
-- Do this. Paste the full snippet, including noscript, into the site's global head area using the platform's custom code setting (for example Webflow Site settings under Custom code, WordPress via a header snippet plugin, Framer Site settings under Custom Code). It must load on every page, not just the form page.
-- Expect to see. View source on any page shows fbq('init' with the correct ID, and the Network tab shows connect.facebook.net loading.
-- On error. Code pasted into a single page's settings instead of the sitewide setting means thank-you pages and other entry points go untracked. Code pasted into the body works but fires late and loses some events, so move it to the head if the platform allows.
+**Passo 5 - Cole no head do site (Caminho B)**
+- Objetivo. Carregar o código base em todo o site sem o GTM.
+- Faça isto. Cole o snippet completo, incluindo o noscript, na área global de head do site usando a configuração de código personalizado da plataforma (por exemplo Site settings do Webflow em Custom code, WordPress por um plugin de snippet de cabeçalho, Site settings do Framer em Custom Code). Ele precisa carregar em todas as páginas, não só na do formulário.
+- Espere ver. O código-fonte de qualquer página mostra fbq('init' com o ID correto, e a aba Network mostra o connect.facebook.net carregando.
+- Em caso de erro. Código colado nas configurações de uma única página em vez da configuração do site inteiro significa que as páginas de agradecimento e outros pontos de entrada ficam sem rastreamento. Código colado no body funciona, mas dispara tarde e perde alguns eventos, então mova-o para o head se a plataforma permitir.
 
-### 3. Fire the Lead event on the conversion moment
+### 3. Dispare o evento Lead no momento da conversão
 
-The base code alone measures nothing that matters. You need fbq('track', 'Lead') to run at the exact moment a form is submitted.
+O código base sozinho não mede nada que importe. Você precisa que fbq('track', 'Lead') rode no momento exato em que um formulário é enviado.
 
-Use the standard Lead event, not a custom name. Meta parks first-seen custom event names as blocked until the account owner approves them, and custom names need an extra custom conversion wrapper before campaigns can optimize on them. Lead works everywhere immediately. This repo ships detection snippets that watch each form tool and push a canonical dataLayer event at the true submission moment. The canonical names live in ../assets/gtm-recipes/event-map.json and snippets/README.md. For example, the Typeform snippet pushes typeform_form_submitted. Install the detection snippet or GTM recipe for the user's form tool first, then connect that event to Meta with 1 of the 2 steps below.
+Use o evento padrão Lead, não um nome personalizado. A Meta estaciona como bloqueados os nomes de eventos personalizados vistos pela primeira vez até que o dono da conta os aprove, e nomes personalizados precisam de uma camada extra de conversão personalizada antes que as campanhas possam otimizar por eles. O Lead funciona em qualquer lugar imediatamente. Este repositório distribui snippets de detecção que observam cada ferramenta de formulário e enviam um evento canônico de dataLayer no momento real do envio. Os nomes canônicos estão em ../assets/gtm-recipes/event-map.json e snippets/README.md. Por exemplo, o snippet do Typeform envia typeform_form_submitted. Instale primeiro o snippet de detecção ou a receita de GTM para a ferramenta de formulário do usuário e depois conecte esse evento à Meta com 1 dos 2 passos abaixo.
 
-**Step 6 - With GTM, a Custom Event trigger plus a Lead tag**
-- Goal. Fire the Lead event whenever the canonical dataLayer event appears.
-- Do this. In GTM, click Triggers, then New. Choose Custom Event and set Event name to the tool's canonical event, for example typeform_form_submitted (look yours up in ../assets/gtm-recipes/event-map.json). Name the trigger to match. Then click Tags, then New, choose Custom HTML, and paste this exactly. Attach the trigger you just made, save, Submit, and Publish.
+**Passo 6 - Com o GTM, um gatilho Custom Event mais uma tag Lead**
+- Objetivo. Disparar o evento Lead sempre que o evento canônico de dataLayer aparecer.
+- Faça isto. No GTM, clique em Triggers, depois New. Escolha Custom Event e defina o Event name como o evento canônico da ferramenta, por exemplo typeform_form_submitted (procure o seu em ../assets/gtm-recipes/event-map.json). Dê ao gatilho um nome correspondente. Depois clique em Tags, depois New, escolha Custom HTML e cole isto exatamente. Anexe o gatilho que você acabou de criar, salve, Submit e Publish.
 
 ```html
 <script>
@@ -87,17 +87,17 @@ Use the standard Lead event, not a custom name. Meta parks first-seen custom eve
 </script>
 ```
 
-- Expect to see. In GTM Preview, a test form submission shows the canonical event in the left timeline and the Lead tag listed under Tags Fired.
-- On error. If Preview shows the event but the tag does not fire, the trigger's Event name does not match the dataLayer string character for character. Copy it from event-map.json rather than retyping. If the event itself never appears in Preview, the detection snippet or recipe is not installed or the form tool was misidentified.
+- Espere ver. No GTM Preview, um envio de formulário de teste mostra o evento canônico na linha do tempo à esquerda e a tag Lead listada em Tags Fired.
+- Em caso de erro. Se o Preview mostra o evento mas a tag não dispara, o Event name do gatilho não corresponde à string do dataLayer caractere por caractere. Copie do event-map.json em vez de redigitar. Se o próprio evento nunca aparece no Preview, o snippet de detecção ou a receita não está instalado, ou a ferramenta de formulário foi identificada errado.
 
-**Step 7 - Without GTM: a small dataLayer watcher**
-- Goal. Fire the Lead event from plain code when the detection snippet pushes its event.
-- Do this. The repo snippets announce conversions with dataLayer.push, so paste this wrapper into the site head after the Meta base code. Replace the event name with the user's tool from ../assets/gtm-recipes/event-map.json.
+**Passo 7 - Sem o GTM: um pequeno observador de dataLayer**
+- Objetivo. Disparar o evento Lead a partir de código simples quando o snippet de detecção envia o evento dele.
+- Faça isto. Os snippets do repositório anunciam as conversões com dataLayer.push, então cole este wrapper no head do site depois do código base da Meta. Substitua o nome do evento pela ferramenta do usuário, de ../assets/gtm-recipes/event-map.json.
 
 ```html
 <script>
 (function () {
-  var EVENT_NAME = 'typeform_form_submitted'; // your tool's event name
+  var EVENT_NAME = 'typeform_form_submitted'; // o nome do evento da sua ferramenta
 
   window.dataLayer = window.dataLayer || [];
   var originalPush = window.dataLayer.push;
@@ -114,89 +114,82 @@ Use the standard Lead event, not a custom name. Meta parks first-seen custom eve
 </script>
 ```
 
-- Expect to see. On a test submission, the Network tab shows a request to facebook.com/tr containing ev=Lead.
-- On error. If nothing fires, check load order. This wrapper must run after the base code defines fbq and before the form is submitted, so keep all 3 pieces (base code, wrapper, detection snippet) in the head. If Lead fires twice per submission, the site has both this wrapper and a GTM tag doing the same job. Keep 1.
+- Espere ver. Num envio de teste, a aba Network mostra uma requisição para facebook.com/tr contendo ev=Lead.
+- Em caso de erro. Se nada dispara, confira a ordem de carregamento. Este wrapper precisa rodar depois que o código base define o fbq e antes de o formulário ser enviado, então mantenha as 3 peças (código base, wrapper, snippet de detecção) no head. Se o Lead dispara duas vezes por envio, o site tem este wrapper e também uma tag do GTM fazendo o mesmo trabalho. Mantenha 1.
 
-### 4. Test with Test Events
+### 4. Teste com o Test Events
 
-**Step 8 - Run a live test**
-- Goal. Watch the events arrive in Meta in real time.
-- Do this. Ask the user to open Events Manager, open the dataset, and click the Test events tab. They enter the URL of the page carrying the form and click the button to open it. In that new tab, they submit a test entry on the form. Optionally install the Meta Ads Data Advisor Chrome extension first, which adds a badge showing what fired on the page.
-- Expect to see. A PageView row appears as the page loads, then a Lead row within a few seconds of the submission. A healthy Lead shows the correct Pixel ID, arrives exactly once per submission, and is marked as received from the browser. Meta Ads Data Advisor shows 1 pixel with the right ID and lists PageView and Lead.
-- On error. PageView appears but Lead never does, which means the conversion moment is not wired (revisit Step 6 or 7, and confirm the detection snippet is installed). Or 2 Lead rows appear per submission, which means a double install. Nothing appears at all usually means the test browser runs an ad blocker or the consent banner was silently rejected, so retest in a normal window and accept the banner.
+**Passo 8 - Rode um teste ao vivo**
+- Objetivo. Ver os eventos chegarem à Meta em tempo real.
+- Faça isto. Peça ao usuário que abra o Events Manager, abra o dataset e clique na aba Test events. Ele informa a URL da página com o formulário e clica no botão para abri-la. Nessa nova aba, ele envia uma entrada de teste no formulário. Opcionalmente, instale antes a extensão do Chrome Meta Ads Data Advisor, que adiciona um selo mostrando o que disparou na página.
+- Espere ver. Uma linha de PageView aparece conforme a página carrega e depois uma linha de Lead em poucos segundos após o envio. Um Lead saudável mostra o Pixel ID correto, chega exatamente uma vez por envio e é marcado como recebido do navegador. O Meta Ads Data Advisor mostra 1 pixel com o ID certo e lista PageView e Lead.
+- Em caso de erro. O PageView aparece mas o Lead nunca, o que significa que o momento da conversão não está ligado (revise o Passo 6 ou 7 e confirme que o snippet de detecção está instalado). Ou aparecem 2 linhas de Lead por envio, o que significa uma instalação dupla. Nada aparecer geralmente significa que o navegador de teste roda um bloqueador de anúncios ou que o banner de consentimento foi rejeitado em silêncio; teste de novo em uma janela normal e aceite o banner.
 
-### 5. Event Match Quality and the Conversions API
+### 5. Event Match Quality e a Conversions API
 
-Event Match Quality (EMQ) is Meta's 1 to 10 score for how well it can match each event to a real person. The user can see it by opening the Lead event's card in Events Manager and clicking View details. Scores update slowly, so allow 24 to 48 hours after changes.
+O Event Match Quality (EMQ) é a nota de 1 a 10 da Meta para o quanto ela consegue casar cada evento com uma pessoa real. O usuário pode vê-lo abrindo o cartão do evento Lead no Events Manager e clicando em View details. As notas atualizam devagar, então conte de 24 a 48 horas após as mudanças.
 
-A browser-only Lead like the one built above typically scores 3 to 5. That is expected, not broken. It carries only cookie and browser signals (the _fbp and _fbc cookies, IP, user agent) and no customer information. (These scores are practitioner-reported, not published by Meta.) Raising EMQ requires sending the lead's actual details, such as hashed email and phone, through advanced matching or the Conversions API. Turn on automatic advanced matching in Events Manager first (free); CAPI is the next step, with options in `server-side.md`.
+Um Lead só de navegador como o construído acima tipicamente pontua de 3 a 5. Isso é esperado, não é quebra. Ele carrega apenas sinais de cookie e de navegador (os cookies _fbp e _fbc, IP, user agent) e nenhuma informação do cliente. (Essas notas são relatadas por praticantes, não publicadas pela Meta.) Elevar o EMQ exige enviar os dados reais do lead, como e-mail e telefone em hash, por advanced matching ou pela Conversions API. Ative primeiro o advanced matching automático no Events Manager (gratuito); a CAPI é o passo seguinte, com opções em `server-side.md`.
 
-The Conversions API (CAPI) sends the same events server to server, which ad blockers and Safari's cookie limits cannot touch, and it can attach the customer details that lift EMQ. One rule matters above all when pixel and CAPI both run. Each real-world conversion sent from both must share the same event_id and event_name, because Meta deduplicates on that pair only. Mismatched IDs mean every lead counts twice, and "lead" versus "Lead" are different names. A healthy pair shows 1 row marked Deduplicated in Test Events.
+A Conversions API (CAPI) envia os mesmos eventos de servidor para servidor, algo que bloqueadores de anúncios e os limites de cookie do Safari não alcançam, e pode anexar os dados do cliente que elevam o EMQ. Uma regra importa acima de todas quando pixel e CAPI rodam juntos. Cada conversão do mundo real enviada pelos dois deve compartilhar o mesmo event_id e o mesmo event_name, porque a Meta deduplica apenas por esse par. IDs divergentes significam que cada lead conta duas vezes, e "lead" e "Lead" são nomes diferentes. Um par saudável mostra 1 linha marcada como Deduplicated no Test Events.
 
-The honest boundary. Building CAPI yourself needs a server or a paid vendor, an access token, SHA-256 hashing of normalized customer data, and event_id coordination with the pixel. That is beyond a copy-paste setup, so route this decision through server-side.md rather than improvising it.
+O limite honesto. Construir a CAPI por conta própria exige um servidor ou um fornecedor pago, um token de acesso, hash SHA-256 de dados normalizados do cliente e coordenação de event_id com o pixel. Isso está além de uma configuração de copiar e colar, então encaminhe essa decisão por server-side.md em vez de improvisá-la.
 
-Set expectations either way. Even a perfectly configured browser-side setup misses typically 10–30% (depending on audience) of conversions to ad blockers, Safari cookie limits, and cross-device journeys the browser can't connect back to the ad click. Details and magnitudes are in discrepancies.md.
+Defina expectativas de qualquer forma. Mesmo uma configuração do lado do navegador perfeitamente configurada perde tipicamente 10–30% (dependendo do público) das conversões para bloqueadores de anúncios, limites de cookie do Safari e jornadas entre dispositivos que o navegador não consegue ligar de volta ao clique do anúncio. Detalhes e magnitudes estão em discrepancies.md.
 
-### Verification
+### Verificação
 
-Run every check that applies. All are observable, no guessing.
+Rode todas as checagens que se aplicam. Todas são observáveis, sem adivinhação.
 
-- Test Events shows exactly 1 Lead row per test submission, never 0 and never 2.
-- The browser Network tab shows a request to facebook.com/tr with ev=Lead returning a 2xx status on submission.
-- Meta Ads Data Advisor reports exactly 1 pixel, and its ID matches the Dataset ID from Step 3.
-- Within 24 to 48 hours, the dataset's Overview tab shows the Lead event with a nonzero count.
-- In Ads Manager, the Lead event is selectable as the conversion goal when editing a campaign.
+- O Test Events mostra exatamente 1 linha de Lead por envio de teste, nunca 0 e nunca 2.
+- A aba Network do navegador mostra, no envio, uma requisição para facebook.com/tr com ev=Lead retornando status 2xx.
+- O Meta Ads Data Advisor reporta exatamente 1 pixel, e o ID dele corresponde ao Dataset ID do Passo 3.
+- Em 24 a 48 horas, a aba Overview do dataset mostra o evento Lead com contagem diferente de zero.
+- No Ads Manager, o evento Lead pode ser selecionado como meta de conversão ao editar uma campanha.
 
-### Common failures
+### Falhas comuns
 
-When any check above fails, or events behave strangely after setup, diagnose against Part B of this file (pixel anatomy, the click ID lifecycle, and failure modes M1 to M12).
+Quando qualquer checagem acima falhar, ou os eventos se comportarem de forma estranha depois da configuração, diagnostique pela Parte B deste arquivo (anatomia do pixel, o ciclo de vida do click ID e os modos de falha M1 a M12).
 
-## Part B: diagnostic reference
+## Parte B: referência de diagnóstico
 
-**Reading the Diagnostics tab.** Meta surfaces problems here that neither Overview nor Test
-Events will show. Two behaviours worth knowing before interpreting what a user reports:
+**Lendo a aba Diagnostics.** A Meta mostra aqui problemas que nem a Overview nem o Test Events vão mostrar. Dois comportamentos que vale conhecer antes de interpretar o que um usuário relata:
 
-- **Issues age out of view.** If Meta does not re-detect an issue the next day it moves from
-  **Active** to **Previously detected**. So "the diagnostics tab is clean" does not mean the
-  problem is fixed, it may mean it simply was not seen again yet. Ask them to check
-  Previously detected too.
-- **Deduplication fails on formatting, not just on missing IDs.** The browser sending
-  `ord-123` while the server sends `ord_123` is a mismatch, and so is a case difference. The
-  symptom is doubled conversions with both sources apparently configured correctly, which
-  reads as an implementation success right up until the numbers are wrong.
+- **Os problemas saem de vista com o tempo.** Se a Meta não detecta de novo um problema no dia seguinte, ele passa de **Active** para **Previously detected**. Então "a aba de diagnósticos está limpa" não significa que o problema foi corrigido; pode significar apenas que ele ainda não foi visto de novo. Peça que ele confira também Previously detected.
+- **A deduplicação falha por formatação, não só por IDs ausentes.** O navegador enviando `ord-123` enquanto o servidor envia `ord_123` é uma divergência, e uma diferença de maiúsculas e minúsculas também. O sintoma é de conversões dobradas com as duas fontes aparentemente configuradas corretamente, o que parece uma implementação bem-sucedida até o momento em que os números estão errados.
 
-### Pixel anatomy
-- Script src: `connect.facebook.net/en_US/fbevents.js`
-- Init: `fbq('init', '<15-16 digit id>')`; advanced matching adds `{em:..., ph:...}` second arg
-- Events: `fbq('track', 'Lead')` standard; `fbq('trackCustom', 'X')`; dedup-ready adds 4th arg `{eventID: '...'}`
+### Anatomia do pixel
+- src do script: `connect.facebook.net/en_US/fbevents.js`
+- Init: `fbq('init', '<id de 15-16 dígitos>')`; o advanced matching adiciona `{em:..., ph:...}` como segundo argumento
+- Eventos: `fbq('track', 'Lead')` padrão; `fbq('trackCustom', 'X')`; pronto para dedup, adiciona um 4º argumento `{eventID: '...'}`
 - Noscript: `facebook.com/tr?id=<pixel>&ev=PageView&noscript=1`
-- Ground truth: 2xx request to `facebook.com/tr/?id=<pixel>&ev=<event>`
+- Verdade de campo: requisição 2xx para `facebook.com/tr/?id=<pixel>&ev=<event>`
 - Console: `typeof fbq === 'function'`
 
-### Click ID lifecycle
-- `?fbclid=` appended to every ad click → pixel writes first-party cookie `_fbc` = `fb.1.<timestampMs>.<fbclid>` (90d nominal). Only created if pixel loads on the landing page with fbclid present.
-- `_fbp` = browser ID cookie, set on first visit (90d).
-- Chain breakers: Safari ITP caps JS cookies to 7 days, and 24 HOURS on URLs carrying known tracking params like fbclid; ad blockers strip fbclid; redirect chains drop query params; consent banners blocking the pixel on landing = no _fbc ever.
-- Lost _fbc = conversion arrives unattributed → shows as organic; ROAS underreports.
+### Ciclo de vida do click ID
+- `?fbclid=` anexado a todo clique em anúncio → o pixel grava o cookie first-party `_fbc` = `fb.1.<timestampMs>.<fbclid>` (90 d nominais). Só é criado se o pixel carrega na página de destino com o fbclid presente.
+- `_fbp` = cookie de ID do navegador, definido na primeira visita (90 d).
+- Quebradores da cadeia: o ITP do Safari limita cookies de JS a 7 dias, e a 24 HORAS em URLs que carregam parâmetros de rastreamento conhecidos como fbclid; bloqueadores de anúncios removem o fbclid; cadeias de redirecionamento perdem parâmetros de query; banners de consentimento bloqueando o pixel na página de destino = nenhum _fbc jamais.
+- _fbc perdido = a conversão chega sem atribuição → aparece como orgânica; o ROAS é subreportado.
 
-### Failure modes
-- **M1. Base code missing/not loading** (VERY COMMON): no activity in Events Manager. Check DOM for `fbq`/`connect.facebook.net`; Network for `/tr`.
-- **M2. Wrong pixel ID / wrong Business Manager** (COMMON): pixel fires into someone else's dataset (old agency). Compare `/tr?id=` against Events Manager > Data Sources.
-- **M3. CMP blocking the pixel** (VERY COMMON EU/UK): works when you test (you accepted), production volume a fraction of traffic. Test incognito without accepting.
-- **M4. Lead event never fires on submit** (VERY COMMON, the #1 lead-gen failure): (a) only base code installed, no Lead call; (b) fires on click but page redirects before /tr completes; (c) iframe embeds - submission happens on third-party domain; (d) GTM trigger tied to changed CSS selector; (e) SPA/multi-step, thank-you is a route change.
-- **M5. New custom events "Blocked by Meta"** (OCCASIONAL): first-seen custom event names parked as blocked until owner approves. Events Manager > Settings > Manage Event Blocking. ~20 min to activate after unblocking.
-- **M6. Duplicate events** (VERY COMMON): two installs (theme+GTM+plugin); click AND thank-you both firing; Pixel + CAPI without matching event_id. Meta dedups on event_name + event_id ONLY. Case mismatch ("lead" vs "Lead"), regenerated IDs, reused IDs all break dedup. Healthy pair shows one row marked "Deduplicated" in Test Events.
-- **M7. CAPI arrives but low Event Match Quality** (VERY COMMON): EMQ 1-10; drivers in order: hashed email, hashed phone (E.164), fbc, fbp, IP+UA, name/zip, external_id. PII must be SHA-256 after normalization (lowercase, trimmed). Missing phone or unforwarded _fbp/_fbc tanks it. Check event card > View Details; allow 24-48h after changes.
-- **M8. CAPI plumbing failures** (COMMON): expired token, wrong dataset ID, event_time >7 days old rejected (physical-store events up to 62 days), missing action_source, no user_data at all. Use Test Events with test_event_code.
-- **M9. Meta Ads Data Advisor warnings**: "did not load" = fbevents.js blocked; "activated multiple times" = duplicate; "took too long" = lost on redirect; "new domain sending data" = hijacked pixel (fix with Traffic Permissions).
-- **M10. Browser/device attrition** (STRUCTURAL): typically 10–30% below the form backend depending on audience; iOS worst. The core CAPI argument.
-- **M11. iOS14/AEM legacy** (mostly resolved): 8-event cap + domain verification requirement dropped (announced May 2023); the AEM tab left Events Manager around mid-2025. Residual: modeled/delayed iOS conversions.
-- **M12. Custom event not selectable in Ads Manager** (OCCASIONAL): custom names need a custom conversion wrapper to optimize on. Prefer standard `Lead` event.
+### Modos de falha
+- **M1. Código base ausente/não carregando** (MUITO COMUM): nenhuma atividade no Events Manager. Confira no DOM `fbq`/`connect.facebook.net`; no Network, `/tr`.
+- **M2. Pixel ID errado / Business Manager errado** (COMUM): o pixel dispara no dataset de outra pessoa (agência antiga). Compare `/tr?id=` com Events Manager > Data Sources.
+- **M3. CMP bloqueando o pixel** (MUITO COMUM na UE/Reino Unido): funciona quando você testa (você aceitou), mas o volume em produção é uma fração do tráfego. Teste em aba anônima sem aceitar.
+- **M4. O evento Lead nunca dispara no envio** (MUITO COMUM, a falha nº 1 de geração de leads): (a) só o código base instalado, sem chamada de Lead; (b) dispara no clique mas a página redireciona antes de o /tr terminar; (c) embeds em iframe: o envio acontece em um domínio de terceiros; (d) gatilho do GTM preso a um seletor CSS que mudou; (e) SPA/várias etapas, o agradecimento é uma mudança de rota.
+- **M5. Novos eventos personalizados "Blocked by Meta"** (OCASIONAL): nomes de eventos personalizados vistos pela primeira vez são estacionados como bloqueados até o dono aprovar. Events Manager > Settings > Manage Event Blocking. ~20 min para ativar depois do desbloqueio.
+- **M6. Eventos duplicados** (MUITO COMUM): duas instalações (tema+GTM+plugin); clique E agradecimento disparando juntos; Pixel + CAPI sem event_id correspondente. A Meta deduplica SOMENTE por event_name + event_id. Divergência de maiúsculas ("lead" vs "Lead"), IDs regenerados e IDs reutilizados quebram a deduplicação. Um par saudável mostra uma linha marcada como "Deduplicated" no Test Events.
+- **M7. A CAPI chega, mas com Event Match Quality baixo** (MUITO COMUM): EMQ 1-10; fatores em ordem: e-mail em hash, telefone em hash (E.164), fbc, fbp, IP+UA, nome/CEP, external_id. Os PII devem estar em SHA-256 depois da normalização (minúsculas, sem espaços nas pontas). Telefone ausente ou _fbp/_fbc não encaminhados derrubam a nota. Confira o cartão do evento > View Details; conte 24-48 h após as mudanças.
+- **M8. Falhas na infraestrutura da CAPI** (COMUM): token expirado, ID de dataset errado, event_time com mais de 7 dias rejeitado (eventos de loja física até 62 dias), action_source ausente, nenhum user_data. Use o Test Events com test_event_code.
+- **M9. Avisos do Meta Ads Data Advisor**: "did not load" = fbevents.js bloqueado; "activated multiple times" = duplicata; "took too long" = perdido no redirecionamento; "new domain sending data" = pixel sequestrado (corrija com Traffic Permissions).
+- **M10. Atrito de navegador/dispositivo** (ESTRUTURAL): tipicamente 10–30% abaixo do back-end do formulário, dependendo do público; o iOS é o pior. O argumento central da CAPI.
+- **M11. Legado do iOS14/AEM** (em grande parte resolvido): o limite de 8 eventos + a exigência de verificação de domínio foram abandonados (anunciado em maio de 2023); a aba AEM saiu do Events Manager por volta de meados de 2025. Resíduo: conversões de iOS modeladas/atrasadas.
+- **M12. Evento personalizado não selecionável no Ads Manager** (OCASIONAL): nomes personalizados precisam de uma camada de conversão personalizada para otimizar. Prefira o evento padrão `Lead`.
 
-### Meta CAPI requirements
-Meta's standalone Offline Conversions API shut down on 14 May 2025; offline and CRM events now go through the Conversions API with an `action_source`.
+### Requisitos da Meta CAPI
+A Offline Conversions API independente da Meta foi encerrada em 14 de maio de 2025; eventos offline e de CRM agora passam pela Conversions API com um `action_source`.
 
-Dataset ID + access token (Events Manager > Settings), POST to `graph.facebook.com/v*/{dataset_id}/events`. Needs event_name, event_time (≤7d), action_source, event_id (dedup), user_data with ≥1 identifier (email/phone SHA-256 lowercased/trimmed; fbp/fbc/IP/UA raw). SMB difficulty: server code or paid intermediary, event_id coordination, hashing rules, token management, dedup verification.
+Dataset ID + token de acesso (Events Manager > Settings), POST para `graph.facebook.com/v*/{dataset_id}/events`. Precisa de event_name, event_time (≤7 d), action_source, event_id (dedup), user_data com ≥1 identificador (e-mail/telefone em SHA-256, minúsculas/sem espaços nas pontas; fbp/fbc/IP/UA em formato bruto). Dificuldade para pequenas empresas: código de servidor ou intermediário pago, coordenação de event_id, regras de hash, gestão de tokens, verificação de deduplicação.
 
-### Test tooling
-Test Events (browser + server via test_event_code, shows dedup status), Meta Ads Data Advisor extension, Events Manager Diagnostics tab.
+### Ferramentas de teste
+Test Events (navegador + servidor via test_event_code, mostra o status de dedup), extensão Meta Ads Data Advisor, aba Diagnostics do Events Manager.

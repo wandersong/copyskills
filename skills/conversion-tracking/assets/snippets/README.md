@@ -1,112 +1,112 @@
-# Detection snippets
+# Snippets de detecção
 
-Each file in this folder detects a conversion moment for one specific tool and pushes a dataLayer event. These are the same tested listeners that ship inside the GTM recipes in `../gtm-recipes/detect/`, provided as plain JavaScript for sites that do not use Google Tag Manager.
+Cada arquivo nesta pasta detecta o momento de conversão de uma ferramenta específica e envia um evento para o dataLayer. São os mesmos listeners testados que acompanham as receitas de GTM em `../gtm-recipes/detect/`, fornecidos como JavaScript puro para sites que não usam o Google Tag Manager.
 
-**Passing a snippet to someone (agents included).** Read the file and hand over its contents verbatim, header and all. The `/*! ... */` block at the top names the event the snippet pushes, which is what everything downstream keys off. Never retype a snippet from memory.
+**Passando um snippet para alguém (agentes inclusive).** Leia o arquivo e entregue o conteúdo literalmente, cabeçalho e tudo. O bloco `/*! ... */` no topo nomeia o evento que o snippet envia, que é o que tudo a jusante usa como chave. Nunca redigite um snippet de memória.
 
-## How to install one
+## Como instalar um
 
-Pick ONE of these, never both:
+Escolha UM destes, nunca os dois:
 
-1. **No GTM** - paste the snippet inside a `<script>` tag in your site's `<head>`, using your website platform's custom code setting.
-2. **GTM** - skip this folder entirely and import the matching recipe from `../gtm-recipes/detect/` instead. Same code, 2-click install.
+1. **Sem GTM** - cole o snippet dentro de uma tag `<script>` no `<head>` do seu site, usando a configuração de código personalizado da plataforma do seu site.
+2. **GTM** - ignore esta pasta por completo e importe a receita correspondente de `../gtm-recipes/detect/`. Mesmo código, instalação em 2 cliques.
 
-The snippet only detects and announces the conversion. To actually record it somewhere, something must listen for the dataLayer event it pushes. That is either a GTM tag (see `../gtm-recipes/send/`), a hardcoded `gtag()` call wired to the event, or a server-side tracker.
+O snippet apenas detecta e anuncia a conversão. Para de fato registrá-la em algum lugar, algo precisa escutar o evento de dataLayer que ele envia. Isso pode ser uma tag do GTM (veja `../gtm-recipes/send/`), uma chamada `gtag()` fixa no código ligada ao evento ou um rastreador server-side.
 
-## Canonical event names
+## Nomes canônicos de evento
 
-These names are load-bearing. The audit routes in SKILL.md check for exactly these strings, and the GTM recipes trigger on exactly these strings. If you rename an event, nothing downstream will fire.
+Esses nomes são essenciais. As rotas de auditoria do SKILL.md verificam exatamente essas strings, e as receitas de GTM disparam exatamente nessas strings. Se você renomear um evento, nada a jusante vai disparar.
 
-| Tool | Snippet | Moment | dataLayer event |
+| Ferramenta | Snippet | Momento | Evento de dataLayer |
 |---|---|---|---|
-| Acuity Scheduling | `acuity-scheduling.js` on the site, plus `acuity-scheduling-field.html` in Acuity | Meeting booked | `acuity_appointment_scheduled` |
-| Cal.com | `cal-com.js` | Meeting booked | `calcom_booking_successful` |
-| Calendly | `calendly.js` | Meeting booked | `calendly_event_scheduled` |
-| Contact Form 7 | `contact-form-7.js` | Form submission | `contact_form_7_submitted` |
-| Divi Forms | `divi-forms.js` | Form submission | `divi_form_submitted` |
-| Elementor Forms | `elementor-forms.js` | Form submission | `elementor_form_submitted` |
-| Fluent Forms | `fluent-forms.js` | Form submission | `fluent_forms_submitted` |
-| Formidable Forms | `formidable-forms.js` | Form submission | `formidable_forms_submitted` |
-| Forminator | `forminator.js` | Form submission | `forminator_form_submitted` |
-| Framer Forms | `framer-forms.js` | Form submission | `framer_form_submitted` |
-| Gravity Forms | `gravity-forms.js` | Form submission | `gravity_form_submitted` |
-| HubSpot Forms | `hubspot-forms.js` | Form submission | `hubspot_form_submitted` |
-| Jotform | `jotform.js` | Form submission | `jotform_form_submitted` |
-| Ninja Forms | `ninja-forms.js` | Form submission | `ninja_forms_submitted` |
-| Squarespace Forms | `squarespace-forms.js` | Form submission | `squarespace_form_submitted` |
-| Tally | `tally.js` | Form submission | `tally_form_submitted` |
-| Typeform | `typeform.js` | Form submission | `typeform_form_submitted` |
-| Webflow Forms | `webflow-forms.js` | Form submission | `webflow_form_submitted` |
-| Wix Forms | `wix-forms.js` | Form submission | `wix_form_submitted` |
-| Wix Bookings | `wix-scheduling.js` | Booking made | `wix_appointment_scheduled` |
-| WPForms | `wpforms.js` | Form submission | `wpforms_form_submitted` |
-| WS Form | `ws-form.js` | Form submission | `ws_form_submitted` |
+| Acuity Scheduling | `acuity-scheduling.js` no site, mais `acuity-scheduling-field.html` no Acuity | Reunião agendada | `acuity_appointment_scheduled` |
+| Cal.com | `cal-com.js` | Reunião agendada | `calcom_booking_successful` |
+| Calendly | `calendly.js` | Reunião agendada | `calendly_event_scheduled` |
+| Contact Form 7 | `contact-form-7.js` | Envio de formulário | `contact_form_7_submitted` |
+| Divi Forms | `divi-forms.js` | Envio de formulário | `divi_form_submitted` |
+| Elementor Forms | `elementor-forms.js` | Envio de formulário | `elementor_form_submitted` |
+| Fluent Forms | `fluent-forms.js` | Envio de formulário | `fluent_forms_submitted` |
+| Formidable Forms | `formidable-forms.js` | Envio de formulário | `formidable_forms_submitted` |
+| Forminator | `forminator.js` | Envio de formulário | `forminator_form_submitted` |
+| Framer Forms | `framer-forms.js` | Envio de formulário | `framer_form_submitted` |
+| Gravity Forms | `gravity-forms.js` | Envio de formulário | `gravity_form_submitted` |
+| HubSpot Forms | `hubspot-forms.js` | Envio de formulário | `hubspot_form_submitted` |
+| Jotform | `jotform.js` | Envio de formulário | `jotform_form_submitted` |
+| Ninja Forms | `ninja-forms.js` | Envio de formulário | `ninja_forms_submitted` |
+| Squarespace Forms | `squarespace-forms.js` | Envio de formulário | `squarespace_form_submitted` |
+| Tally | `tally.js` | Envio de formulário | `tally_form_submitted` |
+| Typeform | `typeform.js` | Envio de formulário | `typeform_form_submitted` |
+| Webflow Forms | `webflow-forms.js` | Envio de formulário | `webflow_form_submitted` |
+| Wix Forms | `wix-forms.js` | Envio de formulário | `wix_form_submitted` |
+| Wix Bookings | `wix-scheduling.js` | Agendamento feito | `wix_appointment_scheduled` |
+| WPForms | `wpforms.js` | Envio de formulário | `wpforms_form_submitted` |
+| WS Form | `ws-form.js` | Envio de formulário | `ws_form_submitted` |
 
-Four universal patterns cover the moments no form tool owns:
+Quatro padrões universais cobrem os momentos que nenhuma ferramenta de formulário possui:
 
-| Pattern | Snippet | Moment | dataLayer event |
+| Padrão | Snippet | Momento | Evento de dataLayer |
 |---|---|---|---|
-| Phone call click | `phone-click.js` | Phone call intent | `phone_click` |
-| File download | `file-download.js` | File download | `file_download` |
-| Thank-you page | `thank-you-page.js` | Confirmation page | `thank_you_page_view` |
-| Generic AJAX form | `generic-ajax-form.js` | Form submission | `form_submitted` |
+| Clique em ligação telefônica | `phone-click.js` | Intenção de ligação | `phone_click` |
+| Download de arquivo | `file-download.js` | Download de arquivo | `file_download` |
+| Página de agradecimento | `thank-you-page.js` | Página de confirmação | `thank_you_page_view` |
+| Formulário AJAX genérico | `generic-ajax-form.js` | Envio de formulário | `form_submitted` |
 
-The machine-readable version of this table is `../gtm-recipes/event-map.json`.
+A versão legível por máquina desta tabela é `../gtm-recipes/event-map.json`.
 
-## How sure each snippet is
+## O quanto cada snippet é confiável
 
-Not every snippet fires on a confirmed success. Some tools expose no success signal, so the snippet arms on a submit or click and either infers success from what the page does next or counts the attempt. Three tiers:
+Nem todo snippet dispara num sucesso confirmado. Algumas ferramentas não expõem nenhum sinal de sucesso, então o snippet se arma no envio ou no clique e então infere o sucesso pelo que a página faz em seguida, ou conta a tentativa. Três níveis:
 
-- **Native success event** - the tool itself announces a successful submission (a JS event, callback or postMessage). Validation failures and server-side rejections never fire it.
-- **DOM-inferred after submit** - the snippet arms on submit or click, then fires only when the tool's success UI appears (or a confirmation page loads) with no visible error. Strong, but breaks if the tool changes its markup.
-- **Submit/click-based best effort** - the snippet fires on the submit or click itself. Server-side rejections, spam blocks and CAPTCHA failures still count. Pair with a thank-you page redirect plus `thank-you-page.js` when accuracy matters.
+- **Evento de sucesso nativo** - a própria ferramenta anuncia um envio bem-sucedido (um evento JS, callback ou postMessage). Falhas de validação e rejeições do lado do servidor nunca o disparam.
+- **Inferido pelo DOM após o envio** - o snippet se arma no envio ou no clique e só dispara quando a interface de sucesso da ferramenta aparece (ou uma página de confirmação carrega), sem nenhum erro visível. Forte, mas quebra se a ferramenta mudar a marcação.
+- **Melhor esforço baseado em envio/clique** - o snippet dispara no próprio envio ou clique. Rejeições do lado do servidor, bloqueios de spam e falhas de CAPTCHA ainda contam. Combine com um redirecionamento para página de agradecimento mais `thank-you-page.js` quando a precisão importar.
 
-| Snippet | Signal type | Exact signal |
+| Snippet | Tipo de sinal | Sinal exato |
 |---|---|---|
-| `acuity-scheduling.js` | Native success event | a message from `acuity-scheduling-field.html`, which Acuity runs after each booking in its Custom Conversion Tracking sandbox frame on `conversion-tracking-sandbox.acuityinnovation.com` and which posts `%id%`, `%type%`, `%appointmentType%` and `%price%` to the site's own address; accepted only from an HTTPS `acuityinnovation.com` frame inside the page, carrying the field snippet's own `source` name and version; once per appointment ID. Reschedules never count. Package and gift certificate purchases fire too, so filter on `acuity_type` equals `appointment` |
-| `cal-com.js` | Native success event | `bookingSuccessfulV2` postMessage with `originator` `CAL`, accepted only from a Cal.com iframe on the page and only from the origin its address starts with (`https://app.cal.com` for Cal.com's inline, popup and floating button embeds, `https://cal.com` for a booking page in a plain iframe); once per booking UID. Reschedules and the deprecated `bookingSuccessful`, which carries the attendee's name and email, never count. A booking that needs the host to confirm fires straight away with `booking_status` `PENDING`. Self-hosted Cal.com is not covered |
-| `calendly.js` | Native success event | `calendly.event_scheduled` postMessage with origin `https://calendly.com`, accepted only from a connected `iframe[src^="https://calendly.com/"]` and only when its event and invitee `scheduled_events` URIs name the same event; once per event and invitee pair |
-| `contact-form-7.js` | Native success event | `wpcf7mailsent` DOM event on a CF7 form with a numeric form ID; overlapping requests from one attempt (a repeat `wpcf7beforesubmit` while the form is still `submitting`) count once |
-| `divi-forms.js` | DOM-inferred after submit | an `.et_pb_contact_form_container` shows `.et-pb-contact-message.et_pb_success_message` after Divi's response has removed `form.et_pb_contact_form`, with no `.et_pb_contact_error_meesage` (Divi's spelling) or `.et_contact_error`; once per message node |
-| `elementor-forms.js` | Native success event | jQuery `submit_success` on `document` from a `form.elementor-form` that has an ID, a name other than `New Form`, or a widget `data-id`; each event counted once |
-| `fluent-forms.js` | Native success event | jQuery `fluentform_submission_success` carrying a Fluent form and a `response` object; once per response object and form, since Fluent sends one success through three events |
-| `formidable-forms.js` | Native success event (AJAX); DOM-inferred after submit (non-AJAX) | jQuery `frmFormComplete` / `frmBeforeFormRedirect`, once per response object; non-AJAX: a submit leaves a sessionStorage marker on page exit, then within 60s the next page shows `.frm_message` in `#frm_form_<id>_container`, or a same-site path change with the form gone, with no `.frm_error` / `.frm_blank_field` markers |
-| `forminator.js` | Native success event (AJAX); DOM-inferred after submit (non-AJAX) | jQuery `forminator:form:submit:success` from a `form.forminator-custom-form`, each event counted once; non-AJAX: a visible `.forminator-response-message.forminator-success` inside a form without `forminator_ajax` on the returned page, once per form |
-| `framer-forms.js` | DOM-inferred after submit | Framer's own form request: each OK response to a `fetch` POST to `api.framer.com/forms/v1/forms/<id>/submit` fires once (the snippet wraps `window.fetch`, so it must load before the submit); a capture-phase `submit`, or Enter in a valid Framer form, in the previous 60s only supplies `form_name`, left empty when several forms are pending |
-| `gravity-forms.js` | Native success event; DOM-inferred after submit (builds without `gform.utils`) | `gform/ajax/post_ajax_submission` result with `success`, `is_valid`, `submission_type` `submit`, `is_spam` false and a positive `entry_id`, once per form and entry ID (the snippet switches non-AJAX and iframe submits to Gravity's AJAX); older builds: submit or `gform_submit_button_` click, then jQuery `gform_confirmation_loaded`, the AJAX iframe's postback or a visible `gform_confirmation_message_<id>`, or after a reload that form's confirmation within 60s with no validation errors; once per attempt |
-| `hubspot-forms.js` | Native success event | for current-editor forms, HubSpot's `hs-form-event:on-submission:success` DOM event, counted only when `HubSpotFormsV4.getFormFromEvent` returns the form and instance the event names, once per HubSpot conversion ID; for legacy-editor forms (v2.js `hbspt.forms.create`), an `hsFormCallback` message with `onFormSubmitted` posted from the page's own window, never `onFormSubmit`, which also fires for submissions that then fail. Pushes `form_id` only. Legacy forms in a cross-origin iframe aren't counted. Submissions HubSpot's bot filter files under Spam still fire HubSpot's success event, so they count |
-| `jotform.js` | Native success event | `{action: 'submission-completed', formID}` postMessage from `https://form.jotform.com` or `https://submit.jotform.com`, accepted only from an iframe on the page whose `form.jotform.com/<id>` address matches the form ID; once per iframe until the page reloads. Covers the iframe and script embeds, not the full source-code embed |
-| `ninja-forms.js` | Native success event | Radio `forms` channel `submit:response` with empty `errors`, no `halt`, a `form_id` matching the callback's and a saved entry ID (`actions.save.sub_id`, so the form needs its Record Submission action); once per entry ID, with no DOM fallback |
-| `squarespace-forms.js` | DOM-inferred after submit | submit on a Squarespace 7.1 Form block (`form.react-form-contents`), then the first of a success marker that wasn't showing when the attempt began (`react-form-contents--submitted`, a `.form-submission-text` message or the button's `success` class), or a 2xx answer to Squarespace's own `/api/form/SaveFormSubmission` request, read from resource timing (Chromium and Firefox expose its status, Safari doesn't) and credited only when no other form was submitted around it, or either of those as a redirect form leaves the page; never on a 400 or 401, a filled anti-spam field, or a save it can't tie to one form; once per form per page view. Lightbox forms, 7.0 forms, and commerce and member forms are not covered |
-| `tally.js` | Native success event | `Tally.FormSubmitted` postMessage from `https://tally.so`, accepted only from a loaded `tally.so/embed`, `/r` or `/popup` iframe for the same form ID, with a submission `id` and a `fields` array; once per form and submission ID |
-| `typeform.js` | Native success event | `form-submit` postMessage from an https `typeform.com` origin carrying `formId` and `responseId`, accepted only from a Typeform iframe on the page whose `/to/<formId>` address matches; once per form and response ID |
-| `webflow-forms.js` | DOM-inferred after submit | submit on a form in `.w-form`, then within 30s `.w-form-done` becomes visible, or Webflow's own form state shows a redirect with `success === true` (checked on jQuery `ajaxComplete`); a newly shown `.w-form-fail` or the timeout cancels, and a resubmit replaces the pending watch |
-| `wix-forms.js` | DOM-inferred after submit | click on a current Wix form's `[data-hook="submit-button"]`, then within 60s Wix's own thank-you message (`[data-hook="submit-form-success-message"]`) is added inside that form; a second click refreshes the same watch. Older Wix contact forms and forms set to redirect after submit are not covered |
-| `wix-scheduling.js` | Native success event | `Purchase` from Wix's site analytics stream (`window.wixDevelopersAnalytics.register`) on the Thank You page, counted only when a line item's `catalogReference.appId` is Wix Bookings (`13d21c63-b5ec-5912-8397-c3a5ddb27a97`), so Wix Stores orders on the same page don't count; once per order ID, pushed as `booking_id`. Wix doesn't replay the event to a late listener, so load the snippet on every page. Wix sends it a few seconds after the Thank You page loads (3 to 13.5 seconds in testing), so a visitor who leaves sooner isn't counted |
-| `wpforms.js` | Native success event (AJAX); DOM-inferred after submit (non-AJAX) | jQuery `wpformsAjaxSubmitSuccess` followed by a new `#wpforms-confirmation-<id>` node (once per node), or `wpformsAjaxSubmitBeforeRedirect`; non-AJAX: leaving the page within 10s of submit with no client validation errors stores a sessionStorage marker, then within 120s the next page shows `#wpforms-confirmation-<id>` or a different path, with no `.wpforms-error` / `[aria-invalid]` markers |
-| `ws-form.js` | Native success event | jQuery `wsf-submit-success` on a `form.wsf-form` with a numeric form ID; repeats for the same form and instance within 2s count once |
-| `phone-click.js` | Submit/click-based best effort | click on an `a[href^="tel:"]` (call intent, not a completed call) |
-| `file-download.js` | Submit/click-based best effort | click on a link to a downloadable file extension |
-| `thank-you-page.js` | DOM-inferred after submit | page path starts with a configured confirmation path; a refresh or a back/forward return to it isn't counted again unless `COUNT_EVERY_VIEW` is true |
-| `generic-ajax-form.js` | DOM-inferred after submit | a success message appears within 7s of submit with no visible validation error |
+| `acuity-scheduling.js` | Evento de sucesso nativo | uma mensagem de `acuity-scheduling-field.html`, que o Acuity executa depois de cada agendamento no frame sandbox de Custom Conversion Tracking em `conversion-tracking-sandbox.acuityinnovation.com` e que posta `%id%`, `%type%`, `%appointmentType%` e `%price%` para o próprio endereço do site; aceita apenas de um frame HTTPS `acuityinnovation.com` dentro da página, com o próprio nome e versão de `source` do snippet de campo; uma vez por ID de agendamento. Reagendamentos nunca contam. Compras de pacotes e vales-presente também disparam, então filtre por `acuity_type` igual a `appointment` |
+| `cal-com.js` | Evento de sucesso nativo | postMessage `bookingSuccessfulV2` com `originator` `CAL`, aceito apenas de um iframe do Cal.com na página e apenas da origem com que o endereço dele começa (`https://app.cal.com` para os embeds inline, popup e botão flutuante do Cal.com, `https://cal.com` para uma página de agendamento em um iframe simples); uma vez por UID de agendamento. Reagendamentos e o `bookingSuccessful` descontinuado, que carrega o nome e o e-mail do participante, nunca contam. Um agendamento que precisa de confirmação do anfitrião dispara imediatamente com `booking_status` `PENDING`. O Cal.com self-hosted não é coberto |
+| `calendly.js` | Evento de sucesso nativo | postMessage `calendly.event_scheduled` com origem `https://calendly.com`, aceito apenas de um `iframe[src^="https://calendly.com/"]` conectado e apenas quando os URIs `scheduled_events` do evento e do convidado nomeiam o mesmo evento; uma vez por par de evento e convidado |
+| `contact-form-7.js` | Evento de sucesso nativo | evento de DOM `wpcf7mailsent` em um formulário CF7 com ID numérico; requisições sobrepostas de uma mesma tentativa (um `wpcf7beforesubmit` repetido enquanto o formulário ainda está em `submitting`) contam uma vez |
+| `divi-forms.js` | Inferido pelo DOM após o envio | um `.et_pb_contact_form_container` exibe `.et-pb-contact-message.et_pb_success_message` depois que a resposta do Divi removeu `form.et_pb_contact_form`, sem `.et_pb_contact_error_meesage` (a grafia do Divi) nem `.et_contact_error`; uma vez por nó de mensagem |
+| `elementor-forms.js` | Evento de sucesso nativo | `submit_success` do jQuery em `document` a partir de um `form.elementor-form` que tenha um ID, um nome diferente de `New Form` ou um `data-id` de widget; cada evento contado uma vez |
+| `fluent-forms.js` | Evento de sucesso nativo | `fluentform_submission_success` do jQuery carregando um formulário Fluent e um objeto `response`; uma vez por objeto de resposta e formulário, já que o Fluent envia um sucesso por três eventos |
+| `formidable-forms.js` | Evento de sucesso nativo (AJAX); inferido pelo DOM após o envio (não AJAX) | `frmFormComplete` / `frmBeforeFormRedirect` do jQuery, uma vez por objeto de resposta; não AJAX: um envio deixa um marcador no sessionStorage na saída da página e, em até 60 s, a página seguinte mostra `.frm_message` em `#frm_form_<id>_container`, ou uma mudança de caminho no mesmo site com o formulário sumido, sem marcadores `.frm_error` / `.frm_blank_field` |
+| `forminator.js` | Evento de sucesso nativo (AJAX); inferido pelo DOM após o envio (não AJAX) | `forminator:form:submit:success` do jQuery a partir de um `form.forminator-custom-form`, cada evento contado uma vez; não AJAX: um `.forminator-response-message.forminator-success` visível dentro de um formulário sem `forminator_ajax` na página retornada, uma vez por formulário |
+| `framer-forms.js` | Inferido pelo DOM após o envio | requisição de formulário do próprio Framer: cada resposta OK a um POST `fetch` para `api.framer.com/forms/v1/forms/<id>/submit` dispara uma vez (o snippet envolve `window.fetch`, então precisa carregar antes do envio); um `submit` na fase de captura, ou Enter em um formulário Framer válido, nos 60 s anteriores só fornece o `form_name`, deixado vazio quando vários formulários estão pendentes |
+| `gravity-forms.js` | Evento de sucesso nativo; inferido pelo DOM após o envio (builds sem `gform.utils`) | resultado de `gform/ajax/post_ajax_submission` com `success`, `is_valid`, `submission_type` `submit`, `is_spam` falso e um `entry_id` positivo, uma vez por formulário e ID de entrada (o snippet converte envios não AJAX e em iframe para o AJAX do Gravity); builds mais antigos: envio ou clique em `gform_submit_button_`, depois `gform_confirmation_loaded` do jQuery, o postback do iframe AJAX ou um `gform_confirmation_message_<id>` visível, ou, após um reload, a confirmação desse formulário em até 60 s sem erros de validação; uma vez por tentativa |
+| `hubspot-forms.js` | Evento de sucesso nativo | para formulários do editor atual, o evento de DOM `hs-form-event:on-submission:success` do HubSpot, contado apenas quando `HubSpotFormsV4.getFormFromEvent` retorna o formulário e a instância que o evento nomeia, uma vez por ID de conversão do HubSpot; para formulários do editor legado (v2.js `hbspt.forms.create`), uma mensagem `hsFormCallback` com `onFormSubmitted` postada da própria janela da página, nunca `onFormSubmit`, que também dispara para envios que depois falham. Envia apenas `form_id`. Formulários legados em um iframe de origem cruzada não são contados. Envios que o filtro de bots do HubSpot classifica como Spam ainda disparam o evento de sucesso do HubSpot, então contam |
+| `jotform.js` | Evento de sucesso nativo | postMessage `{action: 'submission-completed', formID}` de `https://form.jotform.com` ou `https://submit.jotform.com`, aceito apenas de um iframe na página cujo endereço `form.jotform.com/<id>` corresponda ao ID do formulário; uma vez por iframe até a página recarregar. Cobre os embeds de iframe e de script, não o embed de código-fonte completo |
+| `ninja-forms.js` | Evento de sucesso nativo | `submit:response` do canal Radio `forms` com `errors` vazio, sem `halt`, um `form_id` igual ao do callback e um ID de entrada salva (`actions.save.sub_id`, então o formulário precisa da ação Record Submission); uma vez por ID de entrada, sem fallback de DOM |
+| `squarespace-forms.js` | Inferido pelo DOM após o envio | envio em um bloco Form do Squarespace 7.1 (`form.react-form-contents`), depois o primeiro entre um marcador de sucesso que não estava visível quando a tentativa começou (`react-form-contents--submitted`, uma mensagem `.form-submission-text` ou a classe `success` do botão), ou uma resposta 2xx à requisição `/api/form/SaveFormSubmission` do próprio Squarespace, lida pelo resource timing (Chromium e Firefox expõem o status, o Safari não) e creditada apenas quando nenhum outro formulário foi enviado em torno dela, ou qualquer um desses quando um formulário de redirecionamento deixa a página; nunca em um 400 ou 401, num campo anti-spam preenchido ou num salvamento que não consegue amarrar a um formulário; uma vez por formulário por visualização de página. Formulários em lightbox, formulários 7.0 e formulários de comércio e de membros não são cobertos |
+| `tally.js` | Evento de sucesso nativo | postMessage `Tally.FormSubmitted` de `https://tally.so`, aceito apenas de um iframe `tally.so/embed`, `/r` ou `/popup` carregado para o mesmo ID de formulário, com um `id` de envio e um array `fields`; uma vez por formulário e ID de envio |
+| `typeform.js` | Evento de sucesso nativo | postMessage `form-submit` de uma origem https `typeform.com` carregando `formId` e `responseId`, aceito apenas de um iframe do Typeform na página cujo endereço `/to/<formId>` corresponda; uma vez por formulário e ID de resposta |
+| `webflow-forms.js` | Inferido pelo DOM após o envio | envio em um formulário dentro de `.w-form`, depois, em até 30 s, `.w-form-done` fica visível, ou o próprio estado de formulário do Webflow mostra um redirecionamento com `success === true` (checado no `ajaxComplete` do jQuery); um `.w-form-fail` recém-exibido ou o timeout cancela, e um novo envio substitui a observação pendente |
+| `wix-forms.js` | Inferido pelo DOM após o envio | clique no `[data-hook="submit-button"]` de um formulário Wix atual e, em até 60 s, a própria mensagem de agradecimento do Wix (`[data-hook="submit-form-success-message"]`) é adicionada dentro desse formulário; um segundo clique renova a mesma observação. Formulários de contato Wix mais antigos e formulários configurados para redirecionar após o envio não são cobertos |
+| `wix-scheduling.js` | Evento de sucesso nativo | `Purchase` do fluxo de analytics do site Wix (`window.wixDevelopersAnalytics.register`) na página de Agradecimento, contado apenas quando o `catalogReference.appId` de um item é o Wix Bookings (`13d21c63-b5ec-5912-8397-c3a5ddb27a97`), para que pedidos do Wix Stores na mesma página não contem; uma vez por ID de pedido, enviado como `booking_id`. O Wix não reproduz o evento para um listener tardio, então carregue o snippet em todas as páginas. O Wix o envia alguns segundos depois do carregamento da página de Agradecimento (de 3 a 13,5 segundos nos testes), então um visitante que sair antes não é contado |
+| `wpforms.js` | Evento de sucesso nativo (AJAX); inferido pelo DOM após o envio (não AJAX) | `wpformsAjaxSubmitSuccess` do jQuery seguido de um novo nó `#wpforms-confirmation-<id>` (uma vez por nó), ou `wpformsAjaxSubmitBeforeRedirect`; não AJAX: sair da página em até 10 s do envio sem erros de validação no cliente grava um marcador no sessionStorage e, em até 120 s, a página seguinte mostra `#wpforms-confirmation-<id>` ou um caminho diferente, sem marcadores `.wpforms-error` / `[aria-invalid]` |
+| `ws-form.js` | Evento de sucesso nativo | `wsf-submit-success` do jQuery em um `form.wsf-form` com ID numérico de formulário; repetições para o mesmo formulário e instância em até 2 s contam uma vez |
+| `phone-click.js` | Melhor esforço baseado em envio/clique | clique em um `a[href^="tel:"]` (intenção de ligação, não uma ligação concluída) |
+| `file-download.js` | Melhor esforço baseado em envio/clique | clique em um link para uma extensão de arquivo baixável |
+| `thank-you-page.js` | Inferido pelo DOM após o envio | o caminho da página começa com um caminho de confirmação configurado; uma atualização ou um retorno por voltar/avançar a ele não é contado de novo, a menos que `COUNT_EVERY_VIEW` seja true |
+| `generic-ajax-form.js` | Inferido pelo DOM após o envio | uma mensagem de sucesso aparece em até 7 s do envio, sem nenhum erro de validação visível |
 
-**Acuity note.** Acuity Scheduling needs both of its files, because half the code goes inside Acuity. Acuity tells the page nothing about a booking. What it offers is a Custom Conversion Tracking field, and it runs whatever is pasted there after each booking, inside a sandbox frame on `conversion-tracking-sandbox.acuityinnovation.com`.
+**Nota sobre o Acuity.** O Acuity Scheduling precisa dos dois arquivos, porque metade do código vai dentro do Acuity. O Acuity não conta nada à página sobre um agendamento. O que ele oferece é um campo de Custom Conversion Tracking e executa o que for colado ali depois de cada agendamento, dentro de um frame sandbox em `conversion-tracking-sandbox.acuityinnovation.com`.
 
-1. Paste `acuity-scheduling-field.html` into that field in Acuity (Integrations, then Custom Conversion Tracking), and put your own website address in `SITES`, or nothing counts. Acuity keeps about 2 KB in the field, and this file is about 1.3 KB.
-2. Install `acuity-scheduling.js` on the site, or import its GTM recipe.
+1. Cole `acuity-scheduling-field.html` nesse campo no Acuity (Integrations, depois Custom Conversion Tracking) e coloque o endereço do seu próprio site em `SITES`, ou nada conta. O Acuity guarda cerca de 2 KB no campo, e este arquivo tem cerca de 1,3 KB.
+2. Instale `acuity-scheduling.js` no site, ou importe a receita de GTM dele.
 
-The field snippet posts `%id%`, `%type%`, `%appointmentType%` and `%price%` to the site's own address, and never reads the visitor's name, email or phone. The listener accepts only HTTPS `acuityinnovation.com` frames inside the page, once per appointment ID. Reschedules never count. Package and gift certificate purchases fire too, so add `acuity_type` equals `appointment` to the trigger to count only bookings. `appointment_type` is the business's own name for the service, so if it names a health service, don't forward it to ad platforms. It passed a live check on 15 Oct 2026 with two real bookings made by hand, because Acuity's booking form has reCAPTCHA, and a refused email counted nothing.
+O snippet de campo posta `%id%`, `%type%`, `%appointmentType%` e `%price%` para o próprio endereço do site e nunca lê o nome, o e-mail nem o telefone do visitante. O listener aceita apenas frames HTTPS `acuityinnovation.com` dentro da página, uma vez por ID de agendamento. Reagendamentos nunca contam. Compras de pacotes e vales-presente também disparam, então adicione `acuity_type` igual a `appointment` ao gatilho para contar apenas agendamentos. O `appointment_type` é o nome que a própria empresa dá ao serviço, então, se ele nomear um serviço de saúde, não o encaminhe às plataformas de anúncios. Passou numa checagem ao vivo em 15 de out. de 2026 com dois agendamentos reais feitos à mão, porque o formulário de agendamento do Acuity tem reCAPTCHA, e um e-mail recusado não contou nada.
 
-**Jotform note.** Use one method per form, either the thank-you redirect with `thank-you-page.js` or this snippet, never both. This snippet covers Jotform's iframe and script embeds, where Jotform sends the page a completion message, and passed live checks on both, including a submission Jotform's validation rejected. It doesn't cover the full source-code embed, which sends no such message, so use the redirect there. Payment, multi-page, save-and-continue and captcha forms are untested, so prefer the redirect for those too.
+**Nota sobre o Jotform.** Use um método por formulário, ou o redirecionamento para agradecimento com `thank-you-page.js`, ou este snippet, nunca os dois. Este snippet cobre os embeds de iframe e de script do Jotform, em que o Jotform envia à página uma mensagem de conclusão, e passou em checagens ao vivo em ambos, inclusive num envio que a validação do Jotform rejeitou. Ele não cobre o embed de código-fonte completo, que não envia essa mensagem, então use o redirecionamento ali. Formulários com pagamento, de várias páginas, de salvar e continuar e com captcha não foram testados, então prefira o redirecionamento para esses também.
 
-**PII note for `phone-click.js`.** It pushes the clicked number (`phone_number`) and the link text (`link_text`) to the dataLayer, and any tag can forward those. That is fine for a business's own published numbers. If a page shows visitor-specific numbers (an account page, a "your rep" number pulled from a CRM), remove those two fields from the push before installing.
+**Nota de PII sobre o `phone-click.js`.** Ele envia o número clicado (`phone_number`) e o texto do link (`link_text`) para o dataLayer, e qualquer tag pode encaminhá-los. Isso é aceitável para os números publicados da própria empresa. Se uma página mostra números específicos do visitante (uma página de conta, um número do "seu representante" vindo de um CRM), remova esses dois campos do envio antes de instalar.
 
-## Verifying a snippet works
+## Verificando se um snippet funciona
 
-Open the browser console on the page carrying the form, submit a test entry, and run `window.dataLayer.filter(e => e.event === 'THE_EVENT_NAME')`, substituting the event this snippet pushes (listed above). Do not filter on `includes('submit')`: it silently misses every non-form moment, including bookings, phone clicks, downloads and thank-you pages. The tool's event should appear exactly once per submission. Two installs of the same snippet (pasted in the head AND imported into GTM, for example) share one guard, so they don't double fire. A double entry has a few possible causes, such as two detectors under different names, the tool sending the same success message twice, or a separate listener for the same form. If two detectors are listening, remove one.
+Abra o console do navegador na página que tem o formulário, envie uma entrada de teste e rode `window.dataLayer.filter(e => e.event === 'THE_EVENT_NAME')`, substituindo pelo evento que este snippet envia (listado acima). Não filtre por `includes('submit')`: isso silenciosamente deixa passar todo momento que não seja formulário, inclusive agendamentos, cliques em telefone, downloads e páginas de agradecimento. O evento da ferramenta deve aparecer exatamente uma vez por envio. Duas instalações do mesmo snippet (colado no head E importado no GTM, por exemplo) compartilham uma única proteção, então não disparam em dobro. Uma entrada dupla tem algumas causas possíveis, como dois detectores com nomes diferentes, a ferramenta enviando a mesma mensagem de sucesso duas vezes ou um listener separado para o mesmo formulário. Se dois detectores estão escutando, remova um.
 
-The same detectors also ship, under different names, in the ConversionKit toolkit this skill adapts. Install them from one source only, or a site running both can count conversions twice.
+Os mesmos detectores também são distribuídos, com outros nomes, no toolkit ConversionKit que esta skill adapta. Instale-os a partir de uma única fonte, ou um site rodando as duas pode contar conversões em dobro.
 
 ---
 
-*The detection snippets and GTM recipes in this skill are adapted from the open-source [ConversionKit conversion-tracking toolkit](https://github.com/ConversionKit/conversion-tracking) (MIT), maintained by the team behind Converly ◆, a Verified Partner of this repository. That team contributed them here under the same MIT license, with neutral naming.*
+*Os snippets de detecção e as receitas de GTM desta skill são adaptados do [toolkit de rastreamento de conversões ConversionKit](https://github.com/ConversionKit/conversion-tracking), de código aberto (MIT), mantido pela equipe por trás da Converly ◆, um Verified Partner deste repositório. Essa equipe os contribuiu aqui sob a mesma licença MIT, com nomenclatura neutra.*

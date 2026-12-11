@@ -1,128 +1,128 @@
-# Fact Consistency: Do Your Own Sources Agree?
+# Consistência de fatos: as suas próprias fontes concordam entre si?
 
-[Answer accuracy](answer-accuracy.md) starts from what an assistant said and traces it back. This check starts from your side. When two of your own pages state a fact differently, an assistant can quote either one, and so can the chat or support bot on your own site. Fix those conflicts first and a whole class of "false" and "stale" verdicts disappears before you run a single prompt.
+A [precisão das respostas](answer-accuracy.md) parte do que um assistente disse e rastreia de volta. Esta checagem parte do seu lado. Quando duas das suas próprias páginas declaram um fato de formas diferentes, um assistente pode citar qualquer uma delas, e o bot de chat ou de suporte do seu próprio site também. Conserte esses conflitos primeiro e uma classe inteira de vereditos "falso" e "defasado" desaparece antes de você rodar um único prompt.
 
-It is also how you build the first claims ledger, the list the claim-drift loop in **marketing-loops** checks each product change against.
+É também como se constrói o primeiro registro de afirmações (claims ledger), a lista contra a qual o loop de claim-drift de **marketing-loops** confere cada mudança de produto.
 
-## Contents
-- [When to run it](#when-to-run-it)
-- [1. Pick the facts](#1-pick-the-facts)
-- [2. List every surface that states them](#2-list-every-surface-that-states-them)
-- [3. Quote, don't paraphrase](#3-quote-dont-paraphrase)
-- [4. Compare and classify](#4-compare-and-classify)
-- [5. Name a source of truth and an owner](#5-name-a-source-of-truth-and-an-owner)
-- [6. Ask your own AI surfaces](#6-ask-your-own-ai-surfaces)
-- [7. Fix in order](#7-fix-in-order)
-- [Report](#report)
-- [Example](#example)
+## Conteúdo
+- [Quando rodar](#quando-rodar)
+- [1. Escolha os fatos](#1-escolha-os-fatos)
+- [2. Liste todas as superfícies que os declaram](#2-liste-todas-as-superfícies-que-os-declaram)
+- [3. Cite, não parafraseie](#3-cite-não-parafraseie)
+- [4. Compare e classifique](#4-compare-e-classifique)
+- [5. Nomeie uma fonte de verdade e um responsável](#5-nomeie-uma-fonte-de-verdade-e-um-responsável)
+- [6. Pergunte às suas próprias superfícies de IA](#6-pergunte-às-suas-próprias-superfícies-de-ia)
+- [7. Conserte em ordem](#7-conserte-em-ordem)
+- [Relatório](#relatório)
+- [Exemplo](#exemplo)
 
-## When to run it
+## Quando rodar
 
-- Before the first answer-accuracy audit, so its fixes don't fight each other
-- After a pricing change, plan rename, rebrand, or retired feature
-- Before you launch or retrain an AI agent that answers from your site or docs (site chat, help-center bot, in-app assistant)
-- When sales hears a price, limit, or term from prospects that nobody recognizes
+- Antes da primeira auditoria de precisão das respostas, para que as correções dela não briguem entre si
+- Depois de uma mudança de preço, renomeação de plano, rebrand ou funcionalidade aposentada
+- Antes de lançar ou retreinar um agente de IA que responde a partir do seu site ou docs (chat do site, bot da central de ajuda, assistente dentro do app)
+- Quando o time de vendas ouve de prospects um preço, limite ou termo que ninguém reconhece
 
-## 1. Pick the facts
+## 1. Escolha os fatos
 
-Start with 10–20 facts that change a buying decision. Most of them sit in these families:
+Comece com 10 a 20 fatos que mudam uma decisão de compra. A maioria está nestas famílias:
 
-| Family | Examples |
+| Família | Exemplos |
 |---|---|
-| Price | Price per plan, billing unit (per seat, per workspace, usage), monthly vs. annual, currency |
-| Trial and free tier | Trial or pilot length, what it includes, whether a card is needed, free-plan limits |
-| Plans | Plan names, which features sit in which plan, usage limits, overage |
-| Integrations | The full list, and which ones are native, partner-built, or through a third-party connector |
-| Security and compliance | Certifications and their type (SOC 2 Type I vs. Type II), SSO and which plan has it, data residency, DPA |
-| Contract terms | Cancellation, notice period, refunds, auto-renewal, minimum term |
-| Setup | Implementation time, what the customer has to do, what support covers |
+| Preço | Preço por plano, unidade de cobrança (por usuário, por workspace, por uso), mensal vs. anual, moeda |
+| Trial e plano gratuito | Duração do trial ou do piloto, o que inclui, se exige cartão, limites do plano gratuito |
+| Planos | Nomes dos planos, quais funcionalidades ficam em qual plano, limites de uso, excedente |
+| Integrações | A lista completa, e quais são nativas, feitas por parceiros ou via conector de terceiros |
+| Segurança e compliance | Certificações e o tipo delas (SOC 2 Tipo I vs. Tipo II), SSO e qual plano o tem, residência de dados, DPA |
+| Termos do contrato | Cancelamento, prazo de aviso, reembolsos, renovação automática, prazo mínimo |
+| Implantação | Tempo de implementação, o que o cliente precisa fazer, o que o suporte cobre |
 
-## 2. List every surface that states them
+## 2. Liste todas as superfícies que os declaram
 
-- **Site pages**: pricing, plan comparison, FAQ, feature and integration pages, security or trust page, comparison and alternative pages, ad landing pages
-- **Docs and legal**: help center, API docs, changelog, terms, order form template, DPA
-- **Old content**: blog posts, launch announcements, and webinar pages that mention a price or limit
-- **Machine-readable copies**: Product/Offer JSON-LD (see **schema**), `llms.txt` or a pricing markdown file, an OKF bundle (see [okf.md](okf.md))
-- **AI surfaces you run**: site chat, help-center bot, in-app assistant, any public agent or MCP endpoint
-- **Profiles**: G2, Capterra, app marketplaces, Crunchbase, LinkedIn (see [positioning-and-consensus.md](positioning-and-consensus.md))
+- **Páginas do site**: preços, comparação de planos, FAQ, páginas de funcionalidades e de integrações, página de segurança ou de confiança, páginas de comparação e de alternativas, landing pages de anúncios
+- **Docs e jurídico**: central de ajuda, docs de API, changelog, termos, modelo de formulário de pedido, DPA
+- **Conteúdo antigo**: posts de blog, anúncios de lançamento e páginas de webinar que citam um preço ou limite
+- **Cópias legíveis por máquina**: JSON-LD de Product/Offer (veja **schema**), `llms.txt` ou um arquivo markdown de preços, um pacote OKF (veja [okf.md](okf.md))
+- **Superfícies de IA que você opera**: chat do site, bot da central de ajuda, assistente no app, qualquer agente público ou endpoint MCP
+- **Perfis**: G2, Capterra, marketplaces de apps, Crunchbase, LinkedIn (veja [positioning-and-consensus.md](positioning-and-consensus.md))
 
-Search your own domain for each fact's keywords (`site:yourdomain.com "free trial"`, plus your site search), since the stale copy is usually on a page nobody thinks of as a pricing page.
+Busque no seu próprio domínio as palavras-chave de cada fato (`site:yourdomain.com "free trial"`, mais a busca do seu site), já que a cópia defasada costuma estar em uma página que ninguém considera uma página de preços.
 
-## 3. Quote, don't paraphrase
+## 3. Cite, não parafraseie
 
-For each fact on each surface, record the exact sentence, the URL, and the date you read it. A paraphrase hides the difference: "from $49" and "$49 per seat, billed annually" summarize to the same thing and mean different prices.
+Para cada fato em cada superfície, registre a frase exata, a URL e a data em que você a leu. Uma paráfrase esconde a diferença: "a partir de US$ 49" e "US$ 49 por usuário, cobrado anualmente" se resumem à mesma coisa e significam preços diferentes.
 
-Read the served HTML text, not only the rendered page. A price that exists only in an image, a calculator, or a script is a finding in itself (see [agent-readiness.md](agent-readiness.md)). If a surface should state a fact and doesn't, record "not stated." Omissions are findings too.
+Leia o texto HTML servido, não só a página renderizada. Um preço que só existe em uma imagem, uma calculadora ou um script já é um achado por si só (veja [agent-readiness.md](agent-readiness.md)). Se uma superfície deveria declarar um fato e não declara, registre "não declarado". As omissões também são achados.
 
-## 4. Compare and classify
+## 4. Compare e classifique
 
-| Type | What it looks like |
+| Tipo | Como aparece |
 |---|---|
-| **Conflict** | Two values for one fact: a 14-day trial on the pricing page, 30 days in the FAQ |
-| **Stale** | An old value left behind: a retired plan name in a help article |
-| **Scope drift** | Same number, different condition: per seat vs. per workspace, monthly vs. annual billing, "SSO" with no plan named |
-| **Omission** | A list that drops items: the integrations page lists five CRMs, the docs list four |
-| **Absolute vs. qualified** | Marketing says "cancel anytime," the terms require 30 days' notice |
-| **Unsupported** | A claim no source of truth backs: a certification on a landing page but not on the trust page |
-| **Machine vs. human** | The JSON-LD or `llms.txt` price differs from the visible price |
+| **Conflito** | Dois valores para um mesmo fato: um trial de 14 dias na página de preços, 30 dias no FAQ |
+| **Defasado** | Um valor antigo deixado para trás: o nome de um plano aposentado em um artigo de ajuda |
+| **Deriva de escopo** | Mesmo número, condição diferente: por usuário vs. por workspace, cobrança mensal vs. anual, "SSO" sem plano nomeado |
+| **Omissão** | Uma lista que deixa itens de fora: a página de integrações lista cinco CRMs, os docs listam quatro |
+| **Absoluto vs. qualificado** | O marketing diz "cancele quando quiser", os termos exigem 30 dias de aviso |
+| **Sem sustentação** | Uma afirmação que nenhuma fonte de verdade apoia: uma certificação em uma landing page, mas não na página de confiança |
+| **Máquina vs. humano** | O preço do JSON-LD ou do `llms.txt` difere do preço visível |
 
-## 5. Name a source of truth and an owner
+## 5. Nomeie uma fonte de verdade e um responsável
 
-Marketing copy is a copy of a fact, not its source. For each fact, write down where the real value lives and who can change it:
+O texto de marketing é uma cópia de um fato, não a fonte dele. Para cada fato, anote onde mora o valor real e quem pode alterá-lo:
 
-| Fact | Usual source of truth | Usual owner |
+| Fato | Fonte de verdade usual | Responsável usual |
 |---|---|---|
-| Price, billing unit, limits | Billing system or pricing config | Product or finance |
-| Contract terms | Terms and order form | Legal |
-| Certifications, SSO, data residency | Trust page backed by the audit report | Security |
-| Features per plan, integrations | Product and docs | Product |
+| Preço, unidade de cobrança, limites | Sistema de cobrança ou configuração de preços | Produto ou financeiro |
+| Termos do contrato | Termos e formulário de pedido | Jurídico |
+| Certificações, SSO, residência de dados | Página de confiança respaldada pelo relatório de auditoria | Segurança |
+| Funcionalidades por plano, integrações | Produto e docs | Produto |
 
-Then keep the result as a claims ledger:
+Depois mantenha o resultado como um registro de afirmações:
 
-| Fact | Value | Source of truth | Owner | Surfaces that state it | Status |
+| Fato | Valor | Fonte de verdade | Responsável | Superfícies que o declaram | Status |
 |---|---|---|---|---|---|
-| Trial length | 14 days, no card | Billing config | Product | pricing, FAQ, help article, site chat | FAQ says 30 days: fix |
+| Duração do trial | 14 dias, sem cartão | Configuração de cobrança | Produto | preços, FAQ, artigo de ajuda, chat do site | O FAQ diz 30 dias: corrigir |
 
-## 6. Ask your own AI surfaces
+## 6. Pergunte às suas próprias superfícies de IA
 
-Comparing pages with each other catches conflicts. It doesn't catch a fact that never got into the bot's knowledge, because nothing disagrees with it. So ask each AI surface you run the buyer's questions directly, and log the answers with the verdicts in [answer-accuracy.md](answer-accuracy.md).
+Comparar páginas entre si pega conflitos. Não pega um fato que nunca entrou no conhecimento do bot, porque nada o contradiz. Então faça a cada superfície de IA que você opera as perguntas dos compradores diretamente e registre as respostas com os vereditos de [answer-accuracy.md](answer-accuracy.md).
 
-- **Ask list questions and yes/no questions.** "Which CRMs do you integrate with?" can drop an item that "Do you integrate with [a specific CRM]?" gets right. Retrieval often answers the narrow question and misses the item in the broad one.
-- **Ask for the qualifier.** "Can I cancel anytime? Is there a notice period?" shows whether the bot carries the terms or only the marketing line.
-- **Ask how buyers phrase it.** "Is there a pilot?", "Can I try it first?", and "Do you have a free trial?" may pull different pages.
-- **Run each question several times**, and again after every re-index. One clean answer proves little.
+- **Faça perguntas de lista e perguntas de sim/não.** "Com quais CRMs vocês integram?" pode deixar de fora um item que "Vocês integram com [um CRM específico]?" acerta. A recuperação costuma responder à pergunta estreita e perder o item na pergunta ampla.
+- **Peça o qualificador.** "Posso cancelar quando quiser? Há prazo de aviso?" mostra se o bot carrega os termos ou só a frase de marketing.
+- **Pergunte do jeito que os compradores falam.** "Existe um piloto?", "Posso testar antes?" e "Vocês têm um trial gratuito?" podem puxar páginas diferentes.
+- **Rode cada pergunta várias vezes**, e de novo após cada reindexação. Uma resposta limpa prova pouco.
 
-## 7. Fix in order
+## 7. Conserte em ordem
 
-Rate each mismatch with the severity scale in [answer-accuracy.md](answer-accuracy.md), then fix from the source outward:
+Classifique cada divergência com a escala de gravidade de [answer-accuracy.md](answer-accuracy.md) e conserte da fonte para fora:
 
-1. **Confirm the source of truth.** If legal and billing disagree, that is a decision for them, not a copy edit.
-2. **Pages buyers and crawlers hit most**: pricing, plan comparison, FAQ, security page.
-3. **Machine-readable copies**: structured data, `llms.txt`, feeds.
-4. **Old content**: update the fact with a date, or redirect the page if it has no other job.
-5. **AI surfaces you run**: re-sync or re-index, then ask the same questions again.
-6. **Profiles and directories**, then factual correction requests to third parties.
+1. **Confirme a fonte de verdade.** Se o jurídico e a cobrança discordam, isso é uma decisão deles, não uma edição de texto.
+2. **Páginas que compradores e crawlers mais acessam**: preços, comparação de planos, FAQ, página de segurança.
+3. **Cópias legíveis por máquina**: dados estruturados, `llms.txt`, feeds.
+4. **Conteúdo antigo**: atualize o fato com uma data, ou redirecione a página se ela não tem outra função.
+5. **Superfícies de IA que você opera**: ressincronize ou reindexe e depois faça as mesmas perguntas de novo.
+6. **Perfis e diretórios**, depois pedidos de correção factual a terceiros.
 
-Price, contract, and compliance wording goes to the owner for sign-off before it ships. Don't fix a conflict by deleting the fact everywhere. A missing fact gets filled from someone else's page, often an older one.
+A redação de preço, contrato e compliance vai ao responsável para aprovação antes de ir ao ar. Não resolva um conflito apagando o fato em todo lugar. Um fato ausente é preenchido a partir da página de outra pessoa, muitas vezes uma mais antiga.
 
-## Report
+## Relatório
 
-1. The facts checked, the surfaces read, and the capture date
-2. Mismatches by type and severity, each with both quotes and URLs
-3. The claims ledger, with a source of truth and owner per fact
-4. AI-surface answers that disagreed with the ledger, with the question wording
-5. The fix list in order, with the exact replacement sentence for each page
-6. What couldn't be checked (gated pages, PDFs behind a form, a bot you can't query)
+1. Os fatos checados, as superfícies lidas e a data da captura
+2. As divergências por tipo e gravidade, cada uma com as duas citações e as URLs
+3. O registro de afirmações, com uma fonte de verdade e um responsável por fato
+4. As respostas das superfícies de IA que discordaram do registro, com a redação da pergunta
+5. A lista de correções em ordem, com a frase exata de substituição para cada página
+6. O que não pôde ser checado (páginas fechadas, PDFs atrás de formulário, um bot que você não consegue consultar)
 
-## Example
+## Exemplo
 
-Northwind Forms (a fictional form builder) checks four facts across its site and support bot:
+A Northwind Forms (um construtor de formulários fictício) confere quatro fatos no site e no bot de suporte:
 
-| Fact | Pricing page | Elsewhere on the site | Support bot | Type |
+| Fato | Página de preços | Em outro lugar do site | Bot de suporte | Tipo |
 |---|---|---|---|---|
-| Trial | "14-day free trial" | FAQ: "Try free for 30 days" | "30 days" | Conflict; the bot follows the FAQ |
-| SSO | Business plan only | Security page: "SSO on all paid plans" | "Yes" (no plan named) | Conflict and scope drift |
-| Integrations | Lists 6 | Help center lists 5, no spreadsheet sync | The list question gets 5; asked about spreadsheet sync directly, it says yes | Omission |
-| Cancellation | "Cancel anytime" | Terms: 30 days' notice on annual plans | "Cancel anytime" | Absolute vs. qualified |
+| Trial | "14 dias de teste grátis" | FAQ: "Teste grátis por 30 dias" | "30 dias" | Conflito; o bot segue o FAQ |
+| SSO | Apenas o plano Business | Página de segurança: "SSO em todos os planos pagos" | "Sim" (sem plano nomeado) | Conflito e deriva de escopo |
+| Integrações | Lista 6 | A central de ajuda lista 5, sem sincronização de planilhas | A pergunta de lista recebe 5; perguntado diretamente sobre a sincronização de planilhas, diz que sim | Omissão |
+| Cancelamento | "Cancele quando quiser" | Termos: 30 dias de aviso nos planos anuais | "Cancele quando quiser" | Absoluto vs. qualificado |
 
-Billing config says 14 days, so the FAQ changes first and the bot is re-indexed and asked again. The SSO line on the security page goes to the security owner. The cancellation copy goes to legal with the terms quoted next to it.
+A configuração de cobrança diz 14 dias, então o FAQ muda primeiro, e o bot é reindexado e questionado de novo. A linha de SSO da página de segurança vai para o responsável de segurança. O texto de cancelamento vai para o jurídico com os termos citados ao lado.

@@ -1,62 +1,62 @@
-# Finding What Moved the Curve
+# Descobrir o que Moveu a Curva
 
-Stage 7 in full. It needs no new data, only the two spine files, and it runs through `scripts/teardown.mjs moves`. It shows which moves lined up with growth speeding up. It can't show which moves caused it.
+A etapa 7 por completo. Não precisa de dados novos, apenas dos dois arquivos da espinha dorsal, e roda por `scripts/teardown.mjs moves`. Mostra quais movimentos coincidiram com a aceleração do crescimento. Não consegue mostrar quais movimentos a causaram.
 
-## Contents
-- Inputs
-- What the script computes
-- Reading the output
-- Confounders to name
+## Conteúdo
+- Entradas
+- O que o script calcula
+- Lendo a saída
+- Fatores de confusão a citar
 
 ---
 
-## Inputs
+## Entradas
 
-**`moves.csv`**, one row per dated move:
+**`moves.csv`**, uma linha por movimento datado:
 
-| Column | Values |
+| Coluna | Valores |
 |---|---|
-| `date` | `YYYY-MM-DD` (use the 1st of the month if only the month is known) |
+| `date` | `YYYY-MM-DD` (use o dia 1º do mês se só o mês for conhecido) |
 | `channel` | search, ai, paid, x, youtube, tiktok, instagram, linkedin, reddit, creators, sponsorship, pr, events, product-loop, referral, pricing, lifecycle, sales, infrastructure, hiring, launch |
 | `kind` | launch, raise, founder-post, creator-video, ad-start, sponsorship, loop-first-seen, page-family, subdomain, tool-added, positioning-change, pricing-change, content-format, review-spike, reported-claim, hire |
-| `move` | One line: what happened |
-| `reach` | Views, likes, or score, if any |
-| `link` | The evidence URL |
-| `evidence` | Observed or Inferred |
+| `move` | Uma linha: o que aconteceu |
+| `reach` | Visualizações, curtidas ou pontuação, se houver |
+| `link` | A URL da evidência |
+| `evidence` | Observed ou Inferred |
 
-**`traffic.csv`**: `month,visits,brand_searches`, one row per month, from one vendor for the whole series. Leave `brand_searches` blank if you don't have it. Blank cells and missing months are treated as gaps, never as zero, and a month listed twice is an error.
+**`traffic.csv`**: `month,visits,brand_searches`, uma linha por mês, de um único fornecedor para toda a série. Deixe `brand_searches` em branco se não tiver. Células em branco e meses ausentes são tratados como lacunas, nunca como zero, e um mês listado duas vezes é um erro.
 
-## What the Script Computes
+## O que o Script Calcula
 
 ```bash
 node scripts/teardown.mjs moves --moves moves.csv --traffic traffic.csv --out moves-vs-growth.csv
 ```
 
-- **Growth:** month-over-month change in visits (and brand searches), in percent.
-- **Clusters:** a move within 42 days of the previous one joins its cluster. Credit goes to the cluster as a whole.
-- **Lift per cluster:** average growth over the three months starting with the cluster's month, minus the average over the three months before, in percentage points. Calculated for visits and brand searches separately. It needs all six months: a cluster near either end of the series, or next to a gap, gets no lift rather than a partial one.
-- **Top clusters:** the three with the largest visit lift.
-- **Leading channel:** for each channel, Spearman rank correlation between its monthly move count and growth in the same month, one month later, and two months later. Under 18 months of data or under 6 moves on the channel, the script returns "too few to call" instead.
+- **Crescimento:** variação mês a mês nas visitas (e nas buscas pela marca), em percentual.
+- **Clusters:** um movimento a até 42 dias do anterior entra no cluster dele. O crédito vai para o cluster como um todo.
+- **Lift por cluster:** crescimento médio nos três meses a partir do mês do cluster, menos a média dos três meses anteriores, em pontos percentuais. Calculado separadamente para visitas e buscas pela marca. Precisa dos seis meses completos: um cluster perto de qualquer ponta da série, ou ao lado de uma lacuna, fica sem lift em vez de ter um lift parcial.
+- **Principais clusters:** os três com maior lift de visitas.
+- **Canal líder:** para cada canal, correlação de postos de Spearman entre a contagem mensal de movimentos dele e o crescimento no mesmo mês, um mês depois e dois meses depois. Com menos de 18 meses de dados ou menos de 6 movimentos no canal, o script devolve "poucos dados para concluir".
 
-Output is JSON: `clusters`, `top`, and `leading`. `--out` also writes the clusters as CSV.
+A saída é JSON: `clusters`, `top` e `leading`. O `--out` também grava os clusters em CSV.
 
-## Reading the Output
+## Lendo a Saída
 
-- **Top clusters:** name every move in each. The lift is Observed, as numbers. The claim that the moves drove it is Inferred.
-- **Leading channel:** a channel whose activity correlates with growth one or two months later is a lead worth testing, not a finding. Monthly data and overlapping moves make it weak evidence.
-- **Visits vs brand searches:**
-  - Brand searches up, visits flat → the move created demand that arrived some other way (direct, AI answers, word of mouth).
-  - Visits up, brand searches flat → look at non-brand search pages or paid.
-  - Both up → demand and capture moved together, which is typical after a launch or a viral moment.
-- **High reach, no lift:** posts or campaigns that spread widely and moved nothing. They're good candidates for the plays-to-skip list.
-- **Before vs after the inflection:** moves that started before it are stronger candidates than moves that started after, which may be a result of growth (more budget, more hires).
+- **Principais clusters:** nomeie cada movimento de cada um. O lift é Observado, como números. A afirmação de que os movimentos o causaram é Inferida.
+- **Canal líder:** um canal cuja atividade se correlaciona com o crescimento um ou dois meses depois é uma pista que vale testar, não um achado. Dados mensais e movimentos sobrepostos tornam a evidência fraca.
+- **Visitas vs. buscas pela marca:**
+  - Buscas pela marca em alta, visitas estáveis → o movimento criou demanda que chegou por outro caminho (direto, respostas de IA, boca a boca).
+  - Visitas em alta, buscas pela marca estáveis → olhe para as páginas de busca não marca ou para o pago.
+  - Ambas em alta → demanda e captura se moveram juntas, o que é típico depois de um lançamento ou de um momento viral.
+- **Alto alcance, sem lift:** posts ou campanhas que se espalharam amplamente e não moveram nada. São bons candidatos para a lista de plays a descartar.
+- **Antes vs. depois da inflexão:** movimentos que começaram antes dela são candidatos mais fortes do que os que começaram depois, que podem ser resultado do crescimento (mais orçamento, mais contratações).
 
-## Confounders to Name
+## Fatores de Confusão a Citar
 
-Every report of lift lists the ones that apply:
+Todo relato de lift lista os que se aplicam:
 
-- A funding round or press wave in the same months
-- A category-wide surge (check the curves of two peers with the same vendor)
-- Seasonality (compare the same month a year earlier)
-- A vendor estimate change (a sudden jump across many domains at once)
-- A domain move, a redesign, or a big site migration
+- Uma rodada de investimento ou onda de imprensa nos mesmos meses
+- Uma alta de toda a categoria (confira as curvas de dois pares com o mesmo fornecedor)
+- Sazonalidade (compare com o mesmo mês um ano antes)
+- Uma mudança na estimativa do fornecedor (um salto repentino em muitos domínios ao mesmo tempo)
+- Uma troca de domínio, um redesign ou uma grande migração do site

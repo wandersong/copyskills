@@ -1,97 +1,97 @@
-# Prompt Portfolio Design
+# Desenho do portfólio de prompts
 
-Which prompts you track decides what your AI visibility numbers mean. A portfolio stuffed with glossary questions will report healthy visibility while you lose every shortlist. This reference covers how to choose prompts, group them, version them, and how often to run them, including the multi-turn buying conversations single prompts miss.
+Os prompts que você acompanha decidem o que significam os seus números de visibilidade em IA. Um portfólio entupido de perguntas de glossário vai reportar uma visibilidade saudável enquanto você perde todas as shortlists. Esta referência cobre como escolher os prompts, agrupá-los, versioná-los e com que frequência rodá-los, incluindo as conversas de compra com várias interações que prompts isolados perdem.
 
-## Start with the measurement question
+## Comece pela pergunta de medição
 
-Write down the decision the numbers will drive before choosing a single prompt. "Are we on the shortlist for mid-market [category] buyers in the US?" needs a different portfolio from "Did our docs rewrite fix how Claude describes our API limits?"
+Anote a decisão que os números vão orientar antes de escolher um único prompt. "Estamos na shortlist dos compradores de mercado médio de [categoria] nos EUA?" pede um portfólio diferente de "A reescrita dos nossos docs consertou como o Claude descreve os limites da nossa API?"
 
-## Build from real demand
+## Construa a partir da demanda real
 
-Use the words buyers actually type. In order of preference:
+Use as palavras que os compradores de fato digitam. Em ordem de preferência:
 
-1. Prompts buyers report directly (a "What did you ask the AI?" follow-up on your how-did-you-hear field, sales call notes)
-2. Prompt-demand data from a tracking tool, if you have it
-3. Customer research, support tickets, community threads, and sales objections
-4. Your search terms, rewritten as someone would phrase them to an assistant
+1. Prompts que os compradores relatam diretamente (uma pergunta de acompanhamento "O que você perguntou à IA?" no seu campo de como ficou sabendo, anotações de ligações de vendas)
+2. Dados de demanda de prompts de uma ferramenta de acompanhamento, se você tiver
+3. Pesquisa com clientes, tickets de suporte, tópicos de comunidades e objeções de vendas
+4. Os seus termos de busca, reescritos como alguém os formularia para um assistente
 
-Don't mechanically turn a keyword list into questions. "crm small business" and "What CRM should a 5-person agency use if we live in Gmail?" retrieve different sources.
+Não transforme mecanicamente uma lista de palavras-chave em perguntas. "crm pequena empresa" e "Que CRM uma agência de 5 pessoas deve usar se vivemos no Gmail?" recuperam fontes diferentes.
 
-## Cover the intent families
+## Cubra as famílias de intenção
 
-| Family | Example shape |
+| Família | Formato de exemplo |
 |---|---|
-| Category discovery | "What tools do teams use for [job]?" |
-| Problem and solution research | "How do I stop [problem]?" |
-| Comparisons and alternatives | "[You] vs [competitor]," "alternatives to [competitor]" |
-| Recommendations and "best for" | "Best [category] for [segment or constraint]" |
-| Trust, risk, and validation | "Is [you] legit?" "Does [you] have SOC 2?" |
-| Price, availability, compatibility, limits | "[You] pricing," "Does [you] work with [tool]?" |
-| Implementation and troubleshooting | "How do I set up [you] with [stack]?" |
-| Local, shopping, or regulated | Only when they apply to the business |
+| Descoberta de categoria | "Que ferramentas os times usam para [tarefa]?" |
+| Pesquisa de problema e solução | "Como eu faço para parar [problema]?" |
+| Comparações e alternativas | "[Você] vs [concorrente]", "alternativas a [concorrente]" |
+| Recomendações e "melhor para" | "Melhor [categoria] para [segmento ou restrição]" |
+| Confiança, risco e validação | "[Você] é confiável?" "[Você] tem SOC 2?" |
+| Preço, disponibilidade, compatibilidade, limites | "Preço do [você]", "[Você] funciona com [ferramenta]?" |
+| Implementação e solução de problemas | "Como eu configuro o [você] com [stack]?" |
+| Local, compras ou regulado | Somente quando se aplicam ao negócio |
 
-Weight families by business value. A citation for a definition question rarely sells anything; see the revenue filter in SKILL.md's audit step.
+Pese as famílias pelo valor para o negócio. Uma citação para uma pergunta de definição raramente vende alguma coisa; veja o filtro de receita na etapa de auditoria do SKILL.md.
 
-## Three cohorts
+## Três coortes
 
-| Cohort | Purpose | Rules |
+| Coorte | Finalidade | Regras |
 |---|---|---|
-| **Stable core** | Trend measurement | Changes rarely and only through versioning. This is the set you report on. |
-| **Exploratory** | Emerging demand, new segments, new competitors | Rotates freely. Promote prompts into the core when they prove valuable. |
-| **Diagnostic controls** | Known outcomes that tell you whether measurement drifted | Include prompts where you should always appear (your brand name) and never appear (an unrelated category). If those move, the tool or the engine changed, and your work had nothing to do with it. |
+| **Núcleo estável** | Medição de tendência | Muda raramente e só por versionamento. É o conjunto sobre o qual você reporta. |
+| **Exploratória** | Demanda emergente, novos segmentos, novos concorrentes | Gira livremente. Promova prompts ao núcleo quando provarem valor. |
+| **Controles de diagnóstico** | Resultados conhecidos que dizem se a medição derivou | Inclua prompts em que você deve sempre aparecer (o nome da sua marca) e nunca aparecer (uma categoria sem relação). Se eles se moverem, a ferramenta ou o mecanismo mudou, e o seu trabalho não teve nada a ver com isso. |
 
-Keep engines, markets, languages, and personas as separate configurations. A US English ChatGPT run and a German Gemini run are different measurements; see [multilingual-and-commerce.md](multilingual-and-commerce.md).
+Mantenha mecanismos, mercados, idiomas e personas como configurações separadas. Uma execução do ChatGPT em inglês dos EUA e uma do Gemini em alemão são medições diferentes; veja [multilingual-and-commerce.md](multilingual-and-commerce.md).
 
-Add paraphrase variants only where you need to measure wording sensitivity. Otherwise collapse variants of the same intent into one core prompt.
+Adicione variantes de paráfrase apenas onde precisar medir a sensibilidade à redação. Caso contrário, reúna as variantes da mesma intenção em um único prompt central.
 
-## How often to run
+## Com que frequência rodar
 
-Two regimes, depending on portfolio size:
+Dois regimes, conforme o tamanho do portfólio:
 
-- **A broad portfolio (hundreds of prompts):** once a day is usually enough. In Profound's comparison of 753 prompts across seven platforms over two weeks, once-daily visibility estimates landed within about two percentage points of running each prompt ten times a day (Profound, July 2026). Extra runs helped citation share more than visibility, and couldn't remove day-to-day platform drift. Composition mattered more than frequency.
-- **A small set (the 10–20 prompts of a DIY audit), short experiments, or citation-share precision:** run each prompt several times (3–5 per platform) and report the rate with its sample size, as the monitoring section in SKILL.md describes. With few prompts, one run per prompt is mostly noise.
+- **Um portfólio amplo (centenas de prompts):** uma vez por dia costuma bastar. Na comparação da Profound de 753 prompts em sete plataformas ao longo de duas semanas, as estimativas de visibilidade de uma execução diária ficaram a cerca de dois pontos percentuais de rodar cada prompt dez vezes por dia (Profound, julho de 2026). Execuções extras ajudaram mais a parcela de citações do que a visibilidade e não conseguiram eliminar a deriva diária das plataformas. A composição importou mais do que a frequência.
+- **Um conjunto pequeno (os 10–20 prompts de uma auditoria DIY), experimentos curtos ou precisão na parcela de citações:** rode cada prompt várias vezes (3–5 por plataforma) e reporte a taxa com o tamanho da amostra, como descreve a seção de monitoramento do SKILL.md. Com poucos prompts, uma execução por prompt é, em sua maior parte, ruído.
 
-Profound sells AI visibility tracking, so treat these figures as vendor research from one setup. Other trackers include Ahrefs Brand Radar, Semrush, Peec AI, Otterly, and ZipTie; check what each one samples before comparing their numbers.
+A Profound vende acompanhamento de visibilidade em IA, então trate esses números como pesquisa de fornecedor de uma única configuração. Outros trackers incluem Ahrefs Brand Radar, Semrush, Peec AI, Otterly e ZipTie; confira o que cada um amostra antes de comparar os números deles.
 
-## Version the portfolio
+## Versione o portfólio
 
-- Give the portfolio a version number and log every addition, removal, and weighting change with a date and reason.
-- Never compare two periods that used materially different portfolios. Recalculate on the prompts both periods share.
-- Freeze the core during an experiment.
+- Dê ao portfólio um número de versão e registre cada adição, remoção e mudança de peso com data e motivo.
+- Nunca compare dois períodos que usaram portfólios materialmente diferentes. Recalcule sobre os prompts que os dois períodos compartilham.
+- Congele o núcleo durante um experimento.
 
-## Read results by topic, then fix before you create
+## Leia os resultados por tema e conserte antes de criar
 
-Score the portfolio by buying topic, not prompt by prompt. "Best auth API," "SSO provider for SaaS," and "SAML authentication tools" are one topic. For each topic, count how often you and each competitor appear across its prompts and runs: a competitor in 18 of 25 runs while you're in 4 is where to start, not a single prompt where both of you showed up once.
+Pontue o portfólio por tema de compra, não prompt por prompt. "Melhor API de autenticação", "provedor de SSO para SaaS" e "ferramentas de autenticação SAML" são um único tema. Para cada tema, conte com que frequência você e cada concorrente aparecem nos prompts e nas execuções dele: um concorrente em 18 de 25 execuções enquanto você está em 4 é por onde começar, não um único prompt em que os dois apareceram uma vez.
 
-For the topics you're losing:
+Para os temas que você está perdendo:
 
-1. **Open the sources the engine cited when competitors won.** Record the page, the domain, the page type, and which competitor it mentions. After 20–30 prompts the same pages and domains repeat.
-2. **Check whether you already have a page that should win.** If it exists, find out why it isn't surfacing (wrong intent, outdated, the answer buried, missing the proof or comparison the winning page has) before writing a new one. Two weak pages on one topic is worse than one fixed page.
-3. **Rule out the technical layer** (indexing, crawler access, internal links) before rewriting anything.
-4. **Decide the fix:** a new page, a better existing page, updated facts, or third-party sources (comparison pages and discussions you're absent from).
-5. **Rerun the identical portfolio** once changes are crawled, with the same prompts and engines, and compare per topic.
+1. **Abra as fontes que o mecanismo citou quando os concorrentes venceram.** Registre a página, o domínio, o tipo de página e qual concorrente ela menciona. Depois de 20 a 30 prompts, as mesmas páginas e domínios se repetem.
+2. **Confira se você já tem uma página que deveria vencer.** Se existe, descubra por que ela não aparece (intenção errada, desatualizada, resposta enterrada, sem a prova ou a comparação que a página vencedora tem) antes de escrever uma nova. Duas páginas fracas sobre um tema é pior que uma página consertada.
+3. **Descarte a camada técnica** (indexação, acesso de crawlers, links internos) antes de reescrever qualquer coisa.
+4. **Decida a correção:** uma página nova, uma página existente melhor, fatos atualizados ou fontes de terceiros (páginas de comparação e discussões em que você está ausente).
+5. **Rode de novo o portfólio idêntico** quando as mudanças forem rastreadas, com os mesmos prompts e mecanismos, e compare por tema.
 
-*Topic-gap method adapted from Jam's AI search audit (October 2026).*
+*Método de lacunas por tema adaptado da auditoria de busca por IA da Jam (outubro de 2026).*
 
-## Multi-turn buying journeys
+## Jornadas de compra com várias interações
 
-Buyers don't stop at one prompt. Commercial conversations in ChatGPT were less likely to end after one turn than informational ones, and commercial intent rose from 13.9% to 19.2% of sampled conversations in a year (Profound, August 2026; sampled and modeled estimates). Earlier Profound research found web citations concentrate in the opening turns of a research conversation (Profound, Q4 2025 data). So the opening prompt decides which sources get pulled, and later turns decide who stays on the shortlist.
+Os compradores não param em um único prompt. As conversas comerciais no ChatGPT tinham menos chance de acabar após uma interação do que as informacionais, e a intenção comercial subiu de 13,9% para 19,2% das conversas amostradas em um ano (Profound, agosto de 2026; estimativas amostrais e modeladas). Uma pesquisa anterior da Profound achou que as citações da web se concentram nas interações iniciais de uma conversa de pesquisa (Profound, dados do 4º tri de 2025). Então o prompt de abertura decide quais fontes são puxadas, e as interações seguintes decidem quem fica na shortlist.
 
-Map the journey by stage, then write one opening prompt and two or three realistic follow-ups for each:
+Mapeie a jornada por etapa e depois escreva um prompt de abertura e dois ou três acompanhamentos realistas para cada uma:
 
-| Stage | Typical follow-up |
+| Etapa | Acompanhamento típico |
 |---|---|
-| Define the need | "What should I look for in a [category]?" |
-| Build a shortlist | "Which of these work for [constraint]?" |
-| Compare | "How does [A] compare to [B] on [criterion]?" |
-| Validate | "What do users complain about with [A]?" |
-| Resolve risk | "Can I migrate from [incumbent] without losing [data]?" |
-| Choose | "Which would you pick for a team like mine?" |
+| Definir a necessidade | "O que devo procurar em um(a) [categoria]?" |
+| Montar uma shortlist | "Quais destes funcionam para [restrição]?" |
+| Comparar | "Como o [A] se compara ao [B] em [critério]?" |
+| Validar | "Do que os usuários reclamam no [A]?" |
+| Resolver o risco | "Posso migrar do [incumbente] sem perder [dados]?" |
+| Escolher | "Qual você escolheria para um time como o meu?" |
 
-Run the conversation in one session and record, per turn, whether you were mentioned, recommended, cited, or dropped, and the framing around the mention. The turn where you fall off the shortlist is the content or evidence gap to fix. Track mention, shortlist inclusion, framing, and citations separately; see the visibility ladder in [citations-vs-recommendations.md](citations-vs-recommendations.md).
+Rode a conversa em uma única sessão e registre, por interação, se você foi mencionado, recomendado, citado ou descartado, e o enquadramento em torno da menção. A interação em que você sai da shortlist é a lacuna de conteúdo ou de evidência a consertar. Acompanhe separadamente a menção, a inclusão na shortlist, o enquadramento e as citações; veja a escada de visibilidade em [citations-vs-recommendations.md](citations-vs-recommendations.md).
 
-First decide whether AI buying conversations matter for the category at all. Profound found commercial-intent share varied about tenfold across industries in the same study.
+Primeiro decida se as conversas de compra com IA importam para a categoria. A Profound achou que a parcela de intenção comercial variou cerca de dez vezes entre os setores no mesmo estudo.
 
 ---
 
-*Framework lineage: cohort design, cadence regimes, and the journey map adapted (re-expressed and restructured) from Profound's MIT-licensed ai-prompt-portfolio-builder and commercial-ai-journey-mapper skills and the studies they cite (July and August 2026), credited.*
+*Linhagem do framework: o desenho de coortes, os regimes de cadência e o mapa de jornada são adaptados (reexpressos e reestruturados) das skills ai-prompt-portfolio-builder e commercial-ai-journey-mapper da Profound, licenciadas sob MIT, e dos estudos que elas citam (julho e agosto de 2026), com crédito.*

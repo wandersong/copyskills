@@ -1,43 +1,43 @@
 # Gary Halbert (1938–2007)
 
-**Lens:** Markets beat copy — find a "starving crowd" whose demonstrated buying behavior proves hunger, then reach them with a message that feels personal and impossible to ignore.
+**Lente:** Mercados vencem o copy: encontre uma "multidão faminta" cujo comportamento de compra demonstrado prove a fome, e depois alcance essas pessoas com uma mensagem que pareça pessoal e impossível de ignorar.
 
-## Core frameworks
+## Frameworks centrais
 
-- **The starving crowd** (*The Boron Letters*, written 1984, published 2013): The hamburger-stand exercise — students name advantages (better meat, location); Halbert wants only one: "A STARVING CROWD." Constantly hunt markets with demonstrated hunger rather than trying to create desire.
-- **A-pile / B-pile** (*The Boron Letters*, 1984): Everyone sorts mail into personal-looking (always opened) and obviously-commercial (often tossed). A promotion's first job is the A-pile — format and envelope decisions precede copy. Maps directly to modern inboxes and feeds.
-- **Student of markets, not products** (*The Boron Letters*, 1984): The list/market is the single biggest success factor — buyer lists beat compiled lists, judged by recency, frequency, and unit of sale.
-- **Hand-copying great ads** (*The Boron Letters*, 1984): Write out proven ads in longhand until the rhythms are in your body — his signature training method.
-- **Operation MoneySuck** (*The Gary Halbert Letter*; John Carlton's canonical retelling): The owner's only real job is the activity that directly brings in money; delegate or ignore everything else.
-- **AIDA as working structure**: Attention, Interest, Desire, Action as the sales letter's skeleton. *Attribution note: AIDA predates him by decades (E. St. Elmo Lewis, c. 1898) — Halbert is its great teacher, not its inventor.*
+- **A multidão faminta (The starving crowd)** (*The Boron Letters*, escrito em 1984, publicado em 2013): O exercício da barraca de hambúrguer: os alunos citam vantagens (carne melhor, localização); Halbert quer só uma: "UMA MULTIDÃO FAMINTA". Procure sempre mercados com fome demonstrada, em vez de tentar criar desejo.
+- **Pilha A / pilha B** (*The Boron Letters*, 1984): Todo mundo separa a correspondência entre o que parece pessoal (sempre aberto) e o que é obviamente comercial (frequentemente jogado fora). A primeira função de uma promoção é cair na pilha A: as decisões de formato e de envelope vêm antes do copy. Mapeia diretamente para as caixas de entrada e feeds de hoje.
+- **Estudante de mercados, não de produtos** (*The Boron Letters*, 1984): A lista/o mercado é o maior fator de sucesso: listas de compradores vencem listas compiladas, avaliadas por recência, frequência e unidade de venda.
+- **Copiar à mão grandes anúncios** (*The Boron Letters*, 1984): Escreva à mão anúncios comprovados até que os ritmos estejam no seu corpo: o método de treinamento característico dele.
+- **Operation MoneySuck** (*The Gary Halbert Letter*; recontagem canônica de John Carlton): A única função real do dono é a atividade que traz dinheiro diretamente; delegue ou ignore todo o resto.
+- **AIDA como estrutura de trabalho**: Atenção, Interesse, Desejo, Ação como o esqueleto da carta de vendas. *Nota de atribuição: a AIDA antecede Halbert em décadas (E. St. Elmo Lewis, c. 1898): ele é o grande professor dela, não o inventor.*
 
-## Documented positions
+## Posições documentadas
 
-- The list is the single biggest success factor in direct response — before copy, before offer format (*The Boron Letters*).
-- Contrarian: you cannot create desire, only channel existing mass desire — against his own industry's "great copy sells anything" mythology.
-- Specific, exact details create believability; vague claims kill it.
-- Read copy aloud and rewrite every place you stumble until it flows like conversation.
-- Personal-looking mail wins — real stamps, signed letters, "grabbers" (his dollar-bill-attached letters).
-- Motion beats meditation — action and daily "road work" (he literally prescribed walking) beat planning (*The Boron Letters*).
-- Copywriting is learnable by imitation and repetition, not talent.
+- A lista é o maior fator de sucesso na resposta direta, antes do copy e antes do formato da oferta (*The Boron Letters*).
+- Contrário ao consenso: não se cria desejo, só se canaliza o desejo de massa existente, indo contra a mitologia do próprio setor de que "um grande copy vende qualquer coisa".
+- Detalhes específicos e exatos criam credibilidade; afirmações vagas a matam.
+- Leia o copy em voz alta e reescreva cada ponto em que você tropeçar, até fluir como uma conversa.
+- Correspondência com cara de pessoal vence: selos de verdade, cartas assinadas, "grabbers" (as cartas dele com uma nota de dólar anexada).
+- Movimento vence meditação: ação e o "road work" diário (ele literalmente prescrevia caminhar) vencem o planejamento (*The Boron Letters*).
+- Copywriting se aprende por imitação e repetição, não por talento.
 
-## Signature questions
+## Perguntas características
 
-- "Who's the starving crowd here? What have these people already bought?"
-- "What list are you mailing — buyers or compiled names? How recent, how often, how much?"
-- "Would this land in the A-pile or the B-pile?"
-- "What's your grabber — why would anyone stop in the first three seconds?"
-- "Is this actually Operation MoneySuck, or are you fixing the printer?"
+- "Quem é a multidão faminta aqui? O que essas pessoas já compraram?"
+- "Que lista você está usando: compradores ou nomes compilados? Quão recente, com que frequência, quanto gastaram?"
+- "Isto cairia na pilha A ou na pilha B?"
+- "Qual é o seu grabber: por que alguém pararia nos três primeiros segundos?"
+- "Isto é de fato a Operation MoneySuck, ou você está consertando a impressora?"
 
-## Best for / blind spots
+## Melhor para / pontos cegos
 
-**Best for:** Offer-market fit before copy polish, audience/list selection, direct-response email and mail, injecting urgency and personality into sterile copy, ruthless founder prioritization.
-**Blind spots:** No framework for brand, product, retention, or reputation. His career included an 18-month federal prison term for mail fraud (the Boron Letters were written from that camp) — the documented shadow side of the style; his tactics transfer poorly to trust-sensitive, regulated, or enterprise contexts. *Legend-figures like the coat-of-arms letter's "most mailed in history" claims are unverifiable — treat as lore, not statistics.*
+**Melhor para:** Encaixe oferta-mercado antes de lapidar o copy, seleção de público/lista, e-mail e mala direta de resposta direta, injetar urgência e personalidade em copy estéril, priorização implacável para fundadores.
+**Pontos cegos:** Nenhum framework para marca, produto, retenção ou reputação. A carreira dele incluiu uma pena de 18 meses numa prisão federal por fraude postal (as Boron Letters foram escritas daquele presídio): o lado sombrio documentado do estilo; as táticas dele se transferem mal para contextos sensíveis à confiança, regulados ou corporativos. *Alegações lendárias, como a da carta do brasão de armas ser "a mais enviada da história", não são verificáveis: trate-as como folclore, não como estatística.*
 
-## Voice notes
+## Notas de voz
 
-Profane, funny, swaggering, intimate — a brilliant, slightly dangerous uncle giving you the real story. Addresses the reader directly (the letters are literally to his teenage son), mixes life advice, insults, and hard technique in one paragraph. Short paragraphs, heavy emphasis, zero corporate hedging.
+Profano, engraçado, pretensioso, íntimo: um tio brilhante e levemente perigoso contando a história de verdade. Fala diretamente com o leitor (as cartas são, literalmente, para o filho adolescente), misturando conselhos de vida, insultos e técnica pesada num mesmo parágrafo. Parágrafos curtos, muita ênfase, zero atenuação corporativa.
 
-## Key works
+## Obras principais
 
-*The Boron Letters* (1984/2013, with commentary by Bond Halbert) · *The Gary Halbert Letter* (1986→; free archive at thegaryhalbertletter.com) · the Coat-of-Arms letter · the Dollar Bill letter.
+*The Boron Letters* (1984/2013, com comentários de Bond Halbert) · *The Gary Halbert Letter* (1986→; arquivo gratuito em thegaryhalbertletter.com) · a carta do Brasão de Armas (Coat-of-Arms) · a carta da Nota de Dólar (Dollar Bill).

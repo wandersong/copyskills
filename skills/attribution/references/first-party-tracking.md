@@ -1,12 +1,12 @@
-# First-Party Attribution — The Own-Your-Attribution Runbook
+# Atribuição first-party: o runbook para ser dono da sua atribuição
 
-How to instrument and stitch attribution yourself when you control the site/app. This is the build track (Pillar B). It's distilled from real production builds and kept tool-agnostic — **PostHog + SavvyCal are the worked example**, but the pattern maps to any product-analytics tool with `identify()`/merge (Segment, Amplitude, GA4 user-id) and any third-party conversion domain with a metadata passthrough + webhook (Calendly, Cal.com, Stripe Checkout, Typeform).
+Como instrumentar e costurar a atribuição por conta própria quando você controla o site/app. Esta é a trilha de construção (Pilar B). Foi destilada de construções reais de produção e mantida independente de ferramenta: **PostHog + SavvyCal são o exemplo prático**, mas o padrão se aplica a qualquer ferramenta de product analytics com `identify()`/merge (Segment, Amplitude, user-id do GA4) e a qualquer domínio de conversão de terceiros com metadata passthrough + webhook (Calendly, Cal.com, Stripe Checkout, Typeform).
 
-The core method — closing the `identify()` gap so conversions join to anonymous browsing history — is **adapted from Tessa Kriesel's PostHog attribution approach**. Several of the production refinements that make this operate at scale are also hers, credited inline: the full-touch-path capture that feeds the model track (Step 4), the CRM last-mile with source/confidence/basis and a Paid-vs-Organic read (Step 5), the account rollup, and the "expect ~zero until the stitch is verified, with a campaign-window fallback + backfill" window (Cross-subdomain stitching). Credit where due.
+O método central, fechar a lacuna do `identify()` para que as conversões se liguem ao histórico de navegação anônima, é **adaptado da abordagem de atribuição com PostHog de Tessa Kriesel**. Vários refinamentos de produção que fazem isso funcionar em escala também são dela e estão creditados no texto: a captura do caminho completo de toques que alimenta a trilha de modelos (Passo 4), a última milha no CRM com source/confidence/basis e uma leitura de Pago vs. Orgânico (Passo 5), a consolidação por conta e a janela de "espere ~zero até a costura ser verificada, com fallback de janela de campanha + backfill" (Costura entre subdomínios). Os créditos a quem de direito.
 
-## The one idea
+## A única ideia
 
-First-party attribution joins **anonymous browsing** to the **eventual conversion**:
+A atribuição first-party liga a **navegação anônima** à **conversão final**:
 
 ```
 anonymous visitor          identify() at conversion         breakdown
@@ -16,22 +16,22 @@ $initial_utm_source=...  → merges anon history        →     by $initial_utm_
 $initial_referrer=...      into person(email)               = "where do customers come from"
 ```
 
-Everything below serves that join. If `identify()` never fires, every customer looks like they appeared from nowhere — that's *the gap*.
+Tudo o que vem abaixo serve a essa ligação. Se o `identify()` nunca dispara, todo cliente parece ter surgido do nada: essa é *a lacuna*.
 
-## Step 0 — Audit before you build
+## Passo 0: faça uma auditoria antes de construir
 
-The most expensive mistake is rebuilding attribution that already works. Many SaaS apps already `identify()` at signup and already carry first-touch on person profiles. **Check the live data first:**
+O erro mais caro é reconstruir uma atribuição que já funciona. Muitos apps SaaS já chamam `identify()` no cadastro e já carregam o primeiro toque nos perfis das pessoas. **Verifique primeiro os dados reais:**
 
-- Do person profiles carry `$initial_utm_source` / `$initial_referring_domain`?
-- Does a conversion event (`Signed up`, `Converted to paid`) break down *cleanly* by channel, or is everything "Direct"?
-- Is identity keyed by **email** or by an internal **UUID**? (This changes every guard below.)
-- Does cross-subdomain stitching work (marketing site → app.yourdomain.com)?
+- Os perfis das pessoas carregam `$initial_utm_source` / `$initial_referring_domain`?
+- Um evento de conversão (`Signed up`, `Converted to paid`) se detalha *de forma limpa* por canal, ou está tudo como "Direct"?
+- A identidade é baseada em **e-mail** ou em um **UUID** interno? (Isso muda todas as salvaguardas abaixo.)
+- A costura entre subdomínios funciona (site de marketing → app.seudominio.com)?
 
-Only instrument the **specific conversions that are genuinely un-joined**. In one real audit the self-serve funnel was already solved end-to-end; the *only* gap was a booking on a third-party domain. Don't touch what works.
+Instrumente apenas as **conversões específicas que estão realmente sem ligação**. Em uma auditoria real, o funil self-serve já estava resolvido de ponta a ponta; a *única* lacuna era um agendamento em um domínio de terceiros. Não mexa no que funciona.
 
-## Step 1 — Identify at each real conversion
+## Passo 1: identifique em cada conversão real
 
-At every conversion moment, call `identify()` with a stable id, and set person properties:
+Em cada momento de conversão, chame `identify()` com um id estável e defina as propriedades da pessoa:
 
 ```js
 // Normalize before use as a distinct_id — analytics tools match exact strings,
@@ -42,15 +42,15 @@ export function identifyUser(email) {
 }
 ```
 
-With `person_profiles: 'identified_only'`, this is the moment the person is created and their first-touch props are stamped. Fire it on form success, signup, first purchase — any moment you learn who the anonymous visitor actually is.
+Com `person_profiles: 'identified_only'`, esse é o momento em que a pessoa é criada e suas propriedades de primeiro toque são carimbadas. Dispare no sucesso do formulário, no cadastro, na primeira compra: em qualquer momento em que você descobre quem o visitante anônimo realmente é.
 
-## Step 2 — Stitch conversions on a domain you don't own
+## Passo 2: costure conversões em um domínio que você não possui
 
-When the conversion completes on a third-party domain (a booking tool, hosted checkout), you can't run your analytics there. Smuggle the anonymous id through the tool's **metadata passthrough**, then merge it back in the **webhook**.
+Quando a conversão se completa em um domínio de terceiros (uma ferramenta de agendamento, um checkout hospedado), você não consegue rodar seu analytics lá. Contrabandeie o id anônimo pelo **metadata passthrough** da ferramenta e depois mescle-o de volta no **webhook**.
 
-### 2a — Capture-phase link decorator
+### 2a: decorador de links em fase de captura
 
-One document-level listener rewrites every outbound booking link at click time — no per-CTA edits, and it covers plain clicks, keyboard activation, and middle-click (`auxclick`):
+Um único listener no nível do documento reescreve todo link de agendamento de saída no momento do clique: sem edição por CTA, e cobre cliques simples, ativação por teclado e clique com o botão do meio (`auxclick`):
 
 ```js
 // Refresh anonymous metadata on each SavvyCal activation; clear stale IDs.
@@ -76,13 +76,13 @@ document.addEventListener("click", decorate, true);    // capture phase
 document.addEventListener("auxclick", decorate, true);
 ```
 
-An early return when the guard rejects the current ID leaves any previously added metadata on the anchor. Remove that one parameter instead, preserving the booking path, other parameters and fragment. Check both `click` and `auxclick` after an identity change.
+Um retorno antecipado quando a salvaguarda rejeita o ID atual deixa qualquer metadata adicionado anteriormente no link. Remova esse único parâmetro, preservando o caminho do agendamento, os outros parâmetros e o fragmento. Verifique `click` e `auxclick` depois de uma mudança de identidade.
 
-For an **inline embed** (e.g. `/demo` with an embedded calendar), pass the same id in the embed's metadata config instead; poll briefly (~2s) for the id on fresh visits, but never block the calendar from rendering.
+Para um **embed inline** (por ex., `/demo` com um calendário embutido), passe o mesmo id na configuração de metadata do embed; faça um polling breve (~2s) pelo id em visitas novas, mas nunca bloqueie a renderização do calendário.
 
-### 2b — Read the anonymous id safely
+### 2b: leia o id anônimo com segurança
 
-The SDK stub queues calls before it loads, so `get_distinct_id()` returns undefined early — fall back to the tool's own cookie:
+O stub do SDK enfileira chamadas antes de carregar, então `get_distinct_id()` retorna undefined no início; recorra ao cookie da própria ferramenta:
 
 ```js
 export function getPostHogDistinctId() {
@@ -108,9 +108,9 @@ export function getPostHogDistinctId() {
 }
 ```
 
-### 2c — Merge in the webhook
+### 2c: mescle no webhook
 
-The third-party tool returns your metadata in its `booking.created` (or `checkout.completed`) webhook. Fire an identity merge + a conversion event to your analytics ingestion endpoint:
+A ferramenta de terceiros devolve seu metadata no webhook de `booking.created` (ou `checkout.completed`). Dispare uma mesclagem de identidade + um evento de conversão para o endpoint de ingestão do seu analytics:
 
 ```js
 // Normalize the booking email the same way the app does (Step 1), or the
@@ -149,17 +149,17 @@ try {
 }
 ```
 
-When no id survives (link bypassed the decorator, e.g. a booking link inside a generated email/PDF), fall back to **email-only capture** with `journey_linked: false`. You still get the conversion; you just don't get the journey for that one.
+Quando nenhum id sobrevive (o link contornou o decorador, por ex., um link de agendamento dentro de um e-mail/PDF gerado), recorra à **captura apenas por e-mail** com `journey_linked: false`. Você ainda obtém a conversão; só não obtém a jornada daquela.
 
-**First-touch survival caveat (PostHog specifics):** the `$anon_distinct_id` merge carries the anonymous person's *event* history, but with `person_profiles: 'identified_only'` the anonymous visitor may never have had a person profile, so their `$initial_*` first-touch props aren't guaranteed to land on the merged person. Two robust fixes: call `posthog.createPersonProfile()` client-side *before* the visitor navigates off to the third-party domain (so the profile and its `$initial_*` exist to merge into), **or** capture the first-touch values client-side and pass them through the same metadata passthrough, then re-assert them in the webhook with `$set_once` (`$set_once` never overwrites an existing value, so it's safe). Without one of these, you can get the booking joined to the journey's *events* but a blank `$initial_utm_source` on the person — verify on a real booking. ([posthog-js#1524](https://github.com/PostHog/posthog-js/issues/1524).)
+**Ressalva sobre a sobrevivência do primeiro toque (específica do PostHog):** a mesclagem por `$anon_distinct_id` carrega o histórico de *eventos* da pessoa anônima, mas com `person_profiles: 'identified_only'` o visitante anônimo pode nunca ter tido um perfil de pessoa, então suas propriedades de primeiro toque `$initial_*` não têm garantia de chegar à pessoa mesclada. Duas correções robustas: chamar `posthog.createPersonProfile()` no cliente *antes* de o visitante navegar para o domínio de terceiros (para que o perfil e seus `$initial_*` existam para receber a mesclagem), **ou** capturar os valores de primeiro toque no cliente e passá-los pelo mesmo metadata passthrough, reafirmando-os depois no webhook com `$set_once` (o `$set_once` nunca sobrescreve um valor existente, então é seguro). Sem uma dessas, você pode ter o agendamento ligado aos *eventos* da jornada, mas um `$initial_utm_source` em branco na pessoa: verifique em um agendamento real. ([posthog-js#1524](https://github.com/PostHog/posthog-js/issues/1524).)
 
-## Step 3 — The guardrails (do not skip)
+## Passo 3: as salvaguardas (não pule)
 
-### Anonymity guard — fail closed
+### Guarda de anonimato: falhe fechado
 
-Only ever smuggle the *anonymous* id. After `identify()`, the current `distinct_id` becomes the user's email/UUID — leaking that into a third-party URL, or merging on it in the webhook, folds unrelated people together and leaks PII.
+Contrabandeie apenas o id *anônimo*. Depois do `identify()`, o `distinct_id` atual passa a ser o e-mail/UUID do usuário: vazá-lo em uma URL de terceiros, ou mesclar com base nele no webhook, funde pessoas sem relação e vaza PII.
 
-**Pick the guard that matches your identity model — the two are not interchangeable.** The `@`-check below is *only* safe when your app identifies by **email**; do not copy it into a UUID-identity app.
+**Escolha a guarda que corresponde ao seu modelo de identidade; as duas não são intercambiáveis.** A checagem de `@` abaixo só é segura quando seu app identifica por **e-mail**; não a copie para um app com identidade por UUID.
 
 ```js
 // EMAIL-IDENTITY apps only. True only for ids safe to smuggle: reject
@@ -169,7 +169,7 @@ export function isAnonymousDistinctId(id) {
 }
 ```
 
-**If the app identifies by UUID, not email**, the `@` check is useless — an identified UUID would pass it and leak. Instead test that the current `distinct_id` still equals the `device_id` (calling `identify()` changes `distinct_id` but leaves `device_id`), and **fail closed** when `device_id` is unreadable:
+**Se o app identifica por UUID, não por e-mail**, a checagem de `@` é inútil: um UUID identificado passaria por ela e vazaria. Em vez disso, teste se o `distinct_id` atual ainda é igual ao `device_id` (chamar `identify()` altera o `distinct_id`, mas deixa o `device_id`) e **falhe fechado** quando o `device_id` não puder ser lido:
 
 ```js
 // UUID-identity variant: only anonymous when distinct_id still == device_id.
@@ -181,73 +181,73 @@ function isAnonymous(posthog) {
 }
 ```
 
-The rule in one line: **when identity is ambiguous, send nothing.** A missing journey is a data gap; a wrong merge is corruption.
+A regra em uma linha: **quando a identidade for ambígua, não envie nada.** Uma jornada ausente é uma lacuna de dados; uma mesclagem errada é corrupção.
 
-### First-touch data quality — the cheapest big win
+### Qualidade dos dados de primeiro toque: a vitória grande mais barata
 
-Redirects overwrite the true first touch, inflating "Direct"/"Referral" and hiding real acquisition. Exclude these from referrer/channel classification (usually a *settings* change in the analytics tool, not code):
+Redirecionamentos sobrescrevem o verdadeiro primeiro toque, inflando "Direct"/"Referral" e escondendo a aquisição real. Exclua estes da classificação de referrer/canal (normalmente uma mudança de *configuração* na ferramenta de analytics, não de código):
 
-- **OAuth / checkout redirects:** `accounts.google.com`, `login.microsoftonline.com`, `login.live.com`, `checkout.stripe.com`
-- **Self / subdomain referrals:** `yourdomain.com`, `app.yourdomain.com`, `auth.yourdomain.com`
-- **Dev/internal traffic:** `localhost`, `127.0.0.1`, test accounts
+- **Redirecionamentos de OAuth / checkout:** `accounts.google.com`, `login.microsoftonline.com`, `login.live.com`, `checkout.stripe.com`
+- **Auto-referências / subdomínios:** `yourdomain.com`, `app.yourdomain.com`, `auth.yourdomain.com`
+- **Tráfego de dev/interno:** `localhost`, `127.0.0.1`, contas de teste
 
-This is the **highest-trust-per-effort** fix in the whole runbook — no deploy, immediate accuracy gain. Do it first.
+É o conserto de **maior confiança por esforço** de todo o runbook: sem deploy, ganho imediato de precisão. Faça-o primeiro.
 
-### Cross-subdomain stitching
+### Costura entre subdomínios
 
-Marketing site → app on a subdomain must share **one analytics project** and a **cross-subdomain cookie** (PostHog's `cross_subdomain_cookie` default handles `yourdomain.com` → `app.yourdomain.com`). Verify the journey survives the handoff, or every signup looks like it started at the app.
+O site de marketing → app em um subdomínio precisa compartilhar **um único projeto de analytics** e um **cookie entre subdomínios** (o padrão `cross_subdomain_cookie` do PostHog cobre `yourdomain.com` → `app.yourdomain.com`). Verifique se a jornada sobrevive à passagem, ou todo cadastro parecerá ter começado no app.
 
-**Expect near-zero numbers until the stitch is verified in prod — don't panic.** (Production note from Tessa Kriesel.) Before the cross-subdomain stitch is confirmed live, first-party attribution reads *basically nothing* — journeys break at the handoff and everything looks like direct. It flips from ~0 to real numbers the week the stitch actually ships. Two things get you through that window:
+**Espere números próximos de zero até a costura ser verificada em produção; não entre em pânico.** (Nota de produção de Tessa Kriesel.) Antes de a costura entre subdomínios ser confirmada no ar, a atribuição first-party lê *basicamente nada*: as jornadas quebram na passagem e tudo parece direto. Ela vira de ~0 para números reais na semana em que a costura de fato é publicada. Duas coisas ajudam a atravessar essa janela:
 
-- **A campaign-window heuristic fallback.** When a signup has no linked journey, attribute it to the campaign/channel that was live during its signup window — but only when **date + landing page + active UTMs uniquely narrow it to one source**. With overlapping campaigns, evergreen ads, email sends, branded/direct demand, or a shared landing page, the window can't isolate the cause — mark those `unknown` / low-confidence rather than falsely crediting whatever was live. Used narrowly, it's a real signal while the stitch stabilizes and beats a blank; used bluntly, it manufactures false attribution.
-- **Backfill only the pre-stitch records that are actually missing a source.** Many pre-stitch signups already have verified or self-reported attribution — **never overwrite a higher-confidence source with the heuristic.** Backfill only the blanks (campaign-window or self-reported), tag them as such, and keep the heuristic-backfilled history visually separate from verified trends so you don't read a cliff on launch day as a real shift.
+- **Um fallback heurístico de janela de campanha.** Quando um cadastro não tem jornada ligada, atribua-o à campanha/canal que estava ativo na janela do cadastro, mas apenas quando **data + landing page + UTMs ativas o reduzem de forma única a uma origem**. Com campanhas sobrepostas, anúncios evergreen, envios de e-mail, demanda de marca/direta ou uma landing page compartilhada, a janela não consegue isolar a causa: marque como `unknown` / baixa confiança em vez de creditar falsamente o que estava no ar. Usada de forma estreita, é um sinal real enquanto a costura se estabiliza e vale mais que um campo em branco; usada de forma grosseira, fabrica atribuição falsa.
+- **Faça backfill apenas dos registros pré-costura que realmente não têm origem.** Muitos cadastros pré-costura já têm atribuição verificada ou autodeclarada: **nunca sobrescreva uma origem de maior confiança com a heurística.** Faça backfill só dos vazios (janela de campanha ou autodeclarada), etiquete-os como tal e mantenha o histórico preenchido pela heurística visualmente separado das tendências verificadas, para não ler um penhasco no dia do lançamento como uma mudança real.
 
-Mark these fallback-attributed conversions with a lower-confidence `basis` (see Step 5) so you never confuse a heuristic guess with a verified journey.
+Marque essas conversões atribuídas por fallback com um `basis` de menor confiança (veja o Passo 5) para nunca confundir um palpite heurístico com uma jornada verificada.
 
-### Harden the webhook
+### Endureça o webhook
 
-- Verify the provider's **signature** (`SAVVYCAL_WEBHOOK_SECRET` etc.).
-- **Validate** the smuggled id (string, ≤100 chars, no `@`) before merging.
-- Run the analytics call **after** any business-critical work, bounded by a timeout, **non-fatal** on failure. Check HTTP status and catch timeout/network rejections, as in Step 2c. If delivery needs retry guarantees, enqueue analytics separately with idempotency rather than failing or replaying the booking.
-- **Log the booking id, never the email.**
+- Verifique a **assinatura** do provedor (`SAVVYCAL_WEBHOOK_SECRET` etc.).
+- **Valide** o id contrabandeado (string, ≤100 caracteres, sem `@`) antes de mesclar.
+- Execute a chamada de analytics **depois** de qualquer trabalho crítico para o negócio, limitada por um timeout e **não fatal** em caso de falha. Verifique o status HTTP e capture rejeições de timeout/rede, como no Passo 2c. Se a entrega precisar de garantias de nova tentativa, enfileire o analytics separadamente com idempotência em vez de falhar ou reexecutar o agendamento.
+- **Registre o id do agendamento, nunca o e-mail.**
 
-## Step 4 — Report
+## Passo 4: relatório
 
-- **Config check:** many tools default to *last-touch* (PostHog's Marketing Analytics scene does). First-party attribution wants first-touch — build insights on `$initial_*` explicitly, or switch the default.
-- **The payoff insight:** conversion event broken down by `$initial_utm_source` / `$initial_referring_domain` — "where does every signup/booking come from."
-- **Channel → revenue:** conversion event by channel, joined to revenue/MRR person properties. Note: some tools compute revenue props *at ingest* (person-on-events), so historical events may read 0 — use the persons table for current MRR, or tier by plan.
-- **Track your own coverage:** the `journey_linked: false` rate tells you how many conversions bypassed the stitch. Watch it after launch.
-- **Store the full touch path, not just `$initial_*`.** (Refinement from Tessa Kriesel.) First-touch alone lets you break conversions down by *first* channel — but it can't run the multi-touch models from the interpretation track (SKILL.md §2: position-based, linear, time-decay). If you also persist the **ordered sequence of touches** per person (channel + timestamp for each, e.g. an events-table query or a `touch_path` array on the person), the build track *feeds* the interpretation track: you can now score the same journey six ways on your own data instead of only reading about the models. This is what makes Pillar A and Pillar B shake hands — capture first-touch to ship, capture the full path to model.
+- **Checagem de configuração:** muitas ferramentas vêm com *último toque* por padrão (a cena de Marketing Analytics do PostHog vem). A atribuição first-party quer primeiro toque: construa os insights sobre `$initial_*` explicitamente, ou mude o padrão.
+- **O insight de retorno:** evento de conversão detalhado por `$initial_utm_source` / `$initial_referring_domain`: "de onde vem cada cadastro/agendamento".
+- **Canal → receita:** evento de conversão por canal, ligado às propriedades de receita/MRR da pessoa. Observação: algumas ferramentas calculam as propriedades de receita *na ingestão* (person-on-events), então eventos históricos podem ler 0; use a tabela de pessoas para o MRR atual, ou segmente por plano.
+- **Acompanhe sua própria cobertura:** a taxa de `journey_linked: false` diz quantas conversões contornaram a costura. Observe-a depois do lançamento.
+- **Armazene o caminho completo de toques, não só `$initial_*`.** (Refinamento de Tessa Kriesel.) Só o primeiro toque permite detalhar as conversões pelo *primeiro* canal, mas não roda os modelos multi-touch da trilha de interpretação (SKILL.md §2: baseado em posição, linear, time-decay). Se você também persistir a **sequência ordenada de toques** por pessoa (canal + timestamp de cada um, por ex., uma consulta na tabela de eventos ou um array `touch_path` na pessoa), a trilha de construção *alimenta* a trilha de interpretação: você passa a pontuar a mesma jornada de seis formas nos seus próprios dados em vez de só ler sobre os modelos. É isso que faz o Pilar A e o Pilar B se darem as mãos: capture o primeiro toque para publicar, capture o caminho completo para modelar.
 
-## Step 5 — The last mile: get attribution into the CRM
+## Passo 5: a última milha, leve a atribuição para o CRM
 
-(This whole step is a production refinement from Tessa Kriesel — it's the thing that turned first-party attribution from a dashboard into an operating signal.)
+(Este passo inteiro é um refinamento de produção de Tessa Kriesel: foi o que transformou a atribuição first-party de um dashboard em um sinal operacional.)
 
-A channel breakdown living in your analytics tool is a *report*. The thing sales and lifecycle actually act on is **attribution written onto the record in the CRM**, per account. Sync it out:
+Um detalhamento por canal que vive na sua ferramenta de analytics é um *relatório*. O que vendas e ciclo de vida realmente usam é a **atribuição gravada no registro no CRM**, por conta. Sincronize-a:
 
-- **A `source` field, plus `source_confidence` and `source_basis`.** Don't write a bare channel — write the channel *and how you know it*. `basis` is the **evidence type**: `journey_linked` (verified stitch), `self_reported` (survey), or `campaign_window` (the heuristic fallback above). `confidence` is computed from **evidence quality, not just the basis** — a journey_linked touch with clean UTMs is high, the same touch with dirty/missing UTMs is lower, and a *specific* self-report can be high while a vague one is low. Sales treats a high-confidence source very differently from a low-confidence guess — give them both fields or they'll distrust the whole thing.
-- **A Paid-vs-Organic read off the medium.** The single most-used cut in practice: mark a touch **`paid`** only from explicit paid mediums (`cpc`, `ppc`, `paid-social`, `display`, `paid`), and classify the rest into a small, configurable taxonomy rather than a blunt "organic" — `owned` (email, push, SMS — though a sponsored newsletter is *paid*), `earned` (organic search/social, referral — but a partner/affiliate referral is closer to paid), `direct` (no medium — unknown, not organic), `unknown`. The fast operational question a rep or nurture flow needs is really **paid vs non-paid** (did this account cost acquisition dollars) — get that boundary right and keep the finer buckets configurable.
-- **Roll up to the account, not just the contact** (B2B) — see the account-rollup note below and in `by-business-type.md`.
-- **Hand the record off to revops.** Once the source/confidence/basis + paid/organic live on the account, how pipeline and lifecycle *use* them (routing, lead scoring, nurture branching, revenue attribution reporting) is the **revops** skill's job. This runbook's job is to get a trustworthy, labeled source onto the record.
+- **Um campo `source`, mais `source_confidence` e `source_basis`.** Não grave um canal solto: grave o canal *e como você sabe disso*. `basis` é o **tipo de evidência**: `journey_linked` (costura verificada), `self_reported` (pesquisa) ou `campaign_window` (o fallback heurístico acima). `confidence` é calculada a partir da **qualidade da evidência, não só do basis**: um toque journey_linked com UTMs limpas é alto, o mesmo toque com UTMs sujas/ausentes é mais baixo, e uma autodeclaração *específica* pode ser alta enquanto uma vaga é baixa. Vendas trata uma origem de alta confiança de forma muito diferente de um palpite de baixa confiança: dê os dois campos ou eles vão desconfiar de tudo.
+- **Uma leitura de Pago vs. Orgânico a partir do medium.** O recorte mais usado na prática: marque um toque como **`paid`** apenas a partir de mediums explicitamente pagos (`cpc`, `ppc`, `paid-social`, `display`, `paid`) e classifique o resto em uma taxonomia pequena e configurável, em vez de um "orgânico" grosseiro: `owned` (e-mail, push, SMS, embora uma newsletter patrocinada seja *paga*), `earned` (busca/social orgânico, referral, mas uma indicação de parceiro/afiliado se aproxima mais de paga), `direct` (sem medium: desconhecido, não orgânico), `unknown`. A pergunta operacional rápida de que um vendedor ou fluxo de nurture precisa é, de fato, **pago vs. não pago** (essa conta custou dólares de aquisição?): acerte essa fronteira e mantenha os compartimentos mais finos configuráveis.
+- **Consolide na conta, não só no contato** (B2B): veja a nota de consolidação por conta abaixo e em `by-business-type.md`.
+- **Passe o registro ao revops.** Depois que source/confidence/basis + pago/orgânico vivem na conta, como pipeline e ciclo de vida os *usam* (roteamento, lead scoring, ramificação de nurture, relatórios de atribuição de receita) é trabalho da skill **revops**. O trabalho deste runbook é colocar uma origem confiável e rotulada no registro.
 
-**Account rollup (B2B).** One org is several people signing up with mixed work *and* personal emails, so person-level attribution scatters the story across records. Roll each person's source up to the **account** and attribute at the account level — that's where the signal has to land to be useful to a salesperson working the whole buying committee. Match on email domain, **but exclude free-mail domains** (`gmail.com`, `yahoo.com`, `outlook.com`, …) — those can't identify a company, so a domain match would collapse unrelated people into one bogus account. For personal-email signups, fall back to enrichment, your CRM's contact→account link, or manual matching.
+**Consolidação por conta (B2B).** Uma organização são várias pessoas se cadastrando com e-mails de trabalho *e* pessoais misturados, então a atribuição por pessoa espalha a história por vários registros. Consolide a origem de cada pessoa na **conta** e atribua no nível da conta: é aí que o sinal precisa chegar para ser útil a um vendedor que trabalha todo o comitê de compra. Faça a correspondência por domínio de e-mail, **mas exclua domínios de e-mail gratuito** (`gmail.com`, `yahoo.com`, `outlook.com`, …): eles não identificam uma empresa, então uma correspondência por domínio colapsaria pessoas sem relação em uma única conta falsa. Para cadastros com e-mail pessoal, recorra a enriquecimento, ao vínculo contato→conta do seu CRM ou a correspondência manual.
 
-## Verification checklist
+## Checklist de verificação
 
-- Click a booking CTA → URL shows `metadata[<id_param>]=<anon-uuid>`.
-- In console: `posthog.identify('test@x.com')` → click again → the param must **NOT** appear (guard works). `posthog.reset()` after.
-- Hand-POST a webhook `/batch/` payload → expect `{"status":"Ok"}`, person appears merged.
-- Post-ship: first real webhook log shows `journey_linked: true`.
-- Confirm first-touch survives cross-subdomain: start on marketing site, sign up in app, check the person carries the original `$initial_utm_source`.
+- Clique em um CTA de agendamento → a URL mostra `metadata[<id_param>]=<anon-uuid>`.
+- No console: `posthog.identify('test@x.com')` → clique de novo → o parâmetro **NÃO** deve aparecer (a guarda funciona). `posthog.reset()` depois.
+- Faça um POST manual de um payload de webhook em `/batch/` → espere `{"status":"Ok"}`, a pessoa aparece mesclada.
+- Pós-lançamento: o primeiro log real de webhook mostra `journey_linked: true`.
+- Confirme que o primeiro toque sobrevive entre subdomínios: comece no site de marketing, cadastre-se no app, verifique se a pessoa carrega o `$initial_utm_source` original.
 
-## Adapting to other stacks
+## Adaptando a outras stacks
 
-| Piece | PostHog (worked example) | Generalizes to |
+| Peça | PostHog (exemplo prático) | Generaliza para |
 |---|---|---|
-| Anonymous id | `distinct_id` / `$device_id` | Segment `anonymousId`, Amplitude `deviceId`, GA4 client_id |
-| Merge call | `$identify` + `$anon_distinct_id` | Segment `identify` (known `userId`, same `anonymousId`) + `alias` where needed; Amplitude `setUserId` on the session that still holds the anonymous `deviceId` (the stitch is deviceId↔userId — Amplitude's Identify API only sets user *properties*, it does not merge); GA4 `user_id` on the same `client_id` |
-| Ingestion | `/batch/` | Segment HTTP API, Amplitude HTTP v2, GA4 Measurement Protocol |
-| Third-party passthrough | SavvyCal `metadata[...]` | **Calendly:** only standard UTMs (`utm_source`/`medium`/`campaign`/`content`/`term`) plus `salesforce_uuid` — map the anon id into a supported UTM (e.g. `utm_term`), not a free-form `metadata[]` param. Cal.com metadata; Stripe `client_reference_id`/metadata |
-| First-touch props | `$initial_*` | Segment/Amplitude first-touch, GA4 first_user_* dimensions |
+| Id anônimo | `distinct_id` / `$device_id` | `anonymousId` do Segment, `deviceId` do Amplitude, client_id do GA4 |
+| Chamada de merge | `$identify` + `$anon_distinct_id` | `identify` do Segment (`userId` conhecido, mesmo `anonymousId`) + `alias` quando necessário; `setUserId` do Amplitude na sessão que ainda guarda o `deviceId` anônimo (a costura é deviceId↔userId: a Identify API do Amplitude só define *propriedades* do usuário, não mescla); `user_id` do GA4 sobre o mesmo `client_id` |
+| Ingestão | `/batch/` | HTTP API do Segment, HTTP v2 do Amplitude, Measurement Protocol do GA4 |
+| Passthrough de terceiros | `metadata[...]` do SavvyCal | **Calendly:** apenas UTMs padrão (`utm_source`/`medium`/`campaign`/`content`/`term`) mais `salesforce_uuid`: mapeie o id anônimo para uma UTM suportada (por ex., `utm_term`), não para um parâmetro livre `metadata[]`. Metadata do Cal.com; `client_reference_id`/metadata do Stripe |
+| Propriedades de primeiro toque | `$initial_*` | Primeiro toque do Segment/Amplitude, dimensões first_user_* do GA4 |
 
-The shape never changes: **grab the anonymous id → carry it across the boundary → merge on the far side → break the conversion down by first-touch.**
+O formato nunca muda: **pegue o id anônimo → leve-o através da fronteira → mescle do outro lado → detalhe a conversão por primeiro toque.**

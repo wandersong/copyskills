@@ -1,97 +1,97 @@
-# Content Teardown, Channel by Channel
+# Teardown de Conteúdo, Canal por Canal
 
-Stage 6 in full: how to work out what a company's best posts have in common, and turn that into formulas the user can reuse. This covers what the company publishes. What others say about it belongs to stage 2's social and creators row.
+A etapa 6 por completo: como descobrir o que os melhores posts de uma empresa têm em comum e transformar isso em fórmulas que o usuário possa reutilizar. Aqui entra o que a empresa publica. O que os outros dizem sobre ela pertence à linha de social e criadores da etapa 2.
 
-## Contents
-- Sampling
-- Splitting into thirds
-- Reading the images
-- Channel checklists
-- Write-up
+## Conteúdo
+- Amostragem
+- Divisão em terços
+- Leitura das imagens
+- Checklists por canal
+- Relatório
 - Contact sheets
 
 ---
 
-## Sampling
+## Amostragem
 
-- **Handles:** only accounts linked from the target's site, or whose bio links back to it. Founders' personal accounts count when the site or press links them.
-- **Window:** up to 100 posts from the last 180 days per channel. Save them to `teardowns/<target>/<channel>/posts.csv` with the pull date.
-- **Settle time:** skip posts younger than 10 days. Their numbers are still moving.
-- **Source:** ScrapeCreators or Apify social actors (see [data-sources.md](data-sources.md)). LinkedIn is read by hand.
+- **Perfis:** apenas contas com link no site do alvo, ou cuja bio linka de volta para ele. Contas pessoais de fundadores contam quando o site ou a imprensa as linka.
+- **Janela:** até 100 posts dos últimos 180 dias por canal. Salve em `teardowns/<target>/<channel>/posts.csv` com a data da coleta.
+- **Tempo de maturação:** ignore posts com menos de 10 dias. Os números deles ainda estão mudando.
+- **Fonte:** actors sociais do ScrapeCreators ou do Apify (veja [data-sources.md](data-sources.md)). O LinkedIn é lido manualmente.
 
-| Channel | Score each post by |
+| Canal | Pontue cada post por |
 |---|---|
-| YouTube | Views (score long-form and Shorts separately) |
-| TikTok | Views, with saves and shares as a tiebreak |
-| Instagram | Likes + comments (views for reels when available) |
-| X | Views |
-| LinkedIn | Reactions + comments |
+| YouTube | Visualizações (pontue vídeos longos e Shorts separadamente) |
+| TikTok | Visualizações, com salvamentos e compartilhamentos como desempate |
+| Instagram | Curtidas + comentários (visualizações, para reels, quando disponíveis) |
+| X | Visualizações |
+| LinkedIn | Reações + comentários |
 | Reddit | Score |
 
-## Splitting into Thirds
+## Divisão em Terços
 
-With code, rank posts within one channel and split them into thirds. Compare the top third with the bottom third, and leave the middle out, since it blurs the contrast. Never compare scores across channels: a weak TikTok often outscores a strong LinkedIn post.
+Com código, ranqueie os posts dentro de um único canal e divida em terços. Compare o terço superior com o inferior e deixe o do meio de fora, já que ele borra o contraste. Nunca compare pontuações entre canais: um TikTok fraco muitas vezes supera um post forte no LinkedIn.
 
-Fewer than 24 settled posts on a channel → list them with their numbers and call no pattern.
+Menos de 24 posts consolidados em um canal → liste-os com os números e não declare nenhum padrão.
 
-## Reading the Images
+## Leitura das Imagens
 
-Download the thumbnail, cover, or first slide for every top-third post and for a matching number of bottom-third posts, all in one batch. TikTok and Instagram media links expire within hours. Open each file before describing it.
+Baixe a thumbnail, capa ou primeiro slide de todo post do terço superior e de um número equivalente de posts do terço inferior, tudo em um único lote. Os links de mídia do TikTok e do Instagram expiram em poucas horas. Abra cada arquivo antes de descrevê-lo.
 
-- What the image shows is **Observed**. Why it might work is **Inferred**.
-- A file that didn't download is "not read". Never describe an image from its caption or title.
+- O que a imagem mostra é **Observado**. Por que ela pode funcionar é **Inferido**.
+- Um arquivo que não baixou é "não lido". Nunca descreva uma imagem a partir da legenda ou do título.
 
-## Channel Checklists
+## Checklists por Canal
 
 ### YouTube
-- **Title:** word count, a number or dollar figure, first person, a question, brackets or a tag, the promise
-- **Thumbnail:** a face and its expression, text on it (word count), the product or the outcome, a split or before/after, the dominant color, the logo
-- **Pairing:** does the thumbnail repeat the title or add a second idea?
-- **Format:** Shorts vs long-form, length, series or one-offs
+- **Título:** número de palavras, um número ou valor em dólar, primeira pessoa, uma pergunta, colchetes ou uma tag, a promessa
+- **Thumbnail:** um rosto e sua expressão, texto na imagem (número de palavras), o produto ou o resultado, uma divisão ou antes/depois, a cor dominante, o logo
+- **Combinação:** a thumbnail repete o título ou acrescenta uma segunda ideia?
+- **Formato:** Shorts vs. vídeos longos, duração, série ou avulsos
 
 ### TikTok
-- **Cover:** which frame, and its text
-- **Opening:** the first line of the caption and the on-screen text in the first seconds
-- **Format:** talking head, screen recording, slideshow, skit, green screen, duet or stitch
-- **Sound:** trending or original
-- Length, hashtag count, posting rhythm
+- **Capa:** qual frame e o texto dele
+- **Abertura:** a primeira linha da legenda e o texto na tela nos primeiros segundos
+- **Formato:** talking head, gravação de tela, slideshow, esquete, green screen, dueto ou stitch
+- **Som:** em alta ou original
+- Duração, número de hashtags, ritmo de postagem
 
 ### Instagram
-- **Mix:** reels vs carousels vs single images, and which wins
-- **Cover or first slide:** headline size, word count, template
-- **Carousels:** slide count, and what the final slide asks for
-- **Caption:** the line shown before "more"
-- **Grid:** recurring colors, type, frames, logo position
+- **Mix:** reels vs. carrosséis vs. imagens únicas, e qual vence
+- **Capa ou primeiro slide:** tamanho do título, número de palavras, template
+- **Carrosséis:** número de slides e o que o último slide pede
+- **Legenda:** a linha exibida antes do "mais"
+- **Grid:** cores recorrentes, tipografia, molduras, posição do logo
 
 ### X
-- **The first line**, shown before "Show more", and the total length
-- **Thread or single post**
-- **Media:** none, product screenshot, chart or metric card, video, meme
-- **Account:** founder vs brand, and which performs better
-- Whether the best posts share numbers (revenue, users, growth)
+- **A primeira linha**, exibida antes de "Mostrar mais", e o comprimento total
+- **Thread ou post único**
+- **Mídia:** nenhuma, screenshot do produto, gráfico ou card de métrica, vídeo, meme
+- **Conta:** fundador vs. marca, e qual rende mais
+- Se os melhores posts compartilham números (receita, usuários, crescimento)
 
 ### LinkedIn
-- **The opening two lines**, shown before "see more"
-- **Format:** text only, image, document carousel, video
-- People vs product in the visuals
-- Company page vs employee posts, and whether employee posts match the company's LinkedIn ads
+- **As duas primeiras linhas**, exibidas antes de "ver mais"
+- **Formato:** só texto, imagem, carrossel em documento, vídeo
+- Pessoas vs. produto nos visuais
+- Página da empresa vs. posts de funcionários, e se os posts dos funcionários combinam com os anúncios da empresa no LinkedIn
 
 ### Reddit
-- **Title pattern:** question, story, "I built..."
-- Subreddits, self vs link posts
-- Whether the account says who it works for
+- **Padrão de título:** pergunta, história, "Eu criei..."
+- Subreddits, posts de texto vs. de link
+- Se a conta diz para quem trabalha
 
-## Write-Up
+## Relatório
 
-Per channel:
+Por canal:
 
-- **What the winners share:** three to five traits, each counted for both thirds ("7 of 10 top thumbnails show a face, 1 of 10 bottom ones"). The counts are Observed; the reason is Inferred.
-- **House style:** what holds across every post: named colors with hex values read off the images, type, templates, logo placement, recurring series.
-- **Formulas:** two or three fill-in templates behind the top titles, covers, or openings, with one real example each, e.g. "[Number] [audience] use [product] to [outcome]. Here's how."
-- **What changed:** before vs after the inflection, where the dates allow.
+- **O que os vencedores têm em comum:** de três a cinco traços, cada um contado nos dois terços ("7 de 10 thumbnails do topo mostram um rosto, 1 de 10 das de baixo"). As contagens são Observadas; o motivo é Inferido.
+- **Estilo da casa:** o que se mantém em todos os posts: cores nomeadas com valores hex lidos nas imagens, tipografia, templates, posição do logo, séries recorrentes.
+- **Fórmulas:** dois ou três templates de preencher por trás dos melhores títulos, capas ou aberturas, com um exemplo real de cada, por exemplo "[Número] [público] usam [produto] para [resultado]. Veja como."
+- **O que mudou:** antes vs. depois da inflexão, quando as datas permitirem.
 
-For breaking down why one specific post spread, see the reverse-engineering framework in **social**.
+Para destrinchar por que um post específico se espalhou, veja o framework de engenharia reversa na skill **social**.
 
 ## Contact Sheets
 
-Per channel, one image with the top third in one row and the bottom-third sample in the row below, each labeled with its score and date. It's the fastest way for someone to check a claimed pattern. Build it from the downloaded files, for example with ffmpeg's `tile` filter, and link it in the write-up.
+Por canal, uma imagem com o terço superior em uma linha e a amostra do terço inferior na linha de baixo, cada uma rotulada com a pontuação e a data. É a forma mais rápida de alguém conferir um padrão alegado. Monte a partir dos arquivos baixados, por exemplo com o filtro `tile` do ffmpeg, e coloque o link no relatório.

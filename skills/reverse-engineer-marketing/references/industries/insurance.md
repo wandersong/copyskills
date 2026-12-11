@@ -1,87 +1,87 @@
-# Insurance: Teardown Pack
+# Seguros: Pacote de Teardown
 
-Load this pack when the target sells insurance: carriers, managing general agents (MGAs), insurtechs, and independent or captive agencies, across auto, home, renters, life, health, Medicare, pet, and commercial lines. Growth here is a quote funnel bought through paid search, aggregators, and agents, and every word of it is regulated state by state.
+Carregue este pacote quando o alvo vende seguros: seguradoras, managing general agents (MGAs), insurtechs e corretoras independentes ou exclusivas, em linhas de auto, residencial, locatário, vida, saúde, Medicare, pet e comerciais. O crescimento aqui é um funil de cotação comprado por busca paga, agregadores e agentes, e cada palavra dele é regulada estado por estado.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Get a quote" as the main CTA, a ZIP code field on the homepage, and quote flows on a `quote.` or `get.` subdomain (`teardown.mjs subdomains <domain>`).
-- Licensing disclosures in the footer: state license numbers, "licensed in all 50 states", or "underwritten by [carrier]". An "underwritten by" line means an MGA or insurtech fronted by a carrier.
-- Agent locator pages (`/agents/<state>/<city>`), typical of captive carriers and agency networks.
-- Lead and call-tracking scripts (`teardown.mjs stack <domain>`, `teardown.mjs phones <url>`), and TCPA consent text under the quote form.
-- `teardown.mjs detect <domain>` flags quote CTAs and the `InsuranceAgency` schema type.
-- **Sub-type:** a single carrier name and a claims page means a carrier; "compare quotes from 20+ carriers" means an agency or aggregator; Medicare plan pages and a TPMO disclaimer mean a Medicare marketer.
+- "Peça uma cotação" como CTA principal, um campo de CEP (ZIP) na home e fluxos de cotação em um subdomínio `quote.` ou `get.` (`teardown.mjs subdomains <domain>`).
+- Avisos de licenciamento no rodapé: números de licença estaduais, "licenciada nos 50 estados" ou "subscrito por [seguradora]". Uma linha "subscrito por" indica uma MGA ou insurtech com uma seguradora por trás.
+- Páginas de localização de agentes (`/agents/<state>/<city>`), típicas de seguradoras exclusivas e redes de corretoras.
+- Scripts de leads e de rastreamento de chamadas (`teardown.mjs stack <domain>`, `teardown.mjs phones <url>`) e texto de consentimento do TCPA sob o formulário de cotação.
+- `teardown.mjs detect <domain>` sinaliza CTAs de cotação e o tipo de schema `InsuranceAgency`.
+- **Subtipo:** o nome de uma única seguradora e uma página de sinistros indicam uma seguradora; "compare cotações de mais de 20 seguradoras" indica uma corretora ou agregador; páginas de planos Medicare e um aviso de TPMO indicam um profissional de marketing de Medicare.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **The quote funnel is the business.** Visitors to quote starts to bound policies, with the price shown early or late. Small changes to the number of questions and the order they come in move growth more than brand work.
-- **Paid search and aggregators buy most demand.** Auto, home, life, and Medicare terms are among the most expensive keywords in search. Many carriers also buy clicks, leads, and calls from comparison sites and lead networks.
-- **Rate and underwriting decide growth.** A carrier can grow fast simply because its rates became competitive in a state, or stall because it pulled back. Marketing spend follows approved rates.
-- **Distribution mix matters:** direct online, captive agents, independent agents, embedded partners (insurance offered inside a car purchase, a mortgage, a rental app), and affinity groups each have their own engine.
-- **Retention compounds:** policies renew every six or twelve months, so bundling (home plus auto) and renewal rate are growth levers.
+- **O funil de cotação é o negócio.** Visitantes, inícios de cotação, apólices emitidas (bound), com o preço mostrado cedo ou tarde. Pequenas mudanças no número de perguntas e na ordem delas movem mais o crescimento do que trabalho de marca.
+- **Busca paga e agregadores compram a maior parte da demanda.** Termos de auto, residencial, vida e Medicare estão entre as palavras-chave mais caras da busca. Muitas seguradoras também compram cliques, leads e ligações de sites de comparação e redes de leads.
+- **Taxa e subscrição decidem o crescimento.** Uma seguradora pode crescer rápido simplesmente porque suas taxas ficaram competitivas em um estado, ou travar porque recuou. O gasto de marketing segue as taxas aprovadas.
+- **O mix de distribuição importa:** online direto, agentes exclusivos, corretores independentes, parceiros embutidos (seguro oferecido dentro da compra de um carro, de um financiamento imobiliário, de um app de aluguel) e grupos de afinidade têm, cada um, o seu motor.
+- **A retenção se acumula:** as apólices renovam a cada seis ou doze meses, então pacotes (residencial mais auto) e a taxa de renovação são alavancas de crescimento.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Rate filings | SERFF Filing Access (the NAIC's public portal, in participating states) and state insurance department filing databases | Approved rate changes by state and line, with dates. A rate cut often explains a growth spike; each filing becomes a move |
-| ★ State licenses and expansion | State department of insurance license lookups, and the NAIC's company search tools | Which states they're licensed in and when they entered each one |
-| Financial statements | Statutory filings summarized by state regulators and the NAIC, and `teardown.mjs filings <company>` for public carriers | Written premium growth by state and line, the real growth curve |
-| Paid search presence | Search ads for "[line] insurance", "[line] insurance quotes", and "cheap [line] insurance" in key states | Where and how hard they buy demand; ad copy and the landing page per line |
-| ★ Aggregator and comparison placement | Comparison sites and "best [line] insurance" lists over time, with Wayback | Paid and editorial placement on the sites that sell leads and clicks |
-| Quote flow length | Count the questions and steps to a price on each line's quote flow | How much friction they trade for underwriting data |
-| Embedded partnerships | Partner pages, press, and checkout flows of partners (auto dealers, lenders, rental platforms) | Distribution through other companies' customers; each partner launch becomes a move |
-| Agent network size | Agent locator counts over time from archived captures | Captive or network growth by region |
-| Complaint data | State department complaint ratios and the NAIC Consumer Insurance Search | Service problems that precede churn, by company and line |
-| ★ Medicare marketing calendar | Ad starts and landing pages around the Annual Enrollment Period (Oct 15 to Dec 7) | How a Medicare marketer concentrates spend, and its call-center capacity |
-| TV and podcast ads | Podcast-ad search from the hidden-signals reference, and TV ad trackers if the user has one | Brand spend that drives branded search |
-| Hiring | Licensed agent and sales center job posts by location | Call center scale-up before a push, dated |
+| ★ Protocolos de taxas (rate filings) | SERFF Filing Access (o portal público da NAIC, em estados participantes) e bases de protocolos dos departamentos estaduais de seguros | Mudanças de taxa aprovadas por estado e linha, com datas. Um corte de taxa muitas vezes explica um pico de crescimento; cada protocolo vira um movimento |
+| ★ Licenças estaduais e expansão | Consultas de licenças nos departamentos estaduais de seguros e as ferramentas de busca de empresas da NAIC | Em quais estados são licenciados e quando entraram em cada um |
+| Demonstrações financeiras | Protocolos estatutários resumidos por reguladores estaduais e pela NAIC e `teardown.mjs filings <company>` para seguradoras de capital aberto | Crescimento de prêmio emitido por estado e linha, a verdadeira curva de crescimento |
+| Presença em busca paga | Anúncios de busca para "seguro [linha]", "cotações de seguro [linha]" e "seguro [linha] barato" em estados-chave | Onde e com que intensidade compram demanda; o copy do anúncio e a landing page por linha |
+| ★ Posicionamento em agregadores e comparadores | Sites de comparação e listas de "melhor seguro [linha]" ao longo do tempo, com o Wayback | Posicionamento pago e editorial nos sites que vendem leads e cliques |
+| Extensão do fluxo de cotação | Conte as perguntas e etapas até um preço no fluxo de cotação de cada linha | Quanto de fricção trocam por dados de subscrição |
+| Parcerias embutidas | Páginas de parceiros, imprensa e fluxos de checkout de parceiros (concessionárias, financeiras, plataformas de aluguel) | Distribuição pelos clientes de outras empresas; cada lançamento de parceiro vira um movimento |
+| Tamanho da rede de agentes | Contagens do localizador de agentes ao longo do tempo a partir de capturas arquivadas | Crescimento da rede exclusiva ou de corretores por região |
+| Dados de reclamações | Índices de reclamações dos departamentos estaduais e o NAIC Consumer Insurance Search | Problemas de atendimento que antecedem o churn, por empresa e linha |
+| ★ Calendário de marketing de Medicare | Inícios de anúncios e landing pages em torno do Annual Enrollment Period (15 de out. a 7 de dez.) | Como um profissional de marketing de Medicare concentra gasto e a capacidade do call center dele |
+| Anúncios de TV e podcast | A busca de anúncios em podcasts da referência de sinais ocultos e rastreadores de anúncios de TV, se o usuário tiver um | Gasto de marca que impulsiona a busca pela marca |
+| Contratação | Vagas de agentes licenciados e de centros de vendas por localidade | Ampliação do call center antes de uma investida, datada |
 
-## Going Inside
+## Entrando por Dentro
 
-With approval, under the user's real identity:
-- **Run the quote flow** to the price screen without binding a policy. Record the questions, their order, when they ask for contact details, and when the price appears.
-- **Know the consequences first.** Quotes can trigger credit-based insurance score checks and calls from licensed agents. Tell the user before starting, and only enter the user's own true information. Never enter made-up drivers, homes, or health details: false information in an insurance application can be fraud.
-- **Log the follow-up:** calls, texts, and emails after a quote, their timing, and whether a human agent calls.
-- **Comparison sites:** submitting a form there sells the user's details to several companies. Only do it with explicit approval, and note how many companies contact the user.
-- Never bind a policy, start a claim, or speak to agents under a false pretense.
+Com aprovação, sob a identidade real do usuário:
+- **Percorra o fluxo de cotação** até a tela de preço sem emitir uma apólice. Registre as perguntas, a ordem delas, quando pedem dados de contato e quando o preço aparece.
+- **Conheça as consequências antes.** Cotações podem acionar consultas de pontuação de seguro baseada em crédito e ligações de agentes licenciados. Avise o usuário antes de começar e insira apenas as informações reais do próprio usuário. Nunca insira motoristas, casas ou dados de saúde inventados: informações falsas em uma proposta de seguro podem configurar fraude.
+- **Registre o follow-up:** ligações, mensagens e e-mails após uma cotação, o timing deles e se um agente humano liga.
+- **Sites de comparação:** enviar um formulário ali vende os dados do usuário a várias empresas. Faça isso apenas com aprovação explícita e anote quantas empresas entram em contato com o usuário.
+- Nunca emita uma apólice, abra um sinistro ou converse com agentes sob um falso pretexto.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **State regulation:** insurance is regulated by each state's insurance department. Selling, soliciting, or negotiating insurance requires a producer license in that state, and advertising follows state unfair trade practices laws based on NAIC models.
-- **Anti-rebating laws:** many states restrict giving gifts or incentives to buy insurance, though NAIC model changes in 2020 loosened rules on value-added services. Referral rewards and sign-up bonuses that work elsewhere may be illegal here; check with counsel.
-- **Medicare:** CMS rules govern Medicare Advantage and Part D marketing, including required third-party marketing organization (TPMO) disclaimers and review of materials.
-- **TCPA:** calls and texts to leads need prior express consent, and written consent for marketing with automated systems. The FCC's one-to-one consent rule was vacated by the Eleventh Circuit in January 2025, but lead buyers still face TCPA suits over weak consent. Copy the consent flow, never a purchased lead list.
-- **Price claims:** "save up to $X" claims need substantiation under state rules and FTC law.
+- **Regulação estadual:** o seguro é regulado pelo departamento de seguros de cada estado. Vender, solicitar ou negociar seguros exige uma licença de produtor naquele estado, e a publicidade segue as leis estaduais de práticas comerciais desleais baseadas em modelos da NAIC.
+- **Leis contra rebating:** muitos estados restringem dar presentes ou incentivos para contratar um seguro, embora mudanças no modelo da NAIC em 2020 tenham afrouxado as regras sobre serviços de valor agregado. Recompensas de indicação e bônus de cadastro que funcionam em outros lugares podem ser ilegais aqui; consulte um advogado.
+- **Medicare:** as regras do CMS regem o marketing do Medicare Advantage e do Part D, incluindo avisos obrigatórios de organização de marketing terceirizada (TPMO) e a revisão de materiais.
+- **TCPA:** ligações e mensagens a leads exigem consentimento expresso prévio e consentimento por escrito para marketing com sistemas automatizados. A regra de consentimento um a um da FCC foi anulada pelo Décimo Primeiro Circuito em janeiro de 2025, mas os compradores de leads ainda enfrentam ações do TCPA por consentimento fraco. Copie o fluxo de consentimento, nunca uma lista de leads comprada.
+- **Alegações de preço:** alegações do tipo "economize até US$ X" precisam de comprovação conforme as regras estaduais e a lei da FTC.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Shorter quote flow with the price shown earlier | **cro**, **signup** |
-| State and line landing pages with real rate and coverage content | **programmatic-seo**, **seo-audit** |
-| Quote abandonment follow-up with compliant consent | **emails**, **sms** |
-| Embedded partnerships with companies that already own the moment of need | **co-marketing** |
-| Comparison and "best [line] insurance" placement | **competitors**, **public-relations** |
-| Bundling offer at quote and renewal | **offers**, **pricing** |
-| Calculators for coverage amounts and costs | **free-tools** |
+| Fluxo de cotação mais curto com o preço mostrado mais cedo | **cro**, **signup** |
+| Landing pages por estado e linha com conteúdo real de taxas e coberturas | **programmatic-seo**, **seo-audit** |
+| Follow-up de cotações abandonadas com consentimento em conformidade | **emails**, **sms** |
+| Parcerias embutidas com empresas que já detêm o momento da necessidade | **co-marketing** |
+| Posicionamento em comparadores e listas de "melhor seguro [linha]" | **competitors**, **public-relations** |
+| Oferta de pacote na cotação e na renovação | **offers**, **pricing** |
+| Calculadoras de valores e custos de cobertura | **free-tools** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Quote start rate and quote completion rate:** visitors who start a quote, and starts that reach a price.
-- **Bind rate:** quotes that become policies.
-- **Cost per bound policy:** marketing spend divided by policies bound, by channel.
-- **Written premium growth:** by state and line.
-- **Retention and renewal rate:** policies renewed at term.
-- **Policies per household:** bundling depth.
-- **Loss ratio by channel:** whether a channel brings profitable risk, not just volume.
+- **Taxa de início e de conclusão de cotação:** visitantes que iniciam uma cotação e inícios que chegam a um preço.
+- **Taxa de emissão (bind rate):** cotações que viram apólices.
+- **Custo por apólice emitida:** gasto de marketing dividido pelas apólices emitidas, por canal.
+- **Crescimento de prêmio emitido:** por estado e linha.
+- **Retenção e taxa de renovação:** apólices renovadas ao fim da vigência.
+- **Apólices por domicílio:** profundidade de pacotes.
+- **Sinistralidade por canal:** se um canal traz risco lucrativo, não apenas volume.

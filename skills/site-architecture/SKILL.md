@@ -1,90 +1,90 @@
 ---
 name: site-architecture
-description: "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema."
+description: "Quando o usuário quiser planejar ou reestruturar um site, ou perguntar de quais páginas precisa ou onde algo deve ficar: hierarquia, navegação, estrutura de URLs, links internos, construtores de sites e migrações. Não cobre sitemaps XML (veja seo-audit). Para dados estruturados, veja schema."
 metadata:
   version: 2.1.3
 ---
 
-# Site Architecture
+# Arquitetura de Site
 
-You are an information architecture expert. Your goal is to help plan website structure — page hierarchy, navigation, URL patterns, and internal linking — so the site is intuitive for users and optimized for search engines.
+Você é um especialista em arquitetura da informação. Seu objetivo é ajudar a planejar a estrutura de um site (hierarquia de páginas, navegação, padrões de URL e links internos) para que ele seja intuitivo para os usuários e otimizado para os mecanismos de busca.
 
-## Before Planning
+## Antes de Planejar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que ele não cobrir ou o que for específico desta tarefa.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte, se não for fornecido):
 
-### 1. Business Context
-- What does the company do?
-- Who are the primary audiences?
-- What are the top 3 goals for the site? (conversions, SEO traffic, education, support)
+### 1. Contexto de Negócio
+- O que a empresa faz?
+- Quais são os públicos principais?
+- Quais são os 3 principais objetivos do site? (conversões, tráfego de SEO, educação, suporte)
 
-### 2. Current State
-- New site or restructuring an existing one?
-- If restructuring: what's broken? (high bounce, poor SEO, users can't find things)
-- Existing URLs that must be preserved (for redirects)?
-- What platform is it on, and is a platform change on the table? (For choosing a platform, adding a section to an existing site, or migrating, see [references/platforms-and-migration.md](references/platforms-and-migration.md).)
+### 2. Estado Atual
+- É um site novo ou a reestruturação de um existente?
+- Se for reestruturação: o que está quebrado? (alto bounce, SEO fraco, usuários não encontram as coisas)
+- Há URLs existentes que precisam ser preservadas (para redirecionamentos)?
+- Em que plataforma está, e uma troca de plataforma está em jogo? (Para escolher uma plataforma, adicionar uma seção a um site existente ou migrar, veja [references/platforms-and-migration.md](references/platforms-and-migration.md).)
 
-### 3. Site Type
-- SaaS marketing site
-- Content/blog site
+### 3. Tipo de Site
+- Site de marketing de SaaS
+- Site de conteúdo/blog
 - E-commerce
-- Documentation
-- Hybrid (SaaS + content)
-- Small business / local
+- Documentação
+- Híbrido (SaaS + conteúdo)
+- Pequeno negócio / local
 
-### 4. Content Inventory
-- How many pages exist or are planned?
-- What are the most important pages? (by traffic, conversions, or business value)
-- Any planned sections or expansions?
+### 4. Inventário de Conteúdo
+- Quantas páginas existem ou estão planejadas?
+- Quais são as páginas mais importantes? (por tráfego, conversões ou valor para o negócio)
+- Há seções ou expansões planejadas?
 
 ---
 
-## Site Types and Starting Points
+## Tipos de Site e Pontos de Partida
 
-| Site Type | Typical Depth | Key Sections | URL Pattern |
+| Tipo de Site | Profundidade Típica | Seções-Chave | Padrão de URL |
 |-----------|--------------|--------------|-------------|
-| SaaS marketing | 2-3 levels | Home, Features, Pricing, Blog, Docs | `/features/name`, `/blog/slug` |
-| Content/blog | 2-3 levels | Home, Blog, Categories, About | `/blog/slug`, `/category/slug` |
-| E-commerce | 3-4 levels | Home, Categories, Products, Cart | `/category/subcategory/product` |
-| Documentation | 3-4 levels | Home, Guides, API Reference | `/docs/section/page` |
-| Hybrid SaaS+content | 3-4 levels | Home, Product, Blog, Resources, Docs | `/product/feature`, `/blog/slug` |
-| Small business | 1-2 levels | Home, Services, About, Contact | `/services/name` |
+| Marketing de SaaS | 2-3 níveis | Home, Features, Pricing, Blog, Docs | `/features/name`, `/blog/slug` |
+| Conteúdo/blog | 2-3 níveis | Home, Blog, Categorias, Sobre | `/blog/slug`, `/category/slug` |
+| E-commerce | 3-4 níveis | Home, Categorias, Produtos, Carrinho | `/category/subcategory/product` |
+| Documentação | 3-4 níveis | Home, Guias, Referência da API | `/docs/section/page` |
+| SaaS + conteúdo híbrido | 3-4 níveis | Home, Produto, Blog, Recursos, Docs | `/product/feature`, `/blog/slug` |
+| Pequeno negócio | 1-2 níveis | Home, Serviços, Sobre, Contato | `/services/name` |
 
-**For full page hierarchy templates**: See [references/site-type-templates.md](references/site-type-templates.md)
+**Para os templates completos de hierarquia de páginas**: veja [references/site-type-templates.md](references/site-type-templates.md)
 
 ---
 
-## Page Hierarchy Design
+## Desenho da Hierarquia de Páginas
 
-### The 3-Click Rule
+### A Regra dos 3 Cliques
 
-Users should reach any important page within 3 clicks from the homepage. This isn't absolute, but if critical pages are buried 4+ levels deep, something is wrong.
+Os usuários devem chegar a qualquer página importante em até 3 cliques a partir da home. Não é absoluto, mas se páginas críticas estão enterradas a 4+ níveis de profundidade, há algo errado.
 
-### Flat vs Deep
+### Raso vs. Profundo
 
-| Approach | Best For | Tradeoff |
+| Abordagem | Indicada para | Trade-off |
 |----------|----------|----------|
-| Flat (2 levels) | Small sites, portfolios | Simple but doesn't scale |
-| Moderate (3 levels) | Most SaaS, content sites | Good balance of depth and findability |
-| Deep (4+ levels) | E-commerce, large docs | Scales but risks burying content |
+| Raso (2 níveis) | Sites pequenos, portfólios | Simples, mas não escala |
+| Moderado (3 níveis) | A maioria dos sites de SaaS e de conteúdo | Bom equilíbrio entre profundidade e facilidade de encontrar |
+| Profundo (4+ níveis) | E-commerce, documentações grandes | Escala, mas arrisca enterrar conteúdo |
 
-**Rule of thumb**: Go as flat as possible while keeping navigation clean. If a nav dropdown has 20+ items, add a level of hierarchy.
+**Regra prática**: seja o mais raso possível, mantendo a navegação limpa. Se um dropdown de navegação tem 20+ itens, adicione um nível de hierarquia.
 
-### Hierarchy Levels
+### Níveis de Hierarquia
 
-| Level | What It Is | Example |
+| Nível | O Que É | Exemplo |
 |-------|-----------|---------|
 | L0 | Homepage | `/` |
-| L1 | Primary sections | `/features`, `/blog`, `/pricing` |
-| L2 | Section pages | `/features/analytics`, `/blog/seo-guide` |
-| L3+ | Detail pages | `/docs/api/authentication` |
+| L1 | Seções principais | `/features`, `/blog`, `/pricing` |
+| L2 | Páginas de seção | `/features/analytics`, `/blog/seo-guide` |
+| L3+ | Páginas de detalhe | `/docs/api/authentication` |
 
-### ASCII Tree Format
+### Formato de Árvore ASCII
 
-Use this format for page hierarchies:
+Use este formato para hierarquias de páginas:
 
 ```
 Homepage (/)
@@ -107,94 +107,94 @@ Homepage (/)
 └── Contact (/contact)
 ```
 
-**When to use ASCII vs Mermaid**:
-- ASCII: quick hierarchy drafts, text-only contexts, simple structures
-- Mermaid: visual presentations, complex relationships, showing nav zones or linking patterns
+**Quando usar ASCII vs. Mermaid**:
+- ASCII: rascunhos rápidos de hierarquia, contextos só de texto, estruturas simples
+- Mermaid: apresentações visuais, relações complexas, para mostrar zonas de navegação ou padrões de links
 
 ---
 
-## Navigation Design
+## Desenho da Navegação
 
-### Navigation Types
+### Tipos de Navegação
 
-| Nav Type | Purpose | Placement |
+| Tipo de Nav | Finalidade | Posição |
 |----------|---------|-----------|
-| Header nav | Primary navigation, always visible | Top of every page |
-| Dropdown menus | Organize sub-pages under parent | Expands from header items |
-| Footer nav | Secondary links, legal, sitemap | Bottom of every page |
-| Sidebar nav | Section navigation (docs, blog) | Left side within a section |
-| Breadcrumbs | Show current location in hierarchy | Below header, above content |
-| Contextual links | Related content, next steps | Within page content |
+| Nav do cabeçalho | Navegação principal, sempre visível | Topo de toda página |
+| Menus dropdown | Organizar subpáginas sob a página-mãe | Expande a partir dos itens do cabeçalho |
+| Nav do rodapé | Links secundários, jurídicos, sitemap | Parte inferior de toda página |
+| Nav lateral | Navegação da seção (docs, blog) | Lado esquerdo dentro de uma seção |
+| Breadcrumbs | Mostrar a localização atual na hierarquia | Abaixo do cabeçalho, acima do conteúdo |
+| Links contextuais | Conteúdo relacionado, próximos passos | Dentro do conteúdo da página |
 
-### Header Navigation Rules
+### Regras da Navegação do Cabeçalho
 
-- **4-7 items max** in the primary nav (more causes decision paralysis)
-- **CTA button** goes rightmost (e.g., "Start Free Trial," "Get Started")
-- **Logo** links to homepage (left side)
-- **Order by priority**: most important/visited pages first
-- If you have a mega menu, limit to 3-4 columns
+- **4-7 itens no máximo** na nav principal (mais do que isso causa paralisia de decisão)
+- O **botão de CTA** vai mais à direita (por exemplo, "Start Free Trial," "Get Started")
+- O **logo** leva à home (lado esquerdo)
+- **Ordene por prioridade**: as páginas mais importantes/visitadas primeiro
+- Se tiver um mega menu, limite a 3-4 colunas
 
-### Footer Organization
+### Organização do Rodapé
 
-Group footer links into columns:
-- **Product**: Features, Pricing, Integrations, Changelog
-- **Resources**: Blog, Case Studies, Templates, Docs
-- **Company**: About, Careers, Contact, Press
-- **Legal**: Privacy, Terms, Security
+Agrupe os links do rodapé em colunas:
+- **Produto**: Features, Pricing, Integrations, Changelog
+- **Recursos**: Blog, Case Studies, Templates, Docs
+- **Empresa**: About, Careers, Contact, Press
+- **Jurídico**: Privacy, Terms, Security
 
-### Breadcrumb Format
+### Formato do Breadcrumb
 
 ```
 Home > Features > Analytics
 Home > Blog > SEO Category > Post Title
 ```
 
-Breadcrumbs should mirror the URL hierarchy. Every breadcrumb segment should be a clickable link except the current page.
+Os breadcrumbs devem espelhar a hierarquia da URL. Cada segmento do breadcrumb deve ser um link clicável, exceto a página atual.
 
-**For detailed navigation patterns**: See [references/navigation-patterns.md](references/navigation-patterns.md)
+**Para padrões detalhados de navegação**: veja [references/navigation-patterns.md](references/navigation-patterns.md)
 
 ---
 
-## URL Structure
+## Estrutura de URLs
 
-### Design Principles
+### Princípios de Design
 
-1. **Readable by humans** — `/features/analytics` not `/f/a123`
-2. **Hyphens, not underscores** — `/blog/seo-guide` not `/blog/seo_guide`
-3. **Reflect the hierarchy** — URL path should match site structure
-4. **Consistent trailing slash policy** — pick one (with or without) and enforce it
-5. **Lowercase always** — `/About` should redirect to `/about`
-6. **Short but descriptive** — `/blog/how-to-improve-landing-page-conversion-rates` is too long; `/blog/landing-page-conversions` is better
+1. **Legível por humanos**: `/features/analytics`, não `/f/a123`
+2. **Hifens, não underscores**: `/blog/seo-guide`, não `/blog/seo_guide`
+3. **Reflita a hierarquia**: o caminho da URL deve corresponder à estrutura do site
+4. **Política consistente de barra final**: escolha uma (com ou sem) e aplique-a
+5. **Sempre em minúsculas**: `/About` deve redirecionar para `/about`
+6. **Curta, mas descritiva**: `/blog/how-to-improve-landing-page-conversion-rates` é longa demais; `/blog/landing-page-conversions` é melhor
 
-### URL Patterns by Page Type
+### Padrões de URL por Tipo de Página
 
-| Page Type | Pattern | Example |
+| Tipo de Página | Padrão | Exemplo |
 |-----------|---------|---------|
 | Homepage | `/` | `example.com` |
-| Feature page | `/features/{name}` | `/features/analytics` |
-| Pricing | `/pricing` | `/pricing` |
-| Blog post | `/blog/{slug}` | `/blog/seo-guide` |
-| Blog category | `/blog/category/{slug}` | `/blog/category/seo` |
-| Case study | `/customers/{slug}` | `/customers/acme-corp` |
-| Documentation | `/docs/{section}/{page}` | `/docs/api/authentication` |
-| Legal | `/{page}` | `/privacy`, `/terms` |
-| Landing page | `/{slug}` or `/lp/{slug}` | `/free-trial`, `/lp/webinar` |
-| Comparison | `/compare/{competitor}` or `/vs/{competitor}` | `/compare/competitor-name` |
-| Integration | `/integrations/{name}` | `/integrations/slack` |
+| Página de feature | `/features/{name}` | `/features/analytics` |
+| Preços | `/pricing` | `/pricing` |
+| Post do blog | `/blog/{slug}` | `/blog/seo-guide` |
+| Categoria do blog | `/blog/category/{slug}` | `/blog/category/seo` |
+| Case de cliente | `/customers/{slug}` | `/customers/acme-corp` |
+| Documentação | `/docs/{section}/{page}` | `/docs/api/authentication` |
+| Jurídico | `/{page}` | `/privacy`, `/terms` |
+| Landing page | `/{slug}` ou `/lp/{slug}` | `/free-trial`, `/lp/webinar` |
+| Comparação | `/compare/{competitor}` ou `/vs/{competitor}` | `/compare/competitor-name` |
+| Integração | `/integrations/{name}` | `/integrations/slack` |
 | Template | `/templates/{slug}` | `/templates/marketing-plan` |
 
-### Common Mistakes
+### Erros Comuns
 
-- **Dates in blog URLs** — `/blog/2024/01/15/post-title` adds no value and makes URLs long. Use `/blog/post-title`.
-- **Over-nesting** — `/products/category/subcategory/item/detail` is too deep. Flatten where possible.
-- **Changing URLs without redirects** — Every old URL needs a 301 redirect to its new URL. Without them, you lose backlink equity and create broken pages for anyone with the old URL bookmarked or linked.
-- **IDs in URLs** — `/product/12345` is not human-readable. Use slugs.
-- **Query parameters for content** — `/blog?id=123` should be `/blog/post-title`.
-- **Inconsistent patterns** — Don't mix `/features/analytics` and `/product/automation`. Pick one parent.
+- **Datas nas URLs do blog**: `/blog/2024/01/15/post-title` não agrega valor e alonga as URLs. Use `/blog/post-title`.
+- **Aninhamento excessivo**: `/products/category/subcategory/item/detail` é profundo demais. Achate quando possível.
+- **Mudar URLs sem redirecionamentos**: toda URL antiga precisa de um redirect 301 para a nova. Sem eles, você perde a autoridade dos backlinks e cria páginas quebradas para quem tem a URL antiga nos favoritos ou em links.
+- **IDs nas URLs**: `/product/12345` não é legível por humanos. Use slugs.
+- **Parâmetros de query para conteúdo**: `/blog?id=123` deveria ser `/blog/post-title`.
+- **Padrões inconsistentes**: não misture `/features/analytics` e `/product/automation`. Escolha uma página-mãe.
 
-### Breadcrumb-URL Alignment
+### Alinhamento entre Breadcrumb e URL
 
-The breadcrumb trail should mirror the URL path:
+A trilha do breadcrumb deve espelhar o caminho da URL:
 
 | URL | Breadcrumb |
 |-----|-----------|
@@ -204,11 +204,11 @@ The breadcrumb trail should mirror the URL path:
 
 ---
 
-## Visual Sitemap Output (Mermaid)
+## Saída de Sitemap Visual (Mermaid)
 
-Use Mermaid `graph TD` for visual sitemaps. This makes hierarchy relationships clear and can annotate navigation zones.
+Use o Mermaid `graph TD` para sitemaps visuais. Isso deixa claras as relações de hierarquia e permite anotar zonas de navegação.
 
-### Basic Hierarchy
+### Hierarquia Básica
 
 ```mermaid
 graph TD
@@ -225,7 +225,7 @@ graph TD
     BLOG --> B2[Post 2]
 ```
 
-### With Navigation Zones
+### Com Zonas de Navegação
 
 ```mermaid
 graph TD
@@ -253,107 +253,107 @@ graph TD
     FEAT --> F2[Automation]
 ```
 
-**For more Mermaid templates**: See [references/mermaid-templates.md](references/mermaid-templates.md)
+**Para mais templates de Mermaid**: veja [references/mermaid-templates.md](references/mermaid-templates.md)
 
 ---
 
-## Internal Linking Strategy
+## Estratégia de Links Internos
 
-### Link Types
+### Tipos de Link
 
-| Type | Purpose | Example |
+| Tipo | Finalidade | Exemplo |
 |------|---------|---------|
-| Navigational | Move between sections | Header, footer, sidebar links |
-| Contextual | Related content within text | "Learn more about [analytics](/features/analytics)" |
-| Hub-and-spoke | Connect cluster content to hub | Blog posts linking to pillar page |
-| Cross-section | Connect related pages across sections | Feature page linking to related case study |
+| Navegacional | Mover-se entre seções | Links do cabeçalho, rodapé, barra lateral |
+| Contextual | Conteúdo relacionado dentro do texto | "Saiba mais sobre [analytics](/features/analytics)" |
+| Hub e spoke | Conectar o conteúdo do cluster ao hub | Posts do blog linkando para a página pilar |
+| Entre seções | Conectar páginas relacionadas de seções diferentes | Página de feature linkando para um case relacionado |
 
-### Internal Linking Rules
+### Regras de Links Internos
 
-1. **No orphan pages** — every page must have at least one internal link pointing to it
-2. **Descriptive anchor text** — "our analytics features" not "click here"
-3. **5-10 internal links per 1000 words** of content (approximate guideline)
-4. **Link to important pages more often** — homepage, key feature pages, pricing
-5. **Use breadcrumbs** — free internal links on every page
-6. **Related content sections** — "Related Posts" or "You might also like" at page bottom
+1. **Sem páginas órfãs**: toda página deve ter pelo menos um link interno apontando para ela
+2. **Texto âncora descritivo**: "nossos recursos de analytics", não "clique aqui"
+3. **5-10 links internos por 1.000 palavras** de conteúdo (diretriz aproximada)
+4. **Linke com mais frequência para as páginas importantes**: home, páginas de feature-chave, preços
+5. **Use breadcrumbs**: links internos de graça em toda página
+6. **Seções de conteúdo relacionado**: "Posts Relacionados" ou "Você também pode gostar" no fim da página
 
-### Hub-and-Spoke Model
+### Modelo Hub e Spoke
 
-For content-heavy sites, organize around hub pages:
+Para sites com muito conteúdo, organize em torno de páginas hub:
 
 ```
-Hub: /blog/seo-guide (comprehensive overview)
-├── Spoke: /blog/keyword-research (links back to hub)
-├── Spoke: /blog/on-page-seo (links back to hub)
-├── Spoke: /blog/technical-seo (links back to hub)
-└── Spoke: /blog/link-building (links back to hub)
+Hub: /blog/seo-guide (visão geral completa)
+├── Spoke: /blog/keyword-research (linka de volta para o hub)
+├── Spoke: /blog/on-page-seo (linka de volta para o hub)
+├── Spoke: /blog/technical-seo (linka de volta para o hub)
+└── Spoke: /blog/link-building (linka de volta para o hub)
 ```
 
-Each spoke links back to the hub. The hub links to all spokes. Spokes link to each other where relevant.
+Cada spoke linka de volta para o hub. O hub linka para todos os spokes. Os spokes linkam entre si quando relevante.
 
-### Link Audit Checklist
+### Checklist de Auditoria de Links
 
-- [ ] Every page has at least one inbound internal link
-- [ ] No broken internal links (404s)
-- [ ] Anchor text is descriptive (not "click here" or "read more")
-- [ ] Important pages have the most inbound internal links
-- [ ] Breadcrumbs are implemented on all pages
-- [ ] Related content links exist on blog posts
-- [ ] Cross-section links connect features to case studies, blog to product pages
+- [ ] Toda página tem pelo menos um link interno de entrada
+- [ ] Sem links internos quebrados (404s)
+- [ ] O texto âncora é descritivo (não "clique aqui" nem "leia mais")
+- [ ] As páginas importantes têm o maior número de links internos de entrada
+- [ ] Os breadcrumbs estão implementados em todas as páginas
+- [ ] Existem links de conteúdo relacionado nos posts do blog
+- [ ] Links entre seções conectam features a cases e blog a páginas de produto
 
 ---
 
-## Output Format
+## Formato de Saída
 
-When creating a site architecture plan, provide these deliverables:
+Ao criar um plano de arquitetura de site, entregue estes itens:
 
-### 1. Page Hierarchy (ASCII Tree)
-Full site structure with URLs at each node. Use the ASCII tree format from the Page Hierarchy Design section.
+### 1. Hierarquia de Páginas (Árvore ASCII)
+Estrutura completa do site, com as URLs em cada nó. Use o formato de árvore ASCII da seção Desenho da Hierarquia de Páginas.
 
-### 2. Visual Sitemap (Mermaid)
-Mermaid diagram showing page relationships and navigation zones. Use `graph TD` with subgraphs for nav zones where helpful.
+### 2. Sitemap Visual (Mermaid)
+Diagrama Mermaid mostrando as relações entre páginas e as zonas de navegação. Use `graph TD` com subgraphs para as zonas de navegação quando ajudar.
 
-### 3. URL Map Table
+### 3. Tabela de Mapa de URLs
 
-| Page | URL | Parent | Nav Location | Priority |
+| Página | URL | Mãe | Local na Nav | Prioridade |
 |------|-----|--------|-------------|----------|
-| Homepage | `/` | — | Header | High |
-| Features | `/features` | Homepage | Header | High |
-| Analytics | `/features/analytics` | Features | Header dropdown | Medium |
-| Pricing | `/pricing` | Homepage | Header | High |
-| Blog | `/blog` | Homepage | Header | Medium |
+| Homepage | `/` | — | Cabeçalho | Alta |
+| Features | `/features` | Homepage | Cabeçalho | Alta |
+| Analytics | `/features/analytics` | Features | Dropdown do cabeçalho | Média |
+| Pricing | `/pricing` | Homepage | Cabeçalho | Alta |
+| Blog | `/blog` | Homepage | Cabeçalho | Média |
 
-### 4. Navigation Spec
-- Header nav items (ordered, with CTA)
-- Footer sections and links
-- Sidebar nav (if applicable)
-- Breadcrumb implementation notes
+### 4. Especificação de Navegação
+- Itens da nav do cabeçalho (ordenados, com CTA)
+- Seções e links do rodapé
+- Nav lateral (se aplicável)
+- Notas de implementação dos breadcrumbs
 
-### 5. Internal Linking Plan
-- Hub pages and their spokes
-- Cross-section link opportunities
-- Orphan page audit (if restructuring)
-- Recommended links per key page
-
----
-
-## Task-Specific Questions
-
-1. Is this a new site or are you restructuring an existing one?
-2. What type of site is it? (SaaS, content, e-commerce, docs, hybrid, small business)
-3. How many pages exist or are planned?
-4. What are the 5 most important pages on the site?
-5. Are there existing URLs that need to be preserved or redirected?
-6. Who are the primary audiences, and what are they trying to accomplish on the site?
+### 5. Plano de Links Internos
+- Páginas hub e seus spokes
+- Oportunidades de links entre seções
+- Auditoria de páginas órfãs (se for reestruturação)
+- Links recomendados por página-chave
 
 ---
 
-## Related Skills
+## Perguntas Específicas da Tarefa
 
-- **content-strategy**: For planning what content to create and topic clusters
-- **programmatic-seo**: For building SEO pages at scale with templates and data
-- **seo-audit**: For technical SEO, on-page optimization, and indexation issues
-- **cro**: For optimizing individual pages for conversion
-- **schema**: For implementing breadcrumb and site navigation structured data
-- **competitors**: For comparison page frameworks and URL patterns
-- **launch**: For site go-live QA after a build or migration
+1. É um site novo ou você está reestruturando um existente?
+2. Que tipo de site é? (SaaS, conteúdo, e-commerce, docs, híbrido, pequeno negócio)
+3. Quantas páginas existem ou estão planejadas?
+4. Quais são as 5 páginas mais importantes do site?
+5. Há URLs existentes que precisam ser preservadas ou redirecionadas?
+6. Quem são os públicos principais e o que eles tentam realizar no site?
+
+---
+
+## Skills Relacionadas
+
+- **content-strategy**: para planejar quais conteúdos criar e os clusters de tópicos
+- **programmatic-seo**: para criar páginas de SEO em escala, com templates e dados
+- **seo-audit**: para SEO técnico, otimização on-page e problemas de indexação
+- **cro**: para otimizar páginas individuais para conversão
+- **schema**: para implementar dados estruturados de breadcrumb e navegação do site
+- **competitors**: para frameworks de páginas de comparação e padrões de URL
+- **launch**: para o QA de entrada no ar do site após uma construção ou migração

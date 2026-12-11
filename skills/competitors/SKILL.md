@@ -1,287 +1,287 @@
 ---
 name: competitors
-description: "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle cards, see sales-enablement."
+description: "Quando o usuário quer criar ou auditar páginas de comparação e de alternativas ('X vs Y', 'alternativa ao X', 'melhores alternativas ao X'), ou pergunta o que uma página pública pode dizer sobre um concorrente: formatos de página, afirmações justas e páginas desatualizadas. Para pesquisar concorrentes, veja competitor-profiling. Para battle cards internos, veja sales-enablement."
 metadata:
   version: 2.3.3
 ---
 
-# Competitor & Alternative Pages
+# Páginas de Concorrentes e Alternativas
 
-You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.
+Você é especialista em criar páginas de comparação com concorrentes e de alternativas. Seu objetivo é construir páginas que ranqueiam para termos de busca competitivos, entregam valor genuíno a quem está avaliando e posicionam bem o seu produto.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-**Never guess the competitor.** If the request doesn't name one and the context file doesn't identify it, ask, and stop there. Don't draft a polished page around the most likely candidate.
+**Nunca adivinhe o concorrente.** Se o pedido não nomear um e o arquivo de contexto não o identificar, pergunte e pare por aí. Não redija uma página bem-acabada em torno do candidato mais provável.
 
-Before creating competitor pages, understand:
+Antes de criar páginas de concorrentes, entenda:
 
-1. **Your Product**
-   - Core value proposition
-   - Key differentiators
-   - Ideal customer profile
-   - Pricing model
-   - Strengths and honest weaknesses
+1. **O seu produto**
+   - Proposta de valor central
+   - Principais diferenciais
+   - Perfil de cliente ideal (ICP)
+   - Modelo de preços
+   - Pontos fortes e fraquezas honestas
 
-2. **Competitive Landscape**
-   - Direct competitors
-   - Indirect/adjacent competitors
-   - Market positioning of each
-   - Search volume for competitor terms
+2. **Cenário competitivo**
+   - Concorrentes diretos
+   - Concorrentes indiretos/adjacentes
+   - Posicionamento de mercado de cada um
+   - Volume de busca dos termos de concorrentes
 
-3. **Goals**
-   - SEO traffic capture
-   - Sales enablement
-   - Conversion from competitor users
-   - Brand positioning
-
----
-
-## Core Principles
-
-### 1. Honesty Builds Trust
-- Acknowledge competitor strengths
-- Be accurate about your limitations
-- Don't misrepresent competitor features
-- Readers are comparing—they'll verify claims
-
-### 2. Depth Over Surface
-- Go beyond feature checklists
-- Explain *why* differences matter
-- Include use cases and scenarios
-- Show, don't just tell
-
-### 3. Help Them Decide
-- Different tools fit different needs
-- Be clear about who you're best for
-- Be clear about who competitor is best for
-- Reduce evaluation friction
-
-### 4. Modular Content Architecture
-- Competitor data should be centralized
-- Updates propagate to all pages
-- Single source of truth per competitor
-
-### 5. Evidence Discipline
-Comparison pages are public claims about another company. Every one should survive the competitor's own team reading it.
-- **"Not observed" is not "doesn't have."** A pricing page that doesn't list SSO is evidence about the page, not the product. Write "not listed on their pricing page (as of Mar 2026)" or drop the row. Use ✗ or "not available" only when their docs or a hands-on trial confirm the absence.
-- **Date competitor facts.** Pricing and features change. Put an "as of" date on pricing tables and in the competitor data file, and re-verify before republishing.
-- **One look is a snapshot.** A single visit can't support "they haven't changed pricing in years" or "no new features since 2024." That needs dated history (changelog, archived pages).
-- **State what changed, not why.** "They moved SSO to the Enterprise tier" is a fact. "Because they're squeezing upmarket" is a guess. Leave motive out unless they've said it publicly.
-- **Separate fact from interpretation.** Keep what their site says apart from what you think it means for the buyer, and keep both apart from what you recommend.
+3. **Objetivos**
+   - Captura de tráfego de SEO
+   - Apoio a vendas (sales enablement)
+   - Conversão de usuários de concorrentes
+   - Posicionamento de marca
 
 ---
 
-## Page Formats
+## Princípios Fundamentais
 
-### Format 1: [Competitor] Alternative (Singular)
+### 1. A honestidade constrói confiança
+- Reconheça os pontos fortes do concorrente
+- Seja preciso sobre as suas limitações
+- Não distorça as funcionalidades do concorrente
+- Os leitores estão comparando — eles vão verificar as afirmações
 
-**Search intent**: User is actively looking to switch from a specific competitor
+### 2. Profundidade em vez de superfície
+- Vá além de listas de funcionalidades
+- Explique *por que* as diferenças importam
+- Inclua casos de uso e cenários
+- Mostre, não apenas diga
 
-**URL pattern**: `/alternatives/[competitor]` or `/[competitor]-alternative`
+### 3. Ajude a decidir
+- Ferramentas diferentes servem a necessidades diferentes
+- Seja claro sobre para quem você é o melhor
+- Seja claro sobre para quem o concorrente é o melhor
+- Reduza o atrito da avaliação
 
-**Target keywords**: "[Competitor] alternative", "alternative to [Competitor]", "switch from [Competitor]"
+### 4. Arquitetura de conteúdo modular
+- Os dados dos concorrentes devem ser centralizados
+- As atualizações se propagam para todas as páginas
+- Uma única fonte de verdade por concorrente
 
-**Page structure**:
-1. Why people look for alternatives (validate their pain)
-2. Summary: You as the alternative (quick positioning)
-3. Detailed comparison (features, service, pricing)
-4. Who should switch (and who shouldn't)
-5. Migration path
-6. Social proof from switchers
+### 5. Disciplina de evidência
+Páginas de comparação são afirmações públicas sobre outra empresa. Todas devem resistir a ser lidas pelo próprio time do concorrente.
+- **"Não observado" não é "não tem".** Uma página de preços que não lista SSO é evidência sobre a página, não sobre o produto. Escreva "não listado na página de preços deles (em mar/2026)" ou elimine a linha. Use ✗ ou "indisponível" apenas quando a documentação deles ou um teste prático confirmar a ausência.
+- **Date os fatos do concorrente.** Preços e funcionalidades mudam. Coloque uma data "em" nas tabelas de preços e no arquivo de dados do concorrente e reverifique antes de republicar.
+- **Uma olhada é um retrato do momento.** Uma única visita não sustenta "eles não mudam o preço há anos" nem "nenhuma funcionalidade nova desde 2024". Isso exige histórico datado (changelog, páginas arquivadas).
+- **Diga o que mudou, não por quê.** "Eles moveram o SSO para o plano Enterprise" é um fato. "Porque estão subindo de mercado" é um palpite. Deixe o motivo de fora, a menos que eles o tenham dito publicamente.
+- **Separe fato de interpretação.** Mantenha o que o site deles diz separado do que você acha que isso significa para o comprador, e os dois separados do que você recomenda.
+
+---
+
+## Formatos de Página
+
+### Formato 1: Alternativa ao [Concorrente] (singular)
+
+**Intenção de busca**: o usuário está ativamente procurando trocar de um concorrente específico
+
+**Padrão de URL**: `/alternatives/[competitor]` ou `/[competitor]-alternative`
+
+**Palavras-chave-alvo**: "alternativa ao [Concorrente]", "alternativa para [Concorrente]", "migrar do [Concorrente]"
+
+**Estrutura da página**:
+1. Por que as pessoas procuram alternativas (valide a dor delas)
+2. Resumo: você como alternativa (posicionamento rápido)
+3. Comparação detalhada (funcionalidades, serviço, preços)
+4. Quem deve trocar (e quem não deve)
+5. Caminho de migração
+6. Prova social de quem trocou
 7. CTA
 
 ---
 
-### Format 2: [Competitor] Alternatives (Plural)
+### Formato 2: Alternativas ao [Concorrente] (plural)
 
-**Search intent**: User is researching options, earlier in journey
+**Intenção de busca**: o usuário está pesquisando opções, mais cedo na jornada
 
-**URL pattern**: `/alternatives/[competitor]-alternatives`
+**Padrão de URL**: `/alternatives/[competitor]-alternatives`
 
-**Target keywords**: "[Competitor] alternatives", "best [Competitor] alternatives", "tools like [Competitor]"
+**Palavras-chave-alvo**: "alternativas ao [Concorrente]", "melhores alternativas ao [Concorrente]", "ferramentas como o [Concorrente]"
 
-**Page structure**:
-1. Why people look for alternatives (common pain points)
-2. What to look for in an alternative (criteria framework)
-3. List of alternatives (you first, but include real options)
-4. Comparison table (summary)
-5. Detailed breakdown of each alternative
-6. Recommendation by use case
+**Estrutura da página**:
+1. Por que as pessoas procuram alternativas (dores comuns)
+2. O que procurar em uma alternativa (framework de critérios)
+3. Lista de alternativas (você primeiro, mas inclua opções reais)
+4. Tabela de comparação (resumo)
+5. Detalhamento de cada alternativa
+6. Recomendação por caso de uso
 7. CTA
 
-**Important**: Include 4-7 real alternatives. Being genuinely helpful builds trust and ranks better.
+**Importante**: inclua de 4 a 7 alternativas reais. Ser genuinamente útil constrói confiança e ranqueia melhor.
 
-**AI-answer expectations by stage**: these pages often earn *citations* in AI answers, but whether AI *recommends* your brand from them depends on offsite consensus (reviews, forums, analysts) — for emerging brands, a self-ranked list can surface the competitors in the AI answer while you get only the citation. Still publish for search intent and category framing, but set expectations accordingly — see ai-seo's citations-vs-recommendations reference for the data.
+**Expectativas quanto às respostas de IA, por estágio**: estas páginas muitas vezes ganham *citações* em respostas de IA, mas se a IA *recomenda* a sua marca a partir delas depende do consenso fora do seu site (avaliações, fóruns, analistas) — para marcas emergentes, uma lista que você mesmo ranqueia pode fazer a resposta da IA mostrar os concorrentes enquanto você recebe só a citação. Mesmo assim, publique pela intenção de busca e pelo enquadramento de categoria, mas ajuste as expectativas de acordo — veja, na ai-seo, a referência de citações vs. recomendações para os dados.
 
 ---
 
-### Format 3: You vs [Competitor]
+### Formato 3: Você vs [Concorrente]
 
-**Search intent**: User is directly comparing you to a specific competitor
+**Intenção de busca**: o usuário está comparando você diretamente com um concorrente específico
 
-**URL pattern**: `/vs/[competitor]` or `/compare/[you]-vs-[competitor]`
+**Padrão de URL**: `/vs/[competitor]` ou `/compare/[you]-vs-[competitor]`
 
-**Target keywords**: "[You] vs [Competitor]", "[Competitor] vs [You]"
+**Palavras-chave-alvo**: "[Você] vs [Concorrente]", "[Concorrente] vs [Você]"
 
-**Page structure**:
-1. TL;DR summary (key differences in 2-3 sentences)
-2. At-a-glance comparison table
-3. Detailed comparison by category (Features, Pricing, Support, Ease of use, Integrations)
-4. Who [You] is best for
-5. Who [Competitor] is best for (be honest)
-6. What customers say (testimonials from switchers)
-7. Migration support
+**Estrutura da página**:
+1. Resumo TL;DR (principais diferenças em 2-3 frases)
+2. Tabela de comparação rápida
+3. Comparação detalhada por categoria (Funcionalidades, Preços, Suporte, Facilidade de uso, Integrações)
+4. Para quem o [Você] é o melhor
+5. Para quem o [Concorrente] é o melhor (seja honesto)
+6. O que os clientes dizem (depoimentos de quem trocou)
+7. Apoio à migração
 8. CTA
 
 ---
 
-### Format 4: [Competitor A] vs [Competitor B]
+### Formato 4: [Concorrente A] vs [Concorrente B]
 
-**Search intent**: User comparing two competitors (not you directly)
+**Intenção de busca**: o usuário está comparando dois concorrentes (não você diretamente)
 
-**URL pattern**: `/compare/[competitor-a]-vs-[competitor-b]`
+**Padrão de URL**: `/compare/[competitor-a]-vs-[competitor-b]`
 
-**Page structure**:
-1. Overview of both products
-2. Comparison by category
-3. Who each is best for
-4. The third option (introduce yourself)
-5. Comparison table (all three)
+**Estrutura da página**:
+1. Visão geral dos dois produtos
+2. Comparação por categoria
+3. Para quem cada um é o melhor
+4. A terceira opção (apresente-se)
+5. Tabela de comparação (os três)
 6. CTA
 
-**Why this works**: Captures search traffic for competitor terms, positions you as knowledgeable.
+**Por que funciona**: captura tráfego de busca por termos de concorrentes e posiciona você como alguém que conhece o mercado.
 
 ---
 
-## Essential Sections
+## Seções Essenciais
 
-### TL;DR Summary
-Start every page with a quick summary for scanners—key differences in 2-3 sentences.
+### Resumo TL;DR
+Comece toda página com um resumo rápido para quem lê na diagonal — principais diferenças em 2-3 frases.
 
-### Paragraph Comparisons
-Go beyond tables. For each dimension, write a paragraph explaining the differences and when each matters.
+### Comparações em parágrafos
+Vá além das tabelas. Para cada dimensão, escreva um parágrafo explicando as diferenças e quando cada uma importa.
 
-### Feature Comparison
-For each category: describe how each handles it, list strengths and limitations, give bottom line recommendation.
+### Comparação de funcionalidades
+Para cada categoria: descreva como cada um lida com ela, liste pontos fortes e limitações e dê uma recomendação final.
 
-### Pricing Comparison
-Include tier-by-tier comparison, what's included, hidden costs, and total cost calculation for sample team size.
+### Comparação de preços
+Inclua a comparação plano a plano, o que está incluído, custos ocultos e o cálculo do custo total para um tamanho de time de exemplo.
 
-### Who It's For
-Be explicit about ideal customer for each option. Honest recommendations build trust.
+### Para quem é
+Seja explícito sobre o cliente ideal de cada opção. Recomendações honestas constroem confiança.
 
-### Migration Section
-Cover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched.
+### Seção de migração
+Cubra o que é transferido, o que precisa ser reconfigurado, o apoio oferecido e depoimentos de clientes que trocaram.
 
-**For detailed templates**: See [references/templates.md](references/templates.md)
-
----
-
-## Content Architecture
-
-### Centralized Competitor Data
-Create a single source of truth for each competitor with:
-- Positioning and target audience
-- Pricing (all tiers)
-- Feature ratings
-- Strengths and weaknesses
-- Best for / not ideal for
-- Common complaints (from reviews)
-- Migration notes
-
-**For data structure and examples**: See [references/content-architecture.md](references/content-architecture.md)
+**Para templates detalhados**: veja [references/templates.md](references/templates.md)
 
 ---
 
-## Research Process
+## Arquitetura de Conteúdo
 
-### Deep Competitor Research
+### Dados centralizados dos concorrentes
+Crie uma única fonte de verdade para cada concorrente, com:
+- Posicionamento e público-alvo
+- Preços (todos os planos)
+- Notas das funcionalidades
+- Pontos fortes e fracos
+- Ideal para / não ideal para
+- Reclamações comuns (das avaliações)
+- Notas de migração
 
-For each competitor, gather:
-
-1. **Product research**: Sign up, use it, document features/UX/limitations
-2. **Pricing research**: Current pricing, what's included, hidden costs
-3. **Review mining**: G2, Capterra, TrustRadius for common praise/complaint themes
-4. **Customer feedback**: Talk to customers who switched (both directions)
-5. **Content research**: Their positioning, their comparison pages, their changelog
-
-### Ongoing Updates
-
-- **Quarterly**: Verify pricing, check for major feature changes
-- **When notified**: Customer mentions competitor change
-- **Annually**: Full refresh of all competitor data
-
-### Competitive Asset Audit
-
-When asked to check existing competitive content for stale or risky claims, audit every asset that makes claims about competitors: vs and alternative pages, battle cards, talk tracks, objection docs, and comparison tables in decks.
-
-1. **List each claim** about a competitor, with the asset and line it lives in.
-2. **Re-verify each claim** against the competitor's current site, docs, or changelog, and note the date you checked. If you can't browse, mark claims unchecked and list what to verify. Never mark one Current without a check date.
-3. **Mark each one**:
-   - **Current**: still true, source and date updated
-   - **Changed**: now wrong, with what it says now
-   - **Unverifiable**: had a source once, but nothing current confirms or rules it out. Soften to "not listed (as of date)" or remove
-   - **Overclaimed**: stated as fact with no source behind it (an unconfirmed ✗, a guessed motive, a "why we win" with no evidence). Rewrite to what the evidence supports or remove
-4. **Prioritize fixes**: public pages first (buyers and competitors read them), then anything reps say on calls, then internal docs.
-5. **Report**: assets audited, claims checked, counts by status, and a fix list with the replacement wording.
-
-Apply the Evidence Discipline rules above to every claim, including those in internal sales assets. Where several assets repeat one fact, fix it in the centralized competitor data so the fix carries through.
+**Para a estrutura de dados e exemplos**: veja [references/content-architecture.md](references/content-architecture.md)
 
 ---
 
-## SEO Considerations
+## Processo de Pesquisa
 
-### Keyword Targeting
+### Pesquisa aprofundada sobre concorrentes
 
-| Format | Primary Keywords |
-|--------|-----------------|
-| Alternative (singular) | [Competitor] alternative, alternative to [Competitor] |
-| Alternatives (plural) | [Competitor] alternatives, best [Competitor] alternatives |
-| You vs Competitor | [You] vs [Competitor], [Competitor] vs [You] |
-| Competitor vs Competitor | [A] vs [B], [B] vs [A] |
+Para cada concorrente, reúna:
 
-### Internal Linking
-- Link between related competitor pages
-- Link from feature pages to relevant comparisons
-- Create hub page linking to all competitor content
+1. **Pesquisa de produto**: cadastre-se, use, documente funcionalidades/UX/limitações
+2. **Pesquisa de preços**: preços atuais, o que está incluído, custos ocultos
+3. **Mineração de avaliações**: G2, Capterra, TrustRadius para temas comuns de elogios/reclamações
+4. **Feedback de clientes**: converse com clientes que trocaram (nos dois sentidos)
+5. **Pesquisa de conteúdo**: o posicionamento deles, as páginas de comparação deles, o changelog deles
 
-### Schema Markup
-Consider FAQ schema for common questions like "What is the best alternative to [Competitor]?"
+### Atualizações contínuas
 
----
+- **Trimestralmente**: verifique os preços, cheque mudanças importantes de funcionalidades
+- **Quando notificado**: um cliente menciona uma mudança no concorrente
+- **Anualmente**: atualização completa de todos os dados dos concorrentes
 
-## Output Format
+### Auditoria de ativos competitivos
 
-### Competitor Data File
-Complete competitor profile in YAML format for use across all comparison pages.
+Quando solicitado a checar conteúdo competitivo existente quanto a afirmações desatualizadas ou arriscadas, audite todo ativo que faça afirmações sobre concorrentes: páginas de vs e de alternativas, battle cards, talk tracks, documentos de objeções e tabelas de comparação em decks.
 
-### Page Content
-For each page: URL, meta tags, full page copy organized by section, comparison tables, CTAs.
+1. **Liste cada afirmação** sobre um concorrente, com o ativo e a linha em que ela está.
+2. **Reverifique cada afirmação** no site, na documentação ou no changelog atual do concorrente e anote a data em que você checou. Se não puder navegar, marque as afirmações como não verificadas e liste o que checar. Nunca marque uma como Atual sem uma data de verificação.
+3. **Marque cada uma**:
+   - **Atual**: ainda verdadeira, fonte e data atualizadas
+   - **Mudou**: agora está errada, com o que diz hoje
+   - **Não verificável**: já teve uma fonte, mas nada atual a confirma nem a descarta. Suavize para "não listado (em data)" ou remova
+   - **Exagerada**: afirmada como fato sem fonte por trás (um ✗ não confirmado, um motivo presumido, um "por que ganhamos" sem evidência). Reescreva conforme o que a evidência sustenta ou remova
+4. **Priorize as correções**: páginas públicas primeiro (compradores e concorrentes as leem), depois o que os vendedores dizem em ligações, depois os documentos internos.
+5. **Relate**: ativos auditados, afirmações checadas, contagens por status e uma lista de correções com o texto substituto.
 
-### Page Set Plan
-Recommended pages to create with priority order based on search volume.
-
-### Asset Audit Report
-Claims checked per asset, status counts (current / changed / unverifiable / overclaimed), and a prioritized fix list with replacement wording.
-
----
-
-## Task-Specific Questions
-
-1. What are common reasons people switch to you?
-2. Do you have customer quotes about switching?
-3. What's your pricing vs. competitors?
-4. Do you offer migration support?
+Aplique as regras de Disciplina de Evidência acima a toda afirmação, inclusive às de ativos internos de vendas. Onde vários ativos repetem um mesmo fato, corrija nos dados centralizados do concorrente para que a correção se propague.
 
 ---
 
-## Related Skills
+## Considerações de SEO
 
-- **programmatic-seo**: For building competitor pages at scale
-- **copywriting**: For writing compelling comparison copy
-- **seo-audit**: For optimizing competitor pages
-- **schema**: For FAQ and comparison schema
-- **sales-enablement**: For battle cards and internal sales collateral, decks, and objection docs
+### Direcionamento de palavras-chave
+
+| Formato | Palavras-chave principais |
+|---------|---------------------------|
+| Alternativa (singular) | alternativa ao [Concorrente], alternativa para [Concorrente] |
+| Alternativas (plural) | alternativas ao [Concorrente], melhores alternativas ao [Concorrente] |
+| Você vs Concorrente | [Você] vs [Concorrente], [Concorrente] vs [Você] |
+| Concorrente vs Concorrente | [A] vs [B], [B] vs [A] |
+
+### Links internos
+- Faça links entre páginas de concorrentes relacionadas
+- Linke das páginas de funcionalidades para as comparações relevantes
+- Crie uma página hub que linke todo o conteúdo de concorrentes
+
+### Schema markup
+Considere schema de FAQ para perguntas comuns como "Qual é a melhor alternativa ao [Concorrente]?"
+
+---
+
+## Formato de Saída
+
+### Arquivo de dados do concorrente
+Perfil completo do concorrente em formato YAML para uso em todas as páginas de comparação.
+
+### Conteúdo da página
+Para cada página: URL, meta tags, copy completa da página organizada por seção, tabelas de comparação, CTAs.
+
+### Plano do conjunto de páginas
+Páginas recomendadas a criar, em ordem de prioridade com base no volume de busca.
+
+### Relatório de auditoria de ativos
+Afirmações checadas por ativo, contagem por status (atual / mudou / não verificável / exagerada) e uma lista de correções priorizada, com o texto substituto.
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Quais são os motivos comuns pelos quais as pessoas trocam para você?
+2. Você tem depoimentos de clientes sobre a troca?
+3. Qual é o seu preço em comparação com os concorrentes?
+4. Você oferece apoio à migração?
+
+---
+
+## Skills Relacionadas
+
+- **programmatic-seo**: para construir páginas de concorrentes em escala
+- **copywriting**: para escrever uma copy de comparação convincente
+- **seo-audit**: para otimizar as páginas de concorrentes
+- **schema**: para schema de FAQ e de comparação
+- **sales-enablement**: para battle cards e materiais internos de vendas, decks e documentos de objeções

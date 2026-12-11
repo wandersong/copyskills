@@ -1,86 +1,86 @@
-# Local SEO
+# SEO local
 
-Use this reference when the audit or request is about a local business: Google Business Profile, the map pack, citations, reviews, or location pages.
+Use esta referência quando a auditoria ou o pedido for sobre um negócio local: Perfil da Empresa no Google (Google Business Profile), map pack, citações, avaliações ou páginas de unidade.
 
-Help local customers find the right business and turn searches into qualified calls, bookings, and visits. Diagnose the specific location and search context before prescribing changes.
+Ajude os clientes locais a encontrar o negócio certo e transforme buscas em ligações, agendamentos e visitas qualificadas. Diagnostique a unidade específica e o contexto de busca antes de prescrever mudanças.
 
-## Start With the Business Model
+## Comece pelo modelo de negócio
 
-Read existing product context at `.agents/product-marketing.md` (or `.claude/product-marketing.md`, including older `product-marketing-context.md` setups). Ask only for missing facts relevant to the request:
+Leia o contexto de produto existente em `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, inclusive instalações antigas com `product-marketing-context.md`). Pergunte apenas os fatos que faltam e são relevantes para o pedido:
 
-- Business type: customers visit a storefront, staff travel to customers, both, or online only.
-- Actual operating locations, staffed hours, service coverage, services, and capacity.
-- Website and profile URLs; ownership, verification, duplicates, suspensions, or recent moves.
-- Desired outcome and available evidence: qualified calls, bookings, visits, profile performance, Search Console, and location-level conversion data.
+- Tipo de negócio: os clientes visitam uma loja, a equipe vai até os clientes, ambos ou apenas online.
+- Locais reais de operação, horários com equipe, cobertura de serviço, serviços e capacidade.
+- URLs do site e dos perfis; propriedade, verificação, duplicatas, suspensões ou mudanças recentes.
+- Resultado desejado e evidências disponíveis: ligações, agendamentos, visitas qualificadas, desempenho do perfil, Search Console e dados de conversão por unidade.
 
-Use the requested scope. A profile description request needs a description, not a compulsory full audit. Without access, provide a provisional plan and identify the evidence needed; never report invented profile findings.
+Use o escopo pedido. Um pedido de descrição de perfil precisa de uma descrição, não de uma auditoria completa obrigatória. Sem acesso, forneça um plano provisório e identifique as evidências necessárias; nunca reporte conclusões inventadas sobre o perfil.
 
-For profile eligibility, address visibility, duplicates, categories, and current feature availability, read [profile-and-citations.md](local-seo-profile-and-citations.md). An online-only business needs a different SEO plan. A service area is not a collection of extra storefronts.
+Para elegibilidade do perfil, visibilidade do endereço, duplicatas, categorias e disponibilidade atual de recursos, leia [profile-and-citations.md](local-seo-profile-and-citations.md). Um negócio somente online precisa de um plano de SEO diferente. Uma área de atendimento não é um conjunto de lojas extras.
 
-## Diagnose the Local Search Problem
+## Diagnostique o problema de busca local
 
-Keep the two surfaces separate:
+Mantenha as duas superfícies separadas:
 
-| Surface | Inspect | Evidence to retain |
+| Superfície | Inspecione | Evidências a guardar |
 |---|---|---|
-| Maps / local pack | Correct profile, query relevance, searcher distance, reputation | Query, observation date, search location, device/context, profile URL |
-| Organic website results | Indexation, relevant location/service page, content, internal links | Query, page URL, Search Console data where available |
+| Maps / local pack | Perfil correto, relevância da consulta, distância do pesquisador, reputação | Consulta, data da observação, localização da busca, dispositivo/contexto, URL do perfil |
+| Resultados orgânicos do site | Indexação, página relevante de unidade/serviço, conteúdo, links internos | Consulta, URL da página, dados do Search Console quando disponíveis |
 
-Google describes local ranking through relevance, distance, and prominence. Distance varies with the searcher's location; a larger declared service area does not establish a nearer physical location. Do not promise a top-three placement or a fixed ranking uplift.
+O Google descreve o ranqueamento local por relevância, distância e proeminência. A distância varia com a localização do pesquisador; uma área de atendimento declarada maior não cria uma localização física mais próxima. Não prometa colocação entre os três primeiros nem um ganho fixo de ranqueamento.
 
-Compare like with like: the same queries, locations, observation method, and time window. A single search from the owner's office is not evidence of visibility throughout a city. Separate branded from non-branded demand and label estimates, observed facts, and hypotheses.
+Compare coisas equivalentes: as mesmas consultas, localizações, método de observação e janela de tempo. Uma única busca feita do escritório do dono não é evidência de visibilidade na cidade inteira. Separe a demanda de marca da não marca e rotule estimativas, fatos observados e hipóteses.
 
-Prioritize the constraint supported by evidence:
+Priorize a restrição sustentada por evidências:
 
-1. Wrong, ineligible, duplicate, unverified, or suspended profile: resolve the actual issue before adding promotional content.
-2. Customers cannot contact or visit correctly: repair location facts, hours, destination links, and conversion paths.
-3. Relevant demand is not represented: improve accurate categories, service information, and useful location pages.
-4. Weak trust or discovery: address genuine customer feedback, relevant citations, and earned local mentions.
+1. Perfil errado, inelegível, duplicado, não verificado ou suspenso: resolva o problema real antes de acrescentar conteúdo promocional.
+2. Clientes não conseguem entrar em contato ou visitar corretamente: corrija os dados da unidade, os horários, os links de destino e os caminhos de conversão.
+3. A demanda relevante não está representada: melhore categorias corretas, informações de serviço e páginas de unidade úteis.
+4. Confiança ou descoberta fracas: trate o feedback genuíno dos clientes, as citações relevantes e as menções locais conquistadas.
 
-## Improve the Profile and Citation Record
+## Melhore o registro do perfil e das citações
 
-Use [profile-and-citations.md](local-seo-profile-and-citations.md) for the requested profile or listing work. Produce field-level edits grounded in real business facts, with the existing value, proposed value, reason, and missing verification.
+Use [profile-and-citations.md](local-seo-profile-and-citations.md) para o trabalho solicitado no perfil ou nas listagens. Produza edições em nível de campo baseadas em fatos reais do negócio, com o valor existente, o valor proposto, o motivo e a verificação que falta.
 
-Build a canonical location record for the real-world name, public contact details, customer-facing hours, profile ID, and matching location URL. Keep a private operating address separate when customers do not visit it. Never publish a hidden home address merely to satisfy a citation checklist.
+Monte um registro canônico da unidade com o nome real, os dados públicos de contato, os horários de atendimento ao cliente, o ID do perfil e a URL correspondente da unidade. Mantenha um endereço operacional privado à parte quando os clientes não o visitam. Nunca publique um endereço residencial oculto só para cumprir um checklist de citações.
 
-Citation cleanup should resolve conflicting identities and customer-facing information. Prioritize relevant maps, local/chamber, and industry listings customers actually use. Correct existing records and merge true duplicates through supported processes before creating more listings. For a software product directory campaign, use directory-submissions; its launch prerequisites and incentive rules are not a local Google review policy.
+A limpeza de citações deve resolver identidades em conflito e informações voltadas ao cliente. Priorize mapas relevantes, listagens locais/de câmaras de comércio e do setor que os clientes realmente usam. Corrija os registros existentes e una duplicatas verdadeiras por processos compatíveis antes de criar mais listagens. Para uma campanha de diretórios de produtos de software, use directory-submissions; os pré-requisitos de lançamento e as regras de incentivo dela não são uma política de avaliações do Google local.
 
-## Earn and Respond to Reviews
+## Conquiste e responda avaliações
 
-Ask customers with genuine experiences for honest feedback through a neutral request and the correct location's review link. Do not select only happy customers, buy reviews, offer incentives, require particular wording, or promise removal of criticism. Google's rules differ from other review platforms (see the referrals skill's review programs reference); read the current [Maps review policy](https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB).
+Peça feedback honesto a clientes com experiências genuínas, por meio de um pedido neutro e do link de avaliação da unidade correta. Não selecione apenas clientes felizes, não compre avaliações, não ofereça incentivos, não exija um texto específico e não prometa remover críticas. As regras do Google diferem das de outras plataformas de avaliação (veja a referência de programas de avaliação da skill referrals); leia a [política atual de avaliações do Maps](https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB).
 
-Example request: "Thanks for choosing [business]. If you'd like to share your experience, you can leave a review here: [location review link]. We welcome your honest feedback."
+Exemplo de pedido: "Obrigado por escolher [negócio]. Se quiser compartilhar sua experiência, você pode deixar uma avaliação aqui: [link de avaliação da unidade]. Seu feedback honesto é bem-vindo."
 
-Reply specifically and courteously. For a complaint, acknowledge the concern and offer an appropriate private contact path without exposing customer, medical, financial, or job details. Report a policy violation through the platform's process; an unfavorable genuine opinion is not automatically removable.
+Responda de forma específica e cortês. Em uma reclamação, reconheça a preocupação e ofereça um canal privado apropriado, sem expor dados do cliente, médicos, financeiros ou do serviço. Denuncie uma violação de política pelo processo da plataforma; uma opinião desfavorável genuína não é removível automaticamente.
 
-Track recurring feedback and service improvements alongside review volume and recency. A rating target must not become a staff quota for soliciting specified review content.
+Acompanhe o feedback recorrente e as melhorias de serviço junto com o volume e a recência das avaliações. Uma meta de nota não deve virar uma cota da equipe para solicitar conteúdos específicos de avaliação.
 
-## Build Useful Location and Service Pages
+## Construa páginas de unidade e de serviço úteis
 
-Read [location-pages-and-measurement.md](local-seo-pages-and-measurement.md) when building pages, preparing local schema, or measuring results.
+Leia [location-pages-and-measurement.md](local-seo-pages-and-measurement.md) ao construir páginas, preparar schema local ou medir resultados.
 
-Give each real location a useful destination. A service-area page describes verified service coverage; it must not imply an office that does not exist. Publish a city page only when it adds meaningful local information, evidence, or customer utility. Swapping city names in duplicated text does not create that value.
+Dê a cada unidade real um destino útil. Uma página de área de atendimento descreve a cobertura de serviço verificada; ela não deve sugerir um escritório que não existe. Publique uma página de cidade apenas quando ela agregar informação local significativa, evidência ou utilidade ao cliente. Trocar o nome da cidade em textos duplicados não cria esse valor.
 
-Route implementation details to the relevant existing skill:
+Encaminhe os detalhes de implementação para a skill existente relevante:
 
-- **The rest of this skill (seo-audit):** crawling, indexing, redirects, speed, and technical diagnosis.
-- **site-architecture:** location hierarchy, navigation, and internal links.
-- **programmatic-seo:** scaling a justified page pattern backed by real data.
-- **schema:** markup implementation after choosing accurate, public business facts.
-- **ai-seo:** visibility in AI answers when that is part of the request.
+- **O restante desta skill (seo-audit):** rastreamento, indexação, redirects, velocidade e diagnóstico técnico.
+- **site-architecture:** hierarquia de unidades, navegação e links internos.
+- **programmatic-seo:** escalar um padrão de página justificado e sustentado por dados reais.
+- **schema:** implementação da marcação depois de escolher fatos públicos e corretos do negócio.
+- **ai-seo:** visibilidade em respostas de IA quando isso fizer parte do pedido.
 
-## Return a Decision and an Actionable Artifact
+## Devolva uma decisão e um artefato acionável
 
-For an audit or plan, return:
+Para uma auditoria ou plano, devolva:
 
-1. Business model and the specific location/search surface assessed.
-2. Findings with source, date, customer impact, confidence, and missing evidence.
-3. Prioritized changes with a responsible owner and a way to verify completion.
-4. The requested artifact: field edits, citation cleanup table, review drafts, location-page outline, or measurement plan.
-5. Follow-up measures tied to qualified customer actions rather than rankings alone.
+1. O modelo de negócio e a unidade/superfície de busca específica avaliada.
+2. Conclusões com fonte, data, impacto no cliente, confiança e evidências que faltam.
+3. Mudanças priorizadas com um responsável e uma forma de verificar a conclusão.
+4. O artefato solicitado: edições de campos, tabela de limpeza de citações, rascunhos de avaliações, estrutura de página de unidade ou plano de mensuração.
+5. Medidas de acompanhamento ligadas a ações qualificadas dos clientes, e não apenas a rankings.
 
-For narrow requests, deliver the artifact directly and state only the relevant assumptions. Drafting a plan does not itself authorize profile changes, messages to customers, or directory submissions; follow the user's existing authorization for execution.
+Em pedidos pontuais, entregue o artefato diretamente e declare apenas as premissas relevantes. Redigir um plano não autoriza, por si só, mudanças no perfil, mensagens a clientes nem envios a diretórios; siga a autorização que o usuário já tenha dado para a execução.
 
-## Sources
+## Fontes
 
-Check current platform rules when a recommendation depends on them. The references link directly to the relevant Google documentation, including retired Q&A functionality and the distinction between Schema.org validity and Google rich-result eligibility.
+Confira as regras atuais da plataforma quando uma recomendação depender delas. As referências linkam diretamente para a documentação relevante do Google, inclusive sobre a funcionalidade de Q&A descontinuada e a distinção entre validade do Schema.org e elegibilidade a rich results do Google.

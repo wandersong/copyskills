@@ -1,248 +1,248 @@
-# Lead Scoring Models
+# Modelos de lead scoring
 
-Detailed scoring templates, example models by business type, and calibration guidance.
+Templates detalhados de scoring, modelos de exemplo por tipo de negócio e orientação de calibração.
 
-## Explicit Scoring Template (Fit)
+## Template de scoring explícito (fit)
 
-### Company Attributes
+### Atributos da empresa
 
-| Attribute | Criteria | Points |
-|-----------|----------|--------|
-| **Company size** | 1-10 employees | +5 |
-| | 11-50 employees | +10 |
-| | 51-200 employees | +15 |
-| | 201-1000 employees | +20 |
-| | 1000+ employees | +15 (unless enterprise-focused, then +25) |
-| **Industry** | Primary target industry | +20 |
-| | Secondary target industry | +10 |
-| | Non-target industry | 0 |
-| **Revenue** | Under $1M | +5 |
-| | $1M-$10M | +10 |
-| | $10M-$100M | +15 |
-| | $100M+ | +20 |
-| **Geography** | Primary market | +10 |
-| | Secondary market | +5 |
-| | Non-target market | 0 |
+| Atributo | Critério | Pontos |
+|----------|----------|--------|
+| **Porte da empresa** | 1-10 funcionários | +5 |
+| | 11-50 funcionários | +10 |
+| | 51-200 funcionários | +15 |
+| | 201-1000 funcionários | +20 |
+| | 1000+ funcionários | +15 (a menos que o foco seja enterprise, então +25) |
+| **Setor** | Setor-alvo principal | +20 |
+| | Setor-alvo secundário | +10 |
+| | Setor fora do alvo | 0 |
+| **Receita** | Abaixo de US$ 1 mi | +5 |
+| | US$ 1 mi a US$ 10 mi | +10 |
+| | US$ 10 mi a US$ 100 mi | +15 |
+| | US$ 100 mi+ | +20 |
+| **Geografia** | Mercado principal | +10 |
+| | Mercado secundário | +5 |
+| | Mercado fora do alvo | 0 |
 
-### Contact Attributes
+### Atributos do contato
 
-| Attribute | Criteria | Points |
-|-----------|----------|--------|
-| **Job title** | C-suite (CEO, CTO, CMO) | +25 |
-| | VP level | +20 |
-| | Director level | +15 |
-| | Manager level | +10 |
-| | Individual contributor | +5 |
-| **Department** | Primary buying department | +15 |
-| | Adjacent department | +5 |
-| | Unrelated department | 0 |
-| **Seniority** | Decision maker | +20 |
-| | Influencer | +10 |
-| | End user | +5 |
+| Atributo | Critério | Pontos |
+|----------|----------|--------|
+| **Cargo** | C-level (CEO, CTO, CMO) | +25 |
+| | Nível VP | +20 |
+| | Nível diretor | +15 |
+| | Nível gerente | +10 |
+| | Contribuidor individual | +5 |
+| **Departamento** | Departamento principal de compra | +15 |
+| | Departamento adjacente | +5 |
+| | Departamento sem relação | 0 |
+| **Senioridade** | Decisor | +20 |
+| | Influenciador | +10 |
+| | Usuário final | +5 |
 
-### Technology Attributes
+### Atributos de tecnologia
 
-| Attribute | Criteria | Points |
-|-----------|----------|--------|
-| **Tech stack** | Uses complementary tool | +15 |
-| | Uses competitor | +10 (they understand the category) |
-| | Uses tool you replace | +20 |
-| **Tech maturity** | Modern stack (cloud, SaaS-forward) | +10 |
-| | Legacy stack | +5 |
-
----
-
-## Implicit Scoring Template (Engagement)
-
-### High-Intent Signals
-
-| Signal | Points | Decay |
-|--------|--------|-------|
-| **Demo request** | +30 | None |
-| **Pricing page visit** | +20 | -5 per week |
-| **Free trial signup** | +25 | None |
-| **Contact sales form** | +30 | None |
-| **Case study page (2+)** | +15 | -5 per 2 weeks |
-| **Comparison page visit** | +15 | -5 per week |
-| **ROI calculator used** | +20 | -5 per 2 weeks |
-
-### Medium-Intent Signals
-
-| Signal | Points | Decay |
-|--------|--------|-------|
-| **Webinar registration** | +10 | -5 per month |
-| **Webinar attendance** | +15 | -5 per month |
-| **Whitepaper download** | +10 | -5 per month |
-| **Blog visit (3+ in a week)** | +10 | -5 per 2 weeks |
-| **Email click** | +5 per click | -2 per month |
-| **Email open (3+)** | +5 | -2 per month |
-| **Social media engagement** | +5 | -2 per month |
-
-### Low-Intent Signals
-
-| Signal | Points | Decay |
-|--------|--------|-------|
-| **Single blog visit** | +2 | -2 per month |
-| **Newsletter open** | +2 | -1 per month |
-| **Single email open** | +1 | -1 per month |
-| **Visited homepage only** | +1 | -1 per week |
-
-### Product Usage Signals (PLG)
-
-| Signal | Points | Decay |
-|--------|--------|-------|
-| **Created account** | +15 | None |
-| **Completed onboarding** | +20 | None |
-| **Used core feature (3+ times)** | +25 | -5 per month inactive |
-| **Invited team member** | +25 | None |
-| **Hit usage limit** | +20 | -10 per month |
-| **Exported data** | +10 | -5 per month |
-| **Connected integration** | +15 | None |
-| **Daily active for 5+ days** | +20 | -10 per 2 weeks inactive |
+| Atributo | Critério | Pontos |
+|----------|----------|--------|
+| **Stack de tecnologia** | Usa ferramenta complementar | +15 |
+| | Usa concorrente | +10 (eles entendem a categoria) |
+| | Usa a ferramenta que você substitui | +20 |
+| **Maturidade tecnológica** | Stack moderna (nuvem, SaaS first) | +10 |
+| | Stack legada | +5 |
 
 ---
 
-## Negative Scoring Signals
+## Template de scoring implícito (engajamento)
 
-| Signal | Points | Notes |
-|--------|--------|-------|
-| **Competitor email domain** | -50 | Auto-flag for review |
-| **Student email (.edu)** | -30 | May still be valid in some cases |
-| **Personal email (gmail, yahoo)** | -10 | Less relevant for B2B; adjust for SMB |
-| **Unsubscribe from emails** | -20 | Reduce engagement score |
-| **Bounce (hard)** | -50 | Remove from scoring |
-| **Spam complaint** | -100 | Remove from all sequences |
-| **Job title: Student/Intern** | -25 | Low buying authority |
-| **Job title: Consultant** | -10 | May be evaluating for client |
-| **No website visit in 90 days** | -15 | Score decay |
-| **Invalid phone number** | -10 | Data quality signal |
-| **Careers page visitor only** | -30 | Likely a job seeker |
+### Sinais de alta intenção
 
----
+| Sinal | Pontos | Decaimento |
+|-------|--------|------------|
+| **Pedido de demo** | +30 | Nenhum |
+| **Visita à página de preços** | +20 | -5 por semana |
+| **Cadastro em teste grátis** | +25 | Nenhum |
+| **Formulário de contato com vendas** | +30 | Nenhum |
+| **Página de case (2+)** | +15 | -5 a cada 2 semanas |
+| **Visita à página de comparação** | +15 | -5 por semana |
+| **Calculadora de ROI usada** | +20 | -5 a cada 2 semanas |
 
-## Example Scoring Models
+### Sinais de média intenção
 
-### Model 1: PLG SaaS (ACV $500-$5K)
+| Sinal | Pontos | Decaimento |
+|-------|--------|------------|
+| **Inscrição em webinar** | +10 | -5 por mês |
+| **Presença em webinar** | +15 | -5 por mês |
+| **Download de whitepaper** | +10 | -5 por mês |
+| **Visita ao blog (3+ em uma semana)** | +10 | -5 a cada 2 semanas |
+| **Clique em e-mail** | +5 por clique | -2 por mês |
+| **Abertura de e-mail (3+)** | +5 | -2 por mês |
+| **Engajamento em redes sociais** | +5 | -2 por mês |
 
-**Weight: 30% fit / 70% engagement (heavily favor product usage)**
+### Sinais de baixa intenção
 
-**Fit criteria:**
-- Company size 10-500: +15
-- Target industry: +10
-- Manager+ role: +10
-- Uses complementary tool: +10
+| Sinal | Pontos | Decaimento |
+|-------|--------|------------|
+| **Visita isolada ao blog** | +2 | -2 por mês |
+| **Abertura de newsletter** | +2 | -1 por mês |
+| **Abertura isolada de e-mail** | +1 | -1 por mês |
+| **Visitou só a homepage** | +1 | -1 por semana |
 
-**Engagement criteria:**
-- Created free account: +15
-- Completed onboarding: +20
-- Used core feature 3+ times: +25
-- Invited team member: +25
-- Hit usage limit: +20
-- Pricing page visit: +15
+### Sinais de uso do produto (PLG)
 
-**Negative:**
-- Personal email: -10
-- No login in 14 days: -15
-- Competitor domain: -50
-
-**MQL threshold: 60 points**
-**Recalibration: Monthly** (fast feedback loop with high volume)
-
----
-
-### Model 2: Enterprise Sales-Led (ACV $50K+)
-
-**Weight: 60% fit / 40% engagement (fit is critical at this ACV)**
-
-**Fit criteria:**
-- Company size 500+: +20
-- Revenue $50M+: +15
-- Target industry: +15
-- VP+ title: +20
-- Decision maker confirmed: +15
-- Uses competitor: +10
-
-**Engagement criteria:**
-- Demo request: +30
-- Multiple stakeholders engaged: +20
-- Attended executive webinar: +15
-- Downloaded ROI guide: +10
-- Visited pricing page 2+: +15
-
-**Negative:**
-- Company too small (<100): -30
-- Individual contributor only: -15
-- Competitor domain: -50
-
-**MQL threshold: 75 points**
-**Recalibration: Quarterly** (longer sales cycles, smaller sample size)
+| Sinal | Pontos | Decaimento |
+|-------|--------|------------|
+| **Criou conta** | +15 | Nenhum |
+| **Concluiu o onboarding** | +20 | Nenhum |
+| **Usou funcionalidade central (3+ vezes)** | +25 | -5 por mês inativo |
+| **Convidou um membro do time** | +25 | Nenhum |
+| **Atingiu o limite de uso** | +20 | -10 por mês |
+| **Exportou dados** | +10 | -5 por mês |
+| **Conectou uma integração** | +15 | Nenhum |
+| **Ativo diariamente por 5+ dias** | +20 | -10 a cada 2 semanas inativo |
 
 ---
 
-### Model 3: Mid-Market Hybrid (ACV $5K-$25K)
+## Sinais de scoring negativo
 
-**Weight: 50% fit / 50% engagement (balanced approach)**
-
-**Fit criteria:**
-- Company size 50-1000: +15
-- Target industry: +10
-- Manager-VP title: +15
-- Target geography: +10
-- Uses complementary tool: +10
-
-**Engagement criteria:**
-- Demo request or trial signup: +25
-- Pricing page visit: +15
-- Case study download: +10
-- Webinar attendance: +10
-- Email engagement (3+ clicks): +10
-- Blog visits (5+ pages): +10
-
-**Negative:**
-- Personal email: -10
-- No engagement in 30 days: -10
-- Competitor domain: -50
-- Student/intern title: -25
-
-**MQL threshold: 65 points**
-**Recalibration: Quarterly**
+| Sinal | Pontos | Observações |
+|-------|--------|-------------|
+| **Domínio de e-mail de concorrente** | -50 | Sinalizar automaticamente para revisão |
+| **E-mail de estudante (.edu)** | -30 | Pode ainda ser válido em alguns casos |
+| **E-mail pessoal (gmail, yahoo)** | -10 | Menos relevante para B2B; ajuste para SMB |
+| **Descadastro de e-mails** | -20 | Reduz o score de engajamento |
+| **Bounce (hard)** | -50 | Remover do scoring |
+| **Reclamação de spam** | -100 | Remover de todas as sequências |
+| **Cargo: estudante/estagiário** | -25 | Baixa autoridade de compra |
+| **Cargo: consultor** | -10 | Pode estar avaliando para um cliente |
+| **Nenhuma visita ao site em 90 dias** | -15 | Decaimento do score |
+| **Telefone inválido** | -10 | Sinal de qualidade de dados |
+| **Visitou só a página de carreiras** | -30 | Provavelmente busca emprego |
 
 ---
 
-## Threshold Calibration
+## Modelos de scoring de exemplo
 
-### Setting the Initial Threshold
+### Modelo 1: SaaS PLG (ACV de US$ 500 a US$ 5 mil)
 
-1. **Define the decision and outcome first.** For example, score an eligible lead at its first qualification review and predict a win within the next 90 days. Use a horizon appropriate to your sales cycle. Select the full eligible lead cohort, including leads never promoted to MQL; retain won and lost outcomes, and keep unresolved leads separate until their observation window matures.
-2. **Reconstruct features as of that decision time.** Use only attributes and events available then, including the time the CRM actually received them. Current CRM values and a lead's lifetime activity are not historical snapshots. Exclude later stage changes, close status, onboarding, and teammate invitations when they occurred after the scoring cutoff. Product events before the cutoff remain valid PLG signals. If history is missing, collect snapshots prospectively and label the retrospective evaluation incomplete.
-3. **Split before tuning.** Use earlier cohorts to develop weights and choose a threshold, and reserve a later, fully observed cohort as an untouched holdout. Development outcome labels must have matured and been available before the first holdout qualification decision; exclude or delay cohorts whose outcome windows cross that training cutoff. Keep related contacts/deals from the same account from leaking across partitions. Freeze feature rules, weights, and threshold before evaluating the holdout; never tune them on its outcomes. See [data-leakage guidance](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) and [time-ordered validation](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html).
-4. **Choose a threshold using costs and sales capacity.** On development data, compare precision (wins among flagged leads), recall (flagged wins among all wins), false positives, missed wins, and workload with the current routing rule. Capturing 80% of wins alone does not establish a useful threshold: it says nothing about how many non-winners sales must work.
-5. **Evaluate the frozen rule on the holdout.** Report cohort dates, cutoff and outcome horizon, eligible and resolved counts, precision/recall, false-positive/negative counts, and expected review cost or contribution under labeled assumptions. Compare the same population with the existing rule. Small or incomplete cohorts are inconclusive; a retrospective score is not proof of incremental revenue. Pilot with monitoring and a rollback before broad promotion.
+**Peso: 30% fit / 70% engajamento (favoreça muito o uso do produto)**
 
-**Leakage example (illustrative):** a lead has 20 points at qualification, then earns 20 for onboarding and 25 for inviting a teammate after becoming a customer. Scoring today's record yields 65 and seems to clear a 60-point threshold. The historical qualification score was 20; the later 45 points cannot be used to claim the rule would have identified that win.
+**Critérios de fit:**
+- Porte da empresa 10-500: +15
+- Setor-alvo: +10
+- Cargo de gerente+: +10
+- Usa ferramenta complementar: +10
 
-[HubSpot's scoring documentation](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool) describes scoring current record properties and events with time-frame filters. Those product capabilities do not by themselves reconstruct what was known at a past qualification decision.
+**Critérios de engajamento:**
+- Criou conta gratuita: +15
+- Concluiu o onboarding: +20
+- Usou funcionalidade central 3+ vezes: +25
+- Convidou membro do time: +25
+- Atingiu o limite de uso: +20
+- Visita à página de preços: +15
 
-### Calibration Cadence
+**Negativos:**
+- E-mail pessoal: -10
+- Sem login em 14 dias: -15
+- Domínio de concorrente: -50
 
-| Business Type | Recalibration Frequency | Why |
-|---------------|------------------------|-----|
-| PLG / High volume | Monthly | Fast feedback loop, lots of data |
-| Mid-market | Quarterly | Moderate cycle length |
-| Enterprise | Quarterly to semi-annually | Long cycles, small sample size |
+**Limiar de MQL: 60 pontos**
+**Recalibração: mensal** (ciclo de feedback rápido com alto volume)
 
-### Calibration Steps
+---
 
-1. **Rebuild the eligible cohort with decision-time snapshots** and mature outcomes, including leads below the threshold; MQL-only data cannot measure missed wins among excluded leads.
-2. **Compare the frozen model with actual outcomes and the current routing baseline** on the same population. Report precision, recall, false positives/negatives, and sales workload with sample sizes.
-3. **Propose weight and threshold changes on development data only.** Separate market drift from missing history, changed definitions, and delayed outcome labels.
-4. **Validate the candidate on a new later holdout** before promotion. A holdout used to choose a change becomes development data; retain another untouched cohort for the next decision.
-5. **Version the model and preserve the decision record:** feature cutoff rules, cohort dates, weights, threshold, results, owner, and rollback. Communicate changes to sales and monitor the pilot.
+### Modelo 2: Enterprise sales-led (ACV de US$ 50 mil+)
 
-### Warning Signs Your Model Needs Recalibration
+**Peso: 60% fit / 40% engajamento (o fit é crítico nesse ACV)**
 
-- MQL-to-SQL acceptance rate drops below 30%
-- Sales consistently rejects MQLs as "not ready"
-- High-scoring leads don't convert; low-scoring leads do
-- MQL volume spikes without corresponding revenue
-- New product/market changes since last calibration
+**Critérios de fit:**
+- Porte da empresa 500+: +20
+- Receita de US$ 50 mi+: +15
+- Setor-alvo: +15
+- Cargo de VP+: +20
+- Decisor confirmado: +15
+- Usa concorrente: +10
+
+**Critérios de engajamento:**
+- Pedido de demo: +30
+- Vários stakeholders engajados: +20
+- Participou de webinar executivo: +15
+- Baixou guia de ROI: +10
+- Visitou a página de preços 2+ vezes: +15
+
+**Negativos:**
+- Empresa pequena demais (<100): -30
+- Apenas contribuidor individual: -15
+- Domínio de concorrente: -50
+
+**Limiar de MQL: 75 pontos**
+**Recalibração: trimestral** (ciclos de vendas mais longos, amostra menor)
+
+---
+
+### Modelo 3: Mid-market híbrido (ACV de US$ 5 mil a US$ 25 mil)
+
+**Peso: 50% fit / 50% engajamento (abordagem equilibrada)**
+
+**Critérios de fit:**
+- Porte da empresa 50-1000: +15
+- Setor-alvo: +10
+- Cargo de gerente a VP: +15
+- Geografia-alvo: +10
+- Usa ferramenta complementar: +10
+
+**Critérios de engajamento:**
+- Pedido de demo ou cadastro em trial: +25
+- Visita à página de preços: +15
+- Download de case: +10
+- Presença em webinar: +10
+- Engajamento com e-mail (3+ cliques): +10
+- Visitas ao blog (5+ páginas): +10
+
+**Negativos:**
+- E-mail pessoal: -10
+- Sem engajamento em 30 dias: -10
+- Domínio de concorrente: -50
+- Cargo de estudante/estagiário: -25
+
+**Limiar de MQL: 65 pontos**
+**Recalibração: trimestral**
+
+---
+
+## Calibração do limiar
+
+### Definindo o limiar inicial
+
+1. **Defina primeiro a decisão e o resultado.** Por exemplo, pontue um lead elegível na sua primeira revisão de qualificação e preveja uma vitória nos próximos 90 dias. Use um horizonte adequado ao seu ciclo de vendas. Selecione a coorte completa de leads elegíveis, incluindo os que nunca foram promovidos a MQL; mantenha os resultados de ganho e perda e deixe os leads não resolvidos à parte até que sua janela de observação amadureça.
+2. **Reconstrua as características como estavam no momento da decisão.** Use apenas atributos e eventos disponíveis naquele momento, incluindo o instante em que o CRM efetivamente os recebeu. Valores atuais do CRM e a atividade ao longo da vida do lead não são fotos históricas. Exclua mudanças de estágio posteriores, status de fechamento, onboarding e convites a colegas de time quando ocorreram depois do corte do scoring. Eventos de produto anteriores ao corte continuam sendo sinais PLG válidos. Se faltar histórico, colete snapshots de forma prospectiva e classifique a avaliação retrospectiva como incompleta.
+3. **Divida antes de ajustar.** Use coortes anteriores para desenvolver os pesos e escolher um limiar, e reserve uma coorte posterior, totalmente observada, como holdout intocado. Os rótulos de resultado do desenvolvimento devem ter amadurecido e estar disponíveis antes da primeira decisão de qualificação do holdout; exclua ou adie coortes cujas janelas de resultado atravessem esse corte de treinamento. Evite que contatos/negócios relacionados da mesma conta vazem entre as partições. Congele as regras de características, os pesos e o limiar antes de avaliar o holdout; nunca os ajuste com base nos resultados dele. Veja a [orientação sobre data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) e a [validação ordenada no tempo](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html).
+4. **Escolha o limiar usando custos e capacidade de vendas.** Nos dados de desenvolvimento, compare precisão (vitórias entre os leads sinalizados), recall (vitórias sinalizadas entre todas as vitórias), falsos positivos, vitórias perdidas e carga de trabalho com a regra de roteamento atual. Capturar 80% das vitórias, por si só, não estabelece um limiar útil: não diz nada sobre quantos não ganhadores vendas precisa trabalhar.
+5. **Avalie a regra congelada no holdout.** Reporte as datas da coorte, o corte e o horizonte do resultado, as contagens de elegíveis e resolvidos, precisão/recall, contagens de falsos positivos/negativos e o custo de revisão esperado ou a contribuição sob premissas rotuladas. Compare a mesma população com a regra existente. Coortes pequenas ou incompletas são inconclusivas; um score retrospectivo não é prova de receita incremental. Faça um piloto com monitoramento e rollback antes de promover amplamente.
+
+**Exemplo de vazamento (ilustrativo):** um lead tem 20 pontos na qualificação e depois ganha 20 pelo onboarding e 25 por convidar um colega após se tornar cliente. Pontuar o registro de hoje dá 65 e parece superar um limiar de 60 pontos. O score histórico na qualificação era 20; os 45 pontos posteriores não podem ser usados para afirmar que a regra teria identificado aquela vitória.
+
+[A documentação de scoring do HubSpot](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool) descreve a pontuação de propriedades e eventos atuais do registro com filtros de período. Essas capacidades do produto, por si sós, não reconstroem o que se sabia numa decisão de qualificação passada.
+
+### Cadência de calibração
+
+| Tipo de negócio | Frequência de recalibração | Por quê |
+|-----------------|----------------------------|---------|
+| PLG / alto volume | Mensal | Ciclo de feedback rápido, muitos dados |
+| Mid-market | Trimestral | Ciclo de duração moderada |
+| Enterprise | Trimestral a semestral | Ciclos longos, amostra pequena |
+
+### Passos de calibração
+
+1. **Reconstrua a coorte elegível com snapshots do momento da decisão** e resultados maduros, incluindo leads abaixo do limiar; dados só de MQL não conseguem medir vitórias perdidas entre os leads excluídos.
+2. **Compare o modelo congelado com os resultados reais e com a linha de base de roteamento atual** na mesma população. Reporte precisão, recall, falsos positivos/negativos e carga de trabalho de vendas, com os tamanhos de amostra.
+3. **Proponha mudanças de peso e de limiar apenas com dados de desenvolvimento.** Separe a deriva de mercado de histórico ausente, definições alteradas e rótulos de resultado atrasados.
+4. **Valide o candidato em um novo holdout posterior** antes de promover. Um holdout usado para escolher uma mudança passa a ser dado de desenvolvimento; guarde outra coorte intocada para a próxima decisão.
+5. **Versione o modelo e preserve o registro da decisão:** regras de corte de características, datas da coorte, pesos, limiar, resultados, responsável e rollback. Comunique as mudanças a vendas e monitore o piloto.
+
+### Sinais de alerta de que seu modelo precisa de recalibração
+
+- A taxa de aceitação de MQL para SQL cai abaixo de 30%
+- Vendas rejeita consistentemente os MQLs como "não está pronto"
+- Leads com score alto não convertem; leads com score baixo, sim
+- O volume de MQLs dispara sem a receita correspondente
+- Mudanças de produto/mercado desde a última calibração

@@ -1,291 +1,291 @@
-# Team and Agency Model — Hire for Strategy, Outsource Execution
+# Modelo de Time e Agência — Contrate para estratégia, terceirize a execução
 
-The marketing operations stack (Section 11 of every plan) describes *what* gets done. This doc describes *who does it* — the operating principle, the org shape, the first hire, the agency model, and how it evolves as the company scales.
+A stack de operações de marketing (Seção 11 de todo plano) descreve *o que* é feito. Este documento descreve *quem faz* — o princípio operacional, o formato da organização, a primeira contratação, o modelo de agência e como tudo isso evolui à medida que a empresa escala.
 
-Excerpted and adapted from *Founding Marketing* by Corey Haines.
+Trecho adaptado de *Founding Marketing*, de Corey Haines.
 
-## Contents
-- [The principle](#the-principle)
-- [What stays in-house](#what-stays-in-house)
-- [What's safe to outsource](#whats-safe-to-outsource)
-- [The three core functions](#the-three-core-functions)
-- [The first marketing hire](#the-first-marketing-hire)
-- [The marketing engine: three components](#the-marketing-engine--three-components)
-- [Working with agencies: selection framework](#working-with-agencies--selection-framework)
-- [Setting agencies up for success](#setting-agencies-up-for-success)
-- [Scaling the model by stage](#scaling-the-model-by-stage)
-- [How this informs the plan](#how-this-informs-the-plan)
-- [Operational guardrails](#operational-guardrails)
+## Conteúdo
+- [O princípio](#o-princípio)
+- [O que fica dentro de casa](#o-que-fica-dentro-de-casa)
+- [O que é seguro terceirizar](#o-que-é-seguro-terceirizar)
+- [As três funções centrais](#as-três-funções-centrais)
+- [A primeira contratação de marketing](#a-primeira-contratação-de-marketing)
+- [O motor de marketing: três componentes](#o-motor-de-marketing--três-componentes)
+- [Trabalhando com agências: framework de seleção](#trabalhando-com-agências--framework-de-seleção)
+- [Preparando agências para o sucesso](#preparando-agências-para-o-sucesso)
+- [Escalando o modelo por estágio](#escalando-o-modelo-por-estágio)
+- [Como isso informa o plano](#como-isso-informa-o-plano)
+- [Guardrails operacionais](#guardrails-operacionais)
 
-## The principle
+## O princípio
 
-**Strategy lives in-house. Execution can — and often should — be outsourced.**
+**A estratégia fica dentro de casa. A execução pode — e muitas vezes deve — ser terceirizada.**
 
-Two failure modes are common when founders ignore this:
+Dois modos de falha são comuns quando os fundadores ignoram isso:
 
-1. **Hire junior tactician first.** Founder hits a milestone, raises a round, hires a junior to "do marketing" (run ads, write blogs, post on social). Six months later: scattered tactics, no coherent strategy, disappointing results.
-2. **Hire expensive agency for strategy.** Burns cash while the internal team struggles to execute on recommendations they don't fully understand. Strategic insight gathers dust; tactical needs go unmet.
+1. **Contratar primeiro um tático júnior.** O fundador bate um marco, capta uma rodada e contrata um júnior para "fazer marketing" (rodar anúncios, escrever blogs, postar nas redes). Seis meses depois: táticas dispersas, nenhuma estratégia coerente, resultados decepcionantes.
+2. **Contratar uma agência cara para a estratégia.** Queima caixa enquanto o time interno luta para executar recomendações que não entende por completo. O insight estratégico acumula poeira; as necessidades táticas ficam sem atendimento.
 
-The traditional advice — "hire full-time for competitive advantages, only use agencies for commoditized work" — made sense when marketing moved slowly and talent stayed for decades. That world is gone. Full-time hires take months to ramp and years to develop deep expertise. The best agencies and contractors deliver results immediately, with cross-industry pattern recognition you couldn't build in-house affordably.
+O conselho tradicional — "contrate em tempo integral para vantagens competitivas, use agências apenas para trabalho commoditizado" — fazia sentido quando o marketing se movia devagar e os talentos ficavam por décadas. Esse mundo acabou. Contratações em tempo integral levam meses para ganhar tração e anos para desenvolver expertise profunda. As melhores agências e freelancers entregam resultados de imediato, com um reconhecimento de padrões entre setores que você não conseguiria construir internamente a um custo viável.
 
-## What stays in-house
+## O que fica dentro de casa
 
-The strategic heart of the marketing operation. Specifically:
+O coração estratégico da operação de marketing. Especificamente:
 
-- **Strategic direction and vision** — the "why" behind every move
-- **Customer and market understanding** — only comes from daily immersion in the business
-- **Positioning and deep market knowledge** — represents the company's unique place in the market
-- **Core product and service delivery** — the heart of the value proposition
-- **Long-term institutional knowledge** — the compound interest of experience
+- **Direção estratégica e visão** — o "porquê" de cada movimento
+- **Compreensão do cliente e do mercado** — só vem da imersão diária no negócio
+- **Posicionamento e conhecimento profundo do mercado** — representa o lugar único da empresa no mercado
+- **Entrega do produto e do serviço central** — o coração da proposta de valor
+- **Conhecimento institucional de longo prazo** — os juros compostos da experiência
 
-These are not delegatable. An external partner can sharpen the articulation, but the underlying conviction must come from the team.
+Isso não é delegável. Um parceiro externo pode afiar a articulação, mas a convicção de fundo precisa vir do time.
 
-## What's safe to outsource
+## O que é seguro terceirizar
 
-External expertise shines in specific contexts:
+A expertise externa brilha em contextos específicos:
 
-- **Best-in-class implementation of specialized skills** (paid media operators, technical SEO, video production, designers)
-- **Burst capacity** — launch sprints, campaign cycles, one-off content production
-- **Well-defined strategies** — when the scope, deliverables, and success metrics are clear
-- **Fresh eyes on old problems** — external perspective when the team is too close to see clearly
+- **Implementação de ponta de habilidades especializadas** (operadores de mídia paga, SEO técnico, produção de vídeo, designers)
+- **Capacidade de pico** — sprints de lançamento, ciclos de campanha, produção pontual de conteúdo
+- **Estratégias bem definidas** — quando o escopo, as entregas e as métricas de sucesso são claros
+- **Olhar novo sobre problemas velhos** — perspectiva externa quando o time está perto demais para enxergar com clareza
 
-The trick is *defining* what's being outsourced. Vague briefs ("help us with marketing") produce vague results. Specific briefs ("ship 20 RSAs across 4 ad groups by month-end with the CTR benchmarks in the brief") produce shippable work.
+O segredo é *definir* o que está sendo terceirizado. Briefings vagos ("nos ajude com marketing") produzem resultados vagos. Briefings específicos ("entregar 20 RSAs em 4 grupos de anúncios até o fim do mês, com os benchmarks de CTR do briefing") produzem trabalho entregável.
 
-## The three core functions
+## As três funções centrais
 
-Every marketing engine has three primary functions. Whether you have a team of 1 or 50, the functions exist — even if one person owns several.
+Todo motor de marketing tem três funções principais. Seja um time de 1 ou de 50, as funções existem — mesmo que uma pessoa seja dona de várias.
 
-### Growth Marketing — the demand engine
+### Growth Marketing — o motor de demanda
 
-- Optimizes campaigns
-- Manages the funnel
-- Operates distribution channels
-- Runs the marketing tech stack
-- Data-driven; constantly testing and measuring
+- Otimiza campanhas
+- Gerencia o funil
+- Opera os canais de distribuição
+- Roda a stack de tecnologia de marketing
+- Guiado por dados; testa e mede constantemente
 
-Drives quantitative outcomes: leads, signups, paid traffic, conversion rate, CAC.
+Gera resultados quantitativos: leads, cadastros, tráfego pago, taxa de conversão, CAC.
 
-### Product Marketing — the story engine
+### Product Marketing — o motor de narrativa
 
-- Transforms product benefits into compelling messages
-- Powers product launches
-- Equips the sales team
-- Owns pricing and packaging communication
-- Bridges what's built and why people should care
+- Transforma os benefícios do produto em mensagens convincentes
+- Impulsiona os lançamentos de produto
+- Equipa o time de vendas
+- É dono da comunicação de preço e empacotamento
+- Faz a ponte entre o que foi construído e por que as pessoas deveriam se importar
 
-Drives positioning quality, message-market fit, launch impact, sales enablement.
+Gera qualidade de posicionamento, message-market fit, impacto de lançamento, apoio a vendas.
 
-### Content Marketing — the trust engine
+### Content Marketing — o motor de confiança
 
-- Maintains the brand voice
-- Manages the editorial calendar
-- Produces content that reaches and teaches the audience
-- Proves impact through customer stories
-- Shapes industry conversations through thought leadership
-- Supports sales with closing content
+- Mantém o tom de voz da marca
+- Gerencia o calendário editorial
+- Produz conteúdo que alcança e ensina a audiência
+- Comprova o impacto por meio de histórias de clientes
+- Molda as conversas do setor por meio de liderança de pensamento
+- Apoia as vendas com conteúdo de fechamento
 
-Drives organic traffic, brand affinity, thought leadership, trust signals.
+Gera tráfego orgânico, afinidade com a marca, liderança de pensamento, sinais de confiança.
 
-These three functions are interconnected. Growth without story is performance with no positioning. Story without distribution is a great pitch nobody hears. Trust without demand capture is brand affinity that doesn't compound into revenue.
+Essas três funções são interconectadas. Growth sem narrativa é performance sem posicionamento. Narrativa sem distribuição é um ótimo pitch que ninguém ouve. Confiança sem captura de demanda é afinidade de marca que não se compõe em receita.
 
-## The first marketing hire
+## A primeira contratação de marketing
 
-The most consequential decision in building the marketing engine isn't about channels or technology — it's who leads.
+A decisão mais consequente na construção do motor de marketing não é sobre canais ou tecnologia — é sobre quem lidera.
 
-**The first marketing hire should be a strategist, not a tactician.** Counterintuitive when there's a mountain of tactical work to ship. Essential for sustainable growth.
+**A primeira contratação de marketing deve ser um estrategista, não um tático.** Contraintuitivo quando há uma montanha de trabalho tático a entregar. Essencial para um crescimento sustentável.
 
-### Look for π-shaped, not T-shaped
+### Procure o formato π, não o formato T
 
-The standard advice is to hire a **T-shaped marketer**: broad knowledge across many areas, deep in one. That's fine for a tactical IC role.
+O conselho padrão é contratar um **profissional de marketing em formato de T**: conhecimento amplo em muitas áreas, profundo em uma. Isso serve para um papel de IC tático.
 
-For the first strategic hire, look for **π-shaped**: two deep skill sets, plus broad surface-level competency across the rest. The two depths create unique leverage through their combination.
+Para a primeira contratação estratégica, procure o **formato de π**: duas competências profundas, mais uma competência ampla de superfície no restante. As duas profundidades criam uma alavancagem única pela combinação.
 
-#### High-leverage combinations
+#### Combinações de alta alavancagem
 
 **Product Marketing + Growth Marketing**
-- Owns positioning *and* drives distribution
-- Crafts the message *and* gets it to market
-- No gap between planning and doing
-- Best for technical products or complex sales
+- É dono do posicionamento *e* conduz a distribuição
+- Cria a mensagem *e* a leva ao mercado
+- Nenhuma lacuna entre planejar e fazer
+- Melhor para produtos técnicos ou vendas complexas
 
 **Product Marketing + Content Marketing**
-- Translates product into compelling stories
-- Owns voice and positioning together
-- Creates content that compounds
-- Best for thought-leadership or education-driven markets
+- Traduz o produto em histórias convincentes
+- É dono da voz e do posicionamento juntos
+- Cria conteúdo que se compõe
+- Melhor para mercados de liderança de pensamento ou guiados por educação
 
 **Growth Marketing + Content Marketing**
-- Builds the demand engine and the content that fuels it
-- Closes the loop between SEO/social distribution and conversion
-- Best for content-led growth motions
+- Constrói o motor de demanda e o conteúdo que o alimenta
+- Fecha o ciclo entre a distribuição de SEO/social e a conversão
+- Melhor para movimentos de crescimento guiados por conteúdo
 
-The wrong shape for a first hire: deep paid media specialist alone, deep SEO specialist alone, deep designer alone. These are tactical depths; they need a strategic owner above them.
+O formato errado para uma primeira contratação: apenas um especialista profundo em mídia paga, apenas um especialista profundo em SEO, apenas um designer profundo. São profundidades táticas; precisam de um dono estratégico acima delas.
 
-### Title and progression — don't inflate
+### Título e progressão — não infle
 
-A common mistake: making the first marketing hire a "CMO" or "VP." Creates problems when you actually need to scale the org, because there's no headroom above them.
+Um erro comum: fazer da primeira contratação de marketing um "CMO" ou "VP". Cria problemas quando é preciso de fato escalar a organização, porque não há espaço acima dessa pessoa.
 
-The right progression:
+A progressão certa:
 
-| Title | Scope |
+| Título | Escopo |
 |---|---|
-| **Manager** | Individual contributor, co-manages freelancers |
-| **Lead** | Senior IC, manages freelancers/agencies |
-| **Director / Head** | Manages ICs and vendors |
-| **VP** | Manages Directors |
-| **Chief (CMO)** | Manages VPs |
+| **Manager** | Contribuidor individual, co-gerencia freelancers |
+| **Lead** | IC sênior, gerencia freelancers/agências |
+| **Director / Head** | Gerencia ICs e fornecedores |
+| **VP** | Gerencia Directors |
+| **Chief (CMO)** | Gerencia VPs |
 
-The first hire is almost always **Marketing Manager** or **Marketing Lead**. They should be able to:
+A primeira contratação é quase sempre **Marketing Manager** ou **Marketing Lead**. Essa pessoa deve ser capaz de:
 
-- Define positioning — not just describe what you do, but why it matters
-- Identify best channels — from data, not intuition
-- Create the messaging framework — consistency across touchpoints
-- Build the marketing engine — systems that scale beyond any individual
-- Manage external resources — get the most from agencies and contractors
+- Definir o posicionamento — não só descrever o que você faz, mas por que isso importa
+- Identificar os melhores canais — a partir de dados, não de intuição
+- Criar o framework de mensagens — consistência entre pontos de contato
+- Construir o motor de marketing — sistemas que escalam além de qualquer indivíduo
+- Gerenciar recursos externos — extrair o máximo de agências e freelancers
 
-Both strategic *and* hands-on. Comfortable setting direction and rolling up sleeves. Most importantly: a **builder** — creates processes, frameworks, and systems that scale beyond their individual capacity.
+Estratégica *e* mão na massa. Confortável tanto em definir direção quanto em arregaçar as mangas. E, acima de tudo: uma **construtora** — cria processos, frameworks e sistemas que escalam além da sua capacidade individual.
 
-## The marketing engine — three components
+## O motor de marketing — três componentes
 
-Think of the marketing organization as an engine. Each part has a specific role; the magic is in how they work together.
+Pense na organização de marketing como um motor. Cada peça tem um papel específico; a mágica está em como elas trabalham juntas.
 
-### The Fuel — Strategy
+### O Combustível — Estratégia
 
-What powers everything else. Without good fuel, even the best engine sputters.
+O que alimenta todo o resto. Sem bom combustível, até o melhor motor engasga.
 
-- Product marketing creates positioning (foundation of all communication)
-- Content marketing develops stories (features → benefits that resonate)
-- Brand marketing establishes identity (memorable and meaningful)
+- O product marketing cria o posicionamento (base de toda comunicação)
+- O marketing de conteúdo desenvolve histórias (funcionalidades → benefícios que ressoam)
+- O marketing de marca estabelece a identidade (memorável e significativa)
 
-Quality of the fuel determines efficiency. Poor positioning, weak stories, inconsistent branding waste energy regardless of execution.
+A qualidade do combustível determina a eficiência. Posicionamento ruim, histórias fracas e marca inconsistente desperdiçam energia, não importa a execução.
 
-### The Engine — Execution
+### O Motor — Execução
 
-Where strategy turns into action.
+Onde a estratégia vira ação.
 
-- Growth marketing drives distribution (right message to the right people)
-- Demand gen creates opportunities (attention → interest)
-- Operations maintains systems (everything running smoothly)
+- O growth marketing conduz a distribuição (a mensagem certa para as pessoas certas)
+- O demand gen cria oportunidades (atenção → interesse)
+- As operações mantêm os sistemas (tudo rodando sem atritos)
 
-Needs to be well-maintained and properly tuned. Right processes, tools, people in place to execute consistently.
+Precisa ser bem mantido e bem regulado. Processos, ferramentas e pessoas certos para executar com consistência.
 
-### The Dashboard — Analytics
+### O Painel — Analytics
 
-How you know if you're heading in the right direction.
+Como você sabe se está indo na direção certa.
 
-- Metrics track performance (measuring what matters)
-- Attribution shows what works (cause and effect)
-- Data informs decisions (evidence over opinion)
+- As métricas acompanham o desempenho (medir o que importa)
+- A atribuição mostra o que funciona (causa e efeito)
+- Os dados embasam as decisões (evidência sobre opinião)
 
-Without good instrumentation, flying blind. Need both leading and lagging indicators.
+Sem boa instrumentação, é voar às cegas. São necessários indicadores antecedentes e defasados.
 
-## Working with agencies — selection framework
+## Trabalhando com agências — framework de seleção
 
-Not all agencies are created equal. Ranked from most appropriate for early-stage to least:
+Nem todas as agências são iguais. Em ordem, da mais apropriada para estágios iniciais à menos apropriada:
 
-### Individual contractors
-- **Most flexible** — adapt quickly to changing requirements
-- **Direct relationship** — no account-management layer
-- **Often most cost-effective** — pay for pure expertise
-- **Best for** specific skills (paid media op, technical SEO, video editor, designer)
+### Freelancers individuais
+- **Mais flexíveis** — se adaptam rápido a requisitos que mudam
+- **Relação direta** — sem camada de gestão de contas
+- **Frequentemente os mais econômicos** — você paga pela expertise pura
+- **Melhores para** habilidades específicas (operador de mídia paga, SEO técnico, editor de vídeo, designer)
 
-For most pre-Series-A companies, this is the right answer for nearly all outsourced work.
+Para a maioria das empresas pré-Série A, esta é a resposta certa para quase todo o trabalho terceirizado.
 
-### Small niche agencies
-- **Specialized expertise** — deep knowledge in specific areas
-- **Personal attention** — often working directly with senior team
-- **Often founder-led** — experienced practitioners calling the shots
-- **Clear focus** — they know what they're good at
-- **Best for** specialized needs with some complexity (full SEO program, lifecycle email program, brand identity work)
+### Pequenas agências de nicho
+- **Expertise especializada** — conhecimento profundo em áreas específicas
+- **Atenção pessoal** — frequentemente trabalhando direto com o time sênior
+- **Muitas vezes lideradas pelo fundador** — praticantes experientes tomando as decisões
+- **Foco claro** — sabem em que são boas
+- **Melhores para** necessidades especializadas com alguma complexidade (programa completo de SEO, programa de e-mail de lifecycle, trabalho de identidade de marca)
 
-### Small generalist agencies
-- **Broader capabilities** — handle multiple needs
-- **More resources** — team approach to problems
-- **Multiple skill sets** — cross-functional
-- **Usually more expensive** — paying for convenience
-- **Best for** companies needing broader support and willing to pay for the simplicity of fewer relationships
+### Pequenas agências generalistas
+- **Capacidades mais amplas** — atendem várias necessidades
+- **Mais recursos** — abordagem em equipe para os problemas
+- **Múltiplas habilidades** — multifuncionais
+- **Geralmente mais caras** — você paga pela conveniência
+- **Melhores para** empresas que precisam de apoio mais amplo e aceitam pagar pela simplicidade de ter menos relacionamentos
 
-### Large agencies (not recommended for most startups)
-- Long contracts, high minimums, junior account teams, slow turnaround
-- Useful only when the brand spend is large enough to command senior attention
+### Grandes agências (não recomendadas para a maioria das startups)
+- Contratos longos, mínimos altos, times de contas juniores, entrega lenta
+- Úteis apenas quando o gasto de marca é grande o bastante para exigir atenção sênior
 
-## Setting agencies up for success
+## Preparando agências para o sucesso
 
-The difference between a successful and failed agency relationship usually comes down to structure and management.
+A diferença entre uma relação de agência bem-sucedida e uma fracassada normalmente se resume a estrutura e gestão.
 
-### Before starting
+### Antes de começar
 
-- **Define clear objectives** — what specific outcomes are we seeking?
-- **Set realistic timelines** — when do we need to see results?
-- **Establish communication channels** — how do we stay aligned?
-- **Agree on metrics** — what defines success?
-- **Document processes** — how do we work together?
+- **Defina objetivos claros** — que resultados específicos buscamos?
+- **Estabeleça prazos realistas** — quando precisamos ver resultados?
+- **Estabeleça canais de comunicação** — como nos mantemos alinhados?
+- **Combine as métricas** — o que define o sucesso?
+- **Documente os processos** — como trabalhamos juntos?
 
-### During engagement
+### Durante o contrato
 
-- **Regular check-ins** — weekly tactical, monthly strategic
-- **Clear feedback loops** — both ways, positive and constructive
-- **Data sharing** — give them what they need to succeed
-- **Performance reviews** — measure against agreed metrics
-- **Strategy alignment** — ensure they're moving with the business
+- **Check-ins regulares** — táticos semanais, estratégicos mensais
+- **Ciclos claros de feedback** — nos dois sentidos, positivo e construtivo
+- **Compartilhamento de dados** — dê a eles o que precisam para ter sucesso
+- **Revisões de desempenho** — meça contra as métricas combinadas
+- **Alinhamento estratégico** — garanta que se movem junto com o negócio
 
-### Red flags
+### Sinais de alerta
 
-- **Scope creep beyond core expertise** — trying to do too much
-- **High team turnover** — losing institutional knowledge
-- **Missed deadlines** — failing to deliver as promised
-- **Poor communication** — lack of proactive updates
-- **Unclear reporting** — can't demonstrate value
+- **Escopo se alargando além da expertise central** — tentando fazer coisa demais
+- **Alta rotatividade do time** — perda de conhecimento institucional
+- **Prazos perdidos** — falha em entregar o prometido
+- **Comunicação ruim** — falta de atualizações proativas
+- **Relatórios pouco claros** — incapazes de demonstrar valor
 
-The best agency relationships feel like partnership: they understand the business, care about success, bring expertise you couldn't build in-house affordably. Takes work on both sides — clear expectations, open communication, mutual respect.
+As melhores relações com agências parecem uma parceria: elas entendem o negócio, se importam com o sucesso e trazem uma expertise que você não conseguiria construir internamente a custo viável. Dá trabalho dos dois lados — expectativas claras, comunicação aberta, respeito mútuo.
 
-## Scaling the model by stage
+## Escalando o modelo por estágio
 
-The right ratio of internal to external resources isn't static. It evolves with stage, needs, and market conditions.
+A proporção certa entre recursos internos e externos não é estática. Ela evolui com o estágio, as necessidades e as condições de mercado.
 
-### Early stage (pre-product-market-fit)
+### Estágio inicial (pré-product-market-fit)
 
-**Mode:** discovery and iteration
+**Modo:** descoberta e iteração
 
-- **Internal:** 1–2 strategic hires leading the charge (often the founder + one π-shaped marketer)
-- **External:** specialized contractors for execution (no long-term commitment)
-- **Agency relationships:** project-based, testing approaches before bigger investments
-- **North star:** solid foundation while keeping fixed costs low
+- **Interno:** 1–2 contratações estratégicas liderando a frente (frequentemente o fundador + um profissional de marketing em formato de π)
+- **Externo:** freelancers especializados para a execução (sem compromisso de longo prazo)
+- **Relações com agências:** por projeto, testando abordagens antes de investimentos maiores
+- **Estrela-guia:** uma base sólida mantendo os custos fixos baixos
 
-### Growth stage (post-PMF, scaling what works)
+### Estágio de crescimento (pós-PMF, escalando o que funciona)
 
-**Mode:** optimization
+**Modo:** otimização
 
-- **Internal:** small but mighty core strategic team that owns marketing direction
-- **External:** balanced mix of contractors and agencies, each chosen for specific expertise
-- **Agency relationships:** deeper, longer-term — partners who grow with you
-- **North star:** double down on channels and approaches that have proven successful
+- **Interno:** núcleo estratégico pequeno, mas poderoso, dono da direção de marketing
+- **Externo:** mix equilibrado de freelancers e agências, cada um escolhido por uma expertise específica
+- **Relações com agências:** mais profundas, de prazo mais longo — parceiros que crescem com você
+- **Estrela-guia:** dobrar a aposta nos canais e abordagens que já se provaram bem-sucedidos
 
-### Scale stage (multi-channel, multi-segment)
+### Estágio de escala (multicanal, multissegmento)
 
-**Mode:** coordination
+**Modo:** coordenação
 
-- **Internal:** larger strategic team focused on coordination and oversight (not execution)
-- **External:** specialized agencies, each bringing deep expertise in specific areas of the mix
-- **Trusted contractor network:** flexibility for variable workloads and special projects
-- **North star:** finding efficiencies, improving processes, maximizing return
+- **Interno:** time estratégico maior, focado em coordenação e supervisão (não em execução)
+- **Externo:** agências especializadas, cada uma trazendo expertise profunda em áreas específicas do mix
+- **Rede de freelancers de confiança:** flexibilidade para cargas de trabalho variáveis e projetos especiais
+- **Estrela-guia:** encontrar eficiências, melhorar processos, maximizar o retorno
 
-The metaphor: a symphony orchestra. The internal team conducts. External partners play their instruments with expertise.
+A metáfora: uma orquestra sinfônica. O time interno rege. Os parceiros externos tocam seus instrumentos com maestria.
 
-## How this informs the plan
+## Como isso informa o plano
 
-| Section | What to include |
+| Seção | O que incluir |
 |---|---|
-| **3 (Current state)** | Team composition — every person who touches marketing, what they own. Identify where the team is π-shaped vs. T-shaped vs. tactical-only. Flag gaps. |
-| **9 (90-day roadmap)** | If the team is missing the strategic owner, the first move is the first marketing hire (Lead or Manager). If the team has strategy but no execution capacity, the first move is the first contractor or specialized agency. |
-| **10 (12-month outlook)** | Map team evolution against funding-stage capability unlocks (see `funding-stage-unlocks.md`). When does the second hire come in? When does an agency relationship deepen? |
-| **11 (Marketing operations stack)** | RACI is more honest with this model: "owned by" = internal strategic role; "executed by" = internal IC, contractor, or agency. The plan should make it explicit who does what. |
-| **13 (Open decisions)** | If "first marketing hire" is open, name it as a top-three decision. If "in-house vs agency" for a specific function is open, frame the tradeoff using this doc's heuristics. |
+| **3 (Estado atual)** | Composição do time — todas as pessoas que tocam em marketing, o que cada uma é dona. Identifique onde o time tem formato de π vs. T vs. só tático. Sinalize as lacunas. |
+| **9 (Roadmap de 90 dias)** | Se o time não tem o dono estratégico, o primeiro movimento é a primeira contratação de marketing (Lead ou Manager). Se o time tem estratégia, mas não tem capacidade de execução, o primeiro movimento é o primeiro freelancer ou agência especializada. |
+| **10 (Visão de 12 meses)** | Mapeie a evolução do time contra as capacidades liberadas por estágio de funding (veja `funding-stage-unlocks.md`). Quando entra a segunda contratação? Quando a relação com a agência se aprofunda? |
+| **11 (Stack de operações de marketing)** | O RACI fica mais honesto com este modelo: "dono" = papel estratégico interno; "executado por" = IC interno, freelancer ou agência. O plano deve deixar explícito quem faz o quê. |
+| **13 (Decisões em aberto)** | Se a "primeira contratação de marketing" está em aberto, nomeie-a como uma das três principais decisões. Se "interno vs. agência" para uma função específica está em aberto, enquadre o trade-off usando as heurísticas deste documento. |
 
-## Operational guardrails
+## Guardrails operacionais
 
-- **Don't title-inflate the first hire.** It paints the org into a corner.
-- **Don't outsource positioning.** Even the best agency can articulate it back to you, but only if the conviction came from the team.
-- **Don't full-time hire for a six-month sprint.** Use a contractor. The hidden cost of full-time is the months of ramp + the awkwardness of letting them go if the work doesn't compound.
-- **Don't agency-hire to delay a strategy conversation.** Agencies execute; they don't replace strategic owners. If the internal team can't tell the agency what to do, the agency can't help.
-- **Don't measure team size as a success metric.** Measure output, not headcount. A 4-person team with the right π-shaped leader and great external partners out-performs a 15-person team without strategic clarity.
+- **Não infle o título da primeira contratação.** Isso encurrala a organização.
+- **Não terceirize o posicionamento.** Até a melhor agência consegue articulá-lo de volta para você, mas só se a convicção veio do time.
+- **Não contrate em tempo integral para um sprint de seis meses.** Use um freelancer. O custo oculto do tempo integral são os meses de ramp-up + o constrangimento de desligar a pessoa se o trabalho não se compuser.
+- **Não contrate uma agência para adiar uma conversa de estratégia.** Agências executam; não substituem donos estratégicos. Se o time interno não consegue dizer à agência o que fazer, a agência não pode ajudar.
+- **Não use o tamanho do time como métrica de sucesso.** Meça a produção, não o headcount. Um time de 4 pessoas com o líder em formato de π certo e ótimos parceiros externos supera um time de 15 pessoas sem clareza estratégica.

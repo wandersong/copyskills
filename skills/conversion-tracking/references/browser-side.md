@@ -1,18 +1,18 @@
-# Browser-side tracking: the complete free path
+# Rastreamento do lado do navegador: o caminho gratuito completo
 
-Load this to install pixels and tags directly, or via Google Tag Manager with this skill's recipe system. This path is free, self-serve, and complete; for analytics-only destinations it's a sound default, though server-side still recovers the conversions ad blockers stop and gives more accurate numbers. When the destination is an ad platform, state its ceiling honestly, and the ceiling is two things. Some conversions, typically 10–30% depending on audience, never get credited to the ad (ad blockers, Safari's cookie limits, and cross-device journeys where the ad is clicked on one device and the conversion happens on another; magnitudes in `discrepancies.md`), and a default tag carries only the click ID, IP address, and user agent. Browser tags can also send hashed email and phone (Google Enhanced Conversions for web, Meta advanced matching, TikTok `ttq.identify`); turn those on first, knowing they share the tag's losses. Say both, so the user's choice is informed.
+Carregue este arquivo para instalar pixels e tags diretamente, ou via Google Tag Manager com o sistema de receitas desta skill. Esse caminho é gratuito, de autoatendimento e completo; para destinos só de analytics é um bom padrão, embora o server-side ainda recupere as conversões que os bloqueadores de anúncios impedem e dê números mais precisos. Quando o destino é uma plataforma de anúncios, declare o seu teto com honestidade, e o teto são duas coisas. Algumas conversões, tipicamente 10–30% dependendo do público, nunca são creditadas ao anúncio (bloqueadores de anúncios, limites de cookie do Safari e jornadas entre dispositivos em que o anúncio é clicado em um e a conversão acontece em outro; magnitudes em `discrepancies.md`), e uma tag padrão leva apenas o click ID, o endereço IP e o user agent. As tags do navegador também podem enviar e-mail e telefone em hash (Enhanced Conversions for web do Google, advanced matching da Meta, `ttq.identify` do TikTok); ative-os primeiro, sabendo que compartilham as perdas da tag. Diga as duas coisas, para que a escolha do usuário seja informada.
 
-Division of labour with the neighbouring references: this file is the on-page code. Account-side configuration (creating conversion actions, datasets, and goals) and per-platform diagnostics live in `google-ads.md`, `meta.md`, and `other-platforms.md`. The moment detection that should trigger everything here lives in `conversion-moments.md`. Generic GTM craft (naming, workspaces, consent mode, debugging) is covered in the **analytics** skill and is not duplicated here.
+Divisão de trabalho com as referências vizinhas: este arquivo é o código da página. A configuração do lado da conta (criar ações de conversão, datasets e metas) e os diagnósticos por plataforma estão em `google-ads.md`, `meta.md` e `other-platforms.md`. A detecção do momento que deve disparar tudo aqui está em `conversion-moments.md`. O ofício genérico do GTM (nomenclatura, workspaces, consent mode, depuração) é coberto pela skill **analytics** e não é duplicado aqui.
 
-Whatever is installed below, the non-negotiables apply: fire on confirmed success (never on a button click), and verify arrival in the platform, not just firing in the browser.
+Seja o que for que se instale abaixo, os inegociáveis valem: dispare no sucesso confirmado (nunca no clique de um botão) e verifique a chegada na plataforma, não apenas o disparo no navegador.
 
-## Platform Pixels Overview
+## Visão Geral dos Pixels das Plataformas
 
-| Platform | Pixel/Tag Name | Events API | Key Events |
+| Plataforma | Nome do Pixel/Tag | Events API | Eventos-Chave |
 |----------|---------------|:----------:|------------|
-| **Google Ads** | Google tag (gtag.js) | Data Manager API (offline and enhanced conversions for leads uploads) | purchase, sign_up, generate_lead |
+| **Google Ads** | Google tag (gtag.js) | Data Manager API (uploads de conversões offline e de conversões otimizadas para leads) | purchase, sign_up, generate_lead |
 | **Meta** | Meta Pixel + CAPI | Conversions API | Purchase, Lead, ViewContent, AddToCart |
-| **LinkedIn** | Insight Tag | Conversions API | conversion (URL or event-based) |
+| **LinkedIn** | Insight Tag | Conversions API | conversion (baseada em URL ou em evento) |
 | **TikTok** | TikTok Pixel | Events API | Purchase, ViewContent, AddToCart, CompleteRegistration |
 | **Twitter/X** | X Pixel | Conversion API | Purchase, SignUp, Download |
 
@@ -20,9 +20,9 @@ Whatever is installed below, the non-negotiables apply: fire on confirmed succes
 
 ## Google Ads
 
-### Install the Google tag
+### Instale a Google tag
 
-Add to every page, in `<head>`:
+Adicione a todas as páginas, no `<head>`:
 
 ```html
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXX"></script>
@@ -34,23 +34,23 @@ Add to every page, in `<head>`:
 </script>
 ```
 
-Replace `AW-XXXXXXXXX` with your Conversion ID, shown in the conversion action's tag setup in Google Ads (Goals, then Conversions, then Summary).
+Substitua `AW-XXXXXXXXX` pelo seu Conversion ID, exibido na configuração da tag da ação de conversão no Google Ads (Goals, depois Conversions, depois Summary).
 
-### Set up conversion actions
+### Configure as ações de conversão
 
-In Google Ads, go to Goals, then Conversions, then Summary, and click + Create conversion action. Use these settings:
+No Google Ads, vá em Goals, depois Conversions, depois Summary, e clique em + Create conversion action. Use estas configurações:
 
-| Conversion | Category | Value | Count |
+| Conversão | Categoria | Valor | Contagem |
 |-----------|----------|-------|-------|
-| Purchase | Purchase | Dynamic (order value) | Every |
-| Sign up / Lead | Sign up | Fixed ($X estimated value) | One |
-| Demo request | Submit lead form (or Book appointment for a booked demo) | Fixed ($X estimated value) | One |
-| Free trial start | Sign up | Fixed ($X estimated value) | One |
+| Compra | Purchase | Dinâmico (valor do pedido) | Todas |
+| Cadastro / Lead | Sign up | Fixo (valor estimado de R$ X) | Uma |
+| Pedido de demo | Submit lead form (ou Book appointment para uma demo agendada) | Fixo (valor estimado de R$ X) | Uma |
+| Início de teste grátis | Sign up | Fixo (valor estimado de R$ X) | Uma |
 
-### Fire conversion events
+### Dispare eventos de conversão
 
 ```javascript
-// Purchase
+// Compra
 gtag('event', 'conversion', {
   'send_to': 'AW-XXXXXXXXX/CONVERSION_LABEL',
   'value': 99.00,
@@ -58,7 +58,7 @@ gtag('event', 'conversion', {
   'transaction_id': 'ORDER-123'
 });
 
-// Lead / Sign up
+// Lead / Cadastro
 gtag('event', 'conversion', {
   'send_to': 'AW-XXXXXXXXX/CONVERSION_LABEL',
   'value': 50.00,
@@ -68,33 +68,33 @@ gtag('event', 'conversion', {
 
 ### Enhanced Conversions
 
-Sends hashed first-party data (email, phone) to improve attribution after cookie restrictions. Enable in Google Ads > Goals > Settings > Enhanced conversions.
+Envia dados first-party em hash (e-mail, telefone) para melhorar a atribuição após as restrições de cookies. Ative em Google Ads > Goals > Settings > Enhanced conversions.
 
 ```javascript
 gtag('set', 'user_data', {
-  'email': 'user@example.com',      // auto-hashed by gtag
+  'email': 'user@example.com',      // gerado em hash automaticamente pelo gtag
   'phone_number': '+11234567890'
 });
 ```
 
-### The GTM route and the recipe system
+### O caminho do GTM e o sistema de receitas
 
-With GTM installed, prefer importing a prebuilt container over hand-building tags. This skill ships importable recipes for 22 form and booking tools, 4 universal patterns, and 6 destinations:
+Com o GTM instalado, prefira importar um contêiner pronto em vez de montar as tags à mão. Esta skill traz receitas importáveis para 22 ferramentas de formulário e agendamento, 4 padrões universais e 6 destinos:
 
 ```
 python3 ../scripts/build_recipe.py --tool gravity-forms --send google-ads \
     --conversion-id 123456789 --conversion-label AbCdEfGhIj -o import-me.json
 ```
 
-The output file bundles the tool's detection listener, a custom event trigger on the canonical dataLayer event, a Conversion Linker, and the destination's conversion tag, all wired. Import it in GTM (Admin, then Import Container, choose the existing workspace, choose **Merge** with rename), review the preview diff, test in Preview mode, then publish. Tool slugs and event names are in `../assets/gtm-recipes/event-map.json`; the step-by-step walkthrough with expected outputs and failure modes is in `google-ads.md` Part A.
+O arquivo de saída reúne o listener de detecção da ferramenta, um gatilho de evento personalizado no evento canônico de dataLayer, um Conversion Linker e a tag de conversão do destino, tudo conectado. Importe-o no GTM (Admin, depois Import Container, escolha o workspace existente, escolha **Merge** com rename), revise o diff da prévia, teste no modo Preview e depois publique. Os slugs das ferramentas e os nomes dos eventos estão em `../assets/gtm-recipes/event-map.json`; o passo a passo com saídas esperadas e modos de falha está em `google-ads.md`, Parte A.
 
-Without GTM, paste the tool's detection snippet from `../assets/snippets/` into the site head via the platform's custom code setting, then wire the platform tag to the dataLayer event it pushes.
+Sem o GTM, cole o snippet de detecção da ferramenta, de `../assets/snippets/`, no head do site pela configuração de código personalizado da plataforma e depois ligue a tag da plataforma ao evento de dataLayer que ele envia.
 
 ## Meta (Facebook/Instagram)
 
-### Install the Meta Pixel
+### Instale o Meta Pixel
 
-Add to every page, in `<head>`:
+Adicione a todas as páginas, no `<head>`:
 
 ```html
 <script>
@@ -111,27 +111,27 @@ Add to every page, in `<head>`:
 </script>
 ```
 
-Replace `YOUR_PIXEL_ID` from Meta Events Manager.
+Substitua `YOUR_PIXEL_ID` pelo ID do Meta Events Manager.
 
-### Standard events
+### Eventos padrão
 
 ```javascript
-// View a product or key page
+// Visualizar um produto ou página-chave
 fbq('track', 'ViewContent', {
-  content_name: 'Pro Plan',
-  content_category: 'Pricing',
+  content_name: 'Plano Pro',
+  content_category: 'Preços',
   value: 29.00,
   currency: 'USD'
 });
 
-// Lead capture (form submit, demo request)
+// Captura de lead (envio de formulário, pedido de demo)
 fbq('track', 'Lead', {
-  content_name: 'Demo Request',
+  content_name: 'Pedido de Demo',
   value: 50.00,
   currency: 'USD'
 });
 
-// Purchase
+// Compra
 fbq('track', 'Purchase', {
   value: 99.00,
   currency: 'USD',
@@ -139,7 +139,7 @@ fbq('track', 'Purchase', {
   contents: [{ id: 'pro-plan', quantity: 1 }]
 });
 
-// Add to cart (e-commerce)
+// Adicionar ao carrinho (e-commerce)
 fbq('track', 'AddToCart', {
   content_ids: ['SKU-123'],
   content_type: 'product',
@@ -150,24 +150,24 @@ fbq('track', 'AddToCart', {
 
 ### Conversions API (CAPI)
 
-Server-side tracking that works alongside the pixel. Recommended alongside the pixel since iOS 14 and browser cookie restrictions.
+Rastreamento server-side que funciona junto com o pixel. Recomendado ao lado do pixel desde o iOS 14 e as restrições de cookies dos navegadores.
 
-Set up via:
-- **Direct integration** — send events from your server to Meta's API
-- **Partner integrations** — Shopify, WooCommerce, Segment, etc. have built-in CAPI support
-- **Conversions API Gateway** — Meta's own server, hosted on AWS (EKS or ECS) or GCP, or by a partner host such as Stape or TAGGRS
+Configure por:
+- **Integração direta** — envie eventos do seu servidor para a API da Meta
+- **Integrações de parceiros** — Shopify, WooCommerce, Segment etc. têm suporte nativo a CAPI
+- **Conversions API Gateway** — o servidor próprio da Meta, hospedado na AWS (EKS ou ECS) ou no GCP, ou por um host parceiro como Stape ou TAGGRS
 
-Key: send the same events from both pixel (browser) AND CAPI (server), with a shared `event_id` for deduplication.
+O essencial: envie os mesmos eventos tanto pelo pixel (navegador) QUANTO pela CAPI (servidor), com um `event_id` compartilhado para deduplicação.
 
-### Aggregated Event Measurement (historical note)
+### Aggregated Event Measurement (nota histórica)
 
-Meta announced in May 2023 that it was dropping AEM's 8-event cap and domain-verification requirement, and the AEM configuration tab was gone from Events Manager by mid-2025; guides still describing them are out of date. What remains from the iOS 14 era is modeled and delayed iOS conversions, which belong in expectation-setting, not setup. Domain verification is still good practice for account security and required by some features, just not an AEM gate.
+A Meta anunciou em maio de 2023 que estava abandonando o limite de 8 eventos do AEM e a exigência de verificação de domínio, e a aba de configuração do AEM tinha sumido do Events Manager em meados de 2025; guias que ainda os descrevem estão desatualizados. O que resta da era do iOS 14 são conversões de iOS modeladas e atrasadas, que pertencem à gestão de expectativas, não à configuração. A verificação de domínio continua sendo boa prática de segurança da conta e é exigida por alguns recursos, só que não é mais um portão do AEM.
 
 ## LinkedIn
 
-### Install the Insight Tag
+### Instale a Insight Tag
 
-Add to every page, before `</body>`:
+Adicione a todas as páginas, antes de `</body>`:
 
 ```html
 <script type="text/javascript">
@@ -185,30 +185,30 @@ Add to every page, before `</body>`:
 </script>
 ```
 
-### Conversion tracking
+### Rastreamento de conversões
 
-LinkedIn supports two methods:
+O LinkedIn suporta dois métodos:
 
-**URL-based**: Fires when someone visits a specific URL (e.g., `/thank-you`).
-Set up in Campaign Manager > Analyze > Conversion Tracking > Create Conversion.
+**Baseado em URL**: dispara quando alguém visita uma URL específica (por exemplo, `/thank-you`).
+Configure em Campaign Manager > Analyze > Conversion Tracking > Create Conversion.
 
-**Event-based**: Fire manually on specific actions:
+**Baseado em evento**: dispare manualmente em ações específicas:
 
 ```javascript
 window.lintrk('track', { conversion_id: YOUR_CONVERSION_ID });
 ```
 
-### LinkedIn CAPI
+### CAPI do LinkedIn
 
-For server-side tracking, LinkedIn offers a Conversions API. Set up via partner integrations (Segment, Tealium) or direct API calls. Deduplication isn't automatic: create one conversion rule per source (Insight Tag and CAPI) and send the same `eventId` from both, and LinkedIn drops the duplicate.
+Para rastreamento server-side, o LinkedIn oferece uma Conversions API. Configure por integrações de parceiros (Segment, Tealium) ou chamadas diretas de API. A deduplicação não é automática: crie uma regra de conversão por fonte (Insight Tag e CAPI) e envie o mesmo `eventId` por ambas, e o LinkedIn descarta a duplicata.
 
 ---
 
 ## TikTok
 
-### Install the TikTok Pixel
+### Instale o TikTok Pixel
 
-Add to every page, in `<head>`:
+Adicione a todas as páginas, no `<head>`:
 
 ```html
 <script>
@@ -234,24 +234,24 @@ Add to every page, in `<head>`:
 </script>
 ```
 
-### Standard events
+### Eventos padrão
 
 ```javascript
-// View content
+// Visualizar conteúdo
 ttq.track('ViewContent', {
   content_id: 'pro-plan',
   content_type: 'product',
-  content_name: 'Pro Plan',
+  content_name: 'Plano Pro',
   value: 29.00,
   currency: 'USD'
 });
 
-// Complete registration / sign up
+// Concluir registro / cadastro
 ttq.track('CompleteRegistration', {
-  content_name: 'Free Trial'
+  content_name: 'Teste Grátis'
 });
 
-// Purchase
+// Compra
 ttq.track('Purchase', {
   content_id: 'pro-plan',
   content_type: 'product',
@@ -260,7 +260,7 @@ ttq.track('Purchase', {
   quantity: 1
 });
 
-// Add to cart
+// Adicionar ao carrinho
 ttq.track('AddToCart', {
   content_id: 'SKU-123',
   content_type: 'product',
@@ -271,74 +271,74 @@ ttq.track('AddToCart', {
 
 ### Events API (server-side)
 
-TikTok's Events API works like Meta's CAPI — send the same events from your server for better attribution. Use `event_id` for deduplication with browser pixel events.
+A Events API do TikTok funciona como a CAPI da Meta: envie os mesmos eventos do seu servidor para uma atribuição melhor. Use `event_id` para deduplicação com os eventos do pixel do navegador.
 
 ### Advanced Matching
 
-Pass hashed user data for better attribution:
+Passe dados de usuário em hash para uma atribuição melhor:
 
 ```javascript
 ttq.identify({
-  email: 'user@example.com',       // auto-hashed
+  email: 'user@example.com',       // gerado em hash automaticamente
   phone_number: '+11234567890'
 });
 ```
 
 ---
 
-## GA4 as a destination
+## GA4 como destino
 
-Guided setup for recording form and booking conversions in Google Analytics 4, with an optional import into Google Ads. Account steps are guided (tell the user where to click, have them report back). Website and GTM steps the agent may be able to do directly.
+Configuração guiada para registrar conversões de formulários e agendamentos no Google Analytics 4, com importação opcional para o Google Ads. Os passos de conta são guiados (diga ao usuário onde clicar, peça que ele relate de volta). Os passos do site e do GTM o agente pode conseguir fazer diretamente.
 
-**Contents**
-- Step 1, check whether GA4 already runs
-- Steps 2 to 3, create the property and get the Measurement ID
-- Steps 4 to 6, wire the conversion (Path A with GTM, Path B without)
-- Steps 7 to 8, mark the key event and verify in DebugView
-- Steps 9 to 10, import the key event into Google Ads, then Verification and Common failures
+**Conteúdo**
+- Passo 1, verificar se o GA4 já roda
+- Passos 2 a 3, criar a propriedade e obter o Measurement ID
+- Passos 4 a 6, ligar a conversão (Caminho A com GTM, Caminho B sem)
+- Passos 7 a 8, marcar o key event e verificar no DebugView
+- Passos 9 a 10, importar o key event para o Google Ads, depois Verificação e Falhas comuns
 
-### Setup
+### Configuração
 
-**Step 1 - Check whether GA4 already runs on the site**
-- **Goal.** Avoid creating a duplicate property or double-installing the tag.
-- **Do this.** Fetch or view the site's page source and search for `G-` inside a `googletagmanager.com/gtag/js?id=G-` script, a `gtag('config', 'G-` call, or a `GTM-` container (GTM may be loading GA4 internally). If you cannot check the source, ask the user whether they see website data in analytics.google.com.
-- **Expect to see.** Either a G- Measurement ID (GA4 runs, skip to Step 4) or nothing (continue to Step 2). Note whether GTM is present, that decides Path A vs Path B later.
-- **On error.** A `G-` string alone can be a false match. Confirm it sits inside a gtag script or config call. If GTM is present, the GA4 tag may live inside the container even though nothing shows in the page source.
+**Passo 1 - Verifique se o GA4 já roda no site**
+- **Objetivo.** Evitar criar uma propriedade duplicada ou instalar a tag em dobro.
+- **Faça isto.** Busque ou veja o código-fonte da página do site e procure por `G-` dentro de um script `googletagmanager.com/gtag/js?id=G-`, uma chamada `gtag('config', 'G-` ou um contêiner `GTM-` (o GTM pode estar carregando o GA4 internamente). Se você não consegue checar o código-fonte, pergunte ao usuário se ele vê dados do site em analytics.google.com.
+- **Espere ver.** Ou um Measurement ID G- (o GA4 roda, pule para o Passo 4) ou nada (continue no Passo 2). Anote se o GTM está presente, isso decide o Caminho A vs. Caminho B adiante.
+- **Em caso de erro.** Uma string `G-` sozinha pode ser um falso positivo. Confirme que ela está dentro de um script gtag ou de uma chamada config. Se o GTM está presente, a tag do GA4 pode morar dentro do contêiner mesmo que nada apareça no código-fonte da página.
 
-**Step 2 - Create the property (skip if GA4 already runs)**
-- **Goal.** Get a GA4 property that will hold the site's data.
-- **Do this.** Ask the user to sign in at analytics.google.com, click Admin (bottom left), then Create, then Property. Have them enter a property name, reporting time zone, and currency, click Next through the business questions, then Create.
-- **Expect to see.** A setup flow that moves straight into choosing a platform for data collection.
-- **On error.** No Create button means their account lacks editor access at the account level, someone with admin rights must do this. If they land in an old Universal Analytics screen, they are in the wrong account.
+**Passo 2 - Crie a propriedade (pule se o GA4 já roda)**
+- **Objetivo.** Obter uma propriedade GA4 que guardará os dados do site.
+- **Faça isto.** Peça ao usuário que entre em analytics.google.com, clique em Admin (canto inferior esquerdo), depois Create, depois Property. Peça que informe nome da propriedade, fuso horário dos relatórios e moeda, avance pelas perguntas sobre o negócio com Next e depois Create.
+- **Espere ver.** Um fluxo de configuração que segue direto para a escolha de uma plataforma de coleta de dados.
+- **Em caso de erro.** Sem o botão Create significa que a conta dele não tem acesso de editor no nível da conta, alguém com direitos de administrador precisa fazer isso. Se ele cair numa tela antiga do Universal Analytics, está na conta errada.
 
-**Step 3 - Add a web data stream and grab the Measurement ID**
-- **Goal.** Get the G- Measurement ID that all tagging references.
-- **Do this.** In Admin, under Data collection and modification, click Data streams, then Add stream, then Web. Enter the site URL and a stream name, then Create stream. Have the user read back the Measurement ID from the Stream details panel.
-- **Expect to see.** A Measurement ID starting with G-, for example G-ABC123XYZ.
-- **On error.** If the ID starts with AW- or GTM-, they copied the wrong thing, ask for the value labeled exactly "Measurement ID" on the web stream's details page.
+**Passo 3 - Adicione um fluxo de dados web e pegue o Measurement ID**
+- **Objetivo.** Obter o Measurement ID G- ao qual todo o tagging faz referência.
+- **Faça isto.** Em Admin, em Data collection and modification, clique em Data streams, depois Add stream, depois Web. Informe a URL do site e um nome de fluxo e clique em Create stream. Peça ao usuário que leia de volta o Measurement ID no painel Stream details.
+- **Espere ver.** Um Measurement ID começando com G-, por exemplo G-ABC123XYZ.
+- **Em caso de erro.** Se o ID começa com AW- ou GTM-, ele copiou a coisa errada; peça o valor rotulado exatamente como "Measurement ID" na página de detalhes do fluxo web.
 
-### Wire the conversion
+### Ligue a conversão
 
-Pick 1 path. Path A when the site runs Google Tag Manager, Path B when it does not. Never both, that double counts.
+Escolha 1 caminho. Caminho A quando o site roda o Google Tag Manager, Caminho B quando não roda. Nunca os dois: isso conta em dobro.
 
-**Step 4 (Path A): Build and import the GTM file**
-- **Goal.** Add a detection tag for the tool plus a GA4 event tag that sends `generate_lead` when the tool's event fires.
-- **Do this.** From the repo root run, substituting the tool key from `../assets/gtm-recipes/event-map.json`. `python3 ../scripts/build_recipe.py --tool {tool} --send ga4 --measurement-id G-XXXXXXXXXX -o import-me.json` (add `--event-name` only if the account wants a name other than the default `generate_lead`). Then in GTM click Admin, then Import Container, choose the file, pick the Existing workspace, choose Merge, then Rename conflicting tags, triggers, and variables, and Confirm. If the property is brand new and nothing loads GA4 yet, also add the base tag in GTM (Tags, New, Google tag, enter the G- ID, fire on Initialization, All Pages).
-- **Expect to see.** The import preview lists the added tags and 1 trigger, no deletions.
-- **On error.** "measurement ID should start with G-" means an AW- or GTM- ID was passed. Deletions in the import preview mean Overwrite was picked instead of Merge, cancel and redo.
+**Passo 4 (Caminho A): Construa e importe o arquivo do GTM**
+- **Objetivo.** Adicionar uma tag de detecção para a ferramenta mais uma tag de evento do GA4 que envia `generate_lead` quando o evento da ferramenta dispara.
+- **Faça isto.** A partir da raiz do repositório, rode o comando a seguir, substituindo a chave da ferramenta de `../assets/gtm-recipes/event-map.json`. `python3 ../scripts/build_recipe.py --tool {tool} --send ga4 --measurement-id G-XXXXXXXXXX -o import-me.json` (adicione `--event-name` apenas se a conta quiser um nome diferente do padrão `generate_lead`). Depois, no GTM, clique em Admin, depois Import Container, escolha o arquivo, selecione o workspace Existing, escolha Merge, depois Rename conflicting tags, triggers, and variables, e Confirm. Se a propriedade é nova e nada carrega o GA4 ainda, adicione também a tag base no GTM (Tags, New, Google tag, informe o ID G-, dispare em Initialization, All Pages).
+- **Espere ver.** A prévia da importação lista as tags adicionadas e 1 gatilho, sem exclusões.
+- **Em caso de erro.** "measurement ID should start with G-" significa que um ID AW- ou GTM- foi passado. Exclusões na prévia da importação significam que Overwrite foi escolhido em vez de Merge; cancele e refaça.
 
-**Step 5 (Path A): Preview, test, publish**
-- **Goal.** Prove the GA4 event fires on a real submission before going live.
-- **Do this.** Click Preview in GTM, connect to the page carrying the form, submit a test entry (ask the user before submitting on production). Confirm the tool's detection event (for example `gravity_form_submitted`, the canonical names live in `../assets/gtm-recipes/event-map.json` and `../assets/snippets/README.md`) appears and the GA4 event tag fired on it. Then Submit and Publish.
-- **Expect to see.** The detection event exactly once per submission, and the GA4 event tag marked Fired.
-- **On error.** No detection event means the wrong tool key or a form inside a cross-domain iframe, recheck `../assets/snippets/README.md`. The event firing twice means the detection code is installed twice (site head plus GTM), remove one.
+**Passo 5 (Caminho A): Preview, teste e publicação**
+- **Objetivo.** Provar que o evento do GA4 dispara num envio real antes de ir ao ar.
+- **Faça isto.** Clique em Preview no GTM, conecte-se à página que tem o formulário, envie uma entrada de teste (pergunte ao usuário antes de enviar em produção). Confirme que o evento de detecção da ferramenta (por exemplo `gravity_form_submitted`; os nomes canônicos estão em `../assets/gtm-recipes/event-map.json` e `../assets/snippets/README.md`) aparece e que a tag de evento do GA4 disparou nele. Depois Submit e Publish.
+- **Espere ver.** O evento de detecção exatamente uma vez por envio e a tag de evento do GA4 marcada como Fired.
+- **Em caso de erro.** Nenhum evento de detecção significa a chave de ferramenta errada ou um formulário dentro de um iframe entre domínios; confira de novo `../assets/snippets/README.md`. O evento disparando duas vezes significa que o código de detecção está instalado duas vezes (head do site mais GTM); remova um.
 
-**Step 6 (Path B): Paste the snippet and the gtag listener**
-- **Goal.** Same outcome without GTM, using the platform's custom code setting.
-- **Do this.** Paste the matching `../assets/snippets/{tool}.js` file inside a `<script>` tag in the site's `<head>`, then add the code below. Replace `G-XXXXXXXXXX` with the Measurement ID and `TOOL_EVENT_NAME` with the canonical event name. Skip the first block if GA4 already loads on the site.
+**Passo 6 (Caminho B): Cole o snippet e o listener do gtag**
+- **Objetivo.** O mesmo resultado sem o GTM, usando a configuração de código personalizado da plataforma.
+- **Faça isto.** Cole o arquivo `../assets/snippets/{tool}.js` correspondente dentro de uma tag `<script>` no `<head>` do site e depois adicione o código abaixo. Substitua `G-XXXXXXXXXX` pelo Measurement ID e `TOOL_EVENT_NAME` pelo nome canônico do evento. Pule o primeiro bloco se o GA4 já carrega no site.
 
 ```html
-<!-- Google tag (gtag.js). Skip if GA4 already loads on this site -->
+<!-- Google tag (gtag.js). Pule se o GA4 já carrega neste site -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -347,7 +347,7 @@ Pick 1 path. Path A when the site runs Google Tag Manager, Path B when it does n
   gtag('config', 'G-XXXXXXXXXX');
 </script>
 
-<!-- Listener. Sends generate_lead when the detection event is pushed -->
+<!-- Listener. Envia generate_lead quando o evento de detecção é enviado -->
 <script>
   (function () {
     window.dataLayer = window.dataLayer || [];
@@ -363,62 +363,62 @@ Pick 1 path. Path A when the site runs Google Tag Manager, Path B when it does n
 </script>
 ```
 
-- **Expect to see.** On a test submission, the browser's Network tab shows a request to google-analytics.com containing `en=generate_lead`.
-- **On error.** No request usually means a placeholder was left unreplaced or the event name does not exactly match the canonical name. If the page also runs GTM, stop, this is a Path A site and running both paths double counts.
+- **Espere ver.** Num envio de teste, a aba Network do navegador mostra uma requisição para google-analytics.com contendo `en=generate_lead`.
+- **Em caso de erro.** Nenhuma requisição geralmente significa que um placeholder ficou sem substituir ou que o nome do evento não corresponde exatamente ao nome canônico. Se a página também roda o GTM, pare: este é um site de Caminho A, e rodar os dois caminhos conta em dobro.
 
-**Step 7 - Mark generate_lead as a key event**
-- **Goal.** Tell GA4 this event is the one that matters, which also makes it importable into Google Ads.
-- **Do this.** Send 1 test submission first so the event exists. Then ask the user to open Admin, then under Data display click Events, find `generate_lead` in the table, and switch on the "Mark as key event" toggle. The event can take up to 24 hours to appear in this table (DebugView in Step 8 shows it within seconds, so use that to confirm firing in the meantime).
-- **Expect to see.** The toggle on, and `generate_lead` listed under Admin, Data display, Key events.
-- **On error.** Event not in the table yet means processing lag, wait up to 24 hours. If it never appears, the tag is not firing, go back to Step 5 or 6.
+**Passo 7 - Marque generate_lead como key event**
+- **Objetivo.** Dizer ao GA4 que este é o evento que importa, o que também o torna importável para o Google Ads.
+- **Faça isto.** Envie primeiro 1 envio de teste para que o evento exista. Depois peça ao usuário que abra Admin, depois, em Data display, clique em Events, encontre `generate_lead` na tabela e ative o toggle "Mark as key event". O evento pode levar até 24 horas para aparecer nesta tabela (o DebugView do Passo 8 o mostra em segundos, então use-o para confirmar o disparo enquanto isso).
+- **Espere ver.** O toggle ativado e `generate_lead` listado em Admin, Data display, Key events.
+- **Em caso de erro.** O evento ainda não estar na tabela significa atraso de processamento; espere até 24 horas. Se nunca aparecer, a tag não está disparando; volte ao Passo 5 ou 6.
 
-**Step 8 - Verify in DebugView**
-- **Goal.** Watch the event arrive in GA4 in real time.
-- **Do this.** Enable debug mode by opening tagassistant.google.com and connecting it to the site (GTM Preview mode also enables it automatically). Then have the user open Admin, then under Data display click DebugView, pick the debug device in the top left, and submit a test on the site.
-- **Expect to see.** `generate_lead` appears in the event stream within seconds of the submission.
-- **On error.** An empty DebugView means debug mode is not active on the browser doing the testing, or an ad blocker is eating the hits, retry in a clean profile. Events in DebugView but never in reports points to a consent or filtering problem, see `discrepancies.md`.
+**Passo 8 - Verifique no DebugView**
+- **Objetivo.** Ver o evento chegar ao GA4 em tempo real.
+- **Faça isto.** Ative o modo de depuração abrindo tagassistant.google.com e conectando-o ao site (o modo Preview do GTM também o ativa automaticamente). Depois peça ao usuário que abra Admin, depois, em Data display, clique em DebugView, escolha o dispositivo de depuração no canto superior esquerdo e envie um teste no site.
+- **Espere ver.** `generate_lead` aparece no fluxo de eventos em segundos após o envio.
+- **Em caso de erro.** Um DebugView vazio significa que o modo de depuração não está ativo no navegador que faz o teste, ou que um bloqueador de anúncios está engolindo os hits; tente de novo num perfil limpo. Eventos no DebugView mas nunca nos relatórios apontam para um problema de consentimento ou de filtragem; veja `discrepancies.md`.
 
-### Importing the key event into Google Ads
+### Importando o key event para o Google Ads
 
-This is sensible only when there is no direct Google Ads conversion tag on the site (Path A or B in `google-ads.md` Part A). A direct Ads tag is faster and more complete, imports arrive 1 to 3 days stale.
+Isto só faz sentido quando não há uma tag de conversão direta do Google Ads no site (Caminho A ou B em `google-ads.md`, Parte A). Uma tag direta do Ads é mais rápida e mais completa; as importações chegam com 1 a 3 dias de atraso.
 
-**Step 9 - Link GA4 and Google Ads**
-- **Goal.** Give Google Ads permission to see the property's key events.
-- **Do this.** Ask the user to open GA4 Admin, then under Product links click Google Ads links, then Link, and choose their Google Ads account. They need editor rights on the GA4 property and admin access in Google Ads. Also confirm auto-tagging is on in Google Ads (Admin icon, Account settings, Auto-tagging).
-- **Expect to see.** The Ads account listed under Google Ads links.
-- **On error.** No accounts offered means the same Google login does not have admin access to the Ads account, link from a login that has both.
+**Passo 9 - Vincule o GA4 e o Google Ads**
+- **Objetivo.** Dar ao Google Ads permissão para ver os key events da propriedade.
+- **Faça isto.** Peça ao usuário que abra o Admin do GA4, depois, em Product links, clique em Google Ads links, depois Link, e escolha a conta do Google Ads. Ele precisa de direitos de editor na propriedade do GA4 e de acesso de administrador no Google Ads. Confirme também que o auto-tagging está ativado no Google Ads (ícone Admin, Account settings, Auto-tagging).
+- **Espere ver.** A conta do Ads listada em Google Ads links.
+- **Em caso de erro.** Nenhuma conta oferecida significa que o mesmo login do Google não tem acesso de administrador à conta do Ads; vincule a partir de um login que tenha ambos.
 
-**Step 10 - Import the key event in Google Ads**
-- **Goal.** Create a Google Ads conversion based on the GA4 key event.
-- **Do this.** Ask the user to open Google Ads, click the Goals icon, then Conversions, then Summary, then + Create conversion action (older accounts show + New conversion action), choose Import, then Google Analytics 4 properties, then Web, then Continue. Select `generate_lead` and click Import and continue. Google's docs also offer this flow from inside GA4 under Advertising, Conversion management.
-- **Expect to see.** A new conversion action in the Ads Summary table sourced from Google Analytics.
-- **On error.** The key event not listed means Step 7 or Step 9 is incomplete, or the event is under 24 hours old. Data taking days to appear is normal, imports lag 1 to 3 days.
+**Passo 10 - Importe o key event no Google Ads**
+- **Objetivo.** Criar uma conversão no Google Ads com base no key event do GA4.
+- **Faça isto.** Peça ao usuário que abra o Google Ads, clique no ícone Goals, depois Conversions, depois Summary, depois + Create conversion action (contas mais antigas mostram + New conversion action), escolha Import, depois Google Analytics 4 properties, depois Web, depois Continue. Selecione `generate_lead` e clique em Import and continue. A documentação do Google também oferece esse fluxo de dentro do GA4, em Advertising, Conversion management.
+- **Espere ver.** Uma nova ação de conversão na tabela Summary do Ads, com fonte Google Analytics.
+- **Em caso de erro.** O key event não aparecer na lista significa que o Passo 7 ou o Passo 9 está incompleto, ou que o evento tem menos de 24 horas. Os dados levarem dias para aparecer é normal; as importações atrasam de 1 a 3 dias.
 
-**The double-counting trap.** Never leave both an Ads website conversion action AND an imported GA4 key event set as Primary for the same real-world action. Bidding then counts every lead twice. Google usually auto-marks the import as Secondary when it detects the overlap, but verify it in the Summary table. If both exist, keep the direct Ads tag as Primary and the import as Secondary. Details in `google-ads.md` and `discrepancies.md`.
+**A armadilha da contagem em dobro.** Nunca deixe ao mesmo tempo uma ação de conversão de site do Ads E um key event importado do GA4 como Primários para a mesma ação do mundo real. Os lances passam então a contar cada lead duas vezes. O Google geralmente marca a importação como Secundária automaticamente quando detecta a sobreposição, mas confirme na tabela Summary. Se ambos existem, mantenha a tag direta do Ads como Primária e a importação como Secundária. Detalhes em `google-ads.md` e `discrepancies.md`.
 
-### Verification
+### Verificação
 
-Observable checks only:
+Apenas checagens observáveis:
 
-1. **DebugView.** `generate_lead` appears within seconds of a test submission (Step 8).
-2. **Realtime.** Reports, Realtime shows the event within a few minutes without debug mode.
-3. **Next day.** The event shows counts in Admin, Data display, Key events, and in Reports, Engagement, Events. GA4 processing takes 24 to 48 hours, so never judge same-day numbers.
-4. **Set expectations.** Even a perfect browser-side setup misses typically 10–30% (depending on audience) of conversions to ad blockers, Safari cookie limits, and cross-device journeys the browser can't connect back to the ad click. And GA4 will never exactly match Google Ads, that is normal. Both are covered in `discrepancies.md`.
+1. **DebugView.** `generate_lead` aparece em segundos após um envio de teste (Passo 8).
+2. **Realtime.** Reports, Realtime mostra o evento em poucos minutos sem o modo de depuração.
+3. **No dia seguinte.** O evento mostra contagens em Admin, Data display, Key events e em Reports, Engagement, Events. O processamento do GA4 leva de 24 a 48 horas, então nunca julgue números do mesmo dia.
+4. **Defina expectativas.** Mesmo uma configuração do lado do navegador perfeita perde tipicamente 10–30% (dependendo do público) das conversões para bloqueadores de anúncios, limites de cookie do Safari e jornadas entre dispositivos que o navegador não consegue ligar de volta ao clique do anúncio. E o GA4 nunca vai bater exatamente com o Google Ads; isso é normal. Ambos são tratados em `discrepancies.md`.
 
-### Common failures
+### Falhas comuns
 
-For "GA4 and Google Ads don't match" questions and any silent undercounting, work through `discrepancies.md`. For problems on the Ads side of an import (statuses, Primary vs Secondary, attribution), use `google-ads.md`.
+Para perguntas do tipo "o GA4 e o Google Ads não batem" e qualquer subcontagem silenciosa, percorra `discrepancies.md`. Para problemas do lado do Ads numa importação (status, Primária vs. Secundária, atribuição), use `google-ads.md`.
 
-## Validating what you installed
+## Validando o que você instalou
 
-The quick first-pass checklist, the full evidence procedure, and the report format live in `audit-playbook.md`; the fired-versus-arrived discipline and per-platform fast feedback surfaces are in `SKILL.md` under Verification discipline. Do not close a setup without them.
+A checklist rápida de primeira passada, o procedimento completo de evidências e o formato do relatório estão em `audit-playbook.md`; a disciplina de disparou-versus-chegou e as superfícies de feedback rápido por plataforma estão em `SKILL.md`, em Disciplina de verificação. Não encerre uma configuração sem elas.
 
-### Debugging tools
+### Ferramentas de depuração
 
-| Platform | Tool |
+| Plataforma | Ferramenta |
 |----------|------|
-| Google | Google Tag Assistant, Chrome DevTools Network tab |
-| Meta | Meta Ads Data Advisor (formerly Pixel Helper) Chrome extension, Events Manager Test Events |
-| LinkedIn | The Insight Tag's status in Campaign Manager (Active can take up to 24 hours) and the browser Network tab (a request to ads.linkedin.com returning 302) |
-| TikTok | TikTok Pixel Helper (Chrome extension), Events Manager |
-| All | GTM Preview Mode (if using Google Tag Manager) |
+| Google | Google Tag Assistant, aba Network do Chrome DevTools |
+| Meta | Extensão do Chrome Meta Ads Data Advisor (antes Pixel Helper), Test Events do Events Manager |
+| LinkedIn | O status da Insight Tag no Campaign Manager (Active pode levar até 24 horas) e a aba Network do navegador (uma requisição a ads.linkedin.com retornando 302) |
+| TikTok | TikTok Pixel Helper (extensão do Chrome), Events Manager |
+| Todas | GTM Preview Mode (se estiver usando o Google Tag Manager) |

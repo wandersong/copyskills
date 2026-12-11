@@ -1,366 +1,366 @@
-# The 139 Marketing Ideas
+# As 139 Ideias de Marketing
 
-Complete list of proven marketing approaches organized by category.
+Lista completa de abordagens de marketing comprovadas, organizadas por categoria.
 
-## Contents
-- Content & SEO (1-10)
-- Competitor & Comparison (11-13)
-- Free Tools & Engineering (14-22)
-- Paid Advertising (23-34)
-- Social Media & Community (35-44)
-- Email Marketing (45-53)
-- Partnerships & Programs (54-64)
-- Events & Speaking (65-72)
-- PR & Media (73-76)
-- Launches & Promotions (77-86)
+## Conteúdo
+- Conteúdo e SEO (1-10)
+- Concorrentes e Comparações (11-13)
+- Ferramentas Gratuitas e Engenharia (14-22)
+- Publicidade Paga (23-34)
+- Redes Sociais e Comunidade (35-44)
+- E-mail Marketing (45-53)
+- Parcerias e Programas (54-64)
+- Eventos e Palestras (65-72)
+- PR e Mídia (73-76)
+- Lançamentos e Promoções (77-86)
 - Product-Led Growth (87-96)
-- Content Formats (97-109)
-- Unconventional & Creative (110-122)
-- Platforms & Marketplaces (123-130)
-- International & Localization (131-132)
-- Developer & Technical (133-136)
-- Audience-Specific (137-139)
+- Formatos de Conteúdo (97-109)
+- Não Convencionais e Criativas (110-122)
+- Plataformas e Marketplaces (123-130)
+- Internacional e Localização (131-132)
+- Desenvolvedores e Técnicas (133-136)
+- Específicas de Público (137-139)
 
-## Content & SEO (1-10)
+## Conteúdo e SEO (1-10)
 
-1. **Easy Keyword Ranking** - Target low-competition keywords where you can rank quickly. Find terms competitors overlook—niche variations, long-tail queries, emerging topics.
+1. **Ranqueamento Fácil de Palavras-Chave (Easy Keyword Ranking)** - Mire palavras-chave de baixa concorrência em que você consiga ranquear rápido. Encontre termos que os concorrentes ignoram — variações de nicho, buscas de cauda longa, temas emergentes.
 
-2. **SEO Audit** - Conduct comprehensive technical SEO audits of your own site and share findings publicly. Document fixes and improvements to build authority.
+2. **Auditoria de SEO (SEO Audit)** - Faça auditorias técnicas de SEO completas do seu próprio site e compartilhe os achados publicamente. Documente correções e melhorias para construir autoridade.
 
-3. **Glossary Marketing** - Create comprehensive glossaries defining industry terms. Each term becomes an SEO-optimized page targeting "what is X" searches.
+3. **Marketing de Glossário (Glossary Marketing)** - Crie glossários abrangentes que definam termos do setor. Cada termo vira uma página otimizada para SEO, mirando buscas do tipo "o que é X".
 
-4. **Programmatic SEO** - Build template-driven pages at scale targeting keyword patterns. Location pages, comparison pages, integration pages—any pattern with search volume.
+4. **SEO Programático (Programmatic SEO)** - Construa páginas orientadas por template, em escala, mirando padrões de palavras-chave. Páginas de localização, de comparação, de integração — qualquer padrão com volume de busca.
 
-5. **Content Repurposing** - Transform one piece of content into multiple formats. Blog post becomes Twitter thread, YouTube video, podcast episode, infographic.
+5. **Reaproveitamento de Conteúdo (Content Repurposing)** - Transforme um conteúdo em vários formatos. O post de blog vira thread no Twitter, vídeo no YouTube, episódio de podcast, infográfico.
 
-6. **Proprietary Data Content** - Leverage unique data from your product to create original research and reports. Data competitors can't replicate creates linkable assets.
+6. **Conteúdo com Dados Proprietários (Proprietary Data Content)** - Use dados únicos do seu produto para criar pesquisas e relatórios originais. Dados que os concorrentes não conseguem replicar criam ativos linkáveis.
 
-7. **Internal Linking** - Strategic internal linking distributes authority and improves crawlability. Build topical clusters connecting related content.
+7. **Links Internos (Internal Linking)** - Links internos estratégicos distribuem autoridade e melhoram o rastreamento. Construa clusters temáticos conectando conteúdos relacionados.
 
-8. **Content Refreshing** - Regularly update existing content with fresh data, examples, and insights. Refreshed content often outperforms new content.
+8. **Atualização de Conteúdo (Content Refreshing)** - Atualize regularmente o conteúdo existente com dados, exemplos e insights novos. Conteúdo atualizado muitas vezes supera conteúdo novo.
 
-9. **Knowledge Base SEO** - Optimize help documentation for search. Support articles targeting problem-solution queries capture users actively seeking solutions.
+9. **SEO de Base de Conhecimento (Knowledge Base SEO)** - Otimize a documentação de ajuda para busca. Artigos de suporte mirando buscas de problema-solução captam usuários que procuram ativamente uma solução.
 
-10. **Parasite SEO** - Publish content on high-authority platforms (Medium, LinkedIn, Substack) that rank faster than your own domain.
-
----
-
-## Competitor & Comparison (11-13)
-
-11. **Competitor Comparison Pages** - Create detailed comparison pages positioning your product against competitors. "[Your Product] vs [Competitor]" pages capture high-intent searchers.
-
-12. **Marketing Jiu-Jitsu** - Turn competitor weaknesses into your strengths. When competitors raise prices, launch affordability campaigns.
-
-13. **Competitive Ad Research** - Study competitor advertising through tools like SpyFu or Facebook Ad Library. Learn what messaging resonates.
+10. **Parasite SEO** - Publique conteúdo em plataformas de alta autoridade (Medium, LinkedIn, Substack), que ranqueiam mais rápido que o seu próprio domínio.
 
 ---
 
-## Free Tools & Engineering (14-22)
+## Concorrentes e Comparações (11-13)
 
-14. **Side Projects as Marketing** - Build small, useful tools related to your main product. Side projects attract users who may later convert.
+11. **Páginas de Comparação com Concorrentes (Competitor Comparison Pages)** - Crie páginas de comparação detalhadas posicionando o seu produto contra os concorrentes. Páginas "[Seu Produto] vs [Concorrente]" captam buscadores de alta intenção.
 
-15. **Engineering as Marketing** - Build free tools that solve real problems. Calculators, analyzers, generators—useful utilities that naturally lead to your paid product.
+12. **Jiu-Jitsu de Marketing (Marketing Jiu-Jitsu)** - Transforme as fraquezas dos concorrentes em seus pontos fortes. Quando os concorrentes aumentam os preços, lance campanhas de acessibilidade.
 
-16. **Importers as Marketing** - Build import tools for competitor data. "Import from [Competitor]" reduces switching friction.
-
-17. **Quiz Marketing** - Create interactive quizzes that engage users while qualifying leads. Personality quizzes, assessments, and diagnostic tools generate shares.
-
-18. **Calculator Marketing** - Build calculators solving real problems—ROI calculators, pricing estimators, savings tools. Calculators attract links and rank well.
-
-19. **Chrome Extensions** - Create browser extensions providing standalone value. Chrome Web Store becomes another distribution channel.
-
-20. **Microsites** - Build focused microsites for specific campaigns, products, or audiences. Dedicated domains can rank faster.
-
-21. **Scanners** - Build free scanning tools that audit or analyze something. Website scanners, security checkers, performance analyzers.
-
-22. **Public APIs** - Open APIs enable developers to build on your platform, creating an ecosystem.
+13. **Pesquisa de Anúncios dos Concorrentes (Competitive Ad Research)** - Estude a publicidade dos concorrentes com ferramentas como SpyFu ou a Biblioteca de Anúncios do Facebook. Aprenda quais mensagens ressoam.
 
 ---
 
-## Paid Advertising (23-34)
+## Ferramentas Gratuitas e Engenharia (14-22)
 
-23. **Podcast Advertising** - Sponsor relevant podcasts to reach engaged audiences. Host-read ads perform especially well.
+14. **Side Projects como Marketing (Side Projects as Marketing)** - Construa ferramentas pequenas e úteis relacionadas ao seu produto principal. Side projects atraem usuários que podem converter depois.
 
-24. **Pre-targeting Ads** - Show awareness ads before launching direct response campaigns. Warm audiences convert better.
+15. **Engineering as Marketing** - Construa ferramentas gratuitas que resolvam problemas reais. Calculadoras, analisadores, geradores — utilitários úteis que levam naturalmente ao seu produto pago.
 
-25. **Facebook Ads** - Meta's detailed targeting reaches specific audiences. Test creative variations and leverage retargeting.
+16. **Importadores como Marketing (Importers as Marketing)** - Construa ferramentas de importação dos dados de concorrentes. "Importar do [Concorrente]" reduz o atrito de troca.
 
-26. **Instagram Ads** - Visual-first advertising for products with strong imagery. Stories and Reels ads capture attention.
+17. **Marketing de Quiz (Quiz Marketing)** - Crie quizzes interativos que engajam os usuários enquanto qualificam leads. Quizzes de personalidade, avaliações e ferramentas de diagnóstico geram compartilhamentos.
 
-27. **Twitter Ads** - Reach engaged professionals discussing industry topics. Promoted tweets and follower campaigns.
+18. **Marketing de Calculadoras (Calculator Marketing)** - Construa calculadoras que resolvam problemas reais — calculadoras de ROI, estimadores de preço, ferramentas de economia. Calculadoras atraem links e ranqueiam bem.
 
-28. **LinkedIn Ads** - Target by job title, company size, and industry. Premium CPMs justified by B2B purchase intent.
+19. **Extensões do Chrome (Chrome Extensions)** - Crie extensões de navegador que ofereçam valor por conta própria. A Chrome Web Store vira mais um canal de distribuição.
 
-29. **Reddit Ads** - Reach passionate communities with authentic messaging. Transparency wins on Reddit.
+20. **Microsites** - Construa microsites focados em campanhas, produtos ou públicos específicos. Domínios dedicados podem ranquear mais rápido.
 
-30. **Quora Ads** - Target users actively asking questions your product answers. Intent-rich environment.
+21. **Scanners** - Construa ferramentas gratuitas de varredura que auditem ou analisem algo. Scanners de sites, verificadores de segurança, analisadores de performance.
 
-31. **Google Ads** - Capture high-intent search queries. Brand terms, competitor terms, and category terms.
-
-32. **YouTube Ads** - Video ads with detailed targeting. Pre-roll and discovery ads reach users consuming related content.
-
-33. **Cross-Platform Retargeting** - Follow users across platforms with consistent messaging.
-
-34. **Click-to-Messenger Ads** - Ads that open direct conversations rather than landing pages.
+22. **APIs Públicas (Public APIs)** - APIs abertas permitem que desenvolvedores construam sobre a sua plataforma, criando um ecossistema.
 
 ---
 
-## Social Media & Community (35-44)
+## Publicidade Paga (23-34)
 
-35. **Community Marketing** - Build and nurture communities around your product. Slack groups, Discord servers, Facebook groups.
+23. **Anúncios em Podcasts (Podcast Advertising)** - Patrocine podcasts relevantes para alcançar audiências engajadas. Anúncios lidos pelo apresentador performam especialmente bem.
 
-36. **Quora Marketing** - Answer relevant questions with genuine expertise. Include product mentions where naturally appropriate.
+24. **Anúncios de Pré-segmentação (Pre-targeting Ads)** - Exiba anúncios de awareness antes de lançar campanhas de resposta direta. Audiências aquecidas convertem melhor.
 
-37. **Reddit Keyword Research** - Mine Reddit for real language your audience uses. Discover pain points and desires.
+25. **Anúncios no Facebook (Facebook Ads)** - A segmentação detalhada da Meta alcança públicos específicos. Teste variações de criativos e aproveite o retargeting.
 
-38. **Reddit Marketing** - Participate authentically in relevant subreddits. Provide value first.
+26. **Anúncios no Instagram (Instagram Ads)** - Publicidade visual para produtos com imagens fortes. Anúncios em Stories e Reels captam atenção.
 
-39. **LinkedIn Audience** - Build personal brands on LinkedIn for B2B reach. Thought leadership builds authority.
+27. **Anúncios no Twitter (Twitter Ads)** - Alcance profissionais engajados discutindo temas do setor. Tweets promovidos e campanhas de seguidores.
 
-40. **Instagram Audience** - Visual storytelling for products with strong aesthetics. Behind-the-scenes and user stories.
+28. **Anúncios no LinkedIn (LinkedIn Ads)** - Segmente por cargo, porte da empresa e setor. CPMs premium justificados pela intenção de compra B2B.
 
-41. **X Audience** - Build presence on X/Twitter through consistent value. Threads and insights grow followings.
+29. **Anúncios no Reddit (Reddit Ads)** - Alcance comunidades apaixonadas com mensagens autênticas. No Reddit, a transparência vence.
 
-42. **Short Form Video** - TikTok, Reels, and Shorts reach new audiences with snackable content.
+30. **Anúncios no Quora (Quora Ads)** - Mire usuários que estão ativamente fazendo perguntas que o seu produto responde. Ambiente rico em intenção.
 
-43. **Engagement Pods** - Coordinate with peers to boost each other's content engagement.
+31. **Google Ads** - Capte buscas de alta intenção. Termos de marca, de concorrentes e de categoria.
 
-44. **Comment Marketing** - Thoughtful comments on relevant content build visibility.
+32. **Anúncios no YouTube (YouTube Ads)** - Anúncios em vídeo com segmentação detalhada. Anúncios pre-roll e de descoberta alcançam usuários que consomem conteúdo relacionado.
 
----
+33. **Retargeting entre Plataformas (Cross-Platform Retargeting)** - Acompanhe os usuários entre plataformas com mensagens consistentes.
 
-## Email Marketing (45-53)
-
-45. **Mistake Email Marketing** - Send "oops" emails when something genuinely goes wrong. Authenticity generates engagement.
-
-46. **Reactivation Emails** - Win back churned or inactive users with targeted campaigns.
-
-47. **Founder Welcome Email** - Personal welcome emails from founders create connection.
-
-48. **Dynamic Email Capture** - Smart email capture that adapts to user behavior. Exit intent, scroll depth triggers.
-
-49. **Monthly Newsletters** - Consistent newsletters keep your brand top-of-mind.
-
-50. **Inbox Placement** - Technical email optimization for deliverability. Authentication and list hygiene.
-
-51. **Onboarding Emails** - Guide new users to activation with targeted sequences.
-
-52. **Win-back Emails** - Re-engage churned users with compelling reasons to return.
-
-53. **Trial Reactivation** - Expired trials aren't lost causes. Targeted campaigns can recover them.
+34. **Anúncios Click-to-Messenger (Click-to-Messenger Ads)** - Anúncios que abrem conversas diretas em vez de landing pages.
 
 ---
 
-## Partnerships & Programs (54-64)
+## Redes Sociais e Comunidade (35-44)
 
-54. **Affiliate Discovery Through Backlinks** - Find potential affiliates by analyzing who links to competitors.
+35. **Marketing de Comunidade (Community Marketing)** - Construa e nutra comunidades em torno do seu produto. Grupos no Slack, servidores no Discord, grupos no Facebook.
 
-55. **Influencer Whitelisting** - Run ads through influencer accounts for authentic reach.
+36. **Marketing no Quora (Quora Marketing)** - Responda perguntas relevantes com expertise genuína. Inclua menções ao produto onde forem naturalmente apropriadas.
 
-56. **Reseller Programs** - Enable agencies to resell your product. White-label options create distribution partners.
+37. **Pesquisa de Palavras-Chave no Reddit (Reddit Keyword Research)** - Garimpe o Reddit atrás da linguagem real que o seu público usa. Descubra dores e desejos.
 
-57. **Expert Networks** - Build networks of certified experts who implement your product.
+38. **Marketing no Reddit (Reddit Marketing)** - Participe de forma autêntica em subreddits relevantes. Entregue valor primeiro.
 
-58. **Newsletter Swaps** - Exchange promotional mentions with complementary newsletters.
+39. **Audiência no LinkedIn (LinkedIn Audience)** - Construa marcas pessoais no LinkedIn para alcance B2B. A liderança de pensamento constrói autoridade.
 
-59. **Article Quotes** - Contribute expert quotes to journalists. HARO connects experts with writers.
+40. **Audiência no Instagram (Instagram Audience)** - Storytelling visual para produtos com forte estética. Bastidores e histórias de usuários.
 
-60. **Pixel Sharing** - Partner with complementary companies to share remarketing audiences.
+41. **Audiência no X (X Audience)** - Construa presença no X/Twitter com valor consistente. Threads e insights fazem os seguidores crescerem.
 
-61. **Shared Slack Channels** - Create shared channels with partners and customers.
+42. **Vídeo Curto (Short Form Video)** - TikTok, Reels e Shorts alcançam novos públicos com conteúdo de fácil consumo.
 
-62. **Affiliate Program** - Structured commission programs for referrers.
+43. **Engagement Pods** - Coordene-se com pares para impulsionar o engajamento do conteúdo uns dos outros.
 
-63. **Integration Marketing** - Joint marketing with integration partners.
-
-64. **Community Sponsorship** - Sponsor relevant communities, newsletters, or publications.
+44. **Marketing por Comentários (Comment Marketing)** - Comentários ponderados em conteúdos relevantes constroem visibilidade.
 
 ---
 
-## Events & Speaking (65-72)
+## E-mail Marketing (45-53)
 
-65. **Live Webinars** - Educational webinars demonstrate expertise while generating leads.
+45. **E-mail Marketing do Erro (Mistake Email Marketing)** - Envie e-mails de "ops" quando algo realmente der errado. A autenticidade gera engajamento.
 
-66. **Virtual Summits** - Multi-speaker online events attract audiences through varied perspectives.
+46. **E-mails de Reativação (Reactivation Emails)** - Reconquiste usuários que deram churn ou ficaram inativos com campanhas segmentadas.
 
-67. **Roadshows** - Take your product on the road to meet customers directly.
+47. **E-mail de Boas-Vindas do Fundador (Founder Welcome Email)** - E-mails pessoais de boas-vindas dos fundadores criam conexão.
 
-68. **Local Meetups** - Host or attend local meetups in key markets.
+48. **Captura Dinâmica de E-mail (Dynamic Email Capture)** - Captura inteligente de e-mail que se adapta ao comportamento do usuário. Exit intent, gatilhos por profundidade de scroll.
 
-69. **Meetup Sponsorship** - Sponsor relevant meetups to reach engaged local audiences.
+49. **Newsletters Mensais (Monthly Newsletters)** - Newsletters consistentes mantêm a sua marca na lembrança.
 
-70. **Conference Speaking** - Speak at industry conferences to reach engaged audiences.
+50. **Caixa de Entrada (Inbox Placement)** - Otimização técnica de e-mail para entregabilidade. Autenticação e higiene de lista.
 
-71. **Conferences** - Host your own conference to become the center of your industry.
+51. **E-mails de Onboarding (Onboarding Emails)** - Guie novos usuários até a ativação com sequências segmentadas.
 
-72. **Conference Sponsorship** - Sponsor relevant conferences for brand visibility.
+52. **E-mails de Win-back (Win-back Emails)** - Reengaje usuários que deram churn com motivos convincentes para voltar.
 
----
-
-## PR & Media (73-76)
-
-73. **Media Acquisitions as Marketing** - Acquire newsletters, podcasts, or publications in your space.
-
-74. **Press Coverage** - Pitch newsworthy stories to relevant publications.
-
-75. **Fundraising PR** - Leverage funding announcements for press coverage.
-
-76. **Documentaries** - Create documentary content exploring your industry or customers.
+53. **Reativação de Trial (Trial Reactivation)** - Trials expirados não são causas perdidas. Campanhas segmentadas podem recuperá-los.
 
 ---
 
-## Launches & Promotions (77-86)
+## Parcerias e Programas (54-64)
 
-77. **Black Friday Promotions** - Annual deals create urgency and acquisition spikes.
+54. **Descoberta de Afiliados por Backlinks (Affiliate Discovery Through Backlinks)** - Encontre afiliados em potencial analisando quem linka para os concorrentes.
 
-78. **Product Hunt Launch** - Structured Product Hunt launches reach early adopters.
+55. **Whitelisting de Influenciadores (Influencer Whitelisting)** - Rode anúncios pelas contas de influenciadores para um alcance autêntico.
 
-79. **Early-Access Referrals** - Reward referrals with earlier access during launches.
+56. **Programas de Revenda (Reseller Programs)** - Permita que agências revendam o seu produto. Opções white-label criam parceiros de distribuição.
 
-80. **New Year Promotions** - New Year brings fresh budgets and goal-setting energy.
+57. **Redes de Especialistas (Expert Networks)** - Construa redes de especialistas certificados que implementam o seu produto.
 
-81. **Early Access Pricing** - Launch with discounted early access tiers.
+58. **Troca de Newsletters (Newsletter Swaps)** - Troque menções promocionais com newsletters complementares.
 
-82. **Product Hunt Alternatives** - Launch on BetaList, Launching Next, AlternativeTo.
+59. **Citações em Artigos (Article Quotes)** - Contribua com citações de especialista para jornalistas. O HARO conecta especialistas a redatores.
 
-83. **Twitter Giveaways** - Engagement-boosting giveaways that require follows or retweets.
+60. **Compartilhamento de Pixel (Pixel Sharing)** - Faça parceria com empresas complementares para compartilhar audiências de remarketing.
 
-84. **Giveaways** - Strategic giveaways attract attention and capture leads.
+61. **Canais Compartilhados de Slack (Shared Slack Channels)** - Crie canais compartilhados com parceiros e clientes.
 
-85. **Vacation Giveaways** - Grand prize giveaways generate massive engagement.
+62. **Programa de Afiliados (Affiliate Program)** - Programas estruturados de comissão para quem indica.
 
-86. **Lifetime Deals** - One-time payment deals generate cash and users.
+63. **Marketing de Integração (Integration Marketing)** - Marketing conjunto com parceiros de integração.
+
+64. **Patrocínio de Comunidades (Community Sponsorship)** - Patrocine comunidades, newsletters ou publicações relevantes.
+
+---
+
+## Eventos e Palestras (65-72)
+
+65. **Webinars ao Vivo (Live Webinars)** - Webinars educacionais demonstram expertise enquanto geram leads.
+
+66. **Summits Virtuais (Virtual Summits)** - Eventos online com vários palestrantes atraem audiências por meio de perspectivas variadas.
+
+67. **Roadshows** - Leve o seu produto para a estrada e conheça os clientes diretamente.
+
+68. **Meetups Locais (Local Meetups)** - Organize ou participe de meetups locais em mercados-chave.
+
+69. **Patrocínio de Meetups (Meetup Sponsorship)** - Patrocine meetups relevantes para alcançar audiências locais engajadas.
+
+70. **Palestras em Conferências (Conference Speaking)** - Palestre em conferências do setor para alcançar audiências engajadas.
+
+71. **Conferências (Conferences)** - Organize a sua própria conferência para se tornar o centro do seu setor.
+
+72. **Patrocínio de Conferências (Conference Sponsorship)** - Patrocine conferências relevantes para ganhar visibilidade de marca.
+
+---
+
+## PR e Mídia (73-76)
+
+73. **Aquisições de Mídia como Marketing (Media Acquisitions as Marketing)** - Adquira newsletters, podcasts ou publicações do seu setor.
+
+74. **Cobertura de Imprensa (Press Coverage)** - Proponha histórias noticiáveis a publicações relevantes.
+
+75. **PR de Captação (Fundraising PR)** - Aproveite os anúncios de rodadas de investimento para obter cobertura de imprensa.
+
+76. **Documentários (Documentaries)** - Crie conteúdo documental explorando o seu setor ou os seus clientes.
+
+---
+
+## Lançamentos e Promoções (77-86)
+
+77. **Promoções de Black Friday (Black Friday Promotions)** - Ofertas anuais criam urgência e picos de aquisição.
+
+78. **Lançamento no Product Hunt (Product Hunt Launch)** - Lançamentos estruturados no Product Hunt alcançam os early adopters.
+
+79. **Indicações de Acesso Antecipado (Early-Access Referrals)** - Recompense indicações com acesso mais cedo durante os lançamentos.
+
+80. **Promoções de Ano Novo (New Year Promotions)** - O Ano Novo traz orçamentos renovados e energia de definição de metas.
+
+81. **Preço de Acesso Antecipado (Early Access Pricing)** - Lance com planos de acesso antecipado com desconto.
+
+82. **Alternativas ao Product Hunt (Product Hunt Alternatives)** - Lance no BetaList, Launching Next, AlternativeTo.
+
+83. **Sorteios no Twitter (Twitter Giveaways)** - Sorteios que impulsionam o engajamento exigindo seguir ou retuitar.
+
+84. **Sorteios (Giveaways)** - Sorteios estratégicos atraem atenção e captam leads.
+
+85. **Sorteios de Viagem (Vacation Giveaways)** - Sorteios com grandes prêmios geram um engajamento enorme.
+
+86. **Lifetime Deals** - Ofertas de pagamento único geram caixa e usuários.
 
 ---
 
 ## Product-Led Growth (87-96)
 
-87. **Powered By Marketing** - "Powered by [Your Product]" badges create free impressions.
+87. **Marketing "Powered By" (Powered By Marketing)** - Selos "Powered by [Seu Produto]" criam impressões gratuitas.
 
-88. **Free Migrations** - Offer free migration services from competitors.
+88. **Migrações Gratuitas (Free Migrations)** - Ofereça serviços de migração gratuitos a partir dos concorrentes.
 
-89. **Contract Buyouts** - Pay to exit competitor contracts.
+89. **Compra de Contratos (Contract Buyouts)** - Pague para o cliente sair do contrato com o concorrente.
 
-90. **One-Click Registration** - Minimize signup friction with OAuth options.
+90. **Cadastro com Um Clique (One-Click Registration)** - Minimize o atrito do cadastro com opções de OAuth.
 
-91. **In-App Upsells** - Strategic upgrade prompts within the product experience.
+91. **Upsells Dentro do App (In-App Upsells)** - Avisos estratégicos de upgrade dentro da experiência do produto.
 
-92. **Newsletter Referrals** - Built-in referral programs for newsletters.
+92. **Indicações em Newsletters (Newsletter Referrals)** - Programas de indicação embutidos em newsletters.
 
-93. **Viral Loops** - Product mechanics that naturally encourage sharing.
+93. **Loops Virais (Viral Loops)** - Mecânicas de produto que estimulam naturalmente o compartilhamento.
 
-94. **Offboarding Flows** - Optimize cancellation flows to retain or learn.
+94. **Fluxos de Offboarding (Offboarding Flows)** - Otimize os fluxos de cancelamento para reter ou aprender.
 
-95. **Concierge Setup** - White-glove onboarding for high-value accounts.
+95. **Configuração Concierge (Concierge Setup)** - Onboarding white-glove para contas de alto valor.
 
-96. **Onboarding Optimization** - Continuous improvement of new user experience.
-
----
-
-## Content Formats (97-109)
-
-97. **Playlists as Marketing** - Create Spotify playlists for your audience.
-
-98. **Template Marketing** - Offer free templates users can immediately use.
-
-99. **Graphic Novel Marketing** - Transform complex stories into visual narratives.
-
-100. **Promo Videos** - High-quality promotional videos showcase your product.
-
-101. **Industry Interviews** - Interview customers, experts, and thought leaders.
-
-102. **Social Screenshots** - Design shareable screenshot templates for social proof.
-
-103. **Online Courses** - Educational courses establish authority while generating leads.
-
-104. **Book Marketing** - Author a book establishing expertise in your domain.
-
-105. **Annual Reports** - Publish annual reports showcasing industry data and trends.
-
-106. **End of Year Wraps** - Personalized year-end summaries users want to share.
-
-107. **Podcasts** - Launch a podcast reaching audiences during commutes.
-
-108. **Changelogs** - Public changelogs showcase product momentum.
-
-109. **Public Demos** - Live product demonstrations showing real usage.
+96. **Otimização de Onboarding (Onboarding Optimization)** - Melhoria contínua da experiência do novo usuário.
 
 ---
 
-## Unconventional & Creative (110-122)
+## Formatos de Conteúdo (97-109)
 
-110. **Awards as Marketing** - Create industry awards positioning your brand as tastemaker.
+97. **Playlists como Marketing (Playlists as Marketing)** - Crie playlists no Spotify para o seu público.
 
-111. **Challenges as Marketing** - Launch viral challenges that spread organically.
+98. **Marketing de Templates (Template Marketing)** - Ofereça templates gratuitos que os usuários possam usar imediatamente.
 
-112. **Reality TV Marketing** - Create reality-show style content following real customers.
+99. **Marketing de Graphic Novel (Graphic Novel Marketing)** - Transforme histórias complexas em narrativas visuais.
 
-113. **Controversy as Marketing** - Strategic positioning against industry norms.
+100. **Vídeos Promocionais (Promo Videos)** - Vídeos promocionais de alta qualidade mostram o seu produto.
 
-114. **Moneyball Marketing** - Data-driven marketing finding undervalued channels.
+101. **Entrevistas do Setor (Industry Interviews)** - Entreviste clientes, especialistas e líderes de pensamento.
 
-115. **Curation as Marketing** - Curate valuable resources for your audience.
+102. **Screenshots Sociais (Social Screenshots)** - Desenhe templates de screenshot compartilháveis para prova social.
 
-116. **Grants as Marketing** - Offer grants to customers or community members.
+103. **Cursos Online (Online Courses)** - Cursos educacionais estabelecem autoridade enquanto geram leads.
 
-117. **Product Competitions** - Sponsor competitions using your product.
+104. **Marketing de Livro (Book Marketing)** - Escreva um livro que estabeleça a sua expertise na sua área.
 
-118. **Cameo Marketing** - Use Cameo celebrities for personalized messages.
+105. **Relatórios Anuais (Annual Reports)** - Publique relatórios anuais com dados e tendências do setor.
 
-119. **OOH Advertising** - Out-of-home advertising—billboards, transit ads.
+106. **Retrospectivas do Ano (End of Year Wraps)** - Resumos personalizados de fim de ano que os usuários querem compartilhar.
 
-120. **Marketing Stunts** - Bold, attention-grabbing marketing moments.
+107. **Podcasts** - Lance um podcast que alcance audiências durante o deslocamento.
 
-121. **Guerrilla Marketing** - Unconventional, low-cost marketing in unexpected places. Deep dive: direct-mail 3-rule framework (relevance / relationship / precision), ROI discipline, and a named case library in [guerrilla-marketing.md](guerrilla-marketing.md).
+108. **Changelogs** - Changelogs públicos mostram o ritmo do produto.
 
-122. **Humor Marketing** - Use humor to stand out and create memorability.
-
----
-
-## Platforms & Marketplaces (123-130)
-
-123. **Open Source as Marketing** - Open-source components or tools build developer goodwill.
-
-124. **App Store Optimization** - Optimize app store listings for discoverability.
-
-125. **App Marketplaces** - List in Salesforce AppExchange, Shopify App Store, etc.
-
-126. **YouTube Reviews** - Get YouTubers to review your product.
-
-127. **YouTube Channel** - Build a YouTube presence with tutorials and thought leadership.
-
-128. **Source Platforms** - Submit to G2, Capterra, GetApp, and similar directories.
-
-129. **Review Sites** - Actively manage presence on review platforms.
-
-130. **Live Audio** - Host Twitter Spaces, Clubhouse, or LinkedIn Audio discussions.
+109. **Demos Públicas (Public Demos)** - Demonstrações ao vivo do produto mostrando uso real.
 
 ---
 
-## International & Localization (131-132)
+## Não Convencionais e Criativas (110-122)
 
-131. **International Expansion** - Expand to new geographic markets with localization.
+110. **Prêmios como Marketing (Awards as Marketing)** - Crie prêmios do setor posicionando a sua marca como formadora de opinião.
 
-132. **Price Localization** - Adjust pricing for local purchasing power.
+111. **Desafios como Marketing (Challenges as Marketing)** - Lance desafios virais que se espalhem organicamente.
+
+112. **Marketing de Reality Show (Reality TV Marketing)** - Crie conteúdo no estilo reality show acompanhando clientes reais.
+
+113. **Polêmica como Marketing (Controversy as Marketing)** - Posicionamento estratégico contra as normas do setor.
+
+114. **Marketing Moneyball (Moneyball Marketing)** - Marketing orientado por dados que encontra canais subvalorizados.
+
+115. **Curadoria como Marketing (Curation as Marketing)** - Faça a curadoria de recursos valiosos para o seu público.
+
+116. **Bolsas e Verbas como Marketing (Grants as Marketing)** - Ofereça bolsas ou verbas a clientes ou membros da comunidade.
+
+117. **Competições de Produto (Product Competitions)** - Patrocine competições que usem o seu produto.
+
+118. **Marketing com Cameo (Cameo Marketing)** - Use celebridades do Cameo para mensagens personalizadas.
+
+119. **Publicidade OOH (OOH Advertising)** - Publicidade fora de casa (out-of-home) — outdoors, anúncios em transporte.
+
+120. **Ações de Marketing (Marketing Stunts)** - Momentos de marketing ousados que chamam atenção.
+
+121. **Marketing de Guerrilha (Guerrilla Marketing)** - Marketing não convencional e de baixo custo em lugares inesperados. Aprofundamento: o framework de mala direta com 3 regras (relevância / relacionamento / precisão), a disciplina de ROI e uma biblioteca de casos nomeados em [guerrilla-marketing.md](guerrilla-marketing.md).
+
+122. **Marketing com Humor (Humor Marketing)** - Use o humor para se destacar e criar memorabilidade.
 
 ---
 
-## Developer & Technical (133-136)
+## Plataformas e Marketplaces (123-130)
 
-133. **Investor Marketing** - Market to investors for portfolio introductions.
+123. **Open Source como Marketing (Open Source as Marketing)** - Componentes ou ferramentas open source constroem boa vontade entre desenvolvedores.
 
-134. **Certifications** - Create certification programs validating expertise.
+124. **Otimização de App Store (App Store Optimization)** - Otimize as listagens nas lojas de apps para facilitar a descoberta.
 
-135. **Support as Marketing** - Exceptional support creates stories customers share.
+125. **Marketplaces de Apps (App Marketplaces)** - Liste-se no Salesforce AppExchange, na Shopify App Store etc.
 
-136. **Developer Relations** - Build relationships with developer communities.
+126. **Reviews no YouTube (YouTube Reviews)** - Consiga que youtubers façam reviews do seu produto.
+
+127. **Canal no YouTube (YouTube Channel)** - Construa uma presença no YouTube com tutoriais e liderança de pensamento.
+
+128. **Plataformas de Origem (Source Platforms)** - Cadastre-se no G2, Capterra, GetApp e diretórios semelhantes.
+
+129. **Sites de Avaliação (Review Sites)** - Gerencie ativamente a sua presença nas plataformas de avaliação.
+
+130. **Áudio ao Vivo (Live Audio)** - Realize discussões no Twitter Spaces, Clubhouse ou LinkedIn Audio.
 
 ---
 
-## Audience-Specific (137-139)
+## Internacional e Localização (131-132)
 
-137. **Two-Sided Referrals** - Reward both referrer and referred.
+131. **Expansão Internacional (International Expansion)** - Expanda para novos mercados geográficos com localização.
 
-138. **Podcast Tours** - Guest on multiple podcasts reaching your target audience.
+132. **Localização de Preços (Price Localization)** - Ajuste os preços ao poder de compra local.
 
-139. **Customer Language** - Use the exact words your customers use in marketing.
+---
+
+## Desenvolvedores e Técnicas (133-136)
+
+133. **Marketing para Investidores (Investor Marketing)** - Faça marketing para investidores, para conseguir apresentações no portfólio deles.
+
+134. **Certificações (Certifications)** - Crie programas de certificação que validem expertise.
+
+135. **Suporte como Marketing (Support as Marketing)** - Um suporte excepcional cria histórias que os clientes compartilham.
+
+136. **Relações com Desenvolvedores (Developer Relations)** - Construa relacionamentos com comunidades de desenvolvedores.
+
+---
+
+## Específicas de Público (137-139)
+
+137. **Indicações de Dois Lados (Two-Sided Referrals)** - Recompense tanto quem indica quanto quem é indicado.
+
+138. **Tour de Podcasts (Podcast Tours)** - Participe como convidado de vários podcasts que alcancem o seu público-alvo.
+
+139. **Linguagem do Cliente (Customer Language)** - Use no marketing as palavras exatas que os seus clientes usam.

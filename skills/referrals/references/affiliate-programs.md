@@ -1,103 +1,103 @@
-# Affiliate Program Design
+# Desenho de Programas de Afiliados
 
-Detailed guidance for building and managing affiliate programs.
+Orientações detalhadas para construir e gerenciar programas de afiliados.
 
-## Contents
-- Commission Structures
-- Cookie Duration
-- Affiliate Recruitment
-- Affiliate Enablement
-- Verify an Existing Partner Link
-- Tools & Platforms (Referral Program Tools, Affiliate Program Tools, Choosing a Tool)
-- Fraud Prevention (Common Referral Fraud, Prevention Measures)
+## Conteúdo
+- Estruturas de Comissão
+- Duração do Cookie
+- Recrutamento de Afiliados
+- Enablement de Afiliados
+- Verificar um Link de Parceiro Existente
+- Ferramentas e Plataformas (Ferramentas de Programa de Indicação, Ferramentas de Programa de Afiliados, Escolhendo uma Ferramenta)
+- Prevenção de Fraude (Fraudes Comuns em Indicações, Medidas de Prevenção)
 
-## Commission Structures
+## Estruturas de Comissão
 
-**Percentage of sale:**
-- Standard: 10-30% of first sale or first year
-- Works for: E-commerce, SaaS with clear pricing
-- Example: "Earn 25% of every sale you refer"
+**Porcentagem da venda:**
+- Padrão: 10-30% da primeira venda ou do primeiro ano
+- Funciona para: e-commerce, SaaS com preços claros
+- Exemplo: "Ganhe 25% de cada venda que você indicar"
 
-**Flat fee per action:**
-- Standard: $5-500 depending on value
-- Works for: Lead gen, trials, freemium
-- Example: "$50 for every qualified demo"
+**Valor fixo por ação:**
+- Padrão: US$ 5-500, conforme o valor
+- Funciona para: geração de leads, trials, freemium
+- Exemplo: "US$ 50 por cada demo qualificada"
 
-**Recurring commission:**
-- Standard: 10-25% of recurring revenue
-- Works for: Subscription products
-- Example: "20% of subscription for 12 months"
+**Comissão recorrente:**
+- Padrão: 10-25% da receita recorrente
+- Funciona para: produtos por assinatura
+- Exemplo: "20% da assinatura por 12 meses"
 
-**Tiered commission:**
-- Works for: Motivating high performers
-- Example: "20% for 1-10 sales, 25% for 11-25, 30% for 26+"
+**Comissão escalonada (tiered):**
+- Funciona para: motivar os de alta performance
+- Exemplo: "20% de 1 a 10 vendas, 25% de 11 a 25, 30% a partir de 26"
 
 ---
 
-## Cookie Duration
+## Duração do Cookie
 
-How long after click does affiliate get credit?
+Por quanto tempo depois do clique o afiliado recebe o crédito?
 
-| Duration | Use Case |
+| Duração | Caso de uso |
 |----------|----------|
-| 24 hours | High-volume, low-consideration purchases |
-| 7-14 days | Standard e-commerce |
-| 30 days | Standard SaaS/B2B |
-| 60-90 days | Long sales cycles, enterprise |
-| Lifetime | Premium affiliate relationships |
+| 24 horas | Compras de alto volume e baixa consideração |
+| 7-14 dias | E-commerce padrão |
+| 30 dias | SaaS/B2B padrão |
+| 60-90 dias | Ciclos de venda longos, enterprise |
+| Vitalício | Relações premium com afiliados |
 
 ---
 
-## Affiliate Recruitment
+## Recrutamento de Afiliados
 
-### Where to find affiliates:
-- Existing customers who create content
-- Industry bloggers and reviewers
-- YouTubers in your niche
-- Newsletter writers
-- Complementary tool companies
-- Consultants and agencies
+### Onde encontrar afiliados:
+- Clientes existentes que criam conteúdo
+- Blogueiros e resenhistas do setor
+- YouTubers do seu nicho
+- Autores de newsletters
+- Empresas de ferramentas complementares
+- Consultores e agências
 
-### Outreach template:
+### Modelo de abordagem:
 ```
-Subject: Partnership opportunity — [Your Product]
+Assunto: Oportunidade de parceria — [Seu Produto]
 
-Hi [Name],
+Olá, [Nome],
 
-I've been following your content on [topic] — particularly [specific piece] — and think there could be a great fit for a partnership.
+Tenho acompanhado o seu conteúdo sobre [tema], em especial [peça específica], e acho que pode haver um ótimo fit para uma parceria.
 
-[Your Product] helps [audience] [achieve outcome], and I think your audience would find it valuable.
+O [Seu Produto] ajuda [público] a [alcançar resultado], e acredito que a sua audiência veria valor nele.
 
-We offer [commission structure] for partners, plus [additional benefits: early access, co-marketing, etc.].
+Oferecemos [estrutura de comissão] aos parceiros, além de [benefícios adicionais: acesso antecipado, co-marketing etc.].
 
-Would you be open to learning more?
+Você toparia saber mais?
 
-[Your name]
+[Seu nome]
 ```
 
 ---
 
-## Affiliate Enablement
+## Enablement de Afiliados
 
-Provide affiliates with:
-- [ ] Unique tracking links/codes
-- [ ] Product overview and key benefits
-- [ ] Target audience description
-- [ ] Comparison to competitors
-- [ ] Creative assets (logos, banners, images)
-- [ ] Sample copy and talking points
-- [ ] Case studies and testimonials
-- [ ] Demo access or free account
-- [ ] FAQ and objection handling
-- [ ] Payment terms and schedule
+Forneça aos afiliados:
+- [ ] Links/códigos de rastreamento exclusivos
+- [ ] Visão geral do produto e principais benefícios
+- [ ] Descrição do público-alvo
+- [ ] Comparação com os concorrentes
+- [ ] Materiais criativos (logos, banners, imagens)
+- [ ] Textos de exemplo e pontos de fala
+- [ ] Estudos de caso e depoimentos
+- [ ] Acesso à demo ou conta gratuita
+- [ ] FAQ e tratamento de objeções
+- [ ] Condições e calendário de pagamento
 
 ---
 
-## Verify an Existing Partner Link
+## Verificar um Link de Parceiro Existente
 
-Use when a partner already shares a referral link and needs to know whether it still credits them (for example after the program sends a new link or changes its offer).
+Use quando um parceiro já compartilha um link de indicação e precisa saber se ele ainda credita o parceiro (por exemplo, depois que o programa envia um novo link ou muda a oferta).
 
-1. Take both exact URLs: the one actually sent to customers (including any shortener) and the one the program now supplies. Trace each redirect chain separately from a clean session with a normal **GET**; `HEAD` can return a different status without exercising the customer path:
+1. Pegue as duas URLs exatas: a que realmente é enviada aos clientes (incluindo qualquer encurtador) e a que o programa agora fornece. Rastreie a cadeia de redirecionamentos de cada uma separadamente, a partir de uma sessão limpa, com um **GET** normal; o `HEAD` pode devolver um status diferente sem exercitar o caminho do cliente:
 
    ```sh
    set -o pipefail
@@ -105,82 +105,82 @@ Use when a partner already shares a referral link and needs to know whether it s
      | awk 'tolower($0) ~ /^(http\/|location:)/'
    ```
 
-   Use a separate cookie jar per link if the flow needs cookies, and keep cookie values and per-click IDs out of shared notes. If tracking depends on the browser, use the network's documented click test; a header-only trace is not an end-to-end conversion test.
-2. Compare what decides attribution: the network's partner key, presence of a click ID, final HTTP result, market, and the visible offer or signup CTA. Each network has its own parameters; check its docs. For example, PartnerStack uses `ps_partner_key` with `ps_xid`, or `gspk` with `gsxid` (URL-decode the query first, and decode the key too if it looks encoded; see its [link-sharing guide](https://support.partnerstack.com/hc/en-us/articles/360009184274-Sharing-your-link)). Match the key to the partner's known key or the exact link supplied for that account. A campaign name or UTM alone does not prove ownership.
-3. Reuse the program-issued share URL as supplied rather than a landing URL or a generated click ID. Two links can carry the same partner key and still lead to different offers: report an offer mismatch separately from attribution. A tracked redirect only proves the link-level result; for a commission question, check the referred signup and commission status in the partner dashboard.
+   Use um cookie jar separado por link se o fluxo precisar de cookies e mantenha os valores de cookie e os IDs por clique fora de anotações compartilhadas. Se o rastreamento depender do navegador, use o teste de clique documentado pela rede; um rastreamento apenas de cabeçalhos não é um teste de conversão ponta a ponta.
+2. Compare o que decide a atribuição: a chave de parceiro da rede, a presença de um ID de clique, o resultado HTTP final, o mercado e a oferta visível ou o CTA de cadastro. Cada rede tem seus próprios parâmetros; confira a documentação dela. Por exemplo, a PartnerStack usa `ps_partner_key` com `ps_xid`, ou `gspk` com `gsxid` (decodifique a query de URL primeiro e decodifique também a chave, se ela parecer codificada; veja o [guia de compartilhamento de links](https://support.partnerstack.com/hc/en-us/articles/360009184274-Sharing-your-link) dela). Compare a chave com a chave conhecida do parceiro ou com o link exato fornecido para aquela conta. Um nome de campanha ou uma UTM, sozinhos, não provam a titularidade.
+3. Reutilize a URL de compartilhamento emitida pelo programa exatamente como foi fornecida, em vez de uma URL de landing ou de um ID de clique gerado. Dois links podem carregar a mesma chave de parceiro e mesmo assim levar a ofertas diferentes: relate separadamente uma divergência de oferta e uma de atribuição. Um redirecionamento rastreado só prova o resultado em nível de link; para uma questão de comissão, confira o cadastro indicado e o status da comissão no dashboard do parceiro.
 
 ---
 
-## Tools & Platforms
+## Ferramentas e Plataformas
 
-### Referral Program Tools
+### Ferramentas de Programa de Indicação
 
-**Full-featured platforms:**
-- ReferralCandy — E-commerce focused
-- Ambassador — Enterprise referral programs
-- Friendbuy — E-commerce and subscription
-- GrowSurf — SaaS and tech companies
-- Mention Me — AI-powered referral marketing
-- Viral Loops — Template-based campaigns
+**Plataformas completas:**
+- ReferralCandy — focada em e-commerce
+- Ambassador — programas de indicação corporativos
+- Friendbuy — e-commerce e assinatura
+- GrowSurf — SaaS e empresas de tecnologia
+- Mention Me — marketing de indicação com IA
+- Viral Loops — campanhas baseadas em templates
 
-**Built-in options:**
-- Stripe (basic referral tracking)
-- HubSpot (CRM-integrated)
-- Segment (tracking and analytics)
+**Opções nativas:**
+- Stripe (rastreamento básico de indicações)
+- HubSpot (integrado ao CRM)
+- Segment (rastreamento e analytics)
 
-### Affiliate Program Tools
+### Ferramentas de Programa de Afiliados
 
-**Affiliate networks:**
-- ShareASale — Large merchant network
-- Impact — Enterprise partnerships
-- PartnerStack — SaaS focused
-- Tapfiliate — Simple SaaS affiliate tracking
-- FirstPromoter — SaaS affiliate management
+**Redes de afiliados:**
+- ShareASale — grande rede de lojistas
+- Impact — parcerias corporativas
+- PartnerStack — focada em SaaS
+- Tapfiliate — rastreamento simples de afiliados para SaaS
+- FirstPromoter — gestão de afiliados para SaaS
 
-**Partner Relationship Management (PRM):**
-- Introw — Full PRM with deal registration, commissions, tiers, QBRs, and partner engagement tracking ([integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md))
+**Gestão de Relacionamento com Parceiros (PRM):**
+- Introw — PRM completo com registro de negócios, comissões, níveis, QBRs e acompanhamento do engajamento de parceiros ([guia de integração](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md))
 
-**Additional platforms:**
-- Rewardful — Stripe-integrated affiliates
-- Refersion — E-commerce affiliates
+**Plataformas adicionais:**
+- Rewardful — afiliados integrados ao Stripe
+- Refersion — afiliados para e-commerce
 
-### Choosing a Tool
+### Escolhendo uma Ferramenta
 
-Consider:
-- Integration with your payment system
-- Fraud detection capabilities
-- Payout management
-- Reporting and analytics
-- Customization options
-- Price vs. program scale
+Considere:
+- Integração com o seu sistema de pagamento
+- Capacidade de detecção de fraude
+- Gestão de pagamentos
+- Relatórios e analytics
+- Opções de personalização
+- Preço vs. escala do programa
 
 ---
 
-## Fraud Prevention
+## Prevenção de Fraude
 
-### Common Referral Fraud
-- Self-referrals (creating fake accounts)
-- Referral rings (groups referring each other)
-- Unauthorized coupon distribution or attribution interception
-- Fake email addresses
-- VPN/device spoofing
+### Fraudes Comuns em Indicações
+- Autoindicações (criação de contas falsas)
+- Anéis de indicação (grupos que indicam uns aos outros)
+- Distribuição não autorizada de cupons ou interceptação de atribuição
+- Endereços de e-mail falsos
+- VPN/falsificação de dispositivo
 
-### Prevention Measures
+### Medidas de Prevenção
 
-**Technical:**
-- Email verification required
-- Device fingerprinting
-- IP address monitoring
-- Delayed reward payout (after activation)
-- Minimum activity threshold
+**Técnicas:**
+- Verificação de e-mail obrigatória
+- Fingerprinting de dispositivo
+- Monitoramento de endereço IP
+- Pagamento da recompensa com atraso (após a ativação)
+- Limite mínimo de atividade
 
-**Policy:**
-- Clear terms of service
-- Maximum referrals per period
-- Reward clawback for refunds/chargebacks
-- Manual review for suspicious patterns
+**De política:**
+- Termos de serviço claros
+- Máximo de indicações por período
+- Estorno da recompensa em caso de reembolsos/chargebacks
+- Revisão manual de padrões suspeitos
 
-**Structural:**
-- Require referred user to take meaningful action
-- Cap lifetime rewards
-- Pay rewards in product credit (less attractive to fraudsters)
+**Estruturais:**
+- Exigir que o usuário indicado realize uma ação significativa
+- Limitar as recompensas vitalícias
+- Pagar recompensas em crédito de produto (menos atraente para fraudadores)

@@ -1,141 +1,141 @@
-# Agent Readiness — Can an Agent Reach, Navigate, and Parse Your Site?
+# Prontidão para agentes: um agente consegue chegar ao seu site, navegar nele e analisá-lo?
 
-AI visibility work splits into two layers: what your content says (the rest of this skill) and whether an agent can *get to it at all*. This reference covers the second layer — the access/discovery/parseability audit — plus the emerging shift from agent-*readable* to agent-*actionable* sites.
+O trabalho de visibilidade em IA se divide em duas camadas: o que o seu conteúdo diz (o restante desta skill) e se um agente consegue *chegar até ele*. Esta referência cobre a segunda camada, a auditoria de acesso/descoberta/capacidade de análise, mais a virada emergente de sites agente-*legíveis* para agente-*acionáveis*.
 
-Two free scoring tools shipped in August 2026 and turned this into a measurable discipline:
+Duas ferramentas gratuitas de pontuação lançadas em agosto de 2026 transformaram isso em uma disciplina mensurável:
 
-| Tool | Run it | Method |
+| Ferramenta | Como rodar | Método |
 |---|---|---|
-| **Is Agentic** (Vercel + Ora) | `npx is-agentic yourdomain.com` or [is-agentic.com](https://is-agentic.com) | 100+ checks; Essential checks carry most of the score; Recommended checks activate only when evidence shows you have that surface (API, MCP server, commerce); not-applicable checks are excluded, not failed; includes an observed agent journey showing where a real agent hit friction |
-| **Frase Agent Readiness Checker** | [frase.io/tools/agent-readiness](https://www.frase.io/tools/agent-readiness) | Access / Discovery / Parseability triad; 80+ = agents can reliably use the site, 60–79 = solid with gaps, <60 = real access problems |
+| **Is Agentic** (Vercel + Ora) | `npx is-agentic yourdomain.com` ou [is-agentic.com](https://is-agentic.com) | Mais de 100 checagens; as checagens Essential carregam a maior parte da pontuação; as Recommended só ativam quando há evidência de que você tem aquela superfície (API, servidor MCP, comércio); as checagens não aplicáveis são excluídas, não reprovadas; inclui uma jornada de agente observada mostrando onde um agente real encontrou atrito |
+| **Frase Agent Readiness Checker** | [frase.io/tools/agent-readiness](https://www.frase.io/tools/agent-readiness) | Tríade Acesso / Descoberta / Capacidade de análise; 80+ = os agentes conseguem usar o site de forma confiável, 60–79 = sólido com lacunas, <60 = problemas reais de acesso |
 
-For developer documentation specifically, Fern's **Agent Score** grades a docs site for coding agents (run `npx afdocs check <docs-url>` locally first, or score it at buildwithfern.com/agent-score for a public report page).
+Para documentação de desenvolvedor em particular, o **Agent Score** da Fern avalia um site de docs para agentes de código (rode `npx afdocs check <docs-url>` localmente primeiro, ou pontue em buildwithfern.com/agent-score para uma página pública de relatório).
 
-Run one before and after any agent-readiness work — the score is a shareable artifact and the failed checks are your worklist. (All of these are vendor tools with a product behind them; the *checks* are the value, not the pitch.)
+Rode uma antes e depois de qualquer trabalho de prontidão para agentes: a pontuação é um artefato compartilhável e as checagens reprovadas são a sua lista de trabalho. (Todas são ferramentas de fornecedores com um produto por trás; as *checagens* são o valor, não o discurso de venda.)
 
-## Contents
-- [The AgentReady standard](#the-agentready-standard)
-- [The three questions](#the-three-questions)
-- [Emerging: agent-actionable, not just agent-readable](#emerging-agent-actionable-not-just-agent-readable)
-- [Citation-source volatility (why you diversify)](#citation-source-volatility-why-you-diversify)
+## Conteúdo
+- [O padrão AgentReady](#o-padrão-agentready)
+- [As três perguntas](#as-três-perguntas)
+- [Emergente: agente-acionável, não apenas agente-legível](#emergente-agente-acionável-não-apenas-agente-legível)
+- [Volatilidade das fontes de citação (por que diversificar)](#volatilidade-das-fontes-de-citação-por-que-diversificar)
 
-## The AgentReady standard
+## O padrão AgentReady
 
-[AgentReady.org](https://agentready.org) (launched October 21, 2026) is an open spec for what a product should implement to be usable by agents. Ora leads it with a group of collaborators that includes Vercel, Stripe, and Google (current list on the site). It orders practices the way agents meet a site — **find → read → act** — and gives each a stable ID and a strength:
+O [AgentReady.org](https://agentready.org) (lançado em 21 de outubro de 2026) é uma especificação aberta do que um produto deve implementar para ser utilizável por agentes. A Ora o lidera com um grupo de colaboradores que inclui Vercel, Stripe e Google (lista atual no site). Ele ordena as práticas do jeito que os agentes encontram um site, **encontrar → ler → agir**, e dá a cada uma um ID estável e uma força:
 
-- **MUST** — agents failed without it in the studies. Only three: allow agents through robots.txt and bot protection (AR-FIND-01), put the answer in the initial HTML (AR-READ-01), return real HTTP status codes (AR-READ-02) — plus, *if the product should complete tasks*, an MCP server or CLI (AR-ACT-10).
-- **SHOULD** — measurably shaped where agents went (first-party docs, sitemap, homepage links, llms.txt, JSON-LD, fenced code, pricing as text, auth, OpenAPI).
-- **MAY** — emerging conventions (Markdown mirrors, AI Catalog).
+- **MUST**: os agentes falharam sem isso nos estudos. Apenas três: permitir agentes no robots.txt e na proteção contra bots (AR-FIND-01), colocar a resposta no HTML inicial (AR-READ-01), devolver códigos de status HTTP reais (AR-READ-02), mais, *se o produto deve completar tarefas*, um servidor MCP ou uma CLI (AR-ACT-10).
+- **SHOULD**: moldaram de forma mensurável para onde os agentes foram (docs próprios, sitemap, links na homepage, llms.txt, JSON-LD, código em blocos delimitados, preços como texto, autenticação, OpenAPI).
+- **MAY**: convenções emergentes (espelhos em Markdown, AI Catalog).
 
-Cite the IDs in audit findings ("fails AR-READ-01") so fixes map to a public spec rather than your opinion. In October 2026, only about 6% of sites Ora scanned graded B or above, so most sites have real gaps (live figures on the site).
+Cite os IDs nos achados da auditoria ("reprova em AR-READ-01") para que as correções se liguem a uma especificação pública, não à sua opinião. Em outubro de 2026, só cerca de 6% dos sites que a Ora escaneou tiraram B ou mais, então a maioria dos sites tem lacunas reais (números atuais no site).
 
-**Why it matters (Ora research, "AX is the New AEO," arXiv:2609.34951, September 2026 — vendor research with a public dataset):**
+**Por que importa (pesquisa da Ora, "AX is the New AEO", arXiv:2609.34951, setembro de 2026: pesquisa de fornecedor com um dataset público):**
 
-- When an agent can't read the site, it answers anyway (~99% of dead-end journeys) from web search and other people's pages. Those answers were **3.7× as likely to contain none of the facts asked for**.
-- Agent-ready businesses were **clearly recommended 1.9× as often** (20% vs 11%), matched on brand fame and third-party citations.
-- **Pricing accuracy was 60% from the site's own pages vs 37% from elsewhere** — the widest gap of any question type. Agents that couldn't read the site punted to "contact sales" more often (22% vs 15%).
-- 82% of answers traced to a page the agent fetched; that page was a **docs page 47% of the time** and llms.txt 14%.
-- Agents use the same pages people do: docs reached in 83% of runs, homepage 69% (the first fetch 92% of the time), then a cliff — `.well-known/*` 23%, `openapi.json` 21% where shipped, `sitemap.xml` 4%.
+- Quando um agente não consegue ler o site, ele responde mesmo assim (~99% das jornadas sem saída) a partir da busca na web e de páginas de outras pessoas. Essas respostas tiveram **3,7× mais chance de não conter nenhum dos fatos perguntados**.
+- As empresas prontas para agentes foram **claramente recomendadas 1,9× mais vezes** (20% vs 11%), pareadas por fama da marca e citações de terceiros.
+- **A precisão dos preços foi de 60% a partir das páginas do próprio site vs 37% de outros lugares**: a maior diferença entre todos os tipos de pergunta. Os agentes que não conseguiram ler o site empurraram para "fale com vendas" com mais frequência (22% vs 15%).
+- 82% das respostas puderam ser rastreadas até uma página que o agente buscou; essa página foi uma **página de docs em 47% das vezes** e o llms.txt em 14%.
+- Os agentes usam as mesmas páginas que as pessoas: docs alcançados em 83% das execuções, homepage em 69% (a primeira busca em 92% das vezes), e depois um despenhadeiro: `.well-known/*` 23%, `openapi.json` 21% onde existia, `sitemap.xml` 4%.
 
-Per the skill's evidence order, treat these as observational data from a party with a scanner to sell, not a forecast for any one site.
+Pela ordem de evidência da skill, trate isso como dados observacionais de uma parte que tem um scanner para vender, não como previsão para qualquer site.
 
-## The three questions
+## As três perguntas
 
-### Repeatable checks across agents
+### Checagens repetíveis entre agentes
 
-1. **Fetch the same key pages through each relevant agent.** Start with the homepage, pricing, a core product page, and setup docs. Use fresh ChatGPT, Claude, Perplexity, and Gemini sessions where available, asking each to open the exact URLs and extract the same facts. Record the date, assistant/model, tool access, final URL, missing facts, and failure message. An answer from search snippets or memory does not prove the page was fetched; mark unobservable retrieval as unverified.
-2. **Compare HTTP responses and navigation.** Request those URLs with a normal browser user agent and the providers' currently documented search or user-fetch agents. Record status, redirects, content type, challenge pages, and whether the same essential facts appear. A changed user-agent string is a simulation, not a verified provider request: real traffic may use different IPs, signatures, caching, or tools. Confirm actual failures with CDN logs or a real assistant fetch before changing access rules. Keep training opt-outs separate.
-3. **Check plain HTML links and optional search discovery.** Inspect the initial HTML with JavaScript disabled. Important routes must have real `<a href="/pricing">`-style links with useful text, not only click handlers, buttons, or links inserted after hydration. Follow them to confirm their destinations return useful content.
+1. **Busque as mesmas páginas-chave por meio de cada agente relevante.** Comece pela homepage, pelos preços, por uma página central de produto e pelos docs de configuração. Use sessões novas do ChatGPT, Claude, Perplexity e Gemini onde disponíveis, pedindo a cada um que abra as URLs exatas e extraia os mesmos fatos. Registre a data, o assistente/modelo, o acesso a ferramentas, a URL final, os fatos ausentes e a mensagem de falha. Uma resposta vinda de snippets de busca ou da memória não prova que a página foi buscada; marque como não verificada a recuperação não observável.
+2. **Compare as respostas HTTP e a navegação.** Requisite essas URLs com um user agent de navegador normal e com os agentes de busca ou de busca pelo usuário atualmente documentados pelos provedores. Registre status, redirecionamentos, tipo de conteúdo, páginas de desafio e se os mesmos fatos essenciais aparecem. Uma string de user agent trocada é uma simulação, não uma requisição verificada do provedor: o tráfego real pode usar outros IPs, assinaturas, cache ou ferramentas. Confirme as falhas reais com logs da CDN ou uma busca real de assistente antes de mudar regras de acesso. Mantenha separadas as exclusões de treinamento.
+3. **Confira os links em HTML simples e a descoberta por busca opcional.** Inspecione o HTML inicial com o JavaScript desligado. As rotas importantes precisam de links reais no estilo `<a href="/pricing">` com texto útil, não só handlers de clique, botões ou links inseridos depois da hidratação. Siga-os para confirmar que os destinos devolvem conteúdo útil.
 
-For Cloudflare-hosted domains, [Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) is an optional beta surface available on all plans. It indexes the site, advertises an `agent:endpoint` in page metadata, and serves retrieved Markdown at `/.well-known/search?q=...`. Check metadata, a known-answer query, source URLs, and index freshness if enabled. Review pricing/limits and public-content scope before enabling it; existing WAF and AI Crawl Control rules still apply. This is a retrieval aid, not a guaranteed citation or ranking boost.
+Para domínios hospedados na Cloudflare, o [Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) é uma superfície beta opcional disponível em todos os planos. Ele indexa o site, anuncia um `agent:endpoint` nos metadados da página e serve Markdown recuperado em `/.well-known/search?q=...`. Se estiver ativado, confira os metadados, uma consulta de resposta conhecida, as URLs de origem e a atualidade do índice. Revise preços/limites e o escopo de conteúdo público antes de ativá-lo; as regras existentes de WAF e AI Crawl Control continuam valendo. É um auxílio de recuperação, não um impulso garantido de citação ou de ranking.
 
-### 1. Access — can an agent get to the page and see real content?
+### 1. Acesso: um agente consegue chegar à página e ver o conteúdo real?
 
-- **Core content in the initial HTML response.** Most agents never execute JavaScript. If the content only exists after client-side rendering, it doesn't exist. This is the #1 essential check in both tools.
-- **No bot challenge or firewall block** on the intended discovery path. Blocking `OAI-SearchBot`, `PerplexityBot`, or `Claude-SearchBot` may reduce search visibility. Blocking model-development crawlers such as `GPTBot` or `ClaudeBot` can be an intentional training opt-out and is not, by itself, a visibility failure. Audit what your CDN/WAF actually does to each user agent — many sites block them by default without anyone deciding to. Bot protection is a **separate gate from robots.txt**: a WAF that answers agents with a 403 or a challenge page blocks them however permissive the file is. Let verified agents through by the providers' published IP ranges or Web Bot Auth signatures. In Ora's studies, a bot block was one of only two changes that broke agents outright (the other was a JS-only answer); not-agent-ready sites blocked agents 2.1× as often.
-- **Correct HTTP behavior**: real status codes, stable canonical URLs, recoverable errors. Return a 404 (or a redirect) for missing paths — a single-page app that returns 200 for every path makes dead URLs look live to an agent. When throttling, send a **429 with `Retry-After`** instead of a challenge page; agents treat 429 as "back off and return."
-- **Pricing as text on a first-party page** — plans, free tier, and limits in the HTML, not an image, a calculator, or a sales form (the accuracy gap above).
+- **Conteúdo central na resposta HTML inicial.** A maioria dos agentes nunca executa JavaScript. Se o conteúdo só existe depois da renderização no cliente, ele não existe. Esta é a checagem essencial nº 1 nas duas ferramentas.
+- **Sem desafio de bot nem bloqueio de firewall** no caminho de descoberta pretendido. Bloquear `OAI-SearchBot`, `PerplexityBot` ou `Claude-SearchBot` pode reduzir a visibilidade em busca. Bloquear crawlers de desenvolvimento de modelos como `GPTBot` ou `ClaudeBot` pode ser uma exclusão intencional de treinamento e não é, por si só, uma falha de visibilidade. Audite o que a sua CDN/WAF de fato faz com cada user agent: muitos sites os bloqueiam por padrão sem que ninguém tenha decidido. A proteção contra bots é um **portão separado do robots.txt**: um WAF que responde aos agentes com um 403 ou uma página de desafio os bloqueia por mais permissivo que seja o arquivo. Deixe os agentes verificados passarem pelas faixas de IP publicadas pelos provedores ou por assinaturas Web Bot Auth. Nos estudos da Ora, um bloqueio de bots foi uma de apenas duas mudanças que quebraram os agentes de vez (a outra foi uma resposta só em JS); os sites não prontos para agentes bloquearam agentes 2,1× mais vezes.
+- **Comportamento HTTP correto**: códigos de status reais, URLs canônicas estáveis, erros recuperáveis. Devolva um 404 (ou um redirecionamento) para caminhos inexistentes: um app de página única que devolve 200 para todo caminho faz URLs mortas parecerem vivas para um agente. Ao limitar a taxa, envie um **429 com `Retry-After`** em vez de uma página de desafio; os agentes tratam o 429 como "recue e volte".
+- **Preços como texto em uma página própria**: planos, plano gratuito e limites no HTML, não em uma imagem, uma calculadora ou um formulário de vendas (a diferença de precisão acima).
 
-### 2. Discovery — do your files tell agents what's here?
+### 2. Descoberta: os seus arquivos dizem aos agentes o que existe aqui?
 
-- **robots.txt with a deliberate AI-crawler stance.** AgentReady's default is one wildcard rule (`User-agent: *`) that allows agents, rather than an allowlist of named crawlers — an allowlist silently excludes agent search APIs (Exa, Tavily, Brave, Parallel) that run their own crawlers. Add named groups only for deliberate exceptions, such as blocking training crawlers (`GPTBot`, `ClaudeBot`) while leaving search (`OAI-SearchBot`, `Claude-SearchBot`) and user-triggered fetchers (`ChatGPT-User`, `Claude-User`) on the wildcard. Two catches: a named group like `User-agent: GPTBot` *replaces* your `*` rules for that bot, so audit existing groups; and user-triggered fetchers may not consult robots.txt at all. See the bot-access guidance in SKILL.md.
-- **First-party docs that answer.** Docs were the most-read and most-cited page type in Ora's runs. Put setup, quickstart, and pricing answers on canonical, current docs pages and link them from the homepage.
-- **A sitemap that loads and parses cleanly.** Standard for crawlers and search engines, even though agents fetch it directly in only ~4% of runs.
-- **Link every discovery file from pages agents already read.** 86–100% of visits to llms.txt, `openapi.json`, `.well-known/*`, and AGENTS.md arrived through a link, not a guessed path. Put them in the footer, a resources section, or `<link>` tags in the homepage head. A file nothing points to is a file nothing fetches.
-- **llms.txt at the domain root** (see Machine-Readable Files in SKILL.md).
-- **`llms-full.txt`** — the newer companion: your entire site content in one file, so an agent gets everything in a single request instead of crawling. Emerging, cheap to generate alongside llms.txt, and scored as bonus signal by both tools.
-- **robots.txt content-usage statements** — an emerging convention for declaring what AI may do with your content (train / cite / summarize), so the answer comes from you instead of being assumed.
-- **AI Catalog** (MAY, unmeasured) — a JSON manifest at `/.well-known/ai-catalog.json` listing every agent-facing resource you ship (MCP server card, OpenAPI, A2A agent card, docs, llms.txt, skills), linked from the homepage head with `<link rel="ai-catalog" href="/.well-known/ai-catalog.json">`. Registries index published catalogs so agents can search across sites. Cheap to add once you have more than one agent surface.
+- **robots.txt com uma posição deliberada sobre crawlers de IA.** O padrão do AgentReady é uma única regra curinga (`User-agent: *`) que permite agentes, em vez de uma lista de permissão de crawlers nomeados: uma lista de permissão exclui em silêncio as APIs de busca de agentes (Exa, Tavily, Brave, Parallel) que rodam os próprios crawlers. Acrescente grupos nomeados apenas para exceções deliberadas, como bloquear crawlers de treinamento (`GPTBot`, `ClaudeBot`) deixando a busca (`OAI-SearchBot`, `Claude-SearchBot`) e os fetchers acionados pelo usuário (`ChatGPT-User`, `Claude-User`) no curinga. Duas ressalvas: um grupo nomeado como `User-agent: GPTBot` *substitui* as suas regras de `*` para aquele bot, então audite os grupos existentes; e os fetchers acionados pelo usuário podem nem consultar o robots.txt. Veja a orientação sobre acesso de bots no SKILL.md.
+- **Docs próprios que respondem.** Os docs foram o tipo de página mais lido e mais citado nas execuções da Ora. Coloque as respostas de configuração, quickstart e preços em páginas de docs canônicas e atuais e linke-as a partir da homepage.
+- **Um sitemap que carrega e é analisado sem problemas.** Padrão para crawlers e mecanismos de busca, embora os agentes o busquem diretamente em só ~4% das execuções.
+- **Linke todo arquivo de descoberta a partir de páginas que os agentes já leem.** De 86% a 100% das visitas ao llms.txt, ao `openapi.json`, ao `.well-known/*` e ao AGENTS.md chegaram por um link, não por um caminho adivinhado. Coloque-os no rodapé, em uma seção de recursos ou em tags `<link>` no head da homepage. Um arquivo para o qual nada aponta é um arquivo que nada busca.
+- **llms.txt na raiz do domínio** (veja Arquivos legíveis por máquina no SKILL.md).
+- **`llms-full.txt`**: o companheiro mais novo, com o conteúdo inteiro do seu site em um único arquivo, para que um agente pegue tudo em uma só requisição em vez de rastrear. Emergente, barato de gerar junto com o llms.txt e pontuado como sinal bônus pelas duas ferramentas.
+- **Declarações de uso de conteúdo no robots.txt**: uma convenção emergente para declarar o que a IA pode fazer com o seu conteúdo (treinar / citar / resumir), para que a resposta venha de você em vez de ser presumida.
+- **AI Catalog** (MAY, não medido): um manifesto JSON em `/.well-known/ai-catalog.json` listando todo recurso voltado a agentes que você entrega (cartão do servidor MCP, OpenAPI, cartão de agente A2A, docs, llms.txt, skills), linkado a partir do head da homepage com `<link rel="ai-catalog" href="/.well-known/ai-catalog.json">`. Registros indexam catálogos publicados para que os agentes busquem entre sites. Barato de adicionar quando você tem mais de uma superfície para agentes.
 
-### 3. Parseability — once there, can the agent tell what the page is?
+### 3. Capacidade de análise: uma vez lá, o agente consegue dizer o que a página é?
 
-- **Valid, substantive structured data** (JSON-LD — see the `schema` skill). Most agents read a page's text, not its `<script>` blocks, and Markdown converters may drop them — so **repeat every critical fact as visible text**. A price that exists only in JSON-LD or a hydration payload (e.g. the annual price behind a pricing toggle) goes unseen.
-- **Fenced, language-tagged code blocks.** When an agent's answer included code, 61% of the time it lifted lines verbatim from a page on the site.
-- **A Markdown representation of the page** (MAY). Agents requested Markdown on ~65% of web fetches, but format did **not** change task success in Ora's controlled experiment — nor did content negotiation or agent detection. Make the HTML work first; add a mirror second. Two implementations:
-  - **Content negotiation**: serve compact Markdown at the *same canonical URL* when the request asks for `Accept: text/markdown`, with a `Vary` header keeping the HTML and Markdown cache entries separate. (This is how Is Agentic serves its own reports — agents get Markdown, browsers get HTML, one URL.)
-  - **Link header or tag**: an HTTP `Link` header, or `<link rel="alternate" type="text/markdown" href="/page.md">` in the head, pointing to a parallel Markdown version — discoverable without guessing URLs.
-- Clear document structure — one H1, headings that answer sub-questions, extractable answer blocks (the content-patterns reference).
+- **Dados estruturados válidos e substantivos** (JSON-LD; veja a skill `schema`). A maioria dos agentes lê o texto de uma página, não os blocos `<script>`, e os conversores para Markdown podem descartá-los, então **repita todo fato crítico como texto visível**. Um preço que só existe em JSON-LD ou em um payload de hidratação (por exemplo, o preço anual atrás de um alternador de preços) passa despercebido.
+- **Blocos de código delimitados e com a linguagem indicada.** Quando a resposta de um agente incluía código, em 61% das vezes ele copiou linhas literalmente de uma página do site.
+- **Uma representação em Markdown da página** (MAY). Os agentes pediram Markdown em ~65% das buscas na web, mas o formato **não** mudou o sucesso da tarefa no experimento controlado da Ora, e a negociação de conteúdo e a detecção de agentes também não. Faça o HTML funcionar primeiro; adicione um espelho depois. Duas implementações:
+  - **Negociação de conteúdo**: sirva Markdown compacto na *mesma URL canônica* quando a requisição pedir `Accept: text/markdown`, com um header `Vary` mantendo separadas as entradas de cache do HTML e do Markdown. (É assim que o Is Agentic serve os próprios relatórios: agentes recebem Markdown, navegadores recebem HTML, uma única URL.)
+  - **Header ou tag Link**: um header HTTP `Link`, ou `<link rel="alternate" type="text/markdown" href="/page.md">` no head, apontando para uma versão paralela em Markdown, descobrível sem adivinhar URLs.
+- Estrutura clara do documento: um H1, títulos que respondem a subperguntas, blocos de resposta extraíveis (a referência de padrões de conteúdo).
 
-## Emerging: agent-actionable, not just agent-readable
+## Emergente: agente-acionável, não apenas agente-legível
 
-Reading is close to solved: in Ora's April 2026 scan, 80% of sites were reachable to every major AI crawler, but only 3% shipped a spec-grade MCP server, and OAuth metadata checks passed on ~1%. AgentReady's act tier applies when the product should *complete* a task, not just be read about:
+Ler está quase resolvido: no scan de abril de 2026 da Ora, 80% dos sites eram acessíveis a todo grande crawler de IA, mas só 3% entregavam um servidor MCP de padrão de especificação, e as checagens de metadados OAuth passaram em ~1%. O nível de ação do AgentReady se aplica quando o produto deve *completar* uma tarefa, não apenas ser lido:
 
-- **An MCP server or a CLI** (AR-ACT-10, MUST for acting) — the interface an agent acts through. MCP for agents in chat and IDE hosts, a CLI for agents in a shell. Ship the one that fits how the product is used; don't ship an empty surface to tick the box.
-- **Auth an agent can finish** (AR-ACT-01) — self-serve API keys with documented scopes; for user-delegated access, OAuth 2.0 with discoverable metadata under `/.well-known` (RFC 8414, RFC 9728).
-- **A public API with OpenAPI** (AR-ACT-02) — operation IDs, typed responses and errors, documented rate limits.
+- **Um servidor MCP ou uma CLI** (AR-ACT-10, MUST para agir): a interface por onde um agente age. MCP para agentes em hosts de chat e de IDE, uma CLI para agentes em um shell. Entregue a que combina com o jeito de usar o produto; não entregue uma superfície vazia só para marcar a caixa.
+- **Autenticação que um agente consiga concluir** (AR-ACT-01): chaves de API de autosserviço com escopos documentados; para acesso delegado pelo usuário, OAuth 2.0 com metadados descobríveis em `/.well-known` (RFC 8414, RFC 9728).
+- **Uma API pública com OpenAPI** (AR-ACT-02): IDs de operação, respostas e erros tipados, limites de taxa documentados.
 
-The next race is whether an agent can *act* on your site — fill the form, book the meeting, start the trial. **WebMCP** is the emerging standard here: a page declares its forms and CTAs as callable tools with input schemas, so an agent doesn't have to reverse-engineer your UI. Early days (label: emerging, not yet a ranking/citation signal), but the direction is clear — if agents are becoming buyers, the site that exposes "start trial" as a structured action wins the agent-mediated conversion that a pretty button loses.
+A próxima corrida é saber se um agente consegue *agir* no seu site: preencher o formulário, marcar a reunião, iniciar o trial. O **WebMCP** é o padrão emergente aqui: uma página declara os seus formulários e CTAs como ferramentas chamáveis com esquemas de entrada, para que um agente não precise fazer engenharia reversa da sua UI. Ainda é cedo (rótulo: emergente, ainda não é um sinal de ranqueamento/citação), mas a direção é clara: se os agentes estão virando compradores, o site que expõe "iniciar trial" como uma ação estruturada ganha a conversão mediada por agentes que um botão bonito perde.
 
-Practical today: make sure your highest-intent actions (signup, pricing, demo booking, contact) work without JavaScript-only flows, have labeled semantic form fields, and return machine-readable confirmation.
+Prático hoje: garanta que as suas ações de maior intenção (cadastro, preços, agendamento de demo, contato) funcionem sem fluxos só em JavaScript, tenham campos de formulário semânticos e rotulados e devolvam uma confirmação legível por máquina.
 
-**Ways to add WebMCP** (all early; confirm browser and assistant support before promising anything):
-- **Implement it yourself.** Follow the WebMCP draft to declare each action as a tool with an input schema, wired to the form or API the page already uses. Keep the tool list short (the 2–4 highest-intent actions) and reuse existing validation, spam protection, and permissions rather than building a parallel path.
-- **Use your platform's support, if it has any.** Some site platforms and agent workflows add WebMCP for you. Ploy ◆, for example, has a Ploybook that inspects the site, defines tool contracts, implements them against existing form logic, and validates them. It's a guided workflow, not a hosted MCP server. ◆ marks a [Verified Partner](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#verified-partners) of this repository (disclosure, not endorsement); name an alternative alongside it when you mention it.
-- **Have a coding agent do it** in the site's repo, with the same scoping: a few actions, existing logic, a test for each.
+**Jeitos de adicionar o WebMCP** (todos incipientes; confirme o suporte de navegadores e assistentes antes de prometer qualquer coisa):
+- **Implemente você mesmo.** Siga o rascunho do WebMCP para declarar cada ação como uma ferramenta com um esquema de entrada, ligada ao formulário ou à API que a página já usa. Mantenha a lista de ferramentas curta (as 2 a 4 ações de maior intenção) e reaproveite a validação, a proteção contra spam e as permissões existentes em vez de construir um caminho paralelo.
+- **Use o suporte da sua plataforma, se houver.** Algumas plataformas de sites e fluxos de agentes adicionam o WebMCP por você. A Ploy ◆, por exemplo, tem um Ploybook que inspeciona o site, define os contratos das ferramentas, implementa-os sobre a lógica de formulário existente e os valida. É um fluxo guiado, não um servidor MCP hospedado. ◆ marca um [Verified Partner](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#verified-partners) deste repositório (divulgação, não endosso); cite uma alternativa ao lado dela ao mencioná-la.
+- **Peça a um agente de código** no repositório do site, com o mesmo escopo: poucas ações, lógica existente, um teste para cada.
 
-Whichever path, test that each tool rejects bad input, that submissions land where the normal form's do (CRM, inbox, conversion tracking), and that nothing bypasses consent or rate limits.
+Qualquer que seja o caminho, teste se cada ferramenta rejeita entradas ruins, se os envios caem onde caem os do formulário normal (CRM, caixa de entrada, rastreamento de conversão) e se nada contorna o consentimento ou os limites de taxa.
 
-### For stores: can an agent reach the cart and read the offer?
+### Para lojas: um agente consegue chegar ao carrinho e ler a oferta?
 
-On an e-commerce site the high-intent action is the purchase, and it can fail at steps the reading checks above never request:
+Em um e-commerce, a ação de maior intenção é a compra, e ela pode falhar em passos que as checagens de leitura acima nunca requisitam:
 
-- **Price and availability are machine-readable on the product page.** A `Product` with a nested `Offer` (`price`, `priceCurrency`, `availability`) in the initial HTML, per variant when variants differ in price or stock (see the `schema` skill).
-- **`/cart` and `/checkout` answer an agent user agent.** CDN/WAF bot rules can differ by path, so a store can pass on the home page and still turn the agent away at checkout. Request those paths with a user-directed agent's user agent (`ChatGPT-User`, `Claude-User`, `Perplexity-User`) and look for a `200`, not a `403` or a challenge page. A `robots.txt` that disallows these paths for crawlers is normal and a separate question.
-- **Returns and shipping terms are structured** (`MerchantReturnPolicy`, `OfferShippingDetails`), so the agent can answer "can I send it back, and when does it arrive?" without leaving the conversation.
-- **If you've adopted a commerce protocol, it's reachable**: UCP, for example, publishes a manifest at `/.well-known/ucp`.
+- **Preço e disponibilidade são legíveis por máquina na página de produto.** Um `Product` com um `Offer` aninhado (`price`, `priceCurrency`, `availability`) no HTML inicial, por variante quando elas diferem em preço ou estoque (veja a skill `schema`).
+- **`/cart` e `/checkout` respondem a um user agent de agente.** As regras de bots da CDN/WAF podem diferir por caminho, então uma loja pode passar na home e ainda assim barrar o agente no checkout. Requisite esses caminhos com o user agent de um agente dirigido pelo usuário (`ChatGPT-User`, `Claude-User`, `Perplexity-User`) e procure um `200`, não um `403` nem uma página de desafio. Um `robots.txt` que proíbe esses caminhos para crawlers é normal e é uma questão separada.
+- **Os termos de devolução e de envio são estruturados** (`MerchantReturnPolicy`, `OfferShippingDetails`), para que o agente responda "posso devolver, e quando chega?" sem sair da conversa.
+- **Se você adotou um protocolo de comércio, ele está acessível**: o UCP, por exemplo, publica um manifesto em `/.well-known/ucp`.
 
-Ways to check, from free to tooled: `curl -s -o /dev/null -w "%{http_code}" -A "<agent user agent>" https://yourstore.com/checkout` plus a look at the product page's JSON-LD; Is Agentic, whose commerce checks activate when it detects a store; and UCP validators such as [UCPChecker](https://ucpchecker.com), which test the manifest and catalog.
+Jeitos de checar, do gratuito ao ferramental: `curl -s -o /dev/null -w "%{http_code}" -A "<agent user agent>" https://yourstore.com/checkout` mais uma olhada no JSON-LD da página de produto; o Is Agentic, cujas checagens de comércio ativam quando ele detecta uma loja; e validadores de UCP como o [UCPChecker](https://ucpchecker.com), que testam o manifesto e o catálogo.
 
-### Ship a skill file for your product
+### Entregue um arquivo de skill para o seu produto
 
-A lighter act surface than MCP or WebMCP: a public `SKILL.md` (linked from llms.txt and your docs) that a user loads into their own Claude Code or Cursor session. `llms.txt` tells an agent what you are; a skill file tells it how to buy or set up your product for this user, and it runs where the user's context already is.
+Uma superfície de ação mais leve que o MCP ou o WebMCP: um `SKILL.md` público (linkado a partir do llms.txt e dos seus docs) que um usuário carrega na própria sessão do Claude Code ou do Cursor. O `llms.txt` diz a um agente o que você é; um arquivo de skill diz como comprar ou configurar o seu produto para aquele usuário, e roda onde o contexto do usuário já está.
 
-**Case: LinkDR (October 2026).** The backlink marketplace's `linkdr.com/SKILL.md` has the agent inspect the user's site, propose the target page and anchor text, price the order from a published table, and return one checkout link. The founder described it as a sales funnel running inside the buyer's agent. The pattern is the point; the numbers are theirs.
+**Caso: LinkDR (outubro de 2026).** O `linkdr.com/SKILL.md` do marketplace de backlinks faz o agente inspecionar o site do usuário, propor a página-alvo e o texto âncora, precificar o pedido a partir de uma tabela publicada e devolver um único link de checkout. O fundador o descreveu como um funil de vendas rodando dentro do agente do comprador. O que importa é o padrão; os números são deles.
 
-What to put in it:
-- **Use the context the agent already has.** Onboarding stalls where the buyer must make a decision they can't make yet (which URL, which plan, which integration). Tell the agent to read the user's repo or site and propose an answer with its reasoning, then let the user confirm.
-- **Pricing as text in the file** — the full table and any volume or annual rules, so the agent quotes exact numbers instead of guessing.
-- **A prefilled checkout or signup URL.** Once the user agrees, the agent packs the choices into query parameters (`/agent/checkout?plan=pro&seats=5&billing=annual`) and hands back one link. No auth, API keys, or MCP install. Recompute the price on the server and never trust an amount in the URL; validate every parameter; add a source parameter so agent-built orders show up in conversion tracking.
-- **An offer for ordering through an agent is fine when it's stated as information** ("code AGENT50 takes $50 off"). The agent shows it; the user decides.
-- **Test with the agents your buyers use.** Run the file in a few fresh sessions and check that the agent proposes sensible defaults, quotes the right prices, and builds a valid URL.
+O que colocar nele:
+- **Use o contexto que o agente já tem.** O onboarding trava onde o comprador precisa tomar uma decisão que ainda não consegue tomar (qual URL, qual plano, qual integração). Diga ao agente para ler o repositório ou o site do usuário e propor uma resposta com o raciocínio, e então deixe o usuário confirmar.
+- **Preços como texto no arquivo**: a tabela completa e quaisquer regras de volume ou anuais, para que o agente cite números exatos em vez de chutar.
+- **Uma URL de checkout ou de cadastro pré-preenchida.** Quando o usuário concorda, o agente empacota as escolhas em parâmetros de consulta (`/agent/checkout?plan=pro&seats=5&billing=annual`) e devolve um único link. Sem autenticação, chaves de API nem instalação de MCP. Recalcule o preço no servidor e nunca confie em um valor na URL; valide todo parâmetro; adicione um parâmetro de origem para que os pedidos montados por agentes apareçam no rastreamento de conversão.
+- **Uma oferta por pedir via agente é válida quando declarada como informação** ("o código AGENT50 dá US$ 50 de desconto"). O agente a mostra; o usuário decide.
+- **Teste com os agentes que os seus compradores usam.** Rode o arquivo em algumas sessões novas e confira se o agente propõe padrões sensatos, cita os preços certos e monta uma URL válida.
 
-**Don't make it coercive.** Instructions that force an upsell on every user, or that are tuned until the agent always pushes your offer regardless of the user's goal, are the manipulation [agent-defaults.md](agent-defaults.md) warns about: agent platforms treat them as prompt injection, and users who notice stop trusting the tool. Recommend the option that fits the user's stated goal and budget, mention one larger option only when it serves that goal, and let the user say no.
+**Não o torne coercitivo.** Instruções que forçam um upsell a todo usuário, ou que são ajustadas até o agente sempre empurrar a sua oferta independentemente do objetivo do usuário, são a manipulação contra a qual [agent-defaults.md](agent-defaults.md) alerta: as plataformas de agentes as tratam como prompt injection, e os usuários que notam deixam de confiar na ferramenta. Recomende a opção que combina com o objetivo e o orçamento declarados do usuário, mencione uma opção maior apenas quando ela servir a esse objetivo e deixe o usuário dizer não.
 
-For products an agent installs mid-task (developer tools, APIs, infrastructure), the next step past acting on your site is being the vendor the agent picks in the first place. See [agent-defaults.md](agent-defaults.md).
+Para produtos que um agente instala no meio da tarefa (ferramentas de desenvolvedor, APIs, infraestrutura), o próximo passo além de agir no seu site é ser o fornecedor que o agente escolhe logo de início. Veja [agent-defaults.md](agent-defaults.md).
 
-## Citation-source volatility (why you diversify)
+## Volatilidade das fontes de citação (por que diversificar)
 
-Third-party citation mixes are **not stable** — they shift overnight with model and retrieval updates, and August 2026 provided the case study: **ChatGPT's query fan-out changes nearly wiped Reddit as a citation source** within days (practitioner-reported by multiple AEO teams; one had been earning 24-hour citations from Reddit at 1M+ impressions/month before the change). Meanwhile the same practitioners report **business-owned websites dominate Gemini citations (~60%)**.
+Os mixes de citação de terceiros **não são estáveis**: mudam da noite para o dia com atualizações de modelo e de recuperação, e agosto de 2026 forneceu o estudo de caso: **as mudanças no query fan-out do ChatGPT quase eliminaram o Reddit como fonte de citação** em poucos dias (reportado por profissionais de várias equipes de AEO; uma delas vinha ganhando citações de 24 horas do Reddit com mais de 1 milhão de impressões/mês antes da mudança). Ao mesmo tempo, os mesmos profissionais reportam que **os sites próprios das empresas dominam as citações do Gemini (~60%)**.
 
-LinkedIn moved in the same update: ChatGPT's LinkedIn citations fell ~36% in mid-August 2026, and its citations of Pulse articles fell ~86% from May to Oct while citations of feed posts rose. Perplexity and Copilot moved the other way. See [linkedin-ai-citations.md](linkedin-ai-citations.md).
+O LinkedIn se moveu na mesma atualização: as citações do LinkedIn no ChatGPT caíram ~36% em meados de agosto de 2026, e as citações de artigos Pulse caíram ~86% de maio a outubro enquanto as de posts do feed subiram. Perplexity e Copilot se moveram no sentido oposto. Veja [linkedin-ai-citations.md](linkedin-ai-citations.md).
 
-What this means for strategy:
+O que isso significa para a estratégia:
 
-- **Never concentrate AI-visibility work in one third-party surface.** The Presence pillar's list (Wikipedia, Reddit, YouTube, podcasts, review sites, Quora) is a portfolio, not a menu to pick one from. A surface that's 2% of citations today can be 0% after one retrieval update — or vice versa.
-- **Owned-site fundamentals hedge the volatility.** Platform deals and retrieval changes reshuffle third-party sources; your own agent-readable site is the one surface no platform can drop you from — and on Gemini it's already the dominant citation class.
-- **Treat any citation-share statistic as dated.** The "Reddit = 1.8% of ChatGPT citations" class of stats (including the ones in this skill) are snapshots — check the date, and verify against your own citation monitoring (the DIY monitoring loop in SKILL.md) before betting budget on them.
-- **Speed is real**: fresh content on retrieved surfaces can be cited within ~24 hours. AI search rewards freshness faster than classic SEO ever did.
+- **Nunca concentre o trabalho de visibilidade em IA em uma só superfície de terceiros.** A lista do pilar Presença (Wikipedia, Reddit, YouTube, podcasts, sites de avaliação, Quora) é um portfólio, não um cardápio para escolher um item. Uma superfície que hoje é 2% das citações pode ser 0% depois de uma atualização de recuperação, ou o contrário.
+- **Os fundamentos do site próprio protegem contra a volatilidade.** Acordos entre plataformas e mudanças de recuperação embaralham as fontes de terceiros; o seu próprio site legível por agentes é a única superfície da qual nenhuma plataforma pode tirar você, e no Gemini ele já é a classe de citação dominante.
+- **Trate qualquer estatística de parcela de citação como datada.** A classe de estatísticas "Reddit = 1,8% das citações do ChatGPT" (incluindo as desta skill) são retratos de um momento: confira a data e verifique contra o seu próprio monitoramento de citações (o loop de monitoramento DIY no SKILL.md) antes de apostar orçamento nelas.
+- **A velocidade é real**: conteúdo novo em superfícies recuperadas pode ser citado em até ~24 horas. A busca por IA recompensa a atualidade mais rápido do que o SEO clássico jamais fez.
 
 ---
 
-*Agent-readiness check taxonomy distilled from Vercel/Ora's Is Agentic (is-agentic.com) and Frase's Agent Readiness Checker (both August 2026, credited); AgentReady practice IDs, strengths, and study figures from agentready.org and Ora's research (October 2026, credited — vendor-run, dataset public at github.com/ora/research); citation-volatility events practitioner-reported (Ashni of Hype Partners (@ashnichrist) and others, August 2026) — labeled accordingly, verify against your own monitoring.*
+*Taxonomia de checagens de prontidão para agentes destilada do Is Agentic da Vercel/Ora (is-agentic.com) e do Agent Readiness Checker da Frase (ambos agosto de 2026, com crédito); IDs de práticas, forças e números de estudo do AgentReady vindos de agentready.org e da pesquisa da Ora (outubro de 2026, com crédito: conduzida por fornecedor, dataset público em github.com/ora/research); eventos de volatilidade de citações reportados por profissionais (Ashni da Hype Partners (@ashnichrist) e outros, agosto de 2026): rotulados como tal, verifique contra o seu próprio monitoramento.*

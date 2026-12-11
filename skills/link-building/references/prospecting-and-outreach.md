@@ -1,114 +1,114 @@
-# Prospecting and Outreach
+# Prospecção e Outreach
 
-How to build a prospect list, qualify it, write outreach people answer, and track it so nobody gets pitched twice.
+Como montar uma lista de prospects, qualificá-la, escrever um outreach que as pessoas respondam e acompanhá-lo para que ninguém receba o pitch duas vezes.
 
-## Building the List
+## Montando a Lista
 
-Start from the target page and work outward:
+Comece pela página-alvo e vá para fora:
 
-1. **Competitor link gap.** Pull referring domains for the three to five pages that outrank the target page. Domains that link to two or more competitors but not to you are the warmest prospects (Ahrefs Link Intersect, Semrush Backlink Gap, or a DataForSEO backlinks comparison).
-2. **AI-cited pages.** Run the target prompts and record the third-party pages engines cite. Add every one that discusses the category.
-3. **Tactic searches.** Unlinked mentions, resource pages, broken links, and "best X" lists, using the searches in [tactics.md](tactics.md).
-4. **Relationships.** Partners, integrations, customers, vendors, and event organizers.
+1. **Link gap dos concorrentes.** Puxe os domínios de referência das três a cinco páginas que ranqueiam acima da página-alvo. Os domínios que linkam para dois ou mais concorrentes, mas não para você, são os prospects mais quentes (Ahrefs Link Intersect, Semrush Backlink Gap ou uma comparação de backlinks do DataForSEO).
+2. **Páginas citadas por IA.** Rode os prompts-alvo e registre as páginas de terceiros que os mecanismos citam. Adicione todas as que tratam da categoria.
+3. **Buscas por tática.** Menções sem link, páginas de recursos, links quebrados e listas "best X", usando as buscas de [tactics.md](tactics.md).
+4. **Relacionamentos.** Parceiros, integrações, clientes, fornecedores e organizadores de eventos.
 
-Deduplicate by domain and keep the specific page with each domain, because outreach is about a page.
+Deduplique por domínio e mantenha a página específica de cada domínio, porque o outreach é sobre uma página.
 
-## Qualifying
+## Qualificando
 
-Score each prospect before writing. Drop anything that fails the first two.
+Pontue cada prospect antes de escrever. Descarte tudo o que reprovar nos dois primeiros.
 
-| Check | Pass | Fail |
+| Checagem | Passa | Reprova |
 |---|---|---|
-| **Relevance** | Readers could plausibly need the product, or the page covers the category | Unrelated topic, whatever its domain rating |
-| **Legitimacy** | Real organic traffic, named authors, editorial standards | Outbound links mostly unrelated commercial anchors, "write for us" on every topic, link prices listed |
-| **AI citation** | Engines cite this page for the target prompts | Not cited (doesn't fail, just scores lower) |
-| **Value to the target page** | A link here would reach a page that needs authority | Would only link the homepage |
-| **Reachability** | A named person owns the page | Only a generic form |
+| **Relevância** | Os leitores poderiam plausivelmente precisar do produto, ou a página cobre a categoria | Tema não relacionado, qualquer que seja o domain rating |
+| **Legitimidade** | Tráfego orgânico real, autores identificados, padrões editoriais | Links de saída majoritariamente com âncoras comerciais não relacionadas, "write for us" em todo assunto, preços de links listados |
+| **Citação em IA** | Os mecanismos citam esta página para os prompts-alvo | Não citada (não reprova, apenas pontua menos) |
+| **Valor para a página-alvo** | Um link aqui chegaria a uma página que precisa de autoridade | Linkaria apenas a home |
+| **Alcançabilidade** | Uma pessoa identificada é responsável pela página | Apenas um formulário genérico |
 
-Domain rating and similar scores are third-party estimates. Use them to sort, never as the qualifying test.
+O domain rating e pontuações semelhantes são estimativas de terceiros. Use-os para ordenar, nunca como o teste de qualificação.
 
-## Writing Outreach
+## Escrevendo o Outreach
 
-Rules that apply to every tactic:
+Regras que valem para toda tática:
 
-- **Lead with their page.** Name the page and what you noticed on it. If you can't name something specific, the prospect isn't qualified yet.
-- **One ask.** Pick one: a link, an update, or an evaluation.
-- **Make it easy.** Give the exact URL and, for a fix, the exact location on their page.
-- **Offer something real** when you have it: a data point for their article, a fixed broken link, an expert quote, a free account to evaluate. Don't offer money for a link in a cold pitch. Paid placements are a separate route, with their own checks in [risk-policy.md](risk-policy.md).
-- **Keep it under 100 words.** Editors skim.
-- **One follow-up**, about a week later. Then stop. See **cold-email** for sending limits, deliverability, and opt-out handling.
+- **Comece pela página deles.** Cite a página e o que você notou nela. Se você não consegue nomear algo específico, o prospect ainda não está qualificado.
+- **Um único pedido.** Escolha um: um link, uma atualização ou uma avaliação.
+- **Facilite.** Dê a URL exata e, no caso de uma correção, o local exato na página deles.
+- **Ofereça algo real** quando tiver: um dado para o artigo deles, um link quebrado corrigido, uma citação de especialista, uma conta grátis para avaliar. Não ofereça dinheiro por um link em um pitch frio. Placements pagos são outra rota, com as suas próprias checagens em [risk-policy.md](risk-policy.md).
+- **Mantenha abaixo de 100 palavras.** Editores passam o olho.
+- **Um follow-up**, cerca de uma semana depois. Depois pare. Veja **cold-email** para limites de envio, entregabilidade e tratamento de descadastro.
 
-### Unlinked mention
-
-```
-Subject: Thanks for including [brand] in [article title]
-
-Hi [name],
-
-Thanks for mentioning [brand] in "[article title]". The line about [specific detail] was spot on.
-
-Would you link the mention to [specific URL]? It covers [what the reader gets there], which fits that section.
-
-[sender name]
-```
-
-### Broken link
+### Menção sem link
 
 ```
-Subject: Broken link on [page title]
+Assunto: Obrigado por incluir a [marca] em [título do artigo]
 
-Hi [name],
+Olá, [nome],
 
-The link to [dead resource name] in your "[page title]" section on [their page] returns a 404.
+Obrigado por mencionar a [marca] em "[título do artigo]". O trecho sobre [detalhe específico] ficou perfeito.
 
-If you want a replacement, our [asset name] covers the same [topic], updated for [year]: [URL]. Either way, wanted you to know.
+Você poderia linkar a menção para [URL específica]? Ela mostra [o que o leitor encontra ali], o que combina com aquela seção.
 
-[sender name]
+[nome do remetente]
 ```
 
-### "Best X" evaluation
+### Link quebrado
 
 ```
-Subject: [product] for your [list title]
+Assunto: Link quebrado em [título da página]
 
-Hi [name],
+Olá, [nome],
 
-Your "[list title]" is one of the guides people use to choose a [category] tool. We're [product], built for [specific audience and use case].
+O link para [nome do recurso morto] na seção "[título da página]", em [página deles], retorna um 404.
 
-If you update it, I can send a free account, pricing, and screenshots so you can judge it yourself.
+Se quiser uma substituição, o nosso [nome do ativo] cobre o mesmo [tema], atualizado para [ano]: [URL]. De qualquer forma, queria avisar.
 
-[sender name]
+[nome do remetente]
 ```
 
-### Resource page
+### Avaliação em "Best X"
 
 ```
-Subject: A resource for your [page title] page
+Assunto: [produto] para a sua [título da lista]
 
-Hi [name],
+Olá, [nome],
 
-Your [page title] page lists [type of resources] for [audience]. Our [asset name] ([URL]) is a free [what it is] that [what it does for that audience].
+A sua "[título da lista]" é um dos guias que as pessoas usam para escolher uma ferramenta de [categoria]. Somos a [produto], feita para [público e caso de uso específicos].
 
-If it fits the list, I'd be glad to see it there.
+Se você for atualizá-la, posso enviar uma conta grátis, os preços e screenshots para você avaliar por conta própria.
 
-[sender name]
+[nome do remetente]
 ```
 
-Rewrite each draft for the specific page. Templates sent unchanged read as templates.
+### Página de recursos
 
-## Tracking
+```
+Assunto: Um recurso para a sua página [título da página]
 
-Keep one sheet so nobody is contacted twice and results can be measured:
+Olá, [nome],
 
-| Column | What goes in it |
+A sua página [título da página] lista [tipo de recursos] para [público]. O nosso [nome do ativo] ([URL]) é um [o que é] gratuito que [o que faz por esse público].
+
+Se couber na lista, ficaria feliz em vê-lo ali.
+
+[nome do remetente]
+```
+
+Reescreva cada rascunho para a página específica. Templates enviados sem alteração parecem templates.
+
+## Acompanhamento
+
+Mantenha uma única planilha para que ninguém seja contatado duas vezes e os resultados possam ser medidos:
+
+| Coluna | O que vai nela |
 |---|---|
-| Domain and page | The exact URL |
-| Tactic | Mention, broken link, list, resource, partner, guest |
-| Target page | Which of your pages the link should go to |
-| AI-cited? | Yes or no, and for which prompt |
-| Contact | Name, role, how found |
-| Status | Qualified, drafted, approved, sent, followed up, replied, placed, declined |
-| Dates | Sent, followed up, placed |
-| Result | Link (followed, nofollow, sponsored), mention only, or none |
+| Domínio e página | A URL exata |
+| Tática | Menção, link quebrado, lista, recurso, parceiro, guest |
+| Página-alvo | Para qual das suas páginas o link deve ir |
+| Citada por IA? | Sim ou não, e para qual prompt |
+| Contato | Nome, cargo, como foi encontrado |
+| Status | Qualificado, redigido, aprovado, enviado, follow-up feito, respondeu, com placement, recusou |
+| Datas | Enviado, follow-up, placement |
+| Resultado | Link (followed, nofollow, sponsored), apenas menção ou nenhum |
 
-The **marketing-loops** backlink-prospecting loop reads this sheet as its state, so a weekly run can skip anyone already contacted.
+O loop de prospecção de backlinks da skill **marketing-loops** lê esta planilha como o seu estado, de modo que uma rodada semanal consegue pular quem já foi contatado.

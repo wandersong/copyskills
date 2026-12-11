@@ -1,61 +1,61 @@
-# Waterfall Enrichment and Cache Reuse
+# Enriquecimento em cascata e reaproveitamento de cache
 
-Load this when a prospect list needs multiple data providers, repeated lookups, or a credit budget. Keep the prospecting skill's ICP, source lineage, contact verification, and compliance rules. This is a workflow design, not a new API or a promise of coverage.
+Carregue este arquivo quando uma lista de prospects precisar de vários provedores de dados, consultas repetidas ou um orçamento de créditos. Mantenha o ICP, a linhagem das fontes, a verificação de contatos e as regras de compliance da skill de prospecção. Isto é um desenho de fluxo de trabalho, não uma nova API nem uma promessa de cobertura.
 
-## Define the Success Condition Before Calling Providers
+## Defina a condição de sucesso antes de chamar os provedores
 
-For each missing field, specify the required input, acceptable output, freshness, and maximum cost. A nonempty response is insufficient: a guessed address, a wrong-company match, or an old job title may fail the acceptance rule.
+Para cada campo faltante, especifique a entrada necessária, a saída aceitável, a atualidade e o custo máximo. Uma resposta não vazia não basta: um endereço deduzido, uma correspondência com a empresa errada ou um cargo antigo podem falhar na regra de aceitação.
 
-Example: find a published business contact for an ICP-fit account, then verify deliverability separately. A provider returning a name alone has not completed that task. Do not expand to personal emails simply because work-email providers found nothing.
+Exemplo: encontrar um contato comercial publicado de uma conta que se encaixa no ICP e depois verificar a entregabilidade separadamente. Um provedor que devolve apenas um nome não concluiu essa tarefa. Não passe para e-mails pessoais só porque os provedores de e-mail corporativo não acharam nada.
 
-Order providers by fit for this field, observed coverage, cost, and latency. There is no universal Hunter/Apollo/FullEnrich order. Use the user's existing connected tools; a manual public-source lookup is also a valid step.
+Ordene os provedores por adequação ao campo, cobertura observada, custo e latência. Não existe uma ordem universal Hunter/Apollo/FullEnrich. Use as ferramentas já conectadas pelo usuário; uma consulta manual em fonte pública também é uma etapa válida.
 
-## Run a Waterfall, Not Every Provider
+## Rode uma cascata, não todos os provedores
 
-1. Normalize the inputs and check existing verified CRM fields.
-2. Read the exact cache entry for the first provider lookup.
-3. If no reusable entry exists, perform that lookup within the authorized budget.
-4. Validate the returned identity and field; record source and retrieval time.
-5. Stop when the acceptance rule is satisfied. Otherwise advance to the next suitable provider.
-6. If all steps return no acceptable result, retain the row as unresolved with a reason. Do not fill blanks with invented values.
+1. Normalize as entradas e confira os campos já verificados no CRM.
+2. Leia a entrada exata do cache para a primeira consulta ao provedor.
+3. Se não houver entrada reaproveitável, faça essa consulta dentro do orçamento autorizado.
+4. Valide a identidade e o campo devolvidos; registre a fonte e o horário da consulta.
+5. Pare quando a regra de aceitação for satisfeita. Caso contrário, avance para o próximo provedor adequado.
+6. Se todas as etapas devolverem resultado inaceitável, mantenha a linha como não resolvida, com o motivo. Não preencha lacunas com valores inventados.
 
-| Lookup outcome | Next action |
+| Resultado da consulta | Próxima ação |
 |---|---|
-| Fresh, accepted result | Reuse it; stop this field's waterfall |
-| Genuine no-match | Advance; optionally cache the no-match briefly |
-| Wrong entity or invalid output | Record rejection; advance if another source can resolve it |
-| Authentication/permission error | Repair the connection; do not label the contact nonexistent |
-| Rate limit, timeout, provider outage | Respect provider retry guidance and budget; defer or use an authorized independent source |
-| Missing required input | Resolve identity first; another identical empty-input call will not help |
+| Resultado atual e aceito | Reaproveite; encerre a cascata deste campo |
+| Sem correspondência genuíno | Avance; opcionalmente faça cache da ausência por pouco tempo |
+| Entidade errada ou saída inválida | Registre a rejeição; avance se outra fonte puder resolver |
+| Erro de autenticação/permissão | Conserte a conexão; não rotule o contato como inexistente |
+| Limite de taxa, timeout, queda do provedor | Respeite a orientação de retentativa e o orçamento do provedor; adie ou use uma fonte independente autorizada |
+| Falta uma entrada obrigatória | Resolva a identidade primeiro; outra chamada idêntica com entrada vazia não vai ajudar |
 
-Apply conditions per row. An already verified contact should not spend credits discovering the same field again. Dependent steps wait for the preceding result; independent missing fields may run concurrently within provider limits.
+Aplique as condições por linha. Um contato já verificado não deve gastar créditos para descobrir o mesmo campo de novo. Etapas dependentes esperam o resultado da anterior; campos faltantes independentes podem rodar em paralelo dentro dos limites do provedor.
 
-For Clay, configure the provider sequence, inputs, and run conditions using its [waterfall documentation](https://university.clay.com/docs/building-a-data-waterfall). Its [workflow guidance](https://university.clay.com/docs/enrichment-in-workflows) distinguishes publishing a setup from running it and spending credits. Other tools need their own documented execution semantics.
+No Clay, configure a sequência de provedores, as entradas e as condições de execução usando a [documentação de waterfall](https://university.clay.com/docs/building-a-data-waterfall). A [orientação de workflow](https://university.clay.com/docs/enrichment-in-workflows) deles distingue publicar uma configuração de executá-la e gastar créditos. Outras ferramentas têm a própria semântica de execução documentada.
 
-## Exact Cache Keys
+## Chaves de cache exatas
 
-Use a structured key with these dimensions:
+Use uma chave estruturada com estas dimensões:
 
 ```text
 workspace/account + provider + endpoint/version + normalized inputs + requested fields/options
 ```
 
-Keep account scope separate even when two customers query the same domain. Normalize domains consistently (case, URL host, trailing dot); remove URL paths only for domain-based lookups. Preserve distinctions a provider treats as meaningful: person versus company, subdomain, country, filters, and email local-part rules. A company-name fuzzy match is not an exact cache hit.
+Mantenha o escopo de conta separado mesmo quando dois clientes consultam o mesmo domínio. Normalize os domínios de forma consistente (maiúsculas/minúsculas, host da URL, ponto final); remova caminhos de URL apenas nas consultas por domínio. Preserve as distinções que um provedor considera significativas: pessoa versus empresa, subdomínio, país, filtros e regras de parte local do e-mail. Uma correspondência aproximada por nome de empresa não é um acerto exato de cache.
 
-Store status, accepted fields, entity identifiers, source, fetched time, expiry, and validation outcome. Never store API keys in keys or result logs. Restrict access to contact data and honor deletion/retention requirements.
+Guarde status, campos aceitos, identificadores de entidade, fonte, horário da consulta, validade e resultado da validação. Nunca guarde chaves de API em chaves de cache ou em logs de resultado. Restrinja o acesso aos dados de contato e respeite as exigências de exclusão/retenção.
 
-- **Fresh accepted hit:** reuse without another charged call.
-- **Expired hit:** refresh fields that require current evidence; label any provisional stale data explicitly.
-- **Miss:** fetch the provider; a cache endpoint's documented 404 may mean only that the cache has no entry, not that the provider found no company.
-- **Negative hit:** apply a separate, usually shorter expiry; changing inputs invalidates the match.
-- **Error:** keep operational failures distinct from no-match records.
+- **Acerto atual e aceito:** reaproveite sem nova chamada cobrada.
+- **Acerto expirado:** atualize os campos que exigem evidência atual; rotule explicitamente qualquer dado provisório defasado.
+- **Falha de cache (miss):** consulte o provedor; um 404 documentado de um endpoint de cache pode significar só que o cache não tem a entrada, não que o provedor não achou a empresa.
+- **Acerto negativo:** aplique uma validade separada, em geral mais curta; mudar as entradas invalida a correspondência.
+- **Erro:** mantenha as falhas operacionais distintas dos registros sem correspondência.
 
-Merge accepted fields with provenance instead of overwriting verified CRM data with nulls or weaker matches. For concurrent duplicate lookups, reuse one in-flight request where supported; guard the final write so a late weaker result cannot replace a newer verified one.
+Una os campos aceitos com a procedência, em vez de sobrescrever dados verificados do CRM com nulos ou correspondências mais fracas. Para consultas duplicadas concorrentes, reaproveite uma única requisição em andamento quando houver suporte; proteja a gravação final para que um resultado tardio e mais fraco não substitua um verificado e mais novo.
 
-## Deliverable and Pilot
+## Entregável e piloto
 
-Return a table with row identity, missing field, provider order, acceptance rule, cache decision, source/date, result, verification status, cost, and unresolved reason. Track cost per accepted field and verified contact, cache reuse, no-match rate, invalid-match rate, and sampled accuracy. Report actual measured savings; a cache does not guarantee a particular reduction.
+Devolva uma tabela com identidade da linha, campo faltante, ordem dos provedores, regra de aceitação, decisão de cache, fonte/data, resultado, status de verificação, custo e motivo de não resolução. Acompanhe o custo por campo aceito e por contato verificado, o reaproveitamento de cache, a taxa de sem correspondência, a taxa de correspondência inválida e a precisão por amostragem. Relate a economia real medida; um cache não garante uma redução específica.
 
-Pilot on representative rows before a broad run: fresh hit, expired hit, true no-match, ambiguous company, provider failure, and duplicate input. Compare with a single-provider control under the same acceptance rule and budget. Pass qualified rows to cold-email only after contact verification; use the revops inbound-routing playbook for live form submissions.
+Faça um piloto em linhas representativas antes de uma rodada ampla: acerto atual, acerto expirado, sem correspondência verdadeiro, empresa ambígua, falha de provedor e entrada duplicada. Compare com um controle de provedor único sob a mesma regra de aceitação e o mesmo orçamento. Repasse as linhas qualificadas ao cold-email só depois da verificação do contato; use o playbook de roteamento inbound do revops para envios de formulário em tempo real.
 
-Patterns adapted from eliasstravik's MIT-licensed GTM engineering toolkit. This playbook works with existing providers or manual research.
+Padrões adaptados do toolkit de GTM engineering de eliasstravik, de licença MIT. Este playbook funciona com provedores já existentes ou com pesquisa manual.

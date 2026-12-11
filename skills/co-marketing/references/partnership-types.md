@@ -1,100 +1,100 @@
-# Partnership Types
+# Tipos de Parceria
 
-Adapted from Corey Haines's *Founding Marketing*, Ch. 11 — "Partnerships tap into existing audiences." The fastest way to reach customers is through companies that already have their attention.
+Adaptado de *Founding Marketing*, de Corey Haines, Cap. 11 — "Partnerships tap into existing audiences." O caminho mais rápido para alcançar clientes é por meio de empresas que já têm a atenção deles.
 
-**Flagship proof:** HubSpot's partner program = **$100M ARR, ~40% of revenue, 3,400+ partners.** Mature partner programs average **~28% of revenue and 2× the growth** of companies without them.
+**Prova de referência:** o programa de parceiros da HubSpot = **US$ 100 milhões de ARR, ~40% da receita, mais de 3.400 parceiros.** Programas de parceiros maduros têm em média **~28% da receita e 2× o crescimento** das empresas que não os têm.
 
-Co-marketing (in the SKILL.md) is one of five partnership types. Use this reference to place a given partnership in the right category and pick the right play. The types stack — most companies run several at once as the program matures.
+O co-marketing (no SKILL.md) é um dos cinco tipos de parceria. Use esta referência para encaixar uma determinada parceria na categoria certa e escolher a jogada certa. Os tipos se somam — a maioria das empresas roda vários ao mesmo tempo à medida que o programa amadurece.
 
-| Type | What it is | Primary payoff |
-|------|-----------|----------------|
-| **Integrations** | Your product connects to another's | Retention, expansion, marketplace discovery |
-| **Reseller** | Partners sell your product for you | Distribution + services revenue |
-| **Affiliate** | Promoters earn commission on referrals | Low-risk, pay-for-performance reach |
-| **Co-marketing** | Joint content/campaigns with a peer | Borrowed audience, brand halo |
-| **App Store / Marketplace** | List inside a platform's ecosystem | Built-in distribution, effective CAC |
-
----
-
-## 1. Integrations
-
-Integrations are the foundation — they make you sticky, unlock expansion, and earn a spot in the partner's marketplace.
-
-**Four ways to build:**
-- **Native** — you build and maintain a direct connection. Best UX, highest cost.
-- **Platform via Zapier/Make** — ride an iPaaS to cover the long tail without building each one.
-- **API-first** — expose a clean public API and let partners build toward you.
-- **Embedded** — your product runs inside theirs (widget, SDK, iframe).
-
-**Calendly's staged integration ladder** — build integrations in order of buyer intent:
-1. **Calendar** (Google/Outlook) — table stakes, required to function.
-2. **Sales stack** (CRM, dialers, Salesforce/HubSpot) — where revenue teams live.
-3. **Marketing stack** (forms, ESP, automation) — top-of-funnel capture.
-
-Each rung deepens the account and widens who inside the company depends on you.
-
-**Marketplace strategy + ASO.** Getting listed isn't enough — apps compete for placement. Treat a marketplace like an app store: optimize the listing (title, keywords, screenshots, reviews, category) the same way you'd do App Store Optimization. Shopify App Store and Salesforce AppExchange are discovery engines; ranking well there is a channel, not an afterthought.
-
-**Why it matters:** **83% of enterprise buyers cite integrations as a purchase-decision factor.** Missing an integration a prospect needs can lose the deal outright.
+| Tipo | O que é | Retorno principal |
+|------|---------|-------------------|
+| **Integrações** | Seu produto se conecta ao de outra empresa | Retenção, expansão, descoberta em marketplace |
+| **Revenda (Reseller)** | Parceiros vendem o seu produto por você | Distribuição + receita de serviços |
+| **Afiliados** | Divulgadores ganham comissão por indicações | Alcance de baixo risco, pago por performance |
+| **Co-marketing** | Conteúdo/campanhas conjuntos com um par | Audiência emprestada, halo de marca |
+| **App Store / Marketplace** | Listagem dentro do ecossistema de uma plataforma | Distribuição embutida, CAC eficiente |
 
 ---
 
-## 2. Reseller programs
+## 1. Integrações
 
-Turn other companies into a sales force. Partners resell your product and layer their own services on top.
+As integrações são a base — elas fazem você ficar "grudado" no cliente, destravam a expansão e garantem um lugar no marketplace do parceiro.
 
-**Economics:** resellers typically earn **20–40% of LTV** on the software, plus **2–3× that amount in services** (implementation, training, retainers) they sell around it. The services margin is what makes the partner care.
+**Quatro formas de construir:**
+- **Nativa** — você constrói e mantém uma conexão direta. Melhor UX, maior custo.
+- **Plataforma via Zapier/Make** — pegue carona numa iPaaS para cobrir a cauda longa sem construir cada integração.
+- **API-first** — exponha uma API pública limpa e deixe os parceiros construírem na sua direção.
+- **Embutida (Embedded)** — seu produto roda dentro do deles (widget, SDK, iframe).
 
-**HubSpot's agency playbook (Peter Caputa).** HubSpot turned marketing agencies into resellers by making the agency's own business better: give them a product to sell, certifications to differentiate on, and a co-selling motion. Agencies became a durable, compounding distribution channel — the engine behind the $100M ARR partner program.
+**A escada de integrações em etapas da Calendly** — construa integrações na ordem da intenção do comprador:
+1. **Calendário** (Google/Outlook) — o básico, necessário para funcionar.
+2. **Stack de vendas** (CRM, discadores, Salesforce/HubSpot) — onde vivem os times de receita.
+3. **Stack de marketing** (formulários, ESP, automação) — captura de topo de funil.
 
-**Partner enablement is the work.** A reseller program lives or dies on enablement: onboarding, certification, sales collateral, deal registration, co-selling support, and a partner portal. Signing partners is easy; getting them to actually sell requires you to train and equip them.
+Cada degrau aprofunda a conta e amplia o número de pessoas dentro da empresa que dependem de você.
+
+**Estratégia de marketplace + ASO.** Estar listado não basta — os apps competem por posicionamento. Trate um marketplace como uma app store: otimize a listagem (título, palavras-chave, screenshots, avaliações, categoria) do mesmo jeito que faria na App Store Optimization. A Shopify App Store e o Salesforce AppExchange são motores de descoberta; ranquear bem ali é um canal, não um detalhe.
+
+**Por que importa:** **83% dos compradores enterprise citam integrações como um fator na decisão de compra.** Não ter uma integração de que o prospect precisa pode fazer você perder o negócio de cara.
 
 ---
 
-## 3. Affiliate programs
+## 2. Programas de revenda (Reseller)
 
-Pay-for-performance reach. Affiliates promote you and earn commission on conversions — low downside, since you pay only on results.
+Transforme outras empresas numa força de vendas. Os parceiros revendem o seu produto e acrescentam os próprios serviços por cima.
 
-**Proof points:**
-- **ConvertKit + Pat Flynn** — a single trusted creator can become a top-of-funnel channel on their own.
-- **Demio** — **50% commissions** to make the program worth a promoter's real effort.
-- **Cometly** — **$251K in a single launch day**, driven by one top affiliate plus **Rewardful** for tracking and payouts.
+**Economia:** os revendedores costumam ganhar **20–40% do LTV** do software, mais **2–3× esse valor em serviços** (implementação, treinamento, retainers) que vendem ao redor dele. A margem dos serviços é o que faz o parceiro se importar.
 
-**The 20/80 affiliate power law.** ~20% of affiliates drive ~80% of revenue. Don't spread effort evenly across a long tail — **identify super-promoters and invest disproportionately** in them (higher rates, custom assets, early access, direct relationship).
+**O playbook de agências da HubSpot (Peter Caputa).** A HubSpot transformou agências de marketing em revendedoras ao melhorar o próprio negócio delas: deu a elas um produto para vender, certificações para se diferenciarem e uma dinâmica de venda conjunta. As agências se tornaram um canal de distribuição durável e cumulativo — o motor por trás do programa de parceiros de US$ 100 milhões de ARR.
 
-**Buyout clauses.** For a super-promoter you want to lock in (or eventually replace with owned channel), a buyout clause lets you pay out future commissions as a lump sum — commonly **~12× the monthly commission**. It caps long-term liability and gives the affiliate a clean exit.
+**Capacitar o parceiro (partner enablement) é o trabalho.** Um programa de revenda vive ou morre pela capacitação: onboarding, certificação, materiais de vendas, registro de negócios, apoio à venda conjunta e um portal do parceiro. Assinar parceiros é fácil; fazê-los vender de verdade exige que você os treine e equipe.
 
-> Affiliate mechanics — commission structures, cookie windows, fraud, tooling (Rewardful/Tolt/PartnerStack) — belong in the **referrals** skill. Keep affiliate work here at the partnership-strategy level: which promoters to recruit, how to tier them, when to buy out.
+---
+
+## 3. Programas de afiliados
+
+Alcance pago por performance. Os afiliados divulgam você e ganham comissão sobre as conversões — risco baixo, já que você só paga pelos resultados.
+
+**Provas:**
+- **ConvertKit + Pat Flynn** — um único criador de confiança pode virar, por conta própria, um canal de topo de funil.
+- **Demio** — **comissões de 50%** para fazer o programa valer o esforço real de um divulgador.
+- **Cometly** — **US$ 251 mil em um único dia de lançamento**, impulsionado por um grande afiliado mais o **Rewardful** para rastreamento e pagamentos.
+
+**A lei de potência 20/80 dos afiliados.** ~20% dos afiliados geram ~80% da receita. Não distribua o esforço por igual pela cauda longa — **identifique os super-divulgadores e invista desproporcionalmente neles** (comissões maiores, materiais sob medida, acesso antecipado, relacionamento direto).
+
+**Cláusulas de buyout.** Para um super-divulgador que você quer travar (ou, no futuro, substituir por um canal próprio), uma cláusula de buyout permite pagar as comissões futuras em uma parcela única — comumente **~12× a comissão mensal**. Ela limita o passivo de longo prazo e dá ao afiliado uma saída limpa.
+
+> A mecânica dos afiliados — estruturas de comissão, janelas de cookie, fraude, ferramentas (Rewardful/Tolt/PartnerStack) — pertence à skill **referrals**. Mantenha aqui o trabalho com afiliados no nível da estratégia de parcerias: quais divulgadores recrutar, como organizá-los em níveis, quando fazer o buyout.
 
 ---
 
 ## 4. Co-marketing
 
-Joint campaigns with a non-competing peer who shares your audience. Covered in depth in the main SKILL.md (campaign types, partner scoring, agreements). Two ideas from the chapter worth calling out:
+Campanhas conjuntas com um par não concorrente que compartilha a sua audiência. Tratado em profundidade no SKILL.md principal (tipos de campanha, pontuação de parceiros, acordos). Duas ideias do capítulo que merecem destaque:
 
-**Permissionless co-marketing (Notion's coined move) — the single most actionable idea in the chapter.** You don't need a signed partnership to ride a bigger brand. Notion built and published templates *for* Airbnb, Amazon, and Tesla — no permission, no contract — capturing search demand and brand halo from companies far larger than itself. **Build assets around brands your audience already loves; let the association do the work.**
+**Co-marketing sem permissão (jogada cunhada pelo Notion) — a ideia mais acionável do capítulo.** Você não precisa de uma parceria assinada para pegar carona numa marca maior. O Notion criou e publicou templates *para* Airbnb, Amazon e Tesla — sem permissão, sem contrato — captando demanda de busca e halo de marca de empresas muito maiores que ele. **Construa ativos em torno de marcas que a sua audiência já ama; deixe a associação fazer o trabalho.**
 
-**Content ecosystems.** Gong earned reach by showing up consistently on **SaaStr** (the audience it wanted, hosted by someone else) rather than only building its own. Pair with the lowest-friction swaps — **newsletter swaps** and cross-promotion — where each side keeps its own leads and simply exposes the other to its audience.
+**Ecossistemas de conteúdo.** A Gong ganhou alcance ao aparecer de forma consistente no **SaaStr** (a audiência que queria, hospedada por outra pessoa) em vez de construir apenas a sua própria. Combine com as trocas de menor atrito — **troca de newsletters** e cross-promotion — em que cada lado fica com os próprios leads e simplesmente expõe o outro à sua audiência.
 
 ---
 
 ## 5. App Store / Marketplace
 
-List your product inside a platform's ecosystem and inherit its distribution.
+Liste o seu produto dentro do ecossistema de uma plataforma e herde a distribuição dela.
 
-- **Grammarly's Chrome Web Store extension** took it from **0 to 10M users** — the store *was* the acquisition channel.
-- **Model marketplace fees from the actual contract.** Typical cuts run 15–30% (Apple: 15% for small businesses and for subscriptions after year one, 30% standard; see [Apple's Small Business Program](https://developer.apple.com/app-store/small-business-program/)), but rates depend on platform, region, and program. A fee charged on every renewal is a recurring distribution cost, not a one-time acquisition cost. Include it in contribution margin and cash payback, then add actual upfront acquisition costs separately. For example, a $100 monthly subscription with a $30 marketplace fee and $20 serving cost contributes $50 per month; a separate $300 acquisition cost takes six months to recover before churn or cash delays. Avoid counting the same fee in both CAC and recurring costs.
-- **Go all-in on one platform when it maps to your ICP.** Arrows built its entire GTM around **HubSpot** — deep integration, presence in the [HubSpot Marketplace](https://www.hubspot.com/technology-partner-case-studies/arrows), and co-selling — rather than spreading thin across many ecosystems.
+- **A extensão do Grammarly na Chrome Web Store** o levou **de 0 a 10 milhões de usuários** — a loja *foi* o canal de aquisição.
+- **Modele as taxas do marketplace a partir do contrato real.** Os percentuais típicos ficam entre 15 e 30% (Apple: 15% para pequenas empresas e para assinaturas depois do primeiro ano, 30% no padrão; veja o [Small Business Program da Apple](https://developer.apple.com/app-store/small-business-program/)), mas as taxas dependem da plataforma, da região e do programa. Uma taxa cobrada em cada renovação é um custo recorrente de distribuição, não um custo de aquisição pontual. Inclua-a na margem de contribuição e no payback de caixa e some separadamente os custos de aquisição realmente pagos de início. Por exemplo, uma assinatura mensal de US$ 100 com uma taxa de marketplace de US$ 30 e um custo de operação de US$ 20 contribui com US$ 50 por mês; um custo de aquisição separado de US$ 300 leva seis meses para ser recuperado, antes de churn ou atrasos de caixa. Evite contar a mesma taxa tanto no CAC quanto nos custos recorrentes.
+- **Aposte tudo em uma plataforma quando ela corresponde ao seu ICP.** A Arrows construiu todo o seu GTM em torno da **HubSpot** — integração profunda, presença no [HubSpot Marketplace](https://www.hubspot.com/technology-partner-case-studies/arrows) e venda conjunta — em vez de se espalhar por vários ecossistemas.
 
-**When to choose this:** if a single platform owns your buyer's daily workflow, being *inside* it beats trying to pull users out to your own site.
+**Quando escolher isto:** se uma única plataforma domina o fluxo de trabalho diário do seu comprador, estar *dentro* dela vale mais do que tentar puxar os usuários para o seu próprio site.
 
 ---
 
-## Choosing where to start
+## Escolhendo por onde começar
 
-- **Retention/expansion problem** → Integrations first (and the marketplace listing that comes with them).
-- **Need distribution without headcount** → Affiliate (fast, pay-on-results) or Reseller (slower, higher-touch, services upside).
-- **Have content but no reach** → Co-marketing, starting with permissionless assets and newsletter swaps.
-- **A platform owns your buyer's workflow** → App Store / Marketplace, all-in.
+- **Problema de retenção/expansão** → Integrações primeiro (e a listagem no marketplace que vem com elas).
+- **Precisa de distribuição sem aumentar o time** → Afiliados (rápido, pago por resultado) ou Revenda (mais lento, mais contato, com o potencial dos serviços).
+- **Tem conteúdo, mas não alcance** → Co-marketing, começando por ativos sem permissão e trocas de newsletter.
+- **Uma plataforma domina o fluxo de trabalho do seu comprador** → App Store / Marketplace, com tudo.
 
-Programs compound: integrations create marketplace presence, marketplace presence attracts resellers, resellers and affiliates create the case studies that fuel co-marketing.
+Os programas se acumulam: integrações criam presença em marketplace, a presença em marketplace atrai revendedores, e revendedores e afiliados criam os cases que alimentam o co-marketing.

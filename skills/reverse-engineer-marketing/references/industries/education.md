@@ -1,86 +1,86 @@
-# Education: Teardown Pack
+# Educação: Pacote de Teardown
 
-Load this pack for edtech products, online courses and cohort programs, bootcamps, and colleges and schools. Education is a considered, high-anxiety purchase with long cycles, seasonal intakes, and strict rules on outcome claims, so the funnel runs through info sessions, advisors, financing, and proof of results.
+Carregue este pacote para produtos de edtech, cursos online e programas em turma, bootcamps e faculdades e escolas. Educação é uma compra ponderada e de alta ansiedade, com ciclos longos, ingressos sazonais e regras rígidas sobre alegações de resultados, então o funil passa por sessões informativas, consultores, financiamento e prova de resultados.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Apply now", "Request info", "Book an info session", or "Next cohort starts" as the main calls to action.
-- Program pages with start dates, tuition, and financing; syllabus or curriculum downloads behind a form.
-- Enrollment CRM and application tools in the page source or on subdomains (`apply.`, `admissions.`, `learn.`, `courses.`), visible through `teardown.mjs stack` and `teardown.mjs subdomains`.
-- Course platforms behind course pages (Teachable, Thinkific, Kajabi, Podia, Maven), visible in page scripts or as raw CNAME targets on subdomains like `learn.` and `academy.` in `teardown.mjs dns`.
-- For schools and colleges: `.edu` domains, accreditation statements, and outcomes or consumer information pages.
-- `teardown.mjs detect <domain>` flags these together as education.
+- "Inscreva-se agora", "Solicite informações", "Agende uma sessão informativa" ou "Próxima turma começa em" como principais chamadas para ação.
+- Páginas de programas com datas de início, mensalidade e financiamento; downloads de ementa ou currículo atrás de um formulário.
+- CRM de matrículas e ferramentas de inscrição no código-fonte da página ou em subdomínios (`apply.`, `admissions.`, `learn.`, `courses.`), visíveis pelo `teardown.mjs stack` e `teardown.mjs subdomains`.
+- Plataformas de cursos por trás das páginas dos cursos (Teachable, Thinkific, Kajabi, Podia, Maven), visíveis em scripts da página ou como alvos CNAME brutos em subdomínios como `learn.` e `academy.` no `teardown.mjs dns`.
+- Para escolas e faculdades: domínios `.edu`, declarações de credenciamento e páginas de resultados ou informações ao consumidor.
+- `teardown.mjs detect <domain>` sinaliza esses itens em conjunto como educação.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Intakes are seasonal.** Enrollment spikes before each cohort or term start, so the traffic curve has a sawtooth shape. Compare intake to intake, not month to month.
-- **The info session is the conversion step.** Webinars, open houses, and advisor calls move most applicants. Count how often they run and what they offer at the end.
-- **Financing unlocks the price.** Payment plans, loans, income share agreements, employer sponsorship, and scholarships often line up with growth more than ads do.
-- **Outcomes are the product.** Job placement reports, salary claims, and student stories carry the marketing, and they're tightly regulated.
-- **Partnerships bring demand.** Employer, university, and platform partnerships (course marketplaces, workforce programs) can deliver whole cohorts.
+- **Os ingressos são sazonais.** As matrículas disparam antes do início de cada turma ou período, então a curva de tráfego tem formato de dente de serra. Compare ingresso com ingresso, não mês com mês.
+- **A sessão informativa é a etapa de conversão.** Webinars, portas abertas e ligações com consultores movem a maior parte dos candidatos. Conte com que frequência acontecem e o que oferecem no final.
+- **O financiamento destrava o preço.** Planos de pagamento, empréstimos, acordos de participação nos rendimentos (ISAs), patrocínio de empregadores e bolsas muitas vezes coincidem mais com o crescimento do que os anúncios.
+- **Os resultados são o produto.** Relatórios de colocação profissional, alegações salariais e histórias de alunos carregam o marketing, e são rigidamente regulados.
+- **Parcerias trazem demanda.** Parcerias com empregadores, universidades e plataformas (marketplaces de cursos, programas de qualificação profissional) podem entregar turmas inteiras.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Cohort start dates over time | Wayback captures of program and calendar pages, read by hand (`history` only tracks prices) | How often they launch cohorts and how that cadence grew; each new intake becomes a move in moves.csv |
-| Tuition and financing history | `teardown.mjs history <tuition page url>` and Wayback captures of financing pages | Price changes and when payment plans, ISAs, or loan partners appeared |
-| ★ Outcomes reports | Published placement or outcomes reports, and their archived versions | What they claim, how they measure it, and whether the method changed |
-| Info session and webinar cadence | Event pages, registration pages, and their archives | How often they run the main conversion event |
-| Scholarship and discount campaigns | Archived homepage banners via `teardown.mjs hero` and scholarship pages | Deadline-driven promotions tied to each intake |
-| New programs and tracks | `teardown.mjs sitemap-growth <domain>` for new program paths | When they expanded into new subjects; first appearance becomes a move |
-| Employer and university partners | Partner pages and press releases, with dates | Partnership-driven enrollment channels |
-| Course marketplace presence | Their listings on course marketplaces and learning platforms | Whether third-party marketplaces feed them students |
-| Paid ads | `teardown.mjs sc-ads` and ad libraries, filtered for intake deadlines | Seasonal spend pattern and which outcomes they lead with |
-| ★ Student reviews and community | Review sites for courses and bootcamps, Reddit threads, alumni groups | Real outcomes, complaints, and what drives referrals |
-| Free content and lead magnets | Free courses, mini-courses, challenges, and syllabus downloads | The top of the enrollment funnel |
-| For colleges: public data | Federal data such as the College Scorecard and IPEDS in the US | Enrollment, costs, and completion over years, as real numbers |
-| ★ State disclosures for private schools | State regulator filings, such as California's School Performance Fact Sheets and annual reports for schools approved by the Bureau for Private Postsecondary Education | Completion and placement rates on the regulator's terms, to check against marketing claims |
+| ★ Datas de início de turmas ao longo do tempo | Capturas do Wayback das páginas de programas e calendário, lidas manualmente (o `history` só acompanha preços) | Com que frequência lançam turmas e como essa cadência cresceu; cada novo ingresso vira um movimento no moves.csv |
+| Histórico de mensalidade e financiamento | `teardown.mjs history <tuition page url>` e capturas do Wayback das páginas de financiamento | Mudanças de preço e quando apareceram planos de pagamento, ISAs ou parceiros de crédito |
+| ★ Relatórios de resultados | Relatórios publicados de colocação ou resultados e suas versões arquivadas | O que alegam, como medem e se o método mudou |
+| Cadência de sessões informativas e webinars | Páginas de eventos, páginas de inscrição e seus arquivos | Com que frequência rodam o principal evento de conversão |
+| Campanhas de bolsas e descontos | Banners arquivados da home via `teardown.mjs hero` e páginas de bolsas | Promoções com prazo vinculadas a cada ingresso |
+| Novos programas e trilhas | `teardown.mjs sitemap-growth <domain>` para novos caminhos de programas | Quando expandiram para novas áreas; a primeira aparição vira um movimento |
+| Parceiros empregadores e universidades | Páginas de parceiros e press releases, com datas | Canais de matrícula impulsionados por parcerias |
+| Presença em marketplaces de cursos | As listagens deles em marketplaces de cursos e plataformas de aprendizagem | Se marketplaces de terceiros alimentam alunos para eles |
+| Anúncios pagos | `teardown.mjs sc-ads` e bibliotecas de anúncios, filtrando por prazos de ingresso | Padrão sazonal de gasto e com quais resultados eles abrem |
+| ★ Reviews de alunos e comunidade | Sites de reviews de cursos e bootcamps, threads no Reddit, grupos de ex-alunos | Resultados reais, reclamações e o que gera indicações |
+| Conteúdo gratuito e iscas digitais | Cursos gratuitos, minicursos, desafios e downloads de ementa | O topo do funil de matrículas |
+| Para faculdades: dados públicos | Dados federais como o College Scorecard e o IPEDS nos EUA | Matrículas, custos e conclusão ao longo dos anos, como números reais |
+| ★ Divulgações estaduais de escolas privadas | Registros em reguladores estaduais, como as School Performance Fact Sheets da Califórnia e os relatórios anuais de escolas aprovadas pelo Bureau for Private Postsecondary Education | Taxas de conclusão e colocação nos termos do regulador, para conferir com as alegações de marketing |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Request info and attend an info session** with approval, under the user's real name. Record the email and SMS sequence by day, how fast an advisor follows up, the questions they ask, and the offer at the end of the session.
-- **Start an application** only if the user approves, and stop before submitting. Note the steps, the essay or assessment, and any application fee.
-- **Free courses or trials:** take them and log the upsell path to the paid program.
-- **Guardrails:** don't book advisor calls you won't attend, and don't submit applications under a false identity; admissions teams and small course creators lose real time.
+- **Solicite informações e participe de uma sessão informativa** com aprovação, sob o nome real do usuário. Registre a sequência de e-mails e SMS por dia, a rapidez com que um consultor faz o follow-up, as perguntas que ele faz e a oferta no final da sessão.
+- **Inicie uma inscrição** apenas se o usuário aprovar e pare antes de enviá-la. Anote os passos, a redação ou avaliação e qualquer taxa de inscrição.
+- **Cursos gratuitos ou trials:** faça-os e registre o caminho de upsell para o programa pago.
+- **Salvaguardas:** não agende ligações com consultores a que não comparecerá e não envie inscrições sob uma identidade falsa; as equipes de admissão e os pequenos criadores de cursos perdem tempo real.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Outcome and earnings claims:** the FTC polices job placement and salary claims, and in 2021 it sent for-profit schools a notice of penalty offenses on earnings and job claims, which makes violations finable. Many states regulate private postsecondary schools and bootcamps, including what they can advertise (California's Bureau for Private Postsecondary Education is one).
-- **Accreditation:** only accredited institutions can claim accreditation, and some terms ("degree", "university") are protected in many jurisdictions.
-- **Financing:** loans and income share agreements fall under lending rules. A 2021 CFPB consent order treated income share agreements as private education loans, which brings disclosure duties. Check with counsel before copying a financing offer.
-- **Student privacy:** FERPA (US) and similar laws protect student records; testimonials need consent.
-- **Recruiting rules:** schools that take federal student aid (Title IV) can't pay recruiters per enrollment, which shapes their sales team and lead-vendor deals.
+- **Alegações de resultados e ganhos:** a FTC fiscaliza alegações de colocação profissional e salário e, em 2021, enviou a escolas com fins lucrativos um aviso de práticas puníveis (notice of penalty offenses) sobre alegações de ganhos e empregos, o que torna as violações passíveis de multa. Muitos estados regulam escolas privadas de ensino pós-secundário e bootcamps, incluindo o que podem anunciar (o Bureau for Private Postsecondary Education da Califórnia é um deles).
+- **Credenciamento:** apenas instituições credenciadas podem alegar credenciamento, e alguns termos ("diploma", "universidade") são protegidos em muitas jurisdições.
+- **Financiamento:** empréstimos e acordos de participação nos rendimentos estão sujeitos às regras de crédito. Uma ordem de consentimento da CFPB de 2021 tratou os ISAs como empréstimos educacionais privados, o que traz deveres de divulgação. Consulte um advogado antes de copiar uma oferta de financiamento.
+- **Privacidade dos alunos:** a FERPA (EUA) e leis semelhantes protegem os registros dos alunos; depoimentos exigem consentimento.
+- **Regras de captação:** escolas que recebem auxílio federal a estudantes (Title IV) não podem pagar recrutadores por matrícula, o que molda o time de vendas e os acordos com fornecedores de leads.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A recurring info session or live workshop as the main conversion step | **events** |
-| A free mini-course or challenge that leads into the paid program | **lead-magnets** |
-| An intake-based launch with a deadline and scholarship | **launch**, **offers** |
-| An outcomes page with a clear, honest method | **copywriting**, **product-marketing** |
-| Program pages per career or skill, built from real curricula | **programmatic-seo** |
-| An advisor follow-up sequence by email and SMS | **emails**, **sms** |
-| An alumni referral program | **referrals** |
+| Uma sessão informativa ou workshop ao vivo recorrente como principal etapa de conversão | **events** |
+| Um minicurso ou desafio gratuito que leva ao programa pago | **lead-magnets** |
+| Um lançamento por ingresso com prazo e bolsa | **launch**, **offers** |
+| Uma página de resultados com um método claro e honesto | **copywriting**, **product-marketing** |
+| Páginas de programa por carreira ou habilidade, construídas a partir de currículos reais | **programmatic-seo** |
+| Uma sequência de follow-up de consultores por e-mail e SMS | **emails**, **sms** |
+| Um programa de indicação por ex-alunos | **referrals** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Lead to applicant rate:** inquiries that start an application.
-- **Applicant to enrolled rate:** applications that become paid enrollments.
-- **Info session show rate and conversion:** registrants who attend, and attendees who apply.
-- **Cost per enrollment:** marketing spend per enrolled student.
-- **Completion rate:** enrolled students who finish.
-- **Outcome rate:** graduates who reach the promised outcome, by the published method.
-- **Cohort fill rate:** seats filled per intake.
+- **Taxa de lead para candidato:** consultas que iniciam uma inscrição.
+- **Taxa de candidato para matriculado:** inscrições que viram matrículas pagas.
+- **Taxa de comparecimento e conversão da sessão informativa:** inscritos que comparecem e participantes que se candidatam.
+- **Custo por matrícula:** gasto de marketing por aluno matriculado.
+- **Taxa de conclusão:** alunos matriculados que terminam.
+- **Taxa de resultado:** formados que alcançam o resultado prometido, pelo método publicado.
+- **Taxa de preenchimento da turma:** vagas preenchidas por ingresso.

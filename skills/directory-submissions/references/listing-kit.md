@@ -1,24 +1,24 @@
-# Listing Kit
+# Kit de Listagem
 
-Most directories, review sites, registries, and awesome lists ask for the same 20–25 facts with different length limits. Fill this kit in once before the first submission, then copy from it. It keeps facts consistent across listings (the same name, URL, pricing, and category everywhere), which helps both moderators and AI engines match the listings to one product.
+A maioria dos diretórios, sites de avaliação, registros e awesome lists pede os mesmos 20 a 25 fatos, com limites de tamanho diferentes. Preencha este kit uma única vez antes da primeira submissão e depois copie dele. Isso mantém os fatos consistentes entre as listagens (mesmo nome, URL, preço e categoria em todo lugar), o que ajuda tanto os moderadores quanto os mecanismos de IA a associar as listagens a um único produto.
 
-The kit holds the facts and a base version of the copy at each length. Rule 3 still applies: before each tier, adapt the opening sentence and emphasis using `positioning-variations.md`. Keep the facts identical; vary the framing.
+O kit guarda os fatos e uma versão-base do texto em cada tamanho. A Regra 3 continua valendo: antes de cada tier, adapte a frase de abertura e a ênfase usando `positioning-variations.md`. Mantenha os fatos idênticos; varie o enquadramento.
 
-Save it as `listing-kit.json` (or `.md`) in the repo or a shared folder so later submissions, relaunches, and teammates use the same source.
+Salve como `listing-kit.json` (ou `.md`) no repositório ou em uma pasta compartilhada, para que submissões futuras, relançamentos e colegas usem a mesma fonte.
 
 ---
 
-## Gather Before Asking
+## Reúna Antes de Perguntar
 
-Fill as much as you can from what already exists, then ask the user only for what's missing:
+Preencha o máximo que puder com o que já existe e pergunte ao usuário apenas o que faltar:
 
-- `package.json`, `README.md`, and any plugin or registry manifests in the repo
-- The homepage `<title>`, meta description, and Open Graph tags
-- The pricing, privacy, terms, and contact pages
-- Logo, favicon, and screenshot files in the repo's public or assets folder
-- `.agents/product-marketing.md`, if it exists, for audience, competitors, and positioning
+- `package.json`, `README.md` e quaisquer manifestos de plugin ou registro no repositório
+- O `<title>` da home, a meta description e as tags Open Graph
+- As páginas de preços, privacidade, termos e contato
+- Arquivos de logo, favicon e screenshots na pasta public ou assets do repositório
+- `.agents/product-marketing.md`, se existir, para público, concorrentes e posicionamento
 
-Flag anything that doesn't match across sources (two different taglines, an old price on the pricing page) and ask which is current before using it.
+Sinalize tudo o que não bater entre as fontes (duas taglines diferentes, um preço antigo na página de preços) e pergunte qual está valendo antes de usar.
 
 ---
 
@@ -83,48 +83,48 @@ Flag anything that doesn't match across sources (two different taglines, an old 
 }
 ```
 
-### Field notes
+### Notas sobre os campos
 
-| Field | Limit | Notes |
+| Campo | Limite | Notas |
 |---|---|---|
-| `tagline_40` | 40 chars | Launch sites and badge widgets. Say what it does, not a slogan. |
-| `tagline_60` | 60 chars | Product Hunt-style taglines and title fields. Name the category so search intent matches. |
-| `summary_100` | 100 chars | Short-description fields, and the Official MCP Registry `server.json` description (see `agent-registry-files.md` for its limit). |
-| `summary_160` | 160 chars | Meta-description-length fields. Who it's for, what goes in, what comes out. |
-| `description_500` | ~500 chars | Fields with a minimum or maximum near 500. Some forms reject text under their minimum, so check before pasting. |
-| `description_150_words` | ~150 words | Long descriptions. Start from this and adapt per tier with `positioning-variations.md`. |
-| `awesome_list_line` | One line | Match each list's format exactly. No hype words, no tracking parameters. |
-| `alternatives_to` | 3–5 names | For AlternativeTo, SaaSHub, and "alternative" fields. Only products a buyer would really compare. |
-| `listing_email` | — | A role address on the product domain (`hello@`, `press@`), not a personal inbox. See contact hygiene in the main skill. |
-| `company_name_public` | — | The brand name, not a holding company or personal LLC, unless the directory requires the legal entity. |
-| `pricing.checked_on` | — | Date the pricing was last confirmed. Recheck before a new batch. |
+| `tagline_40` | 40 caracteres | Sites de lançamento e widgets de badge. Diga o que o produto faz, não um slogan. |
+| `tagline_60` | 60 caracteres | Taglines no estilo Product Hunt e campos de título. Nomeie a categoria para casar com a intenção de busca. |
+| `summary_100` | 100 caracteres | Campos de descrição curta e a descrição do `server.json` do Official MCP Registry (veja o limite em `agent-registry-files.md`). |
+| `summary_160` | 160 caracteres | Campos do tamanho de uma meta description. Para quem é, o que entra, o que sai. |
+| `description_500` | ~500 caracteres | Campos com mínimo ou máximo perto de 500. Alguns formulários rejeitam texto abaixo do mínimo, então confira antes de colar. |
+| `description_150_words` | ~150 palavras | Descrições longas. Parta dela e adapte por tier com `positioning-variations.md`. |
+| `awesome_list_line` | Uma linha | Siga exatamente o formato de cada lista. Sem palavras de hype, sem parâmetros de rastreamento. |
+| `alternatives_to` | 3 a 5 nomes | Para AlternativeTo, SaaSHub e campos de "alternativa". Apenas produtos que um comprador realmente compararia. |
+| `listing_email` | — | Um endereço de função no domínio do produto (`hello@`, `press@`), não uma caixa pessoal. Veja a higiene de contato na skill principal. |
+| `company_name_public` | — | O nome da marca, não uma holding nem uma LLC pessoal, a menos que o diretório exija a entidade legal. |
+| `pricing.checked_on` | — | Data da última confirmação do preço. Reverifique antes de um novo lote. |
 
-Count characters, not words, for the `_40`, `_60`, `_100`, and `_160` fields. Form limits are hard cutoffs, and a cut-off tagline looks careless on the live listing.
+Conte caracteres, não palavras, nos campos `_40`, `_60`, `_100` e `_160`. Os limites dos formulários são cortes secos, e uma tagline cortada ao meio parece descuido na listagem publicada.
 
-### Writing the copy
+### Escrevendo o texto
 
-- Plain, factual sentences. Moderators and awesome-list maintainers reject copy that reads like an ad.
-- Skip hype words ("revolutionary," "seamless," "game-changing," "unleash"), exclamation marks, and emoji.
-- Name concrete inputs, outputs, integrations, and limits. "Turns Stripe exports into a monthly churn report" beats "powerful analytics."
-- Keep claims you can back up. Don't put a user count, rating, or "#1" in a listing unless it's current and sourced.
+- Frases simples e factuais. Moderadores e mantenedores de awesome lists rejeitam texto que parece anúncio.
+- Evite palavras de hype ("revolucionário", "perfeito", "que muda o jogo", "libere"), pontos de exclamação e emoji.
+- Nomeie entradas, saídas, integrações e limites concretos. "Transforma exportações do Stripe em um relatório mensal de churn" vence "análises poderosas".
+- Mantenha só alegações que você consegue sustentar. Não ponha número de usuários, nota nem "nº 1" em uma listagem a menos que esteja atualizado e com fonte.
 
-### Asset sizes
+### Tamanhos dos assets
 
-Keep these exported and hosted at stable URLs before the first batch:
+Deixe estes arquivos exportados e hospedados em URLs estáveis antes do primeiro lote:
 
-| Asset | Size | Used by |
+| Asset | Tamanho | Usado por |
 |---|---|---|
-| Square logo | 1024×1024 and 512×512 PNG, plus SVG | Most directories; some need a transparent background |
-| Small icon | 48–64px PNG or WebP, plus favicon | Directory cards, registries |
-| Social image | 1200×630 | Link previews, some launch sites |
-| Screenshots | 1920×1080 and 1280×800 | Review sites, launch sites; some cap file size, so keep a compressed copy |
-| Demo video | 60–90 seconds | Product Hunt, review sites |
+| Logo quadrado | PNG 1024×1024 e 512×512, mais SVG | A maioria dos diretórios; alguns exigem fundo transparente |
+| Ícone pequeno | PNG ou WebP de 48 a 64px, mais favicon | Cards de diretório, registros |
+| Imagem social | 1200×630 | Prévias de link, alguns sites de lançamento |
+| Screenshots | 1920×1080 e 1280×800 | Sites de avaliação, sites de lançamento; alguns limitam o tamanho do arquivo, então mantenha uma cópia comprimida |
+| Vídeo de demonstração | 60 a 90 segundos | Product Hunt, sites de avaliação |
 
 ---
 
-## Submission Log
+## Log de Submissões
 
-Keep one log for every attempt, including skips and rejections, and check it before starting each directory so nothing is submitted twice. The CSV in `submission-tracker-template.csv` works, or keep the same fields as JSON:
+Mantenha um único log com toda tentativa, inclusive puladas e rejeitadas, e consulte-o antes de iniciar cada diretório para que nada seja submetido duas vezes. O CSV de `submission-tracker-template.csv` serve, ou mantenha os mesmos campos em JSON:
 
 ```json
 {
@@ -139,8 +139,8 @@ Keep one log for every attempt, including skips and rejections, and check it bef
 }
 ```
 
-Use `needs_human` for anything the agent stopped on: a CAPTCHA, a login, a payment, a legal agreement, or an unclear category.
+Use `needs_human` para tudo em que o agente parou: um CAPTCHA, um login, um pagamento, um acordo legal ou uma categoria incerta.
 
 ---
 
-The single-kit approach and the agent submission rules in the main skill were prompted by [Ilias Ism's directory-submissions skill](https://github.com/Illyism/seo-skills); the content here is written independently.
+A abordagem de kit único e as regras de submissão por agente da skill principal foram inspiradas na [skill directory-submissions de Ilias Ism](https://github.com/Illyism/seo-skills); o conteúdo aqui foi escrito de forma independente.

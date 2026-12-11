@@ -1,80 +1,80 @@
-# Event Portfolio Strategy — Which Events, Why, and the Economics
+# Estratégia de Portfólio de Eventos: Quais Eventos, Por Quê e a Economia
 
-The layer that sits *above* role and tactics. Events are the most expensive, riskiest, hardest-to-measure channel you can run — so the leverage is in **selection and portfolio design**, not execution. The single most common failure is treating "events" as one channel: attend two bad conferences, get few leads, and write the whole channel off — the same mistake as running Google Ads once, seeing poor results, and concluding all paid media is broken. **Each event is its own ecosystem.** Judge them individually.
+A camada que fica *acima* do papel e das táticas. Eventos são o canal mais caro, mais arriscado e mais difícil de medir que você pode operar, então a alavancagem está na **seleção e no desenho do portfólio**, não na execução. A falha mais comum é tratar "eventos" como um único canal: ir a duas conferências ruins, conseguir poucos leads e descartar o canal inteiro, o mesmo erro de rodar o Google Ads uma vez, ver resultados ruins e concluir que toda mídia paga está quebrada. **Cada evento é um ecossistema próprio.** Julgue-os individualmente.
 
-## Is in-person even necessary? (segment fit first)
+## O presencial é mesmo necessário? (primeiro, o fit de segmento)
 
-Digital scales efficiently; in-person builds trust that digital can't. In-person earns its cost mainly for high-trust, high-consideration motions. Prioritize events when your ICP looks like:
+O digital escala com eficiência; o presencial constrói uma confiança que o digital não consegue. O presencial compensa o custo principalmente em movimentos de alta confiança e alta consideração. Priorize eventos quando o seu ICP se parecer com:
 
-- **Enterprise / multi-stakeholder** — high ACV, several people must build trust before a big commitment
-- **Regulated buyers** — healthcare, finance, government have strict vendor-evaluation norms
-- **High-touch / heavy customization** — significant integration or configuration work
-- **Conservative industries** — manufacturing, utilities still run on traditional relationship-building
-- **Long cycles** — 6+ month sales cycles get disproportionate acceleration from face time
+- **Enterprise / múltiplos decisores**: alto ACV, várias pessoas precisam construir confiança antes de um grande compromisso
+- **Compradores regulados**: saúde, finanças e governo têm normas rígidas de avaliação de fornecedores
+- **Alto toque / muita customização**: trabalho significativo de integração ou configuração
+- **Setores conservadores**: indústria e utilities ainda funcionam pela construção tradicional de relacionamento
+- **Ciclos longos**: ciclos de venda de 6+ meses ganham uma aceleração desproporcional com o contato presencial
 
-Reality check: a cybersecurity company found $500k+ ACV deals almost never closed without at least one in-person meeting — the trust to switch security vendors couldn't be built over Zoom. If your ICP is *not* in these buckets, spend on digital first and treat events as a small experiment.
+Choque de realidade: uma empresa de cibersegurança descobriu que negócios de $500k+ de ACV quase nunca fechavam sem pelo menos uma reunião presencial: a confiança para trocar de fornecedor de segurança não podia ser construída por Zoom. Se o seu ICP *não* está nessas categorias, invista primeiro no digital e trate os eventos como um pequeno experimento.
 
-## The 80/20 of event selection
+## O 80/20 da seleção de eventos
 
-A small number of events generate the majority of event-attributed pipeline (one B2B SaaS program found **3 conferences drove ~70%** of it). The job is to find those and concentrate:
+Um pequeno número de eventos gera a maior parte do pipeline atribuído a eventos (um programa de SaaS B2B descobriu que **3 conferências geraram cerca de 70%** dele). O trabalho é encontrá-las e concentrar esforços:
 
-- Increase presence at the winners — secure **speaking slots**, host **larger side events**, send **more of the right people**, buy **better placement**
-- Cut or minimize the long tail of low-yield events
-- Re-rank yearly; the 20% shifts as your ICP and market move
+- Aumente a presença nos vencedores: garanta **vagas de palestra**, sedie **side events maiores**, envie **mais das pessoas certas**, compre **melhor posicionamento**
+- Corte ou minimize a cauda longa de eventos de baixo rendimento
+- Reclassifique todo ano; os 20% mudam conforme o seu ICP e o mercado se movem
 
-## Bigger isn't better (size ↔ ROI is often inverse)
+## Maior não é melhor (tamanho ↔ ROI muitas vezes é inverso)
 
-Major conferences look can't-miss and frequently deliver the *worst* returns:
+As grandes conferências parecem imperdíveis e com frequência entregam os *piores* retornos:
 
-- **Big events = more noise** — higher cost on everything (booth, hotels, travel), more competing vendors, attendees spread thin across tracks, endless competing side events
-- **Audience dilution** — you're paying to reach a crowd padded with students, investors, press, other vendors, consultants, and industry tourists; your ICP is a thin slice, so effective cost-per-qualified-lead balloons
-- **Small-event advantage** — a 50-person niche meetup can out-produce a 5,000-person conference; highest ROI is often **regional events of 100–200** where you can reach every qualified prospect in the room
+- **Eventos grandes = mais ruído**: custo mais alto em tudo (estande, hotéis, viagem), mais fornecedores concorrentes, participantes espalhados entre trilhas, intermináveis side events concorrentes
+- **Diluição de audiência**: você paga para alcançar uma multidão inflada de estudantes, investidores, imprensa, outros fornecedores, consultores e turistas do setor; o seu ICP é uma fatia fina, então o custo efetivo por lead qualificado explode
+- **Vantagem do pequeno**: um meetup de nicho com 50 pessoas pode render mais do que uma conferência de 5.000; o maior ROI costuma estar em **eventos regionais de 100 a 200 pessoas**, nos quais você consegue alcançar todo prospect qualificado da sala
 
-## The three event types (three risk profiles)
+## Os três tipos de evento (três perfis de risco)
 
-### 1. Owned events — maximum control, maximum risk
-You control everything from content to coffee breaks, and you carry all the risk. Range: exec dinners → roadshows → summits → user conferences.
-- **User conferences** turn customers into a community and a product into a movement (Dreamforce). Don't attempt before you have an audience that would come unbegged.
-- **Regional roadshows** take the message to scattered markets — one company generated more pipeline from a **6-city roadshow than its annual conference, at a third of the cost**.
-- **Industry summits** build thought leadership by tackling category problems, not product pitches — they pull in partners and influencers who amplify.
-- **Workshops / certifications** tie the event directly to customer success and can pay for themselves via fees.
-- **Three success factors:** ruthless **audience focus** (a clear "who," even at the expense of broader appeal), a **value proposition** attendees can't get elsewhere, and **strategic timing** (align to buyer budget/bandwidth — one company moved its conference Q4→Q1 and lifted attendance 40%).
-- **Model case — Drift HYPERGROWTH:** killed badges and sponsor booths, chose storytelling over product pitches, felt like TED not a software show → 3x pipeline acceleration for attendees, starting at 1,000 people year one.
+### 1. Eventos próprios: máximo controle, máximo risco
+Você controla tudo, do conteúdo aos intervalos de café, e carrega todo o risco. Faixa: jantares de executivos → roadshows → summits → conferências de usuários.
+- **Conferências de usuários** transformam clientes em comunidade e um produto em movimento (Dreamforce). Não tente antes de ter uma audiência que viria sem ser implorada.
+- **Roadshows regionais** levam a mensagem a mercados dispersos: uma empresa gerou mais pipeline com um **roadshow em 6 cidades do que com sua conferência anual, a um terço do custo**.
+- **Summits do setor** constroem liderança de pensamento ao atacar problemas da categoria, não pitches de produto; eles atraem parceiros e influenciadores que amplificam.
+- **Workshops / certificações** ligam o evento diretamente ao sucesso do cliente e podem se pagar com as taxas.
+- **Três fatores de sucesso:** **foco implacável na audiência** (um "quem" claro, mesmo à custa de um apelo mais amplo), uma **proposta de valor** que os participantes não encontram em outro lugar e **timing estratégico** (alinhe com o orçamento/a disponibilidade do comprador: uma empresa mudou a conferência do T4 para o T1 e elevou o comparecimento em 40%).
+- **Caso-modelo, Drift HYPERGROWTH:** eliminou crachás e estandes de patrocinadores, escolheu storytelling em vez de pitches de produto, pareceu um TED e não uma feira de software → aceleração de pipeline de 3x para os participantes, começando com 1.000 pessoas no primeiro ano.
 
-### 2. Trade shows & conferences — someone else's arena
-Less control, less risk — you rent instant access to an audience but work inside their format. **Success is 120 days of prep, not the 4 days on the floor.**
-- **Pre-show (starts ~120 days out):** mine the attendee list for *stories*, not just names (recent funding, press, job posts) → hooks far better than "want a demo?"; **book ~70% of meeting slots before anyone flies out** ("saw you opened a Singapore office — we helped 3 companies with APAC expansion last quarter, coffee at the show?")
-- **On the floor:** turn the booth into a **story-collection hub** — senior staff at the edges (not behind a counter), no physical barriers, customer success stories on screens, and bring real customers to tell their story. (One security company ran a live "Security Operations Center" that sparked real technical sales conversations.)
-- **The hidden game — satellite events:** morning coffee meetups and curated private dinners routinely out-generate the booth
-- **Post-show (where most teams fail):** tier leads and reference *specific conversation details* — hot → same-day, warm → personalized within 48h, general → nurture within a week; turn booth conversations into content (video testimonials, FAQ → blog/email)
+### 2. Feiras e conferências: a arena de outra pessoa
+Menos controle, menos risco: você aluga acesso instantâneo a uma audiência, mas trabalha dentro do formato dela. **O sucesso são 120 dias de preparação, não os 4 dias no salão.**
+- **Pré-feira (começa cerca de 120 dias antes):** minere a lista de participantes atrás de *histórias*, não só de nomes (rodada de investimento recente, imprensa, vagas abertas) → ganchos muito melhores do que "quer uma demo?"; **agende cerca de 70% dos horários de reunião antes de alguém embarcar** ("vi que vocês abriram um escritório em Singapura: ajudamos 3 empresas na expansão para a APAC no último trimestre, um café na feira?")
+- **No salão:** transforme o estande em um **centro de coleta de histórias**: gente sênior nas bordas (não atrás de um balcão), sem barreiras físicas, cases de sucesso de clientes em telas e clientes reais para contar a própria história. (Uma empresa de segurança montou um "Centro de Operações de Segurança" ao vivo que gerou conversas técnicas de vendas de verdade.)
+- **O jogo escondido, os eventos-satélite:** cafés da manhã e jantares privados curados rotineiramente geram mais do que o estande
+- **Pós-feira (onde a maioria dos times falha):** escalone os leads e cite *detalhes específicos da conversa*: quentes → no mesmo dia, mornos → personalizado em até 48h, gerais → nutrição em até uma semana; transforme as conversas do estande em conteúdo (depoimentos em vídeo, FAQ → blog/e-mail)
 
-### 3. Community events — the compound interest of event marketing
-Small, regular investments that grow exponentially — often started on a tiny budget (monthly meetups for ~$500 of pizza and beer).
-- **Regular rhythm beats flash** — same format, same venue, every month builds momentum; chasing a bigger/flashier event each time burns teams out
-- **Never pitch — facilitate.** A "Tech Leaders Dinner" grew 8 → 40+ CTOs because it solved their real problems; the product came up naturally
-- **Turn customers into advocates** — support customer-run user groups but let them stay independent; they become a reference network prospects trust *because* they're not on your payroll
-- **The multiplier effect** — arm your most engaged attendees with playbooks, speaker connections, and seed funding to launch their own city events (one meetup spawned 12 across 3 countries)
-- **Metrics that fit** — monthly active members, conversation depth, community-initiated events, relationship velocity, member→customer conversion. The gut check is the **"Saturday Test": would people show up on a Saturday morning?** If yes, you built something real.
-- **Payoff** — prospects who attended **3+ community events showed an 85% higher close rate and 40% shorter cycle**; they understood the value in context before ever buying
+### 3. Eventos de comunidade: os juros compostos do marketing de eventos
+Investimentos pequenos e regulares que crescem de forma exponencial, muitas vezes iniciados com orçamento minúsculo (meetups mensais por cerca de $500 em pizza e cerveja).
+- **Ritmo regular vence o espetáculo**: mesmo formato, mesmo local, todo mês, constrói tração; perseguir um evento maior/mais chamativo a cada vez esgota os times
+- **Nunca faça pitch: facilite.** Um "Jantar de Líderes de Tecnologia" cresceu de 8 para mais de 40 CTOs porque resolvia os problemas reais deles; o produto surgiu de forma natural
+- **Transforme clientes em defensores**: apoie grupos de usuários tocados por clientes, mas deixe-os independentes; eles viram uma rede de referências em que os prospects confiam *justamente* por não estarem na sua folha de pagamento
+- **O efeito multiplicador**: arme seus participantes mais engajados com playbooks, conexões de palestrantes e capital semente para lançarem os próprios eventos em suas cidades (um meetup gerou 12 em 3 países)
+- **Métricas que combinam**: membros ativos por mês, profundidade das conversas, eventos iniciados pela comunidade, velocidade de relacionamento, conversão de membro → cliente. O teste de bolso é o **"Teste do Sábado": as pessoas apareceriam num sábado de manhã?** Se sim, você construiu algo real.
+- **Retorno**: prospects que participaram de **3+ eventos de comunidade apresentaram 85% mais fechamento e ciclo 40% mais curto**; eles entenderam o valor no contexto antes mesmo de comprar
 
-## Economics — real cost benchmarks
+## Economia: benchmarks reais de custo
 
-Budget the full investment (money *and* time/opportunity cost) against pipeline, not just the sticker price.
+Orce o investimento completo (dinheiro *e* custo de tempo/oportunidade) contra o pipeline, não apenas o preço de tabela.
 
-| Line item | Typical range |
+| Item de custo | Faixa típica |
 |---|---|
-| Conference ticket | $1,500–3,000 / person (major shows) |
-| Booth space (10×10, top-tier) | $15,000–40,000 |
-| Flights | $300–1,000 / person |
-| Hotel | $300–400 / night / person |
-| Booth staff | 3–4 people minimum at any significant show |
-| Private dinner (15–20 ppl) | $150–200 / person |
-| Breakfast meetup | $30–50 / person |
-| Happy hour | $50 / person |
-| Private meeting room | $500–1,500 / day |
+| Ingresso de conferência | $1.500–3.000 / pessoa (grandes feiras) |
+| Espaço de estande (3×3 m, primeira linha) | $15.000–40.000 |
+| Passagens aéreas | $300–1.000 / pessoa |
+| Hotel | $300–400 / noite / pessoa |
+| Equipe do estande | 3 a 4 pessoas no mínimo em qualquer feira relevante |
+| Jantar privado (15–20 pessoas) | $150–200 / pessoa |
+| Café da manhã de networking | $30–50 / pessoa |
+| Happy hour | $50 / pessoa |
+| Sala de reunião privada | $500–1.500 / dia |
 
-**Rule of thumb:** a significant show needs to generate **~5–10 solid opportunities** to justify sending a team. For the sponsor-specific go/no-go math and cost-per-qualified-meeting comparison against other channels, see [sponsorship-roi.md](sponsorship-roi.md).
+**Regra de bolso:** uma feira relevante precisa gerar **cerca de 5 a 10 oportunidades sólidas** para justificar o envio de uma equipe. Para a conta de go/no-go específica de patrocinadores e a comparação de custo por reunião qualificada contra outros canais, veja [sponsorship-roi.md](sponsorship-roi.md).
 
 ---
 
-*Distilled from Corey Haines's* Founding Marketing *(chapter: "Events create memorable experiences with potential customers"). Benchmarks are directional and pre-inflation-adjust as needed; re-verify current show pricing.*
+*Destilado do livro* Founding Marketing *de Corey Haines (capítulo: "Events create memorable experiences with potential customers"). Os benchmarks são indicativos e anteriores ao ajuste pela inflação, se necessário; reconfira os preços atuais das feiras.*

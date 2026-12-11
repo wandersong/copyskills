@@ -1,232 +1,232 @@
-# Positioning Variations Library
+# Biblioteca de Variações de Posicionamento
 
-Directory audiences respond to different framings. Never copy-paste the same description everywhere — identical copy adds no new signal for AI engines, and each directory type rewards a different opener.
+Os públicos de cada diretório respondem a enquadramentos diferentes. Nunca copie e cole a mesma descrição em todo lugar: texto idêntico não dá sinal novo aos mecanismos de IA, e cada tipo de diretório premia uma abertura diferente.
 
-Use this library to generate per-tier variants. Swap `[product]`, `[category]`, `[competitors]`, `[use-case]`, and `[audience]` with the real values.
+Use esta biblioteca para gerar as variantes por tier. Troque `[product]`, `[category]`, `[competitors]`, `[use-case]` e `[audience]` pelos valores reais.
 
 ---
 
-## Framework: Lead Sentence Varies by Tier
+## Framework: a Frase de Abertura Muda por Tier
 
-| Tier | Lead sentence pattern | Why |
+| Tier | Padrão da frase de abertura | Por quê |
 |---|---|---|
-| Startup / launch | "[Product] is the easiest way to [outcome] for [audience]." | Founders scan for outcome clarity. |
-| SaaS directory | "[Product] is the [differentiator] alternative to [competitors]." | Catches "[competitor] alternative" search intent. |
-| AI directory | "[Product] uses [AI capability] to [outcome]." | TAAFT/Futurepedia audiences explicitly want AI. |
-| Agent / MCP | "[Product] is an MCP-native / agent-native [category]." | Niche but high-intent. Ruling-out competitors. |
-| No-code | "[Product] lets you build [output] without code." | Audience values speed, not technical depth. |
-| Dev tool | "[Product] is a [technical category] with [differentiator]." | Devs want substance upfront. |
-| B2B review | "[Product] helps [audience] [measurable business outcome]." | Reviewers want ROI language. |
+| Startup / lançamento | "[Product] é a forma mais fácil de [resultado] para [público]." | Fundadores procuram clareza de resultado. |
+| Diretório de SaaS | "[Product] é a alternativa [diferencial] a [concorrentes]." | Captura a intenção de busca "alternativa ao [concorrente]". |
+| Diretório de IA | "[Product] usa [capacidade de IA] para [resultado]." | O público do TAAFT/Futurepedia quer IA explicitamente. |
+| Agente / MCP | "[Product] é um(a) [categoria] nativo(a) de MCP / de agentes." | Nicho, mas de alta intenção. Elimina concorrentes. |
+| No-code | "[Product] permite construir [entrega] sem código." | O público valoriza rapidez, não profundidade técnica. |
+| Ferramenta para devs | "[Product] é um(a) [categoria técnica] com [diferencial]." | Devs querem substância logo de cara. |
+| Avaliação B2B | "[Product] ajuda [público] a [resultado de negócio mensurável]." | Avaliadores querem linguagem de ROI. |
 
 ---
 
-## Template: Startup / Launch Directories
+## Template: Diretórios de Startups / Lançamento
 
-**Target:** Product Hunt, BetaList, Fazier, Uneed, DevHunt, Microlaunch, OpenHunts, LaunchVault, Firsto, PitchWall
+**Alvo:** Product Hunt, BetaList, Fazier, Uneed, DevHunt, Microlaunch, OpenHunts, LaunchVault, Firsto, PitchWall
 
-**Tagline (under 10 words):**
-> The [differentiator] way to [outcome] for [audience].
+**Tagline (menos de 10 palavras):**
+> O jeito [diferencial] de [resultado] para [público].
 
-**Short description (60 chars):**
-> [Outcome-focused one-liner with product name]
+**Descrição curta (60 caracteres):**
+> [Frase de uma linha focada em resultado, com o nome do produto]
 
-**Long description (150 words):**
-> [Product] is the easiest way to [outcome] for [audience]. Built for teams who [pain point], [product] removes [friction] by [how].
+**Descrição longa (150 palavras):**
+> [Product] é a forma mais fácil de [resultado] para [público]. Feito para times que [dor], o [product] elimina [atrito] por meio de [como].
 >
-> Unlike [competitor category], [product] [key differentiator 1] and [key differentiator 2]. You can [action 1] in under [timeframe], [action 2] without [limitation], and [action 3] that would normally require [cost or technical skill].
+> Diferente de [categoria de concorrentes], o [product] [diferencial-chave 1] e [diferencial-chave 2]. Você consegue [ação 1] em menos de [prazo], [ação 2] sem [limitação] e [ação 3] que normalmente exigiria [custo ou habilidade técnica].
 >
-> We built [product] because [founder origin story in one sentence]. It's now used by [audience examples] to [use case examples].
+> Criamos o [product] porque [história de origem do fundador em uma frase]. Hoje ele é usado por [exemplos de público] para [exemplos de casos de uso].
 >
-> Try it free at [url]. No credit card, no setup.
+> Experimente grátis em [url]. Sem cartão de crédito, sem configuração.
 
-**Tags:** [product category], [audience type], [use case 1], [use case 2], [differentiator], [tech]
+**Tags:** [categoria do produto], [tipo de público], [caso de uso 1], [caso de uso 2], [diferencial], [tecnologia]
 
 ---
 
-## Template: SaaS / Software Directories
+## Template: Diretórios de SaaS / Software
 
-**Target:** AlternativeTo, SaaSHub, G2, Capterra, GetApp, SourceForge, Slashdot, Startup Stash, F6S
+**Alvo:** AlternativeTo, SaaSHub, G2, Capterra, GetApp, SourceForge, Slashdot, Startup Stash, F6S
 
 **Tagline:**
-> The [differentiator] alternative to [top competitors].
+> A alternativa [diferencial] a [principais concorrentes].
 
-**Long description:**
-> [Product] is a [differentiator] alternative to [competitor 1], [competitor 2], and [competitor 3] — built for [audience] who need [gap the competitors don't fill].
+**Descrição longa:**
+> O [product] é uma alternativa [diferencial] a [concorrente 1], [concorrente 2] e [concorrente 3], feita para [público] que precisa de [lacuna que os concorrentes não preenchem].
 >
-> Where [competitor 1] [limitation 1] and [competitor 2] [limitation 2], [product] [solves]. You get [feature 1], [feature 2], and [feature 3] in a single workspace, at [pricing relative to competitors].
+> Onde o [concorrente 1] [limitação 1] e o [concorrente 2] [limitação 2], o [product] [resolve]. Você tem [funcionalidade 1], [funcionalidade 2] e [funcionalidade 3] em um único workspace, por [preço em relação aos concorrentes].
 >
-> Key features:
-> • [Feature 1] — [benefit]
-> • [Feature 2] — [benefit]
-> • [Feature 3] — [benefit]
-> • [Feature 4] — [benefit]
-> • [Integration 1], [Integration 2], [Integration 3] integrations
+> Principais funcionalidades:
+> • [Funcionalidade 1] — [benefício]
+> • [Funcionalidade 2] — [benefício]
+> • [Funcionalidade 3] — [benefício]
+> • [Funcionalidade 4] — [benefício]
+> • Integrações com [integração 1], [integração 2], [integração 3]
 >
-> Trusted by [audience examples]. Start free at [url].
+> Aprovado por [exemplos de público]. Comece grátis em [url].
 
-**Tags:** [competitor] alternative, [category], [audience], [differentiator], [top 3 features]
+**Tags:** alternativa ao [concorrente], [categoria], [público], [diferencial], [3 principais funcionalidades]
 
 ---
 
-## Template: AI Directories
+## Template: Diretórios de IA
 
-**Target:** TAAFT, Futurepedia, Toolify, Future Tools, aitools.inc, AIStage, LogicBalls, SaasAITools
+**Alvo:** TAAFT, Futurepedia, Toolify, Future Tools, aitools.inc, AIStage, LogicBalls, SaasAITools
 
 **Tagline:**
-> AI-powered [category] for [audience].
+> [Categoria] com IA para [público].
 
-**Long description:**
-> [Product] is an AI-powered [category] that [core AI capability]. It uses [specific models / techniques] to [outcome] — so [audience] can [job to be done] in a fraction of the time.
+**Descrição longa:**
+> O [product] é uma [categoria] com IA que [capacidade central de IA]. Ele usa [modelos / técnicas específicos] para [resultado], para que [público] consiga [tarefa a ser feita] em uma fração do tempo.
 >
-> What makes it AI-first:
-> • [AI feature 1] — [what it does] using [model/approach]
-> • [AI feature 2] — [what it does]
-> • [AI feature 3] — [what it does]
-> • [AI feature 4] — [what it does]
+> O que o torna nativo de IA:
+> • [Funcionalidade de IA 1] — [o que faz] usando [modelo/abordagem]
+> • [Funcionalidade de IA 2] — [o que faz]
+> • [Funcionalidade de IA 3] — [o que faz]
+> • [Funcionalidade de IA 4] — [o que faz]
 >
-> [Product] is built on [tech stack] and supports [models/providers]. Use cases: [use case 1], [use case 2], [use case 3], [use case 4].
+> O [product] é construído sobre [stack] e suporta [modelos/provedores]. Casos de uso: [caso de uso 1], [caso de uso 2], [caso de uso 3], [caso de uso 4].
 >
-> Free tier available. No API keys required to start.
+> Plano gratuito disponível. Não precisa de chave de API para começar.
 
-**Tags:** AI [category], [AI capability 1], [AI capability 2], AI for [audience], [use case 1], [use case 2], [LLM provider], [differentiator]
+**Tags:** [categoria] com IA, [capacidade de IA 1], [capacidade de IA 2], IA para [público], [caso de uso 1], [caso de uso 2], [provedor de LLM], [diferencial]
 
 ---
 
-## Template: Agent / MCP Registries
+## Template: Registros de Agentes / MCP
 
-**Target:** Official MCP Registry (`server.json` description), Smithery, Glama, MCP.so, MCP Market, APITracker, AI Agents List, AI Agent Store, AgentHunter
+**Alvo:** Official MCP Registry (descrição do `server.json`), Smithery, Glama, MCP.so, MCP Market, APITracker, AI Agents List, AI Agent Store, AgentHunter
 
 **Tagline:**
-> MCP-native [category] for AI agents.
+> [Categoria] nativa de MCP para agentes de IA.
 
-**Long description:**
-> [Product] is an MCP-native [category] that lets AI agents [capability]. It exposes [MCP server capabilities] via the Model Context Protocol, so agents in Claude, ChatGPT, Cursor, and any MCP-compatible client can [actions].
+**Descrição longa:**
+> O [product] é uma [categoria] nativa de MCP que permite a agentes de IA [capacidade]. Ele expõe [capacidades do servidor MCP] via Model Context Protocol, de modo que agentes no Claude, no ChatGPT, no Cursor e em qualquer cliente compatível com MCP possam [ações].
 >
-> MCP capabilities:
-> • [Tool 1] — [what the agent can do]
-> • [Tool 2] — [what the agent can do]
-> • [Tool 3] — [what the agent can do]
-> • [Resource 1] — [context surfaced]
-> • [Prompt 1] — [pre-built prompt]
+> Capacidades MCP:
+> • [Tool 1] — [o que o agente consegue fazer]
+> • [Tool 2] — [o que o agente consegue fazer]
+> • [Tool 3] — [o que o agente consegue fazer]
+> • [Resource 1] — [contexto disponibilizado]
+> • [Prompt 1] — [prompt pronto]
 >
-> Authentication: [auth method]. Transports: stdio, HTTP, SSE. Security: [security posture].
+> Autenticação: [método de autenticação]. Transportes: stdio, HTTP, SSE. Segurança: [postura de segurança].
 >
-> Installation: [one-line install command]. Docs: [docs URL].
+> Instalação: [comando de instalação em uma linha]. Documentação: [URL da documentação].
 
-**Tags:** MCP, MCP server, AI agent, agent [category], Claude integration, Model Context Protocol, [domain], [auth type]
+**Tags:** MCP, servidor MCP, agente de IA, [categoria] para agentes, integração com Claude, Model Context Protocol, [domínio], [tipo de autenticação]
 
 ---
 
-## Template: No-Code Directories
+## Template: Diretórios No-Code
 
-**Target:** NoCodeFinder, No Code MBA Tools Directory, We Are No Code, NoCode.Tech
+**Alvo:** NoCodeFinder, No Code MBA Tools Directory, We Are No Code, NoCode.Tech
 
 **Tagline:**
-> Build [output] without code.
+> Construa [entrega] sem código.
 
-**Long description:**
-> [Product] lets you build [output] without writing code. Drag, drop, or describe what you want and [product] handles the rest — [technical concept 1] and [technical concept 2] are automatic.
+**Descrição longa:**
+> O [product] permite construir [entrega] sem escrever código. Arraste e solte, ou descreva o que quer, e o [product] cuida do resto: [conceito técnico 1] e [conceito técnico 2] são automáticos.
 >
-> What you can build:
-> • [Example project 1] — built in [timeframe]
-> • [Example project 2] — built in [timeframe]
-> • [Example project 3] — built in [timeframe]
+> O que você pode construir:
+> • [Exemplo de projeto 1] — feito em [prazo]
+> • [Exemplo de projeto 2] — feito em [prazo]
+> • [Exemplo de projeto 3] — feito em [prazo]
 >
-> No-code friendly features:
-> • [Visual feature 1]
-> • [Visual feature 2]
-> • [AI-assisted feature]
-> • [Pre-built templates]
+> Funcionalidades amigáveis para no-code:
+> • [Funcionalidade visual 1]
+> • [Funcionalidade visual 2]
+> • [Funcionalidade assistida por IA]
+> • [Templates prontos]
 >
-> Start free. No credit card. Templates included.
+> Comece grátis. Sem cartão de crédito. Templates incluídos.
 
-**Tags:** no code, no-code [category], visual [tool], drag and drop, [output type], [audience type]
+**Tags:** no code, [categoria] no-code, [ferramenta] visual, arrastar e soltar, [tipo de entrega], [tipo de público]
 
 ---
 
-## Template: Dev / Technical Directories
+## Template: Diretórios para Devs / Técnicos
 
-**Target:** DevHunt, Stackshare, GitHub, Dev.to, Hacker News Show HN
+**Alvo:** DevHunt, Stackshare, GitHub, Dev.to, Hacker News Show HN
 
 **Tagline:**
-> [Technical category] with [technical differentiator].
+> [Categoria técnica] com [diferencial técnico].
 
-**Long description:**
-> [Product] is a [technical category] built on [tech stack]. It solves [technical problem] by [technical approach].
+**Descrição longa:**
+> O [product] é um(a) [categoria técnica] construído(a) sobre [stack]. Ele resolve [problema técnico] por meio de [abordagem técnica].
 >
-> Architecture:
-> • [Component 1] — [tech used]
-> • [Component 2] — [tech used]
-> • [Component 3] — [tech used]
+> Arquitetura:
+> • [Componente 1] — [tecnologia usada]
+> • [Componente 2] — [tecnologia usada]
+> • [Componente 3] — [tecnologia usada]
 >
-> Why it's different: [technical insight or novel approach]. We chose [trade-off] because [reason].
+> Por que é diferente: [insight técnico ou abordagem inédita]. Escolhemos [trade-off] porque [motivo].
 >
-> Open source: [yes/no/partial]. Self-hostable: [yes/no]. License: [license].
+> Código aberto: [sim/não/parcial]. Self-hostable: [sim/não]. Licença: [licença].
 >
-> API: [REST / GraphQL / MCP / gRPC]. SDKs: [languages]. Docs: [url].
+> API: [REST / GraphQL / MCP / gRPC]. SDKs: [linguagens]. Documentação: [url].
 
-**Tags:** [language], [framework], [category], open source, API, [tech stack component], [architecture approach]
+**Tags:** [linguagem], [framework], [categoria], open source, API, [componente do stack], [abordagem de arquitetura]
 
 ---
 
-## Template: B2B Review Platforms
+## Template: Plataformas de Avaliação B2B
 
-**Target:** G2, Capterra, TrustRadius, GetApp, Gartner Digital Markets, Crozdesk
+**Alvo:** G2, Capterra, TrustRadius, GetApp, Gartner Digital Markets, Crozdesk
 
 **Tagline:**
-> [Business outcome] for [audience].
+> [Resultado de negócio] para [público].
 
-**Long description:**
-> [Product] helps [audience] [achieve measurable business outcome]. Teams use it to [use case 1], [use case 2], and [use case 3] — reducing [metric] by [percentage] and increasing [metric] by [percentage].
+**Descrição longa:**
+> O [product] ajuda [público] a [alcançar resultado de negócio mensurável]. Os times o usam para [caso de uso 1], [caso de uso 2] e [caso de uso 3], reduzindo [métrica] em [percentual] e aumentando [métrica] em [percentual].
 >
-> Key benefits:
-> • [Business benefit 1] with [how measured]
-> • [Business benefit 2] with [how measured]
-> • [Business benefit 3] with [how measured]
+> Principais benefícios:
+> • [Benefício de negócio 1] com [como é medido]
+> • [Benefício de negócio 2] com [como é medido]
+> • [Benefício de negócio 3] com [como é medido]
 >
-> Integrations: [enterprise integrations — HubSpot, Salesforce, Slack, etc.]
+> Integrações: [integrações corporativas: HubSpot, Salesforce, Slack etc.]
 >
-> Security: [SOC 2 / GDPR / compliance posture]. Support: [support tier]. Pricing: [pricing range].
+> Segurança: [SOC 2 / LGPD / GDPR / postura de compliance]. Suporte: [nível de suporte]. Preço: [faixa de preço].
 >
-> Trusted by [customer logos / company size]. Case studies at [url].
+> Aprovado por [logos de clientes / porte das empresas]. Cases em [url].
 
-**Tags:** [business use case], [vertical], [audience role], [compliance], enterprise [category], [integration 1]
+**Tags:** [caso de uso de negócio], [vertical], [cargo do público], [compliance], [categoria] corporativa, [integração 1]
 
 ---
 
-## Category Tag Library
+## Biblioteca de Tags de Categoria
 
-Pull 5–8 tags per submission from the relevant sections. Never repeat the exact same tag set across two directories in the same tier.
+Pegue de 5 a 8 tags por submissão nas seções relevantes. Nunca repita exatamente o mesmo conjunto de tags em dois diretórios do mesmo tier.
 
-### Universal
-[category], [audience], [differentiator], [use case], AI, no-code, SaaS, [tech stack]
+### Universais
+[categoria], [público], [diferencial], [caso de uso], IA, no-code, SaaS, [stack]
 
-### Industry
-B2B, B2C, DTC, ecommerce, fintech, edtech, healthtech, martech, devtools, productivity, creator tools, agency tools
+### Setor
+B2B, B2C, DTC, e-commerce, fintech, edtech, healthtech, martech, devtools, produtividade, ferramentas para criadores, ferramentas para agências
 
-### Job-to-be-done
-lead generation, lead qualification, customer onboarding, product recommendation, sales enablement, marketing automation, survey, assessment, calculator, quiz, intake form
+### Job to be done
+geração de leads, qualificação de leads, onboarding de clientes, recomendação de produtos, sales enablement, automação de marketing, pesquisa, avaliação, calculadora, quiz, formulário de entrada
 
-### AI-specific
-AI agent, LLM, generative AI, conversational AI, RAG, MCP, agent framework, AI form, AI quiz, AI assistant, AI automation
+### Específicas de IA
+agente de IA, LLM, IA generativa, IA conversacional, RAG, MCP, framework de agentes, formulário com IA, quiz com IA, assistente de IA, automação com IA
 
-### Technical
+### Técnicas
 open source, self-hosted, API-first, webhook, Zapier, no-code, low-code, embeddable, white-label, multi-tenant, SSO, SAML
 
 ---
 
-## Do / Don't Quick Reference
+## Guia Rápido: Faça / Não Faça
 
-**DO:**
-- Vary the opening sentence across tiers
-- Use real numbers and specific differentiators
-- Match tone to audience (technical for devs, business for G2, excited for PH)
-- Include a founder/origin angle in startup directories
-- Lead with the AI-first angle in AI directories
+**FAÇA:**
+- Varie a frase de abertura entre os tiers
+- Use números reais e diferenciais específicos
+- Combine o tom com o público (técnico para devs, de negócios para o G2, empolgado para o PH)
+- Inclua um ângulo de fundador/origem nos diretórios de startups
+- Abra com o ângulo nativo de IA nos diretórios de IA
 
-**DON'T:**
-- Copy-paste the same 150-word description everywhere
-- Use vague claims ("blazing fast", "game-changing")
-- Mention every feature — pick 3–5 per tier and rotate them
-- Lie about competitor features (AI engines cross-reference and de-rank)
-- Skip the tag list — it's how moderators route you to the right category
+**NÃO FAÇA:**
+- Copiar e colar a mesma descrição de 150 palavras em todo lugar
+- Usar alegações vagas ("ultrarrápido", "que muda o jogo")
+- Mencionar todas as funcionalidades; escolha de 3 a 5 por tier e alterne
+- Mentir sobre funcionalidades de concorrentes (os mecanismos de IA cruzam informações e rebaixam)
+- Pular a lista de tags; é por ela que os moderadores encaminham você à categoria certa

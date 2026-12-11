@@ -1,118 +1,118 @@
-# Media Outlets — Where to Pitch
+# Veículos de mídia: onde fazer pitch
 
-A curated, opinionated list of *where* to pitch for software/SaaS PR. This is the media-outlet slice of resources like submit.co — the journalist-driven half. For startup/SaaS/AI directories (Product Hunt, BetaList, Futurepedia, etc.), use the separate `directory-submissions` skill — different intent, different audience.
+Uma lista curada e opinativa de *onde* fazer pitch em RP de software/SaaS. É a fatia de veículos de mídia de recursos como o submit.co: a metade guiada por jornalistas. Para diretórios de startups/SaaS/IA (Product Hunt, BetaList, Futurepedia etc.), use a skill separada `directory-submissions`: intenção diferente, público diferente.
 
-## How to use this list
+## Como usar esta lista
 
-- **Don't pitch a publication. Pitch a journalist at that publication.** See [journalist-pitching.md](journalist-pitching.md) for the discovery workflow.
-- **Tier signals quality, not effort** — a small tier-3 outlet might be perfect for your niche
-- **Submission/tip URLs are listed where they exist** — but a journalist's email beats a tip form every time
-- **This list ages fast** — verify the outlet still exists and the journalist is still there before pitching
+- **Não faça pitch a uma publicação. Faça pitch a um jornalista dessa publicação.** Veja [journalist-pitching.md](journalist-pitching.md) para o fluxo de descoberta.
+- **O tier sinaliza qualidade, não esforço**: um veículo pequeno de tier 3 pode ser perfeito para o seu nicho
+- **As URLs de submissão/dicas estão listadas onde existem**, mas o e-mail de um jornalista vence um formulário de dicas sempre
+- **Esta lista envelhece rápido**: verifique se o veículo ainda existe e se o jornalista continua lá antes de fazer o pitch
 
 ---
 
-## Tech & Startup Press (Tier 1)
+## Imprensa de tecnologia e startups (Tier 1)
 
-The big names. High bar to clear, high payoff when you do. Pitch the specific reporter, not the tip line.
+Os grandes nomes. Barra alta de entrada, retorno alto quando você passa. Faça pitch ao repórter específico, não à linha de dicas.
 
-| Outlet | Best for | Tip URL |
+| Veículo | Ideal para | URL de dicas |
 |--------|---------|---------|
-| **TechCrunch** | Funding, product launches, startup news | techcrunch.com/got-a-tip/ |
-| **The Verge** | Consumer tech, product reviews, policy | theverge.com/contact |
-| **Wired** | Long-form tech, culture, business | wired.com/about/feedback |
-| **Fast Company** | Innovation, design, business strategy | fastcompany.com/contact-us |
-| **VentureBeat** | AI, enterprise tech, gaming | venturebeat.com/contribute |
-| **Ars Technica** | Deep tech, science, policy | arstechnica.com/contact-us |
-| **The Information** | Subscription-gated, scoops on tech industry | theinformation.com/about |
-| **Bloomberg / Reuters** | Business, finance, big-picture stories | bloomberg.com/feedback |
-| **WSJ Tech** | Enterprise, business angle | wsj.com/tips |
-| **NYT Tech** | Mainstream tech, culture | nytimes.com/tips |
+| **TechCrunch** | Investimentos, lançamentos de produto, notícias de startups | techcrunch.com/got-a-tip/ |
+| **The Verge** | Tecnologia de consumo, reviews de produtos, políticas públicas | theverge.com/contact |
+| **Wired** | Reportagens longas de tecnologia, cultura, negócios | wired.com/about/feedback |
+| **Fast Company** | Inovação, design, estratégia de negócios | fastcompany.com/contact-us |
+| **VentureBeat** | IA, tecnologia corporativa, games | venturebeat.com/contribute |
+| **Ars Technica** | Tecnologia aprofundada, ciência, políticas públicas | arstechnica.com/contact-us |
+| **The Information** | Conteúdo pago, furos sobre a indústria de tecnologia | theinformation.com/about |
+| **Bloomberg / Reuters** | Negócios, finanças, histórias de panorama geral | bloomberg.com/feedback |
+| **WSJ Tech** | Corporativo, ângulo de negócios | wsj.com/tips |
+| **NYT Tech** | Tecnologia para o grande público, cultura | nytimes.com/tips |
 
 ---
 
-## SaaS & B2B (Tier 1–2)
+## SaaS e B2B (Tier 1 a 2)
 
-Lower-profile than the consumer tech outlets but often higher ROI for B2B SaaS.
+Menos conhecidos que os veículos de tecnologia de consumo, mas muitas vezes com ROI maior para SaaS B2B.
 
-| Outlet | Best for | Notes |
+| Veículo | Ideal para | Observações |
 |--------|----------|-------|
-| **SaaStr** | B2B SaaS founders, growth, sales | Jason Lemkin's outlet; pitch contributed posts |
-| **First Round Review** | Operator-level B2B insights | High bar; original frameworks only |
-| **OpenView** | SaaS metrics, PLG, pricing | Often runs research-backed pieces |
-| **Lenny's Newsletter** | Product / growth | Subscriber-only; pitch via Lenny directly on X |
-| **Future (a16z)** | Tech + culture pieces | Long-form, original thinking required |
-| **Stratechery** | Tech strategy analysis | Don't pitch Ben Thompson; engage via responses |
+| **SaaStr** | Fundadores de SaaS B2B, crescimento, vendas | Veículo de Jason Lemkin; faça pitch de posts colaborativos |
+| **First Round Review** | Insights B2B em nível de operador | Barra alta; só frameworks originais |
+| **OpenView** | Métricas de SaaS, PLG, precificação | Costuma publicar matérias baseadas em pesquisa |
+| **Lenny's Newsletter** | Produto / crescimento | Só para assinantes; faça pitch ao próprio Lenny no X |
+| **Future (a16z)** | Matérias de tecnologia + cultura | Texto longo, exige pensamento original |
+| **Stratechery** | Análise de estratégia de tecnologia | Não faça pitch a Ben Thompson; interaja nas respostas |
 
 ---
 
-## AI / ML Press (Tier 1–2)
+## Imprensa de IA / ML (Tier 1 a 2)
 
-The hottest beat right now. Reporters here are inundated — your angle has to be sharp.
+A área mais quente no momento. Os repórteres daqui estão inundados: seu ângulo precisa ser afiado.
 
-| Outlet | Best for | Notes |
+| Veículo | Ideal para | Observações |
 |--------|----------|-------|
-| **The Decoder** | AI news, fast-turn | Daily AI news cycle |
-| **Import AI** (Jack Clark) | Weekly AI newsletter | Pitch research-backed angles |
-| **The Batch** (Andrew Ng) | AI industry analysis | Submitted by deeplearning.ai team |
-| **MIT Technology Review** | AI policy, capability, ethics | Higher bar, slower cycle |
-| **Hugging Face blog** | Open-source AI tools | Contributed posts welcome |
-| **Latent Space** | Practitioner-focused AI/ML | Podcast + newsletter |
+| **The Decoder** | Notícias de IA, resposta rápida | Ciclo diário de notícias de IA |
+| **Import AI** (Jack Clark) | Newsletter semanal de IA | Faça pitch de ângulos baseados em pesquisa |
+| **The Batch** (Andrew Ng) | Análise do setor de IA | Submetido pelo time da deeplearning.ai |
+| **MIT Technology Review** | Política, capacidades e ética em IA | Barra mais alta, ciclo mais lento |
+| **Blog da Hugging Face** | Ferramentas de IA open-source | Posts colaborativos são bem-vindos |
+| **Latent Space** | IA/ML focado em praticantes | Podcast + newsletter |
 
 ---
 
-## Developer & DevTools Press
+## Imprensa de desenvolvedores e DevTools
 
-Where to pitch if your audience is engineers.
+Onde fazer pitch se seu público são engenheiros.
 
-| Outlet | Best for | Notes |
+| Veículo | Ideal para | Observações |
 |--------|----------|-------|
-| **The New Stack** | DevTools, infra, cloud-native | Active contributor program |
-| **InfoQ** | Enterprise dev, software architecture | Long-form technical pieces |
-| **DEV.to** | Self-published, community-driven | Build credibility before pitching |
-| **Hacker Noon** | Tech blogging platform | Easy to publish but low signal |
-| **Console** | DevTools newsletter | Curated weekly; submit projects |
-| **DevTools FM** | Podcast | Pitch as guest |
+| **The New Stack** | DevTools, infraestrutura, cloud-native | Programa ativo de colaboradores |
+| **InfoQ** | Desenvolvimento corporativo, arquitetura de software | Matérias técnicas longas |
+| **DEV.to** | Autopublicação, guiado pela comunidade | Construa credibilidade antes de fazer pitch |
+| **Hacker Noon** | Plataforma de blogs de tecnologia | Fácil de publicar, mas de baixo sinal |
+| **Console** | Newsletter de DevTools | Curadoria semanal; envie projetos |
+| **DevTools FM** | Podcast | Faça pitch como convidado |
 
 ---
 
-## Business & Marketing Press
+## Imprensa de negócios e marketing
 
-For pitching the business / marketing angle of your story.
+Para fazer pitch do ângulo de negócios / marketing da sua história.
 
-| Outlet | Best for | Notes |
+| Veículo | Ideal para | Observações |
 |--------|----------|-------|
-| **Inc.** | Founder stories, business advice | Contributor program available |
-| **Entrepreneur** | Small business, growth | Volume publisher; quality varies |
-| **HBR.org** | Original research, frameworks | High bar; long lead time |
-| **MarketingProfs** | B2B marketing | Contributor-friendly |
-| **Marketing Brew (Morning Brew)** | Daily marketing newsletter | Reporter-driven, pitch directly |
-| **Marketing Land / Search Engine Journal** | SEO, SEM, channels | Niche but high-intent audience |
-| **Reforge** | Growth, product, retention | Original framework required |
+| **Inc.** | Histórias de fundadores, conselhos de negócios | Programa de colaboradores disponível |
+| **Entrepreneur** | Pequenos negócios, crescimento | Publicador de volume; a qualidade varia |
+| **HBR.org** | Pesquisa original, frameworks | Barra alta; prazo longo |
+| **MarketingProfs** | Marketing B2B | Receptivo a colaboradores |
+| **Marketing Brew (Morning Brew)** | Newsletter diária de marketing | Guiada por repórteres, faça pitch direto |
+| **Marketing Land / Search Engine Journal** | SEO, SEM, canais | Nicho, mas público de alta intenção |
+| **Reforge** | Crescimento, produto, retenção | Exige framework original |
 
 ---
 
-## Newsletters (Reporter-Driven)
+## Newsletters (guiadas por repórteres)
 
-Newsletters are increasingly the most valuable PR placement — small audiences, but high-intent.
+As newsletters são cada vez mais a inserção de RP mais valiosa: audiências pequenas, mas de alta intenção.
 
-| Newsletter | Audience | How to pitch |
+| Newsletter | Público | Como fazer pitch |
 |-----------|---------|--------------|
-| **Lenny's Newsletter** | Product/growth, ~600k readers | DM Lenny on X with sharp angle |
-| **The Pragmatic Engineer** (Gergely Orosz) | Software eng leaders | Pitch via email; original engineering insights |
-| **The Generalist** (Mario Gabriele) | Tech business analysis | Pitch via email; deep angles |
-| **Stratechery** (Ben Thompson) | Tech strategy | Don't pitch; engage in replies |
-| **Newcomer** (Eric Newcomer) | Tech business + scoops | Tips welcome via email |
-| **Platformer** (Casey Newton) | Tech + policy | Pitch via Substack |
-| **Big Technology** (Alex Kantrowitz) | Big Tech analysis | Pitch via Substack |
-| **Not Boring** (Packy McCormick) | Tech + culture | Tough to crack; original takes only |
+| **Lenny's Newsletter** | Produto/crescimento, ~600 mil leitores | Mande DM ao Lenny no X com um ângulo afiado |
+| **The Pragmatic Engineer** (Gergely Orosz) | Líderes de engenharia de software | Pitch por e-mail; insights originais de engenharia |
+| **The Generalist** (Mario Gabriele) | Análise de negócios de tecnologia | Pitch por e-mail; ângulos profundos |
+| **Stratechery** (Ben Thompson) | Estratégia de tecnologia | Não faça pitch; interaja nas respostas |
+| **Newcomer** (Eric Newcomer) | Negócios de tecnologia + furos | Dicas bem-vindas por e-mail |
+| **Platformer** (Casey Newton) | Tecnologia + políticas públicas | Pitch pelo Substack |
+| **Big Technology** (Alex Kantrowitz) | Análise de Big Tech | Pitch pelo Substack |
+| **Not Boring** (Packy McCormick) | Tecnologia + cultura | Difícil de furar; só visões originais |
 
-**For B2B SaaS:**
+**Para SaaS B2B:**
 - **SaaStr Daily**
 - **Demand Curve**
 - **Growth Unhinged** (Kyle Poyar)
 - **Trends.vc**
 
-**For AI:**
+**Para IA:**
 - **Import AI** (Jack Clark)
 - **The Batch** (Andrew Ng)
 - **The Algorithm** (MIT Tech Review)
@@ -123,85 +123,85 @@ Newsletters are increasingly the most valuable PR placement — small audiences,
 
 ## Podcasts
 
-A podcast appearance is often higher leverage than a press hit — longer engagement, evergreen replay, audience trust transfer.
+Uma participação em podcast muitas vezes tem mais alavancagem que uma matéria: engajamento mais longo, reprodução evergreen, transferência da confiança da audiência.
 
-### Top SaaS / startup podcasts
-- **Lenny's Podcast** — product/growth
-- **My First Million** — founder stories, business ideas
-- **The Twenty Minute VC** — funding angle
-- **SaaStr Podcast** — B2B SaaS
-- **Acquired** — deep-dive company stories (don't pitch unless you're a unicorn)
-- **The All-In Podcast** — broad tech/business (very hard to get on)
+### Principais podcasts de SaaS / startups
+- **Lenny's Podcast**: produto/crescimento
+- **My First Million**: histórias de fundadores, ideias de negócio
+- **The Twenty Minute VC**: ângulo de investimento
+- **SaaStr Podcast**: SaaS B2B
+- **Acquired**: histórias aprofundadas de empresas (não faça pitch a menos que seja um unicórnio)
+- **The All-In Podcast**: tecnologia/negócios em geral (muito difícil de entrar)
 
-### Top AI podcasts
+### Principais podcasts de IA
 - **No Priors** (Sarah Guo, Elad Gil)
 - **Latent Space**
 - **Practical AI**
 - **The TWIML AI Podcast**
 - **The Cognitive Revolution**
 
-### Top dev / engineering podcasts
+### Principais podcasts de desenvolvimento / engenharia
 - **The Changelog**
 - **Software Engineering Daily**
 - **DevTools FM**
 
-### How to pitch a podcast
+### Como fazer pitch a um podcast
 
-1. **Listen to 3 episodes** — non-negotiable
-2. **Find the host's preferred channel** (X DM, email, guest form)
-3. **Pitch a topic, not yourself** — "I'd love to come on and talk about [specific angle]" not "I'd love to be a guest"
-4. **Bring evidence** — links to other appearances, your unique angle, what listeners will learn
-5. **Make it easy** — bio, headshot, suggested questions in the pitch
+1. **Ouça 3 episódios**: inegociável
+2. **Descubra o canal preferido do apresentador** (DM no X, e-mail, formulário de convidados)
+3. **Faça pitch de um tema, não de você**: "Adoraria participar para falar sobre [ângulo específico]", não "Adoraria ser convidado"
+4. **Leve evidências**: links de outras participações, seu ângulo único, o que os ouvintes vão aprender
+5. **Facilite**: bio, foto e sugestões de perguntas já no pitch
 
 ---
 
-## Industry / Vertical Press
+## Imprensa setorial / vertical
 
-Don't overlook trade press — smaller audience, much higher intent.
+Não ignore a imprensa especializada: audiência menor, intenção muito mais alta.
 
-| Vertical | Outlets to investigate |
+| Vertical | Veículos para investigar |
 |----------|----------------------|
 | **Marketing** | Adweek, Marketing Brew, AdAge, Search Engine Land |
-| **Sales** | Sales Hacker, Modern Sales Pros |
-| **HR / People Ops** | HR Brew, SHRM, HR Dive |
-| **Finance / Fintech** | The Block, CoinDesk, Finextra |
-| **Healthcare tech** | STAT, MobiHealthNews, Healthcare IT News |
-| **Education tech** | EdSurge, EdScoop |
-| **Real estate tech** | Inman, The Real Deal |
+| **Vendas** | Sales Hacker, Modern Sales Pros |
+| **RH / People Ops** | HR Brew, SHRM, HR Dive |
+| **Finanças / Fintech** | The Block, CoinDesk, Finextra |
+| **Tecnologia em saúde** | STAT, MobiHealthNews, Healthcare IT News |
+| **Tecnologia em educação** | EdSurge, EdScoop |
+| **Tecnologia imobiliária** | Inman, The Real Deal |
 | **Legal tech** | Above the Law, Law360 |
-| **Climate tech** | Heatmap, Canary Media, Latitude Media |
-| **Devtools** | The New Stack, InfoQ, DevOps.com |
+| **Tecnologia climática** | Heatmap, Canary Media, Latitude Media |
+| **DevTools** | The New Stack, InfoQ, DevOps.com |
 
-For your specific vertical: Google `"top publications" + "[your industry]"` and run the same scoring exercise from [journalist-pitching.md](journalist-pitching.md).
-
----
-
-## Regional / Local
-
-If your company has a regional angle (HQ location, customer concentration, government contract), local press is underrated.
-
-- **Local business journals** — Bizjournals network covers 40+ US cities
-- **Local NPR affiliates** — high-quality, business angle welcomed
-- **Local TV business segments** — high reach, easy to get
-- **State / regional tech news** — e.g., Built In (Chicago, Austin, etc.), TechBuzz (Utah)
+Para a sua vertical específica: pesquise no Google `"top publications" + "[seu setor]"` e faça o mesmo exercício de pontuação de [journalist-pitching.md](journalist-pitching.md).
 
 ---
 
-## What's NOT On This List (And Why)
+## Regional / local
 
-- **Product Hunt, BetaList, Indie Hackers** — these are directories, not press. Use the `directory-submissions` skill.
-- **Press release wires** (PRNewswire, BusinessWire, GlobeNewswire) — overpriced for early-stage; journalists ignore them. Skip until you have IR / SEC requirements.
-- **"As featured in" badge mills** — paid "media coverage" services. Worthless and damaging.
-- **Random "guest post" SEO link networks** — Google penalizes these. Don't.
+Se sua empresa tem um ângulo regional (localização da sede, concentração de clientes, contrato com o governo), a imprensa local é subestimada.
+
+- **Jornais de negócios locais**: a rede Bizjournals cobre mais de 40 cidades dos EUA
+- **Afiliadas locais da NPR**: alta qualidade, ângulo de negócios bem-vindo
+- **Quadros de negócios em TV local**: alto alcance, fácil de conseguir
+- **Notícias de tecnologia estaduais / regionais**: por ex., Built In (Chicago, Austin etc.), TechBuzz (Utah)
 
 ---
 
-## Maintaining This List
+## O que NÃO está nesta lista (e por quê)
 
-This list will go stale. Recommended cadence:
+- **Product Hunt, BetaList, Indie Hackers**: são diretórios, não imprensa. Use a skill `directory-submissions`.
+- **Wires de press release** (PRNewswire, BusinessWire, GlobeNewswire): caros demais para estágio inicial; os jornalistas os ignoram. Pule até ter exigências de RI / SEC.
+- **Fábricas de selos "as featured in"**: serviços pagos de "cobertura de mídia". Inúteis e prejudiciais.
+- **Redes aleatórias de links de SEO com "guest post"**: o Google as penaliza. Não faça.
 
-- **Quarterly:** verify your tier-1 contacts are still at the outlet
-- **Monthly:** add new outlets/newsletters relevant to your category
-- **Per pitch:** confirm the journalist is still there before sending (check X / LinkedIn for "joined [new place]")
+---
 
-Store your live, working version in `.agents/media-list.md` (per [journalist-pitching.md](journalist-pitching.md)).
+## Mantendo esta lista
+
+Esta lista vai ficar desatualizada. Cadência recomendada:
+
+- **Trimestral:** verifique se seus contatos de tier 1 ainda estão no veículo
+- **Mensal:** adicione novos veículos/newsletters relevantes para a sua categoria
+- **A cada pitch:** confirme que o jornalista ainda está lá antes de enviar (veja no X / LinkedIn se há "entrou em [novo lugar]")
+
+Guarde sua versão viva e em uso em `.agents/media-list.md` (conforme [journalist-pitching.md](journalist-pitching.md)).

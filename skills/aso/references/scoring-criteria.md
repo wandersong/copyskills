@@ -1,213 +1,213 @@
-# ASO Scoring Criteria
+# Critérios de Pontuação de ASO
 
-Score each dimension 0-10 using the rubrics below.
-**Apply brand maturity tier adjustments** from Phase 1.5 of the main skill.
-
----
-
-## Brand Maturity Adjustments (apply to all dimensions)
-
-Before scoring, determine the app's tier: **Dominant**, **Established**, or **Challenger**.
-
-**Dominant apps (Instagram, Uber, Spotify, WhatsApp, Netflix):**
-
-- Brand-only titles score 8+ (the brand IS the keyword)
-- Lifestyle/brand screenshots score same as captioned UI screenshots
-- Generic What's New at weekly+ cadence scores 8+
-- Missing in-app events for utility apps is not a penalty
-- Description scored on conversion quality only, not keyword presence
-- Localization scored relative to actual market footprint
-- Missing preview video is acceptable if brand awareness is near-universal
-
-**Established apps (Duolingo, Strava, Notion, Calm, Cash App):**
-
-- Brand-first titles with 1-2 keywords score normally
-- Strategic description/visual choices get benefit of the doubt
-- All other dimensions scored normally
-
-**Challenger apps (most apps):**
-
-- Scored strictly against textbook ASO — every character and feature matters
-
-**Key principle:** Before docking points, ask: "Is this a mistake or a data-informed
-choice by a team with more information than I have?"
+Pontue cada dimensão de 0 a 10 usando as rubricas abaixo.
+**Aplique os ajustes do nível de maturidade da marca** da Fase 1.5 da skill principal.
 
 ---
 
-## 1. Title & Subtitle (Weight: 20%)
+## Ajustes por Maturidade da Marca (aplicam-se a todas as dimensões)
 
-**Challenger rubric:**
+Antes de pontuar, determine o nível do app: **Dominante**, **Estabelecido** ou **Desafiante**.
 
-| Score | Criteria                                                                                                                                                                |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 9-10  | Brand + high-value keyword in title, complementary keywords in subtitle, no word repetition across fields, near max character usage, instantly communicates app purpose |
-| 7-8   | Good keyword presence, minor character waste (5+ unused chars), clear purpose                                                                                           |
-| 5-6   | Has keywords but poor placement, some repetition between fields, purpose somewhat clear                                                                                 |
-| 3-4   | Title is brand-only or generic, subtitle missing or weak, poor character usage                                                                                          |
-| 1-2   | No keyword strategy, title doesn't communicate purpose, major character waste                                                                                           |
-| 0     | Cannot assess (data unavailable)                                                                                                                                        |
+**Apps dominantes (Instagram, Uber, Spotify, WhatsApp, Netflix):**
 
-**Dominant/Established adjustment:** Brand-only titles (e.g., "Instagram") are
-valid if the brand has high search volume. Score 8+ for Dominant apps where
-brand recognition eliminates the need for generic keywords. Evaluate whether
-unused characters represent waste or intentional simplicity.
+- Títulos só com a marca recebem 8+ (a marca É a palavra-chave)
+- Screenshots de estilo de vida/marca recebem a mesma nota que screenshots de interface com legendas
+- "Novidades" genérico com cadência semanal ou mais frequente recebe 8+
+- Ausência de eventos no app em apps utilitários não é penalizada
+- Descrição pontuada apenas pela qualidade de conversão, não pela presença de palavras-chave
+- Localização pontuada em relação à presença real no mercado
+- Ausência de vídeo de preview é aceitável se o reconhecimento da marca é quase universal
 
-**Check for:**
+**Apps estabelecidos (Duolingo, Strava, Notion, Calm, Cash App):**
 
-- Characters used vs limit (title: 30, subtitle/short desc: 30/80). "Near max" = within 3 chars of the limit (27+/30, 77+/80)
-- Primary keyword in title
-- Keyword duplication between title and subtitle
-- Whether app purpose is immediately clear
-- Unnecessary words (articles, prepositions) consuming space
-- Special characters or claims ("#1", "best") that risk rejection (Apple)
+- Títulos com a marca primeiro e 1-2 palavras-chave são pontuados normalmente
+- Escolhas estratégicas de descrição/visuais recebem o benefício da dúvida
+- Todas as outras dimensões são pontuadas normalmente
+
+**Apps desafiantes (a maioria dos apps):**
+
+- Pontuados estritamente contra o ASO de manual: cada caractere e funcionalidade importa
+
+**Princípio-chave:** Antes de tirar pontos, pergunte: "Isto é um erro ou uma escolha
+baseada em dados de uma equipe com mais informações do que eu tenho?"
 
 ---
 
-## 2. Description (Weight: 15%)
+## 1. Título e Subtítulo (Peso: 20%)
+
+**Rubrica para Desafiantes:**
+
+| Nota | Critérios                                                                                                                                                                         |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9-10 | Marca + palavra-chave de alto valor no título, palavras-chave complementares no subtítulo, sem repetição de palavras entre os campos, uso quase máximo de caracteres, comunica instantaneamente o propósito do app |
+| 7-8  | Boa presença de palavras-chave, pequeno desperdício de caracteres (5+ caracteres não usados), propósito claro                                                                      |
+| 5-6  | Tem palavras-chave, mas mal posicionadas, alguma repetição entre campos, propósito razoavelmente claro                                                                             |
+| 3-4  | Título só com a marca ou genérico, subtítulo ausente ou fraco, mau uso de caracteres                                                                                               |
+| 1-2  | Sem estratégia de palavras-chave, o título não comunica o propósito, grande desperdício de caracteres                                                                              |
+| 0    | Não é possível avaliar (dados indisponíveis)                                                                                                                                       |
+
+**Ajuste para Dominante/Estabelecido:** Títulos só com a marca (ex.: "Instagram") são
+válidos se a marca tem alto volume de busca. Dê 8+ para apps Dominantes em que o
+reconhecimento da marca elimina a necessidade de palavras-chave genéricas. Avalie se
+os caracteres não usados representam desperdício ou simplicidade intencional.
+
+**Verifique:**
+
+- Caracteres usados vs. limite (título: 30, subtítulo/descrição curta: 30/80). "Quase o máximo" = a até 3 caracteres do limite (27+/30, 77+/80)
+- Palavra-chave principal no título
+- Duplicação de palavras-chave entre título e subtítulo
+- Se o propósito do app fica imediatamente claro
+- Palavras desnecessárias (artigos, preposições) consumindo espaço
+- Caracteres especiais ou alegações ("#1", "best") que arriscam rejeição (Apple)
+
+---
+
+## 2. Descrição (Peso: 15%)
 
 ### Apple App Store
 
-| Score | Criteria                                                                                                                                               |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 9-10  | First 3 lines hook with clear value prop, structured with features/benefits/social proof/CTA, promotional text actively used, compelling and scannable |
-| 7-8   | Good opening, decent structure, could improve scannability or CTA                                                                                      |
-| 5-6   | Generic opening ("Welcome to..."), some structure, missing CTA or social proof                                                                         |
-| 3-4   | Wall of text, no clear value prop above fold, no promotional text                                                                                      |
-| 1-2   | Minimal or boilerplate description, no effort                                                                                                          |
-| 0     | Cannot assess                                                                                                                                          |
+| Nota | Critérios                                                                                                                                                                    |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9-10 | As 3 primeiras linhas fisgam com uma proposta de valor clara, estruturada com funcionalidades/benefícios/prova social/CTA, texto promocional usado ativamente, envolvente e fácil de escanear |
+| 7-8  | Boa abertura, estrutura razoável, poderia melhorar a escaneabilidade ou o CTA                                                                                                |
+| 5-6  | Abertura genérica ("Bem-vindo ao..."), alguma estrutura, sem CTA ou prova social                                                                                             |
+| 3-4  | Parede de texto, sem proposta de valor clara acima da dobra, sem texto promocional                                                                                           |
+| 1-2  | Descrição mínima ou padrão, sem esforço                                                                                                                                      |
+| 0    | Não é possível avaliar                                                                                                                                                       |
 
 ### Google Play
 
-| Score | Criteria                                                                                                                                     |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| 9-10  | Keywords in first 3 sentences, 2-3% natural density throughout, HTML formatting used, structured sections, strong CTA, keywords feel natural |
-| 7-8   | Good keyword presence, some structure, density slightly off (1-2% or 3-4%)                                                                   |
-| 5-6   | Keywords present but sparse (<1%) or stuffed (>5%), weak structure                                                                           |
-| 3-4   | No keyword strategy visible, poor formatting, wall of text                                                                                   |
-| 1-2   | Minimal description, no keywords, no structure                                                                                               |
-| 0     | Cannot assess                                                                                                                                |
+| Nota | Critérios                                                                                                                                                              |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9-10 | Palavras-chave nas 3 primeiras frases, densidade natural de 2-3% ao longo do texto, formatação HTML usada, seções estruturadas, CTA forte, palavras-chave soam naturais |
+| 7-8  | Boa presença de palavras-chave, alguma estrutura, densidade ligeiramente fora (1-2% ou 3-4%)                                                                           |
+| 5-6  | Palavras-chave presentes, mas escassas (<1%) ou em excesso (>5%), estrutura fraca                                                                                      |
+| 3-4  | Nenhuma estratégia de palavras-chave visível, má formatação, parede de texto                                                                                           |
+| 1-2  | Descrição mínima, sem palavras-chave, sem estrutura                                                                                                                    |
+| 0    | Não é possível avaliar                                                                                                                                                 |
 
-**Check for:**
+**Verifique:**
 
-- First 3 lines quality (visible before "Read More")
-- Feature-benefit framing (not just feature lists)
-- Social proof (downloads, awards, press mentions)
-- Call to action
-- Keyword density (Google Play only - count target keywords / total words)
-- HTML formatting usage (Google Play)
-- Promotional text presence and quality (Apple)
-
----
-
-## 3. Visual Assets (Weight: 25%)
-
-| Score | Criteria                                                                                                                                                                      |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 9-10  | First three screenshots carry the core value story with captions, 5+ total each communicating one benefit, preview video present, icon is distinctive and memorable           |
-| 7-8   | 5+ captioned screenshots but the first three don't lead with the core value, good icon, no video OR good video but some screenshot messaging unclear                          |
-| 5-6   | 5+ screenshots but weak/no captions, basic icon, no video, screenshots are UI dumps                                                                                           |
-| 3-4   | 3-4 screenshots, no captions, generic icon, no storytelling                                                                                                                   |
-| 1-2   | Fewer than 3 screenshots, or screenshots are raw unedited UI, poor icon                                                                                                       |
-| 0     | Cannot assess                                                                                                                                                                 |
-
-**Check for:**
-
-- Screenshot count (at least 5; past 6 returns diminish, and 90% of users stop by the third, so judge the first three most heavily)
-- Caption/overlay text on screenshots (one message per screen, 5-7 words max)
-- First 3 screenshots (highest conversion impact on Apple)
-- Preview video presence and quality
-- Icon distinctiveness (no text in icon, bold shapes, stands out)
-- Feature graphic presence (Google Play - mandatory for featured placements)
-- Screenshot storytelling flow (do they tell a coherent story?)
-- Localized visual assets (for non-English markets)
-- Caption keywords (Apple - indexed since June 2025)
+- Qualidade das 3 primeiras linhas (visíveis antes de "Ler mais")
+- Enquadramento de funcionalidade-benefício (não só listas de funcionalidades)
+- Prova social (downloads, prêmios, menções na imprensa)
+- Chamada para ação
+- Densidade de palavras-chave (apenas Google Play: conte as palavras-chave-alvo / total de palavras)
+- Uso de formatação HTML (Google Play)
+- Presença e qualidade do texto promocional (Apple)
 
 ---
 
-## 4. Ratings & Reviews (Weight: 20%)
+## 3. Ativos Visuais (Peso: 25%)
 
-| Score | Criteria                                                                                               |
-| ----- | ------------------------------------------------------------------------------------------------------ |
-| 9-10  | 4.5+ stars, 10K+ ratings, recent reviews positive, developer responds to negatives, steady review flow |
-| 7-8   | 4.0-4.4 stars, 1K+ ratings, mostly positive recent reviews, some developer responses                   |
-| 5-6   | 3.5-3.9 stars, 500+ ratings, mixed recent reviews, no developer responses                              |
-| 3-4   | 3.0-3.4 stars, <500 ratings, negative themes in recent reviews                                         |
-| 1-2   | Below 3.0 stars, few ratings, no developer engagement, visible complaints                              |
-| 0     | No ratings yet or cannot assess                                                                        |
+| Nota | Critérios                                                                                                                                                                              |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9-10 | Os três primeiros screenshots carregam a história de valor central, com legendas, 5+ no total, cada um comunicando um benefício, vídeo de preview presente, ícone distintivo e memorável |
+| 7-8  | 5+ screenshots com legendas, mas os três primeiros não abrem com o valor central, bom ícone, sem vídeo OU bom vídeo, mas parte da mensagem dos screenshots pouco clara                  |
+| 5-6  | 5+ screenshots, mas legendas fracas/ausentes, ícone básico, sem vídeo, screenshots são despejos de interface                                                                           |
+| 3-4  | 3-4 screenshots, sem legendas, ícone genérico, sem narrativa                                                                                                                           |
+| 1-2  | Menos de 3 screenshots, ou screenshots são interface bruta sem edição, ícone ruim                                                                                                      |
+| 0    | Não é possível avaliar                                                                                                                                                                 |
 
-**Check for:**
+**Verifique:**
 
-- Average rating (target: 4.0+ minimum, 4.5+ ideal)
-- Total rating count
-- Recent review sentiment (last 5-10 visible reviews)
-- Common complaint themes (bugs, crashes, pricing, UX)
-- Developer response presence and quality
-- Rating trend (improving or declining, if visible)
-- Review recency (fresh reviews signal active user base)
-
----
-
-## 5. Metadata & Freshness (Weight: 10%)
-
-| Score | Criteria                                                                                                                  |
-| ----- | ------------------------------------------------------------------------------------------------------------------------- |
-| 9-10  | Updated within last month, 10+ localizations, optimal category choice, in-app events/LiveOps active, data safety complete |
-| 7-8   | Updated within 2 months, 5+ localizations, good category, data safety present                                             |
-| 5-6   | Updated within 3 months, 2-4 localizations, acceptable category                                                           |
-| 3-4   | Updated 3-6 months ago, 1-2 localizations, possibly wrong category                                                        |
-| 1-2   | Not updated in 6+ months, single language, poor category choice                                                           |
-| 0     | Cannot assess                                                                                                             |
-
-**Check for:**
-
-- Last update date and recency
-- Number of supported languages/localizations
-- Category selection (is it the best fit? less competitive alternative?)
-- In-app events (Apple) or promotional content (Google) presence
-- Data safety / privacy nutrition label completeness
-- Age rating appropriateness
-- Version history quality (do release notes communicate value?)
-- What's New text quality
+- Quantidade de screenshots (pelo menos 5; acima de 6 os retornos diminuem, e 90% dos usuários param no terceiro, então julgue os três primeiros com mais peso)
+- Texto de legenda/sobreposição nos screenshots (uma mensagem por tela, máximo de 5-7 palavras)
+- Os 3 primeiros screenshots (maior impacto de conversão na Apple)
+- Presença e qualidade do vídeo de preview
+- Distintividade do ícone (sem texto no ícone, formas marcantes, que se destaca)
+- Presença do feature graphic (Google Play: obrigatório para posicionamentos em destaque)
+- Fluxo narrativo dos screenshots (contam uma história coerente?)
+- Ativos visuais localizados (para mercados que não falam inglês)
+- Palavras-chave nas legendas (Apple: indexadas desde junho de 2025)
 
 ---
 
-## 6. Conversion Signals (Weight: 10%)
+## 4. Avaliações e Reviews (Peso: 20%)
 
-| Score | Criteria                                                                                                                                                          |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 9-10  | Clear value before download, transparent pricing/IAP, social proof visible (press, awards), download range suggests strong traction, developer credibility strong |
-| 7-8   | Good value communication, pricing clear, some social proof                                                                                                        |
-| 5-6   | Value prop exists but weak, pricing unclear or IAP heavy, limited social proof                                                                                    |
-| 3-4   | Unclear what user gets, confusing pricing, no social proof, low downloads visible                                                                                 |
-| 1-2   | No value communication, suspicious pricing, app looks abandoned                                                                                                   |
-| 0     | Cannot assess                                                                                                                                                     |
+| Nota | Critérios                                                                                                    |
+| ---- | ------------------------------------------------------------------------------------------------------------ |
+| 9-10 | 4,5+ estrelas, 10 mil+ avaliações, avaliações recentes positivas, o desenvolvedor responde às negativas, fluxo constante de avaliações |
+| 7-8  | 4,0-4,4 estrelas, 1 mil+ avaliações, avaliações recentes em sua maioria positivas, algumas respostas do desenvolvedor |
+| 5-6  | 3,5-3,9 estrelas, 500+ avaliações, avaliações recentes mistas, sem respostas do desenvolvedor                |
+| 3-4  | 3,0-3,4 estrelas, <500 avaliações, temas negativos nas avaliações recentes                                   |
+| 1-2  | Abaixo de 3,0 estrelas, poucas avaliações, sem engajamento do desenvolvedor, reclamações visíveis            |
+| 0    | Ainda sem avaliações ou não é possível avaliar                                                               |
 
-**Check for:**
+**Verifique:**
 
-- Price transparency (free, freemium, paid - is it clear?)
-- In-app purchase list quality (do IAP names communicate value?)
-- Download range (Google Play - 10K+, 100K+, 1M+ signals trust)
-- Developer name/brand recognition
-- "Editors' Choice" or featured badges
-- Press mentions or awards in description
-- Related apps from same developer (portfolio trust signal)
-- Privacy practices transparency
+- Nota média (meta: 4,0+ no mínimo, 4,5+ ideal)
+- Total de avaliações
+- Sentimento das avaliações recentes (últimas 5-10 avaliações visíveis)
+- Temas comuns de reclamação (bugs, crashes, preço, UX)
+- Presença e qualidade das respostas do desenvolvedor
+- Tendência da nota (melhorando ou piorando, se visível)
+- Recência das avaliações (avaliações recentes sinalizam uma base de usuários ativa)
 
 ---
 
-## Calculating Final Score
+## 5. Metadados e Atualização (Peso: 10%)
+
+| Nota | Critérios                                                                                                                       |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------- |
+| 9-10 | Atualizado no último mês, 10+ localizações, escolha ideal de categoria, eventos no app/LiveOps ativos, segurança dos dados completa |
+| 7-8  | Atualizado nos últimos 2 meses, 5+ localizações, boa categoria, segurança dos dados presente                                    |
+| 5-6  | Atualizado nos últimos 3 meses, 2-4 localizações, categoria aceitável                                                           |
+| 3-4  | Atualizado há 3-6 meses, 1-2 localizações, categoria possivelmente errada                                                       |
+| 1-2  | Sem atualização há 6+ meses, um único idioma, má escolha de categoria                                                           |
+| 0    | Não é possível avaliar                                                                                                          |
+
+**Verifique:**
+
+- Data da última atualização e sua recência
+- Número de idiomas/localizações suportados
+- Seleção da categoria (é a melhor opção? há uma alternativa menos competitiva?)
+- Presença de eventos no app (Apple) ou conteúdo promocional (Google)
+- Completude da segurança dos dados / etiqueta nutricional de privacidade
+- Adequação da classificação etária
+- Qualidade do histórico de versões (as notas de versão comunicam valor?)
+- Qualidade do texto de "Novidades"
+
+---
+
+## 6. Sinais de Conversão (Peso: 10%)
+
+| Nota | Critérios                                                                                                                                                              |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9-10 | Valor claro antes do download, preço/compras no app transparentes, prova social visível (imprensa, prêmios), faixa de downloads sugere forte tração, credibilidade do desenvolvedor alta |
+| 7-8  | Boa comunicação de valor, preço claro, alguma prova social                                                                                                             |
+| 5-6  | Existe proposta de valor, mas fraca, preço confuso ou muitas compras no app, prova social limitada                                                                     |
+| 3-4  | Não está claro o que o usuário recebe, preço confuso, sem prova social, poucos downloads visíveis                                                                      |
+| 1-2  | Sem comunicação de valor, preço suspeito, o app parece abandonado                                                                                                      |
+| 0    | Não é possível avaliar                                                                                                                                                 |
+
+**Verifique:**
+
+- Transparência de preço (grátis, freemium, pago: está claro?)
+- Qualidade da lista de compras no app (os nomes das compras comunicam valor?)
+- Faixa de downloads (Google Play: 10 mil+, 100 mil+, 1 milhão+ sinalizam confiança)
+- Nome do desenvolvedor/reconhecimento da marca
+- Selos de "Escolha dos Editores" ou de destaque
+- Menções na imprensa ou prêmios na descrição
+- Apps relacionados do mesmo desenvolvedor (sinal de confiança do portfólio)
+- Transparência das práticas de privacidade
+
+---
+
+## Calculando a Nota Final
 
 ```
-Final Score = (Title * 0.20) + (Description * 0.15) + (Visuals * 0.25)
-            + (Ratings * 0.20) + (Metadata * 0.10) + (Conversion * 0.10)
+Nota Final = (Título * 0,20) + (Descrição * 0,15) + (Visuais * 0,25)
+           + (Avaliações * 0,20) + (Metadados * 0,10) + (Conversão * 0,10)
 
-Scale to 100: Final Score * 10
+Escala para 100: Nota Final * 10
 ```
 
-**Example:** Title: 7, Description: 6, Visuals: 8, Ratings: 9, Metadata: 5, Conversion: 7
+**Exemplo:** Título: 7, Descrição: 6, Visuais: 8, Avaliações: 9, Metadados: 5, Conversão: 7
 
 ```
-(7 * 0.20) + (6 * 0.15) + (8 * 0.25) + (9 * 0.20) + (5 * 0.10) + (7 * 0.10)
-= 1.4 + 0.9 + 2.0 + 1.8 + 0.5 + 0.7
-= 7.3 → 73/100 → Grade: B
+(7 * 0,20) + (6 * 0,15) + (8 * 0,25) + (9 * 0,20) + (5 * 0,10) + (7 * 0,10)
+= 1,4 + 0,9 + 2,0 + 1,8 + 0,5 + 0,7
+= 7,3 → 73/100 → Conceito: B
 ```

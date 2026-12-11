@@ -1,87 +1,87 @@
-# Real Estate: Teardown Pack
+# Imobiliário: Pacote de Teardown
 
-Load this pack when the target is a brokerage or agent team, a proptech company, a home builder, a property manager, or a commercial real estate firm. Growth here depends on listings and leads. Portals sit between buyers and agents, so many companies fight to own the lead before a portal does, and the agent or broker count is often the real growth engine.
+Carregue este pacote quando o alvo for uma imobiliária ou equipe de corretores, uma empresa de proptech, uma construtora, uma administradora de imóveis ou uma empresa de imóveis comerciais. O crescimento aqui depende de anúncios (listings) e leads. Os portais ficam entre compradores e corretores, então muitas empresas lutam para ser donas do lead antes do portal, e o número de corretores ou agentes costuma ser o verdadeiro motor de crescimento.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Listing search with IDX or MLS data (`/listings`, `/homes-for-sale/<city>`, `/property/<id>`), and IDX vendors (IDX Broker, iHomefinder, Showcase IDX) found by `teardown.mjs stack <domain>`.
-- Real estate CRMs and lead tools (Follow Up Boss, kvCORE, BoldTrail, Lofty, Sierra Interactive, Real Geeks).
-- "What's my home worth" valuation pages, neighborhood guides, and agent directories.
-- Builders: community pages, floor plans, "quick move-in" inventory, and interest lists.
-- Property managers: owner and resident portals (AppFolio, Buildium, Yardi, Entrata). `teardown.mjs detect <domain>` flags most of these.
+- Busca de anúncios com dados IDX ou MLS (`/listings`, `/homes-for-sale/<city>`, `/property/<id>`) e fornecedores de IDX (IDX Broker, iHomefinder, Showcase IDX) encontrados pelo `teardown.mjs stack <domain>`.
+- CRMs imobiliários e ferramentas de leads (Follow Up Boss, kvCORE, BoldTrail, Lofty, Sierra Interactive, Real Geeks).
+- Páginas de avaliação "quanto vale a minha casa", guias de bairros e diretórios de corretores.
+- Construtoras: páginas de empreendimentos, plantas, estoque de "pronto para morar" e listas de interessados.
+- Administradoras de imóveis: portais de proprietários e moradores (AppFolio, Buildium, Yardi, Entrata). `teardown.mjs detect <domain>` sinaliza a maior parte disso.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Agents are the growth engine for brokerages.** Many brokerages grow by recruiting agents, not by generating consumer leads. Check agent count and recruiting pages before judging consumer marketing.
-- **Portals own search.** Zillow, Realtor.com, Redfin, and Homes.com dominate listing searches. Independents win on local content, neighborhood pages, and long-tail searches portals don't cover well.
-- **Rates and inventory drive cycles.** Lead volume swings with mortgage rates and listing supply. Check the macro curve before crediting a move.
-- **The rules of the game changed in 2024-2025.** After the NAR settlement, offers of buyer-agent compensation came off the MLS and written buyer agreements are required before touring (from August 17, 2024). In March 2025 NAR kept Clear Cooperation but added delayed-marketing exempt listings, and portals set their own standards on privately marketed listings. Many recent moves (flat-fee buyer offers, private listing networks, buyer-agreement funnels) are responses to these changes.
-- **Seller leads are worth more than buyer leads.** Valuation tools and "sell your home" offers target sellers because a listing creates many buyer leads.
-- **Builders and property managers market like product companies:** paid social for communities, interest lists, and incentives for builders; owner acquisition and resident retention for property managers.
+- **Os corretores são o motor de crescimento das imobiliárias.** Muitas imobiliárias crescem recrutando corretores, não gerando leads de consumidores. Confira o número de corretores e as páginas de recrutamento antes de julgar o marketing para o consumidor.
+- **Os portais dominam a busca.** Zillow, Realtor.com, Redfin e Homes.com dominam as buscas de anúncios. Independentes vencem com conteúdo local, páginas de bairros e buscas de cauda longa que os portais cobrem mal.
+- **Juros e estoque conduzem os ciclos.** O volume de leads oscila com as taxas de financiamento e a oferta de imóveis. Confira a curva macro antes de creditar um movimento.
+- **As regras do jogo mudaram em 2024-2025.** Após o acordo da NAR, as ofertas de remuneração ao corretor do comprador saíram do MLS e acordos escritos com o comprador passaram a ser exigidos antes das visitas (a partir de 17 de agosto de 2024). Em março de 2025, a NAR manteve a Clear Cooperation, mas acrescentou anúncios isentos de marketing adiado, e os portais definiram seus próprios padrões para anúncios divulgados de forma privada. Muitos movimentos recentes (ofertas de taxa fixa para compradores, redes de anúncios privados, funis de acordos com compradores) são respostas a essas mudanças.
+- **Leads de vendedores valem mais do que leads de compradores.** Ferramentas de avaliação e ofertas de "venda sua casa" miram vendedores porque um anúncio cria muitos leads de compradores.
+- **Construtoras e administradoras de imóveis fazem marketing como empresas de produto:** paid social para empreendimentos, listas de interessados e incentivos para construtoras; captação de proprietários e retenção de moradores para administradoras.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Agent count over time | Wayback captures of the agent directory; brokerage recruiting pages | Whether growth comes from recruiting; jumps are moves in moves.csv |
-| Recruiting offers | "Join us" pages, revenue share and stock plans, read in Wayback captures (`teardown.mjs history <url>` catches fee and cap changes) | The agent value proposition and when it changed |
-| Neighborhood and city page rollout | `teardown.mjs site` and `sitemap-growth` | Their local SEO engine; each wave is a move |
-| Listing count and freshness | Their own search pages and portal profiles, read by hand | Market share signal and how current their IDX feed is |
-| ★ Valuation and seller tools | "Home value", "instant offer", and cash-offer pages | How they capture seller leads before a portal does |
-| Portal presence and ad products | Agent and brokerage profiles on Zillow, Realtor.com, Homes.com | Paid portal dependence |
-| Paid social and search | `teardown.mjs ads` and `sc-ads` | Community launches, listing ads, recruiting ads |
-| Video and listing content | YouTube channel, home tours, market updates | Agent-led content engines |
-| Reviews | Official Places API or manual reads; portal reviews per agent | Reputation by agent and office |
-| Builder community launches | Community pages and interest lists via Wayback and `subdomains` | Launch timing; each community is a move |
-| ★ Public filings | `teardown.mjs filings <company>` for public brokerages, builders, and REITs | Agent counts, closings, orders, and marketing spend |
-| Lead routing tools | `teardown.mjs stack <domain>` | How leads reach agents and how fast |
-| ★ Private and exclusive listing programs | "Coming soon", "private exclusive", or off-market pages, dated in Wayback | Whether they use listing control to recruit agents and win sellers; launch dates are moves |
+| ★ Número de corretores ao longo do tempo | Capturas do Wayback do diretório de corretores; páginas de recrutamento da imobiliária | Se o crescimento vem do recrutamento; saltos são movimentos no moves.csv |
+| Ofertas de recrutamento | Páginas "Junte-se a nós", divisão de receita e planos de ações, lidos em capturas do Wayback (`teardown.mjs history <url>` pega mudanças de taxas e tetos) | A proposta de valor para o corretor e quando mudou |
+| Lançamento de páginas de bairros e cidades | `teardown.mjs site` e `sitemap-growth` | O motor de SEO local deles; cada onda é um movimento |
+| Número e atualização de anúncios | As próprias páginas de busca e perfis em portais, lidos manualmente | Um sinal de participação de mercado e quão atual é o feed IDX deles |
+| ★ Ferramentas de avaliação e de vendedores | Páginas de "valor do imóvel", "oferta instantânea" e oferta em dinheiro | Como captam leads de vendedores antes de um portal |
+| Presença em portais e produtos de anúncios | Perfis de corretores e imobiliárias no Zillow, Realtor.com, Homes.com | Dependência paga de portais |
+| Paid social e busca | `teardown.mjs ads` e `sc-ads` | Lançamentos de empreendimentos, anúncios de imóveis, anúncios de recrutamento |
+| Vídeo e conteúdo de anúncios | Canal do YouTube, tours por imóveis, atualizações de mercado | Motores de conteúdo liderados por corretores |
+| Reviews | API oficial do Places ou leitura manual; reviews em portais por corretor | Reputação por corretor e escritório |
+| Lançamentos de empreendimentos de construtoras | Páginas de empreendimentos e listas de interessados via Wayback e `subdomains` | Timing de lançamento; cada empreendimento é um movimento |
+| ★ Documentos públicos | `teardown.mjs filings <company>` para imobiliárias, construtoras e REITs de capital aberto | Número de corretores, fechamentos, pedidos e gasto de marketing |
+| Ferramentas de roteamento de leads | `teardown.mjs stack <domain>` | Como os leads chegam aos corretores e com que rapidez |
+| ★ Programas de anúncios privados e exclusivos | Páginas "em breve", "exclusivo privado" ou off-market, datadas no Wayback | Se usam o controle de anúncios para recrutar corretores e conquistar vendedores; as datas de lançamento são movimentos |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Don't request showings or valuations for homes you won't buy or sell.** Agents spend real time on each request and often split fees with others. Only engage if the user has a genuine need.
-- With approval and a genuine need: register on the listing search, save a search, and log every email, text, and call for 30 days. Record speed to first contact and how leads are assigned to agents.
-- Without a genuine need: use public search pages, the valuation tool's first screens (stop before entering a real address that isn't the user's), and published recruiting materials.
-- Never enter someone else's address or personal details into a valuation tool.
+- **Não peça visitas ou avaliações de imóveis que você não vai comprar ou vender.** Os corretores gastam tempo real em cada pedido e muitas vezes dividem comissões com outros. Só participe se o usuário tiver uma necessidade genuína.
+- Com aprovação e uma necessidade genuína: cadastre-se na busca de anúncios, salve uma busca e registre cada e-mail, mensagem e ligação por 30 dias. Registre a velocidade do primeiro contato e como os leads são atribuídos aos corretores.
+- Sem uma necessidade genuína: use as páginas públicas de busca, as primeiras telas da ferramenta de avaliação (pare antes de inserir um endereço real que não seja do usuário) e os materiais de recrutamento publicados.
+- Nunca insira o endereço ou dados pessoais de outra pessoa em uma ferramenta de avaliação.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Fair Housing Act:** ads can't express a preference or limit based on protected classes, and HUD and the Justice Department have applied this to ad targeting and delivery. Meta runs housing ads as a special ad category with limited targeting, and Google restricts targeting by age, gender, parental status, marital status, and ZIP code for housing ads in the US and Canada.
-- **MLS and IDX rules:** each MLS sets display rules for listing data, attribution, and refresh. You can't copy another site's listing data.
-- **RESPA Section 8:** restricts referral fees and kickbacks among settlement service providers. Joint marketing and marketing services agreements with lenders and title companies have drawn CFPB scrutiny. Check with counsel.
-- **State license rules:** most states require the brokerage name and license details in ads, and regulate team names.
-- **Buyer agreements and compensation:** since August 2024, MLS participants need a written agreement with a buyer before touring, and compensation offers can't appear on the MLS. Copying a pre-2024 buyer funnel may not work.
-- **Telemarketing and texting:** TCPA consent rules apply to lead follow-up. The FCC's one-to-one consent rule was struck down in January 2025, but prior express written consent still applies to marketing calls and texts made with an autodialer or a prerecorded or artificial voice. Do-not-call rules and state laws add their own limits.
+- **Fair Housing Act:** os anúncios não podem expressar preferência ou limitação com base em classes protegidas, e o HUD e o Departamento de Justiça aplicaram isso à segmentação e à entrega de anúncios. A Meta trata anúncios de moradia como uma categoria especial de anúncios com segmentação limitada, e o Google restringe a segmentação por idade, gênero, situação parental, estado civil e CEP em anúncios de moradia nos EUA e no Canadá.
+- **Regras de MLS e IDX:** cada MLS define regras de exibição, atribuição e atualização dos dados de anúncios. Você não pode copiar os dados de anúncios de outro site.
+- **RESPA Section 8:** restringe taxas de indicação e comissões ilícitas (kickbacks) entre prestadores de serviços de fechamento. Marketing conjunto e acordos de serviços de marketing com credores e empresas de título chamaram a atenção da CFPB. Consulte um advogado.
+- **Regras de licença estaduais:** a maioria dos estados exige o nome da imobiliária e dados da licença nos anúncios e regula nomes de equipes.
+- **Acordos e remuneração de compradores:** desde agosto de 2024, os participantes do MLS precisam de um acordo escrito com o comprador antes de visitas, e ofertas de remuneração não podem aparecer no MLS. Copiar um funil de compradores anterior a 2024 pode não funcionar.
+- **Telemarketing e mensagens:** as regras de consentimento do TCPA se aplicam ao follow-up de leads. A regra de consentimento um a um da FCC foi derrubada em janeiro de 2025, mas o consentimento expresso prévio por escrito ainda se aplica a ligações e mensagens de marketing feitas com discador automático ou voz pré-gravada ou artificial. As regras de não perturbe e as leis estaduais acrescentam seus próprios limites.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Neighborhood and city page family with local data | **programmatic-seo**, **content-strategy** |
-| Seller valuation tool as a lead magnet | **free-tools**, **lead-magnets** |
-| Fast lead routing and follow-up sequences | **revops**, **emails**, **sms** |
-| Agent recruiting page and offer | **product-marketing**, **offers** |
-| Market update video series | **video**, **social** |
-| Review program per agent | **referrals** |
-| Local schema on listing and office pages | **schema** |
+| Família de páginas de bairros e cidades com dados locais | **programmatic-seo**, **content-strategy** |
+| Ferramenta de avaliação para vendedores como isca digital | **free-tools**, **lead-magnets** |
+| Roteamento rápido de leads e sequências de follow-up | **revops**, **emails**, **sms** |
+| Página e oferta de recrutamento de corretores | **product-marketing**, **offers** |
+| Série de vídeos de atualização de mercado | **video**, **social** |
+| Programa de reviews por corretor | **referrals** |
+| Schema local em páginas de anúncios e de escritórios | **schema** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Agent count and productivity:** agents, and closings or volume per agent.
-- **Cost per closed transaction:** spend divided by closings, by channel.
-- **Lead to appointment rate:** share of leads that meet an agent.
-- **Speed to lead:** minutes to first contact.
-- **Seller lead share:** listing leads vs buyer leads.
-- **For builders:** interest list to sales appointment, and sales per community per month.
-- **For property managers:** doors under management, owner churn, and resident renewal rate.
+- **Número e produtividade de corretores:** corretores e fechamentos ou volume por corretor.
+- **Custo por transação fechada:** gasto dividido por fechamentos, por canal.
+- **Taxa de lead para reunião:** parcela dos leads que se reúnem com um corretor.
+- **Velocidade de resposta ao lead:** minutos até o primeiro contato.
+- **Parcela de leads de vendedores:** leads de captação vs. leads de compradores.
+- **Para construtoras:** da lista de interessados à reunião de vendas e vendas por empreendimento por mês.
+- **Para administradoras de imóveis:** portas sob administração, churn de proprietários e taxa de renovação de moradores.

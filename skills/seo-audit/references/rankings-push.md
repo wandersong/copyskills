@@ -1,64 +1,64 @@
-# Rankings Push
+# Impulso de rankings (Rankings Push)
 
-Audits find what's broken. This reference covers the next step: moving pages that already rank onto page one, and shipping new pages so they start strong. Both are cheaper than winning a query from nothing, because Google has already decided the site is relevant.
+As auditorias encontram o que está quebrado. Esta referência cobre o passo seguinte: levar páginas que já ranqueiam para a primeira página e publicar páginas novas para que comecem fortes. Os dois caminhos são mais baratos do que conquistar uma consulta do zero, porque o Google já decidiu que o site é relevante.
 
-## Find the candidates
+## Encontre os candidatos
 
-From Search Console, pull query + page pairs for the trailing 28 days (compare with the previous period to filter out spikes):
+No Search Console, extraia os pares consulta + página dos últimos 28 dias (compare com o período anterior para filtrar picos):
 
-| Bucket | Filter | Fix type |
+| Grupo | Filtro | Tipo de correção |
 |--------|--------|----------|
-| **Striking distance** | Average position 8–20, impressions above a floor that fits the site (often 100+/month) | Content and links |
-| **Weak click-through** | Position 1–5, CTR well below other pages at similar positions | Title and meta description |
-| **Near the top** | Position 4–7 on a revenue query | Content, links, and featured-snippet format |
+| **Distância de ataque (striking distance)** | Posição média 8 a 20, impressões acima de um piso que caiba no site (muitas vezes 100+/mês) | Conteúdo e links |
+| **CTR fraco** | Posição 1 a 5, CTR bem abaixo de outras páginas em posições parecidas | Título e meta description |
+| **Perto do topo** | Posição 4 a 7 em uma consulta que gera receita | Conteúdo, links e formato de featured snippet |
 
-**Data caveat:** a Search Console logging error misreported impressions from May 13, 2025 until April 27, 2026, which also affected CTR and average position; clicks were not affected. Don't compare impressions, CTR, or position across April 27, 2026: compare clicks, or keep both periods on the same side of that date. (Google's Search Console data anomalies page, April 2026.)
+**Ressalva sobre os dados:** um erro de registro do Search Console reportou impressões de forma incorreta de 13 de maio de 2025 a 27 de abril de 2026, o que também afetou o CTR e a posição média; os cliques não foram afetados. Não compare impressões, CTR ou posição atravessando 27 de abril de 2026: compare cliques, ou mantenha os dois períodos do mesmo lado dessa data. (Página de anomalias de dados do Search Console do Google, abril de 2026.)
 
-Prioritize by business value: a position-11 query that drives demos beats a position-9 glossary term with three times the impressions.
+Priorize pelo valor de negócio: uma consulta na posição 11 que gera demos vale mais que um termo de glossário na posição 9 com o triplo das impressões.
 
-Before touching a page, check for **cannibalization**: if two of your pages rank for the same query, positions often bounce between them and neither climbs. Pick one owner, merge the useful parts of the other into it, and redirect.
+Antes de mexer em uma página, verifique a **canibalização**: se duas das suas páginas ranqueiam para a mesma consulta, as posições costumam oscilar entre elas e nenhuma sobe. Escolha uma dona, incorpore a ela as partes úteis da outra e faça o redirect.
 
-## Diagnose against the top three
+## Diagnostique em comparação com os três primeiros
 
-Open the three results above you and write down, for each one, the concrete reason it wins. Usually one of these:
+Abra os três resultados acima de você e anote, para cada um, o motivo concreto pelo qual ele vence. Geralmente é um destes:
 
-- **Intent match.** They answer the question the searcher is asking; your page answers a neighboring one. A pricing query answered with a features page loses.
-- **A missing section.** They cover a sub-question you skip. The People Also Ask box and the subheadings across the top results show what searchers expect.
-- **Freshness.** Their facts, screenshots, or year are current and yours aren't.
-- **Format.** They have the table, steps, or tool the query calls for.
-- **Links.** They're linked from more, and stronger, pages, inside their site and out.
+- **Correspondência de intenção.** Eles respondem à pergunta que o pesquisador está fazendo; sua página responde a uma vizinha. Uma consulta de preços respondida com uma página de funcionalidades perde.
+- **Uma seção ausente.** Eles cobrem uma subpergunta que você pula. A caixa "As pessoas também perguntam" (People Also Ask) e os subtítulos dos primeiros resultados mostram o que os pesquisadores esperam.
+- **Frescor.** Os fatos, screenshots ou o ano deles estão atuais e os seus não.
+- **Formato.** Eles têm a tabela, os passos ou a ferramenta que a consulta pede.
+- **Links.** Eles recebem links de mais páginas, e mais fortes, dentro e fora do site.
 
-If you can't name a reason, don't guess with a rewrite. The gap is more likely authority than on-page, and the fix is links (the **link-building** skill, run weekly as the `backlink-prospecting` loop in `marketing-loops`) rather than content.
+Se você não consegue apontar um motivo, não adivinhe com uma reescrita. É mais provável que a lacuna seja de autoridade, não de on-page, e a correção são links (a skill **link-building**, rodada semanalmente como o loop `backlink-prospecting` em `marketing-loops`) em vez de conteúdo.
 
-## Make the smallest change that closes the gap
+## Faça a menor mudança que fecha a lacuna
 
-- **Answer the query in the first two sentences**, then expand. This is also the passage AI Overviews and assistants tend to quote.
-- **Add the missing section**, not a rewrite of the whole page. Pages that already rank have signals worth keeping.
-- **Put the query in the title and H1** if it reads naturally. If the title is already aligned, leave it.
-- **Add internal links to the page** from your strongest related pages, with anchor text that describes the target. This is often the biggest single lever and the most neglected.
-- **Refresh what's stale**: facts, screenshots, the year, broken links.
-- **For weak click-through only**, change the title and meta description and nothing else, so the result is attributable. Patterns in [title-tags.md](title-tags.md).
+- **Responda à consulta nas duas primeiras frases** e depois expanda. É também o trecho que os AI Overviews e assistentes tendem a citar.
+- **Adicione a seção que falta**, sem reescrever a página toda. Páginas que já ranqueiam têm sinais que vale preservar.
+- **Coloque a consulta no título e no H1** se ficar natural. Se o título já está alinhado, deixe como está.
+- **Adicione links internos para a página** a partir das suas páginas relacionadas mais fortes, com texto âncora que descreva o destino. Muitas vezes é a maior alavanca isolada e a mais negligenciada.
+- **Atualize o que está desatualizado**: fatos, screenshots, o ano, links quebrados.
+- **Apenas para CTR fraco**, mude o título e a meta description e mais nada, para que o resultado seja atribuível. Padrões em [title-tags.md](title-tags.md).
 
-Record the starting position, impressions, and CTR, then wait 3–4 weeks before judging or changing the page again. Rankings take time to settle after an edit, and stacked changes make it impossible to know what worked.
+Registre a posição, as impressões e o CTR iniciais e espere de 3 a 4 semanas antes de julgar ou de mexer de novo na página. Os rankings levam tempo para se estabilizar depois de uma edição, e mudanças empilhadas tornam impossível saber o que funcionou.
 
-If two rounds move nothing, stop editing. The page is probably limited by intent mismatch (Google wants a different kind of page) or authority, and more on-page work won't fix either.
+Se duas rodadas não mexerem em nada, pare de editar. A página provavelmente está limitada por incompatibilidade de intenção (o Google quer outro tipo de página) ou por autoridade, e mais trabalho on-page não resolve nenhuma das duas.
 
-## Shipping a new page
+## Publicando uma página nova
 
-A new page should launch with everything it needs to be found, so it doesn't spend months as an orphan:
+Uma página nova deve ser lançada com tudo de que precisa para ser encontrada, para não passar meses como órfã:
 
-- [ ] Internal links from at least three relevant existing pages, with descriptive anchors
-- [ ] Unique title and meta description matching the target query
-- [ ] One H1, aligned with the title
-- [ ] Self-referencing canonical
-- [ ] Added to the XML sitemap
-- [ ] Structured data where the page type supports it (see `schema`)
-- [ ] Main content present in the server-rendered HTML, not only after JavaScript runs
-- [ ] Indexable: no stray `noindex`, not blocked in robots.txt
-- [ ] Linked to the right conversion path (see `cro`)
+- [ ] Links internos de pelo menos três páginas existentes e relevantes, com âncoras descritivas
+- [ ] Título e meta description únicos que correspondam à consulta-alvo
+- [ ] Um H1, alinhado com o título
+- [ ] Canonical autorreferencial
+- [ ] Adicionada ao sitemap XML
+- [ ] Dados estruturados quando o tipo de página suporta (veja `schema`)
+- [ ] Conteúdo principal presente no HTML renderizado no servidor, não só depois que o JavaScript roda
+- [ ] Indexável: sem `noindex` perdido, não bloqueada no robots.txt
+- [ ] Ligada ao caminho de conversão certo (veja `cro`)
 
-After it ships, request indexing once in Search Console. Requesting again doesn't speed anything up. If the page isn't indexed after a few weeks, check the causes in the Indexation section of the audit instead of resubmitting.
+Depois de publicada, peça a indexação uma única vez no Search Console. Pedir de novo não acelera nada. Se a página não estiver indexada após algumas semanas, verifique as causas na seção de indexação da auditoria em vez de reenviar.
 
-## Run it on a schedule
+## Rode em uma agenda
 
-The striking-distance push loop in `marketing-loops` runs this weekly with state, cooldowns, and a stop rule. The SEO operator recipe in the same skill combines it with the other SEO loops.
+O loop de impulso de striking distance em `marketing-loops` roda isso semanalmente, com estado, períodos de espera (cooldowns) e uma regra de parada. A receita de operador de SEO na mesma skill o combina com os outros loops de SEO.

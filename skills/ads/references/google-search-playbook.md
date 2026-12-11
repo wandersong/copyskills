@@ -1,124 +1,124 @@
-# Google Search Playbook (B2B)
+# Playbook de Google Search (B2B)
 
-Intent-first operating rules for Google Ads: where to spend first, how to structure the account, when to loosen match types, and how to keep smart bidding pointed at revenue instead of junk form-fills. For RSA generation mechanics, see [rsa-output-spec.md](rsa-output-spec.md).
+Regras operacionais guiadas por intenção para o Google Ads: onde gastar primeiro, como estruturar a conta, quando afrouxar os tipos de correspondência e como manter o smart bidding apontado para receita em vez de preenchimentos de formulário sem valor. Para a mecânica de geração de RSAs, veja [rsa-output-spec.md](rsa-output-spec.md).
 
-## Contents
+## Conteúdo
 
-- The intent ladder
-- Brand bidding (and the pause test)
-- Capture before you create
-- Account structure
-- Keywords and match types
-- Negative keywords
-- The weekly search-terms ritual
-- Bidding by conversion volume
-- Offline conversions
-- Quality Score and landing pages
-- PMax for B2B
-- Benchmarks and the weekly scorecard
+- A escada de intenção
+- Lances na marca (e o teste de pausa)
+- Capturar antes de criar
+- Estrutura da conta
+- Palavras-chave e tipos de correspondência
+- Palavras-chave negativas
+- O ritual semanal dos termos de busca
+- Lances por volume de conversão
+- Conversões offline
+- Quality Score e landing pages
+- PMax para B2B
+- Benchmarks e o scorecard semanal
 
-## The intent ladder
+## A escada de intenção
 
-Spend opens rung by rung — each tier unlocks only after the one below proves it converts to *pipeline*:
+A verba abre degrau por degrau: cada nível só é liberado depois que o de baixo prova que converte em *pipeline*:
 
-1. **Brand** — "they want you" (brand name, brand + pricing/login). Cheapest clicks, highest conversion. Always on.
-2. **High-intent non-brand** — ready to buy ("cold email software," "best CRM for agencies"). The profit center; most budget lives here.
-3. **Competitor** — evaluating alternatives ("[competitor] alternative/vs"). Higher CPC, lower CVR; run selectively with dedicated comparison pages.
-4. **Problem-aware** — has the problem, isn't shopping ("how to scale outbound"). Longer payback; only after tiers 1–2 work.
-5. **Demand-gen/awareness** — broad, Display, YouTube. Last, with spare budget only.
+1. **Marca**: "eles querem você" (nome da marca, marca + preços/login). Cliques mais baratos, maior conversão. Sempre ligada.
+2. **Não marca de alta intenção**: pronto para comprar ("software de cold email", "melhor CRM para agências"). O centro de lucro; a maior parte da verba vive aqui.
+3. **Concorrente**: avaliando alternativas ("alternativa ao [concorrente] / vs"). CPC maior, CVR menor; rode de forma seletiva, com páginas de comparação dedicadas.
+4. **Ciente do problema**: tem o problema, não está comprando ("como escalar outbound"). Payback mais longo; só depois que os níveis 1–2 funcionarem.
+5. **Demand gen/awareness**: amplo, Display, YouTube. Por último, só com verba sobrando.
 
-**Don't skip rungs.** Broad spend before high-intent proof is how B2B accounts burn budgets with nothing in the CRM.
+**Não pule degraus.** Gastar amplo antes de ter prova de alta intenção é como contas B2B queimam orçamentos sem nada no CRM.
 
-## Brand bidding (and the pause test)
+## Lances na marca (e o teste de pausa)
 
-Bid on brand by default — if you don't, competitors will, and you pay in lost deals rather than clicks. The exception: if you're the only bidder and organic owns the whole SERP, test pausing brand and watch **total brand conversions (paid + organic)**, not just paid. If total holds, you were cannibalizing yourself; if it drops, turn it back on. Cap brand budget — it rarely needs much, and shared budgets let brand eat everything (see below).
+Dê lances na marca por padrão: se você não der, os concorrentes darão, e você paga em negócios perdidos, não em cliques. A exceção: se você é o único anunciante e o orgânico domina toda a SERP, teste pausar a marca e observe as **conversões totais da marca (pagas + orgânicas)**, não só as pagas. Se o total se mantiver, você estava se canibalizando; se cair, religue. Limite a verba da marca: ela raramente precisa de muito, e orçamentos compartilhados deixam a marca comer tudo (veja abaixo).
 
-## Capture before you create
+## Capturar antes de criar
 
-Search **harvests existing demand**; it cannot create demand. If your category has near-zero search volume, say so and put the budget upstream (LinkedIn/Meta/YouTube) instead of forcing keywords nobody types. Demand creation happens on social; Search is where you catch it landing.
+A busca **colhe a demanda existente**; ela não consegue criar demanda. Se a sua categoria tem volume de busca quase zero, diga isso e coloque a verba mais acima no funil (LinkedIn/Meta/YouTube), em vez de forçar palavras-chave que ninguém digita. A criação de demanda acontece nas redes sociais; a Busca é onde você a pega aterrissando.
 
-## Account structure
+## Estrutura da conta
 
-Minimum viable split — each with an **independent budget**:
+Divisão mínima viável, cada uma com **orçamento independente**:
 
-- **Brand** (own budget — never shared)
-- **Non-brand high-intent** (one campaign, themed ad groups by solution)
-- **Competitor** (own budget and messaging — its CPC/CVR economics are different)
-- **Remarketing** (separate from Search)
+- **Marca** (orçamento próprio, nunca compartilhado)
+- **Não marca de alta intenção** (uma campanha, grupos de anúncios temáticos por solução)
+- **Concorrente** (orçamento e mensagem próprios: a economia de CPC/CVR é diferente)
+- **Remarketing** (separado da Busca)
 
-Why independent budgets: in a shared budget the cheapest, highest-converting campaign (always brand) starves the ones you actually need data from. The account looks profitable on paper and is blind everywhere that matters.
+Por que orçamentos independentes: em um orçamento compartilhado, a campanha mais barata e de maior conversão (sempre a marca) deixa à míngua as de que você realmente precisa de dados. A conta parece lucrativa no papel e é cega em tudo o que importa.
 
-- **Themed ad groups, not SKAGs:** 5–15 closely related keywords sharing one intent, answerable by one promise. If two keywords need different landing pages or value props, split the group. 2–3 RSAs per ad group.
-- **Consolidation rule:** a campaign that can't reach ~15–30 conversions/month can't feed smart bidding — merge it. Fewer, better-fed campaigns beat elaborate structures in low-volume B2B.
-- **Default settings to flip on every new Search campaign:** turn OFF Search Partners and Display Network until proven; set location targeting to **"Presence"** (people physically in the target geo — the default "presence or interest" serves people merely interested in it); remember language targeting keys off the user's Google interface language, not the query language.
-- **Don't compete with yourself:** the same keyword at the same match type in multiple ad groups splits your data and bids against your own account. Use negatives to route each query to exactly one home.
+- **Grupos de anúncios temáticos, não SKAGs:** 5–15 palavras-chave estreitamente relacionadas que compartilham uma intenção, respondíveis por uma promessa. Se duas palavras-chave precisam de landing pages ou propostas de valor diferentes, divida o grupo. 2–3 RSAs por grupo de anúncios.
+- **Regra de consolidação:** uma campanha que não consegue chegar a ~15–30 conversões/mês não consegue alimentar o smart bidding: una-a a outra. Menos campanhas, bem alimentadas, vencem estruturas elaboradas em B2B de baixo volume.
+- **Configurações padrão a mudar em toda nova campanha de Search:** DESLIGUE Search Partners e a Rede de Display até que provem o valor; defina a segmentação de local para **"Presença"** (pessoas fisicamente na geografia-alvo: o padrão "presença ou interesse" atende pessoas apenas interessadas nela); lembre que a segmentação de idioma depende do idioma da interface do Google do usuário, não do idioma da busca.
+- **Não compita contra você mesmo:** a mesma palavra-chave no mesmo tipo de correspondência em vários grupos de anúncios divide seus dados e dá lance contra a sua própria conta. Use negativas para direcionar cada busca para exatamente uma casa.
 
-## Keywords and match types
+## Palavras-chave e tipos de correspondência
 
-Source keywords from how **buyers describe the problem** (sales-call language, your own search-terms report, competitor ad copy) — not how you describe the product. A keyword with 50 searches/month and clear intent beats one with 5,000 and mixed intent. Tag every keyword by intent tier.
+Levante palavras-chave a partir de como os **compradores descrevem o problema** (linguagem das calls de vendas, seu próprio relatório de termos de busca, copy de anúncios de concorrentes), não de como você descreve o produto. Uma palavra-chave com 50 buscas/mês e intenção clara vence uma com 5.000 e intenção mista. Etiquete cada palavra-chave por nível de intenção.
 
-**Match-type progression — in this order:**
+**Progressão de tipos de correspondência, nesta ordem:**
 
-1. Start high-intent terms on **Phrase + Exact** (Exact still matches close variants; Phrase is the B2B workhorse), manual CPC or Max Conversions while volume is low.
-2. Mine the search-terms report weekly (ritual below).
-3. Introduce **Broad only after**: 30+ conversions/month in the campaign, AND smart bidding live, AND a tight negative list. Broad without all three is a donation to Google.
+1. Comece os termos de alta intenção em **Frase + Exata** (a Exata ainda corresponde a variações próximas; a Frase é a cavalo de batalha do B2B), CPC manual ou Maximizar Conversões enquanto o volume é baixo.
+2. Garimpe o relatório de termos de busca toda semana (ritual abaixo).
+3. Introduza a **Ampla só depois de**: 30+ conversões/mês na campanha, E smart bidding ativo, E uma lista de negativas apertada. Ampla sem as três coisas é uma doação ao Google.
 
-**AI Max for Search** applies the same gate. It matches searches beyond your keyword list, can rewrite ad text to fit the search, and can send clicks to a different page on your site (final URL expansion). It's built for the longer, more specific questions buyers now type, but in B2B it can also land a buyer on a careers page or a blog post. If you test it: exclude URLs that shouldn't receive ad traffic, review the search terms and landing pages it chose in the weekly ritual, and compare against a campaign without it.
+O **AI Max for Search** segue o mesmo gate. Ele corresponde a buscas além da sua lista de palavras-chave, pode reescrever o texto do anúncio para se ajustar à busca e pode enviar cliques para outra página do seu site (expansão de URL final). Foi feito para as perguntas mais longas e específicas que os compradores digitam hoje, mas em B2B também pode levar um comprador a uma página de carreiras ou a um post de blog. Se for testá-lo: exclua URLs que não devem receber tráfego de anúncios, revise no ritual semanal os termos de busca e as landing pages que ele escolheu e compare com uma campanha sem ele.
 
-## Negative keywords
+## Palavras-chave negativas
 
-Starter lists to apply at build time:
+Listas iniciais para aplicar na montagem:
 
-- **Universal junk:** free, cheap, jobs, salary, hiring, career, intern, student, course, tutorial, training, certification, pdf, template, reddit, wiki, login (except in brand campaigns)
-- **Research intent:** "what is," "how to," "examples," "meaning," "definition"
-- **Category collisions:** terms your category shares with an unrelated one (selling sales-engagement? negative "employee engagement")
-- **Your brand as a negative in non-brand campaigns** — routes brand traffic to the brand campaign where it belongs
+- **Lixo universal:** grátis (free), barato (cheap), vagas (jobs), salário (salary), contratando (hiring), carreira (career), estágio (intern), estudante (student), curso (course), tutorial, treinamento (training), certificação (certification), pdf, template, reddit, wiki, login (exceto em campanhas de marca)
+- **Intenção de pesquisa:** "o que é", "como", "exemplos", "significado", "definição"
+- **Colisões de categoria:** termos que a sua categoria compartilha com uma categoria sem relação (vende sales engagement? negative "employee engagement")
+- **A sua marca como negativa nas campanhas de não marca**: direciona o tráfego de marca para a campanha de marca, onde ele pertence
 
-**Match-type mechanics gotcha:** negative broad requires ALL its words present (any order) — negative broad "free trial" does **not** block "free" alone. Negative phrase blocks in-order phrases; negative exact blocks only that exact query. Most accidental over-blocking and under-blocking traces to this.
+**Pegadinha da mecânica dos tipos de correspondência:** a negativa ampla exige que TODAS as suas palavras estejam presentes (em qualquer ordem): a negativa ampla "free trial" **não** bloqueia "free" sozinha. A negativa de frase bloqueia frases em ordem; a negativa exata bloqueia só aquela busca exata. A maioria dos bloqueios excessivos e insuficientes acidentais vem daqui.
 
-**Don't over-negative:** every negative narrows reach, and it compounds fast at B2B volumes. Negative the clearly wrong, not the merely uncertain — an ambiguous term deserves more data before it's cut.
+**Não exagere nas negativas:** cada negativa estreita o alcance, e isso se acumula rápido em volumes B2B. Negative o claramente errado, não o apenas incerto: um termo ambíguo merece mais dados antes de ser cortado.
 
-## The weekly search-terms ritual
+## O ritual semanal dos termos de busca
 
-Once a week per campaign, three passes:
+Uma vez por semana, por campanha, três passadas:
 
-1. **Waste:** terms with spend (3+ clicks) and zero conversions → negative the irrelevant ones.
-2. **Winners:** converting search terms that aren't keywords yet → add as Exact/Phrase in the right ad group.
-3. **Drift:** broad/phrase matches pulling adjacent-but-wrong meanings → tighten the match type or negative the drift.
+1. **Desperdício:** termos com gasto (3+ cliques) e zero conversões → negative os irrelevantes.
+2. **Vencedores:** termos de busca que convertem e ainda não são palavras-chave → adicione como Exata/Frase no grupo de anúncios certo.
+3. **Deriva:** correspondências amplas/de frase puxando significados adjacentes, mas errados → aperte o tipo de correspondência ou negative a deriva.
 
-## Bidding by conversion volume
+## Lances por volume de conversão
 
-| Conversions/month (campaign) | Strategy |
+| Conversões/mês (campanha) | Estratégia |
 |---|---|
-| 0–15 | Manual CPC or Maximize Conversions (no target) |
-| 15–30 | Maximize Conversions |
-| 30+ stable | Target CPA — set at or slightly above your trailing 30-day actual |
-| Real revenue values flowing back | Target ROAS |
+| 0–15 | CPC manual ou Maximizar Conversões (sem meta) |
+| 15–30 | Maximizar Conversões |
+| 30+ estáveis | CPA desejado (tCPA): defina igual ou ligeiramente acima do seu real dos últimos 30 dias |
+| Valores reais de receita voltando | ROAS desejado (tROAS) |
 
-Rules of thumb: smart bidding needs ~30 conversions in 30 days per campaign to learn. Set tCPA near actuals — an aggressively low target chokes delivery (Google just stops bidding). Move targets in **±10–15% steps and wait 1–2 weeks**; every change restarts learning, so don't panic-edit inside the learning window. Budget mechanics: campaigns can spend up to **2× daily budget** in a day (Google balances monthly — single-day overspend is normal); a budget-capped campaign that's converting often *lowers* its CPA when you raise the budget, because constrained smart bidding underperforms.
+Regras práticas: o smart bidding precisa de ~30 conversões em 30 dias por campanha para aprender. Defina o tCPA perto do real: uma meta agressivamente baixa sufoca a entrega (o Google simplesmente para de dar lances). Mova as metas em **passos de ±10–15% e espere 1–2 semanas**; toda mudança reinicia o aprendizado, então não faça edições em pânico dentro da janela de aprendizado. Mecânica de orçamento: as campanhas podem gastar até **2× o orçamento diário** em um dia (o Google equilibra no mês: um gasto excessivo em um único dia é normal); uma campanha limitada por orçamento que converte muitas vezes *reduz* o CPA quando você sobe o orçamento, porque o smart bidding limitado rende menos.
 
-## Offline conversions
+## Conversões offline
 
-The single highest-impact move in a B2B Google account: **import CRM outcomes** (SQL, opportunity, closed-won) back into Google via GCLID + offline conversion import or a native CRM integration, with real deal values. Until then, smart bidding optimizes to form-fills and buys you junk (see the optimize-to-quality trap in [b2b-paid-playbook.md](b2b-paid-playbook.md)). B2B clicks close in 60–180 days — in-platform conversion counts will never tell the truth on their own. Reconcile against the CRM monthly; the CRM wins.
+O movimento de maior impacto em uma conta B2B do Google: **importar os resultados do CRM** (SQL, oportunidade, closed-won) de volta para o Google via GCLID + importação de conversões offline ou uma integração nativa de CRM, com valores reais de negócio. Até lá, o smart bidding otimiza para preenchimentos de formulário e compra lixo para você (veja a armadilha de otimizar para qualidade em [b2b-paid-playbook.md](b2b-paid-playbook.md)). Cliques B2B fecham em 60–180 dias: as contagens de conversão dentro da plataforma nunca dirão a verdade sozinhas. Concilie com o CRM todo mês; o CRM vence.
 
-## Quality Score and landing pages
+## Quality Score e landing pages
 
-QS (1–10, per keyword) = expected CTR + ad relevance + landing page experience. Low QS means paying more for the same position — **fix the weak component before raising the bid.** Landing page rules that move it: message match (page headline echoes the ad's promise and the query — not a generic homepage); one job and one CTA per page; speed; proof above the fold. **Form length is an intent gate:** short forms buy volume at lower quality, longer qualified forms buy fewer/better — match it to what you're feeding back as the conversion event.
+O QS (1–10, por palavra-chave) = CTR esperado + relevância do anúncio + experiência da landing page. QS baixo significa pagar mais pela mesma posição: **conserte o componente fraco antes de subir o lance.** Regras de landing page que o movem: message match (a headline da página ecoa a promessa do anúncio e a busca, não uma homepage genérica); um trabalho e um CTA por página; velocidade; prova acima da dobra. **O tamanho do formulário é um portão de intenção:** formulários curtos compram volume com menor qualidade, formulários mais longos e qualificados compram menos e melhor: combine-o com o que você está devolvendo como evento de conversão.
 
-## PMax for B2B
+## PMax para B2B
 
-Value ranking: **brand Search > high-intent non-brand Search > remarketing > PMax > broad demand-gen.** PMax earns budget only after the cheaper, clearer wins are maxed. Never run it as the first campaign, on weak tracking, or on tiny budgets.
+Ranking de valor: **Search de marca > Search não marca de alta intenção > remarketing > PMax > demand-gen amplo.** O PMax só merece verba depois que as vitórias mais baratas e claras estiverem esgotadas. Nunca o rode como primeira campanha, com rastreamento fraco ou com orçamentos minúsculos.
 
-Guardrails when you do run it: account-level **brand exclusions** (or it cannibalizes brand Search and claims the credit); audience signals from first-party data; negative keywords from day one; offline conversions imported *before* scaling it; check the CRM quality of PMax leads by campaign — if they convert to pipeline at half the rate of Search leads, PMax is cheap-looking and expensive-in-reality. Google auto-generates a bad video if you don't supply one.
+Guardrails quando for rodá-lo: **exclusões de marca** no nível da conta (ou ele canibaliza a Search de marca e fica com o crédito); sinais de público a partir de dados first-party; palavras-chave negativas desde o primeiro dia; conversões offline importadas *antes* de escalá-lo; confira no CRM a qualidade dos leads do PMax por campanha: se eles viram pipeline à metade da taxa dos leads da Search, o PMax é barato na aparência e caro na realidade. O Google gera automaticamente um vídeo ruim se você não fornecer um.
 
-Check for overlap with Search as a matter of course. In a February 2025 study of 503 accounts it manages, Optmyzr (a PPC tool vendor) found 91% had exact keyword overlap between Search and PMax, touching 56% of 5,768 Search campaigns. That measures how common overlap is; it says nothing about how much spend the overlap costs. To size it for your account, compare the PMax search-terms insights against your Search keywords, and look for brand and high-intent terms that Search would win more cheaply.
+Confira a sobreposição com a Search como rotina. Em um estudo de fevereiro de 2025 com 503 contas que gerencia, a Optmyzr (fornecedora de ferramentas de PPC) achou que 91% tinham sobreposição exata de palavras-chave entre Search e PMax, atingindo 56% de 5.768 campanhas de Search. Isso mede o quão comum é a sobreposição; não diz nada sobre quanto gasto ela custa. Para dimensioná-la na sua conta, compare os insights de termos de busca do PMax com as suas palavras-chave de Search e procure termos de marca e de alta intenção que a Search ganharia de forma mais barata.
 
-## Benchmarks and the weekly scorecard
+## Benchmarks e o scorecard semanal
 
-B2B SaaS Search ranges (wide on purpose — anchor to your own first 30 days): brand CTR 8–20%, CVR 15–40%; non-brand high-intent CTR 2–6%, CVR 3–10%, CPC $8–40+, CPL $80–400+; competitor terms run higher CPC and lower CVR than non-brand.
+Faixas de Search para SaaS B2B (largas de propósito: ancore nos seus primeiros 30 dias): CTR de marca 8–20%, CVR 15–40%; não marca de alta intenção CTR 2–6%, CVR 3–10%, CPC US$ 8–40+, CPL US$ 80–400+; termos de concorrentes têm CPC maior e CVR menor que o não marca.
 
-Weekly scorecard — exactly eight numbers: spend · leads · CPL · lead→SQL rate (from CRM) · SQLs · cost per SQL · Search impression share · top wasted search terms. Diagnostic: **Search Lost IS (budget)** vs **Lost IS (rank)** tells you whether you're capped by money or by Ad Rank — different problems, different fixes. If the eight are healthy and trending right, the account is healthy.
+Scorecard semanal: exatamente oito números: gasto · leads · CPL · taxa lead→SQL (do CRM) · SQLs · custo por SQL · parcela de impressões da Search · principais termos de busca desperdiçados. Diagnóstico: **Search Lost IS (orçamento)** vs **Lost IS (ranking)** diz se você está limitado por dinheiro ou pelo Ad Rank: problemas diferentes, correções diferentes. Se os oito estão saudáveis e com tendência certa, a conta está saudável.
 
 ---
 
-*Framework lineage: adapted (re-expressed and restructured) from practitioner playbooks, notably Ivan Falco's ads-skills. Benchmarks are practitioner-reported starting points — recalibrate against your own account.*
+*Linhagem do framework: adaptado (reexpresso e reestruturado) de playbooks de profissionais, em especial o ads-skills de Ivan Falco. Os benchmarks são pontos de partida relatados por profissionais: recalibre contra a sua própria conta.*

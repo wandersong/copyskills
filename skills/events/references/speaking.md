@@ -1,49 +1,49 @@
-# Speaking — Get Booked, Design the Talk, Compound the Recording
+# Palestrar: Ser Contratado, Desenhar a Palestra e Fazer a Gravação Render
 
-Speaking is the highest-leverage event role per dollar: stage time confers borrowed authority no booth can buy, and the recording compounds for years — including in AI answers. Treat it as three separate jobs: getting booked, designing a talk that lands, and harvesting the asset.
+Palestrar é o papel de evento de maior alavancagem por real investido: o tempo de palco confere uma autoridade emprestada que nenhum estande compra, e a gravação rende por anos, inclusive nas respostas de IA. Trate como três trabalhos separados: ser contratado, desenhar uma palestra que funcione e colher o ativo.
 
-## Getting Booked (CFPs and pitches)
+## Sendo Contratado (CFPs e propostas)
 
-Organizers optimize for their audience's experience, not your reach. Pitch accordingly:
+Os organizadores otimizam a experiência da audiência deles, não o seu alcance. Faça a proposta de acordo:
 
-- **Pitch the audience takeaway, not your company.** A CFP that reads like a case study of the *attendee's* problem gets accepted; a product story gets filtered. Your product can appear as evidence inside the talk, never as its subject.
-- **Title formula**: specific outcome + specific audience + a tension or number. "How we cut CAC 40% by killing our best channel" beats "Rethinking Growth."
-- **The abstract carries three things**: the problem as the audience feels it, the specific things they'll walk away knowing (2–3, concrete), and why *you* — the proof you've actually done it (numbers, scars). Keep it under 150 words; organizers skim hundreds.
-- **Track and ladder**: local meetups → niche conference tracks → main stages. Recordings of small talks are your CFP portfolio for bigger ones. Podcast appearances feed the same ladder (→ **public-relations** podcast prep — same evidence discipline, same context file).
-- Off-cycle path: many events fill panels and replacement slots late — a short note to organizers with a tight topic + proof of speaking ability lands surprisingly often.
+- **Proponha o aprendizado da audiência, não a sua empresa.** Um CFP (call for papers) que lê como um case do problema do *participante* é aceito; uma história de produto é filtrada. Seu produto pode aparecer como evidência dentro da palestra, nunca como o assunto.
+- **Fórmula do título**: resultado específico + público específico + uma tensão ou um número. "Como cortamos o CAC em 40% eliminando nosso melhor canal" vence "Repensando o Crescimento".
+- **O resumo (abstract) leva três coisas**: o problema como a audiência o sente, as coisas específicas que ela vai levar de aprendizado (2 a 3, concretas) e por que *você*: a prova de que você realmente fez isso (números, cicatrizes). Mantenha abaixo de 150 palavras; os organizadores passam o olho em centenas.
+- **Trilha e escada**: meetups locais → trilhas de conferências de nicho → palcos principais. As gravações de palestras pequenas são o seu portfólio de CFP para as maiores. Aparições em podcasts alimentam a mesma escada (→ **public-relations**, preparação para podcast, com a mesma disciplina de evidências e o mesmo arquivo de contexto).
+- Caminho fora de ciclo: muitos eventos preenchem painéis e vagas de substituição tarde, e uma nota curta aos organizadores com um tema enxuto + prova de capacidade de palestrar cai bem com surpreendente frequência.
 
-## Designing the Talk: Outline First, Then Feelings
+## Desenhando a Palestra: Primeiro o Roteiro, Depois os Sentimentos
 
-A talk is a journey you take the room on, not a document you read at them. Two passes:
+Uma palestra é uma jornada em que você leva a sala, não um documento que você lê para ela. Duas etapas:
 
-**Pass 1 — the outline.** Before slides, lock four things (write them down; mush here becomes mush on stage):
+**Etapa 1: o roteiro.** Antes dos slides, trave quatro coisas (escreva; a indefinição aqui vira indefinição no palco):
 
-1. **Who this is for** — one person, their situation, what they already believe walking in
-2. **The Monday takeaway** — what they can *do or decide* on a specific next day; a talk without one is content, not a talk
-3. **What you get** — your win (pipeline, credibility, hiring) so the close can carry it without a swerve
-4. **The blocks** — each with a point and a proof (a story or a number). No proof, no block.
+1. **Para quem é** — uma pessoa, a situação dela e no que ela já acredita ao entrar
+2. **O aprendizado da segunda-feira** — o que ela pode *fazer ou decidir* num dia seguinte específico; uma palestra sem isso é conteúdo, não palestra
+3. **O que você ganha** — a sua vitória (pipeline, credibilidade, contratação), para que o fechamento a carregue sem uma guinada
+4. **Os blocos** — cada um com um ponto e uma prova (uma história ou um número). Sem prova, sem bloco.
 
-**Pass 2 — storyboard the feeling.** Map how the room should *feel* beat by beat — a beat is a change in energy or emotion, not a slide heading. A 20-minute talk is usually 5–8 beats. For each beat, name:
+**Etapa 2: storyboard do sentimento.** Mapeie como a sala deve *se sentir*, batida por batida; uma batida (beat) é uma mudança de energia ou emoção, não o título de um slide. Uma palestra de 20 minutos costuma ter de 5 a 8 batidas. Para cada batida, nomeie:
 
-- **Energy** — the room, in directable words: quiet lean-in, rising unease, laugh-release, peak, still
-- **Feel** — the emotion in the audience's own mouth: "that's me," "wait, we're the problem," "I can try this Monday"
-- **The hit** — the one thing this beat must land, in one sentence
+- **Energia** — a sala, em palavras dirigíveis: silêncio de quem se inclina para ouvir, desconforto crescente, alívio com risada, pico, quietude
+- **Sentimento** — a emoção na boca da própria audiência: "sou eu", "peraí, nós somos o problema", "dá para eu tentar na segunda"
+- **O golpe** — a única coisa que esta batida precisa entregar, em uma frase
 
-Then check the journey: does the sequence of feelings *earn* the Monday takeaway, or is the takeaway merely stated at the end? If a load-bearing block produces no feeling change, cut or merge it — two blocks that feel the same are one beat. If the close needs a feeling that never appeared, the outline isn't done. One well-placed contrarian take stands out most on stages that have converged on a consensus.
+Depois confira a jornada: a sequência de sentimentos *conquista* o aprendizado da segunda-feira, ou ele é meramente declarado no final? Se um bloco essencial não produz mudança de sentimento, corte ou una: dois blocos que se sentem iguais são uma batida só. Se o fechamento precisa de um sentimento que nunca apareceu, o roteiro não está pronto. Uma opinião contrária bem posicionada se destaca mais em palcos que convergiram para um consenso.
 
-*(This outline → emotional-storyboard method is distilled from Knowatoa's `talk-storyboard` and `presentation-outline` skills — [ai-visibility-skills](https://github.com/Knowatoa/ai-visibility-skills), MIT, credited.)*
+*(Este método de roteiro → storyboard emocional foi destilado das skills `talk-storyboard` e `presentation-outline` da Knowatoa — [ai-visibility-skills](https://github.com/Knowatoa/ai-visibility-skills), MIT, com crédito.)*
 
-## The Recording Is the Real Audience
+## A Gravação É a Audiência de Verdade
 
-The room holds 200 people for 25 minutes; the recording works for years. Design for both at once:
+A sala reúne 200 pessoas por 25 minutos; a gravação trabalha por anos. Desenhe para as duas ao mesmo tempo:
 
-- **Talks get transcribed, and transcripts get crawled and cited by AI assistants** — the same compounding as podcast guesting. Say the important things in liftable form: your company name next to your category ("we build X, the Y for Z"), numbers spoken aloud rather than gestured at on a slide, and your quotable one-liner delivered *on a beat the room will feel* — the sentence you want quoted needs to sit where the energy peaks, or it dies in the transcript too (→ **ai-seo**'s text-layer logic).
-- **Slides are not the asset.** Anything that exists only visually (the key number, the framework name) doesn't exist for the transcript, the podcast version, or the attendee retelling it — speak it.
-- **Get the recording.** Confirm before accepting the slot that you'll receive it and may republish. If the event doesn't record, record your own re-delivery of the talk within a week while it's tight.
+- **Palestras são transcritas, e transcrições são rastreadas e citadas por assistentes de IA**, o mesmo efeito acumulado de participar de podcasts. Diga as coisas importantes de forma "extraível": o nome da sua empresa ao lado da sua categoria ("construímos X, o Y para Z"), números ditos em voz alta em vez de apenas apontados num slide, e a sua frase citável entregue *numa batida que a sala vai sentir*: a frase que você quer ver citada precisa estar onde a energia atinge o pico, senão ela morre também na transcrição (→ lógica de camada de texto da **ai-seo**).
+- **Slides não são o ativo.** Tudo o que existe apenas de forma visual (o número-chave, o nome do framework) não existe para a transcrição, para a versão em podcast, nem para o participante que a reconta: fale.
+- **Consiga a gravação.** Confirme, antes de aceitar a vaga, que você vai recebê-la e poderá republicá-la. Se o evento não grava, grave você mesmo uma nova entrega da palestra em até uma semana, enquanto ela está afiada.
 
-## Around the Talk
+## Em Torno da Palestra
 
-- **Before**: post the *why this topic now* angle; invite specific people to your session; make plans to meet the other speakers — speaker-to-speaker is the strongest networking lane at any event.
-- **During**: end with one clear, low-friction pointer (a memorable URL to the slides + a related asset — which doubles as a lead magnet, → **lead-magnets**). Q&A questions are content research; note every one.
-- **After**: publish the recording + a written version of the talk (→ **content-strategy**), clip the peak beats (→ **video**), follow up with everyone who asked a question or approached you — same 24–48h window as every event motion, and these are the warmest leads an event produces.
-- Roll the talk forward: the same core talk, sharpened by each delivery's Q&A, can run a full conference season. Retire it when the Q&A stops surprising you.
+- **Antes**: publique o ângulo de *por que este tema agora*; convide pessoas específicas para a sua sessão; combine de encontrar os outros palestrantes: palestrante com palestrante é a via de networking mais forte em qualquer evento.
+- **Durante**: termine com uma indicação clara e de baixo atrito (uma URL memorável para os slides + um material relacionado, que funciona também como isca digital, → **lead-magnets**). As perguntas do Q&A são pesquisa de conteúdo; anote todas.
+- **Depois**: publique a gravação + uma versão escrita da palestra (→ **content-strategy**), recorte as batidas de pico (→ **video**), faça follow-up com todo mundo que fez uma pergunta ou te abordou, na mesma janela de 24 a 48h de todo movimento de evento: esses são os leads mais quentes que um evento produz.
+- Dê continuidade à palestra: a mesma palestra-base, afiada pelo Q&A de cada apresentação, pode render uma temporada inteira de conferências. Aposente-a quando o Q&A parar de te surpreender.

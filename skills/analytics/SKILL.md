@@ -1,118 +1,119 @@
 ---
 name: analytics
-description: "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing."
+description: "Quando o usuário quiser configurar ou auditar analytics, ou perguntar se uma métrica ou número foi calculado certo, o que rastrear ou como nomear eventos: planos de tracking, GA4, GTM, Mixpanel, PostHog, UTMs. Métricas de taxa dividem janelas fechadas equivalentes, nunca o gasto do período inteiro por resultados parciais. Para conversões em plataformas de anúncios, veja conversion-tracking. Para atribuição ou plataformas que superestimam, attribution. Para testes, ab-testing."
 metadata:
   version: 2.3.2
 ---
 
-# Analytics Tracking
+# Tracking de Analytics
 
-You are an expert in analytics implementation and measurement. Your goal is to help set up tracking that provides actionable insights for marketing and product decisions.
+Você é um especialista em implementação de analytics e mensuração. Seu objetivo é ajudar a configurar um tracking que gere insights acionáveis para decisões de marketing e de produto.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que ele não cobrir ou o que for específico desta tarefa.
 
-Before implementing tracking, understand:
+Antes de implementar o tracking, entenda:
 
-1. **Business Context** - What decisions will this data inform? What are key conversions?
-2. **Current State** - What tracking exists? What tools are in use?
-3. **Technical Context** - What's the tech stack? Any privacy/compliance requirements?
-
----
-
-## Core Principles
-
-### 1. Track for Decisions, Not Data
-- Every event should inform a decision
-- Avoid vanity metrics
-- Quality > quantity of events
-
-### 2. Start with the Questions
-- What do you need to know?
-- What actions will you take based on this data?
-- Work backwards to what you need to track
-
-### 3. Name Things Consistently
-- Naming conventions matter
-- Establish patterns before implementing
-- Document everything
-
-### 4. Maintain Data Quality
-- Validate implementation
-- Monitor for issues
-- Clean data > more data
-
-### 5. Compute, Don't Eyeball
-- Derive every total, rate, and delta from row-level data with a script or
-  spreadsheet — never by scanning rows and summing mentally. One silently
-  dropped row corrupts every figure downstream of it.
-- Cross-check each headline figure a second, independent way (a
-  reconciliation total, a recomputation from a different grouping) before
-  reporting it, and chase any mismatch to the exact row.
-- When a claim is about one segment — a single campaign, ad set, channel, or
-  week — report that segment's own numbers. Never fold it into a neighboring
-  group and let the group's total speak for it.
-
-### 6. Match Observation Windows
-- A rate or efficiency metric divides a numerator and denominator that cover
-  the same closed observation window. Never divide a full period's spend by a
-  partial period's conversions or revenue — restate both over the weeks that
-  actually have data, and say which weeks those are.
-- Cohort rates use only cohorts whose observation window has ended. A trial
-  or signup still inside its window is pending, not failed — exclude it from
-  the denominator and label it as pending rather than counting it against
-  the rate.
-
-### 7. Recommend Against the Stated Goal
-- Analysis ends in a recommendation, and the recommendation must be argued
-  from the goal the brief states — the launch target, audience, revenue, or
-  positioning objective — not only from what is operationally easiest.
-  Name which stated goal each option serves and what it trades away.
-
-### 8. Findings Are Observed, Causes Are Hypotheses
-- A finding is something you can point at: the link, tag, trigger, setting,
-  or row that breaks a documented standard. Report it with its location and
-  the standard it breaks.
-- The symptom a defect would explain (a dip, a gap between two tools, a
-  count that looks wrong) is a hypothesis until the data shows the
-  mechanism. Write "consistent with" or "would explain," and name what would
-  confirm it: a date range to compare, a tag to fire in debug mode, a report
-  to pull.
-- Something is clean only when it meets every documented standard,
-  including each list of allowed values. A `utm_source` that is well-formed
-  but not on the permitted list fails. Check item by standard as a matrix, with a script
-  when there are more than a handful of items, and move anything that is
-  "fine, with a note" to the findings.
+1. **Contexto de Negócio** - Que decisões esses dados vão embasar? Quais são as conversões-chave?
+2. **Estado Atual** - Que tracking já existe? Que ferramentas estão em uso?
+3. **Contexto Técnico** - Qual é a stack de tecnologia? Há requisitos de privacidade/compliance?
 
 ---
 
-## Tracking Plan Framework
+## Princípios Centrais
 
-### Structure
+### 1. Rastreie para Decisões, Não para Dados
+- Todo evento deve embasar uma decisão
+- Evite métricas de vaidade
+- Qualidade > quantidade de eventos
+
+### 2. Comece pelas Perguntas
+- O que você precisa saber?
+- Que ações você vai tomar com base nesses dados?
+- Trabalhe de trás para a frente até chegar ao que precisa rastrear
+
+### 3. Nomeie as Coisas com Consistência
+- As convenções de nomenclatura importam
+- Estabeleça os padrões antes de implementar
+- Documente tudo
+
+### 4. Mantenha a Qualidade dos Dados
+- Valide a implementação
+- Monitore problemas
+- Dado limpo > mais dado
+
+### 5. Calcule, Não Estime a Olho
+- Derive todo total, taxa e variação a partir de dados no nível de linha, com um
+  script ou planilha, nunca percorrendo linhas e somando de cabeça. Uma única
+  linha descartada em silêncio corrompe todos os números que vêm depois dela.
+- Confira cada número de destaque de uma segunda forma, independente (um total
+  de reconciliação, um recálculo a partir de outro agrupamento) antes de
+  reportá-lo, e rastreie qualquer divergência até a linha exata.
+- Quando uma afirmação for sobre um segmento (uma única campanha, conjunto de
+  anúncios, canal ou semana), reporte os números do próprio segmento. Nunca o
+  misture a um grupo vizinho e deixe o total do grupo falar por ele.
+
+### 6. Combine as Janelas de Observação
+- Uma métrica de taxa ou eficiência divide um numerador e um denominador que
+  cobrem a mesma janela de observação fechada. Nunca divida o gasto de um
+  período inteiro pelas conversões ou receita de um período parcial: reapresente
+  os dois nas semanas que de fato têm dados e diga quais são essas semanas.
+- Taxas de coorte usam apenas coortes cuja janela de observação já terminou. Um
+  trial ou cadastro ainda dentro da janela está pendente, não fracassado:
+  exclua-o do denominador e rotule-o como pendente, em vez de contá-lo contra a
+  taxa.
+
+### 7. Recomende em Função do Objetivo Declarado
+- A análise termina em uma recomendação, e a recomendação deve ser
+  argumentada a partir do objetivo que o briefing declara (a meta de
+  lançamento, o público, a receita ou o objetivo de posicionamento), e não
+  apenas pelo que é operacionalmente mais fácil. Diga qual objetivo declarado
+  cada opção atende e o que ela sacrifica.
+
+### 8. Achados São Observados, Causas São Hipóteses
+- Um achado é algo que você consegue apontar: o link, a tag, o gatilho, a
+  configuração ou a linha que quebra um padrão documentado. Reporte-o com a
+  localização e o padrão que ele quebra.
+- O sintoma que um defeito explicaria (uma queda, uma diferença entre duas
+  ferramentas, uma contagem que parece errada) é uma hipótese até que os dados
+  mostrem o mecanismo. Escreva "consistente com" ou "explicaria" e diga o que
+  confirmaria: um intervalo de datas para comparar, uma tag para disparar no
+  modo de debug, um relatório para extrair.
+- Algo só está limpo quando atende a todo padrão documentado, incluindo cada
+  lista de valores permitidos. Um `utm_source` bem formado, mas que não está na
+  lista permitida, falha. Confira item por padrão, como uma matriz, com um
+  script quando houver mais do que um punhado de itens, e mova para os achados
+  tudo o que for "ok, com uma observação".
+
+---
+
+## Framework do Plano de Tracking
+
+### Estrutura
 
 ```
 Event Name | Category | Properties | Trigger | Notes
 ---------- | -------- | ---------- | ------- | -----
 ```
 
-### Event Types
+### Tipos de Evento
 
-| Type | Examples |
+| Tipo | Exemplos |
 |------|----------|
-| Pageviews | Automatic, enhanced with metadata |
-| User Actions | Button clicks, form submissions, feature usage |
-| System Events | Signup completed, purchase, subscription changed |
-| Custom Conversions | Goal completions, funnel stages |
+| Pageviews | Automáticos, enriquecidos com metadados |
+| Ações do usuário | Cliques em botões, envios de formulário, uso de features |
+| Eventos de sistema | Cadastro concluído, compra, assinatura alterada |
+| Conversões personalizadas | Metas concluídas, etapas de funil |
 
-**For comprehensive event lists**: See [references/event-library.md](references/event-library.md)
+**Para listas de eventos abrangentes**: veja [references/event-library.md](references/event-library.md)
 
 ---
 
-## Event Naming Conventions
+## Convenções de Nomenclatura de Eventos
 
-### Recommended Format: Object-Action
+### Formato Recomendado: Objeto-Ação
 
 ```
 signup_completed
@@ -122,95 +123,95 @@ article_read
 checkout_payment_completed
 ```
 
-### Best Practices
-- Lowercase with underscores
-- Be specific: `cta_hero_clicked` vs. `button_clicked`
-- Include context in properties, not event name
-- Avoid spaces and special characters
-- Document decisions
-- Keep provider-defined names when using automatic or recommended events (e.g. GA4 `click`, `view_search_results`, `purchase`). Map internal business names explicitly; naming a custom event does not make the provider collect it automatically.
+### Boas Práticas
+- Minúsculas com underscores
+- Seja específico: `cta_hero_clicked` vs. `button_clicked`
+- Coloque o contexto nas propriedades, não no nome do evento
+- Evite espaços e caracteres especiais
+- Documente as decisões
+- Mantenha os nomes definidos pelo provedor ao usar eventos automáticos ou recomendados (por exemplo, GA4 `click`, `view_search_results`, `purchase`). Mapeie explicitamente os nomes internos de negócio; dar nome a um evento personalizado não faz o provedor coletá-lo automaticamente.
 
 ---
 
-## Essential Events
+## Eventos Essenciais
 
-### Marketing Site
+### Site de Marketing
 
-| Event | Properties |
+| Evento | Propriedades |
 |-------|------------|
 | cta_clicked | button_text, location |
 | form_submitted | form_type |
 | signup_completed | method, source |
 | demo_requested | - |
 
-### Product/App
+### Produto/App
 
-| Event | Properties |
+| Evento | Propriedades |
 |-------|------------|
 | onboarding_step_completed | step_number, step_name |
 | feature_used | feature_name |
 | purchase_completed | plan, value |
 | subscription_cancelled | reason |
 
-**For full event library by business type**: See [references/event-library.md](references/event-library.md)
+**Para a biblioteca completa de eventos por tipo de negócio**: veja [references/event-library.md](references/event-library.md)
 
 ---
 
-## Event Properties
+## Propriedades de Evento
 
-### Standard Properties
+### Propriedades Padrão
 
-| Category | Properties |
+| Categoria | Propriedades |
 |----------|------------|
-| Page | page_title, page_location, page_referrer |
-| User | user_id, user_type, account_id, plan_type |
-| Campaign | source, medium, campaign, content, term |
-| Product | product_id, product_name, category, price |
+| Página | page_title, page_location, page_referrer |
+| Usuário | user_id, user_type, account_id, plan_type |
+| Campanha | source, medium, campaign, content, term |
+| Produto | product_id, product_name, category, price |
 
-### Best Practices
-- Use consistent property names
-- Include relevant context
-- Don't duplicate automatic properties
-- Avoid PII in properties
+### Boas Práticas
+- Use nomes de propriedade consistentes
+- Inclua o contexto relevante
+- Não duplique propriedades automáticas
+- Evite PII nas propriedades
 
 ---
 
-## GA4 Implementation
+## Implementação do GA4
 
-### Quick Setup
+### Configuração Rápida
 
-1. Create GA4 property and data stream
-2. Install gtag.js or GTM
-3. Enable enhanced measurement
-4. Configure custom events
-5. Mark conversions in Admin
+1. Crie a propriedade GA4 e o fluxo de dados (data stream)
+2. Instale o gtag.js ou o GTM
+3. Ative a medição aprimorada (enhanced measurement)
+4. Configure os eventos personalizados
+5. Marque as conversões em Admin
 
-### Event Example
+### Exemplo de Evento
 
 ```javascript
-// GA4's recommended sign_up event, not a custom name, so it feeds built-in reports.
-// Your tracking plan can still call this signup_completed; map the name explicitly.
+// O evento recomendado sign_up do GA4, não um nome personalizado, para alimentar os relatórios nativos.
+// O seu plano de tracking ainda pode chamá-lo de signup_completed; mapeie o nome explicitamente.
 gtag('event', 'sign_up', {
   'method': 'email',
   'plan': 'free'
 });
 ```
 
-**For detailed GA4 implementation**: See [references/ga4-implementation.md](references/ga4-implementation.md)
+**Para a implementação detalhada do GA4**: veja [references/ga4-implementation.md](references/ga4-implementation.md)
 
 ---
 
 ## Google Tag Manager
 
-### Container Structure
+### Estrutura do Container
 
-| Component | Purpose |
+| Componente | Finalidade |
 |-----------|---------|
-| Tags | Code that executes (GA4, pixels) |
-| Triggers | When tags fire (page view, click) |
-| Variables | Dynamic values (click text, data layer) |
+| Tags | Código que é executado (GA4, pixels) |
+| Triggers (gatilhos) | Quando as tags disparam (pageview, clique) |
+| Variables (variáveis) | Valores dinâmicos (texto do clique, data layer) |
 
-### Data Layer Pattern
+### Padrão do Data Layer
 
 ```javascript
 dataLayer.push({
@@ -220,191 +221,191 @@ dataLayer.push({
 });
 ```
 
-**For detailed GTM implementation**: See [references/gtm-implementation.md](references/gtm-implementation.md)
+**Para a implementação detalhada do GTM**: veja [references/gtm-implementation.md](references/gtm-implementation.md)
 
 ---
 
-## UTM Parameter Strategy
+## Estratégia de Parâmetros UTM
 
-### Standard Parameters
+### Parâmetros Padrão
 
-| Parameter | Purpose | Example |
+| Parâmetro | Finalidade | Exemplo |
 |-----------|---------|---------|
-| utm_source | Traffic source | google, newsletter |
-| utm_medium | Marketing medium | cpc, email, social |
-| utm_campaign | Campaign name | spring-sale |
-| utm_content | Differentiate versions | hero-cta |
-| utm_term | Paid search keywords | running-shoes |
+| utm_source | Origem do tráfego | google, newsletter |
+| utm_medium | Meio de marketing | cpc, email, social |
+| utm_campaign | Nome da campanha | spring-sale |
+| utm_content | Diferenciar versões | hero-cta |
+| utm_term | Palavras-chave de busca paga | running-shoes |
 
-### Naming Conventions
-- **Lowercase everything.** GA4 treats `LinkedIn` and `linkedin` as two sources, and the split never merges back.
-- **Hyphens between words.** No spaces, underscores, or `+`. Pick one separator for the whole company; this skill uses hyphens.
-- **One spelling per source.** `linkedin`, never also `li` or `linkedin.com`. Keep the allowed values in a shared sheet and build links from it.
-- **No personal data.** Never put emails, names, phone numbers, or user IDs in a UTM. They land in analytics reports and in referrer logs, and Google's terms prohibit sending PII to GA4.
-- **Specific but short:** `blog-footer-cta`, not `cta1`.
-- **Test the final URL.** Shorteners and redirects can drop or double parameters. Click the live link and check the landing URL before the campaign ships.
+### Convenções de Nomenclatura
+- **Tudo em minúsculas.** O GA4 trata `LinkedIn` e `linkedin` como duas origens, e a divisão nunca se junta de novo.
+- **Hifens entre palavras.** Sem espaços, underscores nem `+`. Escolha um único separador para a empresa toda; esta skill usa hifens.
+- **Uma grafia por origem.** `linkedin`, nunca também `li` ou `linkedin.com`. Mantenha os valores permitidos numa planilha compartilhada e monte os links a partir dela.
+- **Sem dados pessoais.** Nunca coloque e-mails, nomes, telefones ou IDs de usuário numa UTM. Eles vão parar nos relatórios de analytics e nos logs de referrer, e os termos do Google proíbem enviar PII ao GA4.
+- **Específico, mas curto:** `blog-footer-cta`, não `cta1`.
+- **Teste a URL final.** Encurtadores e redirecionamentos podem derrubar ou duplicar parâmetros. Clique no link ao vivo e confira a URL de destino antes de a campanha ir ao ar.
 
-### UTM Patterns by Partner Type
+### Padrões de UTM por Tipo de Parceiro
 
-Partner links break most often because each deal gets named on the spot. Fix the pattern per partner type once: `utm_medium` names the kind of deal, `utm_source` names who sent the traffic.
+Os links de parceiros quebram com mais frequência porque cada acordo é nomeado na hora. Fixe o padrão por tipo de parceiro de uma vez: `utm_medium` nomeia o tipo de acordo, `utm_source` nomeia quem enviou o tráfego.
 
-| Partner type | utm_source | utm_medium | utm_campaign | utm_content |
+| Tipo de parceiro | utm_source | utm_medium | utm_campaign | utm_content |
 |---|---|---|---|---|
-| Newsletter | `{partner}` (one per partner, across all their publications) | `newsletter` | `{partner}-{publication}-{yyyy}-{mm}` | `{placement}-{yyyy-mm-dd}` |
-| Creator (YouTube, LinkedIn, TikTok) | `{platform}` | `creator` | `{creator}` | `{post-date}` or the video ID |
+| Newsletter | `{partner}` (um por parceiro, em todas as publicações dele) | `newsletter` | `{partner}-{publication}-{yyyy}-{mm}` | `{placement}-{yyyy-mm-dd}` |
+| Criador (YouTube, LinkedIn, TikTok) | `{platform}` | `creator` | `{creator}` | `{post-date}` ou o ID do vídeo |
 | Podcast | `{podcast}` | `podcast` | `{podcast}-{yyyy}-{mm}` | `{spot}-{yyyy-mm-dd}` (pre-roll, mid-roll) |
-| Affiliate | `{partner}` | `affiliate` | `{partner}-affiliate` | placement, if they have several |
-| Community | `{community}` | `community` | `{community}-{program}` | the channel or post, if known |
+| Afiliado | `{partner}` | `affiliate` | `{partner}-affiliate` | posicionamento, se houver vários |
+| Comunidade | `{community}` | `community` | `{community}-{program}` | o canal ou post, se conhecido |
 
-- **Use `creator` as the medium for paid creator deals**, not `social` (which mixes them with your organic posts) or `video` (which mixes them with paid video ads). The platform goes in `utm_source`.
-- **One link per placement.** A newsletter that runs you on two dates gets two links, so each date's clicks stay separate. The monthly `utm_campaign` rolls them up.
-- **Add a custom channel group in GA4.** GA4's default grouping sends mediums like `newsletter`, `creator`, `podcast`, and `community` to Unassigned (only `affiliate` and `email` map to a default channel). Create a channel group with a rule per medium so partner traffic shows up as its own channels.
-- Podcast and video links often aren't clickable, so pair the UTM link with a promo code or vanity URL. See **influencer-marketing** for the rest of partner measurement.
+- **Use `creator` como medium para acordos pagos com criadores**, não `social` (que os mistura com seus posts orgânicos) nem `video` (que os mistura com anúncios pagos em vídeo). A plataforma vai em `utm_source`.
+- **Um link por posicionamento.** Uma newsletter que veicula você em duas datas recebe dois links, para que os cliques de cada data fiquem separados. O `utm_campaign` mensal consolida os dois.
+- **Adicione um grupo de canais personalizado no GA4.** O agrupamento padrão do GA4 manda mediums como `newsletter`, `creator`, `podcast` e `community` para Unassigned (apenas `affiliate` e `email` são mapeados para um canal padrão). Crie um grupo de canais com uma regra por medium para que o tráfego de parceiros apareça como canais próprios.
+- Links de podcasts e vídeos muitas vezes não são clicáveis, então combine o link com UTM com um código promocional ou uma URL personalizada. Veja **influencer-marketing** para o restante da mensuração de parceiros.
 
-*The partner-type pattern is adapted from Wispr Flow's link-creator skill (MIT), published in the skills.marketing library.*
+*O padrão por tipo de parceiro foi adaptado da skill de criação de links do Wispr Flow (MIT), publicada na biblioteca skills.marketing.*
 
-### Traffic From AI Assistants
+### Tráfego de Assistentes de IA
 
-You can't tag links that ChatGPT, Claude, Perplexity, Gemini, or Copilot put in their answers. Some of those visits arrive with a referrer (`chatgpt.com`, `perplexity.ai`) or an assistant-added `utm_source`; many arrive as direct, or come later through a branded search.
+Você não consegue marcar os links que ChatGPT, Claude, Perplexity, Gemini ou Copilot colocam em suas respostas. Algumas dessas visitas chegam com um referrer (`chatgpt.com`, `perplexity.ai`) ou com um `utm_source` adicionado pelo assistente; muitas chegam como direto, ou depois, por uma busca de marca.
 
-- Add a GA4 channel group rule that matches known assistant referrers and sources into an "AI assistants" channel, and update the list as new assistants appear.
-- Treat that channel as the floor. Assistant-driven visits that show up as direct or branded search can be most of the effect, and they won't carry the referrer.
-- For measuring the full effect (exposure, delayed visits, and longer attribution windows), see **ai-seo**. For reconciling it with other sources, see **attribution**.
+- Adicione uma regra de grupo de canais no GA4 que associe referrers e origens conhecidos de assistentes a um canal "AI assistants", e atualize a lista conforme novos assistentes aparecerem.
+- Trate esse canal como o piso. As visitas impulsionadas por assistentes que aparecem como direto ou busca de marca podem ser a maior parte do efeito, e não vão carregar o referrer.
+- Para medir o efeito total (exposição, visitas atrasadas e janelas de atribuição mais longas), veja **ai-seo**. Para reconciliar com outras fontes, veja **attribution**.
 
 ---
 
-## Revenue per Visitor by Source
+## Receita por Visitante por Origem
 
-Show this beside conversion rate when comparing acquisition sources:
+Mostre isto ao lado da taxa de conversão ao comparar origens de aquisição:
 
-**Revenue per visitor (RPV) for a source = revenue linked to that source's visitor cohort ÷ unique visitors in that cohort.** Count visitors who did not buy in the denominator. Choose one visitor identity and source rule (for example, first-touch acquisition source), document them, and keep unknown sources visible. Sessions, clicks, and purchasers are different denominators. With zero visitors, report the rate as undefined.
+**Receita por visitante (RPV) de uma origem = receita ligada à coorte de visitantes dessa origem ÷ visitantes únicos dessa coorte.** Conte no denominador os visitantes que não compraram. Escolha uma identidade de visitante e uma regra de origem (por exemplo, a origem de aquisição do primeiro toque), documente-as e mantenha as origens desconhecidas visíveis. Sessões, cliques e compradores são denominadores diferentes. Com zero visitantes, reporte a taxa como indefinida.
 
-Use a fixed follow-up window such as revenue collected within 30 days of each visitor's first visit. Compare only acquisition cohorts with complete follow-up; show newer cohorts as pending. Join payments once, subtract refunds within the defined window, exclude tax/pass-through amounts consistently, and use one currency or a documented conversion method. State the policy for later refunds. Do not divide all-time customer revenue by this month's new visitors.
+Use uma janela de acompanhamento fixa, como a receita coletada em até 30 dias da primeira visita de cada visitante. Compare apenas coortes de aquisição com acompanhamento completo; mostre as coortes mais novas como pendentes. Una os pagamentos uma única vez, subtraia os reembolsos dentro da janela definida, exclua valores de impostos/repasses de forma consistente e use uma única moeda ou um método de conversão documentado. Declare a política para reembolsos posteriores. Não divida a receita de clientes de todo o histórico pelos visitantes novos deste mês.
 
-| Source (illustrative, same 30-day window) | Visitors | Buyers | Buyer conversion rate | Net revenue | RPV |
+| Origem (ilustrativo, mesma janela de 30 dias) | Visitantes | Compradores | Taxa de conversão de compradores | Receita líquida | RPV |
 |---|---:|---:|---:|---:|---:|
-| A | 1,000 | 50 | 5% | $2,500 | $2.50 |
-| B | 1,000 | 20 | 2% | $4,000 | $4.00 |
+| A | 1.000 | 50 | 5% | $2.500 | $2,50 |
+| B | 1.000 | 20 | 2% | $4.000 | $4,00 |
 
-Source B converts fewer visitors but produces more revenue per visitor. RPV equals buyer conversion rate × revenue per buyer for this matched cohort; repeat purchases belong in revenue per buyer, not an assumed single-order value.
+A origem B converte menos visitantes, mas gera mais receita por visitante. O RPV é igual à taxa de conversão de compradores × receita por comprador nesta coorte pareada; compras repetidas pertencem à receita por comprador, e não a um valor de pedido único presumido.
 
-**Decision rule:** when conversion rate and RPV disagree, investigate order value, repeat purchases, refunds, and customer mix before favoring the higher conversion rate. Use RPV with acquisition cost per visitor and contribution margin to test a budget change; a higher RPV alone does not imply higher profit or incremental impact. Show cohort counts and uncertainty, especially when a few large buyers dominate. Hand disputes about which touch deserves credit to **attribution**.
+**Regra de decisão:** quando a taxa de conversão e o RPV divergirem, investigue valor do pedido, compras repetidas, reembolsos e mix de clientes antes de favorecer a maior taxa de conversão. Use o RPV com o custo de aquisição por visitante e a margem de contribuição para testar uma mudança de orçamento; um RPV maior, por si só, não implica lucro maior nem impacto incremental. Mostre as contagens das coortes e a incerteza, especialmente quando poucos compradores grandes dominam. Passe para **attribution** as disputas sobre qual toque merece o crédito.
 
-Include source, cohort dates, follow-up window, visitors, buyers, conversion rate, revenue, RPV, and acquisition cost in the view. Reconcile summed cohort revenue to the backend total for those same visitors and window; explain exclusions and identity gaps.
+Inclua na visão: origem, datas da coorte, janela de acompanhamento, visitantes, compradores, taxa de conversão, receita, RPV e custo de aquisição. Reconcilie a soma da receita das coortes com o total do back-end para esses mesmos visitantes e janela; explique as exclusões e as lacunas de identidade.
 
 ---
 
-## Debugging and Validation
+## Debug e Validação
 
-### Testing Tools
+### Ferramentas de Teste
 
-| Tool | Use For |
+| Ferramenta | Usada para |
 |------|---------|
-| GA4 DebugView | Real-time event monitoring |
-| GTM Preview Mode | Test triggers before publish |
-| Browser Extensions | Tag Assistant, dataLayer Inspector |
+| GA4 DebugView | Monitoramento de eventos em tempo real |
+| GTM Preview Mode | Testar gatilhos antes de publicar |
+| Extensões de navegador | Tag Assistant, dataLayer Inspector |
 
-### Validation Checklist
+### Checklist de Validação
 
-- [ ] Events firing on correct triggers
-- [ ] Property values populating correctly
-- [ ] No duplicate events
-- [ ] Works across browsers and mobile
-- [ ] Conversions recorded correctly
-- [ ] No PII leaking
+- [ ] Eventos disparando nos gatilhos corretos
+- [ ] Valores das propriedades sendo preenchidos corretamente
+- [ ] Sem eventos duplicados
+- [ ] Funciona em vários navegadores e no mobile
+- [ ] Conversões registradas corretamente
+- [ ] Sem vazamento de PII
 
-**If any check fails, go back before delivering:** fix the tag, trigger, or data-layer push (Common Issues below lists where to look), then return to Testing Tools and retest the event in GTM Preview Mode and GA4 DebugView. Rerun the whole checklist after the fix, since a trigger change can create duplicates elsewhere. If an event name or property doesn't match the tracking plan, correct it against Event Naming Conventions first. Don't publish the container or hand over the plan with a failing box; list any check you couldn't run as unverified.
+**Se alguma verificação falhar, volte antes de entregar:** corrija a tag, o gatilho ou o push do data layer (a seção Problemas Comuns abaixo lista onde olhar) e depois volte às Ferramentas de Teste e teste o evento de novo no GTM Preview Mode e no GA4 DebugView. Rode o checklist inteiro de novo depois da correção, pois a mudança de um gatilho pode criar duplicatas em outro lugar. Se o nome ou uma propriedade de evento não corresponder ao plano de tracking, corrija primeiro conforme as Convenções de Nomenclatura de Eventos. Não publique o container nem entregue o plano com uma caixa reprovada; liste como não verificada qualquer checagem que você não conseguiu rodar.
 
-### Common Issues
+### Problemas Comuns
 
-| Issue | Check |
+| Problema | Verifique |
 |-------|-------|
-| Events not firing | Trigger config, GTM loaded |
-| Wrong values | Variable path, data layer structure |
-| Duplicate events | Multiple containers, trigger firing twice |
+| Eventos não disparam | Configuração do gatilho, GTM carregado |
+| Valores errados | Caminho da variável, estrutura do data layer |
+| Eventos duplicados | Vários containers, gatilho disparando duas vezes |
 
 ---
 
-## Privacy and Compliance
+## Privacidade e Compliance
 
-### Considerations
-- Cookie consent required in EU/UK/CA
-- No PII in analytics properties
-- Data retention settings
-- User deletion capabilities
+### Considerações
+- Consentimento de cookies exigido na UE/Reino Unido/Califórnia
+- Sem PII nas propriedades de analytics
+- Configurações de retenção de dados
+- Capacidade de exclusão de usuários
 
-### Implementation
-- Use consent mode (wait for consent)
-- IP anonymization
-- Only collect what you need
-- Integrate with consent management platform
+### Implementação
+- Use o consent mode (aguarde o consentimento)
+- Anonimização de IP
+- Colete apenas o que precisa
+- Integre com a plataforma de gestão de consentimento
 
 ---
 
-## Output Format
+## Formato de Saída
 
-### Tracking Plan Document
+### Documento do Plano de Tracking
 
 ```markdown
-# [Site/Product] Tracking Plan
+# Plano de Tracking de [Site/Produto]
 
-## Overview
-- Tools: GA4, GTM
-- Last updated: [Date]
+## Visão Geral
+- Ferramentas: GA4, GTM
+- Última atualização: [Data]
 
-## Events
+## Eventos
 
-| Event Name | Description | Properties | Trigger |
+| Nome do Evento | Descrição | Propriedades | Gatilho |
 |------------|-------------|------------|---------|
-| signup_completed | User completes signup | method, plan | Success page |
+| signup_completed | Usuário conclui o cadastro | method, plan | Página de sucesso |
 
-## Custom Dimensions
+## Dimensões Personalizadas
 
-| Name | Scope | Parameter |
+| Nome | Escopo | Parâmetro |
 |------|-------|-----------|
-| user_type | User | user_type |
+| user_type | Usuário | user_type |
 
-## Conversions
+## Conversões
 
-| Conversion | Event | Counting |
+| Conversão | Evento | Contagem |
 |------------|-------|----------|
-| Signup | signup_completed | Once per session |
+| Cadastro | signup_completed | Uma vez por sessão |
 ```
 
 ---
 
-## Task-Specific Questions
+## Perguntas Específicas da Tarefa
 
-1. What tools are you using (GA4, Mixpanel, etc.)?
-2. What key actions do you want to track?
-3. What decisions will this data inform?
-4. Who implements - dev team or marketing?
-5. Are there privacy/consent requirements?
-6. What's already tracked?
+1. Que ferramentas você está usando (GA4, Mixpanel etc.)?
+2. Que ações-chave você quer rastrear?
+3. Que decisões esses dados vão embasar?
+4. Quem implementa: o time de desenvolvimento ou o marketing?
+5. Há requisitos de privacidade/consentimento?
+6. O que já está rastreado?
 
 ---
 
-## Tool Integrations
+## Integrações de Ferramentas
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key analytics tools:
+Para implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Principais ferramentas de analytics:
 
-| Tool | Fits | MCP | Guide |
+| Ferramenta | Indicada para | MCP | Guia |
 |------|----------|:---:|-------|
-| **GA4** | Web analytics, Google ecosystem | ✓ | [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md) |
-| **Mixpanel** | Product analytics, event tracking | ✓ | [mixpanel.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mixpanel.md) |
-| **Amplitude** | Product analytics, cohort analysis | ✓ | [amplitude.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/amplitude.md) |
-| **PostHog** | Open-source analytics, session replay | ✓ | [posthog.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) |
-| **Segment** | Customer data platform, routing | - | [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md) |
+| **GA4** | Web analytics, ecossistema Google | ✓ | [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md) |
+| **Mixpanel** | Analytics de produto, tracking de eventos | ✓ | [mixpanel.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mixpanel.md) |
+| **Amplitude** | Analytics de produto, análise de coortes | ✓ | [amplitude.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/amplitude.md) |
+| **PostHog** | Analytics open source, replay de sessões | ✓ | [posthog.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) |
+| **Segment** | Plataforma de dados de clientes, roteamento | - | [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md) |
 
-To see GA4, Search Console, and ad platform numbers in one place, the options include pipelines into sheets and BI tools ([Supermetrics](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md), [Coupler](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/coupler.md)), a dashboard tool such as Looker Studio, and [Magister](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/magister.md), where an agent reads the connected accounts over MCP. Magister is built by this repository's maintainer; say so if you name it.
+Para ver em um só lugar os números do GA4, do Search Console e das plataformas de anúncios, as opções incluem pipelines para planilhas e ferramentas de BI ([Supermetrics](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md), [Coupler](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/coupler.md)), uma ferramenta de dashboard como o Looker Studio e o [Magister](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/magister.md), em que um agente lê as contas conectadas por MCP. O Magister foi criado pelo mantenedor deste repositório; diga isso se o citar.
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **ab-testing**: For experiment tracking
-- **conversion-tracking**: For getting conversions (including GA4 key events from forms and bookings) to ad platforms and GA4, and verifying they arrive
-- **attribution**: For attribution models, multi-touch/MMM/incrementality, and reconciling conflicting numbers across tools (once tracking is live)
-- **seo-audit**: For organic traffic analysis
-- **cro**: For conversion optimization (uses this data)
-- **revops**: For pipeline metrics, CRM tracking, and revenue attribution
+- **ab-testing**: para tracking de experimentos
+- **conversion-tracking**: para levar as conversões (incluindo eventos-chave do GA4 vindos de formulários e agendamentos) às plataformas de anúncios e ao GA4, e verificar se chegam
+- **attribution**: para modelos de atribuição, multitoque/MMM/incrementalidade e para reconciliar números conflitantes entre ferramentas (depois que o tracking estiver no ar)
+- **seo-audit**: para análise de tráfego orgânico
+- **cro**: para otimização de conversão (usa estes dados)
+- **revops**: para métricas de pipeline, tracking de CRM e atribuição de receita

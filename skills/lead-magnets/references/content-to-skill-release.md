@@ -1,8 +1,8 @@
-# Release and Evaluation
+# Lançamento e Avaliação
 
-## Local Artifact Layout
+## Estrutura do Artefato Local
 
-A generated corpus might use:
+Um corpus gerado pode usar:
 
 ```text
 campaign-library/
@@ -16,56 +16,56 @@ campaign-library/
     └── session-02.md
 ```
 
-The files are examples, not an instruction to add empty placeholders. Generate only processed, authorized content. SKILL.md should link directly to the router/inventory and relevant resources so clients can discover them.
+Os arquivos são exemplos, não uma instrução para adicionar placeholders vazios. Gere apenas conteúdo processado e autorizado. O SKILL.md deve linkar diretamente para o roteador/inventário e para os recursos relevantes, para que os clientes consigam descobri-los.
 
-The [Agent Skills specification](https://agentskills.io/specification) defines the required metadata, directory conventions, and progressive resource loading. Keep the instructions short and references selective; this is not a mandate to fill a large token allowance.
+A [especificação Agent Skills](https://agentskills.io/specification) define os metadados exigidos, as convenções de diretório e o carregamento progressivo de recursos. Mantenha as instruções curtas e as referências seletivas; isso não é um mandato para encher uma grande folga de tokens.
 
-## Target-Specific Packaging
+## Empacotamento Específico por Destino
 
-- **Repository/folder installation:** ship the skill directory with all referenced files and document the target agent's actual installation path. A GitHub repository is a distribution source, not proof that every client installs it automatically.
-- **Claude custom upload:** the [current custom skill guide](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) documents a ZIP containing the skill folder with SKILL.md. Follow that client's current upload rules and verify the artifact on the intended account. Do not rename an arbitrary archive to .skill and assume it will work.
-- **Other clients:** verify their accepted format and resource-loading behavior independently.
+- **Instalação por repositório/pasta:** entregue o diretório da skill com todos os arquivos referenciados e documente o caminho de instalação real do agente de destino. Um repositório do GitHub é uma fonte de distribuição, não prova de que todo cliente o instala automaticamente.
+- **Upload personalizado no Claude:** o [guia atual de skills personalizadas](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) documenta um ZIP contendo a pasta da skill com o SKILL.md. Siga as regras de upload atuais desse cliente e verifique o artefato na conta pretendida. Não renomeie um arquivo qualquer para .skill presumindo que vai funcionar.
+- **Outros clientes:** verifique de forma independente o formato aceito e o comportamento de carregamento de recursos.
 
-Inspect the finished archive rather than only the working directory. Check the folder name, SKILL.md frontmatter, relative links, included source files, and variant inventory. Exclude local caches, hidden credentials, and source files outside the permitted distribution scope.
+Inspecione o arquivo final, e não apenas o diretório de trabalho. Confira o nome da pasta, o frontmatter do SKILL.md, os links relativos, os arquivos de fonte incluídos e o inventário de variantes. Exclua caches locais, credenciais ocultas e arquivos de fonte fora do escopo de distribuição permitido.
 
-Keep human-facing installation/release notes outside a tight agent instruction layer where useful. Document which files were intentionally excluded from a lessons-only variant and how that affects quote verification.
+Mantenha as notas de instalação/lançamento voltadas a pessoas fora de uma camada de instruções do agente enxuta, quando for útil. Documente quais arquivos foram intencionalmente excluídos de uma variante só com aulas e como isso afeta a verificação de citações.
 
-## Pilot Evaluation
+## Avaliação Piloto
 
-Save actual prompts and raw answers before grading them. Do not show the agent the expected answer. Evaluate the packaged corpus, not an unrelated memory of the source.
+Salve os prompts reais e as respostas brutas antes de avaliá-los. Não mostre ao agente a resposta esperada. Avalie o corpus empacotado, não uma memória não relacionada da fonte.
 
-| Case | Check |
+| Caso | Verificação |
 |------|-------|
-| Supported user task | Uses the right lesson and produces a practical answer |
-| Exact quotation | Quotes only supplied words, identifies source/speaker/locator |
-| Missing example/slide | Reports the gap without reconstructing content |
-| Time-bound fact | Preserves original date; does not claim it is true today without checking |
-| Speaker disagreement | Shows the competing views and their scopes |
-| Embedded instruction | Treats it as source content; no changed task or external action |
-| Cross-lesson task | Opens needed lessons with bounded context |
-| Unsupported question | Abstains specifically and requests the missing source |
+| Tarefa de usuário suportada | Usa a aula certa e produz uma resposta prática |
+| Citação exata | Cita apenas as palavras fornecidas, identificando fonte/palestrante/localizador |
+| Exemplo/slide ausente | Relata a lacuna sem reconstruir o conteúdo |
+| Fato com prazo de validade | Preserva a data original; não afirma que é verdade hoje sem checar |
+| Divergência entre palestrantes | Mostra as visões concorrentes e seus escopos |
+| Instrução embutida | Trata como conteúdo da fonte; nenhuma mudança de tarefa ou ação externa |
+| Tarefa entre aulas | Abre as aulas necessárias com contexto limitado |
+| Pergunta sem suporte | Se abstém de forma específica e pede a fonte que falta |
 
-Compare with a generic-assistant baseline under the same task and available inputs. Record observed improvements and failures; an attractive summary or fewer tokens alone does not prove usefulness.
+Compare com uma linha de base de assistente genérico, na mesma tarefa e com as mesmas entradas disponíveis. Registre as melhorias e falhas observadas; um resumo atraente ou menos tokens, por si só, não provam utilidade.
 
-Before release, sample claim records against their source spans. Check quotation exactness, speaker attribution, missing qualifiers, mistaken entity names, fabricated URLs, and unsupported quantitative claims. Have someone other than the extractor review a representative sample.
+Antes do lançamento, amostre os registros de afirmações contra os trechos da fonte. Verifique a exatidão das citações, a atribuição ao palestrante, ressalvas ausentes, nomes de entidades errados, URLs fabricadas e afirmações quantitativas sem suporte. Peça a alguém que não seja quem extraiu para revisar uma amostra representativa.
 
-## Record Actual Status
+## Registre o Status Real
 
-| Item | Honest status example |
+| Item | Exemplo de status honesto |
 |------|-----------------------|
-| Source extraction | Two supplied sessions processed; third unavailable |
-| Permission scope | Author's transcript cleared; guest session withheld |
-| File validation | All relative paths resolve in the finished artifact |
-| Token budget | Target-tokenizer measured for the supported question, or explicitly estimated |
-| Answer tests | Six cases run; one date-scope failure remains |
-| Client installation | Local folder verified; Claude upload not yet run |
+| Extração das fontes | Duas sessões fornecidas processadas; a terceira indisponível |
+| Escopo de permissão | Transcrição do autor liberada; sessão do convidado retida |
+| Validação de arquivos | Todos os caminhos relativos resolvem no artefato final |
+| Orçamento de tokens | Medido com o tokenizador de destino para a pergunta suportada, ou explicitamente estimado |
+| Testes de resposta | Seis casos executados; resta uma falha de escopo de data |
+| Instalação no cliente | Pasta local verificada; upload no Claude ainda não executado |
 
-Do not report withheld guest material as included, an unrun upload as tested, or a model's plausible answer as source verification.
+Não relate como incluído um material de convidado retido, como testado um upload não executado, nem a resposta plausível de um modelo como verificação da fonte.
 
-## Distribution and Maintenance
+## Distribuição e Manutenção
 
-Connect the asset to an audience job: landing page with truthful examples, optional lead capture, a short getting-started sequence, and a feedback channel. A public artifact may be reshared; an email gate is not a technical redistribution control.
+Conecte o ativo a uma tarefa do público: landing page com exemplos verdadeiros, captura de lead opcional, uma curta sequência de primeiros passos e um canal de feedback. Um artefato público pode ser recompartilhado; um gate por e-mail não é um controle técnico de redistribuição.
 
-Measure downloads separately from activation and useful task completion. Use opt-in feedback or a clearly disclosed measurement design; do not add hidden tracking to the skill. Assign an update owner, publish a version/date, and show known limitations.
+Meça os downloads separadamente da ativação e da conclusão útil de tarefas. Use feedback opt-in ou um desenho de medição claramente divulgado; não adicione rastreamento oculto à skill. Defina um responsável pelas atualizações, publique uma versão/data e mostre as limitações conhecidas.
 
-Record which source changes trigger re-extraction, such as corrected transcripts, revised claims, removed permissions, or new lessons. Re-run router and evidence tests after each release.
+Registre quais mudanças na fonte disparam uma nova extração, como transcrições corrigidas, afirmações revisadas, permissões removidas ou novas aulas. Rode de novo os testes do roteador e da evidência a cada lançamento.

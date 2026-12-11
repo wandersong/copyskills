@@ -1,63 +1,63 @@
-# Community Models & Scaling Phases
+# Modelos de Comunidade e Fases de Escala
 
-The named model taxonomy, the flagship benchmark, and how the community-owner role changes as the community grows. Pair this with the goal playbooks and health metrics in `SKILL.md` — this file adds the *shape* of the community, not the tactics.
+A taxonomia nomeada de modelos, o benchmark de referência e como o papel do dono da comunidade muda conforme ela cresce. Use junto com os playbooks por objetivo e as métricas de saúde do `SKILL.md` — este arquivo acrescenta o *formato* da comunidade, não as táticas.
 
-Source: Corey Haines, *Founding Marketing*, Ch. 12 — "Community connects customers with each other." The thesis: don't just sell software, create a movement. Community is an **audience-first** play — indirect, "deposits in a relationship bank account" — built on **community-led systems** and **recognition/rewards**.
-
----
-
-## The 4 Community Models
-
-Pick the model that matches the primary business goal. Most communities lean on one and borrow from others. Each has a "best when…" fit test and a real case.
-
-### 1. Support-Driven
-
-- **Best when…** support volume is high, questions are repeatable, and peers can answer each other faster than your team can. Goal: **support deflection**.
-- The community exists so members resolve each other's problems, cutting ticket load while raising satisfaction.
-- **Case — GreenPal:** ran a Facebook group where users and vendors helped each other, deflecting support away from the team.
-
-### 2. Product-Development
-
-- **Best when…** your users are technical or opinionated and their feedback directly shapes the roadmap. Goal: **feedback + build-in-public momentum**.
-- The community is a feedback engine: feature requests, bug reports, and public traction all flow through it.
-- **Case — Ydata:** ran a Slack community that drove **GitHub stars and product feedback**, turning members into co-builders.
-
-### 3. Education / Enablement
-
-- **Best when…** the product has a learning curve and activation/retention hinge on members getting good at it. Goal: **churn reduction**.
-- The community teaches members to succeed with the product; competence lowers churn.
-- **Case — LiveAgent:** used community education/enablement to **reduce churn** by helping customers get more capable.
-
-### 4. Founder-Led
-
-- **Best when…** you're early-stage, the founder's voice is the brand, and personal presence is the fastest way to build trust. Goal: **direct relationships + word-of-mouth**.
-- The founder shows up personally — answering, hosting, setting culture — before systems can carry it.
-- **Cases — Bento** (Discord) and **Postaga:** founders led their communities directly.
-
-> In practice most communities blend them: a community usually starts **Founder-Led**, then specializes toward Support-Driven, Product-Development, or Education as it scales.
+Fonte: Corey Haines, *Founding Marketing*, Cap. 12 — "Community connects customers with each other." A tese: não venda apenas software, crie um movimento. Comunidade é uma jogada **audience-first** (audiência primeiro) — indireta, são "depósitos numa conta bancária de relacionamento" — construída sobre **sistemas liderados pela comunidade** e **reconhecimento/recompensas**.
 
 ---
 
-## Flagship Benchmark: Notion's Ambassador Program
+## Os 4 Modelos de Comunidade
 
-The reference point for community-led growth at scale:
+Escolha o modelo que combina com o principal objetivo de negócio. A maioria das comunidades se apoia em um e toma emprestado dos outros. Cada um tem um teste de adequação "ideal quando…" e um caso real.
 
-- **300+ ambassadors**
-- **1M+ template downloads**
-- **25% of new users come from community referrals**
+### 1. Orientado a Suporte (Support-Driven)
 
-Use these as the "what great looks like" north star when sizing an ambassador program's potential — not as day-one targets. (For building the program itself, see the ambassador playbook in `SKILL.md`.)
+- **Ideal quando…** o volume de suporte é alto, as perguntas se repetem e os pares conseguem responder uns aos outros mais rápido que o seu time. Objetivo: **redução de tickets de suporte**.
+- A comunidade existe para que os membros resolvam os problemas uns dos outros, reduzindo a carga de tickets e elevando a satisfação.
+- **Caso — GreenPal:** manteve um grupo no Facebook em que usuários e fornecedores se ajudavam, tirando demanda de suporte do time.
+
+### 2. Desenvolvimento de Produto (Product-Development)
+
+- **Ideal quando…** seus usuários são técnicos ou opinativos e o feedback deles molda diretamente o roadmap. Objetivo: **feedback + tração com build in public**.
+- A comunidade é um motor de feedback: pedidos de funcionalidades, relatos de bugs e tração pública passam todos por ela.
+- **Caso — Ydata:** manteve uma comunidade no Slack que gerou **estrelas no GitHub e feedback de produto**, transformando membros em co-construtores.
+
+### 3. Educação / Capacitação (Education / Enablement)
+
+- **Ideal quando…** o produto tem curva de aprendizado e a ativação/retenção dependem de os membros ficarem bons nele. Objetivo: **redução de churn**.
+- A comunidade ensina os membros a ter sucesso com o produto; competência reduz o churn.
+- **Caso — LiveAgent:** usou educação/capacitação na comunidade para **reduzir o churn**, ajudando os clientes a ficarem mais capacitados.
+
+### 4. Liderado pelo Fundador (Founder-Led)
+
+- **Ideal quando…** você está no início, a voz do fundador é a marca e a presença pessoal é o caminho mais rápido para construir confiança. Objetivo: **relacionamentos diretos + boca a boca**.
+- O fundador aparece pessoalmente — respondendo, conduzindo encontros, definindo a cultura — antes que sistemas consigam sustentar isso.
+- **Casos — Bento** (Discord) e **Postaga:** os fundadores lideraram suas comunidades diretamente.
+
+> Na prática, a maioria das comunidades mistura os modelos: normalmente começa **Liderada pelo Fundador** e depois se especializa em Orientada a Suporte, Desenvolvimento de Produto ou Educação à medida que escala.
 
 ---
 
-## Scaling-Phase Role Shift
+## Benchmark de Referência: Programa de Embaixadores do Notion
 
-The community owner's job changes at each stage. Match your effort to the phase — running a 1,000-member community like a 50-member one (or vice versa) is the most common failure.
+O ponto de referência para community-led growth em escala:
 
-| Phase | Members | Role | Focus |
-|-------|---------|------|-------|
-| Foundation | 0–100 | **Community Architect** | Lay the foundation and build relationships — do things that don't scale, know members by name, set the culture. |
-| Systems | 100–1,000 | **Community Manager** | Build systems and governance — rituals, moderation, onboarding paths, clear norms so activity survives without you touching every thread. |
-| Scale | 1,000+ | **Community Enabler** | Enable others — stand up ambassador programs and sub-communities so members and leaders run it. You architect the leverage, not the conversations. |
+- **Mais de 300 embaixadores**
+- **Mais de 1 milhão de downloads de templates**
+- **25% dos novos usuários vêm de indicações da comunidade**
 
-**The shift in one line:** architect the *room* → manage the *systems* → enable the *people*. Each phase hands off the previous phase's manual work to structure and to members.
+Use esses números como norte de "como é o excelente" ao dimensionar o potencial de um programa de embaixadores — não como metas para o primeiro dia. (Para construir o programa em si, veja o playbook de embaixadores no `SKILL.md`.)
+
+---
+
+## Mudança de Papel nas Fases de Escala
+
+O trabalho do dono da comunidade muda a cada estágio. Ajuste seu esforço à fase — gerir uma comunidade de 1.000 membros como se tivesse 50 (ou o contrário) é a falha mais comum.
+
+| Fase | Membros | Papel | Foco |
+|------|---------|-------|------|
+| Fundação | 0–100 | **Arquiteto da Comunidade** | Lance as bases e construa relacionamentos — faça o que não escala, conheça os membros pelo nome, defina a cultura. |
+| Sistemas | 100–1.000 | **Gestor da Comunidade** | Construa sistemas e governança — rituais, moderação, trilhas de onboarding, normas claras para que a atividade sobreviva sem você tocar em cada thread. |
+| Escala | 1.000+ | **Habilitador da Comunidade** | Capacite os outros — monte programas de embaixadores e subcomunidades para que membros e líderes toquem a comunidade. Você arquiteta a alavancagem, não as conversas. |
+
+**A mudança em uma linha:** arquitete a *sala* → gerencie os *sistemas* → capacite as *pessoas*. Cada fase transfere o trabalho manual da fase anterior para estrutura e para os membros.

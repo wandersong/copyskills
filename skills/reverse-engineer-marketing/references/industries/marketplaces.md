@@ -1,85 +1,85 @@
-# Marketplaces: Teardown Pack
+# Marketplaces: Pacote de Teardown
 
-Load this pack for two-sided or multi-sided marketplaces and gig platforms. A marketplace has two funnels that feed each other, so the question is never just "how did they get users" but "which side did they buy first, where, and how did they keep both sides in balance."
+Carregue este pacote para marketplaces de dois lados ou multilaterais e plataformas gig. Um marketplace tem dois funis que se alimentam, então a pergunta nunca é apenas "como conseguiram usuários", mas "qual lado compraram primeiro, onde e como mantiveram os dois lados em equilíbrio".
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Two sign-up paths on the homepage: "Find a pro" and "Become a pro", "Book" and "List your space", "Hire" and "Earn".
-- Separate nav or subdomains for the supply side (`pros.`, `hosts.`, `partners.`, `sellers.`, `drivers.`). `teardown.mjs subdomains <domain>` dates when each side got its own site.
-- URL families per listing, per city, or per category (`/s/austin`, `/plumbers/denver`, `/listing/12345`). `teardown.mjs site <domain>` counts them.
-- Pricing pages for the supply side (commission, listing fees, lead credits) and none for the demand side.
-- Payment processors built for platforms (Stripe Connect onboarding pages, payout FAQs).
-- `teardown.mjs detect <domain>` flags these together as a marketplace.
+- Dois caminhos de cadastro na home: "Encontre um profissional" e "Seja um profissional", "Reserve" e "Anuncie seu espaço", "Contrate" e "Ganhe".
+- Navegação ou subdomínios separados para o lado da oferta (`pros.`, `hosts.`, `partners.`, `sellers.`, `drivers.`). `teardown.mjs subdomains <domain>` data quando cada lado ganhou seu próprio site.
+- Famílias de URLs por anúncio, cidade ou categoria (`/s/austin`, `/plumbers/denver`, `/listing/12345`). `teardown.mjs site <domain>` as conta.
+- Páginas de preços para o lado da oferta (comissão, taxas de listagem, créditos de leads) e nenhuma para o lado da demanda.
+- Processadores de pagamento criados para plataformas (páginas de onboarding do Stripe Connect, FAQs de repasse).
+- `teardown.mjs detect <domain>` sinaliza esses itens em conjunto como um marketplace.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **One side is the bottleneck.** Usually supply early, demand later. Find out which side they paid to acquire and when that switched; the spend pattern flips at that point.
-- **Growth is local or per category.** A marketplace launches city by city or category by category, and each launch has its own inflection. Read the curve per market, not just in total.
-- **Supply creates the SEO.** Each listing, profile, or review page is a landing page. Many marketplaces get most demand from pages the supply side wrote for them.
-- **Liquidity is the product.** Search results with no matches, empty calendars, and slow replies kill conversion. Moves that raise match rate (instant book, guaranteed response time, subsidies) often line up with growth more than marketing does.
-- **Take rate shapes everything.** A rising take rate or new fees on one side often means growth is slowing or leverage has shifted.
+- **Um lado é o gargalo.** Geralmente a oferta no início, a demanda depois. Descubra qual lado pagaram para adquirir e quando isso mudou; o padrão de gasto se inverte nesse ponto.
+- **O crescimento é local ou por categoria.** Um marketplace lança cidade a cidade ou categoria a categoria, e cada lançamento tem sua própria inflexão. Leia a curva por mercado, não só no total.
+- **A oferta cria o SEO.** Cada anúncio, perfil ou página de review é uma landing page. Muitos marketplaces recebem a maior parte da demanda de páginas que o lado da oferta escreveu para eles.
+- **Liquidez é o produto.** Resultados de busca sem correspondências, calendários vazios e respostas lentas matam a conversão. Movimentos que elevam a taxa de match (reserva instantânea, tempo de resposta garantido, subsídios) muitas vezes coincidem com o crescimento mais do que o marketing.
+- **A take rate molda tudo.** Uma take rate crescente ou novas taxas em um lado muitas vezes significam que o crescimento está desacelerando ou que o poder de barganha mudou.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ City and category launch dates | `teardown.mjs sitemap-growth <domain>` for when each city or category path first appeared | The order and pace of market launches; each first appearance becomes a move in moves.csv |
-| Listing page count per market | `teardown.mjs site <domain>` grouped by city or category path | Where supply is deep and where it's thin |
-| ★ Supply-side ads | `teardown.mjs sc-ads` and ad libraries, filtered for "earn", "list", "join as a pro" copy | How much they pay to recruit supply, and in which cities; ad start dates become moves |
-| Demand-side ads | Same sources, filtered for buyer copy | Which markets they push demand into once supply exists |
-| Supply onboarding pages over time | `teardown.mjs history <url>` on "become a host/pro" pages | Changes to commission, sign-up bonuses, and guarantees |
-| ★ Supply recruiting in job boards and gig sites | Their own postings on job boards and gig listing sites | Paid supply recruitment disguised as hiring; dated postings become moves |
-| Referral programs on each side | Referral pages for buyers and for sellers, with archive history | Which side they subsidize to spread |
-| Programmatic landing pages | URL patterns like `/[service]/[city]` and their indexed count | The SEO engine and how fast it scaled |
-| Review volume on listings | Count reviews on a sample of listings over time | Transactions per market, a rough liquidity proxy |
-| Supply-side community | Forums, Facebook groups, subreddits, and Discords for hosts, drivers, or sellers | Supply sentiment, fee complaints, churn risk |
-| Fee and take rate changes | Archived help center pages on fees, plus press coverage | Leverage shifts between the two sides |
-| ★ Empty-search behavior | Search for a service in a thin market on the live site | What they show when liquidity fails (waitlist, nearby results, lead capture) |
-| Guarantees and trust features | Insurance, background checks, refund guarantees, with launch dates | The trust moves that unlocked conversion |
+| ★ Datas de lançamento de cidades e categorias | `teardown.mjs sitemap-growth <domain>` para quando cada caminho de cidade ou categoria apareceu pela primeira vez | A ordem e o ritmo dos lançamentos de mercados; cada primeira aparição vira um movimento no moves.csv |
+| Número de páginas de anúncios por mercado | `teardown.mjs site <domain>` agrupado por caminho de cidade ou categoria | Onde a oferta é profunda e onde é rasa |
+| ★ Anúncios do lado da oferta | `teardown.mjs sc-ads` e bibliotecas de anúncios, filtrando por copy de "ganhe", "anuncie", "junte-se como profissional" | Quanto pagam para recrutar oferta e em quais cidades; as datas de início dos anúncios viram movimentos |
+| Anúncios do lado da demanda | As mesmas fontes, filtrando por copy para compradores | Em quais mercados empurram demanda depois que a oferta existe |
+| Páginas de onboarding da oferta ao longo do tempo | `teardown.mjs history <url>` nas páginas "seja um anfitrião/profissional" | Mudanças de comissão, bônus de cadastro e garantias |
+| ★ Recrutamento de oferta em portais de vagas e sites gig | Os anúncios deles em portais de vagas e sites de listagens gig | Recrutamento pago de oferta disfarçado de contratação; vagas datadas viram movimentos |
+| Programas de indicação em cada lado | Páginas de indicação para compradores e vendedores, com histórico de arquivo | Qual lado eles subsidiam para se espalhar |
+| Landing pages programáticas | Padrões de URL como `/[service]/[city]` e a contagem indexada | O motor de SEO e a rapidez com que escalou |
+| Volume de reviews em anúncios | Conte reviews em uma amostra de anúncios ao longo do tempo | Transações por mercado, um indicador grosseiro de liquidez |
+| Comunidade do lado da oferta | Fóruns, grupos do Facebook, subreddits e Discords de anfitriões, motoristas ou vendedores | Sentimento da oferta, reclamações de taxas, risco de churn |
+| Mudanças de taxas e take rate | Páginas arquivadas da central de ajuda sobre taxas, além de cobertura de imprensa | Mudanças de poder entre os dois lados |
+| ★ Comportamento de busca vazia | Busque um serviço em um mercado raso no site ao vivo | O que mostram quando a liquidez falha (lista de espera, resultados próximos, captura de lead) |
+| Garantias e recursos de confiança | Seguro, verificação de antecedentes, garantias de reembolso, com datas de lançamento | Os movimentos de confiança que destravaram a conversão |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Demand side:** with approval, sign up as a buyer under the user's real identity. Record the search experience, how many results appear in two or three markets, response time from supply when you message about something you genuinely might buy, and the follow-up emails. Do not book or hire unless the user intends to buy.
-- **Supply side:** read the full supply onboarding from the public pages and help center. Only start a supply sign-up if the user is willing to be visible as a competitor, and stop before creating a live listing.
-- **Guardrails:** no fake listings, fake requests, or fake bookings. On a marketplace, a fake request costs a real provider time and sometimes money (lead fees). Never message supply-side users to recruit them away inside the platform; that breaks the platform's terms and misuses its contact data.
+- **Lado da demanda:** com aprovação, cadastre-se como comprador sob a identidade real do usuário. Registre a experiência de busca, quantos resultados aparecem em dois ou três mercados, o tempo de resposta da oferta quando você escreve sobre algo que genuinamente poderia comprar e os e-mails de follow-up. Não reserve nem contrate a menos que o usuário pretenda comprar.
+- **Lado da oferta:** leia o onboarding completo da oferta nas páginas públicas e na central de ajuda. Inicie um cadastro de oferta apenas se o usuário aceitar ficar visível como concorrente e pare antes de criar um anúncio ativo.
+- **Salvaguardas:** nada de anúncios, pedidos ou reservas falsos. Em um marketplace, um pedido falso custa tempo real a um prestador e, às vezes, dinheiro (taxas de leads). Nunca envie mensagens a usuários do lado da oferta para recrutá-los dentro da plataforma; isso viola os termos da plataforma e faz mau uso de seus dados de contato.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Worker classification:** gig platforms are subject to labor law on contractor vs employee status, which differs by country and state. Copying a supply model can carry classification risk; check with counsel.
-- **Licensing:** many local services and rentals need licenses, and some cities restrict short-term rentals or require registration numbers on listings.
-- **Fee disclosure:** the FTC's rule on unfair or deceptive fees (effective May 2025) requires upfront total prices for short-term lodging and live-event tickets in the US, California's SB 478 applies more broadly, and the EU requires total prices. Copy the fee structure with all-in pricing.
-- **Reviews:** the FTC's rule on fake reviews and testimonials (in force since October 2024) bars fake reviews and reviews bought on the condition of sentiment. The EU's Digital Services Act and Omnibus Directive add review and ranking transparency duties for platforms. Don't seed new markets with fake reviews.
-- **Platform ToS:** scraping a competitor marketplace's listings or contacting its users through its messaging is usually banned by its terms.
+- **Classificação de trabalhadores:** as plataformas gig estão sujeitas à lei trabalhista sobre autônomo vs. empregado, que difere por país e estado. Copiar um modelo de oferta pode trazer risco de classificação; consulte um advogado.
+- **Licenciamento:** muitos serviços locais e aluguéis exigem licenças, e algumas cidades restringem aluguéis de curta temporada ou exigem números de registro nos anúncios.
+- **Divulgação de taxas:** a regra da FTC sobre taxas injustas ou enganosas (em vigor desde maio de 2025) exige preços totais antecipados para hospedagem de curta duração e ingressos de eventos ao vivo nos EUA, a SB 478 da Califórnia se aplica de forma mais ampla e a UE exige preços totais. Copie a estrutura de taxas com preço all-in.
+- **Reviews:** a regra da FTC sobre reviews e depoimentos falsos (em vigor desde outubro de 2024) proíbe reviews falsas e reviews compradas sob a condição de um sentimento. O Digital Services Act e a Omnibus Directive da UE acrescentam deveres de transparência de reviews e rankings às plataformas. Não alimente novos mercados com reviews falsas.
+- **Termos das plataformas:** fazer scraping dos anúncios de um marketplace concorrente ou contatar seus usuários pelo sistema de mensagens dele costuma ser proibido pelos termos dele.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Programmatic pages per service and city, with real supply data on each | **programmatic-seo** |
-| A supply-side referral bonus in the thinnest markets | **referrals** |
-| A launch sequence per city: supply first, then local demand | **launch** |
-| Lead capture or waitlist on empty search results | **popups**, **cro** |
-| A guarantee that removes the buyer's main risk | **offers** |
-| Supply recruiting ads with earnings-first copy | **ads**, **ad-creative** |
-| Supply-side community for retention and word of mouth | **community-marketing** |
+| Páginas programáticas por serviço e cidade, com dados reais de oferta em cada uma | **programmatic-seo** |
+| Um bônus de indicação para o lado da oferta nos mercados mais rasos | **referrals** |
+| Uma sequência de lançamento por cidade: oferta primeiro, depois demanda local | **launch** |
+| Captura de leads ou lista de espera em resultados de busca vazios | **popups**, **cro** |
+| Uma garantia que elimina o principal risco do comprador | **offers** |
+| Anúncios de recrutamento de oferta com copy centrado nos ganhos | **ads**, **ad-creative** |
+| Comunidade do lado da oferta para retenção e boca a boca | **community-marketing** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Liquidity:** share of searches or requests that end in a match or transaction.
-- **Time to first match:** how long a new buyer waits for a response or booking.
-- **Supply utilization:** share of listed supply that transacts in a period.
-- **Take rate:** platform revenue as a share of gross transaction value.
-- **GMV per market:** gross transaction value by city or category.
-- **Repeat rate on each side:** buyers who come back, sellers who stay active.
-- **Supply and demand CAC:** acquisition cost per side, measured separately.
+- **Liquidez:** parcela das buscas ou solicitações que terminam em um match ou transação.
+- **Tempo até o primeiro match:** quanto tempo um novo comprador espera por uma resposta ou reserva.
+- **Utilização da oferta:** parcela da oferta listada que transaciona em um período.
+- **Take rate:** receita da plataforma como parcela do valor bruto das transações.
+- **GMV por mercado:** valor bruto das transações por cidade ou categoria.
+- **Taxa de recorrência em cada lado:** compradores que voltam, vendedores que continuam ativos.
+- **CAC da oferta e da demanda:** custo de aquisição por lado, medido separadamente.

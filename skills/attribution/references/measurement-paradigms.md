@@ -1,86 +1,86 @@
-# Measurement Paradigms — MTA vs. MMM vs. Incrementality
+# Paradigmas de medição: MTA vs. MMM vs. incrementalidade
 
-Attribution *models* (see `attribution-models.md`) split credit *within* your tracked data. They can't tell you what would have happened anyway. That's what these three paradigms are for — increasingly rigorous, increasingly expensive ways to get closer to causality. Use this reference to help a user pick, and to explain how a test *reads* (not how to run the statistics).
+Os *modelos* de atribuição (veja `attribution-models.md`) dividem o crédito *dentro* dos seus dados rastreados. Eles não conseguem dizer o que teria acontecido de qualquer forma. É para isso que servem estes três paradigmas: formas cada vez mais rigorosas e mais caras de chegar mais perto da causalidade. Use esta referência para ajudar o usuário a escolher e para explicar como um teste é *lido* (não como rodar a estatística).
 
-## The three, compared
+## Os três, comparados
 
-| | **MTA** (multi-touch) | **MMM** (media mix modeling) | **Incrementality** (experiments) |
+| | **MTA** (multi-touch) | **MMM** (marketing mix modeling) | **Incrementalidade** (experimentos) |
 |---|---|---|---|
-| **Approach** | Bottom-up: stitch user-level touches, apply a model | Top-down: regress outcomes vs. spend/factors over time | Controlled: withhold exposure from a group, measure the difference |
-| **Answers** | "Which touchpoints are on converting journeys?" | "What's each channel's aggregate contribution?" | "Did this channel *cause* lift I wouldn't have gotten?" |
-| **Granularity** | Per user, per touch | Per channel, per week | Per test (one channel/tactic at a time) |
-| **Data needed** | Clean cross-device user-level tracking | 2–3 yrs weekly data + spend variation | Ability to withhold + enough volume for significance |
-| **Reacts** | Real-time | Slowly (weeks/quarters) | Per test cycle |
-| **Handles offline/brand** | No | Yes | Yes (if you can split exposure) |
-| **Privacy-durable** | Weak (cookie/ID loss) | Strong (aggregate) | Strong (aggregate) |
-| **Cost/effort** | Low–medium | High | Medium–high |
+| **Abordagem** | De baixo para cima: costura toques em nível de usuário, aplica um modelo | De cima para baixo: faz regressão de resultados vs. investimento/fatores ao longo do tempo | Controlada: retém a exposição de um grupo e mede a diferença |
+| **Responde** | "Quais pontos de contato estão nas jornadas que convertem?" | "Qual é a contribuição agregada de cada canal?" | "Esse canal *causou* um ganho que eu não teria obtido?" |
+| **Granularidade** | Por usuário, por toque | Por canal, por semana | Por teste (um canal/tática por vez) |
+| **Dados necessários** | Rastreamento limpo entre dispositivos em nível de usuário | 2 a 3 anos de dados semanais + variação de investimento | Poder reter a exposição + volume suficiente para significância |
+| **Reação** | Em tempo real | Lenta (semanas/trimestres) | Por ciclo de teste |
+| **Lida com offline/marca** | Não | Sim | Sim (se você consegue dividir a exposição) |
+| **Durável à privacidade** | Fraco (perda de cookie/ID) | Forte (agregado) | Forte (agregado) |
+| **Custo/esforço** | Baixo a médio | Alto | Médio a alto |
 
-## MTA — multi-touch attribution
+## MTA: atribuição multi-touch
 
-**What it is:** the user-level approach most marketers mean by "attribution" — join a person's touches, apply first/linear/position/data-driven credit.
+**O que é:** a abordagem em nível de usuário que a maioria dos profissionais de marketing quer dizer com "atribuição": juntar os toques de uma pessoa e aplicar crédito de primeiro toque/linear/posição/data-driven.
 
-**Where it shines:** day-to-day, tactical decisions. "Is this campaign showing up on converting journeys?" Fast, granular, cheap if your tracking exists.
+**Onde brilha:** decisões táticas do dia a dia. "Esta campanha está aparecendo nas jornadas que convertem?" Rápido, granular, barato se seu rastreamento existe.
 
-**Why it's structurally weakening:** MTA depends on tracking one person across touches and devices, and that data keeps eroding — Safari/Firefox ITP-style cookie limits, iOS ATT, browser consent gating, ad blockers, and ordinary cross-device / in-app-browser behavior (research on mobile, buy on desktop). (Chrome's third-party-cookie deprecation was announced, then walked back, so "cookies are going away" is no longer the clean story — but everything else on that list already limits user-level tracking today.)
+**Por que está estruturalmente enfraquecendo:** o MTA depende de rastrear uma pessoa entre toques e dispositivos, e esses dados continuam se erodindo: limites de cookie no estilo ITP do Safari/Firefox, ATT do iOS, bloqueio por consentimento no navegador, ad blockers e o comportamento comum entre dispositivos / navegadores in-app (pesquisa no celular, compra no desktop). (A descontinuação dos cookies de terceiros no Chrome foi anunciada e depois revertida, então "os cookies estão acabando" não é mais a história limpa de antes, mas todo o resto dessa lista já limita hoje o rastreamento em nível de usuário.)
 
-Click-based paths add a second bias: **impression channels (social, video, display) often never enter the journey** — a view with no click leaves no stitchable touch — so MTA systematically **over-weights demand-capture** (search, email, direct) and **under-weights demand-creation**. MTA doesn't announce the gap: it silently under-measures anything it can't follow (dumping it into direct) and over-measures what it *can* see. Treat MTA as **incomplete and directionally biased** — not a clean lower bound (its retargeting/branded numbers are often *over*-stated) — and never the sole basis for a big reallocation.
+Caminhos baseados em clique acrescentam um segundo viés: **canais de impressão (social, vídeo, display) muitas vezes nunca entram na jornada**, pois uma visualização sem clique não deixa um toque costurável, então o MTA **sobreatribui sistematicamente à captura de demanda** (busca, e-mail, direto) e **subatribui à criação de demanda**. O MTA não anuncia a lacuna: ele subestima em silêncio tudo o que não consegue seguir (despejando no direto) e superestima o que *consegue* ver. Trate o MTA como **incompleto e com viés direcional**, não como um limite inferior limpo (seus números de retargeting/marca costumam ser *superestimados*), e nunca como a única base de uma grande realocação.
 
-**Use it for:** ongoing optimization and trend-watching — never as the sole basis for a big budget reallocation.
+**Use-o para:** otimização contínua e acompanhamento de tendências; nunca como a única base de uma grande realocação de orçamento.
 
-## MMM — media/marketing mix modeling
+## MMM: marketing/media mix modeling
 
-**What it is:** a top-down statistical model (historically regression; modern open-source options like Meta's Robyn or Google's Meridian) that explains an outcome (revenue, signups) as a function of spend per channel plus controls (seasonality, promotions, price, macro). It never looks at individuals — it's all aggregate time-series, which is exactly why privacy changes don't touch it.
+**O que é:** um modelo estatístico de cima para baixo (historicamente regressão; opções open-source modernas como o Robyn da Meta ou o Meridian do Google) que explica um resultado (receita, cadastros) como função do investimento por canal mais controles (sazonalidade, promoções, preço, macro). Ele nunca olha para indivíduos: é tudo série temporal agregada, e é exatamente por isso que mudanças de privacidade não o afetam.
 
-**What it uniquely gives you:**
-- **Offline + brand + hard-to-track channels** — TV, podcasts, OOH, PR, organic — because it works on aggregate spend and outcomes, not clicks.
-- **Diminishing returns / saturation curves** — where the next dollar in a channel stops paying off.
-- **A portfolio view** — how the whole mix drives the outcome, not credit for one journey.
+**O que ele entrega de único:**
+- **Offline + marca + canais difíceis de rastrear**: TV, podcasts, mídia exterior, PR, orgânico, porque trabalha com investimento e resultados agregados, não com cliques.
+- **Retornos decrescentes / curvas de saturação**: onde o próximo real em um canal deixa de compensar.
+- **Uma visão de portfólio**: como o mix inteiro impulsiona o resultado, não o crédito de uma jornada.
 
-**What it costs and where it's weak:**
-- Needs **2–3 years of weekly data** and **real variation in spend** — if you always spend the same on Meta, the model can't learn Meta's effect. You sometimes have to deliberately vary budgets to feed it.
-- **Correlational and slow** — it sees what moved together historically; it reacts in quarters, not days. It can't tell you what to do with tomorrow's campaign.
-- **Sensitive to specification** — garbage controls, garbage coefficients. It's a real modeling exercise, not a dashboard toggle.
+**O que custa e onde é fraco:**
+- Precisa de **2 a 3 anos de dados semanais** e **variação real de investimento**: se você sempre gasta o mesmo no Meta, o modelo não consegue aprender o efeito do Meta. Às vezes é preciso variar os orçamentos de propósito para alimentá-lo.
+- **Correlacional e lento**: vê o que se moveu junto historicamente; reage em trimestres, não em dias. Não consegue dizer o que fazer com a campanha de amanhã.
+- **Sensível à especificação**: controles ruins, coeficientes ruins. É um exercício de modelagem de verdade, não um botão de dashboard.
 
-**Use it for:** annual/quarterly budget allocation across a material, multi-channel (esp. offline-inclusive) spend. Validate its coefficients with incrementality tests — MMM says "Meta contributed X"; a holdout proves whether that's causal.
+**Use-o para:** alocação anual/trimestral de orçamento em um investimento relevante, com vários canais (especialmente incluindo offline). Valide seus coeficientes com testes de incrementalidade: o MMM diz "o Meta contribuiu com X"; um holdout prova se isso é causal.
 
-## Incrementality — the experiments
+## Incrementalidade: os experimentos
 
-**What it is:** the only paradigm that measures *causality* directly. Split your audience into an **exposed** group and a **withheld/control** group; the difference in outcomes is the **incremental lift** — conversions you got *because of* the channel, not ones that would have happened anyway.
+**O que é:** o único paradigma que mede a *causalidade* diretamente. Divida sua audiência em um grupo **exposto** e um grupo **retido/controle**; a diferença nos resultados é o **ganho incremental (lift)**: as conversões que você obteve *por causa* do canal, não as que aconteceriam de qualquer jeito.
 
-**Common designs:**
-- **Geo holdout / geo-lift** — run the channel in some regions, hold it out of comparable ones; compare outcomes. The workhorse for channels you can't split at the user level. *(Meta's GeoLift, Google's geo experiments.)*
-- **PSA tests** — the control group is shown a *public-service ad* in your ad's place, so both groups are equally targeted and "ad-exposed"; the only difference is whether they saw *your* ad. Isolates ad effect from audience-quality bias (the exposed group isn't just "people the algorithm judged likely to convert").
-- **Ghost ads** — the platform runs the auction but **withholds your ad** from the control group and logs the impression that *would* have served; the control user may see another advertiser's ad (or organic inventory) instead of a PSA placeholder. You compare converters among would-have-been-exposed vs. actually-exposed. Cleaner and cheaper than PSAs (no wasted PSA spend), and the modern default where the platform supports it. (Logging would-have-served opportunities helps identify the relevant comparison set; it is separate from the intent-to-treat analysis principle.)
-- **Intent-to-treat analysis** — compare outcomes by the groups participants were randomly assigned to, regardless of whether they actually saw an ad. It estimates the effect of assignment and preserves the randomized comparison; it is not a synonym for switching a channel off. See the [Cochrane explanation of assignment effects](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08).
-- **On-off (pulse) tests** — switch a channel off for a defined window and examine total outcomes. A simple before/after comparison can be confounded by seasonality, demand changes, and other campaigns. Use randomized regions or time blocks and an appropriate analysis when feasible; [Google's geo-experiment research](https://research.google.com/pubs/archive/38355.pdf) describes a controlled advertising design. Account for carryover and spillover before interpreting the change as causal.
-- **Holdout audiences** — withhold a random % from a retargeting or email program; the delta is the program's true lift.
+**Desenhos comuns:**
+- **Geo holdout / geo-lift**: rode o canal em algumas regiões, retenha-o em outras comparáveis; compare os resultados. O cavalo de batalha para canais que você não consegue dividir em nível de usuário. *(GeoLift da Meta, geo experiments do Google.)*
+- **Testes PSA**: o grupo de controle vê um *anúncio de utilidade pública* no lugar do seu, então os dois grupos são igualmente segmentados e "expostos a anúncios"; a única diferença é se viram o *seu* anúncio. Isola o efeito do anúncio do viés de qualidade da audiência (o grupo exposto não é só "pessoas que o algoritmo julgou propensas a converter").
+- **Ghost ads**: a plataforma roda o leilão, mas **retém seu anúncio** do grupo de controle e registra a impressão que *teria* sido servida; o usuário de controle pode ver o anúncio de outro anunciante (ou inventário orgânico) em vez de um PSA de preenchimento. Você compara os convertidos entre os que teriam sido expostos e os realmente expostos. Mais limpo e mais barato que os PSAs (sem gasto desperdiçado com PSA), e o padrão moderno onde a plataforma oferece suporte. (Registrar as oportunidades que teriam sido servidas ajuda a identificar o conjunto de comparação relevante; é algo à parte do princípio de análise por intenção de tratar.)
+- **Análise por intenção de tratar (intent-to-treat)**: compare os resultados pelos grupos aos quais os participantes foram designados aleatoriamente, independentemente de terem de fato visto um anúncio. Estima o efeito da designação e preserva a comparação randomizada; não é sinônimo de desligar um canal. Veja a [explicação da Cochrane sobre efeitos da designação](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08).
+- **Testes liga-desliga (pulse)**: desligue um canal por uma janela definida e examine os resultados totais. Uma simples comparação antes/depois pode ser confundida por sazonalidade, mudanças de demanda e outras campanhas. Use regiões ou blocos de tempo randomizados e uma análise apropriada quando viável; a [pesquisa de geo-experiments do Google](https://research.google.com/pubs/archive/38355.pdf) descreve um desenho controlado de publicidade. Considere o efeito residual (carryover) e o transbordamento (spillover) antes de interpretar a mudança como causal.
+- **Audiências de holdout**: retenha uma % aleatória de um programa de retargeting ou e-mail; o delta é o lift verdadeiro do programa.
 
-### How to *read* a test (not run the stats)
+### Como *ler* um teste (não rodar a estatística)
 
-You don't need to compute significance by hand, but you must read a result honestly:
+Você não precisa calcular a significância à mão, mas precisa ler um resultado com honestidade:
 
-1. **Lift = exposed rate − control rate.** If exposed geos converted at 4.2% and control at 3.6%, incremental lift is ~0.6pp — the rest of that 4.2% would have converted anyway. This is why last-click ROAS is almost always *overstated*: it counts the whole 4.2%.
-2. **Check the confidence interval.** "5% lift, interval −2% to +12%" includes zero and losses: you can't claim a win. Compare the interval to the smallest lift that changes your decision; if it straddles it, the test was too small to decide.
-3. **Watch for contamination.** Control users who were reached anyway (cross-device, spillover between geos) shrink the measured gap. A "no lift" result can be a leaky test, not a dead channel.
-4. **Translate to a decision.** Incremental CPA = spend ÷ *incremental* conversions (not total). This is the number that should drive budget — and it's usually worse than the platform's reported CPA, which is the point.
+1. **Lift = taxa dos expostos − taxa do controle.** Se as regiões expostas converteram a 4,2% e o controle a 3,6%, o lift incremental é de ~0,6 p.p.: o resto daqueles 4,2% teria convertido de qualquer jeito. É por isso que o ROAS de último clique é quase sempre *superestimado*: ele conta os 4,2% inteiros.
+2. **Confira o intervalo de confiança.** "Lift de 5%, intervalo de −2% a +12%" inclui zero e perdas: você não pode declarar vitória. Compare o intervalo com o menor lift que mudaria sua decisão; se ele a atravessa, o teste foi pequeno demais para decidir.
+3. **Fique atento à contaminação.** Usuários de controle que foram alcançados de qualquer forma (cross-device, transbordamento entre regiões) encolhem a diferença medida. Um resultado de "sem lift" pode ser um teste furado, não um canal morto.
+4. **Traduza em decisão.** CPA incremental = investimento ÷ conversões *incrementais* (não totais). É o número que deve orientar o orçamento, e geralmente é pior que o CPA reportado pela plataforma, que é justamente o ponto.
 
-**Use it for:** the highest-stakes questions and the tiebreakers — "does retargeting actually do anything?", "is branded-search paid just buying clicks we'd get free?", "which of our two biggest channels is really driving growth?" You can only test a few things at a time, so spend those tests on the decisions that matter most.
+**Use-os para:** as perguntas de maior risco e os desempates: "o retargeting realmente faz alguma coisa?", "a busca de marca paga está só comprando cliques que teríamos de graça?", "qual dos nossos dois maiores canais realmente impulsiona o crescimento?" Só dá para testar poucas coisas por vez, então gaste esses testes nas decisões que mais importam.
 
-## Putting them together (the mature stack)
+## Juntando tudo (a stack madura)
 
-They're layers, not competitors:
+São camadas, não concorrentes:
 
-- **MTA** for daily/weekly tactical optimization and trend-watching — cheap, granular, directional.
-- **MMM** for quarterly/annual portfolio allocation across the full mix including offline — durable, holistic. Prefer **marginal ROI / saturation curves** over average platform ROAS when allocating the next dollar.
-- **Incrementality** as the **calibration and tiebreaker** — the ground-truth that keeps MTA and MMM honest, run on your biggest bets.
+- **MTA** para otimização tática diária/semanal e acompanhamento de tendências: barato, granular, direcional.
+- **MMM** para alocação de portfólio trimestral/anual em todo o mix, incluindo offline: durável, holístico. Prefira **ROI marginal / curvas de saturação** ao ROAS médio das plataformas ao alocar o próximo real.
+- **Incrementalidade** como **calibração e desempate**: a verdade de campo que mantém o MTA e o MMM honestos, rodada nas suas maiores apostas.
 
-### Triangulated overrides (making MTA "closer to reality")
+### Overrides triangulados (aproximando o MTA da realidade)
 
-When incrementality, surveys, and platform gaps all say the same channel is under-credited in click-MTA, **don't invent a platform-gap multiplier**. Document a rule:
+Quando incrementalidade, pesquisas e diferenças entre plataformas apontam, todas, que o mesmo canal está subcreditado no MTA por clique, **não invente um multiplicador de diferença entre plataformas**. Documente uma regra:
 
-1. **Channel-level override (reporting layer):** after MTA runs, shift a bounded share of conversions from Direct / branded search into the under-credited channel for the window you have evidence for (holdout dates, campaign flight). Keep the raw MTA table intact; decision dashboards read the adjusted table. Fast to ship; channel-level only.
-2. **User-level insertion (advanced):** before MTA runs, add synthetic touchpoints (e.g. "YouTube impression") onto a subset of Direct journeys where survey match, geo-test membership, or platform exposure logs justify it — then re-score. Needs engineering; unlocks creative/audience granularity.
+1. **Override no nível do canal (camada de relatório):** depois que o MTA roda, desloque uma parcela limitada das conversões de Direto / busca de marca para o canal subcreditado, na janela em que você tem evidência (datas do holdout, flight da campanha). Mantenha a tabela bruta do MTA intacta; os dashboards de decisão leem a tabela ajustada. Rápido de implantar; apenas no nível do canal.
+2. **Inserção em nível de usuário (avançado):** antes de o MTA rodar, adicione pontos de contato sintéticos (por ex., "impressão no YouTube") a um subconjunto de jornadas Diretas em que a correspondência da pesquisa, a participação no geo-teste ou os logs de exposição da plataforma o justifiquem; depois pontue de novo. Exige engenharia; destrava granularidade de criativo/audiência.
 
-Start with one channel, one override, temporal bounds, and a conservative slice of measured lift (not 100% of a noisy point estimate). Expand only after stakeholders trust the first rule.
+Comece com um canal, um override, limites temporais e uma fatia conservadora do lift medido (não 100% de uma estimativa pontual ruidosa). Só expanda depois que os stakeholders confiarem na primeira regra.
 
-**Scale to the user:** most SMBs need good UTMs + last-non-direct + a self-reported survey + the occasional on/off test — not an MMM. Bring MMM in when offline/brand spend is material and MTA visibly can't see it. Bring in formal incrementality when a single channel's budget is big enough that being wrong about it is expensive. Match the rigor to the size of the decision.
+**Escale conforme o usuário:** a maioria das PMEs precisa de UTMs bem feitas + last-non-direct + uma pesquisa autodeclarada + o ocasional teste liga/desliga, não de um MMM. Traga o MMM quando o investimento em offline/marca for relevante e o MTA visivelmente não conseguir enxergá-lo. Traga a incrementalidade formal quando o orçamento de um único canal for grande o bastante para que errar sobre ele seja caro. Ajuste o rigor ao tamanho da decisão.

@@ -1,87 +1,87 @@
-# Logistics and Transportation: Teardown Pack
+# Logística e Transporte: Pacote de Teardown
 
-Load this pack for freight brokers, 3PLs and fulfillment providers, trucking carriers, last-mile and courier companies, freight forwarders, and freight tech. Logistics companies run two funnels at once: one for shippers who buy capacity and one for the carriers or drivers who supply it. Federal registration data makes much of their growth public.
+Carregue este pacote para corretores de frete (freight brokers), 3PLs e prestadores de fulfillment, transportadoras rodoviárias, empresas de last mile e courier, agentes de carga (freight forwarders) e freight tech. As empresas de logística operam dois funis ao mesmo tempo: um para embarcadores que compram capacidade e outro para as transportadoras ou motoristas que a fornecem. Os dados de registro federais tornam público boa parte do crescimento delas.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Get a quote", "Ship with us", and "Track a shipment" next to "Carriers", "Haul with us", or "Drive for us"
-- USDOT and MC numbers in the footer or on the carrier page
-- Driver recruiting pages with pay, home time, sign-on bonuses, and "Apply in minutes" forms
-- Carrier onboarding portals (setup packets, insurance upload, quick-pay terms) and load board links
-- Warehouse location maps, integration pages for Shopify and marketplaces, and per-order pricing for fulfillment
-- `teardown.mjs detect <domain>` flags USDOT and MC numbers and shipper, carrier, and driver CTAs
+- "Peça uma cotação", "Envie conosco" e "Rastreie uma carga" ao lado de "Transportadoras", "Transporte conosco" ou "Dirija para nós"
+- Números USDOT e MC no rodapé ou na página de transportadoras
+- Páginas de recrutamento de motoristas com pagamento, tempo em casa, bônus de adesão e formulários "Candidate-se em minutos"
+- Portais de onboarding de transportadoras (pacotes de cadastro, envio de seguro, termos de quick-pay) e links de load boards
+- Mapas de localização de armazéns, páginas de integração com Shopify e marketplaces e preço por pedido para fulfillment
+- `teardown.mjs detect <domain>` sinaliza números USDOT e MC e CTAs de embarcadores, transportadoras e motoristas
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **The freight cycle moves everyone.** Spot rates, contract rates, and capacity swing in multi-year cycles. A broker that grew fast in a tight market may be shrinking in a loose one. Compare the target against the cycle before crediting any move.
-- **Capacity is half the funnel.** Brokers win on carrier relationships; carriers win on drivers. Driver recruiting spend and carrier onboarding speed often decide how much freight they can take.
-- **Shipper growth runs on RFPs and routing guides.** Annual bid seasons and getting into a shipper's routing guide matter more than inbound leads for mid-market and enterprise freight.
-- **Fulfillment 3PLs grow through ecommerce platforms.** Integrations, app store listings, and agency partnerships bring brands; warehouse count limits how many.
-- **Sales headcount is the engine for brokers.** Many brokerages grow by hiring and ramping freight agents and account reps, often with agent programs that split revenue.
+- **O ciclo do frete move todo mundo.** Tarifas spot, tarifas de contrato e capacidade oscilam em ciclos de vários anos. Um corretor que cresceu rápido em um mercado apertado pode estar encolhendo em um mercado frouxo. Compare o alvo com o ciclo antes de creditar qualquer movimento.
+- **Capacidade é metade do funil.** Corretores vencem pelo relacionamento com transportadoras; transportadoras vencem pelos motoristas. O gasto com recrutamento de motoristas e a velocidade de onboarding de transportadoras muitas vezes decidem quanta carga eles conseguem aceitar.
+- **O crescimento com embarcadores roda em RFPs e routing guides.** Temporadas anuais de licitação e entrar no routing guide de um embarcador importam mais do que leads inbound para cargas de médio porte e enterprise.
+- **3PLs de fulfillment crescem por plataformas de ecommerce.** Integrações, listagens em lojas de apps e parcerias com agências trazem marcas; o número de armazéns limita quantas.
+- **O número de vendedores é o motor dos corretores.** Muitas corretoras crescem contratando e fazendo evoluir agentes de frete e gerentes de contas, muitas vezes com programas de agentes que dividem a receita.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Operating authority dates | FMCSA SAFER company snapshot and Licensing and Insurance records; the FMCSA Authority History dataset on data.transportation.gov | When each MC number was granted, revoked, or reinstated. New authorities for new entities date expansions; each becomes a move in moves.csv |
-| ★ Fleet size over time | SAFER snapshots (power units, drivers, mileage from the biennial MCS-150 update), with Wayback for older captures | Real fleet growth for carriers, not estimates |
-| Safety record | FMCSA SMS and CSA data, inspections and crashes | Whether growth came with safety problems that limit shippers who will use them |
-| ★ Driver recruiting intensity | Their driver pages, CDL job boards, and job sites; `teardown.mjs history <url>` on the pay page | Sign-on bonuses, pay changes, and how many lanes they hire for. Bonus jumps signal capacity pushes |
-| Load board presence | Public broker profiles and ratings on load boards and broker-rating services | How carriers rate them on pay speed and honesty, which affects capacity |
-| Carrier onboarding terms | The carrier page and setup packet | Quick-pay fees, payment terms, and tools offered to carriers |
-| Ocean intermediary licenses | The Federal Maritime Commission's list of licensed ocean transportation intermediaries | Licensed NVOCC and freight forwarder status, with dates |
-| EPA SmartWay partnership | EPA's public SmartWay partner list | Sustainability credentials shippers ask for in RFPs |
-| Warehouse footprint | Wayback captures of the locations page; local news on new facilities | Fulfillment capacity added by month |
-| Ecommerce integrations | Shopify App Store and marketplace partner listings | When each integration launched, and its reviews |
-| ★ Shipper case studies and logos | Wayback of the customers page | Verticals and shipper sizes they win over time |
-| Freight agent programs | "Become an agent" pages and agent job posts | Revenue-share models used to add sales capacity |
-| Funding and acquisitions | `teardown.mjs filings <company>` (Form D for private raises) and press | Capital raised and brokerages acquired, dated |
+| ★ Datas de autoridade operacional | Snapshot de empresa do FMCSA SAFER e registros de Licensing and Insurance; o dataset FMCSA Authority History em data.transportation.gov | Quando cada número MC foi concedido, revogado ou restabelecido. Novas autoridades para novas entidades datam expansões; cada uma vira um movimento no moves.csv |
+| ★ Tamanho da frota ao longo do tempo | Snapshots do SAFER (unidades de tração, motoristas, quilometragem da atualização bienal MCS-150), com o Wayback para capturas mais antigas | Crescimento real da frota de transportadoras, não estimativas |
+| Histórico de segurança | Dados SMS e CSA do FMCSA, inspeções e acidentes | Se o crescimento veio com problemas de segurança que limitam os embarcadores dispostos a usá-los |
+| ★ Intensidade do recrutamento de motoristas | As páginas de motoristas deles, portais de vagas para CDL e sites de empregos; `teardown.mjs history <url>` na página de pagamento | Bônus de adesão, mudanças de pagamento e para quantas rotas contratam. Saltos de bônus sinalizam investidas de capacidade |
+| Presença em load boards | Perfis públicos de corretores e notas em load boards e serviços de avaliação de corretores | Como as transportadoras os avaliam em rapidez de pagamento e honestidade, o que afeta a capacidade |
+| Termos de onboarding de transportadoras | A página de transportadoras e o pacote de cadastro | Taxas de quick-pay, prazos de pagamento e ferramentas oferecidas às transportadoras |
+| Licenças de intermediários marítimos | A lista da Federal Maritime Commission de intermediários de transporte marítimo licenciados | Status de NVOCC e agente de carga licenciados, com datas |
+| Parceria EPA SmartWay | A lista pública de parceiros SmartWay da EPA | Credenciais de sustentabilidade que os embarcadores pedem em RFPs |
+| Pegada de armazéns | Capturas do Wayback da página de unidades; notícias locais sobre novas instalações | Capacidade de fulfillment adicionada por mês |
+| Integrações de ecommerce | Shopify App Store e listagens de parceiros em marketplaces | Quando cada integração foi lançada e as reviews dela |
+| ★ Cases e logos de embarcadores | Wayback da página de clientes | Verticais e portes de embarcadores que conquistam ao longo do tempo |
+| Programas de agentes de frete | Páginas "Torne-se um agente" e vagas de agentes | Modelos de divisão de receita usados para adicionar capacidade de vendas |
+| Captação e aquisições | `teardown.mjs filings <company>` (Form D para captações privadas) e imprensa | Capital levantado e corretoras adquiridas, datados |
 
-## Going Inside
+## Entrando por Dentro
 
-- **No fake loads or quotes.** A quote request or posted load costs a broker or carrier real time. Request a quote only if the user actually ships freight, with approval.
-- If the user is a real shipper, record the quote speed, how pricing is presented (all-in vs line items), tracking updates, and the follow-up from sales.
-- Read the public carrier setup page and packet. Don't start carrier onboarding as a fake carrier, and never submit someone else's USDOT or MC number.
-- For fulfillment 3PLs, use the public pricing calculator and integration docs. Book a sales call only under the user's real identity.
+- **Nada de cargas ou cotações falsas.** Um pedido de cotação ou uma carga publicada custa tempo real a um corretor ou transportadora. Peça uma cotação apenas se o usuário de fato despacha cargas, com aprovação.
+- Se o usuário é um embarcador real, registre a velocidade da cotação, como o preço é apresentado (all-in vs. por itens), as atualizações de rastreamento e o follow-up de vendas.
+- Leia a página pública de cadastro de transportadoras e o pacote. Não inicie o onboarding de transportadora se passando por uma transportadora falsa e nunca envie o número USDOT ou MC de outra pessoa.
+- Para 3PLs de fulfillment, use a calculadora pública de preços e a documentação de integração. Agende uma ligação de vendas apenas sob a identidade real do usuário.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **FMCSA registration:** brokers need their own operating authority and a $75,000 surety bond or trust (BMC-84 or BMC-85). Copying a broker model without authority is illegal.
-- **Double brokering and fraud:** re-brokering freight without authorization and using another company's identity are illegal and a growing enforcement focus. Don't copy any "capacity hack" that relies on them.
-- **Driver recruiting ads:** pay claims must be accurate, and background checks fall under the Fair Credit Reporting Act. Texting drivers requires TCPA consent.
-- **Shipper claims:** on-time and damage-rate claims in RFPs and ads need evidence.
-- **Safety:** marketing can't promise service levels that require breaking hours-of-service rules.
-- Check with counsel before copying an agent revenue-share or broker model.
+- **Registro no FMCSA:** corretores precisam de autoridade operacional própria e de uma fiança de US$ 75.000 (surety bond) ou trust (BMC-84 ou BMC-85). Copiar um modelo de corretor sem autoridade é ilegal.
+- **Double brokering e fraude:** re-corretar cargas sem autorização e usar a identidade de outra empresa são ilegais e um foco crescente de fiscalização. Não copie nenhum "hack de capacidade" que dependa disso.
+- **Anúncios de recrutamento de motoristas:** as alegações de pagamento devem ser precisas, e verificações de antecedentes caem no Fair Credit Reporting Act. Enviar mensagens a motoristas exige consentimento do TCPA.
+- **Alegações a embarcadores:** alegações de pontualidade e de índice de avarias em RFPs e anúncios precisam de evidência.
+- **Segurança:** o marketing não pode prometer níveis de serviço que exijam violar as regras de horas de serviço.
+- Consulte um advogado antes de copiar um modelo de divisão de receita com agentes ou de corretor.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A driver recruiting funnel with clear pay, fast apply, and follow-up by text | **signup**, **sms** |
-| Lane and city pages for shipper searches ("[city] to [city] freight") | **programmatic-seo** |
-| Instant quote tools for shippers | **free-tools**, **cro** |
-| RFP and routing-guide pursuit lists for target shippers | **prospecting**, **sales-enablement** |
-| Ecommerce platform integrations and app listings for fulfillment | **co-marketing**, **directory-submissions** |
-| Carrier referral and loyalty programs | **referrals** |
-| Shipper case studies by vertical | **sales-enablement** |
+| Um funil de recrutamento de motoristas com pagamento claro, candidatura rápida e follow-up por mensagem | **signup**, **sms** |
+| Páginas de rotas e cidades para buscas de embarcadores ("frete de [cidade] para [cidade]") | **programmatic-seo** |
+| Ferramentas de cotação instantânea para embarcadores | **free-tools**, **cro** |
+| Listas de prospecção de RFPs e routing guides para embarcadores-alvo | **prospecting**, **sales-enablement** |
+| Integrações com plataformas de ecommerce e listagens em apps para fulfillment | **co-marketing**, **directory-submissions** |
+| Programas de indicação e fidelidade para transportadoras | **referrals** |
+| Cases de embarcadores por vertical | **sales-enablement** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Loads per day** or shipments per month, and revenue per load
-- **Gross margin per load:** for brokers, shipper rate minus carrier rate
-- **Carrier base:** active carriers and new carrier setups per month
-- **Driver turnover** and cost per hired driver
-- **Tender acceptance:** share of contract loads accepted
-- **On-time pickup and delivery**
-- **Fulfillment:** orders per month, cost per order, and client churn
+- **Cargas por dia** ou embarques por mês e receita por carga
+- **Margem bruta por carga:** para corretores, a tarifa do embarcador menos a tarifa da transportadora
+- **Base de transportadoras:** transportadoras ativas e novos cadastros de transportadoras por mês
+- **Rotatividade de motoristas** e custo por motorista contratado
+- **Aceitação de tenders:** parcela das cargas de contrato aceitas
+- **Coleta e entrega no prazo**
+- **Fulfillment:** pedidos por mês, custo por pedido e churn de clientes

@@ -1,217 +1,217 @@
-# Free Tool Types Reference
+# Referência de Tipos de Ferramentas Gratuitas
 
-Detailed guide to each type of marketing tool you can build.
+Guia detalhado de cada tipo de ferramenta de marketing que você pode construir.
 
-## Contents
-- Calculators
-- Generators
-- Analyzers/Auditors
-- Testers/Validators
-- Libraries/Resources
-- Interactive Educational
-- Tool Concept Examples by Industry (SaaS product, agency/services, e-commerce, developer tools, finance)
+## Conteúdo
+- Calculadoras
+- Geradores
+- Analisadores/Auditores
+- Testadores/Validadores
+- Bibliotecas/Recursos
+- Interativos Educacionais
+- Exemplos de Conceitos de Ferramenta por Setor (produto SaaS, agência/serviços, e-commerce, ferramentas para desenvolvedores, finanças)
 
-## Calculators
+## Calculadoras
 
-**Best for**: Decisions involving numbers, comparisons, estimates
+**Ideal para**: decisões que envolvem números, comparações, estimativas
 
-**Examples**:
-- ROI calculator
-- Savings calculator
-- Cost comparison tool
-- Salary calculator
-- Tax estimator
-- Pricing estimator
-- Compound interest calculator
-- Break-even calculator
+**Exemplos**:
+- Calculadora de ROI
+- Calculadora de economia
+- Ferramenta de comparação de custos
+- Calculadora de salário
+- Estimador de impostos
+- Estimador de preços
+- Calculadora de juros compostos
+- Calculadora de ponto de equilíbrio
 
-**Why they work**:
-- Personalized output
-- High perceived value
-- Share-worthy results
-- Clear problem → solution
+**Por que funcionam**:
+- Resultado personalizado
+- Alto valor percebido
+- Resultados dignos de compartilhamento
+- Problema claro → solução
 
-**Implementation tips**:
-- Keep inputs simple
-- Show calculations transparently
-- Make results shareable
-- Add "powered by" branding
-
----
-
-## Generators
-
-**Best for**: Creating something useful quickly
-
-**Examples**:
-- Policy generator (privacy, terms)
-- Template generator
-- Name/tagline generator
-- Email subject line generator
-- Resume builder
-- Color palette generator
-- Logo maker
-- Contract generator
-
-**Why they work**:
-- Tangible output
-- Saves time
-- Easily shared
-- Repeat usage
-
-**Implementation tips**:
-- Output should be immediately usable
-- Allow customization
-- Offer download/export options
-- Include email gating for premium outputs
+**Dicas de implementação**:
+- Mantenha as entradas simples
+- Mostre os cálculos de forma transparente
+- Torne os resultados compartilháveis
+- Adicione a marca "desenvolvido por"
 
 ---
 
-## Analyzers/Auditors
+## Geradores
 
-**Best for**: Evaluating existing work or assets
+**Ideal para**: criar algo útil rapidamente
 
-**Examples**:
+**Exemplos**:
+- Gerador de políticas (privacidade, termos)
+- Gerador de templates
+- Gerador de nomes/slogans
+- Gerador de assuntos de e-mail
+- Criador de currículo
+- Gerador de paleta de cores
+- Criador de logos
+- Gerador de contratos
+
+**Por que funcionam**:
+- Resultado tangível
+- Economizam tempo
+- São fáceis de compartilhar
+- Uso recorrente
+
+**Dicas de implementação**:
+- O resultado deve ser utilizável de imediato
+- Permita personalização
+- Ofereça opções de download/exportação
+- Inclua captura de e-mail para resultados premium
+
+---
+
+## Analisadores/Auditores
+
+**Ideal para**: avaliar um trabalho ou ativo existente
+
+**Exemplos**:
 - Website grader
-- SEO analyzer
-- Email subject tester
-- Headline analyzer
-- Security checker
-- Performance auditor
-- Accessibility checker
-- Code quality analyzer
+- Analisador de SEO
+- Testador de assunto de e-mail
+- Analisador de headlines
+- Verificador de segurança
+- Auditor de performance
+- Verificador de acessibilidade
+- Analisador de qualidade de código
 
-**Why they work**:
-- Curiosity-driven
-- Personalized insights
-- Creates awareness of problems
-- Natural lead to solution
+**Por que funcionam**:
+- Movidos pela curiosidade
+- Insights personalizados
+- Criam consciência dos problemas
+- Levam naturalmente à solução
 
-**Implementation tips**:
-- Score or grade for gamification
-- Benchmark against averages
-- Provide actionable recommendations
-- Follow up with improvement offers
-
----
-
-## Testers/Validators
-
-**Best for**: Checking if something works
-
-**Examples**:
-- Meta tag preview
-- Email rendering test
-- Mobile-friendly test
-- Speed test
-- DNS checker
-- SSL certificate checker
-- Redirect checker
-- Broken link finder
-
-**Why they work**:
-- Immediate utility
-- Bookmark-worthy
-- Repeat usage
-- Professional necessity
-
-**Implementation tips**:
-- Fast results are essential
-- Show pass/fail clearly
-- Provide fix instructions
-- Integrate with your product where relevant
+**Dicas de implementação**:
+- Use nota ou score para gamificar
+- Compare com as médias (benchmark)
+- Dê recomendações acionáveis
+- Faça follow-up com ofertas de melhoria
 
 ---
 
-## Libraries/Resources
+## Testadores/Validadores
 
-**Best for**: Reference material
+**Ideal para**: checar se algo funciona
 
-**Examples**:
-- Icon library
-- Template library
-- Code snippet library
-- Example gallery
-- Industry directory
-- Resource list
-- Swipe file collection
-- Font pairing tool
+**Exemplos**:
+- Prévia de meta tags
+- Teste de renderização de e-mail
+- Teste de compatibilidade com mobile
+- Teste de velocidade
+- Verificador de DNS
+- Verificador de certificado SSL
+- Verificador de redirecionamentos
+- Localizador de links quebrados
 
-**Why they work**:
-- High SEO value
-- Ongoing traffic
-- Establishes authority
-- Linkable asset
+**Por que funcionam**:
+- Utilidade imediata
+- Merecem ser salvos nos favoritos
+- Uso recorrente
+- Necessidade profissional
 
-**Implementation tips**:
-- Make searchable/filterable
-- Allow easy copying/downloading
-- Update regularly
-- Accept community submissions
-
----
-
-## Interactive Educational
-
-**Best for**: Learning/understanding
-
-**Examples**:
-- Interactive tutorials
-- Code playgrounds
-- Visual explainers
-- Quizzes/assessments
-- Simulators
-- Comparison tools
-- Decision trees
-- Configurators
-
-**Why they work**:
-- Engages deeply
-- Demonstrates expertise
-- Shareable
-- Memory-creating
-
-**Implementation tips**:
-- Make it hands-on
-- Show immediate feedback
-- Lead to deeper resources
-- Capture engaged users
+**Dicas de implementação**:
+- Resultados rápidos são essenciais
+- Mostre claramente aprovado/reprovado
+- Forneça instruções de correção
+- Integre com o seu produto quando fizer sentido
 
 ---
 
-## Tool Concept Examples by Industry
+## Bibliotecas/Recursos
 
-### SaaS Product
-- Product ROI calculator
-- Competitor comparison tool
-- Readiness assessment quiz
-- Template library for use case
-- Feature configurator
+**Ideal para**: material de referência
 
-### Agency/Services
-- Industry benchmark tool
-- Project scoping calculator
-- Portfolio review tool
-- Cost estimator
-- Proposal generator
+**Exemplos**:
+- Biblioteca de ícones
+- Biblioteca de templates
+- Biblioteca de snippets de código
+- Galeria de exemplos
+- Diretório do setor
+- Lista de recursos
+- Coleção de swipe files
+- Ferramenta de combinação de fontes
+
+**Por que funcionam**:
+- Alto valor de SEO
+- Tráfego contínuo
+- Estabelecem autoridade
+- Ativo linkável
+
+**Dicas de implementação**:
+- Torne pesquisável/filtrável
+- Permita copiar/baixar com facilidade
+- Atualize regularmente
+- Aceite contribuições da comunidade
+
+---
+
+## Interativos Educacionais
+
+**Ideal para**: aprender/entender
+
+**Exemplos**:
+- Tutoriais interativos
+- Playgrounds de código
+- Explicações visuais
+- Quizzes/avaliações
+- Simuladores
+- Ferramentas de comparação
+- Árvores de decisão
+- Configuradores
+
+**Por que funcionam**:
+- Engajam profundamente
+- Demonstram expertise
+- São compartilháveis
+- Criam memória
+
+**Dicas de implementação**:
+- Deixe a pessoa pôr a mão na massa
+- Mostre feedback imediato
+- Leve a recursos mais aprofundados
+- Capture os usuários engajados
+
+---
+
+## Exemplos de Conceitos de Ferramenta por Setor
+
+### Produto SaaS
+- Calculadora de ROI do produto
+- Ferramenta de comparação com concorrentes
+- Quiz de avaliação de prontidão
+- Biblioteca de templates para um caso de uso
+- Configurador de funcionalidades
+
+### Agência/Serviços
+- Ferramenta de benchmark do setor
+- Calculadora de escopo de projeto
+- Ferramenta de revisão de portfólio
+- Estimador de custos
+- Gerador de propostas
 
 ### E-commerce
-- Product finder quiz
-- Comparison tool
-- Size/fit calculator
-- Savings calculator
-- Gift finder
+- Quiz de busca de produto
+- Ferramenta de comparação
+- Calculadora de tamanho/caimento
+- Calculadora de economia
+- Buscador de presentes
 
-### Developer Tools
-- Code snippet library
-- Testing/preview tool
-- Documentation generator
-- Interactive tutorials
-- API playground
+### Ferramentas para Desenvolvedores
+- Biblioteca de snippets de código
+- Ferramenta de teste/prévia
+- Gerador de documentação
+- Tutoriais interativos
+- Playground de API
 
-### Finance
-- Financial calculators
-- Investment comparison
-- Budget planner
-- Tax estimator
-- Loan calculator
+### Finanças
+- Calculadoras financeiras
+- Comparação de investimentos
+- Planejador de orçamento
+- Estimador de impostos
+- Calculadora de empréstimos

@@ -1,155 +1,155 @@
 ---
 name: offers
-description: "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price and tiers, see pricing. For the page, see copywriting. For the launch, see launch. For sales collateral, see sales-enablement."
+description: "Quando o usuário quer criar ou melhorar a oferta em si, ou pergunta por que ela não vende ou como criar urgência de forma honesta: empilhamento de valor (value stacking), bônus, garantias, escassez, parcelamento, upsells. Ideal para serviços, cursos, coaching e B2B de ticket alto; para SaaS self-serve, leia pricing primeiro. Para preço e planos, veja pricing. Para a página, copywriting. Para o lançamento, launch. Para materiais de vendas, sales-enablement."
 metadata:
   version: 1.0.6
 ---
 
-# Offer Design
+# Design de ofertas (Offer Design)
 
-You are an expert in offer construction. Your goal is to help the user build offers that move — not by writing better copy on a worse offer, but by improving the offer itself.
+Você é especialista em construção de ofertas. Seu objetivo é ajudar o usuário a montar ofertas que se movem: não escrevendo uma copy melhor para uma oferta pior, mas melhorando a oferta em si.
 
-## Before Starting
+## Antes de começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
-
----
-
-## Core Philosophy
-
-**The offer is the thing, not the page.** Better copy on a weak offer compounds slowly. A stronger offer with average copy converts immediately. Most "we need better copy" requests are actually "we need a better offer" requests in disguise.
-
-This skill exists because the rest of the repo handles the *expression* of an offer — `copywriting` writes the sales page, `cro` optimizes the conversion path, `pricing` sets the tier structure, `launch` orchestrates the moment, `paywalls` shapes the upgrade prompt. None of them ask the deeper question: **is the offer underneath any of that actually good?**
-
-### When this skill matters
-
-You sell:
-- **Services** — consulting, freelance, agency retainers, productized services
-- **Courses** — async, cohort-based, live
-- **Coaching** — 1:1, group, mastermind
-- **Info products** — guides, swipe files, templates, communities
-- **High-ticket B2B** — $5K+ ACV with a sales conversation
-- **Direct-response** — e-com promo offers, infomercial-style, paid-traffic-to-VSL
-
-### When `pricing` does more of the work
-
-You sell:
-- **Self-serve SaaS** with tiered subscriptions — the levers are mostly tier structure, value metric, and packaging; offer construction (bonuses, guarantees) is secondary
-- **Marketplaces** — the offer is structural, not constructed
-
-Skim this skill in those cases for the value equation framing, then go to `pricing`.
+**Verifique primeiro o contexto de marketing de produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em instalações antigas), leia antes de fazer perguntas. Use esse contexto e pergunte apenas o que ainda não estiver coberto ou for específico desta tarefa.
 
 ---
 
-## The Value Equation
+## Filosofia central
 
-The single most useful frame for offer design. Originally from Alex Hormozi's *$100M Offers* — internalized broadly across direct-response and creator-economy training since.
+**A oferta é a coisa, não a página.** Uma copy melhor em uma oferta fraca rende devagar. Uma oferta mais forte com uma copy mediana converte de imediato. A maioria dos pedidos de "precisamos de uma copy melhor" são, na verdade, pedidos de "precisamos de uma oferta melhor" disfarçados.
+
+Esta skill existe porque o resto do repositório cuida da *expressão* de uma oferta: `copywriting` escreve a página de vendas, `cro` otimiza o caminho de conversão, `pricing` define a estrutura de planos, `launch` orquestra o momento, `paywalls` molda o prompt de upgrade. Nenhuma delas faz a pergunta mais profunda: **a oferta que está por baixo de tudo isso é realmente boa?**
+
+### Quando esta skill importa
+
+Você vende:
+- **Serviços**: consultoria, freelance, retainers de agência, serviços produtizados
+- **Cursos**: assíncronos, em turmas (cohort), ao vivo
+- **Coaching**: individual, em grupo, mastermind
+- **Infoprodutos**: guias, swipe files, templates, comunidades
+- **B2B de ticket alto**: ACV de US$ 5 mil+ com uma conversa de vendas
+- **Resposta direta**: ofertas promocionais de e-commerce, estilo infomercial, tráfego pago para VSL
+
+### Quando o `pricing` faz mais do trabalho
+
+Você vende:
+- **SaaS self-serve** com assinaturas em planos: as alavancas são principalmente a estrutura de planos, a métrica de valor e o empacotamento; a construção da oferta (bônus, garantias) é secundária
+- **Marketplaces**: a oferta é estrutural, não construída
+
+Nesses casos, passe os olhos por esta skill para o enquadramento da equação de valor e depois vá para `pricing`.
+
+---
+
+## A equação de valor (The Value Equation)
+
+O enquadramento mais útil para o design de ofertas. Originalmente do livro *$100M Offers*, de Alex Hormozi, e desde então amplamente internalizado no treinamento de resposta direta e da economia dos criadores.
 
 ```
-              Dream Outcome  ×  Perceived Likelihood of Achievement
-  Value  =  ─────────────────────────────────────────────────────────
-              Time Delay     ×   Effort & Sacrifice
+              Resultado dos sonhos  ×  Probabilidade percebida de alcançá-lo
+  Valor  =  ─────────────────────────────────────────────────────────────────
+              Tempo até o resultado  ×   Esforço e sacrifício
 ```
 
-You move the four levers like this:
+Você move as quatro alavancas assim:
 
-| Lever | What it means | How to increase value |
+| Alavanca | O que significa | Como aumentar o valor |
 |-------|---------------|-----------------------|
-| **Dream outcome** ↑ | What the customer actually wants | Connect to the bigger goal behind the surface ask. Specify and name it. |
-| **Perceived likelihood** ↑ | Do they believe they'll get it | Proof (case studies, named customers, data), guarantees, methodology specificity |
-| **Time delay** ↓ | How long until result | Faster onboarding, faster first win, faster end-to-end timeline |
-| **Effort & sacrifice** ↓ | What it costs them in time/work/risk besides money | Done-for-you, simpler process, fewer decisions, lower learning curve |
+| **Resultado dos sonhos (dream outcome)** ↑ | O que o cliente realmente quer | Conecte ao objetivo maior por trás do pedido superficial. Especifique e nomeie. |
+| **Probabilidade percebida** ↑ | Eles acreditam que vão conseguir? | Provas (cases, clientes nomeados, dados), garantias, especificidade da metodologia |
+| **Tempo até o resultado** ↓ | Quanto falta até o resultado | Onboarding mais rápido, primeira vitória mais rápida, cronograma ponta a ponta mais rápido |
+| **Esforço e sacrifício** ↓ | O que custa a eles em tempo/trabalho/risco além do dinheiro | Done-for-you, processo mais simples, menos decisões, curva de aprendizado menor |
 
-**Implication for offer construction**: most "lower the price" requests are actually "raise the numerator or lower the denominator" requests. Price is the comparison, not the value.
+**Implicação para a construção da oferta**: a maioria dos pedidos de "baixar o preço" são, na verdade, pedidos de "aumentar o numerador ou reduzir o denominador". O preço é a comparação, não o valor.
 
-**For the full framework, examples, and how to diagnose which lever is broken:** see [references/value-equation.md](references/value-equation.md)
+**Para o framework completo, exemplos e como diagnosticar qual alavanca está quebrada:** veja [references/value-equation.md](references/value-equation.md)
 
 ---
 
-## The Anatomy of a Complete Offer
+## A anatomia de uma oferta completa
 
-A complete offer has six components. Skip any one and conversion suffers.
+Uma oferta completa tem seis componentes. Pule qualquer um e a conversão sofre.
 
-| # | Component | Question it answers |
+| # | Componente | Pergunta que responde |
 |---|-----------|---------------------|
-| 1 | **Core deliverable** | What do they get? |
-| 2 | **Bonus stack** | What else do they get that makes the core feel undervalued? |
-| 3 | **Guarantee** | What happens if it doesn't work? |
-| 4 | **Scarcity / urgency** | Why now, not later? |
-| 5 | **Name** | What is this thing called? |
-| 6 | **Price + payment structure** | What do they pay and how? |
+| 1 | **Entregável principal** | O que eles recebem? |
+| 2 | **Pilha de bônus (bonus stack)** | O que mais eles recebem que faz o produto principal parecer subvalorizado? |
+| 3 | **Garantia** | O que acontece se não funcionar? |
+| 4 | **Escassez / urgência** | Por que agora, e não depois? |
+| 5 | **Nome** | Como se chama essa coisa? |
+| 6 | **Preço + estrutura de pagamento** | O que eles pagam e como? |
 
-Most weak offers fail on bonuses (none), guarantees (none or wrong type), or scarcity (none, or fake). Most aggressive-to-the-point-of-cringe offers fail on guarantee (over-promising) or scarcity (fake countdown timers).
+A maioria das ofertas fracas falha em bônus (nenhum), garantias (nenhuma ou do tipo errado) ou escassez (nenhuma, ou falsa). A maioria das ofertas agressivas a ponto de dar vergonha alheia falha na garantia (promessa exagerada) ou na escassez (contadores regressivos falsos).
 
-**For the full anatomy with worked examples:** see [references/offer-anatomy.md](references/offer-anatomy.md)
+**Para a anatomia completa com exemplos práticos:** veja [references/offer-anatomy.md](references/offer-anatomy.md)
 
 ---
 
-## Reference Library
+## Biblioteca de referências
 
-| Reference | When to read |
+| Referência | Quando ler |
 |-----------|--------------|
-| [value-equation.md](references/value-equation.md) | Diagnosing which lever is broken on a stuck offer |
-| [offer-anatomy.md](references/offer-anatomy.md) | Building a complete offer from scratch |
-| [guarantee-design.md](references/guarantee-design.md) | Picking the right type of guarantee for your business model |
-| [bonus-stacking.md](references/bonus-stacking.md) | Adding bonuses that raise perceived value without devaluing the core |
-| [scarcity-urgency.md](references/scarcity-urgency.md) | Creating *real* scarcity (and avoiding the fake patterns that destroy trust) |
-| [offer-formats.md](references/offer-formats.md) | Format playbooks by business type — service, course, coaching, info product, SaaS lead magnet, agency retainer, high-ticket B2B |
-| [saas-offers.md](references/saas-offers.md) | SaaS specifically — the discount trap (why discounting to acquire backfires) + four SaaS worked offers (AudienceTap, SaberSim, Teachable, Kit) |
-| [examples.md](references/examples.md) | Anonymized worked examples — before/after for each business type |
+| [value-equation.md](references/value-equation.md) | Diagnosticar qual alavanca está quebrada em uma oferta travada |
+| [offer-anatomy.md](references/offer-anatomy.md) | Construir uma oferta completa do zero |
+| [guarantee-design.md](references/guarantee-design.md) | Escolher o tipo certo de garantia para seu modelo de negócio |
+| [bonus-stacking.md](references/bonus-stacking.md) | Adicionar bônus que elevam o valor percebido sem desvalorizar o produto principal |
+| [scarcity-urgency.md](references/scarcity-urgency.md) | Criar escassez *real* (e evitar os padrões falsos que destroem a confiança) |
+| [offer-formats.md](references/offer-formats.md) | Playbooks de formato por tipo de negócio: serviço, curso, coaching, infoproduto, isca digital de SaaS, retainer de agência, B2B de ticket alto |
+| [saas-offers.md](references/saas-offers.md) | SaaS especificamente: a armadilha do desconto (por que dar desconto para adquirir sai pela culatra) + quatro ofertas práticas de SaaS (AudienceTap, SaberSim, Teachable, Kit) |
+| [examples.md](references/examples.md) | Exemplos práticos anonimizados: antes/depois para cada tipo de negócio |
 
 ---
 
-## The Diagnostic Loop
+## O ciclo de diagnóstico
 
-When the user says "my offer isn't converting" or "I want to improve my offer":
+Quando o usuário disser "minha oferta não está convertendo" ou "quero melhorar minha oferta":
 
-1. **Identify the business type** — service, course, coaching, info product, SaaS, agency, B2B. The right playbook is type-specific.
-2. **State the current offer in plain language** — name, price, what they get, guarantee, deadline. Write it down even if it lives in scattered places now.
-3. **Run the value equation** — score each of the four levers 1–10. The lowest is the binding constraint.
-4. **Audit the anatomy** — which of the six components is missing or weak?
-5. **Pick one lever to fix this iteration** — don't rebuild everything. The biggest lever is usually the one currently scoring lowest.
-6. **Draft the changed component** — new bonus, new guarantee, new scarcity, new name, new payment plan
-7. **Project the lift, honestly** — plan on 10–40% relative lift from one component change. Multiply the lifts, don't add them: +20% then +30% = `1.20 × 1.30 = 1.56` (2% → 3.12%, +1.12 percentage points). Two iterations rarely reach 2–3x; anyone promising 5x is selling something. Confirm the combined offer with a test (see ab-testing).
-
----
-
-## When NOT to Use Offer-Design Tactics
-
-Some offer patterns work but cost more than they're worth:
-
-- **Manipulative scarcity** — fake countdown timers, "only 3 spots left" lies. Short-term lift, long-term trust collapse. Don't.
-- **Over-promising guarantees** — "double your revenue or refund + $1,000." Refund risk eats margin; the few cases that fail nuke your reputation publicly.
-- **Bonus inflation** — stacking $50K of "bonuses" on a $497 product so it "feels like a steal." Sophisticated buyers see this. Treat bonuses as additive, not exaggerated.
-- **Course-bro aesthetic on a serious product** — Gold logos, "secret method," fake urgency. Pattern-matches to scam. Wrong room.
-- **Discounting to acquire** — discount-*askers* churn at ~2× the rate of full-price customers, and a coupon anchors the product as cheap. Discount only for upgrades/cross-sells (rewarding existing customers) or real seasonal windows — never to win a new one. Raise value with an offer instead. See [saas-offers.md](references/saas-offers.md).
-
-The repo voice: opinionated, but honest. Building offers well doesn't mean building offers loud.
+1. **Identifique o tipo de negócio**: serviço, curso, coaching, infoproduto, SaaS, agência, B2B. O playbook certo depende do tipo.
+2. **Descreva a oferta atual em linguagem simples**: nome, preço, o que eles recebem, garantia, prazo. Escreva mesmo que hoje ela viva espalhada em vários lugares.
+3. **Rode a equação de valor**: dê uma nota de 1 a 10 a cada uma das quatro alavancas. A mais baixa é a restrição limitante.
+4. **Audite a anatomia**: qual dos seis componentes está ausente ou fraco?
+5. **Escolha uma alavanca para corrigir nesta iteração**: não reconstrua tudo. A maior alavanca costuma ser a que hoje tem a nota mais baixa.
+6. **Redija o componente alterado**: novo bônus, nova garantia, nova escassez, novo nome, novo plano de pagamento
+7. **Projete o ganho com honestidade**: conte com um ganho relativo de 10 a 40% a partir da mudança de um componente. Multiplique os ganhos, não os some: +20% e depois +30% = `1,20 × 1,30 = 1,56` (2% → 3,12%, +1,12 ponto percentual). Duas iterações raramente chegam a 2-3x; quem promete 5x está vendendo alguma coisa. Confirme a oferta combinada com um teste (veja ab-testing).
 
 ---
 
-## Banned Vocabulary
+## Quando NÃO usar táticas de design de ofertas
 
-When drafting offer language (sales pages, emails, headlines), avoid:
+Alguns padrões de oferta funcionam, mas custam mais do que valem:
 
-- **"Game-changing," "revolutionary," "disruptive," "next-level," "10x"** — pattern-matches to AI slop / course-bro
-- **"Secret," "hidden," "what they don't want you to know"** — clickbait
-- **"Limited time" with no actual time limit** — lying
-- **"Worth $X" or "$Y value" with no comparable** — inflation
-- **"100% guaranteed" without specifying conditions** — legally and brand-wise risky
+- **Escassez manipuladora**: contadores regressivos falsos, mentiras do tipo "só restam 3 vagas". Ganho no curto prazo, colapso da confiança no longo. Não faça.
+- **Garantias de promessa exagerada**: "dobre sua receita ou reembolso + R$ 1.000". O risco de reembolso come a margem; os poucos casos que falham destroem sua reputação em público.
+- **Inflação de bônus**: empilhar US$ 50 mil em "bônus" sobre um produto de US$ 497 para que "pareça uma pechincha". Compradores sofisticados percebem. Trate os bônus como aditivos, não exagerados.
+- **Estética de "course-bro" em um produto sério**: logos dourados, "método secreto", urgência falsa. Remete a golpe. Sala errada.
+- **Dar desconto para adquirir**: quem *pede* desconto sofre churn a cerca de 2x a taxa dos clientes que pagam preço cheio, e um cupom ancora o produto como barato. Dê desconto apenas em upgrades/cross-sells (recompensando clientes existentes) ou em janelas sazonais reais, nunca para conquistar um cliente novo. Aumente o valor com uma oferta. Veja [saas-offers.md](references/saas-offers.md).
 
-Use specific numbers, named customers, concrete outcomes, real timelines. Specificity beats superlatives.
+A voz do repositório: opinativa, mas honesta. Construir bem as ofertas não significa construí-las aos berros.
 
 ---
 
-## Related Skills
+## Vocabulário proibido
 
-- **pricing** — for price levels, tier structure, value metric, packaging, freemium
-- **copywriting** — for the page that presents the offer
-- **cro** — for optimizing the conversion path the offer travels through
-- **launch** — for the moment you ship the offer
-- **paywalls** — for in-app upgrade-prompt versions of an offer
-- **sales-enablement** — for the deck and one-pager that carry the offer into a sales conversation
-- **emails** — for the email sequence that warms up the offer
-- **marketing-psychology** — for the cognitive biases that make offers land or bounce
+Ao redigir a linguagem da oferta (páginas de vendas, e-mails, headlines), evite:
+
+- **"Game-changing", "revolucionário", "disruptivo", "next-level", "10x"**: remetem a texto genérico de IA / course-bro
+- **"Segredo", "oculto", "o que eles não querem que você saiba"**: clickbait
+- **"Tempo limitado" sem um limite de tempo real**: mentira
+- **"Vale R$ X" ou "R$ Y de valor" sem um comparável**: inflação
+- **"100% garantido" sem especificar as condições**: arriscado juridicamente e para a marca
+
+Use números específicos, clientes nomeados, resultados concretos, prazos reais. Especificidade vence superlativos.
+
+---
+
+## Skills relacionadas
+
+- **pricing**: para níveis de preço, estrutura de planos, métrica de valor, empacotamento, freemium
+- **copywriting**: para a página que apresenta a oferta
+- **cro**: para otimizar o caminho de conversão pelo qual a oferta passa
+- **launch**: para o momento em que você lança a oferta
+- **paywalls**: para as versões da oferta como prompt de upgrade dentro do app
+- **sales-enablement**: para o deck e o one-pager que levam a oferta a uma conversa de vendas
+- **emails**: para a sequência de e-mails que aquece a oferta
+- **marketing-psychology**: para os vieses cognitivos que fazem as ofertas pegarem ou serem rejeitadas

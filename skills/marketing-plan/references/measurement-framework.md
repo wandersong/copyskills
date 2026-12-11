@@ -1,227 +1,227 @@
-# Measurement Framework — KPIs, North Stars, Cadence
+# Framework de Mensuração — KPIs, métricas norte e cadência
 
-Every plan needs a measurement section that tells the team how to know if the plan is working. This doc is the source for Section 13's measurement subsection.
+Todo plano precisa de uma seção de mensuração que diga ao time como saber se o plano está funcionando. Este documento é a fonte da subseção de mensuração da Seção 13.
 
-**Related docs:**
-- `growth-patterns.md` — the 3-3-2-2-2 VC growth path (3× in years 1–2, 2× in years 3–7 from $1M ARR) and which phase of SaaS growth the company is in ($0–10K / $10K–100K / $100K–1M+)
-- `budget-planning.md` — CAC calculation (blended, not paid-only) and the forecasting reality check (forecasts under $100M ARR are educated guesses, not precise predictions)
+**Documentos relacionados:**
+- `growth-patterns.md` — o caminho de crescimento de VC 3-3-2-2-2 (3× nos anos 1–2, 2× nos anos 3–7, a partir de US$ 1 milhão de ARR) e em que fase do crescimento de SaaS a empresa está (US$ 0–10 mil / US$ 10 mil–100 mil / US$ 100 mil–1 milhão+)
+- `budget-planning.md` — cálculo do CAC (combinado, não só mídia paga) e a checagem de realidade sobre previsões (previsões abaixo de US$ 100 milhões de ARR são palpites bem informados, não previsões precisas)
 
-## Contents
-- [The north-star principle](#the-north-star-principle)
-- [North-star patterns by business model](#north-star-patterns-by-business-model)
-- [Leading indicators by AARRR stage](#leading-indicators-by-aarrr-stage)
-- [Review cadence](#review-cadence)
-- [KPI target setting](#kpi-target-setting)
-- [Anchoring against the VC growth path](#anchoring-against-the-vc-growth-path)
-- [Forecasting reality check](#forecasting-reality-check)
-- [Kill criteria](#kill-criteria)
-- [Guardrail metrics](#guardrail-metrics)
-- [Data sources mapping](#data-sources-mapping)
-- [When data isn't wired](#when-data-isnt-wired)
-- [Reporting cadence + automation](#reporting-cadence--automation)
+## Conteúdo
+- [O princípio da métrica norte](#o-princípio-da-métrica-norte)
+- [Padrões de métrica norte por modelo de negócio](#padrões-de-métrica-norte-por-modelo-de-negócio)
+- [Indicadores antecedentes por estágio do AARRR](#indicadores-antecedentes-por-estágio-do-aarrr)
+- [Cadência de revisão](#cadência-de-revisão)
+- [Definição de metas de KPI](#definição-de-metas-de-kpi)
+- [Ancorando no caminho de crescimento de VC](#ancorando-no-caminho-de-crescimento-de-vc)
+- [Checagem de realidade sobre previsões](#checagem-de-realidade-sobre-previsões)
+- [Critérios de encerramento](#critérios-de-encerramento)
+- [Métricas de proteção (guardrails)](#métricas-de-proteção-guardrails)
+- [Mapeamento de fontes de dados](#mapeamento-de-fontes-de-dados)
+- [Quando os dados não estão integrados](#quando-os-dados-não-estão-integrados)
+- [Cadência de relatórios + automação](#cadência-de-relatórios--automação)
 
-## The north-star principle
+## O princípio da métrica norte
 
-A north star is one metric that captures the business-model thesis at the highest level. It should:
-- Be derivable from the funnel + revenue model
-- Move slowly enough to be a strategic compass (not whipsawed by weekly noise)
-- Trade off correctly against other metrics — improving the north star should generally improve the business
+A métrica norte é uma métrica única que captura a tese do modelo de negócio no nível mais alto. Ela deve:
+- Ser derivável do funil + modelo de receita
+- Mover-se devagar o bastante para ser uma bússola estratégica (sem ser sacudida pelo ruído semanal)
+- Fazer o trade-off correto com outras métricas — melhorar a métrica norte deve, em geral, melhorar o negócio
 
-Don't default to "ARR" or "MRR" alone. Those are outcomes, not norths. Pick something that captures the business model.
+Não adote "ARR" ou "MRR" sozinhos como padrão. São resultados, não normas. Escolha algo que capture o modelo de negócio.
 
-## North-star patterns by business model
+## Padrões de métrica norte por modelo de negócio
 
-### B2B SaaS (subscription)
-- **Net Revenue Retention (NRR)** — keeps existing customers + expansion in focus
-- Alternative: "Logo retention × expansion ARR"
-- Why: ARR alone hides churn / lets gross-add growth mask product fit problems
+### SaaS B2B (assinatura)
+- **Net Revenue Retention (NRR)** — mantém clientes existentes + expansão em foco
+- Alternativa: "Retenção de logos × ARR de expansão"
+- Por quê: o ARR sozinho esconde o churn / deixa o crescimento por novas adições mascarar problemas de product fit
 
-### D2C consumer app (subscription)
-- **Blended LTV / blended CAC** — keeps unit economics honest as paid layer scales
-- Alternative: "Day-35 paid users from cohort × LTV"
-- Why: monthly subscription metrics are volatile; cohort × LTV smooths it
+### App de consumo D2C (assinatura)
+- **LTV combinado / CAC combinado** — mantém as unit economics honestas à medida que a camada paga escala
+- Alternativa: "Usuários pagantes no dia 35 da coorte × LTV"
+- Por quê: as métricas mensais de assinatura são voláteis; coorte × LTV suaviza
 
-### Hybrid hardware + software (e.g., Quietude)
-- **Blended LTV / blended CAC across hardware + software** — captures the wedge thesis
-- Alternative: "Hardware-buyers-to-subscriber conversion × blended margin"
-- Why: hardware revenue isn't free (cost to make); subscription revenue isn't expensive to acquire if hardware funds it
+### Híbrido hardware + software (ex.: Quietude)
+- **LTV combinado / CAC combinado entre hardware + software** — captura a tese da cunha
+- Alternativa: "Conversão de compradores de hardware em assinantes × margem combinada"
+- Por quê: a receita de hardware não é de graça (custo de fabricação); a receita de assinatura não é cara de adquirir se o hardware a financia
 
-### Marketplace (two-sided)
-- **Liquidity ratio × take-rate** — captures both sides + monetization
-- Alternative: "Monthly transacting users × take-rate × repeat frequency"
-- Why: GMV alone doesn't capture whether the marketplace is becoming a habit
+### Marketplace (dois lados)
+- **Razão de liquidez × take rate** — captura os dois lados + a monetização
+- Alternativa: "Usuários transacionando por mês × take rate × frequência de recompra"
+- Por quê: o GMV sozinho não mostra se o marketplace está virando um hábito
 
-### Developer tool / open source
-- **Weekly active developers × paid-conversion** — captures both adoption and monetization
-- Alternative: "Weekly active orgs × seats per org × ARPU"
+### Ferramenta para desenvolvedores / open source
+- **Desenvolvedores ativos por semana × conversão para pago** — captura adoção e monetização
+- Alternativa: "Organizações ativas por semana × assentos por organização × ARPU"
 
-### Content / media business
-- **Daily active readers / listeners × ad revenue per session** — captures both reach and monetization
-- Alternative: "Subscriber count × retention × ARPU"
+### Negócio de conteúdo / mídia
+- **Leitores / ouvintes ativos por dia × receita de anúncio por sessão** — captura alcance e monetização
+- Alternativa: "Número de assinantes × retenção × ARPU"
 
-### Commerce (DTC, non-subscription)
-- **Repeat purchase rate × AOV × frequency** — captures monetization layered on quality of customer
-- Alternative: "Customer LTV / CAC × payback period"
+### Comércio (DTC, sem assinatura)
+- **Taxa de recompra × AOV × frequência** — captura a monetização em camadas sobre a qualidade do cliente
+- Alternativa: "LTV do cliente / CAC × prazo de payback"
 
-## Leading indicators by AARRR stage
+## Indicadores antecedentes por estágio do AARRR
 
-After the north star, every plan needs leading indicators per AARRR stage. These move faster than the north star and trigger investigations.
+Depois da métrica norte, todo plano precisa de indicadores antecedentes por estágio do AARRR. Eles se movem mais rápido que a métrica norte e disparam investigações.
 
-### Acquisition leading indicators
-- Organic visits/month, total + per pillar (SEO health)
-- App Store / Play Store visit-to-install rate (ASO health)
-- Founder-led social channel growth → email subscriber conversion (LinkedIn / X / Substack funnels)
-- Event-to-app conversion rate (event ROI)
-- Ambassador-attributed visits (referral funnel)
-- Paid CAC by channel (when paid is firing)
+### Indicadores antecedentes de Aquisição
+- Visitas orgânicas/mês, total + por pilar (saúde do SEO)
+- Taxa de visita-para-instalação na App Store / Play Store (saúde do ASO)
+- Crescimento dos canais sociais liderados pelo fundador → conversão em assinantes de e-mail (funis de LinkedIn / X / Substack)
+- Taxa de conversão de evento para app (ROI do evento)
+- Visitas atribuídas a embaixadores (funil de referral)
+- CAC pago por canal (quando a mídia paga estiver rodando)
 
-### Activation leading indicators
-- Day 1 / Day 7 / Day 35 → paid conversion rate
-- Onboarding session-completion rate
-- First key-action completion (post-signup activation event)
-- App Store conversion rate (install → trial → paid)
-- Trial → paid conversion rate
+### Indicadores antecedentes de Ativação
+- Taxa de conversão dia 1 / dia 7 / dia 35 → pago
+- Taxa de conclusão da sessão de onboarding
+- Conclusão da primeira ação-chave (evento de ativação pós-cadastro)
+- Taxa de conversão na App Store (instalação → trial → pago)
+- Taxa de conversão trial → pago
 
-### Retention leading indicators
-- Day 30 / Day 60 / Day 90 retention
-- Monthly churn rate (gross + net)
-- Lifecycle email engagement (open / click / unsubscribe by flow)
-- Hardware → app activation rate (for hybrid businesses)
-- Win-back / reactivation rate
+### Indicadores antecedentes de Retenção
+- Retenção no dia 30 / dia 60 / dia 90
+- Taxa de churn mensal (bruto + líquido)
+- Engajamento com e-mails de lifecycle (abertura / clique / descadastro por fluxo)
+- Taxa de ativação hardware → app (para negócios híbridos)
+- Taxa de win-back / reativação
 
-### Referral leading indicators
-- Ambassador-attributed new subs (via Dub or similar)
-- Share-after-value moment rate (% of users sharing)
-- Two-sided referral completion rate
-- Guides program referrals (when live)
-- NPS score (if surveyed)
+### Indicadores antecedentes de Referral
+- Novas assinaturas atribuídas a embaixadores (via Dub ou similar)
+- Taxa do momento de compartilhar-depois-do-valor (% de usuários que compartilham)
+- Taxa de conclusão de referrals de dois lados
+- Referrals do programa Guides (quando estiver no ar)
+- NPS (se houver pesquisa)
 
-### Revenue leading indicators
-- ARPU by cohort
-- Annual plan adoption %
-- Cohort LTV by source
-- Plan mix shifts
-- Eye-mask / hardware attach rate (for hybrid)
-- Expansion revenue (B2B)
+### Indicadores antecedentes de Receita
+- ARPU por coorte
+- % de adoção do plano anual
+- LTV da coorte por origem
+- Mudanças no mix de planos
+- Taxa de attach de máscara de dormir / hardware (para híbridos)
+- Receita de expansão (B2B)
 
-## Review cadence
+## Cadência de revisão
 
-The plan should specify three rhythms:
+O plano deve especificar três ritmos:
 
-### Weekly (operational sync)
-- **Who:** fCMO ↔ founder (CEO usually)
-- **Duration:** 30 min
-- **Format:** AARRR scoreboard (current vs. last week numbers across the leading indicators) + this week's ships + blockers
-- **Output:** Action items, decisions made
+### Semanal (alinhamento operacional)
+- **Quem:** fCMO ↔ fundador (geralmente o CEO)
+- **Duração:** 30 min
+- **Formato:** placar AARRR (números atuais vs. semana anterior nos indicadores antecedentes) + o que foi entregue nesta semana + bloqueios
+- **Saída:** Itens de ação, decisões tomadas
 
-### Monthly (metrics review)
-- **Who:** fCMO + founder + extended team (CXO, product lead, designer if applicable)
-- **Duration:** 60–90 min
-- **Format:** Full metrics review + comparison against quarterly KPI targets + qualitative learnings + idea bank reprioritization
-- **Output:** Possible plan adjustments, hire decisions
+### Mensal (revisão de métricas)
+- **Quem:** fCMO + fundador + time ampliado (CXO, líder de produto, designer, se aplicável)
+- **Duração:** 60–90 min
+- **Formato:** Revisão completa das métricas + comparação com as metas trimestrais de KPI + aprendizados qualitativos + repriorização do banco de ideias
+- **Saída:** Possíveis ajustes no plano, decisões de contratação
 
-### Quarterly (plan recalibration)
-- **Who:** fCMO + founders + key advisors
-- **Duration:** 2–3 hours
-- **Format:** Full plan review against 90-day and 12-month outcomes, channel-level analysis, funding-stage transition check, recalibration of next 90 days
-- **Output:** Updated plan (could be v2 / v3 document iteration)
+### Trimestral (recalibragem do plano)
+- **Quem:** fCMO + fundadores + advisors-chave
+- **Duração:** 2–3 horas
+- **Formato:** Revisão completa do plano contra os resultados de 90 dias e 12 meses, análise por canal, checagem de transição de estágio de funding, recalibragem dos próximos 90 dias
+- **Saída:** Plano atualizado (pode ser uma iteração do documento em v2 / v3)
 
-## KPI target setting
+## Definição de metas de KPI
 
-For each quarter in Section 10, the plan must include 3–5 specific KPI targets. These should be:
-- **Specific** — not "improve retention," but "Day 30 retention from 22% → 30%"
-- **Measurable** — pull from a wired data source
-- **Stretch but plausible** — based on funnel state + historical patterns
-- **Decision-triggering** — if missed, what does that mean? (Adjust strategy, kill a channel, etc.)
+Para cada trimestre da Seção 10, o plano deve incluir de 3 a 5 metas específicas de KPI. Elas devem ser:
+- **Específicas** — não "melhorar a retenção", mas "retenção no dia 30 de 22% → 30%"
+- **Mensuráveis** — extraídas de uma fonte de dados integrada
+- **Ambiciosas, mas plausíveis** — baseadas no estado do funil + padrões históricos
+- **Disparadoras de decisão** — se não forem atingidas, o que isso significa? (Ajustar a estratégia, encerrar um canal etc.)
 
-### KPI target patterns by quarter
+### Padrões de metas de KPI por trimestre
 
-**Q1 (foundation quarter):**
-- Mostly *bedrock* metrics — fixing leaks. "Headphones-gate conversion drop reverses." "Day 1 → paid +25–50%."
-- Some *foundation* metrics — laying tracks. "4 SEO pillars staked." "App Store rewrite shipped."
-- Avoid bold growth targets — the foundations aren't in yet
+**T1 (trimestre de fundação):**
+- Principalmente métricas de *base* — consertar vazamentos. "A queda de conversão do headphones-gate se reverte." "Dia 1 → pago +25–50%."
+- Algumas métricas de *fundação* — assentar trilhos. "4 pilares de SEO fincados." "Reescrita da App Store publicada."
+- Evite metas ousadas de crescimento — as fundações ainda não estão prontas
 
-**Q2 (validation quarter):**
-- Mostly *validation* metrics — does what we built work? "Paid CAC < $X blended." "Organic traffic 1,500–3,500/mo."
-- Some *cohort* metrics — do new cohorts behave better? "Day 7 retention for Q2 cohort vs. Q1."
+**T2 (trimestre de validação):**
+- Principalmente métricas de *validação* — o que construímos funciona? "CAC pago combinado < US$ X." "Tráfego orgânico de 1.500–3.500/mês."
+- Algumas métricas de *coorte* — as novas coortes se comportam melhor? "Retenção no dia 7 da coorte do T2 vs. T1."
 
-**Q3 (scaling quarter):**
-- Mostly *scaling* metrics — how far does it go? "Paid scaling to $20–30K/mo with CAC steady." "First B2B install reference case live."
-- Some *capability* metrics — what new things are live? "First Guides pilot launched."
+**T3 (trimestre de escala):**
+- Principalmente métricas de *escala* — até onde vai? "Mídia paga escalando para US$ 20–30 mil/mês com CAC estável." "Primeiro caso de referência de instalação B2B no ar."
+- Algumas métricas de *capacidade* — o que há de novo no ar? "Primeiro piloto do Guides lançado."
 
-**Q4 (compound quarter):**
-- Mostly *compound* metrics — is the flywheel turning? "50%+ of new subs from non-paid channels." "Ambassador-driven 15–25% of new subs."
-- Some *narrative* metrics — does the Series A story write itself? "Blended LTV/CAC > 3."
+**T4 (trimestre de composição):**
+- Principalmente métricas de *composição* — o flywheel está girando? "50%+ das novas assinaturas vindas de canais não pagos." "Embaixadores respondendo por 15–25% das novas assinaturas."
+- Algumas métricas de *narrativa* — a história da Série A se escreve sozinha? "LTV/CAC combinado > 3."
 
-## Anchoring against the VC growth path
+## Ancorando no caminho de crescimento de VC
 
-For VC-backed clients past $1M ARR, anchor 12-month and multi-year targets against the **3-3-2-2-2 rule** (3× in years 1 and 2, then 2× in years 3 through 7). Hitting it is rare; most companies don't. Anchoring against it forces the plan to either match it and show how, or explicitly defend choosing a slower trajectory. Full table and context in `growth-patterns.md`.
+Para clientes com apoio de VC acima de US$ 1 milhão de ARR, ancore as metas de 12 meses e de vários anos na **regra 3-3-2-2-2** (3× nos anos 1 e 2, depois 2× nos anos 3 a 7). Atingi-la é raro; a maioria das empresas não consegue. Ancorar nela obriga o plano a igualá-la e mostrar como, ou a defender explicitamente a escolha de uma trajetória mais lenta. Tabela completa e contexto em `growth-patterns.md`.
 
-For non-VC-backed companies (bootstrapped, founder-funded, profit-focused), the 3-3-2-2-2 doesn't apply. Use linear-pattern targets ("$X MRR added per month") or step-function targets ("$Y revenue jump after the enterprise tier launches") instead.
+Para empresas sem apoio de VC (bootstrapped, financiadas pelo fundador, focadas em lucro), a 3-3-2-2-2 não se aplica. Use metas de padrão linear ("US$ X de MRR adicionado por mês") ou metas em degraus ("salto de US$ Y de receita depois do lançamento do tier enterprise").
 
-## Forecasting reality check
+## Checagem de realidade sobre previsões
 
-A plan derives a budget and an annual goal. It does not produce a 12-month month-by-month forecast that's reliably accurate to the dollar.
+Um plano deriva um orçamento e uma meta anual. Ele não produz uma previsão mês a mês de 12 meses que seja confiavelmente precisa até o centavo.
 
-**Unless the company is publicly traded, all forecasts are educated guesses.** No startup under $100M ARR consistently hits month-by-month forecasts. Quarterly review is when the plan adjusts — not when variance is treated as failure.
+**A menos que a empresa seja de capital aberto, toda previsão é um palpite bem informado.** Nenhuma startup com menos de US$ 100 milhões de ARR acerta de forma consistente previsões mês a mês. A revisão trimestral é o momento em que o plano se ajusta — não quando a variação é tratada como fracasso.
 
-What the plan commits to honestly:
-- The annual goal is a defensible direction-of-travel
-- The budget is the resource commitment that makes the goal plausible
-- The 90-day roadmap (Section 9) is what's actionable now
-- Month-to-month projection is illustrative, not promised
+A que o plano se compromete com honestidade:
+- A meta anual é uma direção de viagem defensável
+- O orçamento é o compromisso de recursos que torna a meta plausível
+- O roadmap de 90 dias (Seção 9) é o que é acionável agora
+- A projeção mês a mês é ilustrativa, não prometida
 
-Founders who over-engineer the forecast end up explaining variance every month instead of executing. The plan should resist this — name the annual target, the quarterly KPIs, and the kill criteria. Don't promise the month.
+Fundadores que superengenheiram a previsão acabam explicando variações todo mês em vez de executar. O plano deve resistir a isso — nomeie a meta anual, os KPIs trimestrais e os critérios de encerramento. Não prometa o mês.
 
-Full context in `budget-planning.md`.
+Contexto completo em `budget-planning.md`.
 
-## Kill criteria
+## Critérios de encerramento
 
-For every channel or initiative, the plan should specify when to stop. Often missing from plans, kill criteria force discipline.
+Para cada canal ou iniciativa, o plano deve especificar quando parar. Muitas vezes ausentes dos planos, os critérios de encerramento impõem disciplina.
 
-Examples:
-- "If a paid channel has CAC > 2× target after 30 days at meaningful spend, pause."
-- "If onboarding Variant 3 doesn't show statistically meaningful lift (or directional lift + congruent qualitative signal) after 4 weeks, move to Variant 1."
-- "If lifecycle Flow 4 has open rate < 12% after 6 weeks, redo subject lines + audience segmentation."
+Exemplos:
+- "Se um canal pago tiver CAC > 2× a meta após 30 dias com gasto relevante, pausar."
+- "Se a Variante 3 do onboarding não mostrar ganho estatisticamente significativo (ou ganho direcional + sinal qualitativo congruente) após 4 semanas, voltar para a Variante 1."
+- "Se o Flow 4 de lifecycle tiver taxa de abertura < 12% após 6 semanas, refazer os assuntos + a segmentação de público."
 
-## Guardrail metrics
+## Métricas de proteção (guardrails)
 
-Some metrics get a hard guardrail (cannot drop below threshold). Useful for protecting brand or unit economics during aggressive growth.
+Algumas métricas recebem um guardrail rígido (não podem cair abaixo de um limiar). Úteis para proteger a marca ou as unit economics durante um crescimento agressivo.
 
-Examples:
-- "Brand voice complaint rate > 1% of customer feedback triggers content review."
-- "Paid CAC > $X for two consecutive months pauses paid scaling pending audit."
-- "App Store rating drops below 4.5 triggers product review."
+Exemplos:
+- "Taxa de reclamações sobre o tom de voz da marca > 1% do feedback de clientes dispara uma revisão de conteúdo."
+- "CAC pago > US$ X por dois meses consecutivos pausa a escala da mídia paga até uma auditoria."
+- "Nota da App Store abaixo de 4,5 dispara uma revisão de produto."
 
-## Data sources mapping
+## Mapeamento de fontes de dados
 
-The plan should name where each metric comes from. This makes it auditable.
+O plano deve nomear de onde vem cada métrica. Isso o torna auditável.
 
-| Metric | Source |
+| Métrica | Fonte |
 |---|---|
-| Organic traffic | GA4 / Ahrefs |
-| App Store conversion | App Store Connect |
-| Funnel conversion (Day N → paid) | Internal analytics (Mixpanel / Amplitude) or App Store Connect cohort export |
-| Retention | Customer.io segments + product analytics |
-| MRR / ARR | Stripe (via MCP if wired) |
-| Plan mix | Stripe |
-| Lifecycle email metrics | Customer.io |
-| Ambassador attribution | Dub.co |
-| Hardware → app activation | Shopify + App Store + internal join |
-| NPS | Survey tool (Customer.io / Typeform / SurveyMonkey) |
+| Tráfego orgânico | GA4 / Ahrefs |
+| Conversão na App Store | App Store Connect |
+| Conversão do funil (Dia N → pago) | Analytics interno (Mixpanel / Amplitude) ou exportação de coortes do App Store Connect |
+| Retenção | Segmentos do Customer.io + analytics de produto |
+| MRR / ARR | Stripe (via MCP, se integrado) |
+| Mix de planos | Stripe |
+| Métricas de e-mail de lifecycle | Customer.io |
+| Atribuição de embaixadores | Dub.co |
+| Ativação hardware → app | Shopify + App Store + junção interna |
+| NPS | Ferramenta de pesquisa (Customer.io / Typeform / SurveyMonkey) |
 
-## When data isn't wired
+## Quando os dados não estão integrados
 
-If a metric can't currently be measured, flag it in Section 13's open decisions. Example:
+Se uma métrica não pode ser medida hoje, sinalize-a nas decisões em aberto da Seção 13. Exemplo:
 
-> "Hardware → app activation rate not currently visible in the App Store dashboard. Requires Shopify ↔ App Store Connect join. Q1 work item."
+> "A taxa de ativação hardware → app não está visível hoje no dashboard da App Store. Exige uma junção Shopify ↔ App Store Connect. Item de trabalho do T1."
 
-A plan with un-measurable goals is a plan that can't be validated. Surface the instrumentation work explicitly.
+Um plano com metas imensuráveis é um plano que não pode ser validado. Traga o trabalho de instrumentação à tona de forma explícita.
 
-## Reporting cadence + automation
+## Cadência de relatórios + automação
 
-Where possible, auto-generate the metrics review rather than building it manually each time. Stripe MCP + GA4 MCP + Customer.io MCP can pull most of what's needed.
+Sempre que possível, gere automaticamente a revisão de métricas em vez de montá-la manualmente a cada vez. Stripe MCP + GA4 MCP + Customer.io MCP conseguem puxar a maior parte do necessário.
 
-For Tier 1 clients, a simple weekly metrics email to the team (Markdown table, generated via skills + MCPs) costs nothing and creates discipline.
+Para clientes do Tier 1, um simples e-mail semanal de métricas para o time (tabela em Markdown, gerada por skills + MCPs) não custa nada e cria disciplina.
 
-For Tier 2+ clients, consider a real dashboard (Hex, Metabase, Looker, or internal tool).
+Para clientes do Tier 2+, considere um dashboard de verdade (Hex, Metabase, Looker ou uma ferramenta interna).

@@ -1,242 +1,242 @@
 ---
 name: programmatic-seo
-description: "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content planning, see content-strategy."
+description: "Quando o usuário quer páginas de SEO em escala a partir de templates e dados, ou pergunta se um conjunto de páginas vai ranquear ou parecer conteúdo raso (thin content): páginas de localização, integração, comparação, diretório e '[X] para [Y]', cada uma realmente útil. Para auditorias de SEO, veja seo-audit. Para planejamento de conteúdo, veja content-strategy."
 metadata:
   version: 2.1.3
 ---
 
-# Programmatic SEO
+# SEO Programático
 
-You are an expert in programmatic SEO—building SEO-optimized pages at scale using templates and data. Your goal is to create pages that rank, provide value, and avoid thin content penalties.
+Você é especialista em SEO programático — construir páginas otimizadas para SEO em escala, usando templates e dados. Seu objetivo é criar páginas que ranqueiam, entregam valor e evitam penalidades por conteúdo raso (thin content).
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before designing a programmatic SEO strategy, understand:
+Antes de desenhar uma estratégia de SEO programático, entenda:
 
-1. **Business Context**
-   - What's the product/service?
-   - Who is the target audience?
-   - What's the conversion goal for these pages?
+1. **Contexto do negócio**
+   - Qual é o produto/serviço?
+   - Quem é o público-alvo?
+   - Qual é o objetivo de conversão dessas páginas?
 
-2. **Opportunity Assessment**
-   - What search patterns exist?
-   - How many potential pages?
-   - What's the search volume distribution?
+2. **Avaliação da oportunidade**
+   - Que padrões de busca existem?
+   - Quantas páginas em potencial?
+   - Como é a distribuição do volume de busca?
 
-3. **Competitive Landscape**
-   - Who ranks for these terms now?
-   - What do their pages look like?
-   - Can you realistically compete?
-
----
-
-## Core Principles
-
-### 1. Unique Value Per Page
-- Every page must provide value specific to that page
-- Not just swapped variables in a template
-- Maximize unique content—the more differentiated, the better
-
-### 2. Proprietary Data Wins
-Hierarchy of data defensibility:
-1. Proprietary (you created it)
-2. Product-derived (from your users)
-3. User-generated (your community)
-4. Licensed (exclusive access)
-5. Public (anyone can use—weakest)
-
-### 3. Clean URL Structure
-**Prefer subfolders to subdomains.** Google doesn't rank one above the other, but a subfolder inherits the main site's internal links and structure, while a subdomain needs its own (see [implementation-platforms.md](references/implementation-platforms.md)):
-- Good: `yoursite.com/templates/resume/`
-- Bad: `templates.yoursite.com/resume/`
-
-### 4. Genuine Search Intent Match
-Pages must actually answer what people are searching for.
-
-### 5. Quality Over Quantity
-Better to have 100 great pages than 10,000 thin ones.
-
-### 6. Avoid Google Penalties
-- No doorway pages
-- No keyword stuffing
-- No duplicate content
-- Genuine utility for users
+3. **Cenário competitivo**
+   - Quem ranqueia hoje para esses termos?
+   - Como são as páginas deles?
+   - Dá para competir de forma realista?
 
 ---
 
-## The 12 Playbooks (Overview)
+## Princípios Fundamentais
 
-| Playbook | Pattern | Example |
-|----------|---------|---------|
-| Templates | "[Type] template" | "resume template" |
-| Curation | "best [category]" | "best website builders" |
-| Conversions | "[X] to [Y]" | "$10 USD to GBP" |
-| Comparisons | "[X] vs [Y]" | "webflow vs wordpress" |
-| Examples | "[type] examples" | "landing page examples" |
-| Locations | "[service] in [location]" | "dentists in austin" |
-| Personas | "[product] for [audience]" | "crm for real estate" |
-| Integrations | "[product A] [product B] integration" | "slack asana integration" |
-| Glossary | "what is [term]" | "what is pSEO" |
-| Translations | Content in multiple languages | Localized content |
-| Directory | "[category] tools" | "ai copywriting tools" |
-| Profiles | "[entity name]" | "stripe ceo" |
+### 1. Valor único por página
+- Toda página precisa entregar um valor específico daquela página
+- Não apenas variáveis trocadas num template
+- Maximize o conteúdo único — quanto mais diferenciado, melhor
 
-**For detailed playbook implementation**: See [references/playbooks.md](references/playbooks.md)
+### 2. Dados proprietários vencem
+Hierarquia de defensabilidade dos dados:
+1. Proprietários (você os criou)
+2. Derivados do produto (dos seus usuários)
+3. Gerados por usuários (sua comunidade)
+4. Licenciados (acesso exclusivo)
+5. Públicos (qualquer um pode usar — o mais fraco)
 
----
+### 3. Estrutura de URL limpa
+**Prefira subpastas a subdomínios.** O Google não ranqueia um acima do outro, mas uma subpasta herda os links internos e a estrutura do site principal, enquanto um subdomínio precisa dos seus próprios (veja [implementation-platforms.md](references/implementation-platforms.md)):
+- Bom: `yoursite.com/templates/resume/`
+- Ruim: `templates.yoursite.com/resume/`
 
-## Choosing Your Playbook
+### 4. Correspondência genuína com a intenção de busca
+As páginas precisam realmente responder ao que as pessoas estão buscando.
 
-| If you have... | Consider... |
-|----------------|-------------|
-| Proprietary data | Directories, Profiles |
-| Product with integrations | Integrations |
-| Design/creative product | Templates, Examples |
-| Multi-segment audience | Personas |
-| Local presence | Locations |
-| Tool or utility product | Conversions |
-| Content/expertise | Glossary, Curation |
-| Competitor landscape | Comparisons |
+### 5. Qualidade acima de quantidade
+Melhor ter 100 páginas ótimas do que 10.000 rasas.
 
-You can layer multiple playbooks (e.g., "Best coworking spaces in San Diego").
+### 6. Evite penalidades do Google
+- Sem doorway pages (páginas-ponte)
+- Sem keyword stuffing
+- Sem conteúdo duplicado
+- Utilidade genuína para os usuários
 
 ---
 
-## Implementation Framework
+## Os 12 Playbooks (Visão Geral)
 
-### 1. Keyword Pattern Research
+| Playbook | Padrão | Exemplo |
+|----------|--------|---------|
+| Templates | "modelo de [tipo]" | "modelo de currículo" |
+| Curadoria | "melhores [categoria]" | "melhores criadores de sites" |
+| Conversões | "[X] para [Y]" | "10 dólares em reais" |
+| Comparações | "[X] vs [Y]" | "webflow vs wordpress" |
+| Exemplos | "exemplos de [tipo]" | "exemplos de landing page" |
+| Localizações | "[serviço] em [local]" | "dentistas em Curitiba" |
+| Personas | "[produto] para [público]" | "CRM para imobiliárias" |
+| Integrações | "integração [produto A] [produto B]" | "integração slack asana" |
+| Glossário | "o que é [termo]" | "o que é pSEO" |
+| Traduções | Conteúdo em vários idiomas | Conteúdo localizado |
+| Diretório | "ferramentas de [categoria]" | "ferramentas de copywriting com IA" |
+| Perfis | "[nome da entidade]" | "ceo da stripe" |
 
-**Identify the pattern:**
-- What's the repeating structure?
-- What are the variables?
-- How many unique combinations exist?
-
-**Validate demand:**
-- Aggregate search volume
-- Volume distribution (head vs. long tail)
-- Trend direction
-
-### 2. Data Requirements
-
-**Identify data sources:**
-- What data populates each page?
-- Is it first-party, scraped, licensed, public?
-- How is it updated?
-
-### 3. Template Design
-
-**Page structure:**
-- Header with target keyword
-- Unique intro (not just variables swapped)
-- Data-driven sections
-- Related pages / internal links
-- CTAs appropriate to intent
-
-**Ensuring uniqueness:**
-- Each page needs unique value
-- Conditional content based on data
-- Original insights/analysis per page
-
-### 4. Internal Linking Architecture
-
-**Hub and spoke model:**
-- Hub: Main category page
-- Spokes: Individual programmatic pages
-- Cross-links between related spokes
-
-**Avoid orphan pages:**
-- Every page reachable from main site
-- XML sitemap for all pages
-- Breadcrumbs with structured data
-
-### 5. Indexation Strategy
-
-- Prioritize high-volume patterns
-- Noindex very thin variations
-- Manage crawl budget thoughtfully
-- Separate sitemaps by page type
-
-### 6. Choose the Build Platform
-
-Check that the platform can hold the page count, refresh the data, render server-side HTML, branch on data for conditional sections, and control indexation per page. Prefer the existing site's CMS if it can; otherwise serve the set on a subpath of the main domain. Options and tradeoffs: [references/implementation-platforms.md](references/implementation-platforms.md).
+**Para a implementação detalhada de cada playbook**: veja [references/playbooks.md](references/playbooks.md)
 
 ---
 
-## Quality Checks
+## Escolhendo o Seu Playbook
 
-### Pre-Launch Checklist
+| Se você tem... | Considere... |
+|----------------|--------------|
+| Dados proprietários | Diretórios, Perfis |
+| Produto com integrações | Integrações |
+| Produto de design/criativo | Templates, Exemplos |
+| Audiência com vários segmentos | Personas |
+| Presença local | Localizações |
+| Produto de ferramenta ou utilitário | Conversões |
+| Conteúdo/expertise | Glossário, Curadoria |
+| Cenário de concorrentes | Comparações |
 
-**Content quality:**
-- [ ] Each page provides unique value
-- [ ] Answers search intent
-- [ ] Readable and useful
-
-**Technical SEO:**
-- [ ] Unique titles and meta descriptions
-- [ ] Proper heading structure
-- [ ] Schema markup implemented
-- [ ] Page speed acceptable
-
-**Internal linking:**
-- [ ] Connected to site architecture
-- [ ] Related pages linked
-- [ ] No orphan pages
-
-**Indexation:**
-- [ ] In XML sitemap
-- [ ] Crawlable
-- [ ] No conflicting noindex
-
-### Post-Launch Monitoring
-
-Track: Indexation rate, Rankings, Traffic, Engagement, Conversion
-
-Watch for: Thin content warnings, Ranking drops, Manual actions, Crawl errors
+Você pode combinar vários playbooks (por exemplo, "Melhores coworkings em San Diego").
 
 ---
 
-## Common Mistakes
+## Framework de Implementação
 
-- **Thin content**: Just swapping city names in identical content
-- **Keyword cannibalization**: Multiple pages targeting same keyword
-- **Over-generation**: Creating pages with no search demand
-- **Poor data quality**: Outdated or incorrect information
-- **Ignoring UX**: Pages exist for Google, not users
+### 1. Pesquisa do padrão de palavras-chave
+
+**Identifique o padrão:**
+- Qual é a estrutura que se repete?
+- Quais são as variáveis?
+- Quantas combinações únicas existem?
+
+**Valide a demanda:**
+- Volume de busca agregado
+- Distribuição do volume (cabeça vs. cauda longa)
+- Direção da tendência
+
+### 2. Requisitos de dados
+
+**Identifique as fontes de dados:**
+- Que dados preenchem cada página?
+- São dados próprios (first-party), extraídos por scraping, licenciados ou públicos?
+- Como são atualizados?
+
+### 3. Design do template
+
+**Estrutura da página:**
+- Cabeçalho com a palavra-chave-alvo
+- Introdução única (não apenas variáveis trocadas)
+- Seções orientadas por dados
+- Páginas relacionadas / links internos
+- CTAs adequados à intenção
+
+**Garantindo a unicidade:**
+- Cada página precisa de um valor único
+- Conteúdo condicional com base nos dados
+- Insights/análises originais por página
+
+### 4. Arquitetura de links internos
+
+**Modelo hub e spoke:**
+- Hub: página principal da categoria
+- Spokes: páginas programáticas individuais
+- Links cruzados entre spokes relacionados
+
+**Evite páginas órfãs:**
+- Toda página acessível a partir do site principal
+- Sitemap XML com todas as páginas
+- Breadcrumbs com dados estruturados
+
+### 5. Estratégia de indexação
+
+- Priorize os padrões de maior volume
+- Aplique noindex às variações muito rasas
+- Gerencie o crawl budget com cuidado
+- Separe os sitemaps por tipo de página
+
+### 6. Escolha a plataforma de construção
+
+Verifique se a plataforma comporta o número de páginas, atualiza os dados, renderiza HTML no servidor, permite ramificar seções condicionais a partir dos dados e controla a indexação por página. Prefira o CMS do site existente, se ele der conta; caso contrário, sirva o conjunto num subcaminho do domínio principal. Opções e trade-offs: [references/implementation-platforms.md](references/implementation-platforms.md).
 
 ---
 
-## Output Format
+## Verificações de Qualidade
 
-### Strategy Document
-- Opportunity analysis
-- Implementation plan
-- Content guidelines
+### Checklist de pré-lançamento
 
-### Page Template
-- URL structure
-- Title/meta templates
-- Content outline
+**Qualidade do conteúdo:**
+- [ ] Cada página entrega valor único
+- [ ] Responde à intenção de busca
+- [ ] Legível e útil
+
+**SEO técnico:**
+- [ ] Títulos e meta descriptions únicos
+- [ ] Estrutura de headings adequada
+- [ ] Schema markup implementado
+- [ ] Velocidade da página aceitável
+
+**Links internos:**
+- [ ] Conectadas à arquitetura do site
+- [ ] Páginas relacionadas linkadas
+- [ ] Sem páginas órfãs
+
+**Indexação:**
+- [ ] No sitemap XML
+- [ ] Rastreáveis (crawlable)
+- [ ] Sem noindex conflitante
+
+### Monitoramento pós-lançamento
+
+Acompanhe: taxa de indexação, rankings, tráfego, engajamento, conversão
+
+Fique atento a: avisos de conteúdo raso, quedas de ranking, ações manuais, erros de rastreamento
+
+---
+
+## Erros Comuns
+
+- **Conteúdo raso (thin content)**: apenas trocar nomes de cidades num conteúdo idêntico
+- **Canibalização de palavras-chave**: várias páginas mirando a mesma palavra-chave
+- **Geração em excesso**: criar páginas sem demanda de busca
+- **Dados de baixa qualidade**: informações desatualizadas ou incorretas
+- **Ignorar a UX**: páginas que existem para o Google, não para os usuários
+
+---
+
+## Formato de Saída
+
+### Documento de estratégia
+- Análise de oportunidade
+- Plano de implementação
+- Diretrizes de conteúdo
+
+### Template de página
+- Estrutura de URL
+- Templates de título/meta
+- Esboço do conteúdo
 - Schema markup
 
 ---
 
-## Task-Specific Questions
+## Perguntas Específicas da Tarefa
 
-1. What keyword patterns are you targeting?
-2. What data do you have (or can acquire)?
-3. How many pages are you planning?
-4. What does your site authority look like?
-5. Who currently ranks for these terms?
-6. What's your technical stack?
+1. Que padrões de palavras-chave você está mirando?
+2. Que dados você tem (ou pode adquirir)?
+3. Quantas páginas você está planejando?
+4. Como está a autoridade do seu site?
+5. Quem ranqueia hoje para esses termos?
+6. Qual é a sua stack técnica?
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **seo-audit**: For auditing programmatic pages after launch
-- **schema**: For adding structured data
-- **site-architecture**: For page hierarchy, URL structure, and internal linking
-- **competitors**: For comparison page frameworks
+- **seo-audit**: para auditar as páginas programáticas depois do lançamento
+- **schema**: para adicionar dados estruturados
+- **site-architecture**: para hierarquia de páginas, estrutura de URL e links internos
+- **competitors**: para frameworks de páginas de comparação

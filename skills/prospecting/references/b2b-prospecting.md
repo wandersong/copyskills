@@ -1,106 +1,106 @@
-# B2B Prospecting Reference
+# Referência de prospecção B2B
 
-For when the user sells to non-SaaS B2B — services, agencies, manufacturers, mid-market and enterprise companies, professional services firms.
-
----
-
-## ICP Signals That Matter (B2B branch)
-
-### Firmographic signals
-
-- **Industry / vertical** — NAICS or SIC codes if precision matters
-- **Company size** — headcount band, revenue band, location count
-- **Geography** — relevant for time zones, regulations, on-site requirements
-- **Business model** — service vs product vs distribution; B2B vs B2B2C
-- **Ownership** — independent, PE-backed, public, family-owned — affects buying motion
-
-### Buying signals
-
-- **Trigger events**: new C-level hire, recent acquisition or divestiture, IPO/funding, opening a new location, recent rebrand, expansion announcement
-- **Vendor signals**: posting RFPs publicly, switching costs in last quarterly report, contract renewal windows
-- **Operational signals**: recent layoffs (cost pressure) or rapid hiring (capacity pressure)
-- **News mentions**: launching new initiative, entering new market, regulatory change forcing action
-- **PR / press**: anything that signals "this company is changing right now"
-
-### Decay signals
-
-- Multiple bankruptcies or PE-stripped operations
-- Negative growth + cost-cutting headlines
-- Ownership stagnation (small family-owned, no growth incentive)
-- Buyer turnover (3+ Marketing Directors in 2 years)
+Para quando o usuário vende para B2B que não é SaaS: serviços, agências, indústrias, empresas de mid-market e enterprise, escritórios de serviços profissionais.
 
 ---
 
-## Discovery Sources (B2B branch)
+## Sinais de ICP que importam (ramificação B2B)
 
-### Tier 1 — primary discovery
+### Sinais firmográficos
 
-- **Apollo**: best general B2B firmographic + contact discovery
-- **ZoomInfo**: enterprise B2B + intent signals (mid-market+)
-- **LinkedIn Sales Navigator**: industry + role + signal search; the gold standard for decision-maker mapping (manual)
-- **Clay**: when you need custom waterfall lookups (e.g., enrich Apollo records with Hunter, then a waterfall aggregator)
+- **Setor / vertical**: códigos NAICS ou SIC (no Brasil, CNAE) se a precisão importar
+- **Porte da empresa**: faixa de funcionários, faixa de faturamento, número de unidades
+- **Geografia**: relevante para fusos horários, regulamentação, exigências de atuação presencial
+- **Modelo de negócio**: serviço vs produto vs distribuição; B2B vs B2B2C
+- **Controle acionário**: independente, com private equity, capital aberto, empresa familiar; afeta o processo de compra
 
-### Tier 2 — industry-specific directories
+### Sinais de compra
 
-- **Crunchbase / Pitchbook**: funded businesses
-- **D&B Hoovers**: large traditional B2B firmographics
-- **State / national business registries**: for verified incorporation data
-- **Industry association membership rosters**: trade groups often publish member lists
-- **Trade show exhibitor lists**: signals active participation in a vertical
-- **Procurement databases** (Procore for construction, e.g.): vertical-specific signals
+- **Eventos-gatilho**: nova contratação de nível C, aquisição ou desinvestimento recente, IPO/investimento, abertura de nova unidade, rebrand recente, anúncio de expansão
+- **Sinais de fornecedor**: publicação de RFPs, custos de troca citados no último relatório trimestral, janelas de renovação de contrato
+- **Sinais operacionais**: demissões recentes (pressão de custo) ou contratação acelerada (pressão de capacidade)
+- **Menções na imprensa**: lançamento de nova iniciativa, entrada em novo mercado, mudança regulatória que força uma ação
+- **PR / imprensa**: qualquer coisa que sinalize "esta empresa está mudando agora"
 
-### Tier 3 — trigger event monitoring
+### Sinais de declínio
 
-- **Google Alerts / Feedly**: trigger keywords ("acquired," "hires," "expansion," "raises," "announces")
-- **PR Newswire / Business Wire**: company-controlled announcements
-- **SEC filings** (public companies): material change disclosures
-- **State filings**: new entity formation, dissolution
-
----
-
-## Qualification Checklist (B2B branch)
-
-- [ ] Industry / vertical matches ICP (use a recognized classification if possible)
-- [ ] Company size within range (employees or revenue)
-- [ ] Geography fits
-- [ ] At least one trigger event in last 90–180 days
-- [ ] Decision-maker role exists (CEO, COO, VP Operations, Director of X — match buyer profile)
-- [ ] Email contact verifiable (named role > info@ catchall)
-- [ ] Source URLs captured for firmographic claims
-- [ ] No disqualifiers (closed, acquired-paused, multi-bankrupt, off-ICP)
+- Várias falências ou operações esvaziadas por PE
+- Crescimento negativo + manchetes de corte de custos
+- Estagnação societária (empresa familiar pequena, sem incentivo de crescimento)
+- Rotatividade do comprador (3 ou mais diretores de marketing em 2 anos)
 
 ---
 
-## Output Columns (B2B branch)
+## Fontes de descoberta (ramificação B2B)
 
-Recommended CSV columns:
+### Tier 1: descoberta primária
+
+- **Apollo**: melhor opção geral para descoberta firmográfica e de contatos B2B
+- **ZoomInfo**: B2B enterprise + sinais de intenção (mid-market em diante)
+- **LinkedIn Sales Navigator**: busca por setor + cargo + sinal; o padrão-ouro para mapeamento de decisores (manual)
+- **Clay**: quando você precisa de consultas em cascata personalizadas (ex.: enriquecer registros do Apollo com o Hunter e depois com um agregador em cascata)
+
+### Tier 2: diretórios específicos do setor
+
+- **Crunchbase / Pitchbook**: empresas que captaram investimento
+- **D&B Hoovers**: firmográficos de grandes empresas B2B tradicionais
+- **Registros estaduais / nacionais de empresas**: para dados de constituição verificados
+- **Listas de associados de associações setoriais**: entidades de classe costumam publicar listas de membros
+- **Listas de expositores de feiras**: sinalizam participação ativa em uma vertical
+- **Bases de compras e licitações** (Procore para construção, por exemplo): sinais específicos de cada vertical
+
+### Tier 3: monitoramento de eventos-gatilho
+
+- **Google Alerts / Feedly**: palavras-chave de gatilho ("adquire", "contrata", "expansão", "capta", "anuncia")
+- **PR Newswire / Business Wire**: comunicados controlados pela própria empresa
+- **Documentos da SEC** (empresas de capital aberto; no Brasil, a CVM): divulgação de fatos relevantes
+- **Registros estaduais**: constituição ou dissolução de empresas
+
+---
+
+## Checklist de qualificação (ramificação B2B)
+
+- [ ] Setor / vertical bate com o ICP (use uma classificação reconhecida, se possível)
+- [ ] Porte da empresa dentro da faixa (funcionários ou faturamento)
+- [ ] Geografia compatível
+- [ ] Pelo menos um evento-gatilho nos últimos 90–180 dias
+- [ ] Existe o cargo de decisor (CEO, COO, VP de Operações, Diretor de X, conforme o perfil do comprador)
+- [ ] Contato de e-mail verificável (cargo nomeado > info@ catch-all)
+- [ ] URLs de fonte registradas para as afirmações firmográficas
+- [ ] Sem desqualificadores (fechada, adquirida e pausada, várias falências, fora do ICP)
+
+---
+
+## Colunas de saída (ramificação B2B)
+
+Colunas de CSV recomendadas:
 
 ```csv
 score,company,domain,industry,naics_code,size_band,revenue_band,country,city,trigger_event,trigger_date,contact_name,contact_title,contact_email,email_status,linkedin_url,source_urls,why_prospect,confidence,verified_date,notes
 ```
 
-For chat table, condense to: Score | Company | Industry | Size | Trigger | Contact | Email status | Confidence.
+Para a tabela no chat, condense em: Score | Company | Industry | Size | Trigger | Contact | Email status | Confidence.
 
 ---
 
-## Top Outreach Targets Selection (B2B)
+## Seleção dos principais alvos de outreach (B2B)
 
-Prioritize for the top 3–5 hot leads:
+Priorize, para os 3 a 5 leads hot de topo:
 
-1. **Trigger event recency** — 30 days beats 6 months
-2. **Trigger event specificity** — new CMO hire in your buyer's role beats "company in the news"
-3. **Decision-maker access** — named contact with verified email + LinkedIn beats role-only
-4. **Vertical fit precision** — exact NAICS match beats "adjacent industry"
+1. **Recência do evento-gatilho**: 30 dias vale mais que 6 meses
+2. **Especificidade do evento-gatilho**: um novo CMO contratado no cargo do seu comprador vale mais que "empresa na imprensa"
+3. **Acesso ao decisor**: contato nomeado com e-mail verificado + LinkedIn vale mais que só o cargo
+4. **Precisão do fit de vertical**: correspondência exata de NAICS vale mais que "setor adjacente"
 
-Each top target rationale names the trigger and decision-maker: "Hired new VP of Marketing 14 days ago; verified email; mid-market manufacturer matching ICP."
+A justificativa de cada alvo de topo nomeia o gatilho e o decisor: "Contratou novo VP de Marketing há 14 dias; e-mail verificado; fabricante de mid-market que bate com o ICP."
 
 ---
 
-## Common Mistakes (B2B)
+## Erros comuns (B2B)
 
-1. **Treating B2B like SaaS** — funding rounds matter less; PE ownership and acquisition activity matter more.
-2. **Trying to verify private company revenue precisely** — most public databases approximate. Use size bands, not point estimates.
-3. **Ignoring procurement complexity** at enterprise scale — your prospect contact list may not include the actual approver.
-4. **Cold-emailing executive assistants** — they're not the buyer and they will flag your outreach as spam.
-5. **Source URL hygiene** — without source lineage, you can't defend a contact under GDPR DSAR or CAN-SPAM challenge.
-6. **Stopping at one source** — Apollo can be 60% accurate on small businesses. Cross-verify with LinkedIn or the business website.
+1. **Tratar B2B como SaaS**: rodadas de investimento importam menos; controle por PE e atividade de aquisição importam mais.
+2. **Tentar verificar o faturamento de empresas privadas com precisão**: a maioria das bases públicas aproxima. Use faixas de porte, não estimativas pontuais.
+3. **Ignorar a complexidade de compras** em escala enterprise: sua lista de contatos do prospect pode não incluir quem de fato aprova.
+4. **Fazer cold email para assistentes executivos**: eles não são o comprador e vão marcar seu outreach como spam.
+5. **Higiene das URLs de fonte**: sem linhagem de fonte, você não consegue defender um contato diante de uma solicitação de titular (DSAR) do GDPR ou de uma contestação do CAN-SPAM.
+6. **Parar em uma fonte só**: o Apollo pode ter 60% de precisão em pequenos negócios. Confira com o LinkedIn ou com o site da empresa.

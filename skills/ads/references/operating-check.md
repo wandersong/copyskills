@@ -1,79 +1,79 @@
-# The Operating Check: Weekly Account Review That Ends in a Decision
+# A checagem operacional: revisão semanal da conta que termina em uma decisão
 
-A recurring account check is only useful if it ends in a call someone can act on. A list of metrics with no decision is reporting theater: everyone reads it, nothing changes, and the problem it hinted at keeps costing money.
+Uma checagem recorrente da conta só é útil se terminar em uma decisão que alguém possa executar. Uma lista de métricas sem decisão é teatro de relatório: todo mundo lê, nada muda e o problema que ela insinuava continua custando dinheiro.
 
-Run this check weekly on every account, and daily on accounts with active tests, recent launches, or large daily spend. It takes about 15 minutes once the inputs are pulled. Pair it with [audit-guardrails.md](audit-guardrails.md), which governs what counts as evidence.
+Rode esta checagem semanalmente em toda conta, e diariamente em contas com testes ativos, lançamentos recentes ou gasto diário grande. Leva cerca de 15 minutos depois que os dados estão puxados. Combine com o [audit-guardrails.md](audit-guardrails.md), que rege o que conta como evidência.
 
-## Inputs
+## Entradas
 
-Pull the same inputs every time, for the same comparison window (this period vs the prior comparable period, or today vs the trailing 7 days on a daily check). Also pull the same metrics for the **trailing 6–8 periods** (weeks on a weekly check, days-of-week on a daily check). That range is the account's normal variance, and the HOLD call below depends on it:
+Puxe sempre as mesmas entradas, para a mesma janela de comparação (este período vs o período anterior comparável, ou hoje vs os últimos 7 dias em uma checagem diária). Puxe também as mesmas métricas para os **últimos 6–8 períodos** (semanas em uma checagem semanal, dias da semana em uma diária). Essa faixa é a variância normal da conta, e a decisão HOLD abaixo depende dela:
 
-- Spend, budget, and pacing by campaign
-- Impressions, clicks, CPC, CTR, CPM, and impression share lost to budget and to rank
-- Conversions, CVR, CPA or ROAS, and conversion value, each with its attribution window named
-- Lead quality or downstream outcome from the CRM, if the account is lead gen
-- Frequency and CTR trend for the top-spending ads
-- Landing page conversion rate by device, from analytics
-- Change history for the period (who changed what, when)
+- Gasto, orçamento e pacing por campanha
+- Impressões, cliques, CPC, CTR, CPM e parcela de impressões perdida por orçamento e por ranking
+- Conversões, CVR, CPA ou ROAS e valor de conversão, cada um com a janela de atribuição nomeada
+- Qualidade do lead ou resultado posterior vindo do CRM, se a conta for de geração de leads
+- Frequência e tendência de CTR dos anúncios de maior gasto
+- Taxa de conversão da landing page por dispositivo, a partir do analytics
+- Histórico de alterações do período (quem mudou o quê, quando)
 
-If an input is unavailable, mark it **MISSING** and keep going. Do not estimate it.
+Se uma entrada estiver indisponível, marque-a como **MISSING** e siga em frente. Não a estime.
 
-## The check, in order
+## A checagem, em ordem
 
-Work top to bottom. The order matters: a problem higher in the list explains symptoms lower down, so stop at the first real cause instead of chasing its effects.
+Trabalhe de cima para baixo. A ordem importa: um problema mais acima na lista explica sintomas mais abaixo, então pare na primeira causa real em vez de perseguir os efeitos dela.
 
-| # | Question | What to look at | Typical cause when it moved |
+| # | Pergunta | O que olhar | Causa típica quando mexeu |
 |---|---|---|---|
-| 1 | **Did spend move?** | Pacing vs budget, daily caps hit, delivery limits, impression share lost to budget | Budget change, cap hit, campaign limited, billing issue |
-| 2 | **Did traffic change?** | Clicks, CPC, CTR, CPM, new search terms or placements | Auction pressure, a new competitor, match-type drift, a placement spike |
-| 3 | **Did conversions change?** | CVR, CPA or ROAS, conversion value, lead quality | Offer change, seasonality, lead quality drop, attribution lag on recent days |
-| 4 | **Did creative fatigue?** | Frequency, CTR vs the ad's own peak, spend concentrated on a few aging ads | Audience saturation, no new concepts in rotation |
-| 5 | **Did the landing page break?** | Page speed, form or checkout errors, mobile vs desktop CVR gap | A deploy, a broken form, a tracking script blocking render |
-| 6 | **Did tracking break?** | Conversion counts vs analytics and CRM, event match quality, consent rate, offline imports | Tag removed, duplicate firing, consent banner change, import job failed |
+| 1 | **O gasto mudou?** | Pacing vs orçamento, limites diários atingidos, limites de entrega, parcela de impressões perdida por orçamento | Mudança de orçamento, limite atingido, campanha limitada, problema de cobrança |
+| 2 | **O tráfego mudou?** | Cliques, CPC, CTR, CPM, novos termos de busca ou posicionamentos | Pressão do leilão, um novo concorrente, deriva de tipo de correspondência, um pico de posicionamento |
+| 3 | **As conversões mudaram?** | CVR, CPA ou ROAS, valor de conversão, qualidade do lead | Mudança de oferta, sazonalidade, queda na qualidade do lead, defasagem de atribuição nos dias recentes |
+| 4 | **O criativo fadigou?** | Frequência, CTR vs o próprio pico do anúncio, gasto concentrado em poucos anúncios envelhecendo | Saturação do público, nenhum conceito novo em rotação |
+| 5 | **A landing page quebrou?** | Velocidade da página, erros de formulário ou de checkout, diferença de CVR entre mobile e desktop | Um deploy, um formulário quebrado, um script de rastreamento bloqueando a renderização |
+| 6 | **O rastreamento quebrou?** | Contagens de conversão vs analytics e CRM, qualidade de correspondência de eventos, taxa de consentimento, importações offline | Tag removida, disparo duplicado, mudança no banner de consentimento, falha no job de importação |
 
-Check the change history against every movement. A metric that moved the day after a budget edit, a bid strategy switch, or a new ad launch probably moved because of it.
+Cruze o histórico de alterações com cada movimento. Uma métrica que mexeu no dia seguinte a uma edição de orçamento, a uma troca de estratégia de lances ou ao lançamento de um novo anúncio provavelmente mexeu por causa disso.
 
-Platform changes don't show in your change history. **Audit every new default the week it ships**, because the platform may have changed your ads without anyone on the team touching them. Current Meta examples (product browsing on existing ads, promo codes from your website, Product showcase on API-built ads, Threads placements) are in [the Meta change checks](meta-andromeda-playbook.md#december-2026-meta-change-checks); Google's are in [the December 2026 change checks](google-ads-audit-checklist.md#december-2026-change-checks).
+As mudanças das plataformas não aparecem no seu histórico de alterações. **Audite cada novo padrão na semana em que ele chega**, porque a plataforma pode ter alterado os seus anúncios sem que ninguém do time tenha encostado neles. Os exemplos atuais do Meta (navegação de produtos em anúncios existentes, códigos promocionais do seu site, Product showcase em anúncios criados por API, posicionamentos no Threads) estão nas [checagens de mudanças do Meta](meta-andromeda-playbook.md#checagens-de-mudanças-do-meta-em-dezembro-de-2026); as do Google estão nas [checagens de mudanças de dezembro de 2026](google-ads-audit-checklist.md#checagens-de-mudanças-de-dezembro-de-2026).
 
-Recent days undercount conversions on any account with conversion lag. Read the last few days as incomplete, and never call a trend from them alone.
+Os dias recentes contam menos conversões em qualquer conta com defasagem de conversão. Leia os últimos dias como incompletos e nunca declare uma tendência só a partir deles.
 
-**One period against one period is not a trend.** A week that looks bad against last week is often just last week having been unusually good. Before calling anything other than HOLD on a performance metric, check where this period sits against the trailing 6–8 periods: inside that range is normal variance; outside it, or three or more periods moving the same way, is a movement worth a FIX, TEST or INVESTIGATE. Spend, tracking, and broken-page problems are exceptions: those are facts, not trends, and don't need a baseline. So are explicit stop thresholds measured against a target, such as cost per qualified lead above 1.5× TCPL in the [Meta decision system](meta-decision-system.md): they fire against the target even when the metric sits inside its own 6–8 period range, because a persistently bad ad is normal for itself. The Meta decision system's creative-fatigue bands (frequency, cost, and CTR against their own windows) and its rolling-reach guardrail are exempt for the same reason: they already measure over weeks, not one period.
+**Um período contra um período não é uma tendência.** Uma semana que parece ruim ao lado da anterior muitas vezes é só a anterior ter sido incomumente boa. Antes de dar qualquer decisão que não seja HOLD sobre uma métrica de performance, veja onde este período se situa em relação aos últimos 6–8 períodos: dentro dessa faixa é variância normal; fora dela, ou três ou mais períodos andando na mesma direção, é um movimento que merece FIX, TEST ou INVESTIGATE. Problemas de gasto, de rastreamento e de página quebrada são exceções: são fatos, não tendências, e não precisam de linha de base. Também são exceções os limiares de parada explícitos medidos contra uma meta, como custo por lead qualificado acima de 1,5× o TCPL no [sistema de decisão do Meta](meta-decision-system.md): eles disparam contra a meta mesmo quando a métrica está dentro da própria faixa de 6–8 períodos, porque um anúncio persistentemente ruim é normal para si mesmo. As faixas de fadiga criativa do sistema de decisão do Meta (frequência, custo e CTR contra as próprias janelas) e o guardrail de alcance contínuo dele estão isentos pelo mesmo motivo: já medem ao longo de semanas, não de um único período.
 
-## The decision
+## A decisão
 
-Every check ends in **exactly one** call for the account (and optionally one per campaign that moved):
+Toda checagem termina em **exatamente uma** decisão para a conta (e, opcionalmente, uma por campanha que mexeu):
 
-| Call | Meaning | When to use it |
+| Decisão | Significado | Quando usar |
 |---|---|---|
-| **HOLD** | Change nothing; check again in 24 hours or at the next scheduled check | Movement is inside the trailing 6–8 period range (normal variance) and not a three-period run or an exempt threshold, the sample is too small, the campaign is in learning, or the cause is lag |
-| **FIX** | A known, named problem with a known fix | A broken form, a capped budget on a winning campaign, a disapproved ad, a tracking tag that stopped firing |
-| **TEST** | A hypothesis worth spending money to answer | Creative fatigue with a new concept to try, a bid strategy change with enough volume, a landing page variant |
-| **INVESTIGATE** | The data can't be trusted yet, so no decision on performance is possible | Conversions disagree across platform, analytics, and CRM; counts jumped with no business explanation; a source is MISSING |
+| **HOLD** | Não mude nada; confira de novo em 24 horas ou na próxima checagem programada | O movimento está dentro da faixa dos últimos 6–8 períodos (variância normal) e não é uma sequência de três períodos nem um limiar isento, a amostra é pequena demais, a campanha está em aprendizado ou a causa é defasagem |
+| **FIX** | Um problema conhecido e nomeado, com correção conhecida | Um formulário quebrado, um orçamento limitado em uma campanha vencedora, um anúncio reprovado, uma tag de rastreamento que parou de disparar |
+| **TEST** | Uma hipótese que vale gastar dinheiro para responder | Fadiga criativa com um novo conceito a tentar, uma mudança de estratégia de lances com volume suficiente, uma variação de landing page |
+| **INVESTIGATE** | Ainda não dá para confiar nos dados, então nenhuma decisão sobre performance é possível | As conversões divergem entre plataforma, analytics e CRM; as contagens saltaram sem explicação de negócio; uma fonte está MISSING |
 
-Rules for the call:
+Regras para a decisão:
 
-- **INVESTIGATE beats everything.** If tracking is in doubt, no performance call is valid until it's resolved.
-- **FIX names the problem and the fix.** "Performance is down" is not a FIX.
-- **TEST names the hypothesis, the metric, and the stopping rule.** A test without a stopping rule turns into a permanent change nobody chose.
-- **HOLD still needs a reason.** Say why you're holding and what would change the call.
-- **No call moves money on its own.** Budget, bid, status, and tracking changes go to a human as a draft (current state → change → expected effect → rollback) for approval.
+- **INVESTIGATE vence tudo.** Se o rastreamento está em dúvida, nenhuma decisão de performance é válida até que seja resolvido.
+- **FIX nomeia o problema e a correção.** "A performance caiu" não é um FIX.
+- **TEST nomeia a hipótese, a métrica e a regra de parada.** Um teste sem regra de parada vira uma mudança permanente que ninguém escolheu.
+- **HOLD ainda precisa de um motivo.** Diga por que você está segurando e o que mudaria a decisão.
+- **Nenhuma decisão mexe em dinheiro sozinha.** Mudanças de orçamento, lance, status e rastreamento vão para uma pessoa como rascunho (estado atual → mudança → efeito esperado → rollback) para aprovação.
 
-Every call ends with three short lists: **facts** (in the data), **hypotheses** (inferred), and **missing data** (what would change the decision).
+Toda decisão termina com três listas curtas: **fatos** (nos dados), **hipóteses** (inferidas) e **dados faltantes** (o que mudaria a decisão).
 
-## The Friday readout
+## O relatório de sexta
 
-Close the week with a readout a stakeholder can read in a minute.
+Feche a semana com um relatório que um stakeholder consiga ler em um minuto.
 
-1. **Results vs target.** One line per account or program, marked green, amber, or red against the target CPA, ROAS, or pipeline goal.
-2. **What moved and why.** The top two or three movers, each with a likely cause and a confidence level (high, medium, low).
-3. **Decisions for next week.** Each one labeled HOLD, FIX, TEST, or INVESTIGATE, with one line on why.
+1. **Resultados vs meta.** Uma linha por conta ou programa, marcada em verde, amarelo ou vermelho contra o CPA, ROAS ou meta de pipeline.
+2. **O que mexeu e por quê.** Os dois ou três principais movimentos, cada um com uma causa provável e um nível de confiança (alto, médio, baixo).
+3. **Decisões para a próxima semana.** Cada uma rotulada HOLD, FIX, TEST ou INVESTIGATE, com uma linha sobre o porquê.
 
-Leave out metrics nobody will act on. If a number appears in the readout, it should support a result, a cause, or a decision. Name any missing data that limits a conclusion, and make clear that any change that moves money is waiting for approval.
+Deixe de fora métricas sobre as quais ninguém vai agir. Se um número aparece no relatório, ele deve sustentar um resultado, uma causa ou uma decisão. Nomeie qualquer dado faltante que limite uma conclusão e deixe claro que qualquer mudança que mexa em dinheiro está aguardando aprovação.
 
-## Making it a habit
+## Transformando em hábito
 
-Run the check by hand for two weeks before automating any part of it. Manual runs show which inputs are hard to get and which calls you keep making, and that's what the automation needs to handle. When you do schedule it, the **marketing-loops** skill covers running recurring checks with state between runs.
+Rode a checagem à mão por duas semanas antes de automatizar qualquer parte dela. As execuções manuais mostram quais entradas são difíceis de obter e quais decisões você continua tomando, e é isso que a automação precisa tratar. Quando for agendá-la, a skill **marketing-loops** cobre a execução de checagens recorrentes com estado entre as rodadas.
 
 ---
 
-*Framework lineage: the ordered check, the four-call decision, and the stakeholder readout are re-expressed from Marek Dąbrowski's "The Paid Ads Operator's Guide to Claude" (Adlume, 2026-07-16), adapted to this skill's guardrails.*
+*Linhagem do framework: a checagem ordenada, a decisão de quatro opções e o relatório para stakeholders foram reexpressos a partir de "The Paid Ads Operator's Guide to Claude", de Marek Dąbrowski (Adlume, 2026-07-16), adaptados aos guardrails desta skill.*

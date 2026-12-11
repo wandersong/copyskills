@@ -1,158 +1,158 @@
-# Referral Program Examples
+# Exemplos de Programas de Indicação
 
-Real-world examples of successful referral programs.
+Exemplos reais de programas de indicação bem-sucedidos.
 
-## Contents
-- Dropbox (Classic)
+## Conteúdo
+- Dropbox (Clássico)
 - Uber/Lyft
 - Morning Brew
 - Notion
-- Incentive Types Comparison
-- Incentive Sizing Framework
-- Viral Coefficient & Metrics (Key Metrics, Calculating Referral Program ROI)
+- Comparação de Tipos de Incentivo
+- Framework de Dimensionamento de Incentivos
+- Coeficiente Viral e Métricas (Métricas-Chave, Calculando o ROI do Programa de Indicação)
 
-## Dropbox (Classic)
+## Dropbox (Clássico)
 
-**Program:** Give 500MB storage, get 500MB storage
+**Programa:** Dê 500 MB de armazenamento, receba 500 MB de armazenamento
 
-**Why it worked:**
-- Reward directly tied to product value
-- Low friction (just an email)
-- Both parties benefit equally
-- Gamified with progress tracking
+**Por que funcionou:**
+- Recompensa diretamente ligada ao valor do produto
+- Baixo atrito (só um e-mail)
+- As duas partes se beneficiam igualmente
+- Gamificado, com acompanhamento de progresso
 
 ---
 
 ## Uber/Lyft
 
-**Program:** Give $10 ride credit, get $10 when they ride
+**Programa:** Dê US$ 10 de crédito em corridas, receba US$ 10 quando o indicado andar
 
-**Why it worked:**
-- Immediate, clear value
-- Double-sided incentive
-- Easy to share (code/link)
-- Triggered at natural moments
+**Por que funcionou:**
+- Valor imediato e claro
+- Incentivo dos dois lados
+- Fácil de compartilhar (código/link)
+- Acionado em momentos naturais
 
 ---
 
 ## Morning Brew
 
-**Program:** Tiered rewards for subscriber referrals
-- 3 referrals: Newsletter stickers
-- 5 referrals: T-shirt
-- 10 referrals: Mug
-- 25 referrals: Hoodie
+**Programa:** Recompensas escalonadas por indicações de assinantes
+- 3 indicações: adesivos da newsletter
+- 5 indicações: camiseta
+- 10 indicações: caneca
+- 25 indicações: moletom
 
-**Why it worked:**
-- Gamification drives ongoing engagement
-- Physical rewards are shareable (more referrals)
-- Low cost relative to subscriber value
-- Built status/identity
+**Por que funcionou:**
+- A gamificação sustenta o engajamento contínuo
+- Recompensas físicas são compartilháveis (geram mais indicações)
+- Custo baixo em relação ao valor do assinante
+- Construiu status/identidade
 
 ---
 
 ## Notion
 
-**Program:** $10 credit per referral (education)
+**Programa:** US$ 10 de crédito por indicação (educação)
 
-**Why it worked:**
-- Targeted high-sharing audience (students)
-- Product naturally spreads in teams
-- Credit keeps users engaged
+**Por que funcionou:**
+- Mirou uma audiência de alto compartilhamento (estudantes)
+- O produto se espalha naturalmente em equipes
+- O crédito mantém os usuários engajados
 
 ---
 
-## Incentive Types Comparison
+## Comparação de Tipos de Incentivo
 
-| Type | Pros | Cons | Best For |
+| Tipo | Prós | Contras | Melhor para |
 |------|------|------|----------|
-| Cash/credit | Universally valued | Feels transactional | Marketplaces, fintech |
-| Product credit | Drives usage | Only valuable if they'll use it | SaaS, subscriptions |
-| Free months | Clear value | May attract freebie-seekers | Subscription products |
-| Feature unlock | Low cost to you | Only works for gated features | Freemium products |
-| Swag/gifts | Memorable, shareable | Logistics complexity | Brand-focused companies |
-| Charity donation | Feel-good | Lower personal motivation | Mission-driven brands |
+| Dinheiro/crédito | Valorizado universalmente | Parece transacional | Marketplaces, fintechs |
+| Crédito de produto | Impulsiona o uso | Só vale se a pessoa for usar | SaaS, assinaturas |
+| Meses grátis | Valor claro | Pode atrair caçadores de brindes | Produtos por assinatura |
+| Desbloqueio de funcionalidade | Custo baixo para você | Só funciona para funcionalidades restritas | Produtos freemium |
+| Brindes/presentes | Memorável, compartilhável | Complexidade logística | Empresas focadas em marca |
+| Doação para caridade | Faz bem | Menor motivação pessoal | Marcas movidas por missão |
 
 ---
 
-## Incentive Sizing Framework
+## Framework de Dimensionamento de Incentivos
 
-**Keep the incentive inside the total acquisition budget:**
+**Mantenha o incentivo dentro do orçamento total de aquisição:**
 ```
-Total Referral CAC = Total Reward Cost + Other Acquisition Cost
-Max Total Reward Cost = max(0, Target CAC - Other Acquisition Cost)
+CAC Total de Indicação = Custo Total das Recompensas + Outro Custo de Aquisição
+Custo Máximo Total das Recompensas = max(0, CAC-Alvo - Outro Custo de Aquisição)
 ```
 
-Use costs per newly acquired paying customer over the same cohort and period. Total reward cost includes both sides of a two-sided reward; other acquisition cost includes allocated tool, campaign, and management costs. Estimate the actual cost or foregone contribution of credits and free months consistently, rather than treating their face value as cash cost or ignoring it.
+Use custos por novo cliente pagante adquirido, sobre a mesma coorte e o mesmo período. O custo total das recompensas inclui os dois lados de uma recompensa dupla; o outro custo de aquisição inclui custos alocados de ferramenta, campanha e gestão. Estime o custo real ou a contribuição abdicada de créditos e meses grátis de forma consistente, em vez de tratar o valor de face como custo em dinheiro ou de ignorá-lo.
 
-**Example:**
-- Lifetime revenue: $1,200; gross margin: 70% → lifetime gross profit: $840
-- Target total referral CAC: $200
-- Other acquisition cost per acquired customer: $40
-- Maximum combined reward cost: $200 - $40 = $160 (for example, $80 cash to each side)
-- Total referral CAC: $160 + $40 = $200
+**Exemplo:**
+- Receita vitalícia: US$ 1.200; margem bruta: 70% → lucro bruto vitalício: US$ 840
+- CAC total de indicação-alvo: US$ 200
+- Outro custo de aquisição por cliente adquirido: US$ 40
+- Custo máximo combinado das recompensas: US$ 200 - US$ 40 = US$ 160 (por exemplo, US$ 80 em dinheiro para cada lado)
+- CAC total de indicação: US$ 160 + US$ 40 = US$ 200
 
-The old $640 reward would produce $680 CAC with these other costs, exceeding the $200 target. Lifetime gross profit helps assess whether the chosen acquisition budget is viable; it is not the reward budget minus target CAC. Check retention, refunds, and cash payback before committing the budget. If other costs already meet or exceed target CAC, pause or redesign the program; a zero remaining reward budget does not make an already over-budget acquisition acceptable.
+A antiga recompensa de US$ 640 produziria um CAC de US$ 680 com esses outros custos, excedendo a meta de US$ 200. O lucro bruto vitalício ajuda a avaliar se o orçamento de aquisição escolhido é viável; ele não é o orçamento de recompensa menos o CAC-alvo. Confira retenção, reembolsos e payback de caixa antes de se comprometer com o orçamento. Se os outros custos já atingirem ou superarem o CAC-alvo, pause ou redesenhe o programa; um orçamento de recompensa zerado não torna aceitável uma aquisição que já estourou o orçamento.
 
-For the CAC cost/cohort definition, see [Stripe's CAC calculation guide](https://stripe.com/resources/more/cac-in-saas).
+Para a definição de custo/coorte do CAC, veja o [guia de cálculo de CAC da Stripe](https://stripe.com/resources/more/cac-in-saas).
 
-**Typical referral rewards:**
-- B2C: $10-50 or 10-25% of first purchase
-- B2B SaaS: $50-500 or 1-3 months free
-- Enterprise: Higher, often custom
+**Recompensas típicas de indicação:**
+- B2C: US$ 10-50 ou 10-25% da primeira compra
+- B2B SaaS: US$ 50-500 ou 1-3 meses grátis
+- Enterprise: mais altas, muitas vezes sob medida
 
 ---
 
-## Viral Coefficient & Metrics
+## Coeficiente Viral e Métricas
 
-### Key Metrics
+### Métricas-Chave
 
-**Viral coefficient (K-factor):**
+**Coeficiente viral (fator K):**
 ```
-K = Invitations × Conversion Rate
+K = Convites × Taxa de Conversão
 
-K > 1 = Viral growth (each user brings more than 1 new user)
-K < 1 = Amplified growth (referrals supplement other acquisition)
+K > 1 = crescimento viral (cada usuário traz mais de 1 novo usuário)
+K < 1 = crescimento amplificado (as indicações complementam outras aquisições)
 ```
 
-**Example:**
-- Average customer sends 3 invitations
-- 15% of invitations convert
-- K = 3 × 0.15 = 0.45
+**Exemplo:**
+- O cliente médio envia 3 convites
+- 15% dos convites convertem
+- K = 3 × 0,15 = 0,45
 
-**Referral rate:**
+**Taxa de indicação:**
 ```
-Referral Rate = (Customers who refer) / (Total customers)
+Taxa de Indicação = (Clientes que indicam) / (Total de clientes)
 ```
 
 Benchmarks:
-- Good: 10-25% of customers refer
-- Great: 25-50%
-- Exceptional: 50%+
+- Bom: 10-25% dos clientes indicam
+- Ótimo: 25-50%
+- Excepcional: 50%+
 
-**Referrals per referrer:**
+**Indicações por indicador:**
 
 Benchmarks:
-- Average: 1-2 referrals per referrer
-- Good: 2-5
-- Exceptional: 5+
+- Médio: 1-2 indicações por indicador
+- Bom: 2-5
+- Excepcional: 5+
 
-### Calculating Referral Program ROI
+### Calculando o ROI do Programa de Indicação
 
 ```
-Referral program return = (Incremental contribution before program costs - Program costs) / Program costs
+Retorno do programa de indicação = (Contribuição incremental antes dos custos do programa - Custos do programa) / Custos do programa
 
-Contribution before program costs = Net referred revenue - Serving / product costs
-Program costs = Reward economic cost + Allocated tool / campaign costs + Management hours × Loaded hourly cost
+Contribuição antes dos custos do programa = Receita líquida indicada - Custos de atendimento / produto
+Custos do programa = Custo econômico das recompensas + Custos alocados de ferramenta / campanha + Horas de gestão × Custo horário carregado
 ```
 
-Use the same cohort and observation window for revenue and costs. Net revenue accounts for refunds and discounts; serving/product costs include the costs needed to deliver the referred customer's purchase. Value credits consistently and avoid subtracting a discount in both net revenue and reward cost. Report the ratio as a percentage when multiplying by 100. With zero program cost the ratio is undefined; report contribution and costs separately.
+Use a mesma coorte e a mesma janela de observação para receita e custos. A receita líquida considera reembolsos e descontos; os custos de atendimento/produto incluem os custos necessários para entregar a compra do cliente indicado. Valore os créditos de forma consistente e evite subtrair um desconto tanto na receita líquida quanto no custo da recompensa. Informe a razão como porcentagem ao multiplicar por 100. Com custo de programa zero, a razão é indefinida; informe a contribuição e os custos separadamente.
 
-**Illustrative margin check:** $10,000 net referred revenue at 20% contribution margin yields $2,000 contribution before program costs. With $3,000 program cost, return is ($2,000 - $3,000) / $3,000 = **−33.3%**, despite a revenue-minus-program-cost ratio of +233.3%. Revenue is not profit; see [Google's ROI explanation](https://support.google.com/google-ads/answer/1722066?hl=en).
+**Verificação de margem ilustrativa:** US$ 10.000 de receita líquida indicada com margem de contribuição de 20% rendem US$ 2.000 de contribuição antes dos custos do programa. Com US$ 3.000 de custo de programa, o retorno é (US$ 2.000 - US$ 3.000) / US$ 3.000 = **−33,3%**, apesar de uma razão receita-menos-custo-do-programa de +233,3%. Receita não é lucro; veja a [explicação de ROI do Google](https://support.google.com/google-ads/answer/1722066?hl=en).
 
-Referral attribution does not prove all referred sales are incremental. Estimate the counterfactual with a suitable holdout or other defensible design. If you only have attributed sales, label the result **attributed contribution return**, state the incrementality assumption, and do not claim causal program ROI. Separate observed cash recovery from projected lifetime contribution.
+A atribuição de indicações não prova que todas as vendas indicadas sejam incrementais. Estime o contrafactual com um holdout adequado ou outro desenho defensável. Se você só tiver vendas atribuídas, chame o resultado de **retorno de contribuição atribuída**, declare a premissa de incrementalidade e não alegue ROI causal do programa. Separe a recuperação de caixa observada da contribuição vitalícia projetada.
 
-**Track separately:**
-- Cost per referred customer (CAC via referral)
-- LTV of referred customers (often higher than average)
-- Payback period for referral rewards
+**Acompanhe separadamente:**
+- Custo por cliente indicado (CAC via indicação)
+- LTV dos clientes indicados (muitas vezes maior que a média)
+- Período de payback das recompensas de indicação

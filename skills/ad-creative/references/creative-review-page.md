@@ -1,109 +1,109 @@
-# The Creative Review Page
+# A Página de Revisão de Criativos
 
-A shareable, self-contained web page that presents generated ad concepts for a client or stakeholder to **review and pick** — the visual upgrade to `INDEX.md`. Where the markdown outputs are built for the operator, the review page is built for the person approving the spend: it shows each concept as an in-feed platform mockup, breaks carousels into a labeled frame-by-frame storyboard, lets them toggle copy variations, and discloses what's grounded in real assets.
+Uma página web compartilhável e autocontida que apresenta conceitos de anúncio gerados para um cliente ou stakeholder **revisar e escolher**: a evolução visual do `INDEX.md`. Enquanto as saídas em markdown são feitas para o operador, a página de revisão é feita para quem aprova o investimento: mostra cada conceito como um mockup de plataforma no feed, divide carrosséis em um storyboard quadro a quadro rotulado, permite alternar entre variações de copy e informa o que está embasado em ativos reais.
 
-The template ships at [assets/creative-review-template.html](../assets/creative-review-template.html). It's one file — inline CSS and JS, no build, no dependencies, no network. Open it locally, host it on any static host (Vercel/Netlify/GitHub Pages), or hand off the `.html` file directly.
+O template está em [assets/creative-review-template.html](../assets/creative-review-template.html). É um arquivo único: CSS e JS inline, sem build, sem dependências, sem rede. Abra localmente, hospede em qualquer host estático (Vercel/Netlify/GitHub Pages) ou entregue o arquivo `.html` diretamente.
 
-## When to produce one
+## Quando produzir uma
 
-- **Presenting a batch for approval** — after Mode 1 or Mode 3 generation, package the top concepts into a review page instead of (or alongside) `INDEX.md`. Picking 5 of 50 is a *visual* decision; a client shouldn't have to read markdown to make it.
-- **Pitching a whitelist / co-branded partnership** — the format the source pattern was built for: show the partner exactly what the ad looks like under each handle, with the rollout mechanics spelled out.
-- **A monthly slate review** (Mode 4) — render the slate's concepts so the account-state call and the pick happen off one link.
+- **Apresentar um lote para aprovação**: depois da geração do Modo 1 ou do Modo 3, empacote os melhores conceitos numa página de revisão no lugar do `INDEX.md` (ou junto com ele). Escolher 5 entre 50 é uma decisão *visual*; um cliente não deveria ter que ler markdown para tomá-la.
+- **Propor uma parceria whitelist / co-branded**: o formato para o qual o padrão original foi criado: mostre ao parceiro exatamente como o anúncio fica sob cada handle, com a mecânica de rollout explicada.
+- **Revisão mensal do conjunto** (Modo 4): renderize os conceitos do conjunto para que a decisão sobre o estado da conta e a escolha aconteçam a partir de um único link.
 
-Don't produce one for a single headline tweak or a quick internal gut-check — the markdown output is faster. Reach for the review page when a human who isn't you needs to choose.
+Não produza uma para um ajuste de headline isolado nem para uma checagem interna rápida: a saída em markdown é mais rápida. Recorra à página de revisão quando uma pessoa que não é você precisar escolher.
 
-## How it's built
+## Como ela é construída
 
-The template renders entirely from a JSON block near the top of the file — `<script type="application/json" id="review-data">`. Populate it from your generated concepts and everything else renders — tabs, previews, storyboard, copy panel. You do not edit the render code below the data block. The annotated model below is shown with `//` comments for readability; **the file itself is strict JSON** — no comments, no trailing commas (see "Populating the data safely").
+O template renderiza tudo a partir de um bloco JSON no topo do arquivo: `<script type="application/json" id="review-data">`. Preencha-o com seus conceitos gerados e todo o resto é renderizado: abas, prévias, storyboard, painel de copy. Você não edita o código de renderização abaixo do bloco de dados. O modelo anotado abaixo é mostrado com comentários `//` para facilitar a leitura; **o arquivo em si é JSON estrito**: sem comentários, sem vírgulas finais (veja "Preenchendo os dados com segurança").
 
-### Data model
+### Modelo de dados
 
 ```jsonc
 {
   project: {
-    brand: "Truvani",              // required
-    agency: "Light Labs",          // optional — adds the co-brand line + the default handle fallback (partner label/initials)
-    date: "2026-07-12",            // optional
-    note: "one-line context"       // optional
+    brand: "Truvani",              // obrigatório
+    agency: "Light Labs",          // opcional: adiciona a linha de co-marca + o handle padrão de reserva (rótulo/iniciais do parceiro)
+    date: "2026-07-12",            // opcional
+    note: "contexto em uma linha"  // opcional
   },
-  platforms: ["instagram", "facebook"],   // previews to offer; first is the default. Supported: instagram, facebook
-  concepts: [                              // each concept is one strategic ANGLE (see SKILL.md "Define Your Angles")
+  platforms: ["instagram", "facebook"],   // prévias a oferecer; a primeira é a padrão. Suportadas: instagram, facebook
+  concepts: [                              // cada conceito é um ÂNGULO estratégico (veja SKILL.md "Defina Seus Ângulos")
     {
-      name: "Heavy-Metal Proof",           // required — the angle name
-      tagline: "Lifestyle hero, then the lab results",   // one line, what makes this concept distinct
-      handles: [                            // optional. 1 entry = normal post; 2 = whitelist handle toggle
+      name: "Prova de Metais Pesados",     // obrigatório: o nome do ângulo
+      tagline: "Herói lifestyle, depois os resultados do laboratório",   // uma linha, o que torna este conceito distinto
+      handles: [                            // opcional. 1 item = post normal; 2 = alternância de handle whitelist
         { name: "truvani", partner: "Paid partnership with lightlabs", initials: "TV" },
         { name: "Light Labs", partner: "Paid partnership with truvani", initials: "LL" }
       ],
-      frames: [                             // 1 frame = single ad; multiple = carousel storyboard
+      frames: [                             // 1 quadro = anúncio único; vários = storyboard de carrossel
         {
-          label: "Hook",                    // the frame's job in the narrative arc
-          prompt: "Product bag hero on soft pink, gold-lace overlay",  // image description (shown as placeholder if no image)
-          image: "images/heavy-metal-01.png",   // optional — local path/file URL or data URI; omit for text-only concepts
-          headline: "Finally, a plant-based protein that's third-party tested for heavy metals.",  // optional per-frame overlay
-          headlineTheme: "dark"             // optional: "dark" (default, white text) or "light" (dark text on light imagery)
+          label: "Gancho",                  // a função do quadro no arco narrativo
+          prompt: "Pacote do produto como herói sobre rosa suave, sobreposição de renda dourada",  // descrição da imagem (exibida como placeholder se não houver imagem)
+          image: "images/heavy-metal-01.png",   // opcional: caminho local/URL de arquivo ou data URI; omita para conceitos só de texto
+          headline: "Finalmente, uma proteína vegetal testada por laboratório independente para metais pesados.",  // sobreposição opcional por quadro
+          headlineTheme: "dark"             // opcional: "dark" (padrão, texto branco) ou "light" (texto escuro sobre imagem clara)
         }
-        // … one object per frame
+        // … um objeto por quadro
       ],
-      headlines: [                          // selectable variations; the picked one overlays frame 1 in the preview
-        "Finally, a plant-based protein that's third-party tested for heavy metals.",
-        "We tested our protein for heavy metals. Here's what an independent lab found.",
-        "Most protein powders are never tested for heavy metals. Ours is."
+      headlines: [                          // variações selecionáveis; a escolhida se sobrepõe ao quadro 1 na prévia
+        "Finalmente, uma proteína vegetal testada por laboratório independente para metais pesados.",
+        "Testamos nossa proteína para metais pesados. Veja o que um laboratório independente encontrou.",
+        "A maioria das proteínas em pó nunca é testada para metais pesados. A nossa é."
       ],
-      primaryText: "The caption / body copy.",
-      likes: "6,240",                       // optional — Instagram like count; omit and no count is shown
+      primaryText: "A legenda / o texto do corpo.",
+      likes: "6,240",                       // opcional: contagem de curtidas do Instagram; omita e nenhuma contagem é exibida
       destination: { url: "shop.truvani.com", cta: "Shop now", offer: "72% OFF Protein Starter Kit" },
-      rollout: {                            // optional — the mechanics of how this runs (whitelist, launch plan)
-        title: "How the whitelist runs",
-        steps: ["step 1", "step 2", "…"]
+      rollout: {                            // opcional: a mecânica de como roda (whitelist, plano de lançamento)
+        title: "Como o whitelist funciona",
+        steps: ["passo 1", "passo 2", "…"]
       },
-      grounding: "What in this concept is real — the required disclosure. See below."
+      grounding: "O que neste conceito é real: a divulgação obrigatória. Veja abaixo."
     }
-    // … 2–4 concepts is the sweet spot; more than that and the tabs stop being a decision
+    // … de 2 a 4 conceitos é o ponto ideal; mais do que isso e as abas deixam de ser uma decisão
   ]
 }
 ```
 
-### The frame storyboard = a carousel narrative arc
+### O storyboard de quadros = um arco narrativo de carrossel
 
-A concept's `frames` are its storyboard. Label each frame by the *job it does*, not its content — `Hook`, `The problem`, `The results`, `The ask`. This is the same narrative-arc thinking as the carousel frameworks: a proof-led concept is literally Hook → Problem → Mechanism → Results → Context → Ask. For the five reusable carousel arcs (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough), see `carousel-frameworks.md` in the **social** skill and pick the arc that fits the angle before writing frames.
+Os `frames` de um conceito são o seu storyboard. Rotule cada quadro pela *função que ele cumpre*, não pelo conteúdo: `Gancho`, `O problema`, `Os resultados`, `O pedido`. É o mesmo raciocínio de arco narrativo dos frameworks de carrossel: um conceito guiado por prova é literalmente Gancho → Problema → Mecanismo → Resultados → Contexto → Pedido. Para os cinco arcos reutilizáveis de carrossel (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough), veja `carousel-frameworks.md` na skill **social** e escolha o arco que combina com o ângulo antes de escrever os quadros.
 
-### Images vs. placeholders
+### Imagens vs. placeholders
 
-Every frame renders one of two ways:
-- **`image` provided** — the real creative (from the Mode 3 `images/` folder or a data URI) fills the frame.
-- **`image` omitted** — a styled placeholder shows the frame `label` + `prompt`. This is the intended state for concepts that are copy + image-prompt but not yet rendered to image — the review page is useful *before* images exist, and stays useful as they get filled in.
+Todo quadro é renderizado de uma de duas formas:
+- **`image` informada**: o criativo real (da pasta `images/` do Modo 3 ou de um data URI) preenche o quadro.
+- **`image` omitida**: um placeholder estilizado mostra o `label` + o `prompt` do quadro. É o estado previsto para conceitos que têm copy + prompt de imagem, mas ainda não foram renderizados em imagem: a página de revisão é útil *antes* de as imagens existirem e continua útil conforme elas são preenchidas.
 
-Remote and protocol-relative image URLs are blocked, including URL spellings the browser normalizes. Download authorized creative assets into the local `images/` folder and keep paths relative when hosting or sharing; hosted relative assets still load from that host. This restriction applies to the supplied image sources, not a sandbox for arbitrary edits to the HTML or an assurance about a hosting server.
+URLs de imagem remotas e relativas ao protocolo são bloqueadas, inclusive grafias de URL que o navegador normaliza. Baixe os ativos criativos autorizados para a pasta local `images/` e mantenha os caminhos relativos ao hospedar ou compartilhar; ativos relativos hospedados ainda carregam a partir daquele host. Essa restrição se aplica às fontes de imagem fornecidas, não é um sandbox contra edições arbitrárias no HTML nem uma garantia sobre o servidor de hospedagem.
 
-Ship review pages with placeholders freely; they communicate the concept. Swap in images as they're generated.
+Pode enviar páginas de revisão com placeholders sem receio; eles comunicam o conceito. Troque por imagens conforme forem geradas.
 
-## Grounding — the disclosure block is required
+## Embasamento: o bloco de divulgação é obrigatório
 
-Every concept must carry a `grounding` line, and it must be true. This is the same rule as the Grounded Inputs corpus, surfaced to the client: state exactly what is real (which lab panel, which review, which product photography) and, by omission, what is illustrative. The source pattern's line is the model — *"Results are Truvani's actual Light Labs panel (Vanilla, tested Nov 13, 2025). Imagery is Truvani's own product & lifestyle photography."*
+Todo conceito deve ter uma linha `grounding`, e ela deve ser verdadeira. É a mesma regra do corpus de Insumos Embasados, apresentada ao cliente: diga exatamente o que é real (qual painel de laboratório, qual avaliação, qual fotografia de produto) e, por omissão, o que é ilustrativo. A linha do padrão original é o modelo: *"Os resultados são o painel real da Light Labs da Truvani (Baunilha, testado em 13 de nov. de 2025). As imagens são a fotografia de produto e de lifestyle da própria Truvani."*
 
-Never present invented stats, fabricated test results, or stock imagery as the brand's own. If a concept's proof isn't real yet, the grounding line says so ("Results shown are illustrative pending the lab panel") — a review page that launders fiction as fact is worse than no review page.
+Nunca apresente estatísticas inventadas, resultados de testes fabricados ou imagens de banco como se fossem da marca. Se a prova de um conceito ainda não é real, a linha de embasamento diz isso ("Os resultados exibidos são ilustrativos, aguardando o painel do laboratório"): uma página de revisão que disfarça ficção de fato é pior do que nenhuma página de revisão.
 
-## Populating the data safely
+## Preenchendo os dados com segurança
 
-The `DATA` lives in a `<script type="application/json" id="review-data">` block — it's inert data (parsed with `JSON.parse`), not executable code, so a value can never run as script. Two rules when you write it:
+Os `DATA` ficam num bloco `<script type="application/json" id="review-data">`: são dados inertes (interpretados com `JSON.parse`), não código executável, então um valor nunca pode rodar como script. Duas regras ao escrevê-los:
 
-- **Valid JSON only** — double-quoted keys and strings, no comments, no trailing commas. (The page shows a clear error banner if the JSON is malformed, so a typo fails loud, not silent.)
-- **Escape `<` as `\u003c` in every text value.** A value literally containing `</script>` would otherwise close the data block early. Since agents write the JSON, apply this escape mechanically to all string values. All values are HTML-escaped again at render time, so this is defense-in-depth, but the source-level escape is the one that matters — do it.
+- **Apenas JSON válido**: chaves e strings entre aspas duplas, sem comentários, sem vírgulas finais. (A página mostra um banner de erro claro se o JSON estiver malformado, então um erro de digitação falha de forma visível, não silenciosa.)
+- **Escape `<` como `<` em todo valor de texto.** Um valor que contenha literalmente `</script>` fecharia o bloco de dados antes da hora. Como agentes escrevem o JSON, aplique esse escape mecanicamente a todos os valores de string. Todos os valores são escapados como HTML novamente na renderização, então isso é defesa em profundidade, mas o escape na origem é o que importa: faça-o.
 
-## Producing and delivering it
+## Produzindo e entregando
 
-1. Copy `assets/creative-review-template.html` into the batch's output folder as `review.html` (e.g. `outputs/YYYY-MM-DD/review.html`).
-2. Replace the `DATA` object with the real project — concepts, frames, copy, grounding. Populate `image` paths for any frames you've rendered (keep them relative to the html file so the folder stays portable).
-3. Verify it renders: open it in a browser, click through every concept tab, both platform and handle toggles, and each frame in the storyboard.
-4. Deliver: hand off the folder (html + `images/`), or host it. For a client link, `vercel deploy` or any static host works — it's a single page with local assets.
+1. Copie `assets/creative-review-template.html` para a pasta de saída do lote como `review.html` (por exemplo, `outputs/YYYY-MM-DD/review.html`).
+2. Substitua o objeto `DATA` pelo projeto real: conceitos, quadros, copy, embasamento. Preencha os caminhos de `image` dos quadros que você já renderizou (mantenha-os relativos ao arquivo html para que a pasta continue portátil).
+3. Verifique se renderiza: abra no navegador, clique em todas as abas de conceito, nas duas alternâncias de plataforma e de handle, e em cada quadro do storyboard.
+4. Entregue: repasse a pasta (html + `images/`) ou hospede. Para um link de cliente, `vercel deploy` ou qualquer host estático serve: é uma página única com ativos locais.
 
-Keep the review page next to the markdown outputs, not instead of them: `INDEX.md` and the per-concept files remain the operator's record and the grounding audit trail; `review.html` is the approval surface built on top.
+Mantenha a página de revisão ao lado das saídas em markdown, não no lugar delas: o `INDEX.md` e os arquivos por conceito continuam sendo o registro do operador e a trilha de auditoria do embasamento; o `review.html` é a superfície de aprovação construída por cima.
 
-## Common mistakes
+## Erros comuns
 
-- **Too many concepts** — 2–4 tabs is a decision; 10 is a menu nobody finishes. Curate before you present.
-- **Unlabeled or content-labeled frames** — label by narrative job (`The proof`), not by what's pictured (`Table screenshot`).
-- **Missing or dishonest grounding** — every concept discloses what's real; illustrative proof is labeled illustrative.
-- **Editing the render code** — everything is data-driven; if something won't show, it's a `DATA` field, not the JS.
-- **Absolute image paths** — keep image paths relative so the output folder can be zipped, moved, or hosted intact.
+- **Conceitos demais**: de 2 a 4 abas é uma decisão; 10 é um cardápio que ninguém termina. Faça a curadoria antes de apresentar.
+- **Quadros sem rótulo ou rotulados pelo conteúdo**: rotule pela função narrativa (`A prova`), não pelo que aparece na imagem (`Print da tabela`).
+- **Embasamento ausente ou desonesto**: todo conceito informa o que é real; prova ilustrativa é rotulada como ilustrativa.
+- **Editar o código de renderização**: tudo é orientado por dados; se algo não aparece, é um campo de `DATA`, não o JS.
+- **Caminhos de imagem absolutos**: mantenha os caminhos de imagem relativos para que a pasta de saída possa ser compactada, movida ou hospedada intacta.

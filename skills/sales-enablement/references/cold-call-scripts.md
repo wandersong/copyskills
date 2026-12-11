@@ -1,68 +1,68 @@
-# Cold Call Scripts
+# Scripts de cold call
 
-Scripts for the first 30 seconds of a cold call, voicemails, and the pushback that comes right after the opener. Internalize the structure and say it in your own words. Prospects can hear reading.
+Scripts para os primeiros 30 segundos de uma cold call, para voicemails e para a resistência que vem logo depois da abertura. Absorva a estrutura e diga com suas próprias palavras. O prospect percebe quando você está lendo.
 
-For where calls fit in a multichannel cadence (timing, attempts, which tiers get calls) and the rules on Do Not Call lists and AI voice, see the cold-email skill's multichannel cadence reference and the prospecting skill's compliance reference.
+Para saber onde as ligações se encaixam em uma cadência multicanal (timing, tentativas, quais níveis de lead recebem ligação) e as regras sobre listas de Do Not Call e voz de IA, veja a referência de cadência multicanal da skill cold-email e a referência de compliance da skill prospecting.
 
-## The first 30 seconds
+## Os primeiros 30 segundos
 
-Four beats: who you are, why them, permission, a question.
+Quatro movimentos: quem você é, por que ele, permissão, uma pergunta.
 
-1. **Name and company**, plainly. No "How are you today?"
-2. **The reason for this call**, specific to them: the signal, the trigger, or the problem their segment has.
-3. **Permission**: acknowledge it's a cold call and ask for a short window.
-4. **One question** about their situation, so the call becomes a conversation.
+1. **Nome e empresa**, de forma simples. Nada de "Como vai você hoje?"
+2. **O motivo da ligação**, específico para ele: o sinal, o gatilho ou o problema que o segmento dele tem.
+3. **Permissão**: reconheça que é uma cold call e peça uma janela curta.
+4. **Uma pergunta** sobre a situação dele, para que a ligação vire uma conversa.
 
-> Hi Priya, it's Sam from Acme. This is a cold call; can I take 30 seconds to tell you why I picked up the phone, and you tell me if it's worth continuing?
+> Oi, Priya, aqui é o Sam, da Acme. Esta é uma cold call; posso ter 30 segundos para contar por que peguei o telefone, e você me diz se vale a pena continuar?
 >
-> [yes]
+> [sim]
 >
-> You're hiring two SDRs this quarter. Teams scaling outbound like that usually find their bounce rate climbing before anyone notices, and it quietly hurts every inbox the new reps send from. How are you checking lists before they go into sequences today?
+> Vocês estão contratando dois SDRs neste trimestre. Times que escalam o outbound assim costumam ver a taxa de bounce subir antes de alguém notar, e isso prejudica em silêncio todas as caixas de e-mail dos novos vendedores. Como vocês checam as listas hoje, antes de entrarem nas sequências?
 
-### Openers to use and avoid
+### Aberturas para usar e evitar
 
-| Use | Avoid |
+| Use | Evite |
 |-----|-------|
-| A permission-based opener ("This is a cold call, can I have 30 seconds?") | "Did I catch you at a bad time?" (invites "yes"; call-analysis data ranks it among the worst openers) |
-| A specific reason ("You just opened two growth roles") | "How are you today?" (signals a salesperson immediately) |
-| Mentioning a peer company they'd recognize, if true | Pretending you've met, or "following up" on a conversation that didn't happen |
+| Uma abertura baseada em permissão ("Esta é uma cold call, posso ter 30 segundos?") | "Peguei você em um mau momento?" (convida ao "sim"; dados de análise de ligações a colocam entre as piores aberturas) |
+| Um motivo específico ("Vocês acabaram de abrir duas vagas de growth") | "Como vai você hoje?" (denuncia o vendedor de imediato) |
+| Citar uma empresa par que ele reconheceria, se for verdade | Fingir que já se conhecem, ou fazer "follow-up" de uma conversa que não aconteceu |
 
-### When they say yes to 30 seconds
+### Quando dizem sim aos 30 segundos
 
-Deliver the reason in two sentences and ask the question. Then listen. If there's a real problem, the goal of the call is a meeting, not a sale:
+Entregue o motivo em duas frases e faça a pergunta. Depois escute. Se houver um problema real, o objetivo da ligação é uma reunião, não uma venda:
 
-> Sounds like it's worth a proper look. Would 20 minutes on Thursday work to go through how you're doing it now?
+> Parece que vale uma conversa de verdade. Vinte minutos na quinta funcionariam, para passarmos por como vocês fazem isso hoje?
 
-## Pushback in the first minute
+## Resistência no primeiro minuto
 
-| They say | Respond |
-|----------|---------|
-| "I'm busy" | "Totally understand. Is there a better time this week, or should I send a two-line email instead?" |
-| "Just send me an email" | "Will do. So I send something useful, is [the problem] on your plate this quarter or not really?" (The answer qualifies them either way) |
-| "We already use [competitor]" | "Makes sense, most teams we talk to do. Out of curiosity, how's it handling [the one situation where you're stronger]?" |
-| "Not interested" | "Fair enough. Is that because [the problem] isn't a priority, or you've got it covered?" Ask once, then let them go politely |
-| "How did you get my number?" | Tell them the actual source, and offer to remove them. Then do it |
-| "Who are you again?" | Restart with the name and the one-sentence reason, slower |
+| Eles dizem | Responda |
+|------------|----------|
+| "Estou ocupado" | "Entendo totalmente. Existe um horário melhor esta semana, ou prefere que eu mande um e-mail de duas linhas?" |
+| "Me manda um e-mail" | "Mando sim. Para eu enviar algo útil, [o problema] está na sua mesa neste trimestre ou não muito?" (A resposta qualifica o lead de qualquer forma) |
+| "Já usamos [concorrente]" | "Faz sentido, a maioria dos times com quem falamos usa. Por curiosidade, como ele está lidando com [a situação específica em que você é mais forte]?" |
+| "Sem interesse" | "Justo. É porque [o problema] não é prioridade, ou porque já está resolvido?" Pergunte uma vez, depois deixe a pessoa ir com educação |
+| "Como você conseguiu meu número?" | Diga a fonte real e ofereça removê-lo. Depois remova |
+| "Quem é você mesmo?" | Recomece com o nome e o motivo em uma frase, mais devagar |
 
-Never argue past a second no. Log the reason; it's useful for the weekly sequence review.
+Nunca discuta depois de um segundo não. Registre o motivo; ele é útil para a revisão semanal das sequências.
 
 ## Voicemail
 
-20–30 seconds. The goal is to make the follow-up email recognizable. A callback is a bonus.
+20 a 30 segundos. O objetivo é fazer o e-mail de follow-up ser reconhecido. Um retorno é bônus.
 
-> Hi Priya, Sam from Acme. I'm calling because you're scaling the SDR team, and I had one idea on keeping new reps' lists clean before they start sending. I'll send a short email with it. Again, Sam from Acme.
+> Oi, Priya, Sam da Acme. Estou ligando porque vocês estão escalando o time de SDRs, e eu tinha uma ideia para manter as listas dos novos vendedores limpas antes de começarem a enviar. Vou mandar um e-mail curto com ela. Mais uma vez, Sam, da Acme.
 
-Then send the email within minutes, with a subject line tying it to the call ("my voicemail").
+Depois envie o e-mail em poucos minutos, com um assunto que o ligue à ligação ("meu voicemail").
 
-## Gatekeepers
+## Secretárias e assistentes (gatekeepers)
 
-Be direct and polite: name, company, who you're trying to reach, and a one-line reason. Ask the assistant for advice ("Is Priya the right person for outbound tooling, or is that someone else?"). They often know exactly who owns what.
+Seja direto e educado: nome, empresa, quem você quer alcançar e um motivo em uma linha. Peça conselho à assistente ("A Priya é a pessoa certa para ferramentas de outbound, ou é outra pessoa?"). Elas costumam saber exatamente quem é dono de quê.
 
-## Reviewing calls
+## Revisão das ligações
 
-Record calls where it's legal in both parties' locations (some US states and many countries require everyone's consent), and review a few each week:
-- How long until the prospect spoke?
-- Did the reason sound specific to them?
-- Was there a clear next step?
+Grave as ligações onde for legal nos locais de ambas as partes (alguns estados dos EUA e muitos países exigem o consentimento de todos) e revise algumas por semana:
+- Quanto tempo até o prospect falar?
+- O motivo soou específico para ele?
+- Havia um próximo passo claro?
 
-Track dials, conversations, meetings, and the reasons people gave for saying no. The no-reasons tell you more about the offer than the meetings do.
+Acompanhe ligações feitas, conversas, reuniões e os motivos que as pessoas deram para dizer não. Os motivos do não dizem mais sobre a oferta do que as reuniões.

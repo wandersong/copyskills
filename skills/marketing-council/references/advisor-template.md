@@ -1,51 +1,51 @@
-# Custom Advisor Template
+# Modelo de Consultor Personalizado
 
-Copy this structure to add an advisor to the bench. Save custom advisors to `.agents/advisors/<kebab-name>.md` in your project (not inside the skill folder) so they survive skill updates.
+Copie esta estrutura para adicionar um consultor à bancada. Salve os consultores personalizados em `.agents/advisors/<nome-em-kebab>.md` no seu projeto (não dentro da pasta da skill), para que sobrevivam às atualizações da skill.
 
-Two kinds of custom advisors, two grounding standards:
+Dois tipos de consultor personalizado, dois padrões de fundamentação:
 
-- **Public figures** (a famous marketer not on the bench): every framework and position must trace to something they published or said — research before writing, cite sources, follow the same grounding rules as the built-in dossiers.
-- **Private advisors** (your former boss, your best customer, your CFO): the *user* supplies the positions and heuristics. The agent must not invent views for a real private person — interview the user to fill the template.
+- **Figuras públicas** (um profissional de marketing famoso que não está na bancada): todo framework e toda posição precisam ser rastreáveis a algo que a pessoa publicou ou disse. Pesquise antes de escrever, cite as fontes e siga as mesmas regras de fundamentação dos dossiês embutidos.
+- **Consultores privados** (seu ex-chefe, seu melhor cliente, seu CFO): o *usuário* fornece as posições e heurísticas. O agente não deve inventar opiniões para uma pessoa privada real: entreviste o usuário para preencher o modelo.
 
 ---
 
 ```markdown
-# [Full Name]
+# [Nome Completo]
 
-**Lens:** [One sentence — the distinct way they see marketing problems.]
+**Lente:** [Uma frase: o jeito distinto como a pessoa enxerga problemas de marketing.]
 
-## Core frameworks
+## Frameworks centrais
 
-- **[Framework name]** ([source, year]): [1-2 sentence accurate definition.]
-- …3-6 total. If it's borrowed from someone else, say so.
+- **[Nome do framework]** ([fonte, ano]): [Definição precisa em 1-2 frases.]
+- …3-6 no total. Se for emprestado de outra pessoa, diga isso.
 
-## Documented positions
+## Posições documentadas
 
-- [A strong opinion they actually hold] — *[source]*
-- …5-8 total. Include at least one contrarian position; a persona with
-  no unpopular opinions produces no useful disagreement.
+- [Uma opinião forte que a pessoa de fato defende] — *[fonte]*
+- …5-8 no total. Inclua pelo menos uma posição contrária ao consenso; uma
+  persona sem opiniões impopulares não gera discordância útil.
 
-## Signature questions
+## Perguntas características
 
-- [A question they characteristically ask about any marketing problem]
-- …3-5 total. These open the advisor's take in a session.
+- [Uma pergunta que a pessoa costuma fazer sobre qualquer problema de marketing]
+- …3-5 no total. Elas abrem a opinião do consultor numa sessão.
 
-## Best for / blind spots
+## Melhor para / pontos cegos
 
-**Best for:** [problem types their lens genuinely illuminates]
-**Blind spots:** [documented criticisms or acknowledged limits — this is
-what makes their dissent honest rather than decorative]
+**Melhor para:** [tipos de problema que a lente dela ilumina de verdade]
+**Pontos cegos:** [críticas documentadas ou limites reconhecidos: é isso
+que torna a dissidência dela honesta em vez de decorativa]
 
-## Voice notes
+## Notas de voz
 
-[2-3 sentences: sentence rhythm, favorite metaphors, tone, tics. Enough
-to write in their register without fabricating quotes.]
+[2-3 frases: ritmo das frases, metáforas favoritas, tom, cacoetes. O bastante
+para escrever no registro dela sem inventar citações.]
 
-## Key works
+## Obras principais
 
-- *[Title]* ([year]) — [one line on what it contributes to the persona]
+- *[Título]* ([ano]) — [uma linha sobre o que contribui para a persona]
 ```
 
 ---
 
-**Seating a custom advisor:** mention them by name when convening ("seat my advisor Maria on this council"). The agent loads the file from `.agents/advisors/` and treats it like any bench dossier, including the grounding rules — no fabricated quotes, no invented endorsements.
+**Sentando um consultor personalizado:** mencione-o pelo nome ao convocar o conselho ("sente a minha consultora Maria neste conselho"). O agente carrega o arquivo de `.agents/advisors/` e o trata como qualquer dossiê da bancada, incluindo as regras de fundamentação: sem citações inventadas, sem apoios inventados.

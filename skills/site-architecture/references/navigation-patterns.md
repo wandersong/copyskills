@@ -1,34 +1,34 @@
-# Navigation Patterns
+# Padrões de Navegação
 
-Detailed navigation patterns for different site types and contexts.
+Padrões detalhados de navegação para diferentes tipos de site e contextos.
 
 ---
 
-## Header Navigation
+## Navegação do Cabeçalho
 
-### Simple Header (4-6 items)
+### Cabeçalho Simples (4-6 itens)
 
-Best for: small businesses, simple SaaS, portfolios.
+Indicado para: pequenos negócios, SaaS simples, portfólios.
 
 ```
 [Logo]   Features   Pricing   Blog   About   [CTA Button]
 ```
 
-Rules:
-- Logo always links to homepage
-- CTA button is rightmost, visually distinct (filled button, contrasting color)
-- Items ordered by priority (most visited first)
-- Active page gets visual indicator (underline, bold, color)
+Regras:
+- O logo sempre leva à home
+- O botão de CTA fica mais à direita, visualmente distinto (botão preenchido, cor contrastante)
+- Itens ordenados por prioridade (os mais visitados primeiro)
+- A página ativa recebe um indicador visual (sublinhado, negrito, cor)
 
-### Mega Menu Header
+### Cabeçalho com Mega Menu
 
-Best for: SaaS with many features, e-commerce with categories, large content sites.
+Indicado para: SaaS com muitas features, e-commerce com categorias, sites de conteúdo grandes.
 
 ```
 [Logo]   Product ▾   Solutions ▾   Resources ▾   Pricing   Docs   [CTA]
 ```
 
-When "Product" is hovered/clicked:
+Quando "Product" recebe hover/clique:
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -43,31 +43,31 @@ When "Product" is hovered/clicked:
 └─────────────────────────────────────────────────┘
 ```
 
-Mega menu rules:
-- 2-4 columns max
-- Group items logically (by feature area, use case, or audience)
-- Include a "See all" link at the bottom
-- Don't nest dropdowns inside mega menus
-- Show descriptions for items when labels alone aren't clear
+Regras do mega menu:
+- 2-4 colunas no máximo
+- Agrupe os itens de forma lógica (por área de feature, caso de uso ou público)
+- Inclua um link "Ver tudo" no fim
+- Não aninhe dropdowns dentro de mega menus
+- Mostre descrições nos itens quando os rótulos sozinhos não forem claros
 
-### Split Navigation
+### Navegação Dividida
 
-Best for: apps with both marketing and product nav.
+Indicada para: apps com navegação de marketing e de produto.
 
 ```
 [Logo]   Features   Pricing   Blog        [Login]   [Sign Up]
 ├── Marketing nav (left) ──────┘          └── Auth nav (right) ──┤
 ```
 
-Right side handles authentication actions. Left side handles page navigation.
+O lado direito trata das ações de autenticação. O lado esquerdo trata da navegação entre páginas.
 
 ---
 
-## Footer Navigation
+## Navegação do Rodapé
 
-### Column-Based Footer (Standard)
+### Rodapé em Colunas (Padrão)
 
-Best for: most sites. Organize links into 3-5 themed columns.
+Indicado para: a maioria dos sites. Organize os links em 3-5 colunas temáticas.
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -86,9 +86,9 @@ Best for: most sites. Organize links into 3-5 themed columns.
 └──────────────────────────────────────────────────────────┘
 ```
 
-### Minimal Footer
+### Rodapé Mínimo
 
-Best for: simple sites, landing pages.
+Indicado para: sites simples, landing pages.
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -97,9 +97,9 @@ Best for: simple sites, landing pages.
 └──────────────────────────────────────────────────────────┘
 ```
 
-### Expanded Footer
+### Rodapé Expandido
 
-Best for: sites using footer for SEO (comparison pages, location pages, resource links).
+Indicado para: sites que usam o rodapé para SEO (páginas de comparação, de localização, links de recursos).
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -119,11 +119,11 @@ Best for: sites using footer for SEO (comparison pages, location pages, resource
 
 ---
 
-## Sidebar Navigation
+## Navegação Lateral
 
-### Documentation Sidebar
+### Barra Lateral de Documentação
 
-Persistent left sidebar with collapsible sections.
+Barra lateral esquerda fixa, com seções recolhíveis.
 
 ```
 Getting Started
@@ -151,14 +151,14 @@ Examples
 Changelog
 ```
 
-Rules:
-- Current page highlighted
-- Sections collapsible (expanded by default for active section)
-- Search at top of sidebar
-- "Previous / Next" page navigation at bottom of content area
-- Sticky on scroll (doesn't scroll away)
+Regras:
+- Página atual destacada
+- Seções recolhíveis (expandidas por padrão na seção ativa)
+- Busca no topo da barra lateral
+- Navegação "Anterior / Próxima" página no fim da área de conteúdo
+- Fixa na rolagem (não some ao rolar)
 
-### Blog Category Sidebar
+### Barra Lateral de Categorias do Blog
 
 ```
 Categories
@@ -181,7 +181,7 @@ Newsletter
 
 ## Breadcrumbs
 
-### Standard Format
+### Formato Padrão
 
 ```
 Home > Features > Analytics
@@ -189,13 +189,13 @@ Home > Blog > SEO Category > How to Do Keyword Research
 Home > Docs > API Reference > Authentication
 ```
 
-Rules:
-- Separator: `>` or `/` (be consistent)
-- Every segment is a link except the current page
-- Current page is plain text (not linked)
-- Don't include the current page if the title is already visible as an H1
+Regras:
+- Separador: `>` ou `/` (seja consistente)
+- Todo segmento é um link, exceto a página atual
+- A página atual é texto simples (sem link)
+- Não inclua a página atual se o título já estiver visível como H1
 
-### With Schema Markup
+### Com Schema Markup
 
 ```html
 <nav aria-label="Breadcrumb">
@@ -216,7 +216,7 @@ Rules:
 </nav>
 ```
 
-Or use JSON-LD (recommended):
+Ou use JSON-LD (recomendado):
 
 ```json
 {
@@ -232,22 +232,22 @@ Or use JSON-LD (recommended):
 
 ---
 
-## Mobile Navigation
+## Navegação Mobile
 
-### Hamburger Menu
+### Menu Hambúrguer
 
-Standard for mobile. All nav items collapse into a menu icon.
+Padrão no mobile. Todos os itens da nav se recolhem em um ícone de menu.
 
-Rules:
-- Hamburger icon (three lines) top-right or top-left
-- Full-screen or slide-out panel
-- CTA button visible without opening the menu (sticky header)
-- Search accessible from mobile menu
-- Accordion pattern for nested items
+Regras:
+- Ícone de hambúrguer (três linhas) no canto superior direito ou esquerdo
+- Painel em tela cheia ou deslizante
+- Botão de CTA visível sem abrir o menu (cabeçalho fixo)
+- Busca acessível a partir do menu mobile
+- Padrão sanfona (accordion) para itens aninhados
 
-### Bottom Tab Bar
+### Barra de Abas Inferior
 
-Best for: web apps, PWAs, mobile-first products.
+Indicada para: web apps, PWAs, produtos mobile-first.
 
 ```
 ┌──────────────────────────────────────┐
@@ -260,46 +260,46 @@ Best for: web apps, PWAs, mobile-first products.
 └──────────────────────────────────────┘
 ```
 
-Rules:
-- 3-5 items max
-- Icons + labels (not just icons)
-- Active state clearly indicated
-- Most important action in the center
+Regras:
+- 3-5 itens no máximo
+- Ícones + rótulos (não só ícones)
+- Estado ativo claramente indicado
+- A ação mais importante no centro
 
 ---
 
-## Anti-Patterns
+## Antipadrões
 
-### Things to Avoid
+### O Que Evitar
 
-- **Too many header items** (8+): causes decision paralysis, nav becomes unreadable on smaller screens
-- **Dropdown inception**: dropdowns inside dropdowns inside dropdowns
-- **Mystery icons**: icons without labels — users don't know what they mean
-- **Hidden primary nav**: burying important pages in hamburger menus on desktop
-- **Inconsistent nav between pages**: nav should be identical across the site (except app vs marketing)
-- **No mobile consideration**: desktop nav that doesn't translate to mobile
-- **Footer as sitemap dump**: 50+ links in the footer with no organization
-- **Breadcrumbs that don't match URLs**: breadcrumb says "Products > Widget" but URL is `/shop/widget-pro`
+- **Itens demais no cabeçalho** (8+): causa paralisia de decisão e a nav fica ilegível em telas menores
+- **Dropdown inception**: dropdowns dentro de dropdowns dentro de dropdowns
+- **Ícones misteriosos**: ícones sem rótulos, e os usuários não sabem o que significam
+- **Nav principal escondida**: enterrar páginas importantes em menus hambúrguer no desktop
+- **Nav inconsistente entre páginas**: a nav deve ser idêntica em todo o site (exceto app vs. marketing)
+- **Sem pensar no mobile**: nav de desktop que não se traduz para o mobile
+- **Rodapé como depósito de sitemap**: 50+ links no rodapé sem organização
+- **Breadcrumbs que não batem com as URLs**: o breadcrumb diz "Products > Widget", mas a URL é `/shop/widget-pro`
 
-### Common Fixes
+### Correções Comuns
 
-| Problem | Fix |
+| Problema | Correção |
 |---------|-----|
-| Too many nav items | Group into dropdowns or mega menus |
-| Users can't find pages | Add search, improve labeling |
-| High bounce from nav | Simplify choices, use clearer labels |
-| SEO pages not linked | Add to footer or resource sections |
-| Mobile nav is broken | Test on real devices, use hamburger pattern |
+| Itens demais na nav | Agrupe em dropdowns ou mega menus |
+| Usuários não encontram páginas | Adicione busca, melhore os rótulos |
+| Bounce alto vindo da nav | Simplifique as escolhas, use rótulos mais claros |
+| Páginas de SEO sem link | Adicione ao rodapé ou às seções de recursos |
+| A nav mobile está quebrada | Teste em dispositivos reais, use o padrão hambúrguer |
 
 ---
 
-## Navigation for SEO
+## Navegação para SEO
 
-Internal links in navigation pass PageRank. Use this strategically:
+Os links internos na navegação transmitem PageRank. Use isso com estratégia:
 
-- **Header nav links are strongest** — put your most important pages here
-- **Footer links pass less value** but still matter — good for comparison pages, location pages
-- **Sidebar links** help with section-level authority — good for blog categories, doc sections
-- **Breadcrumbs** provide structural signals to search engines — implement with schema markup
-- **Don't use JavaScript-only nav** — search engines need crawlable HTML links
-- **Use descriptive anchor text** — "Analytics Features" not just "Features"
+- **Os links da nav do cabeçalho são os mais fortes**: coloque ali as suas páginas mais importantes
+- **Os links do rodapé passam menos valor**, mas ainda contam: bons para páginas de comparação e de localização
+- **Os links da barra lateral** ajudam na autoridade no nível da seção: bons para categorias do blog e seções de docs
+- **Os breadcrumbs** dão sinais estruturais aos mecanismos de busca: implemente com schema markup
+- **Não use nav só em JavaScript**: os mecanismos de busca precisam de links HTML rastreáveis
+- **Use texto âncora descritivo**: "Analytics Features", não apenas "Features"

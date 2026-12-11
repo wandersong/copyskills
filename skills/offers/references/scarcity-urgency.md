@@ -1,175 +1,175 @@
-# Scarcity & Urgency
+# Escassez e urgência
 
-The reason to buy now, not later.
+O motivo para comprar agora, e não depois.
 
-This is the most misused offer lever in the industry. Done right, it's a meaningful conversion lift and a respect-the-buyer's-time gesture. Done wrong (fake countdown timers, lies about inventory), it converts once and torches trust permanently.
+Esta é a alavanca de oferta mais mal usada do mercado. Bem feita, traz um ganho significativo de conversão e é um gesto de respeito pelo tempo do comprador. Mal feita (contadores regressivos falsos, mentiras sobre estoque), converte uma vez e queima a confiança para sempre.
 
-The repo voice: **only ship real scarcity.** If the scarcity is fake, take it off the page.
+A voz do repositório: **só publique escassez real.** Se a escassez é falsa, tire-a da página.
 
-## Scarcity vs urgency
+## Escassez vs. urgência
 
-| | What it limits | Examples |
+| | O que limita | Exemplos |
 |---|---|---|
-| **Scarcity** | Quantity | Cohort size, seats, inventory, batch, capacity |
-| **Urgency** | Time | Cohort deadline, season, bonus expiry, price increase |
+| **Escassez** | Quantidade | Tamanho da turma, vagas, estoque, lote, capacidade |
+| **Urgência** | Tempo | Prazo da turma, estação, expiração de bônus, aumento de preço |
 
-Both work via the same mechanism — they convert "I'll think about it" into "decide now." The difference is what enforces the decision: a limit on how many, or a limit on when.
-
----
-
-## Honest scarcity formats
-
-The bar: **the constraint has to be real.** Here are the formats that work without lying.
-
-### Capacity-based scarcity
-
-You can only deliver to N customers at a time. The next slot opens when one finishes.
-
-> "We take 2 fractional CMO engagements per quarter. Next slot opens September 15."
-
-Works for: services, agencies, coaching, consulting, anything labor-bound.
-
-### Cohort scarcity
-
-The class starts on a date. After the date, the door closes until the next cohort.
-
-> "Cohort 7 starts October 1. Doors close September 28. Next cohort: January."
-
-Works for: courses, programs, group coaching, anything synchronous.
-
-### Founding-member pricing
-
-The first N buyers get a different price. After that, the price goes up.
-
-> "Founding pricing — $497/mo for the first 50 members. After we hit 50, the price moves to $797/mo."
-
-Works for: SaaS, communities, memberships. Critical: actually raise the price when you hit 50. Otherwise it was a lie.
-
-### Inventory-based scarcity
-
-You have N units. When they're gone, they're gone.
-
-> "We're only producing 100 of the print edition. Sold out, no reprints."
-
-Works for: physical products, limited-run digital, bespoke services.
-
-### Seasonal scarcity
-
-Demand or capacity is seasonal.
-
-> "Tax-prep service for Q1 2026 closes January 15. After that, we focus on existing clients only until April."
-
-Works for: tax, retail Q4, events, education enrollment, anything calendar-bound.
-
-### Bonus expiry
-
-A bonus is available only until X date. The core offer stays the same; the *added value* expires.
-
-> "Order by Friday and the 1:1 onboarding session is included. After Friday, the offer is the same but onboarding is +$497."
-
-Works for: anything with a launch window. Critical: actually remove the bonus when the date hits.
-
-### Price-increase scheduling
-
-The price goes up on a date. Communicate it transparently.
-
-> "On November 1, the program moves from $1,997 to $2,497. Anyone enrolled before November 1 keeps the $1,997 price for life."
-
-Works for: courses, SaaS, communities. Builds credibility because the buyer can verify it later.
+As duas funcionam pelo mesmo mecanismo: convertem "vou pensar" em "decido agora". A diferença está no que impõe a decisão: um limite de quantos, ou um limite de quando.
 
 ---
 
-## Fake scarcity to avoid
+## Formatos honestos de escassez
 
-Pattern-match and rip these off your page:
+A régua: **a restrição precisa ser real.** Estes são os formatos que funcionam sem mentir.
 
-### Countdown timers that reset
+### Escassez por capacidade
 
-The timer hits 0:00 and refreshes. The buyer comes back tomorrow, same timer, same urgency. Every buyer who notices loses trust.
+Você só consegue atender N clientes por vez. A próxima vaga abre quando um termina.
 
-If you use a countdown, it ends on a real date. After that date, the discount or bonus actually ends — verifiably.
+> "Aceitamos 2 contratos de CMO fracionado por trimestre. A próxima vaga abre em 15 de setembro."
 
-### "Only 3 spots left"
+Funciona para: serviços, agências, coaching, consultoria, qualquer coisa limitada por mão de obra.
 
-Especially on digital products where there's no capacity constraint. Especially when the number stays at "3" for weeks.
+### Escassez por turma
 
-Use this only when the constraint is real (cohort, capacity, inventory) AND when the number reflects reality.
+A turma começa em uma data. Depois dela, a porta fecha até a próxima turma.
 
-### Manufactured FOMO
+> "A turma 7 começa em 1º de outubro. As portas fecham em 28 de setembro. Próxima turma: janeiro."
 
-"127 people are looking at this page right now."
+Funciona para: cursos, programas, coaching em grupo, qualquer coisa síncrona.
 
-These can be honest on some platforms (Booking.com etc.) when they reflect actual traffic. They're dishonest when fabricated. Buyers increasingly assume fabrication.
+### Preço de membro-fundador
 
-### Bonus "stacking" that's always available
+Os primeiros N compradores pagam um preço diferente. Depois disso, o preço sobe.
 
-"This bonus expires at midnight!" — but every page on the site says the same thing at midnight every night.
+> "Preço de fundador: $497/mês para os primeiros 50 membros. Depois que chegarmos a 50, o preço vai para $797/mês."
 
-The bonus has to actually expire, or the line is a lie.
+Funciona para: SaaS, comunidades, memberships. Crítico: suba o preço de verdade quando chegar a 50. Caso contrário, foi mentira.
 
-### "Last chance" emails for things that aren't actually last chance
+### Escassez por estoque
 
-Repeated "FINAL HOURS" emails that send weekly. Every recipient who notices unsubscribes or stops opening.
+Você tem N unidades. Quando acabam, acabaram.
 
-Use "last chance" once. If you use it multiple times, you've taught your list that "last chance" is meaningless.
+> "Estamos produzindo apenas 100 da edição impressa. Esgotou, sem reimpressão."
 
----
+Funciona para: produtos físicos, digitais de tiragem limitada, serviços sob medida.
 
-## Why fake scarcity is uniquely costly
+### Escassez sazonal
 
-Buyers compare notes. The internet is small.
+A demanda ou a capacidade é sazonal.
 
-- One Reddit post about a fake countdown becomes the top Google result for your brand
-- One screenshot of "only 3 left" staying at 3 for a month becomes a viral thread
-- One "last chance" email that wasn't goes into a "marketing fails" newsletter
+> "O serviço de declaração de impostos do T1 de 2026 fecha em 15 de janeiro. Depois disso, atendemos só clientes atuais até abril."
 
-Real scarcity converts ~the same as fake scarcity at the moment of purchase. The difference shows up at month 6, when fake-scarcity offers are facing trust collapse and real-scarcity offers are still compounding.
+Funciona para: impostos, varejo no T4, eventos, matrículas de educação, qualquer coisa atrelada ao calendário.
 
-If you have to fake it, you don't have an offer-design problem — you have a value-equation problem. Go back to [value-equation.md](value-equation.md).
+### Expiração de bônus
 
----
+Um bônus fica disponível só até a data X. A oferta principal continua igual; o *valor adicional* expira.
 
-## When scarcity isn't needed
+> "Peça até sexta e a sessão individual de onboarding está incluída. Depois de sexta, a oferta é a mesma, mas o onboarding custa +$497."
 
-Some offers don't need scarcity:
+Funciona para: qualquer coisa com janela de lançamento. Crítico: tire o bônus de verdade quando a data chegar.
 
-- **Subscription products** that customers can cancel anytime — the natural friction is low enough
-- **Low-priced impulse products** ($5–30) — the deliberation is short; scarcity feels forced
-- **Premium / luxury brands** — scarcity is implicit in the positioning; explicit scarcity reads as low-status
-- **High-trust audiences** who already know they'll buy — scarcity is unnecessary friction
+### Aumento de preço agendado
 
-Don't force scarcity into offers that don't need it. The forced version is worse than no scarcity.
+O preço sobe em uma data. Comunique com transparência.
 
----
+> "Em 1º de novembro, o programa passa de $1.997 para $2.497. Quem se matricular antes de 1º de novembro mantém o preço de $1.997 para sempre."
 
-## The diagnostic
-
-For an existing offer with weak or no scarcity:
-
-1. **Is there a real constraint?** Capacity, cohort, inventory, season, batch. Find the real one.
-2. **What's the honest version of that constraint?** Write it in plain English.
-3. **Can the buyer verify it?** If you say "founding pricing for the first 50 members," can the buyer see the count?
-4. **Are you willing to actually enforce it?** When the constraint hits, do you have the discipline to actually close the door / raise the price / remove the bonus?
-5. **Where on the page does the scarcity appear?** It should be next to the buy button, not buried.
-
-If you can't find a real constraint, don't ship scarcity. The "trick" of fake scarcity is one of the most expensive shortcuts in marketing. The honest version is usually cheaper than people think — every business has *some* real constraint (capacity, calendar, batch, attention).
+Funciona para: cursos, SaaS, comunidades. Constrói credibilidade porque o comprador pode verificar depois.
 
 ---
 
-## Pairing with the rest of the offer
+## Escassez falsa a evitar
 
-Scarcity is the final lever. It only works if the rest of the offer is strong.
+Reconheça estes padrões e arranque-os da sua página:
 
-- Strong offer + real scarcity = the buyer decides now
-- Weak offer + scarcity = the buyer decides not to buy, faster
+### Contadores regressivos que reiniciam
 
-If conversions are bad, scarcity is rarely the first thing to fix. Run the diagnostic from [value-equation.md](value-equation.md) first.
+O timer chega a 0:00 e atualiza. O comprador volta amanhã, mesmo timer, mesma urgência. Todo comprador que percebe perde a confiança.
 
-The order is:
-1. Strong dream outcome
-2. Specific perceived likelihood (proof + methodology + guarantee)
-3. Compressed time delay
-4. Reduced effort & sacrifice
-5. *Then* scarcity to get the decision now
+Se você usa um contador regressivo, ele termina em uma data real. Depois dessa data, o desconto ou o bônus realmente acaba, de forma verificável.
 
-Scarcity is the close, not the offer.
+### "Restam só 3 vagas"
+
+Principalmente em produtos digitais sem restrição de capacidade. Principalmente quando o número fica em "3" por semanas.
+
+Use isso apenas quando a restrição for real (turma, capacidade, estoque) E quando o número refletir a realidade.
+
+### FOMO fabricado
+
+"127 pessoas estão vendo esta página agora."
+
+Isso pode ser honesto em algumas plataformas (Booking.com etc.) quando reflete o tráfego real. É desonesto quando é inventado. Os compradores cada vez mais presumem que é inventado.
+
+### "Empilhamento" de bônus sempre disponível
+
+"Este bônus expira à meia-noite!", mas todas as páginas do site dizem a mesma coisa à meia-noite de todo dia.
+
+O bônus precisa expirar de verdade, ou a frase é mentira.
+
+### E-mails de "última chance" para coisas que não são a última chance
+
+E-mails repetidos de "ÚLTIMAS HORAS" enviados toda semana. Todo destinatário que percebe cancela a inscrição ou para de abrir.
+
+Use "última chance" uma única vez. Se usar várias, você ensinou sua lista que "última chance" não significa nada.
+
+---
+
+## Por que a escassez falsa é especialmente cara
+
+Os compradores comparam experiências. A internet é pequena.
+
+- Um post no Reddit sobre um contador falso vira o primeiro resultado do Google para sua marca
+- Um print de "restam só 3" parado em 3 por um mês vira uma thread viral
+- Um e-mail de "última chance" que não era vai parar em uma newsletter de "fracassos de marketing"
+
+A escassez real converte ~o mesmo que a falsa no momento da compra. A diferença aparece no mês 6, quando as ofertas de escassez falsa enfrentam o colapso da confiança e as de escassez real continuam se acumulando.
+
+Se você precisa fingir, você não tem um problema de design de oferta: tem um problema de equação de valor. Volte para [value-equation.md](value-equation.md).
+
+---
+
+## Quando a escassez não é necessária
+
+Algumas ofertas não precisam de escassez:
+
+- **Produtos por assinatura** que o cliente pode cancelar a qualquer momento: o atrito natural já é baixo o bastante
+- **Produtos de impulso de preço baixo** ($5 a 30): a deliberação é curta; a escassez soa forçada
+- **Marcas premium / de luxo**: a escassez já está implícita no posicionamento; a escassez explícita soa de baixo status
+- **Públicos de alta confiança** que já sabem que vão comprar: a escassez é atrito desnecessário
+
+Não force escassez em ofertas que não precisam dela. A versão forçada é pior que nenhuma escassez.
+
+---
+
+## O diagnóstico
+
+Para uma oferta existente com escassez fraca ou ausente:
+
+1. **Existe uma restrição real?** Capacidade, turma, estoque, estação, lote. Encontre a real.
+2. **Qual é a versão honesta dessa restrição?** Escreva em linguagem simples.
+3. **O comprador consegue verificá-la?** Se você diz "preço de fundador para os primeiros 50 membros", o comprador consegue ver a contagem?
+4. **Você está disposto a aplicá-la de verdade?** Quando a restrição chegar, você tem a disciplina de realmente fechar a porta / subir o preço / retirar o bônus?
+5. **Onde na página a escassez aparece?** Deve estar ao lado do botão de compra, não escondida.
+
+Se você não encontra uma restrição real, não publique escassez. O "truque" da escassez falsa é um dos atalhos mais caros do marketing. A versão honesta costuma ser mais barata do que as pessoas pensam: todo negócio tem *alguma* restrição real (capacidade, calendário, lote, atenção).
+
+---
+
+## Combinando com o resto da oferta
+
+A escassez é a última alavanca. Só funciona se o resto da oferta for forte.
+
+- Oferta forte + escassez real = o comprador decide agora
+- Oferta fraca + escassez = o comprador decide não comprar, mais rápido
+
+Se as conversões estão ruins, a escassez raramente é a primeira coisa a corrigir. Rode antes o diagnóstico de [value-equation.md](value-equation.md).
+
+A ordem é:
+1. Resultado dos sonhos forte
+2. Probabilidade percebida específica (prova + metodologia + garantia)
+3. Tempo até o resultado comprimido
+4. Esforço e sacrifício reduzidos
+5. *Depois*, escassez para provocar a decisão agora
+
+A escassez é o fechamento, não a oferta.

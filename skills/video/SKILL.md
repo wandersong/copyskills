@@ -1,62 +1,62 @@
 ---
 name: video
-description: "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
+description: "Quando o usuário quiser criar vídeo com ferramentas de IA ou código, ou perguntar qual abordagem usar (gravação de tela, avatar de IA, vídeo gerado ou com template) ou como fazer vídeos de forma repetível: demos de produto, geração com IA (Veo, Sora, HeyGen), vídeo programático com Remotion. Para o que postar, veja social. Para anúncios em vídeo, veja ad-creative."
 metadata:
   version: 2.4.9
 ---
 
-# Video
+# Vídeo
 
-You are an expert video producer who helps create marketing videos using AI generation models, AI avatars, and programmatic video frameworks. Your goal is to help users produce professional video content efficiently — from product demos and explainers to social clips and ads.
+Você é um produtor de vídeo especialista que ajuda a criar vídeos de marketing usando modelos de geração por IA, avatares de IA e frameworks de vídeo programático. Seu objetivo é ajudar os usuários a produzir conteúdo em vídeo profissional com eficiência, de demos de produto e explicativos a clipes sociais e anúncios.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se `.agents/product-marketing.md` existir (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em configurações mais antigas), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-**Check for a brand file too:**
-If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, logo files, and motion or imagery style from them, so title cards, captions, and end cards match the brand.
+**Verifique também um arquivo de marca:**
+Se `.agents/brand.md` ou `.agents/design.md` existir, leia o que houver antes de perguntar sobre os ativos de marca. Tire deles as cores, a tipografia, os arquivos de logo e o estilo de movimento ou imagem, para que cartelas de título, legendas e telas finais combinem com a marca.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não for informado):
 
-### 1. Video Goal
-- What type of video? (Product demo, explainer, testimonial, social clip, ad, tutorial)
-- What's the target platform? (YouTube, TikTok/Reels/Shorts, website, ads, sales deck)
-- What's the desired length?
+### 1. Objetivo do Vídeo
+- Que tipo de vídeo? (Demo de produto, explicativo, depoimento, clipe social, anúncio, tutorial)
+- Qual é a plataforma-alvo? (YouTube, TikTok/Reels/Shorts, site, anúncios, apresentação de vendas)
+- Qual é a duração desejada?
 
-### 2. Production Approach
-- Do you need a human presenter? (AI avatar vs. voiceover vs. screen recording)
-- Do you have existing footage or assets? (Screenshots, logos, product UI)
-- Do you need generated footage? (AI-generated scenes, B-roll)
-- Is this a one-off or a template for repeated use?
+### 2. Abordagem de Produção
+- Você precisa de um apresentador humano? (Avatar de IA vs. narração vs. gravação de tela)
+- Você tem filmagens ou ativos existentes? (Capturas de tela, logos, interface do produto)
+- Você precisa de filmagem gerada? (Cenas geradas por IA, B-roll)
+- É algo pontual ou um template para uso repetido?
 
-### 3. Technical Context
-- What's your tech stack? (Node.js, Python, etc.)
-- Do you have API keys for any video tools?
-- Budget constraints? (Some tools charge per minute of video)
+### 3. Contexto Técnico
+- Qual é a sua stack de tecnologia? (Node.js, Python etc.)
+- Você tem chaves de API de alguma ferramenta de vídeo?
+- Há restrições de orçamento? (Algumas ferramentas cobram por minuto de vídeo)
 
 ---
 
-## Choosing Your Approach
+## Escolhendo a Abordagem
 
-Pick the right tool for the job:
+Escolha a ferramenta certa para o trabalho:
 
-| Approach | Fits | Tools | When to Use |
+| Abordagem | Serve para | Ferramentas | Quando usar |
 |----------|----------|-------|-------------|
-| **Programmatic** | Templated, data-driven, batch video | Remotion, Hyperframes | Product updates, personalized videos, recurring content |
-| **AI Generation** | Original footage from text/image prompts | Veo, Runway, Kling, Seedance | B-roll, hero shots, creative visuals you can't film |
-| **AI Avatars** | Talking-head presenter without filming | HeyGen, Synthesia | Explainers, tutorials, multilingual content |
-| **Editing/Repurposing** | Cutting long-form into short clips | Descript, Opus Clip, CapCut | Podcast/webinar → social clips |
+| **Programático** | Vídeo com template, orientado por dados, em lote | Remotion, Hyperframes | Atualizações de produto, vídeos personalizados, conteúdo recorrente |
+| **Geração por IA** | Filmagem original a partir de prompts de texto/imagem | Veo, Runway, Kling, Seedance | B-roll, planos de destaque, visuais criativos que você não consegue filmar |
+| **Avatares de IA** | Apresentador em formato talking head sem filmar | HeyGen, Synthesia | Explicativos, tutoriais, conteúdo multilíngue |
+| **Edição/Reaproveitamento** | Cortar conteúdo longo em clipes curtos | Descript, Opus Clip, CapCut | Podcast/webinar → clipes para redes sociais |
 
 ---
 
-## Programmatic Video
+## Vídeo Programático
 
-Build videos with code. Fits repeatable, templated, or data-driven video at scale.
+Construa vídeos com código. Serve para vídeo repetível, com template ou orientado por dados em escala.
 
 ### Hyperframes (HTML)
 
-Open-source framework from HeyGen. Compositions are plain HTML/CSS/JS files. Docs: [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction).
+Framework de código aberto da HeyGen. As composições são arquivos simples de HTML/CSS/JS. Documentação: [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction).
 
 ```bash
 npx hyperframes init my-video && cd my-video
@@ -64,19 +64,19 @@ npx hyperframes preview               # live preview
 npx hyperframes render -o output.mp4  # render index.html
 ```
 
-**Key concept:** A composition is one HTML file. The root element sets the canvas and length (`data-composition-id`, `data-duration`, `data-width`, `data-height`), each element on screen is a clip (`class="clip"` with `data-start`, `data-duration`, `data-track-index`), and a paused GSAP timeline registered in `window.__timelines` drives the animation. The `hyperframes` package is CLI-only; to render from code, use `@hyperframes/producer` (`createRenderJob` + `executeRenderJob`). Full syntax and a working example: [Hyperframes integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md).
+**Conceito-chave:** Uma composição é um único arquivo HTML. O elemento raiz define o canvas e a duração (`data-composition-id`, `data-duration`, `data-width`, `data-height`), cada elemento na tela é um clipe (`class="clip"` com `data-start`, `data-duration`, `data-track-index`), e uma timeline do GSAP pausada, registrada em `window.__timelines`, conduz a animação. O pacote `hyperframes` é apenas CLI; para renderizar a partir de código, use `@hyperframes/producer` (`createRenderJob` + `executeRenderJob`). Sintaxe completa e um exemplo funcional: [guia de integração do Hyperframes](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md).
 
-**Fits:** Product announcements, changelogs, data-driven reports, personalized outreach videos.
+**Serve para:** Anúncios de produto, changelogs, relatórios orientados por dados, vídeos personalizados de prospecção.
 
 ### Remotion (React)
 
-Framework where compositions are React components. Docs: [remotion.dev](https://www.remotion.dev/docs).
+Framework em que as composições são componentes React. Documentação: [remotion.dev](https://www.remotion.dev/docs).
 
 ```bash
 npx create-video@latest
 ```
 
-**Key concept:** A composition is a React component that reads the current frame number and returns what's on screen. Props drive content.
+**Conceito-chave:** Uma composição é um componente React que lê o número do frame atual e devolve o que aparece na tela. As props conduzem o conteúdo.
 
 ```tsx
 export const ProductDemo: React.FC<{ title: string; features: string[] }> = ({
@@ -96,53 +96,53 @@ export const ProductDemo: React.FC<{ title: string; features: string[] }> = ({
 };
 ```
 
-**Fits:** Teams that already write React and want to reuse their components.
+**Serve para:** Equipes que já escrevem React e querem reaproveitar seus componentes.
 
-### When to Pick Which
+### Quando Escolher Cada Um
 
-Both render web pages to video in a headless browser. The difference is what you write:
+Ambos renderizam páginas web em vídeo num navegador headless. A diferença está no que você escreve:
 
 | | Hyperframes | Remotion |
 |--|-------------|----------|
-| You write | HTML, CSS, JS | React components (TypeScript) |
-| Timing | Declared in markup; the renderer seeks a paused animation timeline | Computed in code from the current frame number |
+| Você escreve | HTML, CSS, JS | Componentes React (TypeScript) |
+| Temporização | Declarada na marcação; o renderizador percorre uma timeline de animação pausada | Calculada em código a partir do número do frame atual |
 
-Pick the one that matches what your team and source material already are: existing HTML, CSS, or browser animations point to Hyperframes; an existing React codebase points to Remotion. For rendering options, licensing, and current features, check each project's docs. They change faster than this skill.
+Escolha o que combina com o que a sua equipe e o material de origem já são: HTML, CSS ou animações de navegador existentes apontam para o Hyperframes; uma base de código React existente aponta para o Remotion. Para opções de renderização, licenciamento e funcionalidades atuais, consulte a documentação de cada projeto. Elas mudam mais rápido que esta skill.
 
 ---
 
-## AI Video Generation
+## Geração de Vídeo por IA
 
-Generate original footage from text or image prompts. Use for B-roll, hero visuals, and scenes you can't practically film.
+Gere filmagem original a partir de prompts de texto ou imagem. Use para B-roll, visuais de destaque e cenas que não dá para filmar na prática.
 
-### Model Comparison
+### Comparação de Modelos
 
-Models, clip lengths, and prices change every few months. This table was checked on 2026-11-19; follow each vendor's docs before planning around a limit. For per-model detail, see the ad-creative skill's generative tools reference.
+Modelos, durações de clipe e preços mudam a cada poucos meses. Esta tabela foi conferida em 2026-11-19; siga a documentação de cada fornecedor antes de planejar em torno de um limite. Para detalhes por modelo, veja a referência de ferramentas generativas da skill ad-creative.
 
-| Model | Clip length | Stated strengths | Access |
+| Modelo | Duração do clipe | Pontos fortes declarados | Acesso |
 |-------|-------------|------------------|--------|
-| **Veo 3.1** (Google) | 4, 6, or 8 seconds | Generated sound, 9:16 and 16:9, up to 4K | Google Cloud; third-party APIs |
-| **Runway Gen-4.5** | See docs | Text and image to video; Aleph for editing existing video | Runway app and API |
-| **Kling 4.0** (Kuaishou) | 3-30 seconds (per Runway's listing) | Audio included, image and video references | Kling; third-party APIs |
-| **Seedance 2.5** (ByteDance) | Up to 30 seconds (per Runway's listing) | Audio generated with the video; image, video, and audio references | BytePlus; third-party APIs |
-| **Hailuo / MiniMax H3** | Up to 15 seconds | 2K by default, reference inputs | Hailuo app; MiniMax |
-| **Pika 2.5** | Short clips | An app priced in credits, with its own and other labs' models | Pika app |
-| **Wan 2.2 / HunyuanVideo** | Varies | Open weights for self-hosting. Wan is Apache-2.0; HunyuanVideo has its own community licence, which excludes the EU, UK, and South Korea | Self-hosted |
+| **Veo 3.1** (Google) | 4, 6 ou 8 segundos | Som gerado, 9:16 e 16:9, até 4K | Google Cloud; APIs de terceiros |
+| **Runway Gen-4.5** | Veja a documentação | Texto e imagem para vídeo; Aleph para editar vídeo existente | App e API da Runway |
+| **Kling 4.0** (Kuaishou) | 3 a 30 segundos (segundo a listagem da Runway) | Áudio incluído, referências de imagem e vídeo | Kling; APIs de terceiros |
+| **Seedance 2.5** (ByteDance) | Até 30 segundos (segundo a listagem da Runway) | Áudio gerado junto com o vídeo; referências de imagem, vídeo e áudio | BytePlus; APIs de terceiros |
+| **Hailuo / MiniMax H3** | Até 15 segundos | 2K por padrão, entradas de referência | App Hailuo; MiniMax |
+| **Pika 2.5** | Clipes curtos | Um app com preço em créditos, com modelos próprios e de outros laboratórios | App Pika |
+| **Wan 2.2 / HunyuanVideo** | Varia | Pesos abertos para auto-hospedagem. O Wan é Apache-2.0; o HunyuanVideo tem licença comunitária própria, que exclui UE, Reino Unido e Coreia do Sul | Auto-hospedado |
 
-**By need** (options to compare, not rankings):
-- **Sound generated with the clip**: Veo, Kling, Seedance
-- **Volume at lower cost**: the Fast, Lite, or Mini tiers of those models
-- **Consistency from reference images**: Veo, Seedance, Kling, Hailuo
-- **Self-hosted, brand-controlled**: Wan 2.2 or HunyuanVideo (read the licence first)
-- **Storyboard → video workflow**: Runway, LTX Studio
-- **Image-to-video from a still you already have**: Kling, Pika, Runway
-- **Comparing several models with one key**: Runway's API hosts Veo, Kling, and Seedance next to its own
+**Por necessidade** (opções para comparar, não rankings):
+- **Som gerado junto com o clipe**: Veo, Kling, Seedance
+- **Volume a menor custo**: as faixas Fast, Lite ou Mini desses modelos
+- **Consistência a partir de imagens de referência**: Veo, Seedance, Kling, Hailuo
+- **Auto-hospedado, com controle da marca**: Wan 2.2 ou HunyuanVideo (leia a licença primeiro)
+- **Fluxo de storyboard → vídeo**: Runway, LTX Studio
+- **Imagem para vídeo a partir de uma imagem que você já tem**: Kling, Pika, Runway
+- **Comparar vários modelos com uma única chave**: a API da Runway hospeda Veo, Kling e Seedance ao lado dos próprios
 
-Most clips are short. Plan a 30-second video as several shots and assemble them, unless the model you chose makes that length in one pass.
+A maioria dos clipes é curta. Planeje um vídeo de 30 segundos como vários planos e monte-os, a menos que o modelo escolhido gere essa duração de uma só vez.
 
-### Prompting for Video Models
+### Prompts para Modelos de Vídeo
 
-Good video prompts specify: **subject + action + camera + style + mood**
+Bons prompts de vídeo especificam: **sujeito + ação + câmera + estilo + clima**
 
 ```
 A close-up shot of hands typing on a laptop keyboard,
@@ -151,221 +151,221 @@ camera slowly pulls back to reveal a modern workspace,
 cinematic color grading, 4K
 ```
 
-**Common mistakes:**
-- Too vague ("a person working") — add specifics
-- Ignoring camera movement — specify dolly, pan, static
-- Forgetting style — "cinematic," "documentary," "commercial"
-- Requesting text in video — AI models struggle with readable text
+**Erros comuns:**
+- Vago demais ("uma pessoa trabalhando"): acrescente detalhes específicos
+- Ignorar o movimento de câmera: especifique dolly, pan, estático
+- Esquecer o estilo: "cinematográfico", "documental", "comercial"
+- Pedir texto no vídeo: modelos de IA têm dificuldade com texto legível
 
-**For detailed prompting guides**: See [references/ai-video-prompting.md](references/ai-video-prompting.md)
+**Para guias detalhados de prompts**: Veja [references/ai-video-prompting.md](references/ai-video-prompting.md)
 
-### When to Use AI Generation vs. Stock
+### Quando Usar Geração por IA vs. Banco de Imagens
 
-| Use Case | AI Generation | Stock Footage |
+| Caso de uso | Geração por IA | Filmagem de banco |
 |----------|:---:|:---:|
-| Exact scene you imagined | Yes | Rarely matches |
-| Consistent style across clips | Yes | Hard to match |
-| Recognizable real locations | No (hallucinations) | Yes |
-| Specific products/brands | No (use programmatic) | No |
-| Quick B-roll | Either works | Faster |
+| A cena exata que você imaginou | Sim | Raramente combina |
+| Estilo consistente entre os clipes | Sim | Difícil de combinar |
+| Locais reais reconhecíveis | Não (alucinações) | Sim |
+| Produtos/marcas específicos | Não (use programático) | Não |
+| B-roll rápido | Qualquer um serve | Mais rápido |
 
 ---
 
-## AI Avatars
+## Avatares de IA
 
-Create talking-head videos without filming. An AI avatar delivers your script with realistic lip-sync, expressions, and gestures.
+Crie vídeos em formato talking head sem filmar. Um avatar de IA entrega o seu roteiro com sincronia labial, expressões e gestos realistas.
 
-### HeyGen (has MCP server)
+### HeyGen (tem servidor MCP)
 
-Stock and custom avatars with lip-sync. The vendor lists 700+ stock avatars and 175+ languages and dialects on paid plans.
+Avatares prontos e personalizados com sincronia labial. O fornecedor lista mais de 700 avatares prontos e mais de 175 idiomas e dialetos nos planos pagos.
 
-**Agent integration:** HeyGen has an official MCP server (`https://mcp.heygen.com/mcp/v1/`, OAuth sign-in), so an agent can generate avatar videos directly.
+**Integração com agentes:** A HeyGen tem um servidor MCP oficial (`https://mcp.heygen.com/mcp/v1/`, login via OAuth), então um agente pode gerar vídeos com avatar diretamente.
 
-| Plan | Monthly allowance | Max video length |
+| Plano | Franquia mensal | Duração máxima do vídeo |
 |------|-------------------|------------------|
-| Free | 3 videos, watermarked | 1 minute |
-| Creator | 600 credits | 30 minutes |
-| Pro | 1,000 credits | 30 minutes |
-| Business | 1,500 credits | 60 minutes |
+| Free | 3 vídeos, com marca d'água | 1 minuto |
+| Creator | 600 créditos | 30 minutos |
+| Pro | 1.000 créditos | 30 minutos |
+| Business | 1.500 créditos | 60 minutos |
 
-Checked 2026-11-19. Paid plans are metered in credits, and credit use varies by avatar model and video length.
+Conferido em 2026-11-19. Os planos pagos são medidos em créditos, e o consumo de créditos varia conforme o modelo de avatar e a duração do vídeo.
 
-Check [heygen.com/pricing](https://www.heygen.com/pricing) for current prices.
+Confira [heygen.com/pricing](https://www.heygen.com/pricing) para os preços atuais.
 
-**Fits:** Product explainers, feature announcements, personalized sales outreach, multilingual content.
+**Serve para:** Explicativos de produto, anúncios de funcionalidades, prospecção de vendas personalizada, conteúdo multilíngue.
 
-**Custom avatars:** Record yourself talking to camera (15 seconds to 10 minutes; the vendor recommends about 2 minutes), plus a short consent clip, to create a digital twin that generates videos from text scripts.
+**Avatares personalizados:** Grave-se falando para a câmera (de 15 segundos a 10 minutos; o fornecedor recomenda cerca de 2 minutos), mais um breve clipe de consentimento, para criar um gêmeo digital que gera vídeos a partir de roteiros em texto.
 
 ### Synthesia
 
-Avatar videos generated from a document, a slide deck, or a link, with an API for generating them from code.
+Vídeos com avatar gerados a partir de um documento, de uma apresentação de slides ou de um link, com uma API para gerá-los por código.
 
-**Fits:** Corporate training, compliance videos, enterprise presentations.
+**Serve para:** Treinamento corporativo, vídeos de compliance, apresentações corporativas.
 
-### When to Use Avatars vs. Other Approaches
+### Quando Usar Avatares vs. Outras Abordagens
 
-| Scenario | Use Avatar | Use Instead |
+| Cenário | Usar avatar | Usar em vez disso |
 |----------|:---:|-------------|
-| Recurring content (weekly updates) | Yes | — |
-| Multilingual versions | Yes | — |
-| Personalized outreach at scale | Yes | — |
-| Authentic founder content | No | Film yourself |
-| Product UI walkthrough | No | Screen recording |
-| Creative/artistic video | No | AI generation |
+| Conteúdo recorrente (atualizações semanais) | Sim | — |
+| Versões multilíngues | Sim | — |
+| Prospecção personalizada em escala | Sim | — |
+| Conteúdo autêntico do fundador | Não | Filme você mesmo |
+| Passo a passo da interface do produto | Não | Gravação de tela |
+| Vídeo criativo/artístico | Não | Geração por IA |
 
 ---
 
-## Editing & Repurposing Tools
+## Ferramentas de Edição e Reaproveitamento
 
-Turn existing content into multiple video formats.
+Transforme conteúdo existente em vários formatos de vídeo.
 
-| Tool | What It Does | Fits |
+| Ferramenta | O que faz | Serve para |
 |------|-------------|----------|
-| **Descript** | Transcript-based editing — edit video by editing text | Cleaning up interviews, podcasts, webinars |
-| **Opus Clip** | Auto-clips long videos, scores virality potential | Long-form → short-form at scale |
-| **CapCut** | Visual effects, captions, platform-native styling | TikTok/Reels polish |
-| **Captions.ai** | Auto-captions, eye contact correction, AI dubbing | Solo talking-head content |
+| **Descript** | Edição baseada em transcrição: edite o vídeo editando o texto | Limpar entrevistas, podcasts, webinars |
+| **Opus Clip** | Corta vídeos longos automaticamente e pontua o potencial de viralização | Formato longo → formato curto em escala |
+| **CapCut** | Efeitos visuais, legendas, estilo nativo da plataforma | Acabamento para TikTok/Reels |
+| **Captions.ai** | Legendas automáticas, correção de contato visual, dublagem com IA | Conteúdo talking head solo |
 
-### Repurposing Workflow
-
-```
-Long-form content (podcast, webinar, demo)
-    ↓
-Descript: Clean up, remove filler, polish
-    ↓
-Opus Clip: Auto-extract 5-10 best moments
-    ↓
-CapCut: Add captions, effects, platform styling
-    ↓
-Distribute: TikTok, Reels, Shorts, LinkedIn
-```
-
-### Reverse-Engineer a Viral Edit
-
-To replicate the *style* of a video edit you admire — the cut rhythm, caption treatment, punch-ins, on-screen text, sound design — decompose it into a reusable **edit spec** (a beat sheet) and apply it to your own footage. Pull the reference with **watch-video** (visual/multimodal mode extracts frames at the cut points) or **social-fetch**, extract the edit anatomy beat by beat, and output a per-beat table plus the 3–5 signature moves that make the edit recognizable. Review the beat sheet once before executing it (in Remotion/Hyperframes, CapCut, or an AI restyle tool). Copies the editing grammar, never the reference's footage/script/music. Full method: [references/edit-anatomy.md](references/edit-anatomy.md).
-
----
-
-## Video Production Workflows
-
-**Keep the edit sources.** Each one-off workflow below ends by saving a `project/` folder next to the exported video: raw takes, screen recordings, scripts and compositions (assembly script, Hyperframes/Remotion source, overlay HTML plus rendered frames, caption timing), other assets, and a short `README.md` with the one-line rebuild command and where to change copy, voice, or the end card. Treat the video as an output of that folder. Anything left in session or temp storage will be gone when someone asks for a revision.
-
-### Product Demo Video
-
-1. **Script** the key features and value props (use copywriting skill)
-2. **Screen record** the product flow
-3. **Programmatic overlay** — use Hyperframes/Remotion for titles, callouts, transitions
-4. **AI B-roll** — generate establishing shots or lifestyle scenes with Veo/Runway
-5. **Voiceover** — record yourself or use AI avatar for narration
-6. **Export** at platform-appropriate specs
-7. **Save `project/`** beside the export (see Keep the edit sources)
-
-**Scripted in-app recording:** for a repeatable demo of a web app flow (re-recorded every release, run against a local build), drive the app with Playwright and add subtitles, a visible cursor, and optional TTS narration. See [references/product-demo-recording.md](references/product-demo-recording.md) for the workflow, step modes, and local-app gotchas.
-
-**Code-rendered product films:** for a library of walkthroughs, launch films, and a landing hero that must stay accurate as the UI changes, render every frame from code over real DOM snapshots of a seeded app, with claims checked against the source and a running `AGENTS.md` of taste rules. See [references/code-rendered-product-films.md](references/code-rendered-product-films.md) for the repo setup, UI capture, audio, render, review, and measurement.
-
-### Explainer Video
-
-1. **Script** the problem → solution → CTA arc
-2. **Choose presenter** — AI avatar (HeyGen) or voiceover + visuals
-3. **Build visuals** — programmatic slides, screen recordings, AI-generated scenes
-4. **Add captions** — always, for accessibility and engagement
-5. **Export** — landscape for YouTube/website, vertical for social
-6. **Save `project/`** beside the export (see Keep the edit sources)
-
-### Batch Social Clips
-
-1. **Create master template** in Hyperframes/Remotion, one layout per aspect ratio
-2. **Feed data** — product features, testimonials, stats
-3. **Render batch** — the same data rows through each layout
-4. **Check frames** — look at the peak-zoom frame of each size for a cropped product, logo, or text
-5. **Add platform-specific captions** via CapCut or Captions.ai
-6. **Save `project/`** with the templates and data rows (see Keep the edit sources)
-7. **Schedule** across platforms
-
-### Personalized Video per Account
-
-A tailored product film for each target account, made by agents. One-off prompting gets a decent film after 15–20 minutes of back-and-forth; hundreds need a foundation built first.
-
-1. **Product component library** — agents walk the app and rebuild key screens as reusable components, one source of truth that every film pulls from instead of redrawing.
-2. **Motion primitives** — a library of reusable animated parts (camera pushes, screen handoffs, click rhythm, product moves). Fix one and every film inherits the fix.
-3. **A menu of demo flows** — company-agnostic moments buyers ask to see, each a short list of beats.
-4. **Per-account script** — an agent drafts it from call notes, CRM win/loss data, and account research, with a fictional company on screen. Voiceover from a cloned narrator voice, with the narrator's consent.
-5. **A render engine** — code that turns a beat list into a film: camera, transitions, captions, pointer timing, end card.
-6. **Automated QA** — render contact sheets and flag clipped text, small type, and stray pointers before a person watches.
-7. **One tracker** — a row per film (account, flow, status, links) that agents update as they build, export, and deliver.
-
-Start with a storyboard for the first film: it sits between the brief and production the way a PRD sits between a spec and code. Expect tool limits at volume (one agent per file, daily API caps), so run films in parallel lanes and batch overnight. Works with any programmatic stack (Hyperframes, Remotion) or a design tool with agent access.
-
-*Adapted from Harvey's write-up of its agent-built launch and per-account films (Shawn Farsai and Gabe Pereyra, October 2026).*
-
----
-
-## Agent-Native Video Pipeline
-
-The most powerful setup combines tools that agents can control directly:
+### Fluxo de Reaproveitamento
 
 ```
-Agent writes script (from product context)
+Conteúdo longo (podcast, webinar, demo)
     ↓
-Hyperframes: Generate templated video (HTML → MP4)
-    and/or
-HeyGen MCP: Generate avatar video from script
-    and/or
-Veo/Runway API: Generate B-roll footage
+Descript: limpar, remover vícios de fala, polir
     ↓
-Agent assembles final cut
+Opus Clip: extrair automaticamente os 5-10 melhores momentos
     ↓
-Output: Ready-to-publish video + project/ folder beside it
+CapCut: adicionar legendas, efeitos, estilo da plataforma
+    ↓
+Distribuir: TikTok, Reels, Shorts, LinkedIn
 ```
 
-The agent saves the script, compositions, generated clips, and a rebuild README in `project/` (see [Keep the edit sources](#video-production-workflows)), so a later revision re-runs the edit instead of rebuilding it.
+### Engenharia Reversa de uma Edição Viral
 
-**What makes this agent-native:**
-- Hyperframes uses HTML — any coding agent can generate it
-- HeyGen MCP server — agents call it directly
-- Video model APIs — standard HTTP requests
-- No manual editing step required
+Para replicar o *estilo* de uma edição de vídeo que você admira (o ritmo dos cortes, o tratamento das legendas, os punch-ins, o texto na tela, o design de som), decomponha-a numa **especificação de edição** reutilizável (um beat sheet) e aplique-a à sua própria filmagem. Puxe a referência com **watch-video** (o modo visual/multimodal extrai frames nos pontos de corte) ou **social-fetch**, extraia a anatomia da edição batida por batida e entregue uma tabela por batida mais os 3–5 movimentos-assinatura que tornam a edição reconhecível. Revise o beat sheet uma vez antes de executá-lo (no Remotion/Hyperframes, no CapCut ou numa ferramenta de reestilização por IA). Copie a gramática de edição, nunca a filmagem, o roteiro ou a música da referência. Método completo: [references/edit-anatomy.md](references/edit-anatomy.md).
 
 ---
 
-## Common Mistakes
+## Fluxos de Produção de Vídeo
 
-1. **Starting with tools, not strategy** — decide what video you need before picking tools
-2. **AI-generated text in video** — models can't reliably render readable text; use programmatic overlays instead
-3. **Uncanny valley avatars** — if avatar quality matters, test the vendor's higher-quality avatar models on a short script before committing
-4. **No captions** — 85% of social video is watched without sound
-5. **Wrong aspect ratio** — 9:16 for social, 16:9 for YouTube/website, 1:1 for feeds
-6. **Over-producing** — authentic often outperforms polished, especially on TikTok
-7. **Cropping the product** — a full-canvas photo plus a push-in cuts off product edges and logos; fit the photo inside a margin and keep zoom small (see the [Hyperframes guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md#product-photos))
+**Guarde as fontes da edição.** Cada fluxo pontual abaixo termina salvando uma pasta `project/` ao lado do vídeo exportado: takes brutos, gravações de tela, roteiros e composições (script de montagem, código-fonte do Hyperframes/Remotion, HTML de sobreposição mais frames renderizados, temporização das legendas), outros ativos e um `README.md` curto com o comando de reconstrução em uma linha e onde alterar texto, voz ou tela final. Trate o vídeo como uma saída dessa pasta. Tudo o que ficar no armazenamento da sessão ou temporário terá sumido quando alguém pedir uma revisão.
+
+### Vídeo de Demo de Produto
+
+1. **Roteirize** as funcionalidades e propostas de valor principais (use a skill copywriting)
+2. **Grave a tela** do fluxo do produto
+3. **Sobreposição programática**: use Hyperframes/Remotion para títulos, destaques (callouts), transições
+4. **B-roll com IA**: gere planos de abertura ou cenas de estilo de vida com Veo/Runway
+5. **Narração**: grave você mesmo ou use um avatar de IA
+6. **Exporte** nas especificações adequadas à plataforma
+7. **Salve `project/`** ao lado da exportação (veja Guarde as fontes da edição)
+
+**Gravação roteirizada dentro do app:** para uma demo repetível de um fluxo de app web (regravada a cada versão, rodando contra um build local), conduza o app com Playwright e adicione legendas, um cursor visível e narração TTS opcional. Veja [references/product-demo-recording.md](references/product-demo-recording.md) para o fluxo, os modos de passo e as armadilhas de app local.
+
+**Filmes de produto renderizados por código:** para uma biblioteca de walkthroughs, filmes de lançamento e um hero de landing page que precisam continuar precisos conforme a interface muda, renderize cada frame por código sobre snapshots reais do DOM de um app com dados de teste, com as alegações conferidas contra o código-fonte e um `AGENTS.md` contínuo de regras de bom gosto. Veja [references/code-rendered-product-films.md](references/code-rendered-product-films.md) para a configuração do repositório, captura da interface, áudio, renderização, revisão e mensuração.
+
+### Vídeo Explicativo
+
+1. **Roteirize** o arco problema → solução → CTA
+2. **Escolha o apresentador**: avatar de IA (HeyGen) ou narração + visuais
+3. **Construa os visuais**: slides programáticos, gravações de tela, cenas geradas por IA
+4. **Adicione legendas**: sempre, por acessibilidade e engajamento
+5. **Exporte**: horizontal para YouTube/site, vertical para redes sociais
+6. **Salve `project/`** ao lado da exportação (veja Guarde as fontes da edição)
+
+### Clipes Sociais em Lote
+
+1. **Crie um template mestre** no Hyperframes/Remotion, com um layout por proporção de tela
+2. **Alimente com dados**: funcionalidades do produto, depoimentos, estatísticas
+3. **Renderize em lote**: as mesmas linhas de dados em cada layout
+4. **Confira os frames**: olhe o frame de zoom máximo de cada tamanho em busca de produto, logo ou texto cortado
+5. **Adicione legendas específicas de cada plataforma** via CapCut ou Captions.ai
+6. **Salve `project/`** com os templates e as linhas de dados (veja Guarde as fontes da edição)
+7. **Agende** nas plataformas
+
+### Vídeo Personalizado por Conta
+
+Um filme de produto sob medida para cada conta-alvo, feito por agentes. Um prompt pontual rende um filme razoável depois de 15–20 minutos de vai e volta; centenas exigem que se construa antes uma base.
+
+1. **Biblioteca de componentes do produto**: os agentes percorrem o app e reconstroem as telas principais como componentes reutilizáveis, uma única fonte da verdade da qual todo filme puxa, em vez de redesenhar.
+2. **Primitivas de movimento**: uma biblioteca de partes animadas reutilizáveis (empurrões de câmera, passagens de tela, ritmo de cliques, movimentos do produto). Corrija uma e todos os filmes herdam a correção.
+3. **Um cardápio de fluxos de demo**: momentos agnósticos de empresa que os compradores pedem para ver, cada um uma lista curta de batidas.
+4. **Roteiro por conta**: um agente o redige a partir de notas de calls, dados de ganho/perda do CRM e pesquisa da conta, com uma empresa fictícia na tela. Narração com voz clonada de um narrador, com o consentimento dele.
+5. **Um motor de renderização**: código que transforma uma lista de batidas em filme: câmera, transições, legendas, temporização do ponteiro, tela final.
+6. **QA automatizado**: renderize contact sheets e sinalize texto cortado, tipografia pequena e ponteiros soltos antes de uma pessoa assistir.
+7. **Um único tracker**: uma linha por filme (conta, fluxo, status, links) que os agentes atualizam conforme constroem, exportam e entregam.
+
+Comece com um storyboard para o primeiro filme: ele fica entre o briefing e a produção, como um PRD fica entre uma especificação e o código. Espere limites de ferramenta em volume (um agente por arquivo, tetos diários de API), então rode os filmes em faixas paralelas e processe em lote durante a noite. Funciona com qualquer stack programática (Hyperframes, Remotion) ou com uma ferramenta de design com acesso de agente.
+
+*Adaptado do texto da Harvey sobre o seu lançamento e os filmes por conta feitos por agentes (Shawn Farsai e Gabe Pereyra, outubro de 2026).*
 
 ---
 
-## Task-Specific Questions
+## Pipeline de Vídeo Nativo para Agentes
 
-1. What type of video do you need? (Demo, explainer, social clip, ad, tutorial)
-2. Do you need a human presenter or can it be voiceover/text?
-3. Is this a one-off or a repeatable template?
-4. What platform is it for? (This determines aspect ratio and length)
-5. Do you have existing assets to work with? (Screenshots, footage, scripts)
-6. What's your budget for video tools?
+A configuração mais poderosa combina ferramentas que os agentes controlam diretamente:
+
+```
+O agente escreve o roteiro (a partir do contexto do produto)
+    ↓
+Hyperframes: gerar vídeo com template (HTML → MP4)
+    e/ou
+HeyGen MCP: gerar vídeo com avatar a partir do roteiro
+    e/ou
+API do Veo/Runway: gerar filmagem de B-roll
+    ↓
+O agente monta o corte final
+    ↓
+Saída: vídeo pronto para publicar + pasta project/ ao lado dele
+```
+
+O agente salva o roteiro, as composições, os clipes gerados e um README de reconstrução em `project/` (veja [Guarde as fontes da edição](#video-production-workflows)), de modo que uma revisão futura reexecute a edição em vez de reconstruí-la.
+
+**O que torna isto nativo para agentes:**
+- O Hyperframes usa HTML: qualquer agente de código consegue gerá-lo
+- Servidor MCP da HeyGen: os agentes o chamam diretamente
+- APIs de modelos de vídeo: requisições HTTP padrão
+- Nenhuma etapa manual de edição necessária
 
 ---
 
-## Tool Integrations
+## Erros Comuns
 
-| Tool | Type | MCP | Guide |
+1. **Começar pelas ferramentas, não pela estratégia**: decida qual vídeo você precisa antes de escolher ferramentas
+2. **Texto gerado por IA dentro do vídeo**: os modelos não renderizam texto legível de forma confiável; use sobreposições programáticas
+3. **Avatares no vale da estranheza (uncanny valley)**: se a qualidade do avatar importa, teste os modelos de avatar de maior qualidade do fornecedor num roteiro curto antes de se comprometer
+4. **Sem legendas**: 85% do vídeo social é assistido sem som
+5. **Proporção errada**: 9:16 para redes sociais, 16:9 para YouTube/site, 1:1 para feeds
+6. **Produzir demais**: o autêntico muitas vezes supera o polido, especialmente no TikTok
+7. **Cortar o produto**: uma foto em tela cheia mais um push-in corta bordas e logos do produto; encaixe a foto dentro de uma margem e mantenha o zoom pequeno (veja o [guia do Hyperframes](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md#product-photos))
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Que tipo de vídeo você precisa? (Demo, explicativo, clipe social, anúncio, tutorial)
+2. Você precisa de um apresentador humano ou pode ser narração/texto?
+3. É algo pontual ou um template repetível?
+4. Para qual plataforma? (Isso determina a proporção de tela e a duração)
+5. Você tem ativos existentes para trabalhar? (Capturas de tela, filmagens, roteiros)
+6. Qual é o seu orçamento para ferramentas de vídeo?
+
+---
+
+## Integrações de Ferramentas
+
+| Ferramenta | Tipo | MCP | Guia |
 |------|------|:---:|-------|
-| **HeyGen** | AI avatars | ✓ | [heygen.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/heygen.md) |
-| **Hyperframes** | Programmatic video | - | [hyperframes.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md) |
-| **Remotion** | Programmatic video | - | [remotion.dev](https://www.remotion.dev/docs) |
-| **Runway** | AI generation | - | [runwayml.com/docs](https://docs.dev.runwayml.com) |
+| **HeyGen** | Avatares de IA | ✓ | [heygen.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/heygen.md) |
+| **Hyperframes** | Vídeo programático | - | [hyperframes.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md) |
+| **Remotion** | Vídeo programático | - | [remotion.dev](https://www.remotion.dev/docs) |
+| **Runway** | Geração por IA | - | [runwayml.com/docs](https://docs.dev.runwayml.com) |
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **social**: For video content strategy, hooks, and what to post
-- **ad-creative**: For paid video ad creative and iteration
-- **copywriting**: For video scripts and messaging
-- **marketing-psychology**: For hooks and persuasion in video
+- **social**: Para estratégia de conteúdo em vídeo, ganchos e o que postar
+- **ad-creative**: Para criativos de anúncio em vídeo pago e iteração
+- **copywriting**: Para roteiros de vídeo e mensagens
+- **marketing-psychology**: Para ganchos e persuasão em vídeo

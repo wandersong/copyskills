@@ -1,166 +1,166 @@
-# Pricing Research Methods
+# Métodos de Pesquisa de Preços
 
-## Contents
-- Van Westendorp Price Sensitivity Meter (The Four Questions, How to Analyze, Survey Tips, Sample Output)
-- MaxDiff Analysis (How It Works, Example Survey Question, Analyzing Results, Using MaxDiff for Packaging)
-- Willingness to Pay Surveys
-- Usage-Value Correlation Analysis
+## Conteúdo
+- Van Westendorp Price Sensitivity Meter (As Quatro Perguntas, Como Analisar, Dicas de Pesquisa, Exemplo de Resultado)
+- Análise MaxDiff (Como Funciona, Exemplo de Pergunta, Analisando os Resultados, Usando o MaxDiff para Empacotamento)
+- Pesquisas de Disposição a Pagar
+- Análise de Correlação Uso-Valor
 
 ## Van Westendorp Price Sensitivity Meter
 
-The Van Westendorp survey identifies the acceptable price range for your product.
+A pesquisa Van Westendorp identifica a faixa de preço aceitável para o seu produto.
 
-### The Four Questions
+### As Quatro Perguntas
 
-Ask each respondent:
-1. "At what price would you consider [product] to be so expensive that you would not consider buying it?" (Too expensive)
-2. "At what price would you consider [product] to be priced so low that you would question its quality?" (Too cheap)
-3. "At what price would you consider [product] to be starting to get expensive, but you still might consider it?" (Expensive/high side)
-4. "At what price would you consider [product] to be a bargain—a great buy for the money?" (Cheap/good value)
+Pergunte a cada respondente:
+1. "A que preço você consideraria [produto] tão caro que não pensaria em comprá-lo?" (Caro demais)
+2. "A que preço você consideraria [produto] tão barato que desconfiaria da qualidade?" (Barato demais)
+3. "A que preço você consideraria [produto] começando a ficar caro, mas ainda poderia considerá-lo?" (Lado caro)
+4. "A que preço você consideraria [produto] uma pechincha, uma ótima compra pelo dinheiro?" (Lado barato/bom valor)
 
-### How to Analyze
+### Como Analisar
 
-1. Validate responses in one currency, billing period, and product description. Flag missing, nonnumeric, or inconsistent threshold ordering (`too cheap ≤ cheap ≤ expensive ≤ too expensive`); document any exclusions instead of silently changing answers.
-2. Plot candidate price on the x-axis and the share of respondents on the y-axis. The two cheap curves decrease as price rises; the two expensive curves increase. At each candidate price `p`, use:
+1. Valide as respostas em uma só moeda, período de cobrança e descrição de produto. Sinalize respostas ausentes, não numéricas ou com ordem de limites inconsistente (`barato demais ≤ barato ≤ caro ≤ caro demais`); documente qualquer exclusão em vez de alterar respostas em silêncio.
+2. Plote o preço candidato no eixo x e a parcela de respondentes no eixo y. As duas curvas do lado barato diminuem conforme o preço sobe; as duas do lado caro aumentam. Para cada preço candidato `p`, use:
 
-   | Curve | Share to plot | Direction |
+   | Curva | Parcela a plotar | Direção |
    |-------|---------------|-----------|
-   | Too cheap | Respondents whose too-cheap threshold is at or above `p` | Decreasing |
-   | Cheap / good value | Respondents whose cheap threshold is at or above `p` | Decreasing |
-   | Expensive | Respondents whose expensive threshold is at or below `p` | Increasing |
-   | Too expensive | Respondents whose too-expensive threshold is at or below `p` | Increasing |
+   | Barato demais | Respondentes cujo limite de barato demais está em `p` ou acima | Decrescente |
+   | Barato / bom valor | Respondentes cujo limite de barato está em `p` ou acima | Decrescente |
+   | Caro | Respondentes cujo limite de caro está em `p` ou abaixo | Crescente |
+   | Caro demais | Respondentes cujo limite de caro demais está em `p` ou abaixo | Crescente |
 
-   Use a consistent endpoint convention for ties and record it. Do not apply an increasing cumulative distribution to all four questions: it reverses the meaning of the cheap curves. [Sawtooth's example](https://sawtoothsoftware.com/resources/blog/posts/van-westendorp-pricing-sensitivity-meter) illustrates the too-cheap share falling as price increases.
-3. Find the intersections:
-   - **Point of Marginal Cheapness (PMC):** "Too cheap" crosses "Expensive"
-   - **Point of Marginal Expensiveness (PME):** "Too expensive" crosses "Cheap"
-   - **Optimal Price Point (OPP):** "Too cheap" crosses "Too expensive"
-   - **Indifference Price Point (IDP):** "Expensive" crosses "Cheap"
+   Use uma convenção consistente de extremidade para empates e registre-a. Não aplique uma distribuição acumulada crescente às quatro perguntas: isso inverte o significado das curvas do lado barato. [O exemplo da Sawtooth](https://sawtoothsoftware.com/resources/blog/posts/van-westendorp-pricing-sensitivity-meter) ilustra a parcela de barato demais caindo conforme o preço aumenta.
+3. Encontre as interseções:
+   - **Ponto de Barateza Marginal (PMC):** "Barato demais" cruza "Caro"
+   - **Ponto de Caridade Marginal (PME):** "Caro demais" cruza "Barato"
+   - **Ponto de Preço Ótimo (OPP):** "Barato demais" cruza "Caro demais"
+   - **Ponto de Preço de Indiferença (IDP):** "Caro" cruza "Barato"
 
-**The acceptable price range:** PMC to PME
-**Candidate prices to test:** OPP and IDP can inform a shortlist; they do not establish an economically optimal zone.
+**A faixa de preço aceitável:** do PMC ao PME
+**Preços candidatos a testar:** o OPP e o IDP podem embasar uma lista curta; eles não estabelecem uma zona economicamente ótima.
 
-The four questions measure price perceptions, not purchase probabilities. Before forecasting demand, use additional purchase-intent research (such as the Newton-Miller-Smith extension, with its assumptions stated), a choice study or actual price tests. Compare revenue, margin and retention; a higher acceptable price does not guarantee unchanged demand. See [Sawtooth's explanation of the method and its limits](https://sawtoothsoftware.com/resources/blog/posts/van-westendorp-pricing-sensitivity-meter).
+As quatro perguntas medem percepções de preço, não probabilidades de compra. Antes de projetar a demanda, use pesquisa adicional de intenção de compra (como a extensão Newton-Miller-Smith, com as premissas declaradas), um estudo de escolha ou testes de preço reais. Compare receita, margem e retenção; uma faixa aceitável mais alta não garante demanda inalterada. Veja [a explicação da Sawtooth sobre o método e seus limites](https://sawtoothsoftware.com/resources/blog/posts/van-westendorp-pricing-sensitivity-meter).
 
-### Survey Tips
-- Need 100-300 respondents for reliable data
-- Segment by persona (different willingness to pay)
-- Use realistic product descriptions
-- Consider adding purchase intent questions
+### Dicas de Pesquisa
+- São necessários de 100 a 300 respondentes para dados confiáveis
+- Segmente por persona (disposição a pagar diferente)
+- Use descrições de produto realistas
+- Considere acrescentar perguntas de intenção de compra
 
-### Sample Output
+### Exemplo de Resultado
 
 ```
-Price Sensitivity Analysis Results:
+Resultados da Análise de Sensibilidade de Preço:
 ─────────────────────────────────
-Point of Marginal Cheapness:  $29/mo
-Optimal Price Point:          $49/mo
-Indifference Price Point:     $59/mo
-Point of Marginal Expensiveness: $79/mo
+Ponto de Barateza Marginal:  $29/mês
+Ponto de Preço Ótimo:        $49/mês
+Ponto de Preço de Indiferença: $59/mês
+Ponto de Caridade Marginal:  $79/mês
 
-Candidate test prices: $49 and $59/mo
-Current price: $39/mo
-Price changes: +25.6% and +51.3%
-Demand, conversion and churn impact: not measured by these four questions
-Next step: validate purchase behavior and unit economics before rollout
+Preços candidatos para teste: $49 e $59/mês
+Preço atual: $39/mês
+Variações de preço: +25,6% e +51,3%
+Impacto em demanda, conversão e churn: não medido por estas quatro perguntas
+Próximo passo: validar o comportamento de compra e a unit economics antes do rollout
 ```
 
 ---
 
-## MaxDiff Analysis (Best-Worst Scaling)
+## Análise MaxDiff (Best-Worst Scaling)
 
-MaxDiff identifies which features customers value most, informing packaging decisions.
+O MaxDiff identifica quais features os clientes mais valorizam, embasando decisões de empacotamento.
 
-### How It Works
+### Como Funciona
 
-1. List 8-15 features you could include
-2. Show respondents sets of 4-5 features at a time
-3. Ask: "Which is MOST important? Which is LEAST important?"
-4. Repeat across multiple sets until all features compared
-5. Statistical analysis produces importance scores
+1. Liste de 8 a 15 features que você poderia incluir
+2. Mostre aos respondentes conjuntos de 4 a 5 features por vez
+3. Pergunte: "Qual é a MAIS importante? Qual é a MENOS importante?"
+4. Repita em vários conjuntos até todas as features serem comparadas
+5. A análise estatística gera pontuações de importância
 
-### Example Survey Question
+### Exemplo de Pergunta de Pesquisa
 
 ```
-Which feature is MOST important to you?
-Which feature is LEAST important to you?
+Qual feature é a MAIS importante para você?
+Qual feature é a MENOS importante para você?
 
-□ Unlimited projects
-□ Custom branding
-□ Priority support
-□ API access
-□ Advanced analytics
+□ Projetos ilimitados
+□ Marca personalizada
+□ Suporte prioritário
+□ Acesso à API
+□ Analytics avançado
 ```
 
-### Analyzing Results
+### Analisando os Resultados
 
-Features are ranked by utility score:
-- High utility = Must-have (include in base tier)
-- Medium utility = Differentiator (use for tier separation)
-- Low utility = Nice-to-have (premium tier or cut)
+As features são ranqueadas pela pontuação de utilidade:
+- Utilidade alta = indispensável (inclua no plano base)
+- Utilidade média = diferenciador (use para separar os planos)
+- Utilidade baixa = bom de ter (plano premium ou corte)
 
-### Using MaxDiff for Packaging
+### Usando o MaxDiff para Empacotamento
 
-| Utility Score | Packaging Decision |
+| Pontuação de utilidade | Decisão de empacotamento |
 |---------------|-------------------|
-| Top 20% | Include in all tiers (table stakes) |
-| 20-50% | Use to differentiate tiers |
-| 50-80% | Higher tiers only |
-| Bottom 20% | Consider cutting or premium add-on |
+| 20% do topo | Inclua em todos os planos (obrigatório, o mínimo esperado) |
+| 20-50% | Use para diferenciar os planos |
+| 50-80% | Apenas nos planos mais altos |
+| 20% da base | Considere cortar ou vender como add-on premium |
 
 ---
 
-## Willingness to Pay Surveys
+## Pesquisas de Disposição a Pagar
 
-**Direct method (simple but biased):**
-"How much would you pay for [product]?"
+**Método direto (simples, mas enviesado):**
+"Quanto você pagaria por [produto]?"
 
-**Better: Gabor-Granger method:**
-"Would you buy [product] at [$X]?" (Yes/No)
-Vary price across respondents to build demand curve.
+**Melhor: método Gabor-Granger:**
+"Você compraria [produto] por [$X]?" (Sim/Não)
+Varie o preço entre os respondentes para construir a curva de demanda.
 
-**Even better: Conjoint analysis:**
-Show product bundles at different prices
-Respondents choose preferred option
-Statistical analysis reveals price sensitivity per feature
+**Ainda melhor: análise conjoint:**
+Mostre pacotes de produto a preços diferentes
+Os respondentes escolhem a opção preferida
+A análise estatística revela a sensibilidade a preço de cada feature
 
 ---
 
-## Usage-Value Correlation Analysis
+## Análise de Correlação Uso-Valor
 
-### 1. Instrument usage data
-Track how customers use your product:
-- Feature usage frequency
-- Volume metrics (users, records, API calls)
-- Outcome metrics (revenue generated, time saved)
+### 1. Instrumente os dados de uso
+Acompanhe como os clientes usam seu produto:
+- Frequência de uso de cada feature
+- Métricas de volume (usuários, registros, chamadas de API)
+- Métricas de resultado (receita gerada, tempo economizado)
 
-### 2. Correlate with customer success
-- Which usage patterns predict retention?
-- Which usage patterns predict expansion?
-- Which customers pay the most, and why?
+### 2. Correlacione com o sucesso do cliente
+- Quais padrões de uso predizem retenção?
+- Quais padrões de uso predizem expansão?
+- Quais clientes pagam mais, e por quê?
 
-### 3. Identify value thresholds
-- At what usage level do customers "get it"?
-- At what usage level do they expand?
-- At what usage level should price increase?
+### 3. Identifique limiares de valor
+- Em que nível de uso os clientes "pegam a ideia"?
+- Em que nível de uso eles expandem?
+- Em que nível de uso o preço deveria subir?
 
-### Example Analysis
+### Exemplo de Análise
 
 ```
-Usage-Value Correlation Analysis:
+Análise de Correlação Uso-Valor:
 ─────────────────────────────────
-Segment: High-LTV customers (>$10k ARR)
-Average monthly active users: 15
-Average projects: 8
-Average integrations: 4
+Segmento: clientes de alto LTV (>$10k ARR)
+Média de usuários ativos mensais: 15
+Média de projetos: 8
+Média de integrações: 4
 
-Segment: Churned customers
-Average monthly active users: 3
-Average projects: 2
-Average integrations: 0
+Segmento: clientes que deram churn
+Média de usuários ativos mensais: 3
+Média de projetos: 2
+Média de integrações: 0
 
-Insight: Value correlates with team adoption (users)
-        and depth of use (integrations)
+Insight: o valor se correlaciona com a adoção pelo time (usuários)
+        e com a profundidade de uso (integrações)
 
-Recommendation: Price per user, gate integrations to higher tiers
+Recomendação: cobrar por usuário, bloquear integrações nos planos mais altos
 ```

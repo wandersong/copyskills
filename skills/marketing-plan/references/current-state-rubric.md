@@ -1,263 +1,263 @@
-# Current State Rubric — 17-Section Scoring Lens
+# Rubrica do Estado Atual — Lente de pontuação em 17 seções
 
-This 17-section rubric is the source of truth for Section 3 ("Current State") of every marketing plan. Score each section 0–5 from available materials, then write a 2–4 sentence "shape interpretation" that names where strengths and gaps cluster.
+Esta rubrica de 17 seções é a fonte de verdade da Seção 3 ("Estado atual") de todo plano de marketing. Pontue cada seção de 0 a 5 com base no material disponível e depois escreva uma "interpretação do formato" de 2 a 4 frases que nomeie onde os pontos fortes e as lacunas se concentram.
 
-## Contents
-- [How to score](#how-to-score)
-- [The 17 sections (scored 0–5 each)](#the-17-sections-scored-05-each)
-- [How to compute the total + read the shape](#how-to-compute-the-total--read-the-shape)
-- [Common shapes](#common-shapes)
-- [When scores are subjective](#when-scores-are-subjective)
-- [When a prior scored audit exists](#when-a-prior-scored-audit-exists)
+## Conteúdo
+- [Como pontuar](#como-pontuar)
+- [As 17 seções (pontuadas de 0 a 5 cada)](#as-17-seções-pontuadas-de-0-a-5-cada)
+- [Como calcular o total + ler o formato](#como-calcular-o-total--ler-o-formato)
+- [Formatos comuns](#formatos-comuns)
+- [Quando as notas são subjetivas](#quando-as-notas-são-subjetivas)
+- [Quando já existe uma auditoria pontuada](#quando-já-existe-uma-auditoria-pontuada)
 
-## How to score
+## Como pontuar
 
-**From rich materials.** When the team has shared decks, prior content audits, a brand voice doc, kickoff transcript, app store and analytics snapshots — score each section from those artifacts. Mark "scored from materials" in the section heading so the team can push back where they have better data.
+**A partir de material rico.** Quando o time compartilhou decks, auditorias de conteúdo anteriores, um documento de tom de voz, a transcrição do kickoff, snapshots da loja de apps e do analytics — pontue cada seção a partir desses artefatos. Marque "pontuado a partir dos materiais" no título da seção para que o time possa contestar onde tiver dados melhores.
 
-**From a separately scored audit.** If the team has already run a scored current-state assessment (in any format), ingest those scores directly. Don't redo the work — note the date the rubric was scored and flag any sections where material has shifted since.
+**A partir de uma auditoria já pontuada.** Se o time já fez uma avaliação pontuada do estado atual (em qualquer formato), incorpore essas notas diretamente. Não refaça o trabalho — anote a data em que a rubrica foi pontuada e sinalize as seções em que o material mudou desde então.
 
-Either way, the output is the same: a 17-row scored table, a total out of 85, and a shape paragraph.
+De qualquer forma, a saída é a mesma: uma tabela pontuada de 17 linhas, um total sobre 85 e um parágrafo sobre o formato.
 
-## The 17 sections (scored 0–5 each)
+## As 17 seções (pontuadas de 0 a 5 cada)
 
-### 1. Positioning
-**What's scored:** Clarity of category claim, differentiation, alignment across surfaces (homepage, app store, pitch deck, founder messaging).
+### 1. Posicionamento
+**O que é pontuado:** Clareza da categoria reivindicada, diferenciação, alinhamento entre superfícies (homepage, loja de apps, pitch deck, mensagens do fundador).
 
-**Score guide:**
-- 0 = No positioning anywhere
-- 2 = Inconsistent across surfaces; team can't articulate it on demand
-- 4 = Clear, original, mostly consistent; minor surface gaps
-- 5 = Distinctive, category-defining, every surface aligned
+**Guia de notas:**
+- 0 = Nenhum posicionamento em lugar algum
+- 2 = Inconsistente entre superfícies; o time não consegue articulá-lo sob demanda
+- 4 = Claro, original, majoritariamente consistente; pequenas lacunas em algumas superfícies
+- 5 = Distintivo, define categoria, todas as superfícies alinhadas
 
-**Maps to AARRR:** Cross-cutting — feeds every stage.
+**Mapeia para o AARRR:** Transversal — alimenta todos os estágios.
 
-### 2. Customer research
-**What's scored:** Depth and recency of customer research, ICP clarity, voice-of-customer capture.
+### 2. Pesquisa com clientes
+**O que é pontuado:** Profundidade e atualidade da pesquisa com clientes, clareza do ICP, captura da voz do cliente.
 
-**Score guide:**
-- 0 = No formal research, only founder intuition
-- 2 = Some research but stale or one-off
-- 4 = Active research practice, customer language captured
-- 5 = Continuous research, customer language flows into copy / product / messaging
+**Guia de notas:**
+- 0 = Nenhuma pesquisa formal, só intuição do fundador
+- 2 = Alguma pesquisa, mas desatualizada ou pontual
+- 4 = Prática ativa de pesquisa, linguagem do cliente capturada
+- 5 = Pesquisa contínua, a linguagem do cliente flui para a copy / produto / mensagens
 
-**Maps to AARRR:** Cross-cutting — feeds especially Acquisition (channel choice) and Activation (onboarding voice).
+**Mapeia para o AARRR:** Transversal — alimenta especialmente a Aquisição (escolha de canais) e a Ativação (voz do onboarding).
 
 ### 3. Homepage
-**What's scored:** Headline clarity, voice alignment, conversion architecture, mobile experience.
+**O que é pontuado:** Clareza da headline, alinhamento de voz, arquitetura de conversão, experiência mobile.
 
-**Score guide:**
-- 0 = Generic / broken / off-brand
-- 2 = Functional but underperforming; voice mostly absent
-- 4 = Clear, voice-aligned, converting; minor optimization opportunities
-- 5 = Distinctive, converts strongly, fully voice-aligned
+**Guia de notas:**
+- 0 = Genérica / quebrada / fora da marca
+- 2 = Funcional, mas com desempenho abaixo do esperado; voz praticamente ausente
+- 4 = Clara, alinhada à voz, convertendo; pequenas oportunidades de otimização
+- 5 = Distintiva, converte muito bem, totalmente alinhada à voz
 
-**Maps to AARRR:** Acquisition + Activation.
+**Mapeia para o AARRR:** Aquisição + Ativação.
 
-### 4. Sales / product pages
-**What's scored:** Existence and quality of dedicated product / pricing / feature pages. Are SKUs documented? Is pricing scannable? Are upsells visible?
+### 4. Páginas de vendas / produto
+**O que é pontuado:** Existência e qualidade de páginas dedicadas de produto / preço / funcionalidades. Os SKUs estão documentados? O preço é fácil de escanear? Os upsells estão visíveis?
 
-**Score guide:**
-- 0 = No dedicated pages
-- 2 = Pages exist but are stale or off-voice
-- 4 = Quality pages for primary products; gaps on secondary
-- 5 = Every product, tier, and upsell has a high-converting page
+**Guia de notas:**
+- 0 = Nenhuma página dedicada
+- 2 = As páginas existem, mas estão desatualizadas ou fora da voz
+- 4 = Páginas de qualidade para os produtos principais; lacunas nos secundários
+- 5 = Todo produto, tier e upsell tem uma página de alta conversão
 
-**Maps to AARRR:** Acquisition + Revenue.
+**Mapeia para o AARRR:** Aquisição + Receita.
 
-### 5. Conversion pages
-**What's scored:** Landing pages for specific campaigns, channels, or use cases. `/partner`, `/science`, `/ambassadors`, `/eye-mask` types of pages.
+### 5. Páginas de conversão
+**O que é pontuado:** Landing pages para campanhas, canais ou casos de uso específicos. Páginas do tipo `/partner`, `/science`, `/ambassadors`, `/eye-mask`.
 
-**Score guide:**
-- 0 = No conversion pages
-- 2 = One or two exist; rest of needed pages missing
-- 4 = Most needed conversion pages exist; quality is good
-- 5 = Full conversion page library, each high-converting
+**Guia de notas:**
+- 0 = Nenhuma página de conversão
+- 2 = Existem uma ou duas; faltam as demais páginas necessárias
+- 4 = A maioria das páginas de conversão necessárias existe; a qualidade é boa
+- 5 = Biblioteca completa de páginas de conversão, cada uma de alta conversão
 
-**Maps to AARRR:** Acquisition + Activation.
+**Mapeia para o AARRR:** Aquisição + Ativação.
 
-### 6. Competitor comparison
-**What's scored:** Existence of "vs. {competitor}" pages, comparison content. Does the brand acknowledge alternatives, or pretend they don't exist?
+### 6. Comparação com concorrentes
+**O que é pontuado:** Existência de páginas "vs. {concorrente}" e conteúdo de comparação. A marca reconhece as alternativas ou finge que elas não existem?
 
-**Score guide:**
-- 0 = Nothing — actively avoiding competitor mentions
-- 2 = Some content exists but is weak or hidden
-- 4 = Solid comparison pages for top 2–3 competitors
-- 5 = Comprehensive comparison library; SEO-targeted; high-converting
+**Guia de notas:**
+- 0 = Nada — evita ativamente mencionar concorrentes
+- 2 = Existe algum conteúdo, mas é fraco ou escondido
+- 4 = Páginas de comparação sólidas para os 2–3 principais concorrentes
+- 5 = Biblioteca de comparação abrangente; voltada para SEO; de alta conversão
 
-**Maps to AARRR:** Acquisition (consideration-stage SEO + sales enablement).
+**Mapeia para o AARRR:** Aquisição (SEO de fase de consideração + apoio a vendas).
 
-### 7. Resources / content
-**What's scored:** Blog, knowledge base, science page, whitepapers, research, founder essays, podcast.
+### 7. Recursos / conteúdo
+**O que é pontuado:** Blog, base de conhecimento, página de ciência, whitepapers, pesquisas, ensaios do fundador, podcast.
 
-**Score guide:**
-- 0 = No content surface
-- 2 = Blog exists but is stale or thin
-- 4 = Active content production; multiple formats
-- 5 = Content is a moat — proprietary research, named pillars, daily volume
+**Guia de notas:**
+- 0 = Nenhuma superfície de conteúdo
+- 2 = O blog existe, mas está parado ou raso
+- 4 = Produção de conteúdo ativa; múltiplos formatos
+- 5 = O conteúdo é um fosso — pesquisa proprietária, pilares nomeados, volume diário
 
-**Maps to AARRR:** Acquisition.
+**Mapeia para o AARRR:** Aquisição.
 
 ### 8. Onboarding
-**What's scored:** New user onboarding (in-app + email). Time-to-value, completion rate, brand-voice alignment.
+**O que é pontuado:** Onboarding de novos usuários (in-app + e-mail). Time-to-value, taxa de conclusão, alinhamento com o tom de voz da marca.
 
-**Score guide:**
-- 0 = No onboarding flow
-- 2 = Onboarding exists but is broken, off-voice, or underperforming
-- 4 = Solid onboarding; clear bottlenecks identified
-- 5 = Tested, optimized, on-brand; activation rate at category top quartile
+**Guia de notas:**
+- 0 = Nenhum fluxo de onboarding
+- 2 = O onboarding existe, mas está quebrado, fora da voz ou com desempenho fraco
+- 4 = Onboarding sólido; gargalos claros identificados
+- 5 = Testado, otimizado, fiel à marca; taxa de ativação no quartil superior da categoria
 
-**Maps to AARRR:** Activation.
+**Mapeia para o AARRR:** Ativação.
 
-### 9. Email lifecycle
-**What's scored:** Existence and quality of lifecycle email programs. Welcome / onboarding / post-purchase / lapsed / win-back.
+### 9. E-mail de lifecycle
+**O que é pontuado:** Existência e qualidade dos programas de e-mail de lifecycle. Boas-vindas / onboarding / pós-compra / inativos / win-back.
 
-**Score guide:**
-- 0 = No lifecycle email
-- 2 = Some flows exist but drafted not live, or live but stale
-- 4 = Core flows live and performing; gaps on secondary flows
-- 5 = Full lifecycle live, segmented, performing above category benchmarks
+**Guia de notas:**
+- 0 = Nenhum e-mail de lifecycle
+- 2 = Existem alguns fluxos, mas rascunhados e não publicados, ou no ar e desatualizados
+- 4 = Fluxos principais no ar e com bom desempenho; lacunas nos fluxos secundários
+- 5 = Lifecycle completo no ar, segmentado, com desempenho acima dos benchmarks da categoria
 
-**Maps to AARRR:** Retention (+ Activation for onboarding emails).
+**Mapeia para o AARRR:** Retenção (+ Ativação para os e-mails de onboarding).
 
-### 10. Sales material
-**What's scored:** Sales decks, one-pagers, demos, case studies, pricing sheets. (For B2B / hybrid companies — for pure D2C, this can be marked N/A or scored low without implication.)
+### 10. Material de vendas
+**O que é pontuado:** Decks de vendas, one-pagers, demos, estudos de caso, tabelas de preço. (Para empresas B2B / híbridas — para D2C puro, pode ser marcado como N/A ou pontuado baixo sem implicações.)
 
-**Score guide:**
-- 0 = No sales material
-- 2 = Founder uses a deck but other material is thin
-- 4 = Solid sales kit; reps can self-serve content
-- 5 = Comprehensive material; updated quarterly; objection-handling library exists
+**Guia de notas:**
+- 0 = Nenhum material de vendas
+- 2 = O fundador usa um deck, mas o restante do material é raso
+- 4 = Kit de vendas sólido; os vendedores conseguem acessar o conteúdo sozinhos
+- 5 = Material abrangente; atualizado trimestralmente; existe uma biblioteca de contorno de objeções
 
-**Maps to AARRR:** Acquisition + Revenue (B2B).
+**Mapeia para o AARRR:** Aquisição + Receita (B2B).
 
-### 11. Messaging
-**What's scored:** Voice, tone, vocabulary, message hierarchy across surfaces. Is the brand voice documented, consistent, distinctive?
+### 11. Mensagens
+**O que é pontuado:** Voz, tom, vocabulário, hierarquia de mensagens entre superfícies. O tom de voz da marca está documentado, é consistente, é distintivo?
 
-**Score guide:**
-- 0 = No voice documented; surfaces inconsistent
-- 2 = Voice exists in founder's head but isn't operationalized
-- 4 = Documented voice; mostly consistent across surfaces
-- 5 = Distinctive voice; documented; every surface respects it; voice is a moat
+**Guia de notas:**
+- 0 = Nenhuma voz documentada; superfícies inconsistentes
+- 2 = A voz existe na cabeça do fundador, mas não foi operacionalizada
+- 4 = Voz documentada; majoritariamente consistente entre superfícies
+- 5 = Voz distintiva; documentada; todas as superfícies a respeitam; a voz é um fosso
 
-**Maps to AARRR:** Cross-cutting.
+**Mapeia para o AARRR:** Transversal.
 
-### 12. Pricing
-**What's scored:** Pricing structure clarity, packaging logic, recent pressure-testing, listed vs. effective price reconciliation.
+### 12. Preço
+**O que é pontuado:** Clareza da estrutura de preços, lógica de empacotamento, testes de pressão recentes, reconciliação entre preço listado e preço efetivo.
 
-**Score guide:**
-- 0 = Pricing not pressure-tested in over a year; unclear structure
-- 2 = Listed pricing exists but plan mix / discounting muddles the read
-- 4 = Clear pricing; recent tests; LTV math known
-- 5 = Pricing tested quarterly; packaging optimized; expansion levers known
+**Guia de notas:**
+- 0 = Preço não testado sob pressão há mais de um ano; estrutura pouco clara
+- 2 = Existe preço listado, mas o mix de planos / descontos embaralha a leitura
+- 4 = Preço claro; testes recentes; conta do LTV conhecida
+- 5 = Preço testado trimestralmente; empacotamento otimizado; alavancas de expansão conhecidas
 
-**Maps to AARRR:** Revenue.
+**Mapeia para o AARRR:** Receita.
 
-### 13. CRO (conversion rate optimization)
-**What's scored:** Test cadence, instrumentation, A/B history, statistical rigor.
+### 13. CRO (otimização da taxa de conversão)
+**O que é pontuado:** Cadência de testes, instrumentação, histórico de testes A/B, rigor estatístico.
 
-**Score guide:**
-- 0 = No tests run; no instrumentation
-- 2 = Some ad-hoc tests; no statistical rigor
-- 4 = Regular test cadence; some wins
-- 5 = Continuous testing program; experimentation culture; documented wins
+**Guia de notas:**
+- 0 = Nenhum teste rodado; nenhuma instrumentação
+- 2 = Alguns testes ad hoc; sem rigor estatístico
+- 4 = Cadência regular de testes; algumas vitórias
+- 5 = Programa contínuo de testes; cultura de experimentação; vitórias documentadas
 
-**Maps to AARRR:** Cross-cutting (most impactful at Activation + Revenue).
+**Mapeia para o AARRR:** Transversal (mais impactante na Ativação + Receita).
 
-### 14. GTM launches
-**What's scored:** Quality of past launch executions. Product launches, feature launches, campaign launches.
+### 14. Lançamentos de GTM
+**O que é pontuado:** Qualidade das execuções de lançamento passadas. Lançamentos de produto, de funcionalidades, de campanhas.
 
-**Score guide:**
-- 0 = No structured launches; "soft launches" only
-- 2 = Some launches but uneven execution
-- 4 = Solid recent launches; playbook exists
-- 5 = Repeatable launch motion; Product Hunt #1s; press coverage on demand
+**Guia de notas:**
+- 0 = Nenhum lançamento estruturado; só "soft launches"
+- 2 = Alguns lançamentos, mas execução irregular
+- 4 = Lançamentos recentes sólidos; existe um playbook
+- 5 = Movimento de lançamento repetível; #1 no Product Hunt; cobertura de imprensa sob demanda
 
-**Maps to AARRR:** Acquisition + Activation.
+**Mapeia para o AARRR:** Aquisição + Ativação.
 
-### 15. Ads (paid)
-**What's scored:** Paid acquisition state. Active campaigns, channels, CAC tracking, creative quality.
+### 15. Anúncios (mídia paga)
+**O que é pontuado:** Estado da aquisição paga. Campanhas ativas, canais, acompanhamento de CAC, qualidade dos criativos.
 
-**Score guide:**
-- 0 = No paid acquisition
-- 2 = Some paid but unstructured / wasteful
-- 4 = Paid is firing across 2–3 channels with positive unit economics
-- 5 = Sophisticated paid stack; CAC/LTV understood; creative iterated weekly
+**Guia de notas:**
+- 0 = Nenhuma aquisição paga
+- 2 = Alguma mídia paga, mas sem estrutura / com desperdício
+- 4 = Mídia paga rodando em 2–3 canais com unit economics positivas
+- 5 = Stack de mídia paga sofisticada; CAC/LTV compreendidos; criativos iterados semanalmente
 
-**Maps to AARRR:** Acquisition.
+**Mapeia para o AARRR:** Aquisição.
 
-**Note:** For pre-seed clients with no paid budget, score this 0 *without* treating it as a weakness — it reflects the funding stage, not a marketing failure.
+**Nota:** Para clientes pré-seed sem orçamento de mídia paga, dê nota 0 *sem* tratar isso como fraqueza — reflete o estágio de funding, não uma falha de marketing.
 
 ### 16. SEO
-**What's scored:** Organic search performance. Domain rating, ranking keywords, organic traffic, content cluster strategy.
+**O que é pontuado:** Desempenho em busca orgânica. Domain rating, palavras-chave ranqueadas, tráfego orgânico, estratégia de clusters de conteúdo.
 
-**Score guide:**
-- 0 = No SEO; new domain or zero-authority
-- 2 = Some content but no strategy; ranks for brand only
-- 4 = Established content clusters; growing organic traffic; DR 25+
-- 5 = SEO is a moat; DR 40+; thousand+ ranking keywords; consistent content production
+**Guia de notas:**
+- 0 = Nenhum SEO; domínio novo ou sem autoridade
+- 2 = Algum conteúdo, mas sem estratégia; ranqueia só por marca
+- 4 = Clusters de conteúdo estabelecidos; tráfego orgânico crescendo; DR 25+
+- 5 = SEO é um fosso; DR 40+; mais de mil palavras-chave ranqueadas; produção de conteúdo consistente
 
-**Maps to AARRR:** Acquisition.
+**Mapeia para o AARRR:** Aquisição.
 
-### 17. Internationalization
-**What's scored:** Geographic expansion, language localization, region-specific pricing.
+### 17. Internacionalização
+**O que é pontuado:** Expansão geográfica, localização de idioma, preços específicos por região.
 
-**Score guide:**
-- 0 = US/EN only; no international consideration
-- 2 = International users exist but aren't served (one language, one currency)
-- 4 = Multi-language, region-specific pricing, GTM playbook for new markets
-- 5 = International is a strength; multi-region revenue; localized GTM
+**Guia de notas:**
+- 0 = Só EUA/inglês; nenhuma consideração internacional
+- 2 = Existem usuários internacionais, mas não são atendidos (um idioma, uma moeda)
+- 4 = Multi-idioma, preços específicos por região, playbook de GTM para novos mercados
+- 5 = O internacional é um ponto forte; receita multirregional; GTM localizado
 
-**Maps to AARRR:** Acquisition.
+**Mapeia para o AARRR:** Aquisição.
 
-**Note:** For most early-stage companies, internationalization scores 0–1 and that's appropriate. Don't penalize early-stage companies for not having international playbooks yet.
+**Nota:** Para a maioria das empresas em estágio inicial, a internacionalização pontua 0–1 e isso é apropriado. Não penalize empresas em estágio inicial por ainda não terem playbooks internacionais.
 
-## How to compute the total + read the shape
+## Como calcular o total + ler o formato
 
-**Total = sum of all 17 scores. Out of 85.**
+**Total = soma das 17 notas. Sobre 85.**
 
-The total matters less than the *shape*. After the scoring table, write a 2–4 sentence "shape interpretation":
+O total importa menos do que o *formato*. Depois da tabela de pontuação, escreva uma "interpretação do formato" de 2 a 4 frases:
 
-> *"High in {strong sections}, low in {weak sections}. That shape is the gap the rest of the plan closes — Sections X (AARRR stage) is the longest because that's where the gap is widest."*
+> *"Alto em {seções fortes}, baixo em {seções fracas}. Esse formato é a lacuna que o restante do plano fecha — a Seção X (estágio do AARRR) é a mais longa porque é onde a lacuna é mais larga."*
 
-## Common shapes
+## Formatos comuns
 
-### "Strong voice / messaging, weak distribution"
-- High: Positioning (#1), Customer research (#2), Messaging (#11)
-- Low: SEO (#16), Ads (#15), GTM launches (#14)
-- Translation: The founder is a strong storyteller but distribution hasn't caught up. Plan emphasizes Acquisition + paid layer prep.
+### "Voz / mensagens fortes, distribuição fraca"
+- Alto: Posicionamento (#1), Pesquisa com clientes (#2), Mensagens (#11)
+- Baixo: SEO (#16), Anúncios (#15), Lançamentos de GTM (#14)
+- Tradução: O fundador é um ótimo contador de histórias, mas a distribuição não acompanhou. O plano dá ênfase à Aquisição + preparação da camada paga.
 
-### "Strong acquisition, weak conversion"
-- High: SEO (#16), Resources (#7), Ads (#15)
-- Low: Homepage (#3), Onboarding (#8), Conversion pages (#5), Pricing (#12)
-- Translation: Traffic comes in but doesn't convert. Plan emphasizes Activation + Revenue.
+### "Aquisição forte, conversão fraca"
+- Alto: SEO (#16), Recursos (#7), Anúncios (#15)
+- Baixo: Homepage (#3), Onboarding (#8), Páginas de conversão (#5), Preço (#12)
+- Tradução: O tráfego chega, mas não converte. O plano dá ênfase à Ativação + Receita.
 
-### "Strong conversion, weak retention"
-- High: Onboarding (#8), Homepage (#3), Pricing (#12)
-- Low: Email lifecycle (#9), CRO (#13)
-- Translation: Users sign up and pay but churn. Plan emphasizes Retention.
+### "Conversão forte, retenção fraca"
+- Alto: Onboarding (#8), Homepage (#3), Preço (#12)
+- Baixo: E-mail de lifecycle (#9), CRO (#13)
+- Tradução: Os usuários se cadastram e pagam, mas dão churn. O plano dá ênfase à Retenção.
 
-### "Strong product, weak everything-else"
-- High: only Positioning (#1) and Customer research (#2) — the founder knows the customer
-- Low: everything operational
-- Translation: Pre-marketing stage. Plan is foundation-heavy. First quarter is bedrock fixes.
+### "Produto forte, todo o resto fraco"
+- Alto: apenas Posicionamento (#1) e Pesquisa com clientes (#2) — o fundador conhece o cliente
+- Baixo: tudo o que é operacional
+- Tradução: Estágio pré-marketing. O plano é pesado em fundação. O primeiro trimestre é de correções de base.
 
-### "Strong recent revenue, weak compounding"
-- High: Ads (#15), Sales material (#10), Pricing (#12)
-- Low: SEO (#16), Resources (#7), Referral mechanics
-- Translation: Performance marketing carries the business. Plan emphasizes building compounding channels before paid scales further.
+### "Receita recente forte, composição fraca"
+- Alto: Anúncios (#15), Material de vendas (#10), Preço (#12)
+- Baixo: SEO (#16), Recursos (#7), mecânicas de referral
+- Tradução: O marketing de performance carrega o negócio. O plano dá ênfase a construir canais que se compõem antes de escalar mais a mídia paga.
 
-## When scores are subjective
+## Quando as notas são subjetivas
 
-Some sections are easier to score from outside than others. Subjectivity tier:
+Algumas seções são mais fáceis de pontuar de fora do que outras. Níveis de subjetividade:
 
-- **Objective (data-driven):** SEO (#16), Ads (#15), Email lifecycle (#9), Onboarding (#8) — backed by analytics
-- **Semi-objective:** Pricing (#12), CRO (#13), Conversion pages (#5), Sales material (#10) — visible artifacts to evaluate
-- **Subjective (judgment call):** Positioning (#1), Messaging (#11), Customer research (#2), Resources (#7) — interpretive
+- **Objetivas (guiadas por dados):** SEO (#16), Anúncios (#15), E-mail de lifecycle (#9), Onboarding (#8) — respaldadas por analytics
+- **Semiobjetivas:** Preço (#12), CRO (#13), Páginas de conversão (#5), Material de vendas (#10) — artefatos visíveis para avaliar
+- **Subjetivas (julgamento):** Posicionamento (#1), Mensagens (#11), Pesquisa com clientes (#2), Recursos (#7) — interpretativas
 
-For subjective sections, write the rationale into the "Note" column so the team can push back if they disagree.
+Nas seções subjetivas, escreva a justificativa na coluna "Nota" para que o time possa contestar se discordar.
 
-## When a prior scored audit exists
+## Quando já existe uma auditoria pontuada
 
-If the team already has scored output from any current-state assessment, ingest those scores directly — don't redo the work. Treat that prior scoring as the ground truth for sections it covers.
+Se o time já tem uma saída pontuada de qualquer avaliação do estado atual, incorpore essas notas diretamente — não refaça o trabalho. Trate essa pontuação anterior como a verdade de base para as seções que ela cobre.
 
-If the prior scoring was done weeks ago and material has shifted since (new shipped flows, new content live, repositioning, etc.), note "scored on YYYY-MM-DD; material has shifted since" and update any specific scores you have current evidence for.
+Se a pontuação anterior foi feita semanas atrás e o material mudou desde então (novos fluxos publicados, novo conteúdo no ar, reposicionamento etc.), anote "pontuado em AAAA-MM-DD; o material mudou desde então" e atualize as notas específicas para as quais você tem evidência atual.

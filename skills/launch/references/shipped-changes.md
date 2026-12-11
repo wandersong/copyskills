@@ -1,84 +1,84 @@
-# From Shipped Code to Marketing
+# Do Código Entregue ao Marketing
 
-Most product updates never get marketed because nobody translates them. The engineers wrote the PR description for each other, and by the time marketing hears about it, the moment has passed. An agent with access to the repo can close that gap every week: read what shipped, decide what's worth telling, and draft it in customer language.
+A maioria das atualizações de produto nunca é divulgada porque ninguém as traduz. Os engenheiros escreveram a descrição do PR uns para os outros e, quando o marketing fica sabendo, o momento já passou. Um agente com acesso ao repositório pode fechar essa lacuna toda semana: ler o que foi entregue, decidir o que vale contar e redigir em linguagem de cliente.
 
-## Inputs
+## Entradas
 
-For the chosen window (usually the last week, or since the last release tag):
-- **Merged PRs** with titles, descriptions, and linked issues. These explain *why* better than commits do.
-- **Commit log** for anything merged without a PR: `git log --since="1 week ago" --no-merges --pretty=format:"%h %s (%an, %ar)"`
-- **Changed files**, read wherever a title doesn't make the user-facing effect clear.
-- **Release notes or tags**, if the team already writes them.
-- **Feature flags**: what's actually live for customers versus merged behind a flag.
+Para a janela escolhida (normalmente a última semana, ou desde a última tag de release):
+- **PRs mesclados**, com títulos, descrições e issues vinculadas. Eles explicam o *porquê* melhor que os commits.
+- **Log de commits** para qualquer coisa mesclada sem PR: `git log --since="1 week ago" --no-merges --pretty=format:"%h %s (%an, %ar)"`
+- **Arquivos alterados**, lidos sempre que um título não deixa claro o efeito para o usuário.
+- **Release notes ou tags**, se o time já as escreve.
+- **Feature flags**: o que está de fato no ar para os clientes versus o que foi mesclado atrás de uma flag.
 
-Only market what customers can use today. Anything behind a flag, in internal beta, or not yet deployed waits.
+Divulgue apenas o que os clientes conseguem usar hoje. Tudo o que estiver atrás de uma flag, em beta interno ou ainda não implantado espera.
 
-## Translate before you write
+## Traduza antes de escrever
 
-Engineering changes are described by what changed in the code. Customers care about what changed for them. For each change, write one line: **"You can now ___"** or **"___ no longer ___."** If you can't fill that in, the change is invisible to customers. Refactors, dependency bumps, CI, and test changes go in no marketing output at all.
+As mudanças de engenharia são descritas pelo que mudou no código. Os clientes se importam com o que mudou para eles. Para cada mudança, escreva uma linha: **"Agora você pode ___"** ou **"___ não ___ mais."** Se você não conseguir preencher, a mudança é invisível para os clientes. Refatorações, atualizações de dependências, CI e mudanças de testes não entram em nenhum material de marketing.
 
-Then group the visible changes with the tiers in the Ongoing Launch Strategy section of `SKILL.md`:
+Depois agrupe as mudanças visíveis pelos níveis da seção Estratégia de Lançamento Contínuo do `SKILL.md`:
 
-| Tier | Typical changes | Output |
-|------|-----------------|--------|
-| **Major** | New capability, new plan, big workflow change | Changelog + blog post + email + social + in-app |
-| **Medium** | New integration, notable UX improvement, performance gain customers can feel | Changelog + targeted email or in-app + one social post |
-| **Minor** | Fixes, polish, small additions | Changelog only, batched |
+| Nível | Mudanças típicas | Saída |
+|-------|------------------|-------|
+| **Grande** | Nova capacidade, novo plano, grande mudança de fluxo de trabalho | Changelog + post de blog + e-mail + redes sociais + in-app |
+| **Média** | Nova integração, melhoria notável de UX, ganho de performance que os clientes sentem | Changelog + e-mail segmentado ou in-app + um post social |
+| **Pequena** | Correções, acabamento, pequenas adições | Somente changelog, em lote |
 
-Several medium changes that share a theme ("five improvements to reporting") can be bundled into one major-tier story.
+Várias mudanças médias que compartilham um tema ("cinco melhorias nos relatórios") podem ser agrupadas numa única história de nível grande.
 
-## Ground every claim in the change
+## Baseie cada afirmação na mudança
 
-- State what the change does, not what it might do for someone. "Exports now include custom fields," not "unlock deeper insights."
-- Use numbers only if they come from the change itself (a benchmark in the PR, a measured speedup). Never invent customer results, adoption, or impact.
-- If a PR says the change is partial ("phase 1," "first step toward"), the announcement says so too.
-- Credit the user who asked for it, where the team does that and the user agreed.
+- Diga o que a mudança faz, não o que ela poderia fazer por alguém. "As exportações agora incluem campos personalizados", e não "desbloqueie insights mais profundos".
+- Use números somente se vierem da própria mudança (um benchmark no PR, um ganho de velocidade medido). Nunca invente resultados de clientes, adoção ou impacto.
+- Se um PR diz que a mudança é parcial ("fase 1", "primeiro passo rumo a"), o anúncio também diz.
+- Dê crédito ao usuário que pediu, quando o time faz isso e o usuário concordou.
 
-## Watch for marketing that just became wrong
+## Fique atento ao marketing que acabou de ficar errado
 
-Every shipped change can also make an existing claim false: a new limit, a renamed plan, a removed integration, a price change. Check the site, docs, comparison pages, and ads for statements the change contradicts. On a schedule, this is the claim-drift loop in `marketing-loops`.
+Toda mudança entregue também pode tornar falsa uma afirmação existente: um novo limite, um plano renomeado, uma integração removida, uma mudança de preço. Verifique o site, a documentação, as páginas de comparação e os anúncios em busca de afirmações que a mudança contradiz. Em base agendada, este é o loop de claim-drift no `marketing-loops`.
 
-New capabilities also open new search demand. A new integration can deserve its own page ("[Product] + [Tool] integration"), and a new feature can answer queries or comparisons the product couldn't win before. Add those to the content backlog (see `content-strategy` and `competitors`).
+Novas capacidades também abrem nova demanda de busca. Uma nova integração pode merecer a sua própria página ("integração [Produto] + [Ferramenta]"), e uma nova funcionalidade pode responder a buscas ou comparações que o produto não conseguia vencer antes. Adicione isso ao backlog de conteúdo (veja `content-strategy` e `competitors`).
 
-## Weekly digest format
+## Formato do resumo semanal
 
 ```markdown
-## Shipped: [date range]
+## Entregue: [intervalo de datas]
 
-### For customers
-- **[Major]** [You can now ...] (PR #123)
-- **[Medium]** [You can now ...] (PR #130)
-- **[Minor]** [Fixed ...] (PR #131, #134)
+### Para os clientes
+- **[Grande]** [Agora você pode ...] (PR #123)
+- **[Média]** [Agora você pode ...] (PR #130)
+- **[Pequena]** [Corrigido ...] (PR #131, #134)
 
-### Changelog entry
-## [version or date]
-### Added
-- [Customer-facing description]
-### Changed
+### Entrada do changelog
+## [versão ou data]
+### Adicionado
+- [Descrição voltada ao cliente]
+### Alterado
 - [...]
-### Fixed
+### Corrigido
 - [...]
 
-### Drafts
-- Blog post: [working title], [angle], [who it's for]
-- Email: [subject line options] → [segment]
-- Social: [one post per major or medium change, built on its single most useful detail]
-- In-app: [message + where it appears]
+### Rascunhos
+- Post de blog: [título provisório], [ângulo], [para quem é]
+- E-mail: [opções de assunto] → [segmento]
+- Redes sociais: [um post por mudança grande ou média, baseado no seu detalhe mais útil]
+- In-app: [mensagem + onde aparece]
 
-### Pages to update
-- [Page]: [statement that's now wrong or incomplete]
+### Páginas a atualizar
+- [Página]: [afirmação que agora está errada ou incompleta]
 
-### New content opportunities
-- [Query or comparison the change makes winnable]
+### Novas oportunidades de conteúdo
+- [Busca ou comparação que a mudança torna vencível]
 ```
 
-Use Keep a Changelog headings (Added, Changed, Deprecated, Removed, Fixed, Security) so the changelog stays scannable over time.
+Use os títulos do Keep a Changelog (Added, Changed, Deprecated, Removed, Fixed, Security) para que o changelog continue fácil de percorrer ao longo do tempo.
 
-## Writing the drafts
+## Escrevendo os rascunhos
 
-- **Changelog:** one line per change, written for a customer and in past or present tense. Link docs for anything non-obvious.
-- **Blog post (major only):** the problem the customer had, what changed, how to use it (with screenshots), and who it's for. The `copywriting` skill covers structure; its AI-tell rules apply.
-- **Email:** lead with the change for that segment; one call to action that takes them to the feature. See `emails`.
-- **Social:** one concrete detail per post, with a screenshot or 10-second clip of the feature doing it. See `social`.
+- **Changelog:** uma linha por mudança, escrita para um cliente e no tempo passado ou presente. Linke a documentação para qualquer coisa não óbvia.
+- **Post de blog (somente grandes):** o problema que o cliente tinha, o que mudou, como usar (com screenshots) e para quem é. A skill `copywriting` cobre a estrutura; as regras dela sobre marcas de IA se aplicam.
+- **E-mail:** abra com a mudança para aquele segmento; um único call to action que leve até a funcionalidade. Veja `emails`.
+- **Redes sociais:** um detalhe concreto por post, com um screenshot ou um clipe de 10 segundos da funcionalidade fazendo aquilo. Veja `social`.
 
-Drafts are staged for a human to review and send. Nothing in this workflow publishes on its own.
+Os rascunhos ficam preparados para um humano revisar e enviar. Nada neste fluxo publica por conta própria.

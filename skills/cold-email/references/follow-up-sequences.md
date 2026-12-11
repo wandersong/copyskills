@@ -1,94 +1,94 @@
-# Follow-Up Sequences
+# Sequências de Follow-Up
 
-The first email draws most replies (about 58% in Instantly's 2026 benchmark), but the remaining ~42% arrive on follow-ups. A sequence that stops after one send gives up nearly half its replies.
+O primeiro e-mail atrai a maior parte das respostas (cerca de 58% no benchmark de 2026 do Instantly), mas os ~42% restantes chegam nos follow-ups. Uma sequência que para depois de um envio abre mão de quase metade das suas respostas.
 
-## How Many: 3–5 Total Emails
+## Quantos: 3 a 5 E-mails no Total
 
-- Highest single-email reply rate: **8.4%** (Belkins).
-- 4–7 email campaigns achieve **27% reply rates** vs 9% for 1–3 emails (Woodpecker, 20M emails).
-- By 4th follow-up, response rates drop **55%** and spam complaints **triple**.
-- Resolution: longer sequences catch different timing windows. Cap at 4 follow-ups (5 total emails). Each must add genuinely new value.
+- Maior taxa de resposta de um único e-mail: **8,4%** (Belkins).
+- Campanhas de 4 a 7 e-mails alcançam **27% de taxa de resposta**, contra 9% com 1 a 3 e-mails (Woodpecker, 20 milhões de e-mails).
+- No 4º follow-up, as taxas de resposta caem **55%** e as reclamações de spam **triplicam**.
+- Resolução: sequências mais longas pegam janelas de timing diferentes. Limite em 4 follow-ups (5 e-mails no total). Cada um precisa acrescentar valor genuinamente novo.
 
-## Optimal Cadence
+## Cadência Ideal
 
-Increase the gap between each touch:
+Aumente o intervalo entre cada toque:
 
-| Touch         | Day   | Notes                                          |
+| Toque         | Dia   | Notas                                          |
 | ------------- | ----- | ---------------------------------------------- |
-| Initial email | 0     | Maximum personalization investment             |
-| Follow-up 1   | 3     | Waiting 3 days increases response by up to 31% |
-| Follow-up 2   | 7–8   | Different angle                                |
-| Follow-up 3   | 14    | New value piece                                |
-| Follow-up 4   | 21–28 | Breakup email                                  |
+| E-mail inicial | 0     | Máximo investimento em personalização             |
+| Follow-up 1   | 3     | Esperar 3 dias aumenta a resposta em até 31% |
+| Follow-up 2   | 7 a 8   | Ângulo diferente                                |
+| Follow-up 3   | 14    | Novo conteúdo de valor                         |
+| Follow-up 4   | 21 a 28 | E-mail de despedida                                  |
 
-**Best days:** Tuesday–Thursday (Thursday peaks at 6.87% reply rate).
-**Best times:** 9–11 AM or 1–3 PM in prospect's local time.
-**Avoid:** Monday mornings (inbox overload), Friday afternoons (checked out).
+**Melhores dias:** terça a quinta (a quinta chega ao pico, com 6,87% de taxa de resposta).
+**Melhores horários:** 9h às 11h ou 13h às 15h no horário local do prospect.
+**Evite:** manhãs de segunda (caixa de entrada sobrecarregada), tardes de sexta (a pessoa já desligou).
 
-## Angle Rotation
+## Rotação de Ângulos
 
-Each follow-up must stand alone while building toward the goal. Never just "bump this up."
+Cada follow-up deve se sustentar sozinho enquanto avança em direção ao objetivo. Nunca apenas "subindo este e-mail para o topo".
 
-| Email       | Angle                                                      | Purpose                    |
+| E-mail       | Ângulo                                                      | Objetivo                    |
 | ----------- | ---------------------------------------------------------- | -------------------------- |
-| Initial     | Personalized hook + core value prop + soft CTA             | Introduce problem/solution |
-| Follow-up 1 | Different angle, new value piece (stat, insight, resource) | Show additional benefit    |
-| Follow-up 2 | Social proof / case study from similar company             | Build credibility          |
-| Follow-up 3 | New insight, industry trend, or relevant resource          | Demonstrate expertise      |
-| Follow-up 4 | Breakup — acknowledge silence, leave door open             | Trigger loss aversion      |
+| Inicial     | Gancho personalizado + proposta de valor central + CTA leve             | Apresentar problema/solução |
+| Follow-up 1 | Ângulo diferente, novo conteúdo de valor (dado, insight, recurso) | Mostrar um benefício adicional    |
+| Follow-up 2 | Prova social / case de uma empresa parecida             | Construir credibilidade          |
+| Follow-up 3 | Novo insight, tendência do setor ou recurso relevante          | Demonstrar expertise      |
+| Follow-up 4 | Despedida: reconheça o silêncio, deixe a porta aberta             | Acionar a aversão à perda     |
 
-Add only **one new value proposition per email** (SalesBread). This naturally forces different angles.
+Acrescente apenas **uma nova proposta de valor por e-mail** (SalesBread). Isso força naturalmente ângulos diferentes.
 
-### When You Have More Steps Than Proof
+### Quando Sobram Etapas e Faltam Provas
 
-Don't repeat a proof point within a sequence. A reader who meets the same case study in emails 1 and 4 learns you have nothing else.
+Não repita uma prova dentro de uma sequência. Um leitor que encontra o mesmo case nos e-mails 1 e 4 aprende que você não tem mais nada.
 
-With three proof points and five steps, the other steps carry a different kind of value:
+Com três provas e cinco etapas, as outras etapas carregam um tipo diferente de valor:
 
-- How it works, in one sentence
-- A question about their current setup that they can answer in a line
-- A resource that is useful whether or not they reply
-- The breakup
+- Como funciona, em uma frase
+- Uma pergunta sobre o setup atual dele que pode ser respondida em uma linha
+- Um recurso que é útil quer a pessoa responda ou não
+- A despedida
 
-This holds for every sequence you write, including each segment's sequence when you are writing several.
+Isso vale para toda sequência que você escrever, inclusive a de cada segmento quando estiver escrevendo várias.
 
-## The Breakup Email
+## O E-mail de Despedida
 
-Leverages loss aversion — removing pressure while creating scarcity through withdrawal. Close.com reports **10–15% response rates** from breakup emails with cold prospects.
+Aproveita a aversão à perda: tira a pressão e, ao mesmo tempo, cria escassez pela retirada. A Close.com relata **10 a 15% de taxa de resposta** em e-mails de despedida com prospects frios.
 
-**Structure:**
+**Estrutura:**
 
-1. Acknowledge you've reached out multiple times
-2. Validate their potential lack of interest
-3. State this is your final email for now
-4. Leave the door open
+1. Reconheça que você já entrou em contato várias vezes
+2. Valide a possível falta de interesse
+3. Diga que este é o seu último e-mail por enquanto
+4. Deixe a porta aberta
 
-**Example:**
+**Exemplo:**
 
-> I haven't heard back, so I'll assume now isn't the right time. Before I close the loop: [1-sentence insight or resource]. If that changes things, feel free to reply. Otherwise, no hard feelings. Good luck with [their goal].
+> Não tive retorno, então vou presumir que agora não é o momento. Antes de encerrar: [insight ou recurso em 1 frase]. Se isso mudar algo, é só responder. Senão, sem ressentimentos. Boa sorte com [objetivo dele].
 
-**1-2-3 Format** (reduces friction to near zero):
+**Formato 1-2-3** (reduz o atrito a quase zero):
 
-> Since I haven't heard back, I'll keep it simple. Reply with a number:
+> Como não tive retorno, vou simplificar. Responda com um número:
 >
-> 1: Interested, let's talk
-> 2: Not now, check back in 3 months
-> 3: Not interested, please stop
+> 1: Tenho interesse, vamos conversar
+> 2: Agora não, volte a falar comigo em 3 meses
+> 3: Sem interesse, por favor pare
 
-**Critical rule:** If you send a breakup email, honor it. Do not contact the prospect again.
+**Regra crítica:** se você enviar um e-mail de despedida, respeite-o. Não contate o prospect de novo.
 
-## Phrases That Kill Response Rates
+## Frases Que Matam as Taxas de Resposta
 
-- "I never heard back" → **12% drop** in meeting booking rate (Gong)
-- "Just checking in" → Zero value, signals laziness
-- "Bumping this to the top of your inbox" → Presumptuous
-- "Did you see my last email?" → Guilt-tripping
-- "Following up on my previous message" → Generic, adds nothing
+- "Nunca tive retorno" → **queda de 12%** na taxa de agendamento de reuniões (Gong)
+- "Só passando para ver se viu" → valor zero, sinaliza preguiça
+- "Trazendo isto de volta ao topo da sua caixa de entrada" → presunçoso
+- "Você viu o meu último e-mail?" → joga culpa
+- "Dando sequência à minha mensagem anterior" → genérico, não acrescenta nada
 
-## CTA Adjustment by Seniority
+## Ajuste do CTA por Senioridade
 
-**Executives/founders:** Ultra-low-effort, curiosity-driven. "Curious?" or "Worth 2 min?"
+**Executivos/fundadores:** esforço ultrabaixo, guiado pela curiosidade. "Curioso?" ou "Vale 2 min?"
 
-**Mid-level managers:** More specific value. "Want me to walk through how [Company] saved 15 hours/week?"
+**Gerentes de nível intermediário:** valor mais específico. "Quer que eu mostre como a [Empresa] economizou 15 horas por semana?"
 
-Higher in the org chart = less friction you can ask for.
+Quanto mais alto no organograma, menos atrito você pode pedir.

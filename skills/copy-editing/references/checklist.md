@@ -1,101 +1,101 @@
-# Copy Editing Checklist
+# Checklist de Edição de Copy
 
-Use this checklist alongside the Seven Sweeps Framework (see SKILL.md) as a final QA pass before delivering edited copy.
+Use este checklist junto com o Framework das Sete Passadas (veja o SKILL.md) como uma checagem final de qualidade antes de entregar o copy editado.
 
 ## Pick the Edit Mode
 
-Decide what you were handed before running any sweep. The mode sets how much you're allowed to change.
+Decida o que lhe entregaram antes de rodar qualquer passada. O modo define o quanto você pode mudar.
 
-| Mode | Signs | What to do |
+| Modo | Sinais | O que fazer |
 |---|---|---|
-| **A. Blank or slop** | Generic company-speak, AI mush, no point of view | Run all seven sweeps. You may rebuild sentences from the underlying facts; never invent stats, customers, or results |
-| **B. Real voice** | A clear angle or opinion, recognizable word choices, rough execution | Run all seven sweeps as restoration. Keep their argument, vocabulary, and emphasis. Fix the buried lead, vague lines, AI tells, and structure |
-| **C. Point edit** | "Fix this headline," "is this sentence OK?", "tighten paragraph two" | Skip the sweeps. Use point-edit mode below |
+| **A. Em branco ou slop** | Papo genérico de empresa, mingau de IA, nenhum ponto de vista | Rode as sete passadas. Você pode reconstruir frases a partir dos fatos de base; nunca invente estatísticas, clientes ou resultados |
+| **B. Voz real** | Um ângulo ou opinião claros, escolhas de palavras reconhecíveis, execução crua | Rode as sete passadas como restauração. Mantenha o argumento, o vocabulário e a ênfase do autor. Corrija o lide enterrado, as linhas vagas, as marcas de IA e a estrutura |
+| **C. Edição pontual** | "Arruma esta headline", "esta frase está boa?", "enxugue o segundo parágrafo" | Pule as passadas. Use o modo de edição pontual abaixo |
 
-**Point-edit mode**
-- [ ] Change only the line, word, or section named, plus the minimum around it needed for the edit to read cleanly (a pronoun, a transition)
-- [ ] Check the edit against the AI Tells list and the surrounding voice, so the new line doesn't stand out
-- [ ] Return only the changed text with a one-line reason per change, and offer one alternative if the choice is close
-- [ ] Mention a serious problem elsewhere in one line at the end (a false claim, a broken CTA) without fixing it unasked
-- [ ] Don't rewrite neighboring lines, add sections, or run a full sweep report
+**Modo de edição pontual**
+- [ ] Mude apenas a linha, a palavra ou a seção indicada, mais o mínimo ao redor necessário para a edição ficar natural (um pronome, uma transição)
+- [ ] Confira a edição contra a lista de Marcas de IA e a voz ao redor, para que a nova linha não destoe
+- [ ] Devolva só o texto alterado, com um motivo de uma linha por mudança, e ofereça uma alternativa se a escolha estiver apertada
+- [ ] Mencione em uma linha, no final, qualquer problema sério em outro ponto (uma afirmação falsa, um CTA quebrado), sem corrigi-lo por conta própria
+- [ ] Não reescreva linhas vizinhas, não acrescente seções nem entregue um relatório completo de passadas
 
-**Reading taste (B and C).** What the author gave you is evidence of their choices. Their vocabulary is a voice decision ("stuff" and "ship" stay), where they spent words is a priority decision, and what they left out is a scope decision. Match those; don't swap in your own.
+**Leitura de gosto (B e C).** O que o autor entregou é evidência das escolhas dele. O vocabulário é uma decisão de voz ("negócio" e "rolar" ficam), onde ele gastou palavras é uma decisão de prioridade, e o que ele deixou de fora é uma decisão de escopo. Acompanhe isso; não troque pelo seu.
 
-**Leave-it-alone test (all modes).** For each change, ask whether it's measurably better or just different. Revert anything you can't give a reason for.
+**Teste de deixar em paz (todos os modos).** Para cada mudança, pergunte se ela é mensuravelmente melhor ou apenas diferente. Desfaça tudo o que você não consegue justificar.
 
-*Modes adapted from Profound's `improved-copywriting` and Wispr Flow's `copy-editing` skills ([skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library), MIT).*
+*Modos adaptados das skills `improved-copywriting` da Profound e `copy-editing` da Wispr Flow ([skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library), MIT).*
 
-## Before You Start
+## Antes de Começar
 
-- [ ] Pick the edit mode (above); for a point edit, stop here and use point-edit mode
-- [ ] Understand the goal of this copy
-- [ ] Know the target audience
-- [ ] Identify the desired action
-- [ ] Read through once without editing
+- [ ] Escolha o modo de edição (acima); para edição pontual, pare aqui e use o modo de edição pontual
+- [ ] Entenda o objetivo deste copy
+- [ ] Conheça o público-alvo
+- [ ] Identifique a ação desejada
+- [ ] Leia tudo uma vez, sem editar
 
-## Clarity (Sweep 1)
+## Clareza (Passada 1)
 
-- [ ] Every sentence is immediately understandable
-- [ ] No jargon without explanation
-- [ ] Pronouns have clear references
-- [ ] No sentences trying to do too much
+- [ ] Toda frase é entendida de imediato
+- [ ] Nenhum jargão sem explicação
+- [ ] Os pronomes têm referências claras
+- [ ] Nenhuma frase tentando fazer coisa demais
 
-## Voice & Tone (Sweep 2)
+## Voz e Tom (Passada 2)
 
-- [ ] Consistent formality level throughout
-- [ ] Brand personality maintained
-- [ ] No jarring shifts in mood
-- [ ] Reads well aloud
+- [ ] Nível de formalidade consistente do início ao fim
+- [ ] Personalidade da marca mantida
+- [ ] Nenhuma mudança brusca de humor
+- [ ] Soa bem em voz alta
 
-## So What (Sweep 3)
+## E Daí? (Passada 3)
 
-- [ ] Every feature connects to a benefit
-- [ ] Claims answer "why should I care?"
-- [ ] Benefits connect to real desires
-- [ ] No impressive-but-empty statements
+- [ ] Toda feature se conecta a um benefício
+- [ ] As afirmações respondem "por que eu deveria me importar?"
+- [ ] Os benefícios se conectam a desejos reais
+- [ ] Nenhuma afirmação impressionante, porém vazia
 
-## Prove It (Sweep 4)
+## Prove (Passada 4)
 
-- [ ] Claims are substantiated
-- [ ] Social proof is specific and attributed
-- [ ] Numbers and stats have sources
-- [ ] No unearned superlatives
+- [ ] As afirmações estão comprovadas
+- [ ] A prova social é específica e tem atribuição
+- [ ] Números e estatísticas têm fonte
+- [ ] Nenhum superlativo sem merecimento
 
-## Specificity (Sweep 5)
+## Especificidade (Passada 5)
 
-- [ ] Vague words replaced with concrete ones
-- [ ] Numbers and timeframes included
-- [ ] Generic statements made specific
-- [ ] Filler content removed
+- [ ] Palavras vagas trocadas por concretas
+- [ ] Números e prazos incluídos
+- [ ] Afirmações genéricas tornadas específicas
+- [ ] Enchimento removido
 
-## Heightened Emotion (Sweep 6)
+## Emoção Intensificada (Passada 6)
 
-- [ ] Copy evokes feeling, not just information
-- [ ] Pain points feel real
-- [ ] Aspirations feel achievable
-- [ ] Emotion serves the message authentically
+- [ ] O copy desperta sentimento, não só informa
+- [ ] As dores parecem reais
+- [ ] As aspirações parecem alcançáveis
+- [ ] A emoção serve à mensagem de forma autêntica
 
-## Zero Risk (Sweep 7)
+## Risco Zero (Passada 7)
 
-- [ ] Objections addressed near CTA
-- [ ] Trust signals present
-- [ ] Next steps are crystal clear
-- [ ] Risk reversals stated (guarantee, trial, etc.)
+- [ ] Objeções tratadas perto do CTA
+- [ ] Sinais de confiança presentes
+- [ ] Próximos passos cristalinos
+- [ ] Reversões de risco declaradas (garantia, trial etc.)
 
-## AI Tells
+## Marcas de IA
 
-- [ ] No "it's not X, it's Y" or "not because X, because Y" reveals
-- [ ] No "no X, no Y, no Z" negation lists
-- [ ] No sentences that trail restating comma clauses after the main claim (a clause adding a new fact is fine)
-- [ ] No self-answered questions or colon reveals (FAQ questions and a reader's own question are fine)
-- [ ] No stock openers or phrases ("In today's...", "Whether you're...", "Say goodbye to...")
-- [ ] No em dashes in headlines, subheads, CTAs, ads, social posts, or subject lines; 1–2 per page max in long copy
-- [ ] At most one fragment and one list of three per section (CTA microcopy and real three-feature lists don't count)
-- [ ] Every vague adjective replaced with the fact it stood for
+- [ ] Nenhuma revelação do tipo "não é X, é Y" ou "não porque X, mas porque Y"
+- [ ] Nenhuma lista de negações do tipo "sem X, sem Y, sem Z"
+- [ ] Nenhuma frase que se arrasta em orações repetitivas depois da afirmação principal (uma oração que acrescenta um fato novo é aceitável)
+- [ ] Nenhuma pergunta autorrespondida nem revelação com dois-pontos (perguntas de FAQ e a pergunta do próprio leitor são aceitáveis)
+- [ ] Nenhuma abertura ou expressão de prateleira ("No mundo de hoje...", "Seja você...", "Diga adeus a...")
+- [ ] Nenhum travessão em headlines, subtítulos, CTAs, anúncios, posts ou linhas de assunto; no máximo 1 a 2 por página em copy longo
+- [ ] No máximo um fragmento e uma lista de três por seção (microcopy de CTA e listas de três features reais não contam)
+- [ ] Todo adjetivo vago substituído pelo fato que ele representava
 
-## Final Checks
+## Verificações Finais
 
-- [ ] No typos or grammatical errors
-- [ ] Consistent formatting
-- [ ] Links work (if applicable)
-- [ ] Core message preserved through all edits
+- [ ] Sem erros de digitação ou gramaticais
+- [ ] Formatação consistente
+- [ ] Links funcionando (se aplicável)
+- [ ] Mensagem central preservada ao longo de todas as edições

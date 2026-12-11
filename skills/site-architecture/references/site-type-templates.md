@@ -1,12 +1,12 @@
-# Site Type Templates
+# Templates por Tipo de Site
 
-Full page hierarchy templates with ASCII trees, URL maps, and navigation recommendations for common site types.
+Templates completos de hierarquia de páginas, com árvores ASCII, mapas de URLs e recomendações de navegação para os tipos de site mais comuns.
 
 ---
 
-## SaaS Marketing Site
+## Site de Marketing de SaaS
 
-### Page Hierarchy
+### Hierarquia de Páginas
 
 ```
 Homepage (/)
@@ -40,39 +40,39 @@ Homepage (/)
 └── Terms (/terms)
 ```
 
-### URL Map
+### Mapa de URLs
 
-| Page | URL | Nav Location | Priority |
+| Página | URL | Local na Nav | Prioridade |
 |------|-----|-------------|----------|
-| Homepage | `/` | Header (logo) | Critical |
-| Features | `/features` | Header | High |
-| Feature pages | `/features/{slug}` | Header dropdown | Medium |
-| Pricing | `/pricing` | Header | Critical |
-| Customers | `/customers` | Header | Medium |
-| Case studies | `/customers/{slug}` | Customers dropdown | Medium |
-| Blog | `/blog` | Header (Resources) | High |
-| Blog posts | `/blog/{slug}` | — | Medium |
-| Integrations | `/integrations` | Header | Medium |
-| Docs | `/docs` | Header | Medium |
-| Compare | `/compare/{slug}` | Footer | High (SEO) |
-| About | `/about` | Footer | Low |
-| Pricing CTA | `/pricing` | Header (CTA button) | Critical |
+| Homepage | `/` | Cabeçalho (logo) | Crítica |
+| Features | `/features` | Cabeçalho | Alta |
+| Páginas de feature | `/features/{slug}` | Dropdown do cabeçalho | Média |
+| Pricing | `/pricing` | Cabeçalho | Crítica |
+| Customers | `/customers` | Cabeçalho | Média |
+| Cases | `/customers/{slug}` | Dropdown de Customers | Média |
+| Blog | `/blog` | Cabeçalho (Resources) | Alta |
+| Posts do blog | `/blog/{slug}` | — | Média |
+| Integrations | `/integrations` | Cabeçalho | Média |
+| Docs | `/docs` | Cabeçalho | Média |
+| Compare | `/compare/{slug}` | Rodapé | Alta (SEO) |
+| About | `/about` | Rodapé | Baixa |
+| CTA de Pricing | `/pricing` | Cabeçalho (botão de CTA) | Crítica |
 
-### Navigation
+### Navegação
 
-**Header (6 items + CTA)**: Features | Pricing | Customers | Resources | Integrations | Docs | [Get Started]
+**Cabeçalho (6 itens + CTA)**: Features | Pricing | Customers | Resources | Integrations | Docs | [Get Started]
 
-**Footer columns**:
-- Product: Features, Pricing, Integrations, Changelog, Security
-- Resources: Blog, Templates, Guides, Case Studies
-- Company: About, Careers, Contact, Press
-- Legal: Privacy, Terms, Security
+**Colunas do rodapé**:
+- Produto: Features, Pricing, Integrations, Changelog, Security
+- Recursos: Blog, Templates, Guides, Case Studies
+- Empresa: About, Careers, Contact, Press
+- Jurídico: Privacy, Terms, Security
 
 ---
 
-## Content / Blog Site
+## Site de Conteúdo / Blog
 
-### Page Hierarchy
+### Hierarquia de Páginas
 
 ```
 Homepage (/)
@@ -93,29 +93,29 @@ Homepage (/)
 └── Terms (/terms)
 ```
 
-### URL Map
+### Mapa de URLs
 
-| Page | URL | Nav Location | Priority |
+| Página | URL | Local na Nav | Prioridade |
 |------|-----|-------------|----------|
-| Homepage | `/` | Header (logo) | Critical |
-| Blog index | `/blog` | Header | High |
-| Categories | `/blog/category/{slug}` | Header dropdown | Medium |
-| Posts | `/blog/{slug}` | — | Medium |
-| Newsletter | `/newsletter` | Header (CTA) | High |
-| Guides | `/resources/guides` | Header | Medium |
-| About | `/about` | Header | Low |
+| Homepage | `/` | Cabeçalho (logo) | Crítica |
+| Índice do blog | `/blog` | Cabeçalho | Alta |
+| Categorias | `/blog/category/{slug}` | Dropdown do cabeçalho | Média |
+| Posts | `/blog/{slug}` | — | Média |
+| Newsletter | `/newsletter` | Cabeçalho (CTA) | Alta |
+| Guias | `/resources/guides` | Cabeçalho | Média |
+| About | `/about` | Cabeçalho | Baixa |
 
-### Navigation
+### Navegação
 
-**Header (4 items + CTA)**: Blog | Resources | About | Contact | [Subscribe]
+**Cabeçalho (4 itens + CTA)**: Blog | Resources | About | Contact | [Subscribe]
 
-**Sidebar** (on blog): Categories, Popular Posts, Newsletter signup
+**Barra lateral** (no blog): Categorias, Posts Populares, Cadastro na newsletter
 
 ---
 
-## E-Commerce
+## E-commerce
 
-### Page Hierarchy
+### Hierarquia de Páginas
 
 ```
 Homepage (/)
@@ -146,30 +146,30 @@ Homepage (/)
 └── Terms (/terms)
 ```
 
-### URL Map
+### Mapa de URLs
 
-| Page | URL | Nav Location | Priority |
+| Página | URL | Local na Nav | Prioridade |
 |------|-----|-------------|----------|
-| Homepage | `/` | Header (logo) | Critical |
-| Shop | `/shop` | Header | Critical |
-| Categories | `/shop/{category}` | Header mega menu | High |
-| Products | `/shop/{category}/{product}` | — | High |
-| Collections | `/collections/{slug}` | Header | Medium |
-| Sale | `/sale` | Header (highlighted) | High |
-| Cart | `/cart` | Header (icon) | Critical |
-| Account | `/account` | Header (icon) | Medium |
+| Homepage | `/` | Cabeçalho (logo) | Crítica |
+| Shop | `/shop` | Cabeçalho | Crítica |
+| Categorias | `/shop/{category}` | Mega menu do cabeçalho | Alta |
+| Produtos | `/shop/{category}/{product}` | — | Alta |
+| Coleções | `/collections/{slug}` | Cabeçalho | Média |
+| Sale | `/sale` | Cabeçalho (destacado) | Alta |
+| Carrinho | `/cart` | Cabeçalho (ícone) | Crítica |
+| Conta | `/account` | Cabeçalho (ícone) | Média |
 
-### Navigation
+### Navegação
 
-**Header (5 items + cart/account)**: Shop (mega menu) | Collections | Sale | Blog | Help | [Cart icon] [Account icon]
+**Cabeçalho (5 itens + carrinho/conta)**: Shop (mega menu) | Collections | Sale | Blog | Help | [ícone do Carrinho] [ícone da Conta]
 
-**Mega menu under Shop**: Category columns with featured products/images
+**Mega menu em Shop**: colunas de categorias com produtos/imagens em destaque
 
 ---
 
-## Documentation Site
+## Site de Documentação
 
-### Page Hierarchy
+### Hierarquia de Páginas
 
 ```
 Docs Home (/docs)
@@ -191,29 +191,29 @@ Docs Home (/docs)
 └── FAQ (/docs/faq)
 ```
 
-### URL Map
+### Mapa de URLs
 
-| Page | URL | Nav Location | Priority |
+| Página | URL | Local na Nav | Prioridade |
 |------|-----|-------------|----------|
-| Docs home | `/docs` | Header | High |
-| Getting Started | `/docs/getting-started` | Sidebar (top) | Critical |
-| Guides | `/docs/guides` | Sidebar | High |
-| API Reference | `/docs/api` | Sidebar | High |
-| Changelog | `/docs/changelog` | Sidebar (bottom) | Low |
+| Home dos docs | `/docs` | Cabeçalho | Alta |
+| Getting Started | `/docs/getting-started` | Barra lateral (topo) | Crítica |
+| Guias | `/docs/guides` | Barra lateral | Alta |
+| Referência da API | `/docs/api` | Barra lateral | Alta |
+| Changelog | `/docs/changelog` | Barra lateral (base) | Baixa |
 
-### Navigation
+### Navegação
 
-**Header**: Docs | API | Blog | Community | GitHub | [Dashboard]
+**Cabeçalho**: Docs | API | Blog | Community | GitHub | [Dashboard]
 
-**Sidebar** (persistent, left): Getting Started, Guides, API Reference, Examples, Changelog — with expandable subsections
+**Barra lateral** (fixa, à esquerda): Getting Started, Guides, API Reference, Examples, Changelog, com subseções expansíveis
 
-**On-page**: Previous/Next navigation at bottom of each doc page
+**Na página**: navegação Anterior/Próxima no fim de cada página de documentação
 
 ---
 
-## Hybrid SaaS + Content
+## SaaS + Conteúdo Híbrido
 
-### Page Hierarchy
+### Hierarquia de Páginas
 
 ```
 Homepage (/)
@@ -247,17 +247,17 @@ Homepage (/)
 └── Terms (/terms)
 ```
 
-### Navigation
+### Navegação
 
-**Header (7 items + CTA)**: Product | Solutions | Pricing | Resources | Blog | Docs | Integrations | [Start Free Trial]
+**Cabeçalho (7 itens + CTA)**: Product | Solutions | Pricing | Resources | Blog | Docs | Integrations | [Start Free Trial]
 
-Use mega menus for Product (features list), Solutions (use cases + industries), and Resources (blog, guides, templates, webinars, case studies).
+Use mega menus para Product (lista de features), Solutions (casos de uso + setores) e Resources (blog, guias, templates, webinars, cases).
 
 ---
 
-## Small Business / Local
+## Pequeno Negócio / Local
 
-### Page Hierarchy
+### Hierarquia de Páginas
 
 ```
 Homepage (/)
@@ -274,20 +274,20 @@ Homepage (/)
 └── Terms (/terms)
 ```
 
-### URL Map
+### Mapa de URLs
 
-| Page | URL | Nav Location | Priority |
+| Página | URL | Local na Nav | Prioridade |
 |------|-----|-------------|----------|
-| Homepage | `/` | Header (logo) | Critical |
-| Services | `/services` | Header | High |
-| Service pages | `/services/{slug}` | Header dropdown | High |
-| About | `/about` | Header | Medium |
-| Testimonials | `/testimonials` | Header | Medium |
-| Blog | `/blog` | Header | Medium |
-| Contact | `/contact` | Header (CTA) | High |
+| Homepage | `/` | Cabeçalho (logo) | Crítica |
+| Services | `/services` | Cabeçalho | Alta |
+| Páginas de serviço | `/services/{slug}` | Dropdown do cabeçalho | Alta |
+| About | `/about` | Cabeçalho | Média |
+| Testimonials | `/testimonials` | Cabeçalho | Média |
+| Blog | `/blog` | Cabeçalho | Média |
+| Contact | `/contact` | Cabeçalho (CTA) | Alta |
 
-### Navigation
+### Navegação
 
-**Header (5 items + CTA)**: Services | About | Testimonials | Blog | [Contact Us]
+**Cabeçalho (5 itens + CTA)**: Services | About | Testimonials | Blog | [Contact Us]
 
-Keep it simple. Small business sites should be flat (1-2 levels max). Every page should be reachable from the header.
+Mantenha simples. Sites de pequenos negócios devem ser rasos (1-2 níveis no máximo). Toda página deve ser alcançável a partir do cabeçalho.

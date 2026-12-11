@@ -1,113 +1,113 @@
-# Email Copy Guidelines
+# Diretrizes de Copy de E-mail
 
-## Contents
-- Structure
-- Formatting
-- Tone
-- Length
-- CTA Buttons vs. Links
-- Personalization (merge fields, dynamic content, triggered emails)
-- Segmentation Strategies (by behavior, by stage, by profile)
-- Testing and Optimization (what to test, how to test, metrics to track)
+## Conteúdo
+- Estrutura
+- Formatação
+- Tom
+- Extensão
+- Botões de CTA vs. Links
+- Personalização (campos de mesclagem, conteúdo dinâmico, e-mails disparados)
+- Estratégias de Segmentação (por comportamento, por etapa, por perfil)
+- Testes e Otimização (o que testar, como testar, métricas a acompanhar)
 
-## Structure
+## Estrutura
 
-1. **Hook**: First line grabs attention
-2. **Context**: Why this matters to them
-3. **Value**: The useful content
-4. **CTA**: What to do next
-5. **Sign-off**: Human, warm close
+1. **Gancho**: a primeira linha prende a atenção
+2. **Contexto**: por que isso importa para a pessoa
+3. **Valor**: o conteúdo útil
+4. **CTA**: o que fazer em seguida
+5. **Despedida**: fechamento humano e caloroso
 
-## Formatting
+## Formatação
 
-- Short paragraphs (1-3 sentences)
-- White space between sections
-- Bullet points for scanability
-- Bold for emphasis (sparingly)
-- Mobile-first (most read on phone)
+- Parágrafos curtos (1 a 3 frases)
+- Espaço em branco entre as seções
+- Tópicos para facilitar a leitura dinâmica
+- Negrito para ênfase (com moderação)
+- Mobile-first (a maioria lê no celular)
 
-## Tone
+## Tom
 
-- Conversational, not formal
-- First-person (I/we) and second-person (you)
-- Active voice
-- Match your brand but lean friendly
-- Read it out loud—does it sound human?
+- Conversacional, não formal
+- Primeira pessoa (eu/nós) e segunda pessoa (você)
+- Voz ativa
+- Combine com a sua marca, mas incline-se ao amigável
+- Leia em voz alta: soa humano?
 
-## Length
+## Extensão
 
-- Shorter is usually better
-- 50-125 words for transactional
-- 150-300 words for educational
-- 300-500 words for story-driven
-- If it's long, it better be good
+- Mais curto costuma ser melhor
+- 50 a 125 palavras para transacionais
+- 150 a 300 palavras para educacionais
+- 300 a 500 palavras para os baseados em história
+- Se for longo, tem de ser bom
 
-## CTA Buttons vs. Links
+## Botões de CTA vs. Links
 
-- Buttons: Primary actions, high-visibility
-- Links: Secondary actions, in-text
-- One clear primary CTA per email
-- Button text: Action + outcome
-
----
-
-## Personalization
-
-### Merge Fields
-- First name (fallback to "there" or "friend")
-- Company name (B2B)
-- Relevant data (usage, plan, etc.)
-
-### Dynamic Content
-- Based on segment
-- Based on behavior
-- Based on stage
-
-### Triggered Emails
-- Action-based sends
-- More relevant than time-based
-- Examples: Feature used, milestone hit, inactivity
+- Botões: ações principais, alta visibilidade
+- Links: ações secundárias, dentro do texto
+- Um CTA principal claro por e-mail
+- Texto do botão: ação + resultado
 
 ---
 
-## Segmentation Strategies
+## Personalização
 
-### By Behavior
-- Openers vs. non-openers
-- Clickers vs. non-clickers
-- Active vs. inactive
+### Campos de Mesclagem (Merge Fields)
+- Primeiro nome (com alternativa, como "olá" ou "amigo(a)")
+- Nome da empresa (B2B)
+- Dados relevantes (uso, plano etc.)
 
-### By Stage
-- Trial vs. paid
-- New vs. long-term
-- Engaged vs. at-risk
+### Conteúdo Dinâmico
+- Baseado em segmento
+- Baseado em comportamento
+- Baseado em etapa
 
-### By Profile
-- Industry/role (B2B)
-- Use case / goal
-- Company size
+### E-mails Disparados (Triggered)
+- Envios baseados em ação
+- Mais relevantes do que os baseados em tempo
+- Exemplos: feature usada, marco atingido, inatividade
 
 ---
 
-## Testing and Optimization
+## Estratégias de Segmentação
 
-### What to Test
-- Subject lines (highest impact)
-- Send times
-- Email length
-- CTA placement and copy
-- Personalization level
-- Sequence timing
+### Por Comportamento
+- Quem abre vs. quem não abre
+- Quem clica vs. quem não clica
+- Ativos vs. inativos
 
-### How to Test
-- A/B test one variable at a time
-- Sufficient sample size
-- Statistical significance
-- Document learnings
+### Por Etapa
+- Trial vs. pago
+- Novo vs. de longa data
+- Engajado vs. em risco
 
-### Metrics to Track
-- Open rate (inflated by Apple Mail Privacy Protection since 2021; track it as a trend within one list, not against a benchmark)
-- Click rate (benchmark: 2-5%)
-- Unsubscribe rate (keep under 0.5%)
-- Conversion rate (specific to sequence goal)
-- Revenue per email (if applicable)
+### Por Perfil
+- Setor/cargo (B2B)
+- Caso de uso / objetivo
+- Porte da empresa
+
+---
+
+## Testes e Otimização
+
+### O Que Testar
+- Linhas de assunto (maior impacto)
+- Horários de envio
+- Extensão do e-mail
+- Posição e copy do CTA
+- Nível de personalização
+- Timing da sequência
+
+### Como Testar
+- Teste A/B de uma variável por vez
+- Tamanho de amostra suficiente
+- Significância estatística
+- Documente os aprendizados
+
+### Métricas a Acompanhar
+- Taxa de abertura (inflada pelo Apple Mail Privacy Protection desde 2021; acompanhe como tendência dentro de uma mesma lista, não contra um benchmark)
+- Taxa de cliques (benchmark: 2-5%)
+- Taxa de descadastro (mantenha abaixo de 0,5%)
+- Taxa de conversão (específica para o objetivo da sequência)
+- Receita por e-mail (se aplicável)

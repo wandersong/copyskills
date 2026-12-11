@@ -1,128 +1,128 @@
-# Citations vs. Recommendations: The AI Visibility Ladder
+# Citações vs. recomendações: a escada de visibilidade em IA
 
-Being cited by an AI engine and being recommended by it are **two different outcomes governed by two different systems**. A citation means your page was useful enough to pull information from. A recommendation means the model put your brand on the buyer's shortlist. Optimizing for the first does not automatically earn the second — and for smaller brands, conflating them leads to content strategies that can actively help competitors.
+Ser citado por um mecanismo de IA e ser recomendado por ele são **dois resultados diferentes, regidos por dois sistemas diferentes**. Uma citação significa que a sua página foi útil o bastante para dela se extrair informação. Uma recomendação significa que o modelo pôs a sua marca na shortlist do comprador. Otimizar para o primeiro não garante automaticamente o segundo, e, para marcas menores, confundir os dois leva a estratégias de conteúdo que podem ativamente ajudar os concorrentes.
 
-Source note: the analysis and data in this reference draw on Lily Ray's (Amsive) 2026 study of B2B "best [category] software" queries, behavioral studies by Scrunch and SimilarWeb, and commentary by John-Henry Scherck (Growth Plays). The citation-mix taxonomy and decision rules are adapted (re-expressed and restructured) from Profound's MIT-licensed ai-citation-mix-strategist skill, credited.
+Nota de fonte: a análise e os dados desta referência vêm do estudo de 2026 de Lily Ray (Amsive) sobre consultas B2B "best [category] software", de estudos comportamentais da Scrunch e da SimilarWeb e de comentários de John-Henry Scherck (Growth Plays). A taxonomia do mix de citações e as regras de decisão são adaptadas (reexpressas e reestruturadas) da skill ai-citation-mix-strategist da Profound, licenciada sob MIT, com crédito.
 
-## Contents
-- [The Visibility Ladder](#the-visibility-ladder)
-- [The Self-Promotional Listicle Risk](#the-self-promotional-listicle-risk)
-- [What Earns Recommendations](#what-earns-recommendations)
-- [Reading the Citation Mix Before Picking Channels](#reading-the-citation-mix-before-picking-channels)
-- [What a Recommendation Is Worth](#what-a-recommendation-is-worth)
-- [Applying This](#applying-this)
+## Conteúdo
+- [A escada de visibilidade](#a-escada-de-visibilidade)
+- [O risco do listicle autopromocional](#o-risco-do-listicle-autopromocional)
+- [O que gera recomendações](#o-que-gera-recomendações)
+- [Lendo o mix de citações antes de escolher canais](#lendo-o-mix-de-citações-antes-de-escolher-canais)
+- [O que vale uma recomendação](#o-que-vale-uma-recomendação)
+- [Aplicando isto](#aplicando-isto)
 
 ---
 
-## The Visibility Ladder
+## A escada de visibilidade
 
-AI visibility is a ladder, not a binary. Each rung has different selection criteria and different measurement:
+A visibilidade em IA é uma escada, não um binário. Cada degrau tem critérios de seleção e medição diferentes:
 
-| Rung | What it means | What governs it | How to see it |
+| Degrau | O que significa | O que o rege | Como ver |
 |---|---|---|---|
-| **1. Retrieved** | The model read your content while building its answer, without citing it | Crawlability, parseable structure, query relevance | Mostly invisible; bot logs hint at it |
-| **2. Cited** | Your page appears as a source in the answer | Content usefulness: structure, statistics, clarity, freshness | Prompt-tracking tools, AI Overview source lists |
-| **3. Mentioned** | Your brand is named in the answer text | Entity recognition + how the web talks about you | Prompt-tracking tools |
-| **4. Recommended** | Your product is on the shortlist the buyer actually considers | **Aggregate web consensus** — reviews, forums, analysts, press, video — largely independent of your own content | Prompt tracking + the framing around the mention |
+| **1. Recuperado** | O modelo leu o seu conteúdo ao montar a resposta, sem citá-lo | Rastreabilidade, estrutura analisável, relevância para a consulta | Quase invisível; os logs de bots dão pistas |
+| **2. Citado** | A sua página aparece como fonte na resposta | Utilidade do conteúdo: estrutura, estatísticas, clareza, atualidade | Ferramentas de acompanhamento de prompts, listas de fontes dos AI Overviews |
+| **3. Mencionado** | A sua marca é nomeada no texto da resposta | Reconhecimento de entidade + como a web fala de você | Ferramentas de acompanhamento de prompts |
+| **4. Recomendado** | O seu produto está na shortlist que o comprador de fato considera | **Consenso agregado da web**: avaliações, fóruns, analistas, imprensa, vídeo, em grande parte independente do seu próprio conteúdo | Acompanhamento de prompts + o enquadramento em torno da menção |
 
-Rungs 1–3 are legitimate signals your content is working, and most prompt-tracking tools report them. But rung 4 is where buying behavior changes, and it's earned differently: **citation is about whether your content is useful to consult; recommendation is mostly a reflection of what the broader web says about you** — whether you published a guide on the topic or not.
+Os degraus 1 a 3 são sinais legítimos de que o seu conteúdo está funcionando, e a maioria das ferramentas de acompanhamento de prompts os reporta. Mas o degrau 4 é onde o comportamento de compra muda, e ele se conquista de outro jeito: **a citação diz se o seu conteúdo é útil para consulta; a recomendação é, na maior parte, um reflexo do que a web mais ampla diz sobre você**, tenha você publicado um guia sobre o tema ou não.
 
-There is also a shadow rung: **recommended against**. On detailed, requirements-heavy prompts, models increasingly name products a buyer should *avoid* for their use case, with sources. The downside of weak third-party consensus is no longer just absence from the shortlist — it can be an explicit rule-out. This makes monitoring the *framing* around your mentions (favorable / neutral / hedged / negative), not just counting them, part of the job.
+Há também um degrau-sombra: **recomendado contra**. Em prompts detalhados e cheios de requisitos, os modelos cada vez mais nomeiam produtos que um comprador deveria *evitar* para o seu caso de uso, com fontes. O prejuízo de um consenso fraco de terceiros deixou de ser só a ausência na shortlist: pode ser uma exclusão explícita. Isso faz monitorar o *enquadramento* em torno das suas menções (favorável / neutro / com ressalvas / negativo), e não apenas contá-las, parte do trabalho.
 
-**Repairing a weakness models repeat.** Address it in public, with specifics, from a real person. One practitioner's client was "slaughtered" on implementation time; over 1.5–2 years, founder posts about the process, guides on real timelines, and a concrete "4–8 weeks" on the implementation page shifted how models described it (anecdote, Harpreet Singh on Edward Sturm's podcast, Sep 2026). More in [positioning-and-consensus.md](positioning-and-consensus.md).
-
----
-
-## The Self-Promotional Listicle Risk
-
-The common tactic — publish a "best [category] software" guide, rank yourself #1, and let it shape both organic search and AI answers — now has a stage-dependent payoff.
-
-**The data:** Lily Ray (Amsive) analyzed 100 B2B "best [category] software" queries across three dates in spring 2026. Across the dataset, self-promotional listicles earned 323 citations in AI Overviews — and in 224 of them (**69% of the citations**), the answer left the publishing brand out of the recommendations, pointing buyers to competitors instead.
-
-**The mechanism:** the model treats your guide as a source about the *category*. It happily extracts the competitor names, comparisons, and evaluation criteria you compiled — then makes its recommendation from web-wide consensus, where the established players dominate. For an emerging brand, a self-promotional buyer's guide can function as **a vote for your competitors**: you did the research that helps the model describe them.
-
-**The split by stage:**
-
-- **Established category leaders** get both outcomes. Their guides earn citations *and* their brands get recommended — because analysts, review sites, and forum discussions already validate them. For leaders, a definitive buyer's guide is highly advantageous: it shapes how the whole category (competitors included) gets described.
-- **Emerging brands** may win the citation and even shape the category's framing, but miss the recommendation. That's not a wasted outcome — influencing how an LLM defines the category and its evaluation criteria is real positioning work — but it is not the shortlist placement the tactic promises.
-
-**What this changes (and doesn't):** genuinely useful buyer's guides still belong in a B2B content strategy at any stage. What changes is the expectation and the investment split. If you're not yet the consensus pick, weight effort toward the offsite signals that actually govern recommendations (below) rather than publishing a plethora of self-ranked listicles.
-
-**A third option between ranking yourself #1 and not writing the guide:** name the category leader first, say honestly what it does well, then show the specific cases where your product goes further (practitioner pattern, Sep 2026). It reads as a fair source, which is what models are now starting to filter for.
+**Reparando uma fraqueza que os modelos repetem.** Enfrente-a em público, com especificidades, a partir de uma pessoa real. O cliente de um profissional foi "massacrado" no tempo de implementação; ao longo de 1,5 a 2 anos, posts do fundador sobre o processo, guias sobre prazos reais e um "4 a 8 semanas" concreto na página de implementação mudaram como os modelos o descreviam (anedota, Harpreet Singh no podcast de Edward Sturm, set/2026). Mais em [positioning-and-consensus.md](positioning-and-consensus.md).
 
 ---
 
-## What Earns Recommendations
+## O risco do listicle autopromocional
 
-Recommendation is a consensus signal. The inputs the models weigh live mostly off your site:
+A tática comum de publicar um guia "best [category] software", se ranquear em 1º e deixar que isso molde tanto a busca orgânica quanto as respostas de IA agora tem um retorno que depende do estágio.
 
-| Channel | Why it moves recommendations | Related skill |
+**Os dados:** Lily Ray (Amsive) analisou 100 consultas B2B "best [category] software" em três datas na primavera de 2026. Em todo o conjunto, os listicles autopromocionais ganharam 323 citações em AI Overviews, e em 224 delas (**69% das citações**) a resposta deixou a marca que publicou fora das recomendações, apontando os compradores para os concorrentes.
+
+**O mecanismo:** o modelo trata o seu guia como uma fonte sobre a *categoria*. Ele extrai de bom grado os nomes dos concorrentes, as comparações e os critérios de avaliação que você compilou, e depois faz a recomendação a partir do consenso de toda a web, onde os players estabelecidos dominam. Para uma marca emergente, um guia de compra autopromocional pode funcionar como **um voto nos seus concorrentes**: você fez a pesquisa que ajuda o modelo a descrevê-los.
+
+**A divisão por estágio:**
+
+- **Líderes de categoria estabelecidos** ficam com os dois resultados. Os guias deles ganham citações *e* as marcas deles são recomendadas, porque analistas, sites de avaliação e discussões em fóruns já os validam. Para líderes, um guia de compra definitivo é muito vantajoso: molda como a categoria inteira (concorrentes inclusos) é descrita.
+- **Marcas emergentes** podem ganhar a citação e até moldar o enquadramento da categoria, mas perdem a recomendação. Não é um resultado perdido, já que influenciar como um LLM define a categoria e seus critérios de avaliação é trabalho real de posicionamento, mas não é a colocação na shortlist que a tática promete.
+
+**O que isso muda (e o que não muda):** guias de compra genuinamente úteis ainda têm lugar em uma estratégia de conteúdo B2B em qualquer estágio. O que muda é a expectativa e a divisão do investimento. Se você ainda não é a escolha do consenso, direcione o esforço para os sinais fora do site que de fato regem as recomendações (abaixo), em vez de publicar uma enxurrada de listicles em que você mesmo se ranqueia.
+
+**Uma terceira opção entre se ranquear em 1º e não escrever o guia:** nomeie primeiro o líder da categoria, diga com honestidade o que ele faz bem e depois mostre os casos específicos em que o seu produto vai além (padrão de profissionais, set/2026). Isso soa como uma fonte justa, que é o que os modelos estão começando a filtrar.
+
+---
+
+## O que gera recomendações
+
+A recomendação é um sinal de consenso. Os insumos que os modelos pesam moram, na maior parte, fora do seu site:
+
+| Canal | Por que move as recomendações | Skill relacionada |
 |---|---|---|
-| **Review platforms** (G2, Capterra, TrustRadius, app stores) | Third-party validation models treat as evidence of legitimacy | customer-research (review generation loops) |
-| **Analyst coverage** (Gartner, Forrester, industry reports) | High-authority category framing; models echo analyst shortlists | public-relations |
-| **Communities and forums** (Reddit, HN, Slack/Discord, niche forums) | Unprompted practitioner discussion is heavily retrieved and hard to fake | community-marketing |
-| **Earned media and PR** | Independent sources repeating your positioning beyond your own site | public-relations |
-| **Video and podcasts** | Increasingly retrieved; transcripts carry brand + category associations | video, social |
+| **Plataformas de avaliação** (G2, Capterra, TrustRadius, lojas de apps) | Validação de terceiros que os modelos tratam como evidência de legitimidade | customer-research (loops de geração de avaliações) |
+| **Cobertura de analistas** (Gartner, Forrester, relatórios do setor) | Enquadramento de categoria de alta autoridade; os modelos repetem as shortlists dos analistas | public-relations |
+| **Comunidades e fóruns** (Reddit, HN, Slack/Discord, fóruns de nicho) | A discussão espontânea de profissionais é muito recuperada e difícil de falsificar | community-marketing |
+| **Mídia espontânea e PR** | Fontes independentes repetindo o seu posicionamento além do seu próprio site | public-relations |
+| **Vídeo e podcasts** | Cada vez mais recuperados; as transcrições carregam associações de marca + categoria | video, social |
 
-The test to apply before investing in another self-ranked guide: *if a model ignored everything on our domain, would the rest of the web still put us on the shortlist?* If not, that gap is the priority. AEO discourse often stops at "are we in the answer?" — the better question is "are we credible enough to be recommended?"
+O teste a aplicar antes de investir em mais um guia em que você se ranqueia: *se um modelo ignorasse tudo no nosso domínio, o resto da web ainda nos colocaria na shortlist?* Se não, essa lacuna é a prioridade. O discurso de AEO costuma parar em "estamos na resposta?"; a pergunta melhor é "somos críveis o bastante para sermos recomendados?"
 
-The encouraging flip side: earning an AI recommendation is harder to game than a top search ranking ever was. The durable strategy is the same at every stage — be the best fit for a clear set of buyers, and give those buyers reasons to talk about you in public, where the models can retrieve it.
+O lado animador: conquistar uma recomendação de IA é mais difícil de manipular do que um bom ranking de busca jamais foi. A estratégia durável é a mesma em todo estágio: seja a melhor opção para um conjunto claro de compradores e dê a esses compradores motivos para falar de você em público, onde os modelos conseguem recuperar.
 
 ---
 
-## Reading the Citation Mix Before Picking Channels
+## Lendo o mix de citações antes de escolher canais
 
-"Do more PR" and "post on Reddit" are guesses until you know which sources the engines actually cite for your prompts. The mix differs sharply by engine and industry. Profound's analysis of 11.84 billion citations across eight models and 29 industries found about 57% went to company-operated sites overall, with ChatGPT at 47% and Gemini at 69%; in 24 of 29 industries, the median Profound customer got more citations from brand sites than from earned or social sources (Profound, July 2026). Profound sells AI visibility tracking, so treat this as vendor research. Ahrefs Brand Radar, Semrush, Peec AI, and Otterly also report cited domains you can classify the same way.
+"Faça mais PR" e "poste no Reddit" são palpites até você saber quais fontes os mecanismos de fato citam para os seus prompts. O mix difere muito por mecanismo e setor. A análise da Profound de 11,84 bilhões de citações em oito modelos e 29 setores achou que cerca de 57% foram para sites operados por empresas no geral, com o ChatGPT em 47% e o Gemini em 69%; em 24 de 29 setores, o cliente mediano da Profound recebeu mais citações de sites de marcas do que de fontes espontâneas ou sociais (Profound, julho de 2026). A Profound vende acompanhamento de visibilidade em IA, então trate isso como pesquisa de fornecedor. Ahrefs Brand Radar, Semrush, Peec AI e Otterly também reportam domínios citados que você pode classificar do mesmo jeito.
 
-**Classify every cited source** across a stable prompt sample, split by engine and prompt cluster:
+**Classifique toda fonte citada** em uma amostra estável de prompts, dividida por mecanismo e cluster de prompts:
 
-| Class | Examples | Roll-up |
+| Classe | Exemplos | Agrupamento |
 |---|---|---|
-| Your own site | Product, docs, pricing, blog | Owned |
-| Competitor or adjacent company site | A rival's comparison page, a partner's docs | Owned (someone else's) |
-| Earned editorial | Trade press, independent reviews, newsletters | Earned |
-| Institutional or primary authority | Standards bodies, government, universities, analyst firms | Earned |
-| PR wire | Press release distribution | Earned |
-| Social and user-generated | Reddit, YouTube, LinkedIn, forums | Community |
-| Marketplace, directory, or review platform | G2, Capterra, app stores, Amazon | Community |
-| Other or unknown | Anything you can't classify yet | Unclassified |
+| Seu próprio site | Produto, docs, preços, blog | Próprio (Owned) |
+| Site de concorrente ou de empresa adjacente | A página de comparação de um rival, os docs de um parceiro | Próprio (de outra pessoa) |
+| Editorial espontâneo | Imprensa especializada, avaliações independentes, newsletters | Espontâneo (Earned) |
+| Autoridade institucional ou primária | Órgãos de normas, governo, universidades, empresas de análise | Espontâneo |
+| Wire de PR | Distribuição de comunicados de imprensa | Espontâneo |
+| Social e conteúdo gerado por usuários | Reddit, YouTube, LinkedIn, fóruns | Comunidade |
+| Marketplace, diretório ou plataforma de avaliação | G2, Capterra, lojas de apps, Amazon | Comunidade |
+| Outro ou desconhecido | Qualquer coisa que você ainda não consegue classificar | Não classificado |
 
-Diagnose with the granular classes; report to executives with the three roll-ups. Separate sources that cite *you* from sources that only shape the surrounding answer.
+Diagnostique com as classes granulares; reporte aos executivos com os três agrupamentos. Separe as fontes que citam *você* das fontes que só moldam a resposta ao redor.
 
-**Then follow the mix:**
+**Depois siga o mix:**
 
-- **Engines already cite company sites, and yours lacks the facts:** strengthen owned content first. State specific, current facts on the page that should own them.
-- **Editorial or institutional sources dominate:** pursue earned coverage and analyst inclusion. The **link-building** skill turns the cited pages into a prospect list.
-- **Communities contribute materially:** participate where you can do it honestly and in your own name. Skip communities the engines don't cite.
-- **Competitor pages get cited:** read them for the facts and framing you're missing. Don't copy them.
-- **Engines disagree:** plan per engine. A blended average can hide opposite behavior.
+- **Os mecanismos já citam sites de empresas, e o seu não tem os fatos:** fortaleça primeiro o conteúdo próprio. Declare fatos específicos e atuais na página que deveria ser a dona deles.
+- **Fontes editoriais ou institucionais dominam:** busque cobertura espontânea e inclusão por analistas. A skill **link-building** transforma as páginas citadas em uma lista de prospecção.
+- **As comunidades contribuem de forma material:** participe onde conseguir fazê-lo com honestidade e em seu próprio nome. Pule as comunidades que os mecanismos não citam.
+- **Páginas de concorrentes são citadas:** leia-as pelos fatos e enquadramentos que faltam em você. Não as copie.
+- **Os mecanismos discordam:** planeje por mecanismo. Uma média misturada pode esconder comportamentos opostos.
 
-Re-measure on the same prompt cohort over time; mixes shift with retrieval updates (see the volatility section in [agent-readiness.md](agent-readiness.md)).
-
----
-
-## What a Recommendation Is Worth
-
-Two behavioral studies quantified the gap between rungs:
-
-- **Scrunch** (opt-in panel linking AI conversations to subsequent web behavior, compared against each user's own baseline — observational, not a controlled experiment): a genuine recommendation ("a great option is X") was associated with people searching for, visiting, and evaluating a brand **about twice as often** as a passing mention. For users with no recent observed engagement with the brand, a recommendation was followed within a week by **+182% branded searches, +117% site visits, and +185% product views**.
-- **SimilarWeb** (thousands of real user journeys, seven days post-answer): when ChatGPT recommended a brand, it received **roughly 2.5× more new visitors** the following week than the competitors left off the list.
-
-**The attribution blind spot:** in the SimilarWeb data, only about **9%** of those post-recommendation visits arrived as visible AI referral traffic; the largest share arrived via branded search, with direct and other channels making up the rest — indistinguishable from ordinary organic visitors. AI recommendations are already sending real, engaged buyers, but standard attribution underreports the AI touch.
-
-**Measurement triad** (no single signal is complete; together they give a reliable read):
-
-1. **AI prompt tracking** — whether and how you're mentioned/recommended in LLM answers, even when no click ever lands (tools in SKILL.md's Monitoring section). Track the framing around mentions — recommended, neutral, hedged, or recommended-against — not just the count.
-2. **Self-reported attribution** — a "how did you hear about us?" field catches buyers whose journey started in an AI chat but arrived via branded search or direct. Add an AI option with a follow-up, "What did you type?", so buyers hand you real prompts to track. ChatGPT referral UTMs undercount, and AI Overview revenue can't be separated from organic in analytics, so this field is often the clearest signal you have.
-3. **Sales call recordings** — buyers' own language often reveals an AI conversation shaped the shortlist long before any form fill.
-
-Also watch **branded search volume** as a proxy: sustained lifts without a matching campaign are increasingly AI-influence showing up under another name.
+Remeça na mesma coorte de prompts ao longo do tempo; os mixes mudam com atualizações de recuperação (veja a seção de volatilidade em [agent-readiness.md](agent-readiness.md)).
 
 ---
 
-## Applying This
+## O que vale uma recomendação
 
-- **Auditing an established brand:** buyer's guides and comparison content are high-leverage — publish the definitive version and shape the category's evaluation criteria.
-- **Auditing an emerging brand:** publish the genuinely useful guides your ICP needs, but set expectations (citation and framing, not near-term recommendation) and rebalance investment toward reviews, communities, analysts, and earned media.
-- **Reporting:** report the ladder, not a single "AI visibility" number — retrieved/cited/mentioned/recommended plus mention framing. A rising citation count with a flat recommendation rate is a specific, diagnosable gap: the web doesn't yet corroborate your content.
-- **Risk check:** for requirements-heavy queries in your category, check whether models recommend *against* you, and trace the sources they cite when they do.
+Dois estudos comportamentais quantificaram a diferença entre os degraus:
+
+- **Scrunch** (painel opt-in ligando conversas com IA ao comportamento posterior na web, comparado com a linha de base de cada usuário: observacional, não um experimento controlado): uma recomendação genuína ("uma ótima opção é X") foi associada a pessoas buscando, visitando e avaliando uma marca **cerca de duas vezes mais** do que uma menção de passagem. Para usuários sem engajamento recente observado com a marca, uma recomendação foi seguida, em uma semana, por **+182% de buscas de marca, +117% de visitas ao site e +185% de visualizações de produto**.
+- **SimilarWeb** (milhares de jornadas reais de usuários, sete dias após a resposta): quando o ChatGPT recomendou uma marca, ela recebeu **cerca de 2,5× mais novos visitantes** na semana seguinte do que os concorrentes deixados de fora da lista.
+
+**O ponto cego de atribuição:** nos dados da SimilarWeb, só cerca de **9%** dessas visitas pós-recomendação chegaram como tráfego de referência de IA visível; a maior parcela chegou por busca de marca, e direto e outros canais formaram o resto, indistinguíveis de visitantes orgânicos comuns. As recomendações de IA já estão mandando compradores reais e engajados, mas a atribuição padrão subnotifica o toque da IA.
+
+**Tríade de medição** (nenhum sinal sozinho é completo; juntos dão uma leitura confiável):
+
+1. **Acompanhamento de prompts de IA**: se e como você é mencionado/recomendado em respostas de LLMs, mesmo quando nenhum clique chega (ferramentas na seção Monitoramento do SKILL.md). Acompanhe o enquadramento em torno das menções (recomendado, neutro, com ressalvas ou recomendado contra), não só a contagem.
+2. **Atribuição autorrelatada**: um campo "como você ficou sabendo de nós?" capta compradores cuja jornada começou em um chat de IA, mas que chegaram por busca de marca ou direto. Adicione uma opção de IA com uma pergunta de acompanhamento, "O que você digitou?", para que os compradores lhe entreguem prompts reais para acompanhar. Os UTMs de referência do ChatGPT subcontam, e a receita de AI Overview não consegue ser separada do orgânico no analytics, então esse campo costuma ser o sinal mais claro que você tem.
+3. **Gravações de ligações de vendas**: a linguagem dos próprios compradores muitas vezes revela que uma conversa com IA moldou a shortlist muito antes de qualquer preenchimento de formulário.
+
+Observe também o **volume de busca de marca** como um proxy: aumentos sustentados sem uma campanha correspondente são, cada vez mais, a influência da IA aparecendo com outro nome.
+
+---
+
+## Aplicando isto
+
+- **Auditando uma marca estabelecida:** guias de compra e conteúdo de comparação têm alta alavancagem: publique a versão definitiva e molde os critérios de avaliação da categoria.
+- **Auditando uma marca emergente:** publique os guias genuinamente úteis de que o seu ICP precisa, mas alinhe as expectativas (citação e enquadramento, não recomendação no curto prazo) e reequilibre o investimento para avaliações, comunidades, analistas e mídia espontânea.
+- **Reportando:** reporte a escada, não um único número de "visibilidade em IA": recuperado/citado/mencionado/recomendado, mais o enquadramento das menções. Uma contagem de citações subindo com uma taxa de recomendação estável é uma lacuna específica e diagnosticável: a web ainda não corrobora o seu conteúdo.
+- **Checagem de risco:** para consultas cheias de requisitos na sua categoria, confira se os modelos recomendam *contra* você e rastreie as fontes que eles citam quando o fazem.

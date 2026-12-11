@@ -1,60 +1,60 @@
-# Activation Models
+# Modelos de Ativação
 
-The activation model is *how* you let a user experience value before they pay. It shapes signup volume, conversion, and the entire onboarding path. Pick the model before you design the flow.
+O modelo de ativação é *como* você deixa o usuário vivenciar valor antes de pagar. Ele molda o volume de cadastros, a conversão e todo o caminho de onboarding. Escolha o modelo antes de desenhar o fluxo.
 
-## The 5 activation models
+## Os 5 modelos de ativação
 
 ### 1. Freemium
-A free tier that never expires, with paid tiers for more capacity or features.
+Um plano gratuito que nunca expira, com planos pagos para mais capacidade ou funcionalidades.
 
-- Best when: the free tier delivers real value *and* naturally hits limits that motivate upgrading.
-- Risk: give away too much and users never need to pay (see Evernote below).
+- Ideal quando: o plano gratuito entrega valor real *e* atinge naturalmente limites que motivam o upgrade.
+- Risco: dar demais e os usuários nunca precisarem pagar (veja o Evernote abaixo).
 
-### 2. Free trial
-Full (or near-full) access for a fixed window: **3, 7, 14, or 30 days**.
+### 2. Teste grátis (Free trial)
+Acesso completo (ou quase) por uma janela fixa: **3, 7, 14 ou 30 dias**.
 
-- Shorter trials create urgency and force faster time-to-value; longer trials suit complex products with longer setup.
-- **Credit-card requirement is a tradeoff to test**: it adds signup friction and can change who enters the trial. A higher trial→paid rate among those who provide a card does not by itself mean more paying customers from the same incoming traffic.
-- [ChartMogul's 2026 report](https://chartmogul.com/reports/saas-conversion-report-2/) (200 B2B products): card-required trials convert ~30% trial→paid, over 5x no-card trials. That's observational and comes on fewer signups, so decide on visitor→paid, not trial→paid.
-- Compare visitor→trial × trial→paid = visitor→paid over the same conversion horizon and eligible traffic. Include net contribution per visitor, refunds, early churn, and support costs. For example, 10% signup × 10% trial conversion = 1% visitor→paid; 3% signup × 25% trial conversion = 0.75%, despite the higher trial conversion. These are illustrative inputs.
-- Where practical, randomize eligible visitors between clearly disclosed trial terms and wait for complete follow-up. Choose the gate from the whole funnel and retained customer economics.
+- Trials mais curtos criam urgência e forçam um time-to-value mais rápido; trials mais longos servem a produtos complexos, com configuração mais demorada.
+- **Exigir cartão de crédito é um trade-off a testar**: acrescenta atrito no cadastro e pode mudar quem entra no trial. Uma taxa trial→pago maior entre quem fornece o cartão não significa, por si só, mais clientes pagantes a partir do mesmo tráfego.
+- O [relatório de 2026 da ChartMogul](https://chartmogul.com/reports/saas-conversion-report-2/) (200 produtos B2B): trials com cartão exigido convertem ~30% de trial→pago, mais de 5x os trials sem cartão. É um dado observacional e vem com menos cadastros; portanto, decida por visitante→pago, não por trial→pago.
+- Compare visitante→trial × trial→pago = visitante→pago, no mesmo horizonte de conversão e com tráfego elegível. Inclua a contribuição líquida por visitante, reembolsos, churn precoce e custos de suporte. Por exemplo, 10% de cadastro × 10% de conversão do trial = 1% visitante→pago; 3% de cadastro × 25% de conversão do trial = 0,75%, apesar da maior conversão do trial. São entradas ilustrativas.
+- Sempre que viável, distribua aleatoriamente os visitantes elegíveis entre termos de trial claramente divulgados e espere o acompanhamento completo. Escolha a barreira com base no funil inteiro e na economia dos clientes retidos.
 
-### 3. Paid trial
-A low-cost paid entry, typically **$7–10 for 7 days**.
+### 3. Teste pago (Paid trial)
+Uma entrada paga de baixo custo, tipicamente **US$ 7–10 por 7 dias**.
 
-- Filters out tire-kickers while lowering the barrier vs. full price.
-- Signals seriousness on both sides and pre-collects payment details.
+- Filtra os curiosos ao mesmo tempo que reduz a barreira em relação ao preço cheio.
+- Sinaliza seriedade dos dois lados e já coleta os dados de pagamento.
 
-### 4. Money-back guarantee
-Charge full price up front, with a no-questions refund window.
+### 4. Garantia de devolução do dinheiro
+Cobre o preço cheio logo de início, com uma janela de reembolso sem perguntas.
 
-- Removes purchase risk without giving anything away for free.
-- Works when the product delivers value quickly enough to beat the refund window.
+- Remove o risco da compra sem dar nada de graça.
+- Funciona quando o produto entrega valor rápido o bastante para superar a janela de reembolso.
 
-### 5. Consultation / white-glove
-A human conversation (demo, call, or hands-on setup) gates access — the **Superhuman** model.
+### 5. Consultoria / white-glove
+Uma conversa humana (demo, call ou configuração prática) condiciona o acesso — o modelo da **Superhuman**.
 
-- Best for high-touch, high-price, or complex products where a human ensures the user reaches value.
-- Doesn't scale cheaply, but converts and retains well when done right.
+- Ideal para produtos de muito contato, preço alto ou complexos, em que um humano garante que o usuário chegue ao valor.
+- Não escala de forma barata, mas converte e retém bem quando bem feito.
 
 ## Model-Market Fit
 
-**Model-Market Fit (Brian Balfour): "your market dictates your model."**
+**Model-Market Fit (Brian Balfour): "o seu mercado dita o seu modelo."**
 
-You don't get to freely choose your activation model — your market chooses it for you. Price point, buyer sophistication, sales complexity, time-to-value, and competitor norms all constrain what will work. A self-serve $20/mo tool and a $50k enterprise platform cannot use the same model. Match the model to the market before optimizing the onboarding inside it.
+Você não escolhe livremente o seu modelo de ativação — o seu mercado o escolhe por você. Faixa de preço, sofisticação do comprador, complexidade da venda, time-to-value e as normas dos concorrentes restringem o que vai funcionar. Uma ferramenta self-serve de US$ 20/mês e uma plataforma enterprise de US$ 50 mil não podem usar o mesmo modelo. Alinhe o modelo ao mercado antes de otimizar o onboarding dentro dele.
 
-## The Evernote vs. Notion parable
+## A parábola Evernote vs. Notion
 
-Two lessons on how much to give away:
+Duas lições sobre quanto dar de graça:
 
-- **Evernote — gave away too much free.** The free tier was generous enough that most users never needed to upgrade. Free was a destination, not a doorway. Growth without matching monetization.
-- **Notion — hook, then limit.** Let users experience real value, then hit meaningful limits (blocks, members, features) that create a natural, well-timed reason to pay.
+- **Evernote — deu demais de graça.** O plano gratuito era generoso o bastante para que a maioria dos usuários nunca precisasse fazer upgrade. O gratuito era um destino, não uma porta de entrada. Crescimento sem monetização correspondente.
+- **Notion — fisga, depois limita.** Deixa os usuários vivenciarem valor real e depois esbarrarem em limites significativos (blocos, membros, funcionalidades) que criam um motivo natural e bem cronometrado para pagar.
 
-The principle: **the free experience should hook, not satisfy.** Give enough value to prove the product and build the habit — but structure the limits so that continued value requires upgrading.
+O princípio: **a experiência gratuita deve fisgar, não satisfazer.** Dê valor suficiente para provar o produto e criar o hábito — mas estruture os limites de modo que continuar tendo valor exija o upgrade.
 
-## Choosing
+## Escolhendo
 
-1. Start from your market (Model-Market Fit), not your preference.
-2. Decide the card-vs-no-card tradeoff explicitly: volume of leads vs. quality of leads.
-3. Design the free/trial experience to hook and then limit — never to fully satisfy.
-4. Whatever the model, the onboarding inside it still needs the shortest possible path to value (see [minimum-path-to-value.md](minimum-path-to-value.md)).
+1. Comece pelo seu mercado (Model-Market Fit), não pela sua preferência.
+2. Decida de forma explícita o trade-off cartão vs. sem cartão: volume de leads vs. qualidade dos leads.
+3. Desenhe a experiência gratuita/de trial para fisgar e depois limitar — nunca para satisfazer por completo.
+4. Seja qual for o modelo, o onboarding dentro dele ainda precisa do caminho mais curto possível até o valor (veja [minimum-path-to-value.md](minimum-path-to-value.md)).

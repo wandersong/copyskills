@@ -1,79 +1,79 @@
-# Performance-Paid Creator Programs for Paid Ads
+# Programas de Criadores de Performance Paga para Anúncios
 
-A creator program where creators make ads for your paid accounts and get paid on how those ads perform. It differs from the volume UGC program in [ugc-creator-program.md](ugc-creator-program.md): there, creators post organically from brand-affiliated accounts; here, every video is a paid-ad candidate, and the creator's audience size doesn't matter.
+Um programa de criadores em que eles produzem anúncios para as suas contas de mídia paga e são remunerados pelo desempenho desses anúncios. Difere do programa de UGC em volume descrito em [ugc-creator-program.md](ugc-creator-program.md): lá, os criadores postam de forma orgânica a partir de contas ligadas à marca; aqui, cada vídeo é um candidato a anúncio pago, e o tamanho da audiência do criador não importa.
 
-**Source case.** Wispr Flow's head of content and head of performance marketing described their program publicly in October 2026. They launch 500–700 creator ads a month and grew their Meta account from about 100 ads to over 3,500 in nine months. They grew from 5 to 50 active creators in four months, and some of their best creators have about a thousand followers. Figures below are theirs; treat them as one program's settings, not benchmarks.
+**Caso de origem.** A head de conteúdo e o head de marketing de performance do Wispr Flow descreveram o programa deles publicamente em outubro de 2026. Eles lançam de 500 a 700 anúncios de criadores por mês e levaram a conta no Meta de cerca de 100 anúncios para mais de 3.500 em nove meses. Passaram de 5 para 50 criadores ativos em quatro meses, e alguns dos melhores criadores têm cerca de mil seguidores. Os números abaixo são deles; trate-os como a configuração de um programa, não como benchmarks.
 
-## How the model works
+## Como o modelo funciona
 
-1. A creator joins your program and makes videos to a brief.
-2. You launch the videos as ads (Meta, TikTok, AppLovin, and so on).
-3. The creator earns a share of results: **a percentage of ad spend** behind their videos (SaaS and long sales cycles) or **a percentage of revenue** (ecommerce, where purchases attribute cleanly).
+1. Um criador entra no seu programa e produz vídeos conforme um briefing.
+2. Você lança os vídeos como anúncios (Meta, TikTok, AppLovin etc.).
+3. O criador ganha uma parte dos resultados: **uma porcentagem do investimento em mídia** por trás dos vídeos dele (SaaS e ciclos de venda longos) ou **uma porcentagem da receita** (e-commerce, onde as compras são atribuídas com clareza).
 
-The brand pays nothing up front for creative that never spends, and usage rights and whitelisting are settled once, in the program terms, instead of per creator. Creators are motivated to make many videos and to make them different, because their videos compete with everyone else's for spend.
+A marca não paga nada adiantado por criativo que nunca recebe verba, e os direitos de uso e o whitelisting são resolvidos uma vez, nos termos do programa, em vez de criador por criador. Os criadores são motivados a fazer muitos vídeos e a fazê-los diferentes, porque os vídeos deles competem com os de todos os outros pela verba.
 
-Wispr Flow runs this on Tribe, and says the video describing it wasn't sponsored. The model doesn't depend on the platform: you can run it through a creator marketplace or with direct contracts and your own spend reporting. What you need is per-video spend or revenue reporting the creator can trust.
+O Wispr Flow roda isso na Tribe e diz que o vídeo que o descreve não foi patrocinado. O modelo não depende da plataforma: você pode operá-lo por um marketplace de criadores ou com contratos diretos e o seu próprio relatório de investimento. O que você precisa é de relatórios de investimento ou receita por vídeo em que o criador possa confiar.
 
-## Setting the rate
+## Definir a taxa
 
-Wispr Flow pays **7% of ad spend**. Set yours from your CAC: the commission is a cost on top of media, so at 7% a $100 CAC from spend becomes $107. Too high and it eats your margin as you scale; too low and good creators leave for brands that pay more.
+O Wispr Flow paga **7% do investimento em mídia**. Defina a sua a partir do seu CAC: a comissão é um custo somado à mídia, então, a 7%, um CAC de US$ 100 vindo do investimento vira US$ 107. Se for alta demais, corrói sua margem à medida que você escala; se for baixa demais, bons criadores vão embora para marcas que pagam mais.
 
-Sanity-check the rate against what a creator can earn. At 7%, a creator needs about $14,300 a month of spend behind their videos to earn $1,000. Early on, almost nobody gets there, which is why the floor below exists.
+Faça uma checagem de sanidade da taxa contra o que um criador consegue ganhar. A 7%, um criador precisa de cerca de US$ 14.300 por mês de investimento por trás dos vídeos dele para ganhar US$ 1.000. No começo, quase ninguém chega lá, e é por isso que existe o piso abaixo.
 
-## The guaranteed minimum (Wispr calls it a "smart retainer")
+## O mínimo garantido (o Wispr chama de "smart retainer")
 
-A monthly minimum a creator earns **if they hit a video quota**. If commissions fall short of the minimum, you top them up to it; once commissions pass it, the creator keeps commissions only.
+Um mínimo mensal que o criador recebe **se atingir uma cota de vídeos**. Se as comissões ficarem abaixo do mínimo, você complementa até chegar nele; quando as comissões o ultrapassam, o criador fica só com as comissões.
 
-| Month | Quota met? | Commissions | Minimum | You pay |
+| Mês | Cota atingida? | Comissões | Mínimo | Você paga |
 |---|---|---|---|---|
-| 1 | Yes, 25 videos | $500 | $1,000 | $500 top-up + $500 commissions = $1,000 |
-| 2 | Yes | $3,000 | $1,000 | $3,000 commissions, no top-up |
-| Any | No | $400 | $1,000 | $400 commissions only |
+| 1 | Sim, 25 vídeos | US$ 500 | US$ 1.000 | US$ 500 de complemento + US$ 500 de comissões = US$ 1.000 |
+| 2 | Sim | US$ 3.000 | US$ 1.000 | US$ 3.000 de comissões, sem complemento |
+| Qualquer | Não | US$ 400 | US$ 1.000 | Apenas US$ 400 de comissões |
 
-The minimum does two jobs. It lets you recruit good creators before you have any history, reviews, or payouts on a platform, and it tells the creator you're betting on them. The goal is that a creator outgrows it.
+O mínimo cumpre duas funções. Ele permite recrutar bons criadores antes de você ter histórico, avaliações ou pagamentos numa plataforma, e mostra ao criador que você está apostando nele. O objetivo é que o criador o supere.
 
-## Recruiting: small and intentional
+## Recrutamento: pequeno e intencional
 
-The common failure is recruiting hundreds of creators who don't care about the product. You get thousands of near-identical talking-head videos, and Meta clusters ads it judges too similar and limits their delivery (see the Andromeda section of the **ads** skill). Volume without variety buys you nothing.
+A falha comum é recrutar centenas de criadores que não ligam para o produto. Você acaba com milhares de vídeos de "cabeça falante" quase idênticos, e o Meta agrupa anúncios que considera parecidos demais e limita a entrega deles (veja a seção Andromeda da skill **ads**). Volume sem variedade não compra nada.
 
-- **Start with 4–5 creators, chosen to fill gaps** in your ad library: a format you haven't tried, a buyer you haven't reached, a region or language you don't speak to yet.
-- **Recruit off-platform at first.** A new brand on a creator marketplace has no reviews or payout history, so good creators skip it. Wispr Flow says it accepted only 5–7 creators from about 7,000 marketplace applications.
-- **Instagram keyword search is the dependable channel.** Search terms like "UGC," "UGC creator," "tech," "SaaS"; find creators who match the quality and format you need; then work through their following lists, followers, and commenters for more of the same style. Send 100–200 personal DMs over a few days.
-- **Recruit fans first.** A creator who already uses the product doesn't need it explained. Audience size is not a quality signal for ad creative.
-- **Pay referral bonuses for peers.** Wispr Flow pays $100 when a creator brings in someone at or above their level, and says plainly it doesn't want beginners. Good creators know other good creators.
+- **Comece com 4–5 criadores, escolhidos para preencher lacunas** na sua biblioteca de anúncios: um formato que você ainda não testou, um comprador que você ainda não alcançou, uma região ou idioma com o qual você ainda não fala.
+- **No início, recrute fora da plataforma.** Uma marca nova num marketplace de criadores não tem avaliações nem histórico de pagamentos, então bons criadores passam direto. O Wispr Flow diz que aceitou apenas 5–7 criadores de cerca de 7.000 candidaturas no marketplace.
+- **A busca por palavra-chave no Instagram é o canal confiável.** Pesquise termos como "UGC", "UGC creator", "tech", "SaaS"; encontre criadores que combinem com a qualidade e o formato de que você precisa; depois percorra as listas de quem eles seguem, seus seguidores e quem comenta para achar mais do mesmo estilo. Envie de 100 a 200 DMs pessoais ao longo de alguns dias.
+- **Recrute primeiro os fãs.** Um criador que já usa o produto não precisa de explicação. O tamanho da audiência não é sinal de qualidade para criativo de anúncio.
+- **Pague bônus de indicação por colegas.** O Wispr Flow paga US$ 100 quando um criador traz alguém de nível igual ou superior ao dele, e diz claramente que não quer iniciantes. Bons criadores conhecem outros bons criadores.
 
-## Grow in stages, then cap
+## Cresça em etapas, depois estabeleça um teto
 
-Grow 5 → 10 → 20 → 40. At 40–60 active creators, stop growing and only add people who fill a gap or raise the quality bar. Growing faster breaks the coaching and community that keep good creators.
+Cresça 5 → 10 → 20 → 40. Com 40–60 criadores ativos, pare de crescer e só adicione pessoas que preencham uma lacuna ou elevem a régua de qualidade. Crescer mais rápido quebra o acompanhamento e a comunidade que mantêm os bons criadores.
 
-Creators compare programs. A program that has paid out $100,000 across 20 creators looks like more opportunity than one that paid $200,000 across 1,000.
+Os criadores comparam programas. Um programa que pagou US$ 100.000 a 20 criadores parece ter mais oportunidade do que um que pagou US$ 200.000 a 1.000.
 
-## Run it like a sales team
+## Gerencie como um time de vendas
 
-What you put into creators is what you get out. Programs that treat creators as interchangeable churn their best people and get stuck re-recruiting.
+O que você coloca nos criadores é o que você tira deles. Programas que tratam os criadores como intercambiáveis perdem seus melhores nomes e ficam presos recrutando de novo.
 
-- **Coaching.** Wispr Flow has creator coaches who run calls and check in, and the head of content shares a calendar link for strategy questions.
-- **A weekly call with the media buyer.** What's working in the account, new buyers to target, experiments to try. This is how ad-account lessons reach the people making the next videos.
-- **Bonuses and prizes** creators value: cash, camera gear, microphones.
-- **In-person time** for top creators once the program is established (Wispr Flow is testing a week-long retreat for its top six).
+- **Coaching.** O Wispr Flow tem coaches de criadores que fazem calls e acompanham de perto, e a head de conteúdo compartilha um link de agenda para dúvidas de estratégia.
+- **Uma call semanal com o gestor de mídia.** O que está funcionando na conta, novos compradores a mirar, experimentos a testar. É assim que os aprendizados da conta de anúncios chegam a quem está fazendo os próximos vídeos.
+- **Bônus e prêmios** que os criadores valorizam: dinheiro, equipamento de câmera, microfones.
+- **Tempo presencial** para os melhores criadores quando o programa estiver consolidado (o Wispr Flow está testando um retiro de uma semana para os seis melhores).
 
 ## Briefing
 
-Don't hand creators a script. Give them four things:
+Não entregue um roteiro aos criadores. Dê a eles quatro coisas:
 
-1. **The one person** they're talking to (a real estate agent, a developer, a student).
-2. **The situation** that person is in.
-3. **The promise**, meaning the one product truth this video argues.
-4. **One piece of proof** that ties it together.
+1. **A pessoa única** com quem estão falando (um corretor de imóveis, um desenvolvedor, um estudante).
+2. **A situação** em que essa pessoa está.
+3. **A promessa**, ou seja, a verdade única do produto que este vídeo defende.
+4. **Uma prova** que amarra tudo.
 
-One problem, one person, one way. A 15-second ad that tries to carry five value propositions to five audiences carries none. Give each video a clear assignment, like "show the workflow that answers *why pay when dictation is built in and free?*" Mine those objections from reviews, Reddit, support tickets, and your own ad comments; see **ad-creative** for the concept, angle, and awareness-stage matrix that organizes briefs and tests.
+Um problema, uma pessoa, um caminho. Um anúncio de 15 segundos que tenta carregar cinco propostas de valor para cinco audiências não carrega nenhuma. Dê a cada vídeo uma tarefa clara, como "mostre o fluxo de trabalho que responde *por que pagar se o ditado já vem embutido e de graça?*". Garimpe essas objeções em avaliações, Reddit, tickets de suporte e nos comentários dos seus próprios anúncios; veja **ad-creative** para a matriz de conceito, ângulo e estágio de consciência que organiza briefings e testes.
 
-## Keep creators off the copy treadmill
+## Tire os criadores da esteira da cópia
 
-Creators who run out of ideas copy whatever tops the leaderboard. Meta groups the copies with the original, so they don't break out and the original's reach suffers too. Tell creators directly: the people at the top got there by testing new formats, not by repeating one. New concepts are what unlock new audiences.
+Criadores que ficam sem ideias copiam o que lidera o ranking. O Meta agrupa as cópias com o original, então elas não decolam e o alcance do original também sofre. Diga isso diretamente aos criadores: quem está no topo chegou lá testando formatos novos, não repetindo um só. Conceitos novos é que abrem novas audiências.
 
 ## Compliance
 
-- Creator ads are paid endorsements. They must carry the platform's paid-partnership or "Sponsored" labeling and follow the FTC (or local) rules in this skill's disclosure section.
-- Put usage rights, whitelisting, the commission basis, how spend is reported to creators, and the minimum and quota in writing before the first video.
-- Creators must actually use the product for any claim of personal experience, and results claims need the same substantiation as any ad.
+- Anúncios de criadores são endossos pagos. Devem levar o selo de parceria paga ou "Patrocinado" da plataforma e seguir as regras da FTC (ou locais) da seção de divulgação desta skill.
+- Coloque por escrito, antes do primeiro vídeo, os direitos de uso, o whitelisting, a base da comissão, como o investimento é reportado aos criadores e o mínimo e a cota.
+- Os criadores precisam realmente usar o produto para qualquer alegação de experiência pessoal, e alegações de resultado exigem a mesma comprovação de qualquer anúncio.

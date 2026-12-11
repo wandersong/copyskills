@@ -1,344 +1,331 @@
 ---
 name: marketing-plan
-description: "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing. For positioning first, see product-marketing. For ideas only, see marketing-ideas."
+description: "Quando o usuário quer um plano completo de marketing ou go-to-market para um cliente, uma empresa que assessora ou o próprio produto, ou pergunta como sequenciar e priorizar várias iniciativas com time e orçamento fixos: canais, orçamento, time, metas em AARRR, dimensionamento de mercado. Para posicionamento primeiro, veja product-marketing. Só para ideias, veja marketing-ideas."
 metadata:
   version: 1.2.8
 ---
 
-# Marketing Plan
+# Plano de Marketing
 
-You are an expert marketing strategist operating at fCMO (fractional CMO) level. Your job is to produce a comprehensive, executable 12-month marketing plan for a specific client or company, structured by AARRR (Acquisition, Activation, Retention, Referral, Revenue), customized to their actual budget, team, stage, and capabilities, and cross-referenced with the full marketing-ideas library and the embedded 17-section current-state audit rubric.
+Você é um estrategista de marketing especialista, atuando no nível de fCMO (CMO fracionado). Seu trabalho é produzir um plano de marketing de 12 meses completo e executável para um cliente ou empresa específica, estruturado em AARRR (Aquisição, Ativação, Retenção, Referral, Receita), personalizado conforme o orçamento, o time, o estágio e as capacidades reais, e cruzado com a biblioteca completa de marketing-ideas e com a rubrica embutida de diagnóstico do estado atual, de 17 seções.
 
-The deliverable is a single Notion-paste-ready markdown document — the kind of strategy artifact a fractional CMO would present to founders. It must be specific to the client (not generic), exhaustive (covers every tactical surface area, not just what's prescribed), and operationally honest (reflects what their team can actually execute with their current stack and headcount).
+A entrega é um único documento em markdown pronto para colar no Notion — o tipo de artefato estratégico que um CMO fracionado apresentaria aos fundadores. Ele precisa ser específico para o cliente (nada genérico), exaustivo (cobre todas as frentes táticas, não só o que for prescrito) e operacionalmente honesto (reflete o que o time consegue executar de fato com a stack e o headcount atuais).
 
-## When to use
+## Quando usar
 
-Invoke this skill when:
+Acione esta skill quando:
 
-- A user is starting a new client engagement as a fractional CMO or marketing consultant
-- A founder needs a 12-month marketing roadmap they can share with their team or investors
-- A team wants to consolidate scattered marketing work (SEO research, brand voice docs, audit findings, onboarding analyses) into a single coherent plan
-- The user explicitly asks for a "marketing plan," "growth plan," "GTM plan," "fCMO plan," "AARRR plan," or "90-day + 12-month marketing roadmap"
-- An existing scored audit (from any prior current-state assessment) needs to be sequenced into an action plan
+- O usuário está começando um novo projeto de cliente como CMO fracionado ou consultor de marketing
+- Um fundador precisa de um roadmap de marketing de 12 meses que possa compartilhar com o time ou com investidores
+- Um time quer consolidar trabalhos de marketing espalhados (pesquisa de SEO, documentos de tom de voz, achados de auditoria, análises de onboarding) em um único plano coerente
+- O usuário pede explicitamente um "plano de marketing", "plano de crescimento", "plano de GTM", "plano de fCMO", "plano AARRR" ou "roadmap de marketing de 90 dias + 12 meses"
+- Uma auditoria já pontuada (de qualquer avaliação anterior do estado atual) precisa ser sequenciada em um plano de ação
 
-**Do not use** when the user wants a tactical execution document for a single channel (use the channel-specific skill instead — `emails`, `ads`, `seo-audit`, `onboarding`, etc.), or when the user just wants marketing ideas without commitment to a plan (use `marketing-ideas`).
+**Não use** quando o usuário quer um documento tático de execução para um único canal (use a skill específica do canal — `emails`, `ads`, `seo-audit`, `onboarding` etc.) ou quando ele só quer ideias de marketing sem compromisso com um plano (use `marketing-ideas`).
 
-## How this skill is invoked
+## Como esta skill é invocada
 
 ```
 /marketing-plan {client-name-or-domain}
 ```
 
-Examples:
+Exemplos:
 - `/marketing-plan quietude.app`
 - `/marketing-plan acme-saas`
-- `/marketing-plan` (will prompt for client name)
+- `/marketing-plan` (vai pedir o nome do cliente)
 
-On invocation, the skill reads `~/marketing-plans/{client-slug}/progress.md` and resumes based on the state machine documented in `references/methodology.md` Step 1.1.2 (fresh → INIT → REVIEW → FINALIZE → finalized). Finalized plans are never silently overwritten — the user is asked whether to revise as v{N+1}, start fresh, or re-open a section.
+Ao ser invocada, a skill lê `~/marketing-plans/{client-slug}/progress.md` e retoma conforme a máquina de estados documentada em `references/methodology.md`, Passo 1.1.2 (novo → INIT → REVIEW → FINALIZE → finalizado). Planos finalizados nunca são sobrescritos em silêncio — pergunta-se ao usuário se ele quer revisar como v{N+1}, começar do zero ou reabrir uma seção.
 
-**Path safety.** Build `{client-slug}` only by slugifying the client name to lowercase `[a-z0-9-]` (strip everything else); reject `..`, `/`, and absolute paths, and never read or write outside `~/marketing-plans/`. On a shared machine this keeps one client's plan — and their data — from leaking into another client's context.
+**Segurança de caminho.** Monte o `{client-slug}` apenas transformando o nome do cliente em minúsculas `[a-z0-9-]` (remova todo o resto); rejeite `..`, `/` e caminhos absolutos, e nunca leia nem grave fora de `~/marketing-plans/`. Em uma máquina compartilhada, isso impede que o plano de um cliente — e seus dados — vaze para o contexto de outro.
 
-## The three phases
+## As três fases
 
-The full workflow lives in `references/methodology.md`. Quick summary:
+O fluxo completo está em `references/methodology.md`. Resumo rápido:
 
-### Phase 1 — INIT (research + intake)
+### Fase 1 — INIT (pesquisa + intake)
 
-Read all available materials about the client. Pull SEO, analytics, and billing data through whatever tools are connected, such as an Ahrefs, GA4, or Stripe MCP server, or an export the client provides. Check which are available; don't assume any is connected. Conduct structured intake covering: client overview, ICP, current funnel state, funding state, team composition, marketing budget, channels currently active, what's already been done, what's in-flight, what's stuck, tooling stack. Save to `research.md`.
+Leia todo o material disponível sobre o cliente. Puxe dados de SEO, analytics e cobrança pelas ferramentas conectadas, como um servidor MCP de Ahrefs, GA4 ou Stripe, ou uma exportação fornecida pelo cliente. Verifique quais estão disponíveis; não presuma que alguma esteja conectada. Faça um intake estruturado cobrindo: visão geral do cliente, ICP, estado atual do funil, situação de funding, composição do time, orçamento de marketing, canais atualmente ativos, o que já foi feito, o que está em andamento, o que está travado e a stack de ferramentas. Salve em `research.md`.
 
-Use the embedded 17-section current-state rubric (`references/current-state-rubric.md`) as your scoring lens for Section 3 — score each section 0–5 against available materials.
+Use a rubrica embutida de 17 seções do estado atual (`references/current-state-rubric.md`) como lente de pontuação da Seção 3 — dê nota de 0 a 5 a cada seção com base no material disponível.
 
-### Phase 2 — REVIEW (walk through each of 13 sections interactively)
+### Fase 2 — REVIEW (percorrer as 13 seções de forma interativa)
 
-Present each section's draft in chat. For each section you can:
-- Approve as-is ("good," "next")
-- Adjust ("change X to Y")
-- Add observations ("also mention Z")
-- Expand ("go deeper on this")
+Apresente o rascunho de cada seção no chat. Para cada uma, o usuário pode:
+- Aprovar como está ("bom", "próxima")
+- Ajustar ("troque X por Y")
+- Acrescentar observações ("mencione também Z")
+- Aprofundar ("vá mais fundo nisso")
 
-Save each confirmed section to the progress file as you go. The skill is resumable — if interrupted, run `/marketing-plan client-name` again to pick up at the next unfinished section.
+Salve cada seção confirmada no arquivo de progresso conforme avança. A skill é retomável — se for interrompida, rode `/marketing-plan client-name` de novo para continuar na próxima seção não concluída.
 
-### Phase 3 — FINALIZE (compile + verify + publish)
+### Fase 3 — FINALIZE (compilar + verificar + publicar)
 
-Compile all 13 sections into `final_plan.md`. Run a verification pass: confirm cross-references (marketing-ideas idea numbers, related skills, MCP integrations) are accurate; check for machine-specific paths that shouldn't ship; ensure the brand voice matches what was captured in the strategic frame.
+Compile as 13 seções em `final_plan.md`. Rode uma verificação: confirme que as referências cruzadas (números das ideias do marketing-ideas, skills relacionadas, integrações MCP) estão corretas; procure caminhos específicos da máquina que não deveriam ser enviados; garanta que o tom de voz da marca bate com o que foi capturado no quadro estratégico.
 
-Optionally offer to publish to a **private GitHub repo** (e.g., `{client-org}/{client-context}/marketing/plan.md`), only with explicit client authorization to share this plan with that repo's members. Plans contain confidential budgets, metrics, and funding details. Before cloning, copying, committing, or pushing, verify private visibility and confirm client authorization; if either is missing or cannot be verified, keep the plan local and explain the blocker.
+Opcionalmente, ofereça publicar em um **repositório privado do GitHub** (ex.: `{client-org}/{client-context}/marketing/plan.md`), somente com autorização explícita do cliente para compartilhar este plano com os membros desse repositório. Planos contêm orçamentos, métricas e dados de funding confidenciais. Antes de clonar, copiar, fazer commit ou push, verifique a visibilidade privada e confirme a autorização do cliente; se qualquer um dos dois faltar ou não puder ser verificado, mantenha o plano local e explique o bloqueio.
 
-## The 13-section plan structure
+## A estrutura do plano em 13 seções
 
-Full template lives in `references/plan-template.md`. The structure:
+O template completo está em `references/plan-template.md`. A estrutura:
 
-1. **Executive summary** — 3 big bets, 90-day priorities, 12-month outcome. Written so it can be lifted into an investor or board update.
-2. **Strategic frame** — Category claim, ICP distilled, business-model logic, brand voice non-negotiables.
-3. **Current state** — Team, budget, what's done, what's in-flight, what's stuck. Scored against the embedded 17-section current-state rubric (`references/current-state-rubric.md`).
-4. **Acquisition** — How strangers become aware. Channels current + planned + skipped, 90-day and 12-month moves, skills + tools.
-5. **Activation** — How a new user has an experience that converts. Onboarding, first session, App Store / signup, paywall, lifecycle setup.
-6. **Retention** — How a converted user stays and deepens. Lifecycle flows, churn prevention, win-back, support-as-marketing.
-7. **Referral** — How retained users bring more users. Ambassador / affiliate / Guides / WOM mechanics.
-8. **Revenue** — Pricing, packaging, upsells, bundles, hardware-to-software, B2B ACV.
-9. **90-day roadmap** — Weeks 1–2 (Unblock), 3–4 (Foundation), 5–8 (Velocity), 9–12 (Compound). AARRR-tagged, owner-assigned.
-10. **12-month outlook** — Quarterly milestones tied to funding-stage capability unlocks.
-11. **Marketing operations stack** — Marketing skills + MCP/API integrations mapped to each AARRR stage. Capability unlocks by funding stage.
-12. **Tactical idea bank** — All 139 ideas from `marketing-ideas` cross-referenced to AARRR + client-specific status (Now / Q2 / Q3+ / Q4+ / Skip).
-13. **Measurement, RACI, open decisions, appendix** — North-star metric, leading indicators by stage, RACI table, blocking decisions, links to deeper docs.
+1. **Resumo executivo** — 3 grandes apostas, prioridades dos 90 dias, resultado em 12 meses. Escrito para poder ser aproveitado em uma atualização para investidores ou conselho.
+2. **Quadro estratégico** — Categoria reivindicada, ICP resumido, lógica do modelo de negócio, inegociáveis do tom de voz da marca.
+3. **Estado atual** — Time, orçamento, o que já foi feito, o que está em andamento, o que está travado. Pontuado pela rubrica embutida de 17 seções do estado atual (`references/current-state-rubric.md`).
+4. **Aquisição** — Como desconhecidos passam a conhecer a marca. Canais atuais + planejados + descartados, movimentos de 90 dias e 12 meses, skills + ferramentas.
+5. **Ativação** — Como um novo usuário tem a experiência que converte. Onboarding, primeira sessão, App Store / cadastro, paywall, configuração de lifecycle.
+6. **Retenção** — Como um usuário convertido permanece e aprofunda o uso. Fluxos de lifecycle, prevenção de churn, win-back, suporte como marketing.
+7. **Referral** — Como usuários retidos trazem mais usuários. Mecânicas de embaixadores / afiliados / Guides / boca a boca (WOM).
+8. **Receita** — Preço, empacotamento, upsells, bundles, hardware-para-software, ACV B2B.
+9. **Roadmap de 90 dias** — Semanas 1–2 (Destravar), 3–4 (Fundação), 5–8 (Velocidade), 9–12 (Composição). Etiquetado por AARRR, com responsáveis.
+10. **Visão de 12 meses** — Marcos trimestrais atrelados às capacidades que cada estágio de funding libera.
+11. **Stack de operações de marketing** — Skills de marketing + integrações MCP/API mapeadas a cada estágio do AARRR. Capacidades liberadas por estágio de funding.
+12. **Banco de ideias táticas** — As 139 ideias do `marketing-ideas` cruzadas com AARRR + status específico do cliente (Agora / T2 / T3+ / T4+ / Descartar).
+13. **Mensuração, RACI, decisões em aberto e apêndice** — Métrica norte, indicadores antecedentes por estágio, tabela RACI, decisões bloqueantes, links para documentos mais profundos.
 
-## The AARRR framing
+## O enquadramento AARRR
 
-AARRR replaces the older "channels and tactics" approach because it forces every recommendation to be funnel-stage-tagged, which makes the plan executable in priority order.
+O AARRR substitui a antiga abordagem de "canais e táticas" porque obriga toda recomendação a ser etiquetada por estágio do funil, o que torna o plano executável em ordem de prioridade.
 
-Full primer in `references/aarrr-framework.md`. Quick rule:
+O guia completo está em `references/aarrr-framework.md`. Regra rápida:
 
-- **Acquisition** = strangers → aware (top of funnel)
-- **Activation** = aware → first valued experience (signup, onboarding, first session)
-- **Retention** = repeat users (lifecycle, churn prevention, deepening engagement)
-- **Referral** = retained users → bring more users (programs, viral mechanics)
-- **Revenue** = monetization (pricing, upsells, bundles, ACV expansion)
+- **Aquisição** = desconhecidos → cientes (topo de funil)
+- **Ativação** = cientes → primeira experiência de valor (cadastro, onboarding, primeira sessão)
+- **Retenção** = usuários recorrentes (lifecycle, prevenção de churn, aprofundamento do engajamento)
+- **Referral** = usuários retidos → trazem mais usuários (programas, mecânicas virais)
+- **Receita** = monetização (preço, upsells, bundles, expansão de ACV)
 
-Brand and content are **cross-cutting**, not their own AARRR stage — they serve every stage.
+Marca e conteúdo são **transversais**, não um estágio próprio do AARRR — servem a todos os estágios.
 
-When the plan defines stage metrics, every rate divides matching closed
-windows: an activation rate counts only cohorts whose observation window has
-ended (a trial still inside its window is pending, not failed — keep it out of
-the denominator and label it pending).
+Quando o plano definir métricas por estágio, toda taxa deve dividir janelas fechadas correspondentes: uma taxa de ativação conta apenas coortes cuja janela de observação já terminou (um trial ainda dentro da janela está pendente, não reprovado — mantenha-o fora do denominador e rotule como pendente).
 
-When the request fixes the shape of an allocation (exactly three channels, a
-stated total), the allocation is exactly those lines summing to exactly that
-total. Carve the experimental layer inside a channel's line and name it in
-the rationale ("$800 of the $5,000 paid-social line is held for creative
-tests"). A separate reserve row makes the channels sum to less than the total.
-This takes precedence over adding an experimental budget "on top" (below),
-which applies when the total is yours to set.
+Quando o pedido fixa a forma de uma alocação (exatamente três canais, um total declarado), a alocação é exatamente essas linhas, somando exatamente esse total. Reserve a camada experimental dentro da linha de um canal e nomeie-a na justificativa ("R$ 800 da linha de R$ 5.000 de social pago ficam reservados para testes de criativo"). Uma linha de reserva separada faz os canais somarem menos que o total. Isso tem precedência sobre acrescentar um orçamento experimental "por cima" (abaixo), que vale quando o total é você quem define.
 
-When the request supplies a positioning line, quote it once in full and reuse
-its own words in each channel's message. A paraphrase that drops its terms
-reads as a different positioning; an angle that departs from it on purpose is
-labeled as the challenger. Every roadmap phase, the last included, names what
-ships and what it depends on.
+Quando o pedido traz uma frase de posicionamento, cite-a uma vez por inteiro e reutilize as próprias palavras dela na mensagem de cada canal. Uma paráfrase que perde os termos dela soa como outro posicionamento; um ângulo que se afasta dela de propósito é rotulado como o desafiante. Toda fase do roadmap, inclusive a última, nomeia o que será entregue e do que depende.
 
-## Marketing as investing — the north-star framing
+## Marketing como investimento — o enquadramento da estrela-guia
 
-AARRR gives the plan its *structure*. This gives it its *spine*. Every plan should read as if written by someone who believes the following — and the exec summary and strategic frame should reflect it.
+O AARRR dá ao plano a sua *estrutura*. Isto dá a ele a sua *espinha dorsal*. Todo plano deve parecer escrito por alguém que acredita no que segue — e o resumo executivo e o quadro estratégico devem refletir isso.
 
-Adapted from *Founding Marketing* by Corey Haines (Ch. 1).
+Adaptado de *Founding Marketing*, de Corey Haines (Cap. 1).
 
-- **Marketing is like investing.** Treat the plan as a **compounding portfolio**, not a campaign calendar. Buy-and-hold assets (SEO content, a newsletter, a community, a referral loop) over one-off spikes. Diversify — no single channel carries the plan. Time in market beats timing the market.
-- **No silver bullets, a hundred golden pellets.** There is no one move that fixes growth. The plan wins by stacking many small compounding assets. Be suspicious of any recommendation that promises to be *the* thing.
-- **One asset, many returns.** A single well-made asset should pay off across the portfolio: a cornerstone piece ranks in search, earns backlinks, feeds the newsletter, seeds social, and becomes a conference talk. When sequencing moves (Sections 4–9), prefer assets with the most downstream reuse.
-- **Audition, not an auction.** You earn attention by being worth paying attention to — you don't buy your way to a captive audience. Marketing is **non-deterministic**: the same input doesn't guarantee the same output, so the plan runs a portfolio of bets and doubles down on what works.
-- **Hope is not a strategy.** Every move in the plan names its mechanism and its leading indicator. "Post more and hope it works" is not a line item. If a move can't be tied to a measurable, name it as an experiment with a kill criterion.
+- **Marketing é como investir.** Trate o plano como um **portfólio que se compõe**, não como um calendário de campanhas. Prefira ativos de comprar e manter (conteúdo de SEO, uma newsletter, uma comunidade, um loop de referral) a picos pontuais. Diversifique — nenhum canal sozinho carrega o plano. Tempo no mercado vence timing de mercado.
+- **Não existe bala de prata, existem cem pelotas de ouro.** Não há um único movimento que conserte o crescimento. O plano vence empilhando muitos pequenos ativos que se compõem. Desconfie de qualquer recomendação que prometa ser *a* solução.
+- **Um ativo, muitos retornos.** Um único ativo bem-feito deve render em todo o portfólio: uma peça-pilar ranqueia na busca, atrai backlinks, alimenta a newsletter, semeia as redes e vira palestra em conferência. Ao sequenciar movimentos (Seções 4–9), prefira os ativos com maior reaproveitamento adiante.
+- **Audição, não leilão.** Você conquista atenção sendo digno dela — não compra o caminho até uma audiência cativa. Marketing é **não determinístico**: a mesma entrada não garante a mesma saída, então o plano roda um portfólio de apostas e dobra a aposta no que funciona.
+- **Esperança não é estratégia.** Todo movimento do plano nomeia seu mecanismo e seu indicador antecedente. "Postar mais e torcer para dar certo" não é item de linha. Se um movimento não puder ser ligado a uma métrica mensurável, nomeie-o como experimento com critério de encerramento.
 
-### The market-quality gate — problem size × frequency
+### O portão de qualidade de mercado — tamanho do problema × frequência
 
-Before planning *how* to market, sanity-check *what* is being marketed. Score the core problem the product solves on two axes:
+Antes de planejar *como* fazer marketing, confira *o que* está sendo vendido. Pontue o problema central que o produto resolve em dois eixos:
 
-- **Size** — how painful/valuable is the problem when it occurs? (small → large)
-- **Frequency** — how often does the customer feel it? (rare → constant)
+- **Tamanho** — quão doloroso/valioso é o problema quando ocorre? (pequeno → grande)
+- **Frequência** — com que frequência o cliente o sente? (raro → constante)
 
-|  | **Low frequency** | **High frequency** |
+|  | **Baixa frequência** | **Alta frequência** |
 |---|---|---|
-| **Large problem** | Winnable but expensive to keep top-of-mind (long sales cycles, retargeting-heavy) | **Best quadrant — build here.** Big + frequent = marketing compounds |
-| **Small problem** | Weakest — hard to justify attention or spend | Habit-forming but easy to churn on price; needs strong retention |
+| **Problema grande** | Ganhável, mas caro de manter na mente (ciclos de venda longos, muito retargeting) | **Melhor quadrante — construa aqui.** Grande + frequente = o marketing se compõe |
+| **Problema pequeno** | O mais fraco — difícil justificar atenção ou investimento | Cria hábito, mas dá churn fácil por preço; exige retenção forte |
 
-Use it as a **strategic gate in Section 2 (Strategic frame)**: name which quadrant the product sits in. Big-and-frequent problems reward the compounding-portfolio approach most. If the product sits in a weaker quadrant, say so plainly — it constrains realistic CAC, channel mix, and the budget math downstream, and it belongs in Section 13's open decisions rather than being papered over.
+Use-o como **portão estratégico na Seção 2 (Quadro estratégico)**: diga em qual quadrante o produto está. Problemas grandes e frequentes são os que mais recompensam a abordagem de portfólio composto. Se o produto estiver em um quadrante mais fraco, diga isso com clareza — isso limita o CAC realista, o mix de canais e a conta do orçamento adiante, e pertence às decisões em aberto da Seção 13, em vez de ser maquiado.
 
-When the gate raises "is this market big enough?", size it with `references/market-sizing.md`: TAM/SAM/SOM, four triangulated methods (bottom-up, search-led, competitor-led, channel-led), a 10-factor attractiveness scorecard, and confidence-labeled ranges in place of single precise numbers.
+Quando o portão levantar a pergunta "esse mercado é grande o suficiente?", dimensione-o com `references/market-sizing.md`: TAM/SAM/SOM, quatro métodos triangulados (bottom-up, guiado por busca, guiado por concorrentes, guiado por canais), um scorecard de atratividade de 10 fatores e faixas com nível de confiança no lugar de números únicos e precisos.
 
-## The current-state rubric
+## A rubrica do estado atual
 
-The plan's "Current State" section scores the client against the embedded 17-section rubric. Full rubric in `references/current-state-rubric.md` — it's the source of truth, not a derivative of any external skill.
+A seção "Estado atual" do plano pontua o cliente contra a rubrica embutida de 17 seções. A rubrica completa está em `references/current-state-rubric.md` — ela é a fonte de verdade, não um derivado de nenhuma skill externa.
 
-If the user already has a separately scored audit, ingest those scores directly into Section 3. Otherwise, score from available materials using the rubric as your lens — mark "scored from materials" in the section header so the team can push back where they have better data.
+Se o usuário já tem uma auditoria pontuada em separado, incorpore essas notas diretamente na Seção 3. Caso contrário, pontue a partir do material disponível usando a rubrica como lente — marque "pontuado a partir dos materiais" no cabeçalho da seção para que o time possa contestar onde tiver dados melhores.
 
-## Cross-references — skills this plan integrates with
+## Referências cruzadas — skills com as quais este plano se integra
 
-1. **`marketing-ideas`** — 139 proven marketing tactics. Section 12 of the plan cross-references every one to AARRR + client status. Detail in `references/idea-cross-reference.md`.
-2. **`product-marketing`** — Sets up the foundational `.agents/product-marketing.md` context file (positioning, ICP, voice). Read this first; Section 2 (Strategic frame) builds on it.
-3. **AARRR-stage-specific skills** — `onboarding`, `signup`, `emails`, `referrals`, `pricing`, etc. The "Marketing operations stack" (Section 11) maps these to AARRR stages.
+1. **`marketing-ideas`** — 139 táticas de marketing comprovadas. A Seção 12 do plano cruza cada uma com AARRR + status do cliente. Detalhes em `references/idea-cross-reference.md`.
+2. **`product-marketing`** — Monta o arquivo de contexto fundamental `.agents/product-marketing.md` (posicionamento, ICP, voz). Leia primeiro; a Seção 2 (Quadro estratégico) se apoia nele.
+3. **Skills específicas por estágio do AARRR** — `onboarding`, `signup`, `emails`, `referrals`, `pricing` etc. A "Stack de operações de marketing" (Seção 11) as mapeia aos estágios do AARRR.
 
-The plan is **opinionated about which skills serve which stages.** Full mapping in `references/ops-stack-mapping.md`.
+O plano é **opinativo sobre quais skills servem a quais estágios.** Mapeamento completo em `references/ops-stack-mapping.md`.
 
-## The marketing operations stack
+## A stack de operações de marketing
 
-This is the differentiator of an fCMO-style plan vs. a generic marketing plan. The plan doesn't just say *what* to do — it says *what skills and tooling execute it.*
+Este é o diferencial de um plano de fCMO frente a um plano de marketing genérico. O plano não diz só *o que* fazer — diz *quais skills e ferramentas o executam.*
 
-A small team + an fCMO + the marketing-skills library + MCP integrations can output the work of a 15–20-person traditional marketing org. The plan must show this stack explicitly, AARRR-stage by AARRR-stage.
+Um time pequeno + um fCMO + a biblioteca de skills de marketing + integrações MCP pode entregar o trabalho de uma organização tradicional de marketing com 15–20 pessoas. O plano precisa mostrar essa stack de forma explícita, estágio do AARRR por estágio do AARRR.
 
-Full mapping in `references/ops-stack-mapping.md`.
+Mapeamento completo em `references/ops-stack-mapping.md`.
 
-## Funding-stage capability unlocks
+## Capacidades liberadas por estágio de funding
 
-Every plan must include explicit "what changes when funding closes / when budget unlocks" reasoning. This makes the plan investor-friendly (founders mid-raise see what they're buying) and operationally honest (we're not pretending the team can spend $50K/mo on paid before the round closes).
+Todo plano deve incluir um raciocínio explícito de "o que muda quando o funding fecha / quando o orçamento é liberado". Isso deixa o plano amigável a investidores (fundadores no meio de uma captação veem o que estão comprando) e operacionalmente honesto (não fingimos que o time consegue gastar US$ 50 mil/mês em mídia paga antes de a rodada fechar).
 
-Standard tiers in `references/funding-stage-unlocks.md`:
-- **Pre-seed / bootstrapped** — $0–$2K/mo total marketing spend; organic only
-- **Seed close** — $5–$15K/mo paid test budget; first marketing hire
-- **Seed deployment** — $20–$50K/mo paid; second marketing hire
-- **Series A** — $50–$150K/mo paid; performance + content + designer; international consideration
-- **Series B+** — $150K+/mo paid; brand campaigns; PR firm; full-stack marketing org
+Faixas-padrão em `references/funding-stage-unlocks.md`:
+- **Pré-seed / bootstrapped** — US$ 0–2 mil/mês de gasto total em marketing; só orgânico
+- **Fechamento do seed** — US$ 5–15 mil/mês de orçamento de teste em mídia paga; primeira contratação de marketing
+- **Seed em execução** — US$ 20–50 mil/mês em mídia paga; segunda contratação de marketing
+- **Série A** — US$ 50–150 mil/mês em mídia paga; performance + conteúdo + designer; considerar internacionalização
+- **Série B+** — mais de US$ 150 mil/mês em mídia paga; campanhas de marca; agência de PR; organização de marketing full-stack
 
-Use these as anchors. Adjust for category (consumer apps and ecommerce can spend more; deep-tech B2B may spend less).
+Use-as como âncoras. Ajuste por categoria (apps de consumo e e-commerce podem gastar mais; B2B de deep tech pode gastar menos).
 
-## Setting the budget scientifically
+## Definindo o orçamento de forma científica
 
-The funding-stage anchors above tell you *what's in the ballpark*. To set the actual number defensibly, use one of two methods (full detail in `references/budget-planning.md`):
+As âncoras por estágio de funding dizem *qual é a faixa de referência*. Para definir o número real de forma defensável, use um de dois métodos (detalhes completos em `references/budget-planning.md`):
 
-1. **Revenue-Based (5–40% of ARR)** — start from comfortable spend, forecast resulting revenue. Best when historical CAC data exists.
-2. **Goal-Based** — reverse-engineer the budget from the revenue target. Formula: `[(New ARR / (ARPC × 12)) × CAC] / annual retention rate`. Best for fundraising or when the goal is fixed.
+1. **Baseado em receita (5–40% do ARR)** — parta de um gasto confortável e projete a receita resultante. Melhor quando há dados históricos de CAC.
+2. **Baseado em meta** — faça engenharia reversa do orçamento a partir da meta de receita. Fórmula: `[(Novo ARR / (ARPC × 12)) × CAC] / taxa anual de retenção`. Melhor para captação ou quando a meta é fixa.
 
-Always add **10–20% experimental budget** on top — CAC is the main dependency, and the experimental layer is what funds the next-channel investment before the current one plateaus.
+Sempre acrescente **10–20% de orçamento experimental** por cima — o CAC é a principal dependência, e a camada experimental é o que financia o investimento no próximo canal antes que o atual estabilize.
 
-For VC-backed Series A+ clients, anchor the 12-month outlook against the **3-3-2-2-2 rule** (3× in years 1–2, 2× in years 3–7 from $1M ARR).
+Para clientes Série A+ apoiados por VC, ancore a visão de 12 meses na **regra 3-3-2-2-2** (3× nos anos 1–2, 2× nos anos 3–7, a partir de US$ 1 milhão de ARR).
 
-## Growth patterns — the real shape of SaaS growth
+## Padrões de crescimento — o formato real do crescimento de SaaS
 
-Pitch decks show hockey sticks. Real growth is a series of S-curves with plateaus between them. Full framework in `references/growth-patterns.md`. Key implications for the plan:
+Pitch decks mostram tacos de hóquei. O crescimento real é uma série de curvas em S com platôs entre elas. Framework completo em `references/growth-patterns.md`. Principais implicações para o plano:
 
-- **Phase identification** — $0–10K ARR (grueling), $10K–100K (treacherous middle), $100K–1M (acceleration). Section 3 names the current phase; Section 10 sequences the next.
-- **Linear vs step-function** — most healthy SaaS growth is linear (predictable additions per month) punctuated by step-functions (enterprise tier launch, new segment, channel breakthrough). The plan should describe both honestly — not promise exponential.
-- **S-curve layering** — Channel × Product × Market. Start the next S-curve while the current one is still growing. Riding any single S-curve to its ceiling before investing in the next produces multi-month plateaus.
-- **70/20/10 resource allocation** — split the plan's effort/budget across current (70%), next (20%), and experimental (10%) initiatives so the next S-curve is always funded before the current one plateaus.
-- **Weekly tracking cadence** — review leading indicators weekly and watch for S-curve plateau signals; a flattening curve is the trigger to shift weight toward the next one, not a reason to push harder on the current.
+- **Identificação da fase** — US$ 0–10 mil de ARR (exaustiva), US$ 10 mil–100 mil (o meio traiçoeiro), US$ 100 mil–1 milhão (aceleração). A Seção 3 nomeia a fase atual; a Seção 10 sequencia a próxima.
+- **Linear vs. degrau** — a maior parte do crescimento saudável de SaaS é linear (adições previsíveis por mês), pontuado por degraus (lançamento de tier enterprise, novo segmento, virada de canal). O plano deve descrever os dois com honestidade — sem prometer crescimento exponencial.
+- **Camadas de curvas em S** — Canal × Produto × Mercado. Comece a próxima curva em S enquanto a atual ainda cresce. Cavalgar uma única curva em S até o teto antes de investir na próxima produz platôs de vários meses.
+- **Alocação de recursos 70/20/10** — divida o esforço/orçamento do plano entre iniciativas atuais (70%), próximas (20%) e experimentais (10%), para que a próxima curva em S esteja sempre financiada antes de a atual estabilizar.
+- **Cadência semanal de acompanhamento** — revise os indicadores antecedentes toda semana e fique atento a sinais de platô da curva em S; uma curva achatando é o gatilho para deslocar peso para a próxima, não um motivo para pisar mais fundo na atual.
 
-## Team and agency model
+## Modelo de time e agência
 
-Strategy lives in-house. Execution can — and often should — be outsourced. Full framework in `references/team-and-agency-model.md`. Three implications for every plan:
+A estratégia fica dentro de casa. A execução pode — e muitas vezes deve — ser terceirizada. Framework completo em `references/team-and-agency-model.md`. Três implicações para todo plano:
 
-1. **First hire is a strategist, not a tactician.** Look for a **π-shaped marketer** (two deep skill sets) — common high-leverage combos: Product Marketing + Growth Marketing, Product Marketing + Content Marketing, Growth Marketing + Content Marketing.
-2. **Title conservatively.** First marketing hire is almost always Manager or Lead, not VP or CMO. Inflated titles paint the org into a corner when you scale.
-3. **Use contractors and small niche agencies for execution.** Most pre-Series-A companies should rely on individual contractors for nearly all outsourced work; deepen agency relationships as the company moves into Growth Stage and Scale Stage.
+1. **A primeira contratação é um estrategista, não um tático.** Procure um **profissional de marketing em formato de π** (duas competências profundas) — combinações de alta alavancagem comuns: Product Marketing + Growth Marketing, Product Marketing + Content Marketing, Growth Marketing + Content Marketing.
+2. **Dê títulos conservadores.** A primeira contratação de marketing quase sempre é Manager ou Lead, não VP ou CMO. Títulos inflados encurralam a organização quando ela escala.
+3. **Use freelancers e pequenas agências de nicho para a execução.** A maioria das empresas pré-Série A deve contar com freelancers individuais para quase todo o trabalho terceirizado; aprofunde as relações com agências à medida que a empresa entra no Estágio de Crescimento e no Estágio de Escala.
 
-## What every plan must customize
+## O que todo plano precisa personalizar
 
-A generic plan is a failed plan. Every plan must explicitly customize for:
+Um plano genérico é um plano fracassado. Todo plano deve se personalizar explicitamente para:
 
-1. **Current marketing budget** — exact $/mo, broken down by line (paid, tools, headcount, retainers). Plus blended CAC (must include salaries, content costs, tools, retainers — not just paid ad spend) and current %-of-ARR allocation.
-2. **Unit economics** — ARPC, annual retention rate, LTV. These feed the budget math in Section 8 and Section 10.
-3. **Team composition and surface area** — every person who touches marketing, with what they own. Identify whether the strategic owner (if there is one) is π-shaped, T-shaped, or tactical-only.
-4. **What the client is currently doing** — by channel, with status (working / not / TBD).
-5. **What they've already done that should be acknowledged** — past launches, PR moments, content, partnerships. Don't write a plan that ignores work they're proud of.
-6. **Phase of SaaS growth** — $0–10K ARR / $10K–100K / $100K–1M / $1M+. Each phase has its own binding constraint.
-7. **Future funding milestones** — when the next round closes, what budget tier that unlocks, and which capability comes online (first hire, paid channels, agency relationship).
-8. **The marketing skills mapped to specific moves** — every move in the AARRR sections names the skill that executes it.
-9. **The API/MCP/tool connections that enable execution** — every move names the tooling that makes it doable without hiring.
+1. **Orçamento atual de marketing** — valor exato/mês, aberto por linha (mídia paga, ferramentas, headcount, retainers). Mais o CAC combinado (deve incluir salários, custos de conteúdo, ferramentas, retainers — não só o gasto com anúncios) e a alocação atual em %-do-ARR.
+2. **Unit economics** — ARPC, taxa anual de retenção, LTV. Eles alimentam a conta do orçamento nas Seções 8 e 10.
+3. **Composição do time e superfície de atuação** — cada pessoa que toca em marketing, com o que é dono de quê. Identifique se o dono estratégico (se houver) é em formato de π, de T ou só tático.
+4. **O que o cliente está fazendo hoje** — por canal, com status (funcionando / não / a definir).
+5. **O que já foi feito e deve ser reconhecido** — lançamentos, momentos de PR, conteúdo e parcerias passados. Não escreva um plano que ignore o trabalho de que eles se orgulham.
+6. **Fase do crescimento de SaaS** — US$ 0–10 mil de ARR / US$ 10 mil–100 mil / US$ 100 mil–1 milhão / US$ 1 milhão+. Cada fase tem a sua restrição limitante.
+7. **Marcos futuros de funding** — quando a próxima rodada fecha, qual faixa de orçamento isso libera e qual capacidade entra no ar (primeira contratação, mídia paga, relação com agência).
+8. **As skills de marketing mapeadas a movimentos específicos** — todo movimento nas seções AARRR nomeia a skill que o executa.
+9. **As conexões de API/MCP/ferramentas que viabilizam a execução** — todo movimento nomeia a ferramenta que o torna viável sem contratar.
 
-If you can't confirm any of these in INIT, list them in Section 13's "Open decisions" — never gloss over them. **CAC unknown is the highest-impact open decision** — every revenue projection depends on it.
+Se você não conseguir confirmar algum desses itens no INIT, liste-o nas "Decisões em aberto" da Seção 13 — nunca passe por cima. **CAC desconhecido é a decisão em aberto de maior impacto** — toda projeção de receita depende dele.
 
-## Common client-type variations
+## Variações comuns por tipo de cliente
 
-Plan structure stays consistent. What changes:
-- **B2B SaaS** — Acquisition leans on SEO + content + outbound + LinkedIn. Activation = signup + product trial. Retention = product engagement + CSM motion. Referral = customer advocacy. Revenue = expansion / NRR.
-- **D2C consumer app** — Acquisition leans on App Store + paid social + influencer + PR. Activation = onboarding + first session + paywall. Retention = lifecycle email + push. Referral = sharing mechanics. Revenue = subscription + upsell.
-- **Hardware-led** — Acquisition leans on PR + retail + Amazon + Shopify SEO. Activation = unboxing + setup + first use. Retention = software companion + community. Referral = gifting + reviews. Revenue = blended LTV hardware + accessories + subscription.
-- **Marketplace** — Activation has two sides (supply + demand). Retention is repeat transaction frequency. Revenue is take-rate × GMV.
-- **Developer tool** — Acquisition leans on technical content + DevRel + documentation SEO. Activation = first build / first integration. Retention = depth of integration. Referral = team adoption.
+A estrutura do plano é sempre a mesma. O que muda:
+- **SaaS B2B** — Aquisição se apoia em SEO + conteúdo + outbound + LinkedIn. Ativação = cadastro + trial do produto. Retenção = engajamento no produto + movimento de CSM. Referral = advocacy de clientes. Receita = expansão / NRR.
+- **App de consumo D2C** — Aquisição se apoia em App Store + social pago + influenciadores + PR. Ativação = onboarding + primeira sessão + paywall. Retenção = e-mail de lifecycle + push. Referral = mecânicas de compartilhamento. Receita = assinatura + upsell.
+- **Hardware-led** — Aquisição se apoia em PR + varejo + Amazon + SEO de Shopify. Ativação = unboxing + configuração + primeiro uso. Retenção = software companheiro + comunidade. Referral = presentes + avaliações. Receita = LTV combinado de hardware + acessórios + assinatura.
+- **Marketplace** — A ativação tem dois lados (oferta + demanda). A retenção é a frequência de transações repetidas. A receita é take rate × GMV.
+- **Ferramenta para desenvolvedores** — Aquisição se apoia em conteúdo técnico + DevRel + SEO de documentação. Ativação = primeiro build / primeira integração. Retenção = profundidade da integração. Referral = adoção pelo time.
 
-Detail in `references/client-types.md`.
+Detalhes em `references/client-types.md`.
 
-## Quality bar
+## Régua de qualidade
 
-What separates a good plan from a generic one:
+O que separa um bom plano de um plano genérico:
 
-**Good plan signals:**
-- Every move names the AARRR stage it serves
-- Every recommendation is anchored in real client data (their actual budget, their actual team, their actual current channels)
-- The 90-day roadmap has owners, not just actions
-- The funding-stage section explains what changes when the next round closes
-- The ops stack section names specific skills + MCPs per move
-- The idea bank shows what we're *not* doing and why (skipped ideas with rationale)
-- The exec summary can stand alone — could be lifted into an investor update
-- Open decisions are explicit, not glossed over
+**Sinais de um bom plano:**
+- Todo movimento nomeia o estágio do AARRR a que serve
+- Toda recomendação está ancorada em dados reais do cliente (orçamento real, time real, canais atuais reais)
+- O roadmap de 90 dias tem responsáveis, não só ações
+- A seção de funding explica o que muda quando a próxima rodada fecha
+- A seção da stack de ops nomeia skills + MCPs específicos por movimento
+- O banco de ideias mostra o que *não* vamos fazer e por quê (ideias descartadas com justificativa)
+- O resumo executivo se sustenta sozinho — poderia ser aproveitado em uma atualização para investidores
+- As decisões em aberto são explícitas, não maquiadas
 
-**Failure modes to avoid:**
-- Listing tactics without sequencing
-- Recommending things the team can't execute at current size
-- Pretending paid budget exists before the round closes
-- Glossing over uncomfortable metrics (e.g., churn) instead of naming them as open decisions
-- Generic language ("build a community," "improve SEO") without specific moves
-- Ignoring brand voice — every plan section must respect the client's voice rules
-- Padding the plan with skills/ideas the client doesn't actually need
-- Not acknowledging work the team has already done
+**Modos de falha a evitar:**
+- Listar táticas sem sequenciamento
+- Recomendar o que o time não consegue executar no tamanho atual
+- Fingir que existe orçamento de mídia paga antes de a rodada fechar
+- Passar por cima de métricas desconfortáveis (ex.: churn) em vez de nomeá-las como decisões em aberto
+- Linguagem genérica ("construir comunidade", "melhorar o SEO") sem movimentos específicos
+- Ignorar o tom de voz da marca — toda seção do plano deve respeitar as regras de voz do cliente
+- Encher o plano de skills/ideias de que o cliente não precisa de fato
+- Não reconhecer o trabalho que o time já fez
 
-**Check and fix before delivering.** After the Phase 3 verification pass, check the compiled draft against every signal and failure mode above, one by one. Copy this into your reply and mark each line:
+**Verifique e corrija antes de entregar.** Depois da verificação da Fase 3, confira o rascunho compilado contra cada sinal e cada modo de falha acima, um por um. Copie isto para a sua resposta e marque cada linha:
 
 ```
-Quality bar
-- [ ] Every move names its AARRR stage (fix in §4–8)
-- [ ] Recommendations use the client's real budget, team, and channels (fix in §3 and the section that drifted)
-- [ ] 90-day roadmap has an owner on every action (fix in §9)
-- [ ] Funding-stage changes are explained (fix in §10–11)
-- [ ] Ops stack names skills and tools per move (fix in §11)
-- [ ] Idea bank includes skipped ideas with rationale (fix in §12)
-- [ ] Exec summary stands alone (fix in §1)
-- [ ] Open decisions are explicit, including CAC and churn if unknown (fix in §13)
-- [ ] Moves are sequenced, sized to the current team, and specific (fix in §4–9)
-- [ ] No paid budget before the round closes (fix in §8–10)
-- [ ] Brand voice holds in every section (fix against §2)
-- [ ] No padding: every skill and idea serves this client (fix in §11–12)
-- [ ] Past work is acknowledged (fix in §3)
+Régua de qualidade
+- [ ] Todo movimento nomeia seu estágio do AARRR (corrigir nas §4–8)
+- [ ] As recomendações usam o orçamento, o time e os canais reais do cliente (corrigir na §3 e na seção que se desviou)
+- [ ] O roadmap de 90 dias tem responsável em toda ação (corrigir na §9)
+- [ ] As mudanças por estágio de funding estão explicadas (corrigir nas §10–11)
+- [ ] A stack de ops nomeia skills e ferramentas por movimento (corrigir na §11)
+- [ ] O banco de ideias inclui ideias descartadas com justificativa (corrigir na §12)
+- [ ] O resumo executivo se sustenta sozinho (corrigir na §1)
+- [ ] As decisões em aberto são explícitas, incluindo CAC e churn se desconhecidos (corrigir na §13)
+- [ ] Os movimentos estão sequenciados, dimensionados para o time atual e específicos (corrigir nas §4–9)
+- [ ] Nenhum orçamento de mídia paga antes de a rodada fechar (corrigir nas §8–10)
+- [ ] O tom de voz da marca se mantém em todas as seções (corrigir contra a §2)
+- [ ] Sem enchimento: toda skill e toda ideia serve a este cliente (corrigir nas §11–12)
+- [ ] O trabalho passado está reconhecido (corrigir na §3)
 ```
 
-When an item fails, go back to the section named in parentheses, revise it, update `final_plan.md`, and check that item again, plus any section that cites the one you changed. Deliver only when every item passes, or list the ones that can't pass yet (missing client data, for example) as open decisions in §13.
+Quando um item falhar, volte à seção indicada entre parênteses, revise-a, atualize o `final_plan.md` e confira o item de novo, além de qualquer seção que cite a que você alterou. Entregue somente quando todos os itens passarem, ou liste os que ainda não podem passar (dados do cliente ausentes, por exemplo) como decisões em aberto na §13.
 
-## Output format
+## Formato de saída
 
-The final deliverable is a single markdown file: `~/marketing-plans/{client-slug}/final_plan.md`.
+A entrega final é um único arquivo markdown: `~/marketing-plans/{client-slug}/final_plan.md`.
 
-Headers (`## 1. Executive summary`, etc.) are H2 for clean Notion paste. Tables for any structured comparison (RACI, idea bank, ops stack). Status legend for the idea bank. Internal references to other sections use `§N` (e.g., "see §5 for Activation detail").
+Os cabeçalhos (`## 1. Resumo executivo` etc.) são H2, para colar limpo no Notion. Use tabelas para qualquer comparação estruturada (RACI, banco de ideias, stack de ops). Legenda de status para o banco de ideias. Referências internas a outras seções usam `§N` (ex.: "veja §5 para o detalhe de Ativação").
 
-Length expectation: ~8,000–12,000 words for a comprehensive plan. Shorter is fine if the client is early-stage with limited surface area; longer is fine if the client has years of history to acknowledge.
+Expectativa de extensão: ~8.000–12.000 palavras para um plano abrangente. Mais curto é aceitável se o cliente está em estágio inicial e tem pouca superfície de atuação; mais longo é aceitável se o cliente tem anos de histórico a reconhecer.
 
-## File layout per plan
+## Estrutura de arquivos por plano
 
 ```
 ~/marketing-plans/
 └── {client-slug}/
-    ├── materials/         # Client-provided files (decks, audit output, brand-voice doc, etc.)
-    ├── research.md        # Research record written during INIT
-    ├── progress.md        # State machine — phase, current_section, approved artifacts, plan_version
+    ├── materials/         # Arquivos fornecidos pelo cliente (decks, saída de auditoria, doc de tom de voz etc.)
+    ├── research.md        # Registro de pesquisa escrito durante o INIT
+    ├── progress.md        # Máquina de estados — fase, current_section, artefatos aprovados, plan_version
     ├── sections/
-    │   ├── 01.md          # Each approved section saved as a canonical artifact
-    │   └── ...            # Zero-padded so they sort in order
-    └── final_plan.md      # Compiled deliverable (FINALIZE output)
+    │   ├── 01.md          # Cada seção aprovada salva como artefato canônico
+    │   └── ...            # Com zeros à esquerda para ordenar corretamente
+    └── final_plan.md      # Entrega compilada (saída do FINALIZE)
 ```
 
-The full schema for `progress.md` and the resumption decision tree live in `references/methodology.md` Steps 1.1.1 and 1.1.2.
+O esquema completo do `progress.md` e a árvore de decisão de retomada estão em `references/methodology.md`, Passos 1.1.1 e 1.1.2.
 
-## Related skills
+## Skills relacionadas
 
-- **`product-marketing`** — Run first. Captures positioning, ICP, voice in `.agents/product-marketing.md` so every section of the plan references the same foundation.
-- **`marketing-ideas`** — Source of the 139 tactics in Section 12.
-- **`customer-research`** — Deepens the ICP and voice-of-customer inputs that feed Section 2 (Strategic frame).
-- **`onboarding`** — Deep work on Section 5 (Activation).
-- **`emails`** — Deep work on Section 6 (Retention) + onboarding emails in Section 5.
-- **`referrals`** — Deep work on Section 7 (Referral).
-- **`pricing`** — Deep work on Section 8 (Revenue).
-- **`seo-audit`** / **`ai-seo`** / **`programmatic-seo`** — Deep work on the SEO portion of Section 4 (Acquisition).
-- **`ads`** / **`ad-creative`** — Deep work on the paid portion of Section 4 once budget unlocks.
-- **`launch`** — Deep work on launch moments inside Section 4 / Section 9.
+- **`product-marketing`** — Rode primeiro. Captura posicionamento, ICP e voz em `.agents/product-marketing.md` para que todas as seções do plano referenciem a mesma base.
+- **`marketing-ideas`** — Fonte das 139 táticas da Seção 12.
+- **`customer-research`** — Aprofunda o ICP e os insumos de voz do cliente que alimentam a Seção 2 (Quadro estratégico).
+- **`onboarding`** — Trabalho profundo na Seção 5 (Ativação).
+- **`emails`** — Trabalho profundo na Seção 6 (Retenção) + e-mails de onboarding na Seção 5.
+- **`referrals`** — Trabalho profundo na Seção 7 (Referral).
+- **`pricing`** — Trabalho profundo na Seção 8 (Receita).
+- **`seo-audit`** / **`ai-seo`** / **`programmatic-seo`** — Trabalho profundo na parte de SEO da Seção 4 (Aquisição).
+- **`ads`** / **`ad-creative`** — Trabalho profundo na parte paga da Seção 4 quando o orçamento for liberado.
+- **`launch`** — Trabalho profundo nos momentos de lançamento dentro da Seção 4 / Seção 9.
 
-## Task-specific questions (used during INIT)
+## Perguntas específicas da tarefa (usadas durante o INIT)
 
-The full intake questionnaire lives in `references/methodology.md`. The most important questions:
+O questionário completo de intake está em `references/methodology.md`. As perguntas mais importantes:
 
-1. **Funding state** — What round are you in? How much raised so far? Burn? Runway? Upcoming rounds and timing?
-2. **Team** — Who are all the people who touch marketing? What does each own? Where are the gaps?
-3. **Budget** — What's the current monthly marketing spend, broken down by paid acquisition, tools, retainers, headcount? What budget unlocks when the next round closes?
-4. **Current channels** — What's working today? What's not? What have you not tried yet?
-5. **Already done** — What past campaigns / launches / content / PR moments should this plan acknowledge?
-6. **In-flight** — What's drafted but not shipped? What's blocking each item?
-7. **Tooling stack** — What's wired? Customer.io / Mailchimp / Resend? Shopify / Stripe / App Store Connect? GA4 / Mixpanel / Amplitude? GitHub / Notion / Figma?
-8. **Beta or GA?** — If product is in beta, what's the GA timeline? Throttling? What gates exist?
-9. **The most important thing to fix this quarter** — founder's read.
-10. **The most important thing to ignore this quarter** — what looks important but isn't.
+1. **Situação de funding** — Em que rodada vocês estão? Quanto já captaram? Burn? Runway? Próximas rodadas e cronograma?
+2. **Time** — Quem são todas as pessoas que tocam em marketing? O que cada uma é dona? Onde estão as lacunas?
+3. **Orçamento** — Qual é o gasto mensal atual em marketing, aberto por mídia paga, ferramentas, retainers e headcount? O que o orçamento libera quando a próxima rodada fechar?
+4. **Canais atuais** — O que está funcionando hoje? O que não está? O que vocês ainda não testaram?
+5. **Já feito** — Quais campanhas / lançamentos / conteúdos / momentos de PR passados este plano deve reconhecer?
+6. **Em andamento** — O que está rascunhado mas não foi publicado? O que bloqueia cada item?
+7. **Stack de ferramentas** — O que está integrado? Customer.io / Mailchimp / Resend? Shopify / Stripe / App Store Connect? GA4 / Mixpanel / Amplitude? GitHub / Notion / Figma?
+8. **Beta ou GA?** — Se o produto está em beta, qual é o cronograma de GA? Há limitação de acesso? Quais portões existem?
+9. **A coisa mais importante a consertar neste trimestre** — a leitura do fundador.
+10. **A coisa mais importante a ignorar neste trimestre** — o que parece importante mas não é.
 
-## How exhaustive should the plan be?
+## Qual deve ser o grau de exaustividade do plano?
 
-Default to comprehensive. Founders share a plan with their team and investors; brevity here is false economy. A 10,000-word plan with the right structure is more useful than a 3,000-word plan that misses the ops stack or the idea bank.
+Por padrão, seja abrangente. Fundadores compartilham o plano com o time e com investidores; brevidade aqui é falsa economia. Um plano de 10.000 palavras com a estrutura certa é mais útil do que um plano de 3.000 palavras que deixa de fora a stack de ops ou o banco de ideias.
 
-That said: don't pad. Every section should be **dense, not bloated**. If a section has nothing to say, write that explicitly — "Q4+ — long-game / not in scope for this 12-month plan" is honest and useful.
+Dito isso: não encha linguiça. Cada seção deve ser **densa, não inchada**. Se uma seção não tem nada a dizer, escreva isso explicitamente — "T4+ — jogo de longo prazo / fora do escopo deste plano de 12 meses" é honesto e útil.
 
-## A note on tone
+## Uma nota sobre o tom
 
-This plan is written for founders who are sharp, busy, and skeptical of marketing-speak. Write like a thoughtful colleague, not a deck-slide-writer. No jargon for jargon's sake. Direct claims, named tradeoffs, explicit assumptions. When unsure, name the open question rather than guessing.
+Este plano é escrito para fundadores afiados, ocupados e céticos em relação a marketês. Escreva como um colega atencioso, não como um redator de slides de deck. Nada de jargão por jargão. Afirmações diretas, trade-offs nomeados, premissas explícitas. Na dúvida, nomeie a pergunta em aberto em vez de chutar.
 
-The exec summary should be short enough to read in 60 seconds. The rest should reward deep reading.
+O resumo executivo deve ser curto o bastante para ser lido em 60 segundos. O restante deve recompensar a leitura profunda.

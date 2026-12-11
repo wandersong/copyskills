@@ -1,163 +1,163 @@
-# Prospecting Compliance Reference
+# Referência de compliance em prospecção
 
-The legal and platform-ToS constraints that apply to prospect list building. Read first, every engagement.
+As restrições legais e de termos de uso das plataformas que se aplicam à montagem de listas de prospects. Leia primeiro, em todo trabalho.
 
-> Operational guidance, not legal advice. For high-volume programs or programs touching EU/UK residents, run your setup past a privacy attorney.
-
----
-
-## United States — CAN-SPAM (downstream)
-
-CAN-SPAM regulates the cold email **send**, not the list build. But the list build matters because:
-
-- You must be able to identify the source of every email address you contact (required if challenged)
-- The "from" line and email content rules apply at send time — but you can't lie about how you got the contact
-- Opt-out requests must be honored within 10 business days and tracked
-- Every commercial email needs a working opt-out and the sender's valid physical postal address, so plan both before the first send
-
-**For prospecting specifically**: capture and retain the source URL + date for every contact you add to a list. CAN-SPAM doesn't require it explicitly, but defending your sender practices does.
+> Orientação operacional, não aconselhamento jurídico. Para programas de alto volume ou que atinjam residentes da UE/Reino Unido, passe sua estrutura por um advogado de privacidade. No Brasil, a LGPD se aplica ao tratamento de dados pessoais de pessoas no país, inclusive e-mails corporativos ligados a uma pessoa nomeada; vale o mesmo raciocínio de base legal, fonte registrada e opt-out descrito abaixo.
 
 ---
 
-## EU / UK — GDPR
+## Estados Unidos: CAN-SPAM (etapa seguinte)
 
-The strictest applicable framework. Triggers when:
+O CAN-SPAM regula o **envio** do cold email, não a montagem da lista. Mas a montagem importa porque:
 
-- Your prospect resides in EU/UK
-- You're processing personal data (any identifiable info, including business emails tied to a named person)
+- Você precisa conseguir identificar a fonte de cada endereço de e-mail que contata (obrigatório se for questionado)
+- As regras de remetente e de conteúdo do e-mail se aplicam no momento do envio, mas você não pode mentir sobre como obteve o contato
+- Pedidos de opt-out devem ser atendidos em até 10 dias úteis e registrados
+- Todo e-mail comercial precisa de um opt-out funcional e do endereço postal válido do remetente, então planeje ambos antes do primeiro envio
 
-### Lawful bases for cold B2B outreach
-
-You have three credible options:
-
-1. **Legitimate interest** (most common for B2B). Requires:
-   - The contact is in a business role likely to be interested in your offer
-   - The data was collected from a public, business-context source
-   - You provide a clear opt-out
-   - You can articulate the legitimate interest test in writing
-
-2. **Consent** — typically not feasible for cold outreach (you don't have consent before first contact)
-
-3. **Existing customer relationship** — only applies to current customers, not prospects
-
-### What you must do
-
-- Capture **source + date + lawful basis** for every contact
-- Honor data subject access requests (DSARs) — you must be able to disclose, correct, or delete on request
-- Include a privacy notice / opt-out in the first outreach
-- Don't store personal data longer than necessary for the legitimate interest
-
-### EU specifics
-
-- **Commercial interest counts.** The CJEU's KNLTB ruling (October 2024) confirmed that a purely commercial interest can be a legitimate interest. You still need the balancing test in writing (a legitimate interests assessment).
-- **Tell people where you got their data.** When the data didn't come from the person directly (Article 14), say so within a month, and at the latest in the first message. One line works: "I found your email on [source]; reply 'remove' and I'll delete it."
-- **Germany is different.** Germany's unfair competition law (UWG §7) requires prior consent for advertising email, B2B included, and competitors enforce it through lawsuits. Exclude German contacts from cold email; use LinkedIn or phone (B2B calls need presumed consent, meaning a concrete reason to believe they'd welcome the call).
-- **Italy requires prior consent too.** Article 130 of Italy's privacy code (d.lgs. 196/2003) requires the recipient's prior consent for unsolicited commercial email, and the Garante (the Italian data protection authority) applies it to companies as well as individuals, with fines rather than competitor lawsuits as the enforcement route. Treat Italian contacts like German ones: no cold email without prior consent; use LinkedIn or consented phone instead.
-- **Austria too.** The Telecommunications Act (TKG 2021 §174) bans direct-marketing email without prior consent for businesses as well as consumers (Austrian ministry guidance). The existing-customer exception covers only your own similar products sold to people who bought from you, so it never covers cold outreach. Exclude Austrian contacts from cold email.
-- **National rules sit on top of GDPR.** Several countries apply stricter ePrivacy rules to email. When a campaign targets one EU country heavily, check that country's rules.
-
-### What disqualifies a list
-
-- Bulk-scraped LinkedIn data — explicit ToS violation + GDPR risk
-- Email addresses purchased from a list broker without source provenance
-- "Anyone @ this domain" guessed emails sent without verification (multiplies risk + bounces)
+**Para prospecção especificamente**: registre e guarde a URL da fonte + a data de cada contato que entrar em uma lista. O CAN-SPAM não exige isso de forma explícita, mas defender suas práticas de envio exige.
 
 ---
 
-## UK — PECR
+## UE / Reino Unido: GDPR
 
-PECR sets the email rules on top of UK GDPR:
+O arcabouço mais rígido que se aplica. É acionado quando:
 
-- **Corporate subscribers** (limited companies, LLPs, public bodies) can be cold-emailed at their work address without consent, as long as you identify yourself and offer an opt-out.
-- **Sole traders and partnerships** are treated like individuals and need consent. Many small agencies and consultancies fall in this group, so check the entity type before sending.
-- **Fines rose sharply.** The Data (Use and Access) Act 2025 raised the PECR maximum from £500,000 to £17.5 million or 4% of global turnover, and wrote direct marketing into UK GDPR as a recognised legitimate interest.
+- Seu prospect reside na UE/Reino Unido
+- Você está tratando dados pessoais (qualquer informação identificável, inclusive e-mails corporativos ligados a uma pessoa nomeada)
+
+### Bases legais para outreach B2B a frio
+
+Você tem três opções críveis:
+
+1. **Legítimo interesse** (o mais comum em B2B). Exige:
+   - Que o contato esteja em um cargo empresarial com probabilidade de se interessar pela sua oferta
+   - Que os dados tenham sido coletados de uma fonte pública, em contexto profissional
+   - Que você ofereça um opt-out claro
+   - Que você consiga articular por escrito o teste do legítimo interesse
+
+2. **Consentimento**: em geral inviável para outreach a frio (você não tem consentimento antes do primeiro contato)
+
+3. **Relacionamento existente com o cliente**: só vale para clientes atuais, não para prospects
+
+### O que você deve fazer
+
+- Registre **fonte + data + base legal** de cada contato
+- Atenda às solicitações de acesso de titulares de dados (DSARs): você precisa conseguir divulgar, corrigir ou excluir quando solicitado
+- Inclua um aviso de privacidade / opt-out no primeiro contato
+- Não guarde dados pessoais por mais tempo do que o necessário para o legítimo interesse
+
+### Particularidades da UE
+
+- **Interesse comercial conta.** A decisão KNLTB do TJUE (outubro de 2024) confirmou que um interesse puramente comercial pode ser um legítimo interesse. Você ainda precisa do teste de balanceamento por escrito (uma avaliação de legítimos interesses).
+- **Diga às pessoas onde obteve os dados delas.** Quando os dados não vieram diretamente da pessoa (Artigo 14), avise em até um mês e, no máximo, na primeira mensagem. Uma linha resolve: "Encontrei seu e-mail em [fonte]; responda 'remover' e eu o excluo."
+- **A Alemanha é diferente.** A lei alemã de concorrência desleal (UWG §7) exige consentimento prévio para e-mail publicitário, B2B inclusive, e concorrentes a fazem valer por meio de processos. Exclua contatos alemães do cold email; use LinkedIn ou telefone (ligações B2B exigem consentimento presumido, ou seja, um motivo concreto para acreditar que a pessoa receberia bem a ligação).
+- **A Itália também exige consentimento prévio.** O artigo 130 do código de privacidade italiano (d.lgs. 196/2003) exige o consentimento prévio do destinatário para e-mail comercial não solicitado, e o Garante (a autoridade italiana de proteção de dados) o aplica tanto a empresas quanto a pessoas físicas, com multas, e não processos de concorrentes, como via de fiscalização. Trate contatos italianos como os alemães: nada de cold email sem consentimento prévio; use LinkedIn ou telefone com consentimento.
+- **A Áustria idem.** A Lei de Telecomunicações (TKG 2021 §174) proíbe e-mail de marketing direto sem consentimento prévio tanto para empresas quanto para consumidores (orientação do ministério austríaco). A exceção para clientes existentes cobre apenas produtos similares seus vendidos a quem já comprou de você, então nunca cobre outreach a frio. Exclua contatos austríacos do cold email.
+- **Regras nacionais se somam ao GDPR.** Vários países aplicam regras de ePrivacy mais rígidas ao e-mail. Quando uma campanha mira fortemente um país da UE, confira as regras desse país.
+
+### O que desqualifica uma lista
+
+- Dados do LinkedIn extraídos em massa: violação explícita dos termos + risco de GDPR
+- Endereços de e-mail comprados de um corretor de listas sem procedência da fonte
+- E-mails "qualquer pessoa @ este domínio" adivinhados e enviados sem verificação (multiplica o risco + os bounces)
 
 ---
 
-## Australia — Spam Act
+## Reino Unido: PECR
 
-Australia is consent-based. Inferred consent can come from a conspicuously published business address with no "no unsolicited messages" notice, where the message relates to the person's role. Address-harvesting software is prohibited outright. Every message needs sender identification and a working unsubscribe.
+O PECR define as regras de e-mail por cima do UK GDPR:
 
----
-
-## Canada — CASL
-
-Stricter than CAN-SPAM. Cold B2B outreach requires:
-
-- **Express consent** (explicit opt-in) — typically not present for cold prospecting
-- **OR implied consent** — existing business relationship within 24 months, OR business address publicly published on the company's own site for the purpose of receiving such communications
-
-**Practical implication for Canadian prospects**: relying on the publicly-published-address exception is the most defensible cold prospecting basis in Canada. You must include sender identification, mailing address, and an unsubscribe mechanism in every message.
+- **Assinantes corporativos** (limited companies, LLPs, órgãos públicos) podem receber cold email no endereço de trabalho sem consentimento, desde que você se identifique e ofereça um opt-out.
+- **Autônomos (sole traders) e sociedades de pessoas (partnerships)** são tratados como indivíduos e exigem consentimento. Muitas agências e consultorias pequenas se enquadram nesse grupo, então confira o tipo de entidade antes de enviar.
+- **As multas subiram muito.** O Data (Use and Access) Act 2025 elevou o teto do PECR de £500.000 para £17,5 milhões ou 4% do faturamento global, e passou a reconhecer o marketing direto no UK GDPR como um legítimo interesse reconhecido.
 
 ---
 
-## Platform Terms of Service
+## Austrália: Spam Act
+
+A Austrália é baseada em consentimento. O consentimento inferido pode vir de um endereço comercial publicado de forma visível, sem aviso de "não envie mensagens não solicitadas", quando a mensagem tem relação com a função da pessoa. Softwares de coleta de endereços são proibidos de saída. Toda mensagem precisa de identificação do remetente e de descadastro funcional.
+
+---
+
+## Canadá: CASL
+
+Mais rígida que o CAN-SPAM. O outreach B2B a frio exige:
+
+- **Consentimento expresso** (opt-in explícito): em geral ausente na prospecção a frio
+- **OU consentimento implícito**: relacionamento comercial existente nos últimos 24 meses, OU endereço comercial publicado no site da própria empresa com a finalidade de receber esse tipo de comunicação
+
+**Implicação prática para prospects canadenses**: apoiar-se na exceção do endereço publicado é a base mais defensável para prospecção a frio no Canadá. Toda mensagem deve incluir identificação do remetente, endereço postal e um mecanismo de descadastro.
+
+---
+
+## Termos de uso das plataformas
 
 ### LinkedIn
 
-- **Sales Navigator** as a research tool: fine. Use it to define account and persona filters, then pull contacts from a licensed database. Sales Navigator has no native export, caps searches at 2,500 results, and syncs to a CRM only on Advanced plans.
-- **Scraping LinkedIn at any scale**: explicit ToS violation. Banned accounts are permanent. Don't.
-- **LinkedIn enforces against vendors as well as users.** It sued Proxycurl (which shut down in July 2025 under a permanent injunction) and ProAPIs (October 2025) over fake-account scraping, and removed company pages for Apollo, Seamless, and HeyReach. Any data or automation vendor that depends on LinkedIn can disappear overnight; keep an alternative.
-- **Logged-out vs logged-in.** Courts have treated scraping public, logged-out pages differently from scraping behind a login or with fake accounts, which breaches the User Agreement. Under GDPR, "publicly visible" still doesn't mean free to use: France's regulator fined Kaspr €240,000 (December 2024) for collecting contact details from LinkedIn that users had chosen to hide.
-- **Apollo, Clay, and ZoomInfo** claim LinkedIn-overlap data through various legitimate channels — verify their data sources before assuming compliance
-- **Messages, InMail, and connection requests** are still processing of personal data, so GDPR, PECR, and similar laws apply exactly as they do to email: lawful basis, an opt-out on request, and source records. LinkedIn's own rules apply on top, and third-party automation tools violate its User Agreement.
+- **Sales Navigator** como ferramenta de pesquisa: tudo bem. Use-o para definir filtros de contas e personas e depois puxe os contatos de uma base licenciada. O Sales Navigator não tem exportação nativa, limita as buscas a 2.500 resultados e só sincroniza com CRM nos planos Advanced.
+- **Scraping do LinkedIn em qualquer escala**: violação explícita dos termos. Contas banidas são banidas para sempre. Não faça.
+- **O LinkedIn age contra fornecedores, não só contra usuários.** Processou a Proxycurl (que encerrou as atividades em julho de 2025 sob uma liminar permanente) e a ProAPIs (outubro de 2025) por scraping com contas falsas, e removeu as páginas de empresa da Apollo, da Seamless e da HeyReach. Qualquer fornecedor de dados ou automação que dependa do LinkedIn pode sumir da noite para o dia; tenha uma alternativa.
+- **Deslogado vs logado.** Os tribunais trataram o scraping de páginas públicas, sem login, de forma diferente do scraping atrás de um login ou com contas falsas, que viola o Contrato do Usuário. Sob o GDPR, "publicamente visível" ainda não significa livre para uso: o regulador francês multou a Kaspr em €240.000 (dezembro de 2024) por coletar do LinkedIn dados de contato que os usuários tinham escolhido ocultar.
+- **Apollo, Clay e ZoomInfo** declaram dados que se sobrepõem ao LinkedIn por canais diversos e legítimos: verifique as fontes de dados deles antes de presumir conformidade
+- **Mensagens, InMail e pedidos de conexão** continuam sendo tratamento de dados pessoais, então GDPR, PECR e leis semelhantes se aplicam exatamente como ao e-mail: base legal, opt-out a pedido e registros de fonte. As regras do próprio LinkedIn valem por cima, e ferramentas de automação de terceiros violam o Contrato do Usuário.
 
 ### Google Maps
 
-- ToS prohibits bulk extraction or productizing Maps data
-- Browser-assisted research as a discovery aid: acceptable
-- Place IDs are exempt from Google's caching limits, so storing them to re-look up a business is fine. Other Maps content (reviews, ratings, photos, and bulk-copied listing details) can't be cached beyond the terms or rebuilt into your own database
-- The Places API is the compliant way to pull business data programmatically, within its terms
-- Use Maps to **find** local businesses, then cross-source from the business's own site for the data you retain
+- Os termos proíbem a extração em massa ou transformar os dados do Maps em produto
+- Pesquisa assistida por navegador como apoio à descoberta: aceitável
+- Place IDs são isentos dos limites de cache do Google, então guardá-los para reconsultar um negócio é permitido. Outros conteúdos do Maps (reviews, notas, fotos e detalhes de listagens copiados em massa) não podem ser guardados em cache além do que os termos permitem nem reconstruídos em uma base própria
+- A Places API é a forma em conformidade de puxar dados de negócios de modo programático, dentro dos termos dela
+- Use o Maps para **encontrar** negócios locais e depois cruze com o site do próprio negócio para os dados que você vai reter
 
-### Apollo / ZoomInfo / other licensed data providers
+### Apollo / ZoomInfo / outros fornecedores licenciados de dados
 
-- All have their own ToS limiting reselling, downstream sharing, and use cases
-- Read your contract — typically you can use the data for your own outreach but not productize it
-- Don't share extracts publicly (e.g., on a leaderboard, in a public report)
+- Todos têm termos próprios que limitam revenda, compartilhamento posterior e casos de uso
+- Leia o seu contrato: em geral você pode usar os dados no seu próprio outreach, mas não transformá-los em produto
+- Não compartilhe extrações publicamente (ex.: em um ranking, em um relatório público)
 
 ### Crunchbase
 
-- Free tier is read-only for personal use
-- Paid tier permits broader use within contractual scope
-- API access requires paid Pro+ tier
+- O plano gratuito é somente leitura, para uso pessoal
+- O plano pago permite uso mais amplo dentro do escopo contratual
+- O acesso à API exige o plano pago Pro+
 
 ---
 
-## Phone and SMS (US)
+## Telefone e SMS (EUA)
 
-- **Do Not Call.** Scrub numbers against the National DNC Registry and your internal DNC list before calling. B2B calls to business lines are lower risk, but mobile numbers enriched from data providers are often personal cell phones, which the rules protect.
-- **AI voice counts as an artificial voice.** The FCC's February 2024 ruling puts AI-generated voices under the TCPA's artificial or prerecorded voice rules. AI-voiced calls to cell phones need prior express consent, and written consent for marketing. Damages run $500–$1,500 per call. Use AI voice only for inbound calls and requested callbacks.
-- **Opt-outs by any reasonable means.** Since April 2025, a consumer can revoke consent by any reasonable means (a reply of "stop," a spoken request), and you have 10 business days to honor it.
-- **Cold SMS** to US mobiles needs consent plus 10DLC registration. Treat SMS as a channel for people who've already engaged.
-
----
-
-## Anti-Patterns (Don't Do These)
-
-1. **Bulk-scraping LinkedIn / Google Maps / Yelp**. Browser-assisted research is OK; automated scrapers pointed at these platforms are not. **Firecrawl and Browserbase are fine for an individual prospect's own website** (the URL you found through manual discovery) — not for the platforms hosting prospects.
-2. **Buying lists from random vendors** without source provenance. You inherit their legal exposure.
-3. **Guessing emails and sending unverified**. Bounce rates over 2% destroy sender reputation; legally, you can't claim a "legitimate interest" basis for an email you fabricated.
-4. **Harvesting personal email addresses** (Gmail, personal Outlook, etc.) from public profiles. Personal addresses raise GDPR risk significantly.
-5. **Storing data you don't need**. Minimize retention. Don't keep prospect lists forever — GDPR right to deletion applies.
-6. **Skipping the lawful basis documentation**. If challenged, you need to show your work. Capture source URL + collection date for every contact.
-7. **Reselling prospect lists**. You may not have the right to share them downstream. Read your data provider contracts.
-8. **CAPTCHA bypass / login wall bypass**. Even if technically possible, this signals bot behavior and violates virtually every ToS.
+- **Do Not Call.** Confira os números contra o National DNC Registry e a sua lista interna de DNC antes de ligar. Ligações B2B para linhas comerciais têm risco menor, mas números de celular enriquecidos por fornecedores de dados costumam ser celulares pessoais, que as regras protegem.
+- **Voz de IA conta como voz artificial.** A decisão da FCC de fevereiro de 2024 coloca vozes geradas por IA sob as regras de voz artificial ou pré-gravada da TCPA. Ligações com voz de IA para celulares exigem consentimento expresso prévio e, para marketing, consentimento por escrito. As indenizações vão de US$ 500 a US$ 1.500 por ligação. Use voz de IA apenas em ligações recebidas e em retornos solicitados.
+- **Opt-out por qualquer meio razoável.** Desde abril de 2025, o consumidor pode revogar o consentimento por qualquer meio razoável (uma resposta "stop", um pedido falado), e você tem 10 dias úteis para atendê-lo.
+- **SMS a frio** para celulares dos EUA exige consentimento mais registro 10DLC. Trate o SMS como um canal para quem já interagiu com você.
 
 ---
 
-## Quick Audit Checklist
+## Antipadrões (não faça isso)
 
-Before shipping a list to the user (or downstream to cold-email):
+1. **Scraping em massa de LinkedIn / Google Maps / Yelp**. Pesquisa assistida por navegador é ok; scrapers automatizados apontados para essas plataformas, não. **Firecrawl e Browserbase servem para o site próprio de um prospect individual** (a URL que você encontrou por descoberta manual), não para as plataformas que hospedam prospects.
+2. **Comprar listas de fornecedores aleatórios** sem procedência da fonte. Você herda a exposição jurídica deles.
+3. **Adivinhar e-mails e enviar sem verificar**. Taxas de bounce acima de 2% destroem a reputação do remetente; juridicamente, você não pode alegar "legítimo interesse" para um e-mail que você inventou.
+4. **Coletar e-mails pessoais** (Gmail, Outlook pessoal etc.) de perfis públicos. Endereços pessoais elevam bastante o risco de GDPR.
+5. **Guardar dados de que você não precisa**. Minimize a retenção. Não mantenha listas de prospects para sempre: o direito de exclusão do GDPR se aplica.
+6. **Pular a documentação da base legal**. Se for questionado, você precisa mostrar seu trabalho. Registre URL da fonte + data de coleta de cada contato.
+7. **Revender listas de prospects**. Você pode não ter o direito de repassá-las. Leia os contratos com seus fornecedores de dados.
+8. **Burlar CAPTCHA / tela de login**. Mesmo que seja tecnicamente possível, isso sinaliza comportamento de bot e viola praticamente todos os termos de uso.
 
-- [ ] Every contact has a source URL + collection date
-- [ ] No contacts sourced from scraped LinkedIn data
-- [ ] No bulk Maps content (reviews, ratings, listing copies) retained beyond Google's terms
-- [ ] Country gating applied: Germany, Italy, and Austria excluded from cold email, UK sole traders and partnerships excluded without consent, CASL and Spam Act requirements met for Canada and Australia
-- [ ] Phone numbers scrubbed against DNC; no AI-voice calls to mobiles without consent
-- [ ] Lawful basis documented (legitimate interest test for B2B, or relevant alternative)
-- [ ] Email addresses validated (deliverability check before outreach)
-- [ ] Personal addresses (Gmail, etc.) flagged or excluded
-- [ ] Source provider contracts permit the intended use case
-- [ ] Retention plan documented (when to delete)
-- [ ] First outreach will include an opt-out, a postal address, and (for EU/UK) where the data came from (downstream concern for cold-email skill, but mention it now)
+---
+
+## Checklist rápido de auditoria
+
+Antes de entregar uma lista ao usuário (ou repassá-la ao cold-email):
+
+- [ ] Todo contato tem URL da fonte + data de coleta
+- [ ] Nenhum contato vem de dados raspados do LinkedIn
+- [ ] Nenhum conteúdo do Maps em massa (reviews, notas, cópias de listagens) retido além dos termos do Google
+- [ ] Filtro por país aplicado: Alemanha, Itália e Áustria excluídas do cold email, autônomos e sociedades de pessoas do Reino Unido excluídos sem consentimento, exigências do CASL e do Spam Act atendidas para Canadá e Austrália
+- [ ] Telefones conferidos contra o DNC; nenhuma ligação com voz de IA para celulares sem consentimento
+- [ ] Base legal documentada (teste de legítimo interesse para B2B, ou a alternativa pertinente)
+- [ ] Endereços de e-mail validados (checagem de entregabilidade antes do outreach)
+- [ ] Endereços pessoais (Gmail etc.) sinalizados ou excluídos
+- [ ] Os contratos dos provedores de origem permitem o uso pretendido
+- [ ] Plano de retenção documentado (quando excluir)
+- [ ] O primeiro outreach incluirá um opt-out, um endereço postal e (para UE/Reino Unido) a origem dos dados (preocupação da etapa seguinte, da skill cold-email, mas mencione agora)

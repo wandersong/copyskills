@@ -1,114 +1,114 @@
 # Open Knowledge Format (OKF)
 
-Google's v0.1 markdown spec for representing site content as an agent-readable bundle. Introduced on the [Google Cloud blog](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing) on 2026-06-12 and shipped inside Knowledge Catalog.
+A especificação v0.1 do Google, em markdown, para representar o conteúdo de um site como um pacote legível por agentes. Apresentada no [blog do Google Cloud](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing) em 12/06/2026 e entregue dentro do Knowledge Catalog.
 
-## Contents
-- [What it is](#what-it-is)
-- [Honest framing](#honest-framing)
-- [What it does for AI search today](#what-it-does-for-ai-search-today)
-- [Where OKF fits in the agent-readable stack](#where-okf-fits-in-the-agent-readable-stack)
-- [How to ship one](#how-to-ship-one)
-- [Hosting & discovery](#hosting--discovery)
-- [When to skip](#when-to-skip)
-- [What to watch](#what-to-watch)
+## Conteúdo
+- [O que é](#o-que-é)
+- [Enquadramento honesto](#enquadramento-honesto)
+- [O que faz pela busca por IA hoje](#o-que-faz-pela-busca-por-ia-hoje)
+- [Onde o OKF se encaixa na pilha legível por agentes](#onde-o-okf-se-encaixa-na-pilha-legível-por-agentes)
+- [Como entregar um](#como-entregar-um)
+- [Hospedagem e descoberta](#hospedagem-e-descoberta)
+- [Quando pular](#quando-pular)
+- [O que observar](#o-que-observar)
 
-## What it is
+## O que é
 
-OKF is a directory of cross-linked markdown files. Each file has:
+O OKF é um diretório de arquivos markdown interligados. Cada arquivo tem:
 
-- A YAML frontmatter block (`type` required; `title`, `description`, `resource`, `tags`, `timestamp` recommended)
-- A standard markdown body
-- Standard markdown links to other files in the bundle (which the spec treats as concept relationships)
+- Um bloco de frontmatter YAML (`type` obrigatório; `title`, `description`, `resource`, `tags`, `timestamp` recomendados)
+- Um corpo em markdown padrão
+- Links markdown padrão para outros arquivos do pacote (que a especificação trata como relações entre conceitos)
 
-An optional `index.md` lists the files for progressive disclosure. The bundle can be distributed as a git repo (recommended), a tarball/zip, or a subdirectory of a larger repo.
+Um `index.md` opcional lista os arquivos para divulgação progressiva. O pacote pode ser distribuído como um repositório git (recomendado), um tarball/zip ou um subdiretório de um repositório maior.
 
-The [full spec](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/HEAD/okf/SPEC.md) fits on one page. The repo lives under `GoogleCloudPlatform` (the "not an official Google product" disclaimer is Google's standard open-source boilerplate, not a denial — it appears on most of Google's open-source repos including their main AI samples repo).
+A [especificação completa](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/HEAD/okf/SPEC.md) cabe em uma página. O repositório fica sob `GoogleCloudPlatform` (o aviso "não é um produto oficial do Google" é o texto padrão de código aberto do Google, não uma negação: aparece na maioria dos repositórios open source do Google, inclusive no principal de exemplos de IA).
 
-### A minimal concept file
+### Um arquivo de conceito mínimo
 
 ```markdown
 ---
 type: Article
-title: How to Connect the Ahrefs MCP Server to Manus
-description: The official MCP servers, why they did not connect, and the fix.
+title: Como conectar o servidor MCP da Ahrefs ao Manus
+description: Os servidores MCP oficiais, por que não conectaram e a correção.
 resource: https://yoursite.com/blog/ahrefs-mcp-manus/
 tags: [mcp, ahrefs]
 ---
 
-# How to Connect the Ahrefs MCP Server to Manus
+# Como conectar o servidor MCP da Ahrefs ao Manus
 
-The body of the post, as clean markdown.
+O corpo do post, em markdown limpo.
 ```
 
-Add an `index.md` that lists all files so an agent can see the bundle's shape before opening each file, and that is the entire format.
+Adicione um `index.md` que liste todos os arquivos para que um agente veja o formato do pacote antes de abrir cada arquivo, e esse é o formato inteiro.
 
-## Honest framing
+## Enquadramento honesto
 
-**Google built OKF for data teams sharing catalog metadata** — BigQuery tables, API endpoints, metrics, playbooks. Most of the spec's examples are data-team artifacts, not blog posts. Google's blog post framing: "improve data sharing" and "standardized documentation" for collaboration across teams.
+**O Google criou o OKF para times de dados compartilharem metadados de catálogo**: tabelas do BigQuery, endpoints de API, métricas, playbooks. A maioria dos exemplos da especificação são artefatos de times de dados, não posts de blog. O enquadramento do post do blog do Google: "melhorar o compartilhamento de dados" e "documentação padronizada" para a colaboração entre times.
 
-Pointing OKF at a marketing site is a **clever repurposing** popularized by [Suganthan Mohanadasan](https://suganthan.com/blog/open-knowledge-format/). It's a legitimate use case for the format but not Google's primary one. Frame it accurately when explaining it to founders or marketing teams.
+Apontar o OKF para um site de marketing é um **reaproveitamento esperto** popularizado por [Suganthan Mohanadasan](https://suganthan.com/blog/open-knowledge-format/). É um caso de uso legítimo do formato, mas não o principal do Google. Enquadre-o com precisão ao explicá-lo a fundadores ou times de marketing.
 
-## What it does for AI search today
+## O que faz pela busca por IA hoje
 
-Nothing immediate. Nothing crawls the web for OKF bundles yet — the spec is weeks old, no AI engine has announced integration, and Knowledge Catalog ingests bundles only for paying enterprise customers' data teams.
+Nada imediato. Nada rastreia a web atrás de pacotes OKF ainda: a especificação tem semanas, nenhum mecanismo de IA anunciou integração e o Knowledge Catalog só ingere pacotes dos times de dados de clientes enterprise pagantes.
 
-Treat OKF as **protocol-layer registration** — the same shape of bet as early `schema.org` adoption was a decade ago. Schema took the better part of ten years to pay off; people who shipped it early are still glad they did.
+Trate o OKF como um **registro na camada de protocolo**: o mesmo tipo de aposta que foi a adoção antecipada do `schema.org` há uma década. O schema levou boa parte de dez anos para render; quem o entregou cedo continua feliz por isso.
 
-A secondary benefit that pays off today regardless: **generating the bundle is itself an internal-linking audit**. Suganthan's tool draws every page as a node and every internal link as an edge, so islands and orphans become obvious at a glance.
+Um benefício secundário que rende hoje de qualquer forma: **gerar o pacote é, por si só, uma auditoria de links internos**. A ferramenta do Suganthan desenha cada página como um nó e cada link interno como uma aresta, então ilhas e páginas órfãs ficam óbvias de relance.
 
-## Where OKF fits in the agent-readable stack
+## Onde o OKF se encaixa na pilha legível por agentes
 
-| Layer | Purpose |
+| Camada | Finalidade |
 |---|---|
-| `sitemap.xml` | Tells a crawler which URLs exist |
-| `robots.txt` (with AI bot rules) | Permits or blocks AI crawlers |
-| `llms.txt` | Points an agent at the handful of pages you most want read |
-| `/pricing.md` | Structured pricing for agent-buyer comparisons |
-| **`/okf/` bundle** | Hands over the content itself as cross-linked concepts |
-| Schema markup | Per-page structured data (Article, FAQPage, Product, etc.) |
+| `sitemap.xml` | Diz a um crawler quais URLs existem |
+| `robots.txt` (com regras para bots de IA) | Permite ou bloqueia crawlers de IA |
+| `llms.txt` | Aponta um agente para as poucas páginas que você mais quer que sejam lidas |
+| `/pricing.md` | Preços estruturados para comparações de agentes-compradores |
+| **Pacote `/okf/`** | Entrega o próprio conteúdo como conceitos interligados |
+| Schema markup | Dados estruturados por página (Article, FAQPage, Product etc.) |
 
-These stack rather than compete. `llms.txt` is a signpost, OKF is the library.
+Elas se somam em vez de competir. O `llms.txt` é uma placa de sinalização; o OKF é a biblioteca.
 
-## How to ship one
+## Como entregar um
 
-Three options, ordered by how much effort they take:
+Três opções, ordenadas pelo esforço que exigem:
 
-### 1. Suganthan's free web tool (recommended for most sites)
+### 1. A ferramenta web gratuita do Suganthan (recomendada para a maioria dos sites)
 
-[suganthan.com/okf-generator](https://suganthan.com/okf-generator/) — paste a URL or sitemap, crawls up to 100 pages, returns a downloadable bundle. Also draws the resulting page graph so you can spot disconnected pages before publishing.
+[suganthan.com/okf-generator](https://suganthan.com/okf-generator/): cole uma URL ou sitemap, ela rastreia até 100 páginas e devolve um pacote para download. Também desenha o grafo de páginas resultante, para você achar páginas desconectadas antes de publicar.
 
-### 2. WordPress plugin (pending wp.org approval)
+### 2. Plugin de WordPress (aguardando aprovação no wp.org)
 
-Suganthan's plugin (free, GPL, awaiting wp.org approval at time of writing) installs in a minute, serves the bundle at `/okf/`, and rebuilds on every publish or edit so it stays in sync. Direct download link is in [his blog post](https://suganthan.com/blog/open-knowledge-format/). Requires WordPress 6.0+ and PHP 7.4+. Read-only — never edits posts or settings.
+O plugin do Suganthan (gratuito, GPL, aguardando aprovação no wp.org no momento da escrita) instala em um minuto, serve o pacote em `/okf/` e se reconstrói a cada publicação ou edição para ficar sincronizado. O link direto de download está no [post dele](https://suganthan.com/blog/open-knowledge-format/). Exige WordPress 6.0+ e PHP 7.4+. Somente leitura: nunca edita posts nem configurações.
 
-### 3. By hand
+### 3. À mão
 
-Only practical for a handful of pages. Each post becomes a markdown file with frontmatter that you cross-link manually. Miserable for a whole site.
+Só prático para um punhado de páginas. Cada post vira um arquivo markdown com frontmatter que você interliga manualmente. Um sofrimento para um site inteiro.
 
-## Hosting & discovery
+## Hospedagem e descoberta
 
-Serve the bundle at `yoursite.com/okf/`, starting with `yoursite.com/okf/index.md`:
+Sirva o pacote em `yoursite.com/okf/`, começando por `yoursite.com/okf/index.md`:
 
-- **Static hosts / Cloudflare**: drag and drop
-- **WordPress**: Suganthan's plugin handles the serving
-- **Static sites with custom paths**: upload the directory to `/okf/`
-- **Closed platforms (Wix, Squarespace, most page-builders)**: you usually can't serve files at custom paths — skip OKF entirely
+- **Hosts estáticos / Cloudflare**: arrastar e soltar
+- **WordPress**: o plugin do Suganthan cuida de servir
+- **Sites estáticos com caminhos personalizados**: envie o diretório para `/okf/`
+- **Plataformas fechadas (Wix, Squarespace, a maioria dos page-builders)**: em geral você não consegue servir arquivos em caminhos personalizados, então pule o OKF por completo
 
-After it's serving, add a line to `llms.txt` pointing to the bundle so agents that read `llms.txt` (today) can discover the bundle (later).
+Depois que estiver no ar, adicione uma linha ao `llms.txt` apontando para o pacote, para que os agentes que leem o `llms.txt` (hoje) possam descobrir o pacote (depois).
 
-## When to skip
+## Quando pular
 
-- Site is <10 pages — overhead exceeds payoff
-- Site is on a closed platform that won't allow custom paths
-- You're not maintaining `llms.txt`, schema markup, or other machine-readable files (OKF compounds with those; alone it does nothing)
-- You can't budget the 30 minutes a quarter to refresh the bundle as content changes
+- O site tem menos de 10 páginas: o esforço supera o retorno
+- O site está em uma plataforma fechada que não permite caminhos personalizados
+- Você não mantém `llms.txt`, schema markup nem outros arquivos legíveis por máquina (o OKF se soma a eles; sozinho não faz nada)
+- Você não consegue reservar os 30 minutos por trimestre para atualizar o pacote conforme o conteúdo muda
 
-## What to watch
+## O que observar
 
-OKF is v0.1, weeks old. Worth tracking, not worth obsessing over:
+O OKF está na v0.1, com semanas de vida. Vale acompanhar, não vale obsessão:
 
-- Whether Google announces OKF support in AI Overviews / Knowledge Graph (currently no signal)
-- Whether non-Google engines (ChatGPT, Perplexity, Claude) announce OKF reading
-- Whether the spec moves to v1.0 (breaking changes are possible at <1.0)
-- Whether Knowledge Catalog adds public ingestion endpoints
-- Adoption signals — search GitHub for `okf/index.md` to see who's shipping bundles
+- Se o Google anunciar suporte ao OKF nos AI Overviews / Knowledge Graph (hoje, nenhum sinal)
+- Se mecanismos que não são do Google (ChatGPT, Perplexity, Claude) anunciarem a leitura do OKF
+- Se a especificação passar para a v1.0 (mudanças que quebram compatibilidade são possíveis antes da 1.0)
+- Se o Knowledge Catalog adicionar endpoints de ingestão públicos
+- Sinais de adoção: busque no GitHub por `okf/index.md` para ver quem está entregando pacotes

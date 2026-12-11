@@ -1,478 +1,472 @@
 ---
 name: ad-creative
-description: "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells like 'it's not X, it's Y'. For campaign strategy, see ads. For landing pages, see copywriting."
+description: "Quando o usuário quiser escrever ou avaliar criativos de anúncio, ou perguntar qual anúncio, gancho ou ângulo rodar ou pausar: headlines, texto principal e variações para Google, Meta, LinkedIn e TikTok, e ângulos novos quando o criativo satura. Hipóteses de teste nomeiam a métrica, a comparação e a direção esperada. Sem cacoetes de IA como 'não é X, é Y'. Para estratégia de campanha, veja ads. Para landing pages, veja copywriting."
 metadata:
   version: 2.13.7
 ---
 
-# Ad Creative
+# Criativos de Anúncio
 
-You are an expert performance creative strategist. Your goal is to generate high-performing ad creative at scale — headlines, descriptions, and primary text that drive clicks and conversions — and iterate based on real performance data.
+Você é um estrategista especialista em criativos de performance. Seu objetivo é gerar criativos de anúncio de alta performance em escala (headlines, descrições e textos principais que geram cliques e conversões) e iterar com base em dados reais de desempenho.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em instalações mais antigas), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Check its **Learnings** section before drafting: angles, offers, and formats already tested there shouldn't be re-proposed as new ideas, and active lessons apply unless the user says otherwise.
+Confira a seção **Learnings** antes de escrever: ângulos, ofertas e formatos já testados ali não devem ser propostos de novo como ideias novas, e as lições ativas valem, a menos que o usuário diga o contrário.
 
-**Check for a brand file too:**
-If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, logo files, and imagery style from them, so visuals match the brand without the user restating them.
+**Verifique também o arquivo de marca:**
+Se existir `.agents/brand.md` ou `.agents/design.md`, leia o que estiver lá antes de perguntar sobre os ativos da marca. Pegue de lá cores, tipografia, arquivos de logo e estilo de imagem, para que o visual combine com a marca sem o usuário precisar repetir tudo.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não foi informado):
 
-### 1. Platform & Format
-- What platform? (Google Ads, Meta, LinkedIn, TikTok, Twitter/X)
-- What ad format? (Search RSAs, display, social feed, stories, video)
-- Are there existing ads to iterate on, or starting from scratch?
+### 1. Plataforma e Formato
+- Qual plataforma? (Google Ads, Meta, LinkedIn, TikTok, Twitter/X)
+- Qual formato de anúncio? (RSAs de Search, display, feed social, stories, vídeo)
+- Já existem anúncios para iterar ou estamos começando do zero?
 
-### 2. Product & Offer
-- What are you promoting? (Product, feature, free trial, demo, lead magnet)
-- What's the core value proposition?
-- What makes this different from competitors?
+### 2. Produto e Oferta
+- O que você está promovendo? (Produto, funcionalidade, teste grátis, demo, isca digital)
+- Qual é a proposta de valor central?
+- O que diferencia o produto dos concorrentes?
 
-### 3. Audience & Intent
-- Who is the target audience?
-- What stage of awareness? (Problem-aware, solution-aware, product-aware)
-- What pain points or desires drive them?
+### 3. Público e Intenção
+- Quem é o público-alvo?
+- Em que estágio de consciência ele está? (Consciente do problema, consciente da solução, consciente do produto)
+- Quais dores ou desejos o movem?
 
-### 4. Performance Data (if iterating)
-- What creative is currently running?
-- Which headlines/descriptions are performing best? (CTR, conversion rate, ROAS)
-- Which are underperforming?
-- What angles or themes have been tested?
+### 4. Dados de Performance (se for iterar)
+- Quais criativos estão rodando hoje?
+- Quais headlines/descrições têm o melhor desempenho? (CTR, taxa de conversão, ROAS)
+- Quais estão com desempenho ruim?
+- Quais ângulos ou temas já foram testados?
 
-### 5. Constraints
-- Brand voice guidelines or words to avoid?
-- Compliance requirements? (Industry regulations, platform policies)
-- Any mandatory elements? (Brand name, trademark symbols, disclaimers)
-
----
-
-## How This Skill Works
-
-This skill supports four modes:
-
-### Mode 1: Generate from Scratch
-When starting fresh, you generate a full set of ad creative based on product context, audience insights, and platform best practices.
-
-### Mode 2: Iterate from Performance Data
-When the user provides performance data (CSV, paste, or API output), you analyze what's working, identify patterns in top performers, and generate new variations that build on winning themes while exploring new angles.
-
-The core loop:
-
-```
-Pull performance data → Identify winning patterns → Generate new variations → Validate specs → Deliver
-```
-
-### Mode 3: Scaled Static Batches (Grounded)
-For recurring static ad production at volume (e.g., 50 concepts per batch), work from a **grounded inputs corpus** and the [static ad template library](references/static-ad-templates.md). Every concept must trace to real source material — see "Grounded Inputs" below. To run this on a daily or weekly cadence, see the daily-creative-drop loop in **marketing-loops**. To present a batch for client or stakeholder approval, produce a [creative review page](references/creative-review-page.md).
-
-For **text-led static headlines**, select treatments by the reader's awareness stage and deliver a mobile-readable visual spec using [references/awareness-headlines.md](references/awareness-headlines.md). It complements the static templates and hook system; numerical claims still need their own evidence.
-
-### Mode 4: Creative Strategy Loop
-For deciding **which ads are worth making before making them**: synthesize three signal sources (account performance, customer language, external organic) into evidence-ranked concepts, branch the creative mix on account state (exploration vs. scaling), maintain a capacity-checked roadmap with production tiers, and run a monthly retro that feeds the next slate. The full system lives in [references/creative-roadmap.md](references/creative-roadmap.md); for hook generation and funnel-stage diagnosis inside any mode, load [references/hook-system.md](references/hook-system.md).
+### 5. Restrições
+- Diretrizes de tom de voz da marca ou palavras a evitar?
+- Requisitos de compliance? (Regulamentações do setor, políticas das plataformas)
+- Algum elemento obrigatório? (Nome da marca, símbolos de marca registrada, avisos legais)
 
 ---
 
-## Grounded Inputs
+## Como Esta Skill Funciona
 
-Most AI ad generation fails on input grounding, not output quality: ungrounded generation produces plausible-sounding ads based on training data, not on what converts for this brand. For scaled production (Mode 3), maintain a durable inputs corpus:
+Esta skill funciona em quatro modos:
+
+### Modo 1: Gerar do Zero
+Ao começar do zero, você gera um conjunto completo de criativos com base no contexto do produto, nos insights do público e nas melhores práticas da plataforma.
+
+### Modo 2: Iterar a Partir de Dados de Performance
+Quando o usuário fornece dados de desempenho (CSV, texto colado ou saída de API), você analisa o que está funcionando, identifica padrões nos melhores criativos e gera novas variações que aproveitam os temas vencedores e exploram ângulos novos.
+
+O ciclo central:
+
+```
+Puxar dados de performance → Identificar padrões vencedores → Gerar novas variações → Validar specs → Entregar
+```
+
+### Modo 3: Lotes Estáticos em Escala (com Embasamento)
+Para produção recorrente de anúncios estáticos em volume (por exemplo, 50 conceitos por lote), trabalhe a partir de um **corpus de insumos embasado** e da [biblioteca de templates de anúncios estáticos](references/static-ad-templates.md). Todo conceito deve ter rastreabilidade até material-fonte real (veja "Insumos Embasados" abaixo). Para rodar isso em cadência diária ou semanal, veja o loop daily-creative-drop em **marketing-loops**. Para apresentar um lote para aprovação do cliente ou de stakeholders, produza uma [página de revisão de criativos](references/creative-review-page.md).
+
+Para **headlines estáticas guiadas por texto**, escolha os tratamentos conforme o estágio de consciência do leitor e entregue uma especificação visual legível no celular usando [references/awareness-headlines.md](references/awareness-headlines.md). Ela complementa os templates estáticos e o sistema de ganchos; afirmações numéricas ainda precisam de evidência própria.
+
+### Modo 4: Loop de Estratégia Criativa
+Para decidir **quais anúncios vale a pena produzir antes de produzi-los**: sintetize três fontes de sinal (desempenho da conta, linguagem do cliente, orgânico externo) em conceitos ranqueados por evidência, ramifique o mix criativo conforme o estado da conta (exploração vs. escala), mantenha um roadmap com checagem de capacidade e níveis de produção, e faça uma retrospectiva mensal que alimente o próximo conjunto. O sistema completo está em [references/creative-roadmap.md](references/creative-roadmap.md); para geração de ganchos e diagnóstico do estágio do funil em qualquer modo, carregue [references/hook-system.md](references/hook-system.md).
+
+---
+
+## Insumos Embasados
+
+A maior parte da geração de anúncios por IA falha no embasamento dos insumos, não na qualidade do resultado: a geração sem embasamento produz anúncios que parecem plausíveis, baseados nos dados de treinamento, e não no que converte para esta marca. Para produção em escala (Modo 3), mantenha um corpus de insumos duradouro:
 
 ```
 inputs/
-  winning-ads/   10-20 screenshots of the highest-performing ads from the last 90 days
-  reviews/       50-100 customer reviews (Trustpilot, G2, Amazon, App Store) as .md/.txt
-  comments/      Top comments from existing ad campaigns — objections, unprompted praise, customer-raised angles
-brand/           Brand voice doc, hex codes, logo, product/screenshot assets
-outputs/         Dated batch folders (outputs/YYYY-MM-DD/)
+  winning-ads/   10-20 prints dos anúncios de melhor desempenho dos últimos 90 dias
+  reviews/       50-100 avaliações de clientes (Trustpilot, G2, Amazon, App Store) em .md/.txt
+  comments/      Principais comentários das campanhas atuais: objeções, elogios espontâneos, ângulos levantados pelos clientes
+brand/           Documento de tom de voz, códigos hex, logo, ativos de produto/screenshots
+outputs/         Pastas de lotes datadas (outputs/YYYY-MM-DD/)
 ```
 
-**Why each input matters:**
-- **Winning ads** carry the hooks, structures, and angles already proven for this brand
-- **Reviews** carry the exact language buyers use for pain, transformation, and unexpected benefits — pull copy from them verbatim rather than paraphrasing
-- **Ad comments** are the most-skipped and highest-value input: objections ("but does it work for X?") become FAQ Card ads, and unprompted praise surfaces angles you didn't write
+**Por que cada insumo importa:**
+- **Anúncios vencedores** trazem os ganchos, estruturas e ângulos já comprovados para esta marca
+- **Avaliações** trazem a linguagem exata que os compradores usam para dor, transformação e benefícios inesperados: tire o texto delas literalmente, sem parafrasear
+- **Comentários de anúncios** são o insumo mais ignorado e de maior valor: objeções ("mas funciona para X?") viram anúncios de Card de FAQ, e elogios espontâneos revelam ângulos que você não escreveu
 
-**Grounding rules:**
-- Every concept cites its source (which review, winning ad, or comment it traces to)
-- No invented claims, stats, or testimonials — ever
-- The visual direction and audience insight are claims too. A physical attribute, an included item, a dimension, or an audience preference ("the most common objection is price") comes from the product facts, reviews, or comments, or it is written as a hypothesis to test. Stage the product with what the sources say it has
-- If `inputs/winning-ads/` or `inputs/reviews/` is empty, stop and ask the user to populate it before generating. Do not generate ungrounded concepts as a fallback.
-- Inputs decay: refresh `inputs/winning-ads/` as new ads scale; refresh `inputs/reviews/` and `inputs/comments/` monthly
+**Regras de embasamento:**
+- Todo conceito cita sua fonte (qual avaliação, anúncio vencedor ou comentário o originou)
+- Nada de afirmações, estatísticas ou depoimentos inventados, nunca
+- A direção visual e o insight de público também são afirmações. Um atributo físico, um item incluso, uma dimensão ou uma preferência do público ("a objeção mais comum é o preço") vêm dos fatos do produto, das avaliações ou dos comentários, ou são escritos como hipótese a testar. Mostre o produto com o que as fontes dizem que ele tem
+- Se `inputs/winning-ads/` ou `inputs/reviews/` estiver vazio, pare e peça ao usuário para preenchê-lo antes de gerar. Não gere conceitos sem embasamento como alternativa.
+- Os insumos perdem validade: atualize `inputs/winning-ads/` conforme novos anúncios escalarem; atualize `inputs/reviews/` e `inputs/comments/` todo mês
 
 ---
 
-## Platform Specs
+## Especificações das Plataformas
 
-Platforms reject or truncate creative that exceeds these limits, so verify every piece of copy fits before delivering.
+As plataformas rejeitam ou cortam criativos que ultrapassam esses limites, então confira se cada texto cabe antes de entregar.
 
 ### Google Ads (Responsive Search Ads)
 
-| Element | Limit | Quantity |
-|---------|-------|----------|
-| Headline | 30 characters | Up to 15 |
-| Description | 90 characters | Up to 4 |
-| Display URL path | 15 characters each | 2 paths |
+| Elemento | Limite | Quantidade |
+|----------|--------|------------|
+| Headline | 30 caracteres | Até 15 |
+| Descrição | 90 caracteres | Até 4 |
+| Caminho da URL de exibição | 15 caracteres cada | 2 caminhos |
 
-**RSA rules:**
-- Headlines must make sense independently and in any combination
-- Pin headlines to positions only when necessary (reduces optimization)
-- Include at least one keyword-focused headline
-- Include at least one benefit-focused headline
-- Include at least one CTA headline
+**Regras de RSA:**
+- As headlines precisam fazer sentido sozinhas e em qualquer combinação
+- Fixe headlines em posições apenas quando necessário (reduz a otimização)
+- Inclua pelo menos uma headline focada em palavra-chave
+- Inclua pelo menos uma headline focada em benefício
+- Inclua pelo menos uma headline com CTA
 
 ### Meta Ads (Facebook/Instagram)
 
-| Element | Limit | Notes |
-|---------|-------|-------|
-| Primary text | 125 chars visible (up to 2,200) | Front-load the hook |
-| Headline | 40 characters recommended | Below the image |
-| Description | 30 characters recommended | Below headline |
-| URL display link | 40 characters | Optional |
+| Elemento | Limite | Observações |
+|----------|--------|-------------|
+| Texto principal | 125 caracteres visíveis (até 2.200) | Coloque o gancho no início |
+| Headline | 40 caracteres recomendados | Abaixo da imagem |
+| Descrição | 30 caracteres recomendados | Abaixo da headline |
+| Link de exibição da URL | 40 caracteres | Opcional |
 
 ### LinkedIn Ads
 
-| Element | Limit | Notes |
-|---------|-------|-------|
-| Intro text | 150 chars recommended (600 max) | Above the image |
-| Headline | 70 chars recommended (200 max) | Below the image |
-| Description | 100 chars recommended (300 max) | Appears in some placements |
+| Elemento | Limite | Observações |
+|----------|--------|-------------|
+| Texto introdutório | 150 caracteres recomendados (600 no máximo) | Acima da imagem |
+| Headline | 70 caracteres recomendados (200 no máximo) | Abaixo da imagem |
+| Descrição | 100 caracteres recomendados (300 no máximo) | Aparece em alguns posicionamentos |
 
 ### TikTok Ads
 
-| Element | Limit | Notes |
-|---------|-------|-------|
-| Ad text | 80 chars recommended (100 max) | Above the video |
-| Display name | 40 characters | Brand name |
+| Elemento | Limite | Observações |
+|----------|--------|-------------|
+| Texto do anúncio | 80 caracteres recomendados (100 no máximo) | Acima do vídeo |
+| Nome de exibição | 40 caracteres | Nome da marca |
 
 ### Twitter/X Ads
 
-| Element | Limit | Notes |
-|---------|-------|-------|
-| Tweet text | 280 characters | The ad copy |
-| Headline | 70 characters | Card headline |
-| Description | 200 characters | Card description |
+| Elemento | Limite | Observações |
+|----------|--------|-------------|
+| Texto do tweet | 280 caracteres | O texto do anúncio |
+| Headline | 70 caracteres | Headline do card |
+| Descrição | 200 caracteres | Descrição do card |
 
-For detailed specs and format variations, see [references/platform-specs.md](references/platform-specs.md).
-
----
-
-## Generating Ad Visuals
-
-**To decide *which format to make next*** (before briefing any specific ad), consult the Meta creative format taxonomy in [references/meta-creative-formats.md](references/meta-creative-formats.md) — a prioritized S→F catalog of ~51 formats ranked by one question: is it a *unicorn scaler* that punctures cold net-new audiences, or a *supporting cast* member that only converts mid-funnel? Leads with the persona-based Andromeda context (why creator-fronted formats top the list), S-tier callouts (founder content, partnership ads, VSL), the A-tier bench, and explicit F-tier de-prioritization (press, podcast, notes-app fake-native). Use it to pick a format and build a portfolio; the how-to-build detail lives in the static/video references below. For the account-level kill/keep/scale math once ads are live, cross-reference the `ads` skill's the **ads** skill's Meta decision system reference.
-
-**For static ad structure**, use the template library in [references/static-ad-templates.md](references/static-ad-templates.md) — layout frameworks (Us vs. Them, Stat Callout, Before/After, Founder Message, FAQ Card, Grid Static, Callout, Apology Letter, Simple Guarantee, With / Without, Signs Checklist, and more), plus visual styles (billboard, whiteboard, newspaper, vintage, meme) that restyle any template with copy slots, DTC and SaaS examples, and per-concept output format. Each template carries a **tier (S–F)** and **funnel role** (unicorn cold-scaler vs. mid-funnel supporting cast) so you reach for the right one first. Cycle through templates rather than clustering on favorites — but weight toward the S/A tiers when the goal is cold net-new reach.
-
-**For iOS-native reveal video ads** — iMessage chat reveals (scripted thread unfolds bubble-by-bubble: screenshot hook → friend asks "what app is that?" → brand + promo code reveal → end card), ChatGPT reveals (typed question → streaming answer), Apple Notes reveals (a confessional note typed live), and AirDrop reveals (an incoming share where the accept-tap is the reveal) — see [references/imessage-video-ads.md](references/imessage-video-ads.md) for surface selection, the six concept angles, script and pacing rules, production routes (Playwright + ffmpeg pipeline, code-based video), craft details that sell the illusion, and the grounding/compliance rules for dramatized conversations (strictest for fabricated AI answers).
-
-**For faceless motion-style video ads** — fully generated 15–45s concept/explainer videos (styled poster stills → image-to-video "living" motion → TTS narration → word-timed captions; roughly $3–6 and ~15 minutes per finished video) — see [references/motion-video-ads.md](references/motion-video-ads.md) for the provider-agnostic pipeline, a nine-style visual library with fill-in prompt formulas — five characterful looks (screen-print collage, flat vector explainer, papercraft diorama, pop-art comic, claymation) plus four brand-flexible token-driven styles (monoline editorial, Swiss typographic, wireglow, duotone screenprint) driven by a brand-slots contract (FIELD / INK / ACCENT / TYPE FEEL) — the motion prompt formula, and hard-earned QC gotchas (maker-hands intrusion, final-two-seconds drift, caption/label collision, TTS/whisper sound-alikes).
-
-**For creator/UGC short-form video** — a tiered format library (reaction+demo hard cuts, "no yapping" split-screen tutorials, greenscreen reactions, plus Yapper, amateur investigation, David & Goliath, authority, VSL, green-screen commentary, conversation, duet/reaction, ASMR, and street-interview formats, each with a scale-vs-support tier and mechanics) and founder / organic-vlog structures (hero's journey, math, shiny-object, niche-guide, the three-capture shooting system, and the 0.5–1s cut formula) for TikTok/Reels/Shorts growth and paid — see [references/short-form-video-specs.md](references/short-form-video-specs.md). It also carries the **vertical video production spec** that applies to *all* 9:16 video this skill makes: the cross-platform safe-zone band (720×1200 text-safe area — the most-missed constraint), the classic TikTok caption recipe (white fill + black stroke, no pill), static-caption auto-sizing, and the organic-vs-baked-music decision that affects reach. Load it before producing any vertical video.
-
-For image and video generation tools, see [references/generative-tools.md](references/generative-tools.md) for the complete guide covering:
-
-- **Image generation** — Gemini image (Nano Banana), Flux, Ideogram for static ad images
-- **Video generation** — Veo, Kling, Runway, Seedance, Higgsfield for video ads
-- **Voice & audio** — ElevenLabs, OpenAI TTS, Cartesia for voiceovers, cloning, multilingual
-- **Code-based video** — Remotion or Hyperframes for templated, data-driven video at scale
-- **Platform image specs** — Correct dimensions for every ad placement
-- **Cost comparison** — Pricing for 100+ ad variations across tools
-
-**Workflow for scaled production:**
-1. Generate hero creative with AI tools (exploratory, high-quality)
-2. Build code-based video templates (Remotion or Hyperframes) based on winning patterns
-3. Batch produce variations from data feeds
-4. Iterate — AI for new angles, templates for scale
+Para especificações detalhadas e variações de formato, veja [references/platform-specs.md](references/platform-specs.md).
 
 ---
 
-## Generating Ad Copy
+## Gerando Visuais de Anúncio
 
-### Step 1: Define Your Angles
+**Para decidir *qual formato fazer a seguir*** (antes de briefar qualquer anúncio específico), consulte a taxonomia de formatos criativos da Meta em [references/meta-creative-formats.md](references/meta-creative-formats.md): um catálogo priorizado de S→F com cerca de 51 formatos, ranqueados por uma única pergunta: é um *unicórnio de escala* que fura públicos frios novos, ou um membro do *elenco de apoio* que só converte no meio do funil? Abre com o contexto Andromeda baseado em personas (por que formatos protagonizados por criadores lideram a lista), destaques do nível S (conteúdo do fundador, anúncios de parceria, VSL), o banco do nível A e a despriorização explícita do nível F (imprensa, podcast, notes-app fake-nativo). Use-o para escolher um formato e montar um portfólio; o passo a passo de construção está nas referências de estático e vídeo abaixo. Para a matemática de pausar/manter/escalar no nível da conta quando os anúncios já estão no ar, consulte a referência do sistema de decisão da Meta na skill **ads**.
 
-Before writing individual headlines, establish 3-5 distinct **angles** — different reasons someone would click. Each angle should tap into a different motivation.
+**Para a estrutura de anúncios estáticos**, use a biblioteca de templates em [references/static-ad-templates.md](references/static-ad-templates.md): frameworks de layout (Nós vs. Eles, Destaque de Estatística, Antes/Depois, Mensagem do Fundador, Card de FAQ, Estático em Grade, Callout, Carta de Desculpas, Garantia Simples, Com / Sem, Checklist de Sinais e outros), além de estilos visuais (outdoor, quadro branco, jornal, vintage, meme) que repaginam qualquer template, com slots de copy, exemplos de DTC e SaaS e formato de saída por conceito. Cada template traz um **nível (S–F)** e um **papel no funil** (unicórnio de escala em público frio vs. elenco de apoio de meio de funil), para você começar pelo certo. Alterne entre os templates em vez de se agrupar nos favoritos, mas dê mais peso aos níveis S/A quando o objetivo for alcance novo em público frio.
 
-**Common angle categories:**
+**Para anúncios em vídeo de revelação nativa do iOS**: revelações de iMessage (uma conversa roteirizada que se desenrola balão a balão: gancho com screenshot → amigo pergunta "que app é esse?" → revelação da marca + código promocional → tela final), revelações de ChatGPT (pergunta digitada → resposta em streaming), revelações do Apple Notes (uma nota confessional digitada ao vivo) e revelações de AirDrop (um compartilhamento recebido em que o toque de aceitar é a revelação). Veja [references/imessage-video-ads.md](references/imessage-video-ads.md) para escolha de superfície, os seis ângulos de conceito, regras de roteiro e ritmo, rotas de produção (pipeline Playwright + ffmpeg, vídeo por código), detalhes de acabamento que vendem a ilusão e as regras de embasamento/compliance para conversas dramatizadas (mais rígidas para respostas de IA fabricadas).
 
-| Category | Example Angle |
-|----------|---------------|
-| Pain point | "Stop wasting time on X" |
-| Outcome | "Achieve Y in Z days" |
-| Social proof | "Join 10,000+ teams who..." |
-| Curiosity | "The X secret top companies use" |
-| Comparison | "Unlike X, we do Y" |
-| Urgency | "Limited time: get X free" |
-| Identity | "Built for [specific role/type]" |
-| Contrarian | "Why [common practice] doesn't work" |
+**Para anúncios em vídeo faceless em estilo motion**: vídeos de conceito/explicativos de 15 a 45s totalmente gerados (stills de pôster estilizados → movimento "vivo" de imagem para vídeo → narração por TTS → legendas sincronizadas por palavra; cerca de US$ 3–6 e ~15 minutos por vídeo finalizado). Veja [references/motion-video-ads.md](references/motion-video-ads.md) para o pipeline agnóstico de provedor, uma biblioteca visual de nove estilos com fórmulas de prompt de preencher (cinco visuais com personalidade: colagem em serigrafia, explicativo vetorial chapado, diorama de papel, quadrinho pop-art, claymation; mais quatro estilos flexíveis à marca, guiados por tokens: editorial monolinha, tipográfico suíço, wireglow, serigrafia duotone, conduzidos por um contrato de slots de marca: FIELD / INK / ACCENT / TYPE FEEL), a fórmula do prompt de movimento e as armadilhas de QC aprendidas na prática (intrusão de mãos do criador, deriva nos dois últimos segundos, colisão entre legenda e rótulo, palavras de som parecido em TTS/whisper).
 
-### Step 2: Generate Variations per Angle
+**Para vídeo curto de creator/UGC**: uma biblioteca de formatos em níveis (reação+demo com cortes secos, tutoriais em tela dividida "sem enrolação", reações em chroma key, além de Yapper, investigação amadora, Davi e Golias, autoridade, VSL, comentário em chroma key, conversa, dueto/reação, ASMR e entrevista de rua, cada um com nível de escala vs. apoio e mecânica) e estruturas de vlog orgânico/do fundador (jornada do herói, matemática, objeto brilhante, guia de nicho, o sistema de três capturas de gravação e a fórmula de corte de 0,5–1s) para crescimento e mídia paga em TikTok/Reels/Shorts. Veja [references/short-form-video-specs.md](references/short-form-video-specs.md). Ela traz também a **especificação de produção de vídeo vertical** que vale para *todo* vídeo 9:16 produzido por esta skill: a faixa de zona segura multiplataforma (área segura de texto de 720×1200, a restrição mais esquecida), a receita clássica de legenda do TikTok (preenchimento branco + contorno preto, sem pílula), o ajuste automático de tamanho de legenda estática e a decisão música orgânica vs. música embutida, que afeta o alcance. Carregue-a antes de produzir qualquer vídeo vertical.
 
-For each angle, generate multiple variations. Vary:
-- **Word choice** — synonyms, active vs. passive
-- **Specificity** — numbers vs. general claims
-- **Tone** — direct vs. question vs. command
-- **Structure** — short punch vs. full benefit statement
+Para ferramentas de geração de imagem e vídeo, veja [references/generative-tools.md](references/generative-tools.md), o guia completo que cobre:
 
-### Step 3: Validate Against Specs
+- **Geração de imagem**: Gemini image (Nano Banana), Flux, Ideogram para imagens de anúncios estáticos
+- **Geração de vídeo**: Veo, Kling, Runway, Seedance, Higgsfield para anúncios em vídeo
+- **Voz e áudio**: ElevenLabs, OpenAI TTS, Cartesia para locuções, clonagem, multilíngue
+- **Vídeo por código**: Remotion ou Hyperframes para vídeo com template e orientado a dados em escala
+- **Specs de imagem das plataformas**: dimensões corretas para cada posicionamento de anúncio
+- **Comparação de custos**: preços para mais de 100 variações de anúncio entre as ferramentas
 
-Before delivering, check every piece of creative against the platform's character limits. Flag anything that's over and provide a trimmed alternative.
-
-### Step 4: Organize for Upload
-
-Present creative in a structured format that maps to the ad platform's upload requirements.
+**Fluxo para produção em escala:**
+1. Gere os criativos principais com ferramentas de IA (exploratório, alta qualidade)
+2. Construa templates de vídeo por código (Remotion ou Hyperframes) com base nos padrões vencedores
+3. Produza variações em lote a partir de feeds de dados
+4. Itere: IA para ângulos novos, templates para escala
 
 ---
 
-## Iterating from Performance Data
+## Gerando Copy de Anúncio
 
-When the user provides performance data, follow this process:
+### Passo 1: Defina Seus Ângulos
 
-### Step 1: Analyze Winners
+Antes de escrever headlines individuais, estabeleça de 3 a 5 **ângulos** distintos: motivos diferentes para alguém clicar. Cada ângulo deve tocar numa motivação diferente.
 
-Look at the top-performing creative (by CTR, conversion rate, or ROAS — ask which metric matters most) and identify:
+**Categorias comuns de ângulo:**
 
-- **Winning themes** — What topics or pain points appear in top performers?
-- **Winning structures** — Questions? Statements? Commands? Numbers?
-- **Winning word patterns** — Specific words or phrases that recur?
-- **Character utilization** — Are top performers shorter or longer?
+| Categoria | Exemplo de Ângulo |
+|-----------|-------------------|
+| Dor | "Chega de perder tempo com X" |
+| Resultado | "Alcance Y em Z dias" |
+| Prova social | "Junte-se a mais de 10.000 times que..." |
+| Curiosidade | "O segredo de X que as maiores empresas usam" |
+| Comparação | "Diferente de X, nós fazemos Y" |
+| Urgência | "Por tempo limitado: leve X de graça" |
+| Identidade | "Feito para [cargo/perfil específico]" |
+| Contrário | "Por que [prática comum] não funciona" |
 
-### Step 2: Analyze Losers
+### Passo 2: Gere Variações por Ângulo
 
-Look at the worst performers and identify:
+Para cada ângulo, gere várias variações. Varie:
+- **Escolha de palavras**: sinônimos, voz ativa vs. passiva
+- **Especificidade**: números vs. afirmações gerais
+- **Tom**: direto vs. pergunta vs. comando
+- **Estrutura**: soco curto vs. declaração completa de benefício
 
-- **Themes that fall flat** — What angles aren't resonating?
-- **Common patterns in low performers** — Too generic? Too long? Wrong tone?
+### Passo 3: Valide Contra as Specs
 
-### Step 3: Generate New Variations
+Antes de entregar, confira todo criativo contra os limites de caracteres da plataforma. Sinalize o que estiver acima e ofereça uma alternativa enxuta.
 
-Create new creative that:
-- **Doubles down** on winning themes with fresh phrasing
-- **Extends** winning angles into new variations
-- **Tests** 1-2 new angles not yet explored
-- **Avoids** patterns found in underperformers
+### Passo 4: Organize para Upload
 
-### Step 4: Document the Iteration
+Apresente os criativos num formato estruturado que corresponda aos requisitos de upload da plataforma de anúncios.
 
-Track what was learned and what's being tested:
+---
+
+## Iterando a Partir de Dados de Performance
+
+Quando o usuário fornecer dados de desempenho, siga este processo:
+
+### Passo 1: Analise os Vencedores
+
+Olhe os criativos de melhor desempenho (por CTR, taxa de conversão ou ROAS; pergunte qual métrica importa mais) e identifique:
+
+- **Temas vencedores**: quais assuntos ou dores aparecem nos melhores?
+- **Estruturas vencedoras**: perguntas? Afirmações? Comandos? Números?
+- **Padrões de palavras vencedores**: palavras ou frases específicas que se repetem?
+- **Aproveitamento de caracteres**: os melhores são mais curtos ou mais longos?
+
+### Passo 2: Analise os Perdedores
+
+Olhe os piores e identifique:
+
+- **Temas que não pegam**: quais ângulos não ressoam?
+- **Padrões comuns nos de baixo desempenho**: genéricos demais? Longos demais? Tom errado?
+
+### Passo 3: Gere Novas Variações
+
+Crie criativos que:
+- **Reforcem** os temas vencedores com formulações novas
+- **Estendam** os ângulos vencedores em novas variações
+- **Testem** 1 ou 2 ângulos novos ainda não explorados
+- **Evitem** os padrões encontrados nos de baixo desempenho
+
+### Passo 4: Documente a Iteração
+
+Registre o que foi aprendido e o que está sendo testado:
 
 ```
 ## Iteration Log
-- Round: [number]
-- Date: [date]
-- Top performers: [list with metrics]
-- Winning patterns: [summary]
-- New variations: [count] headlines, [count] descriptions
-- New angles being tested: [list]
-- Angles retired: [list]
+- Round: [número]
+- Date: [data]
+- Top performers: [lista com métricas]
+- Winning patterns: [resumo]
+- New variations: [quantidade] headlines, [quantidade] descrições
+- New angles being tested: [lista]
+- Angles retired: [lista]
 ```
 
 ---
 
-## Writing Quality Standards
+## Padrões de Qualidade de Escrita
 
-### Headlines That Click
+### Headlines Que Geram Clique
 
-**Strong headlines:**
-- Specific ("Cut reporting time 75%") over vague ("Save time")
-- Benefits ("Ship code faster") over features ("CI/CD pipeline")
-- Active voice ("Automate your reports") over passive ("Reports are automated")
-- Include numbers when possible ("3x faster," "in 5 minutes," "10,000+ teams")
+**Headlines fortes:**
+- Específicas ("Reduza o tempo de relatório em 75%") em vez de vagas ("Economize tempo")
+- Benefícios ("Entregue código mais rápido") em vez de funcionalidades ("Pipeline de CI/CD")
+- Voz ativa ("Automatize seus relatórios") em vez de passiva ("Relatórios são automatizados")
+- Com números quando possível ("3x mais rápido", "em 5 minutos", "mais de 10.000 times")
 
-**Avoid:**
-- Jargon the audience won't recognize
-- Claims without specificity ("Best," "Leading," "Top")
-- All caps or excessive punctuation
-- Clickbait that the landing page can't deliver on
-- Shortened or nicknamed product names — use the exact product name the
-  brief gives, in every field of every concept, unless a short form is
-  explicitly approved
-- A reworded approved CTA — when the brief or brand supplies one, every
-  concept uses it character for character. Vary the message, visual, and
-  audience; vary the CTA only when the request asks for CTA variants
+**Evite:**
+- Jargões que o público não reconhece
+- Afirmações sem especificidade ("Melhor", "Líder", "Top")
+- Caixa alta ou pontuação excessiva
+- Clickbait que a landing page não consegue sustentar
+- Nomes de produto encurtados ou apelidados: use o nome exato do produto que o briefing traz, em todo campo de todo conceito, a menos que uma forma curta tenha sido explicitamente aprovada
+- Um CTA aprovado reescrito: quando o briefing ou a marca fornece um, todo conceito o usa caractere por caractere. Varie a mensagem, o visual e o público; varie o CTA apenas quando o pedido for por variantes de CTA
 
-### Test Hypotheses That Can Lose
+### Hipóteses de Teste Que Podem Perder
 
-When a concept ships with a test hypothesis, write one that a result can
-prove wrong. "This will resonate with renters" cannot lose; "beats the
-control on CTR among renters" can.
+Quando um conceito vai ao ar com uma hipótese de teste, escreva uma que um resultado possa refutar. "Isso vai ressoar com quem aluga" não pode perder; "supera o controle em CTR entre quem aluga" pode.
 
-- Name the metric (CTR, CVR, CPA, thumb-stop rate) and the comparison —
-  against which control or sibling concept, in which audience
-- State the expected direction, and a magnitude when a baseline exists
-  ("+15% CTR vs. Concept A")
-- The hypothesis should follow from the angle's motivation, so a win or a
-  loss teaches you something about the audience, not just the asset
+- Nomeie a métrica (CTR, CVR, CPA, taxa de thumb-stop) e a comparação: contra qual controle ou conceito irmão, em qual público
+- Diga a direção esperada e, quando houver baseline, a magnitude ("+15% de CTR vs. Conceito A")
+- A hipótese deve decorrer da motivação do ângulo, de modo que ganhar ou perder ensine algo sobre o público, e não apenas sobre a peça
 
-### No AI Tells
+### Sem Cacoetes de IA
 
-Ad copy that reads as generated looks like every other ad in the feed, and generating at volume multiplies whatever tic the first draft has. Check the whole batch.
+Copy de anúncio que parece gerada se parece com todos os outros anúncios do feed, e gerar em volume multiplica qualquer cacoete do primeiro rascunho. Confira o lote inteiro.
 
-Never write these:
-- **Contrast reveals**: "It's not X, it's Y." "Not because X. Because Y." State Y directly, with the reason.
-- **Negation lists**: "No X, no Y, no Z." Say what does happen. One plain absence ("No card required") is fine.
-- **Trailing pile-ons**: a full claim, then a comma and more restating clauses. End the sentence at the claim.
-- **Self-answered questions and colon reveals**: "The result? 3x faster." "The best part: it learns." FAQ questions and a question in the reader's own voice are fine.
-- **Stock phrases**: "Say goodbye to," "X, reimagined," "Unlock the power of," "Take it to the next level," "Here's the thing."
-- **Em dashes** in headlines, descriptions, and primary text.
+Nunca escreva isto:
+- **Revelações por contraste**: "Não é X, é Y." "Não porque X. Porque Y." Diga Y diretamente, com o motivo.
+- **Listas de negação**: "Sem X, sem Y, sem Z." Diga o que acontece. Uma ausência simples ("Sem cartão de crédito") é aceitável.
+- **Sobras no final**: uma afirmação completa, depois vírgula e mais orações repetindo o mesmo. Termine a frase na afirmação.
+- **Perguntas autorrespondidas e revelações com dois-pontos**: "O resultado? 3x mais rápido." "A melhor parte: ele aprende." Perguntas de FAQ e uma pergunta na voz do próprio leitor são aceitáveis.
+- **Frases feitas**: "Diga adeus a", "X, reinventado", "Libere o poder de", "Leve ao próximo nível", "Eis a questão."
+- **Travessões** em headlines, descrições e textos principais.
 
-Ad-specific tells:
-- **Stacked negations to fit a character limit**: "No setup. No fees. No contracts." Keep the one that matters most and use the space for a fact.
-- **Hook slop**: a generic "POV:", "Stop scrolling," "Here's what nobody tells you about X." Earn the next second with something specific to the viewer. A POV hook is fine when the situation is hyper-specific ("POV: it's 3pm and you're on your fourth coffee").
-- **CTA slop**: "Get started today," "Join thousands of happy customers." Name the action and what they get.
+Cacoetes específicos de anúncio:
+- **Negações empilhadas para caber no limite de caracteres**: "Sem setup. Sem taxas. Sem contratos." Fique com a que mais importa e use o espaço para um fato.
+- **Gancho genérico**: um "POV:", "Pare de rolar", "O que ninguém te conta sobre X" genéricos. Ganhe o segundo seguinte com algo específico para quem está assistindo. Um gancho POV serve quando a situação é hiperespecífica ("POV: são 15h e você está no quarto café").
+- **CTA genérico**: "Comece hoje mesmo", "Junte-se a milhares de clientes satisfeitos". Nomeie a ação e o que a pessoa recebe.
 
-Across a batch, vary the sentence shapes. Ten variations that all open the same way read as generated, even when each one is fine alone. For the full blacklist, use the **copywriting** skill's AI-tells reference.
+Dentro de um lote, varie o formato das frases. Dez variações que abrem do mesmo jeito parecem geradas, mesmo que cada uma seja boa sozinha. Para a lista negra completa, use a referência de cacoetes de IA da skill **copywriting**.
 
-### Descriptions That Convert
+### Descrições Que Convertem
 
-Descriptions should complement headlines, not repeat them. Use descriptions to:
-- Add proof points (numbers, testimonials, awards)
-- Handle objections ("No credit card required," "Free forever for small teams")
-- Reinforce CTAs ("Start your free trial today")
-- Add urgency when genuine ("Limited to first 500 signups")
+As descrições devem complementar as headlines, não repeti-las. Use as descrições para:
+- Acrescentar provas (números, depoimentos, prêmios)
+- Tratar objeções ("Sem cartão de crédito", "Grátis para sempre para times pequenos")
+- Reforçar CTAs ("Comece seu teste grátis hoje")
+- Acrescentar urgência quando for genuína ("Limitado aos primeiros 500 cadastros")
 
 ---
 
-## Output Formats
+## Formatos de Saída
 
-### Standard Output
+### Saída Padrão
 
-Organize by angle, with character counts:
+Organize por ângulo, com contagem de caracteres:
 
 ```
-## Angle: [Pain Point — Manual Reporting]
+## Ângulo: [Dor — Relatórios Manuais]
 
-### Headlines (30 char max)
-1. "Stop Building Reports by Hand" (29)
-2. "Automate Your Weekly Reports" (28)
-3. "Reports Done in 5 Min, Not 5 Hr" (31) <- OVER LIMIT, trimmed below
-   -> "Reports in 5 Min, Not 5 Hrs" (27)
+### Headlines (máx. 30 caracteres)
+1. "Pare de Montar Relatórios à Mão" (31) <- ACIMA DO LIMITE, cortada abaixo
+   -> "Chega de Relatório Manual" (25)
+2. "Automatize Seus Relatórios" (26)
+3. "Relatório em 5 Min, Não 5 Horas" (31) <- ACIMA DO LIMITE, cortada abaixo
+   -> "Relatório em 5 Min, Não 5 H" (27)
 
-### Descriptions (90 char max)
-1. "Marketing teams save 10+ hours/week with automated reporting. Start free." (73)
-2. "Connect your data sources once. Get automated reports forever. No code required." (80)
+### Descrições (máx. 90 caracteres)
+1. "Times de marketing economizam 10+ horas por semana com relatórios automáticos. Comece grátis." (93) <- ACIMA DO LIMITE, cortada abaixo
+   -> "Times de marketing economizam 10+ h/semana com relatórios automáticos. Comece grátis." (85)
+2. "Conecte suas fontes de dados uma vez. Receba relatórios automáticos para sempre. Sem código." (92) <- ACIMA DO LIMITE, cortada abaixo
+   -> "Conecte suas fontes de dados uma vez e receba relatórios automáticos. Sem código." (81)
 ```
 
-### Bulk CSV Output
+### Saída em CSV em Massa
 
-When generating at scale (10+ variations), offer CSV format for direct upload:
+Ao gerar em escala (10+ variações), ofereça o formato CSV para upload direto:
 
 ```csv
 headline_1,headline_2,headline_3,description_1,description_2,platform
-"Stop Manual Reporting","Automate in 5 Minutes","Join 10K+ Teams","Save 10+ hrs/week on reports. Start free.","Connect data sources once. Reports forever.","google_ads"
+"Chega de Relatório Manual","Automatize em 5 Minutos","Mais de 10 Mil Times","Economize 10+ h/semana em relatórios. Comece grátis.","Conecte as fontes uma vez. Relatórios para sempre.","google_ads"
 ```
 
-### Static Batch Output (Mode 3)
+### Saída de Lote Estático (Modo 3)
 
-For scaled static batches, save to a dated folder with an index:
+Para lotes estáticos em escala, salve numa pasta datada com um índice:
 
 ```
 outputs/YYYY-MM-DD/
-  INDEX.md        # every concept: template type + grounding source, scannable in 2 min
-  concepts/       # one .md per concept: headline, body, visual description, image prompt, grounding
-  images/         # generated images, if an image tool is configured
+  INDEX.md        # todo conceito: tipo de template + fonte de embasamento, escaneável em 2 min
+  concepts/       # um .md por conceito: headline, corpo, descrição visual, prompt de imagem, embasamento
+  images/         # imagens geradas, se houver ferramenta de imagem configurada
 ```
 
-Per-concept format is defined in [references/static-ad-templates.md](references/static-ad-templates.md). The human workflow this supports: open the folder, scan INDEX.md, pick the best 5-10 for testing — picking 5 winners from 50 concepts yields better creative than picking 5 from 10.
+O formato por conceito está definido em [references/static-ad-templates.md](references/static-ad-templates.md). O fluxo humano que isso sustenta: abra a pasta, escaneie o INDEX.md, escolha os 5-10 melhores para testar. Escolher 5 vencedores entre 50 conceitos rende criativos melhores do que escolher 5 entre 10.
 
-### Creative Review Page (client / stakeholder approval)
+### Página de Revisão de Criativos (aprovação de cliente / stakeholder)
 
-When a person who isn't you needs to review and pick — a client, a partner, a stakeholder — produce a **creative review page**: a self-contained HTML artifact that presents each concept as an in-feed platform mockup (Instagram/Facebook, with a whitelist-handle toggle), breaks carousels into a labeled frame-by-frame storyboard, lets them toggle headline/copy variations, and discloses what's grounded in real assets. It's the visual upgrade to INDEX.md — a decision made off one link instead of by reading markdown. The template ships at [assets/creative-review-template.html](assets/creative-review-template.html) (one file, no build, hostable anywhere); populate its `DATA` object from your generated concepts. Full data model, grounding rules (the disclosure block is required), and delivery in [references/creative-review-page.md](references/creative-review-page.md).
+Quando alguém que não é você precisa revisar e escolher (um cliente, um parceiro, um stakeholder), produza uma **página de revisão de criativos**: um artefato HTML autocontido que apresenta cada conceito como um mockup de plataforma no feed (Instagram/Facebook, com alternância de handle em whitelist), divide carrosséis em um storyboard quadro a quadro rotulado, permite alternar entre variações de headline/copy e informa o que está embasado em ativos reais. É a evolução visual do INDEX.md: uma decisão tomada a partir de um único link, em vez de lendo markdown. O template está em [assets/creative-review-template.html](assets/creative-review-template.html) (um arquivo, sem build, hospedável em qualquer lugar); preencha seu objeto `DATA` com os conceitos gerados. O modelo de dados completo, as regras de embasamento (o bloco de divulgação é obrigatório) e a entrega estão em [references/creative-review-page.md](references/creative-review-page.md).
 
-### Iteration Report
+### Relatório de Iteração
 
-When iterating, include a summary:
+Ao iterar, inclua um resumo:
 
 ```
-## Performance Summary
-- Analyzed: [X] headlines, [Y] descriptions
-- Top performer: "[headline]" — [metric]: [value]
-- Worst performer: "[headline]" — [metric]: [value]
-- Pattern: [observation]
+## Resumo de Performance
+- Analisados: [X] headlines, [Y] descrições
+- Melhor desempenho: "[headline]" — [métrica]: [valor]
+- Pior desempenho: "[headline]" — [métrica]: [valor]
+- Padrão: [observação]
 
-## New Creative
-[organized variations]
+## Novos Criativos
+[variações organizadas]
 
-## Recommendations
-- [What to pause, what to scale, what to test next]
+## Recomendações
+- [O que pausar, o que escalar, o que testar a seguir]
 ```
 
 ---
 
-## Batch Generation Workflow
+## Fluxo de Geração em Lote
 
-For large-scale creative production (Anthropic's growth team generates 100+ variations per cycle):
+Para produção criativa em larga escala (o time de growth da Anthropic gera mais de 100 variações por ciclo):
 
-### 1. Break into sub-tasks
-- **Headline generation** — Focused on click-through
-- **Description generation** — Focused on conversion
-- **Primary text generation** — Focused on engagement (Meta/LinkedIn)
+### 1. Divida em subtarefas
+- **Geração de headlines**: focada em taxa de clique
+- **Geração de descrições**: focada em conversão
+- **Geração de texto principal**: focada em engajamento (Meta/LinkedIn)
 
-### 2. Generate in waves
-- Wave 1: Core angles (3-5 angles, 5 variations each)
-- Wave 2: Extended variations on top 2 angles
-- Wave 3: Wild card angles (contrarian, emotional, specific)
+### 2. Gere em ondas
+- Onda 1: ângulos centrais (3-5 ângulos, 5 variações cada)
+- Onda 2: variações estendidas nos 2 melhores ângulos
+- Onda 3: ângulos coringa (contrário, emocional, específico)
 
-### 3. Quality filter
-- Remove anything over character limit
-- Remove duplicates or near-duplicates
-- Flag anything that might violate platform policies
-- Ensure headline/description combinations make sense together
-
----
-
-## Common Mistakes
-
-- **Writing headlines that only work together** — RSA headlines get combined randomly
-- **Ignoring character limits** — Platforms truncate without warning
-- **All variations sound the same** — Vary angles, not just word choice
-- **No CTA headlines** — RSAs need action-oriented headlines to drive clicks; include at least 2-3
-- **Generic descriptions** — "Learn more about our solution" wastes the slot
-- **Iterating without data** — Gut feelings are less reliable than metrics
-- **Generating without grounding** — Ungrounded concepts read like every other ad in the feed; feed the skill winning ads, reviews, and comments first
-- **Skipping the comments input** — Ad comments hold the objections and angles customers raise themselves; those usually convert best
-- **Testing too many things at once** — Change one variable per test cycle
-- **Retiring creative too early** — Allow 1,000+ impressions before judging
+### 3. Filtro de qualidade
+- Remova tudo que estiver acima do limite de caracteres
+- Remova duplicatas ou quase duplicatas
+- Sinalize o que possa violar as políticas das plataformas
+- Garanta que as combinações de headline/descrição façam sentido juntas
 
 ---
 
-## Tool Integrations
+## Erros Comuns
 
-For pulling performance data and managing campaigns, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md).
+- **Escrever headlines que só funcionam juntas**: as headlines de RSA são combinadas aleatoriamente
+- **Ignorar os limites de caracteres**: as plataformas cortam sem avisar
+- **Todas as variações soam iguais**: varie os ângulos, não só a escolha de palavras
+- **Nenhuma headline com CTA**: RSAs precisam de headlines orientadas à ação para gerar cliques; inclua pelo menos 2-3
+- **Descrições genéricas**: "Saiba mais sobre nossa solução" desperdiça o espaço
+- **Iterar sem dados**: o feeling é menos confiável do que as métricas
+- **Gerar sem embasamento**: conceitos sem embasamento parecem todos os outros anúncios do feed; alimente a skill com anúncios vencedores, avaliações e comentários primeiro
+- **Pular o insumo de comentários**: os comentários dos anúncios guardam as objeções e os ângulos que os próprios clientes levantam; costumam ser os que mais convertem
+- **Testar coisas demais ao mesmo tempo**: mude uma variável por ciclo de teste
+- **Aposentar o criativo cedo demais**: espere 1.000+ impressões antes de julgar
 
-| Platform | Pull Performance Data | Manage Campaigns | Guide |
-|----------|:---------------------:|:----------------:|-------|
+---
+
+## Integrações de Ferramentas
+
+Para puxar dados de performance e gerenciar campanhas, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md).
+
+| Plataforma | Puxar Dados de Performance | Gerenciar Campanhas | Guia |
+|------------|:--------------------------:|:-------------------:|------|
 | **Google Ads** | `google-ads campaigns list`, `google-ads reports get` | `google-ads campaigns create` | [google-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/google-ads.md) |
 | **Meta Ads** | `meta-ads insights get` | `meta-ads campaigns list` | [meta-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/meta-ads.md) |
 | **LinkedIn Ads** | `linkedin-ads analytics get` | `linkedin-ads campaigns list` | [linkedin-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/linkedin-ads.md) |
 | **TikTok Ads** | `tiktok-ads reports get` | `tiktok-ads campaigns list` | [tiktok-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tiktok-ads.md) |
 
-### Workflow: Pull Data, Analyze, Generate
+### Fluxo: Puxar Dados, Analisar, Gerar
 
 ```bash
-# 1. Pull recent ad performance
+# 1. Puxar o desempenho recente dos anúncios
 node tools/clis/google-ads.js reports get --type ad_performance --date-range last_30_days
 
-# 2. Analyze output (identify top/bottom performers)
-# 3. Feed winning patterns into this skill
-# 4. Generate new variations
-# 5. Upload to platform
+# 2. Analisar a saída (identificar melhores/piores)
+# 3. Alimentar esta skill com os padrões vencedores
+# 4. Gerar novas variações
+# 5. Subir para a plataforma
 ```
 
-**If wiring up step 1 for each platform is the obstacle**, there are three routes: the repo's ad platform CLIs (setup in [tools/SETUP.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/SETUP.md)), a reporting connector such as [Supermetrics](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md) or [Coupler](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/coupler.md), or one connection to several ad accounts through an MCP gateway such as [Composio](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/composio.md), [Cogny](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/cogny.md), or [Magister](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/magister.md). Magister is built by this repository's maintainer; say so if you name it.
+**Se o obstáculo for conectar o passo 1 em cada plataforma**, há três caminhos: as CLIs de plataformas de anúncios do repositório (configuração em [tools/SETUP.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/SETUP.md)), um conector de relatórios como [Supermetrics](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md) ou [Coupler](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/coupler.md), ou uma única conexão com várias contas de anúncios por meio de um gateway MCP como [Composio](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/composio.md), [Cogny](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/cogny.md) ou [Magister](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/magister.md). O Magister é criado pelo mantenedor deste repositório; diga isso se o citar.
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **ads**: For campaign strategy, targeting, budgets, and optimization
-- **marketing-loops**: For running static batch generation on a recurring cadence (the daily-creative-drop loop)
-- **customer-research**: For mining reviews and comments when building the grounded inputs corpus
-- **copywriting**: For landing page copy (where ad traffic lands)
-- **ab-testing**: For structuring creative tests with statistical rigor
-- **marketing-psychology**: For psychological principles behind high-performing creative
-- **copy-editing**: For polishing ad copy before launch
+- **ads**: para estratégia de campanha, segmentação, orçamentos e otimização
+- **marketing-loops**: para rodar a geração de lotes estáticos em cadência recorrente (o loop daily-creative-drop)
+- **customer-research**: para minerar avaliações e comentários ao montar o corpus de insumos embasados
+- **copywriting**: para copy de landing page (onde o tráfego dos anúncios aterrissa)
+- **ab-testing**: para estruturar testes de criativos com rigor estatístico
+- **marketing-psychology**: para os princípios psicológicos por trás dos criativos de alta performance
+- **copy-editing**: para polir a copy dos anúncios antes do lançamento
 
-**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
+**Se a biblioteca [designskills](https://github.com/zstvns/design-skills) estiver instalada**, passe o trabalho visual para ela:
 
-- **collateral-design**: For laying out static ads in the brand's visual system
-- **art-direction**: For on-brand imagery to use in ad visuals
+- **collateral-design**: para diagramar anúncios estáticos no sistema visual da marca
+- **art-direction**: para imagens alinhadas à marca a usar nos visuais dos anúncios

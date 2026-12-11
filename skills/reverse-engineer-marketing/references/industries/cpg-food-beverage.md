@@ -1,85 +1,85 @@
-# CPG and Food and Beverage: Teardown Pack
+# CPG, Alimentos e Bebidas: Pacote de Teardown
 
-Load this pack when the target makes consumer packaged goods sold mainly through retailers: grocery, convenience, drug, club, and mass stores, plus their online versions. Growth here is distribution first: winning shelf space, keeping it with sales velocity, and paying for both through trade spend and retail media.
+Carregue este pacote quando o alvo fabrica bens de consumo embalados vendidos principalmente por varejistas: supermercados, conveniência, farmácias, atacarejos e lojas de massa, além das versões online deles. O crescimento aqui é, antes de tudo, distribuição: conquistar espaço na prateleira, mantê-lo com velocidade de vendas e pagar por ambos com verba de trade e retail media.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- A store locator or "Where to buy" page, often powered by a third-party locator widget, and retailer logos on the homepage.
-- Product pages with nutrition panels, ingredients, and UPCs, but little or no checkout (or a small DTC shop next to retail).
-- Links to retailer product pages (Target, Walmart, Kroger, Whole Foods, Instacart, Amazon).
-- Job posts for "category manager", "key account manager", "broker", or "trade marketing".
-- `teardown.mjs detect <domain>` flags store locators and retailer links.
+- Um localizador de lojas ou página "Onde comprar", muitas vezes alimentado por um widget de localização de terceiros, e logos de varejistas na home.
+- Páginas de produto com tabela nutricional, ingredientes e UPCs, mas com pouco ou nenhum checkout (ou uma pequena loja DTC ao lado do varejo).
+- Links para páginas de produto em varejistas (Target, Walmart, Kroger, Whole Foods, Instacart, Amazon).
+- Vagas de "gerente de categoria", "gerente de contas-chave", "broker" ou "trade marketing".
+- `teardown.mjs detect <domain>` sinaliza localizadores de lojas e links de varejistas.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Distribution:** growth comes in steps as the brand gains new retailers, regions, and shelf placements. The "where to buy" count is the curve that matters more than web traffic.
-- **Velocity:** retailers keep products that sell per store per week. Promotions, demos, and retail media exist to lift velocity so the slot survives the next reset.
-- **Trade spend:** discounts, slotting fees, and promotional allowances paid to retailers are often the biggest marketing line. Frequent price promotions show where it goes.
-- **Retail media:** ads inside retailer sites and apps (Walmart Connect, Amazon Ads, Instacart, Kroger, Target Roundel) drive the digital shelf.
-- **Brand demand:** social, creators, sampling, and PR create the pull that makes shoppers look for the product in store. Brand search and social buzz lead new retailer wins.
+- **Distribuição:** o crescimento vem em degraus, conforme a marca conquista novos varejistas, regiões e posições de prateleira. A contagem de "onde comprar" é a curva que importa mais do que o tráfego web.
+- **Velocidade:** os varejistas mantêm os produtos que vendem por loja por semana. Promoções, degustações e retail media existem para elevar a velocidade, de modo que o espaço sobreviva ao próximo reset.
+- **Verba de trade:** descontos, taxas de slotting e abatimentos promocionais pagos aos varejistas costumam ser a maior linha de marketing. Promoções frequentes de preço mostram para onde ela vai.
+- **Retail media:** anúncios dentro de sites e apps de varejistas (Walmart Connect, Amazon Ads, Instacart, Kroger, Target Roundel) movem a prateleira digital.
+- **Demanda de marca:** social, criadores, degustação e PR criam a atração que faz o comprador procurar o produto na loja. A busca pela marca e o burburinho social antecedem novas conquistas de varejistas.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Store count over time | The store locator, and its archived captures | Distribution growth; each jump becomes a move dated to the capture |
-| ★ Retailer announcements | Press releases, LinkedIn and X posts from founders ("now in 2,000 Target stores"), trade press | Dated retailer wins, the real inflection points. Founder claims are "reported" |
-| Retailer list on the site | Homepage logos and "Where to buy" retailer list over time | Which channels they won, in what order |
-| Retail media ads | Sponsored listings on retailer sites and Instacart for their category terms | Where they pay for the digital shelf |
-| ★ Shelf resets and line reviews | Retailer category review timing in trade press, and new SKUs appearing on retailer sites | Wins usually land on a retailer's reset calendar, so distribution steps cluster at reset dates |
-| Product launches and flavors | Product pages and `teardown.mjs sitemap-growth <domain>` | Line extensions, which retailers often request for resets; dated moves |
-| ★ Retailer reviews and ratings | Ratings shown on Walmart, Target, and Amazon product pages, over time | A velocity proxy per retailer, and review sampling programs |
-| Price and promotion frequency | Retailer product pages and circulars, checked over time | How much trade spend goes to price promotions |
-| Sampling and demos | Event pages, social posts about in-store demos, sampling platforms | The in-store activation they pay for |
-| Creator and UGC programs | Social, TikTok, and creator link pages | The demand engine behind retail velocity |
-| Trade shows | Exhibitor lists at Expo West, Expo East, and the Fancy Food Show | When they pushed for distribution and to which buyers |
-| DTC shop | `teardown.mjs shopify <domain>` if on Shopify | Whether DTC is a real channel or a sampler and data source |
-| Category and broker hiring | Job posts, dated | Expansion into new channels or regions |
+| ★ Número de lojas ao longo do tempo | O localizador de lojas e suas capturas arquivadas | Crescimento da distribuição; cada salto vira um movimento datado na captura |
+| ★ Anúncios de varejistas | Press releases, posts de fundadores no LinkedIn e X ("agora em 2.000 lojas da Target"), imprensa do setor | Conquistas de varejistas datadas, os verdadeiros pontos de inflexão. Afirmações de fundadores são "relatadas" |
+| Lista de varejistas no site | Logos da home e a lista de varejistas em "Onde comprar" ao longo do tempo | Quais canais conquistaram e em que ordem |
+| Anúncios de retail media | Listagens patrocinadas em sites de varejistas e no Instacart para os termos da categoria | Onde pagam pela prateleira digital |
+| ★ Resets de prateleira e revisões de linha | O calendário de revisões de categoria dos varejistas na imprensa do setor e novos SKUs aparecendo nos sites de varejistas | As conquistas costumam cair no calendário de reset do varejista, então os degraus de distribuição se concentram nas datas de reset |
+| Lançamentos de produtos e sabores | Páginas de produto e `teardown.mjs sitemap-growth <domain>` | Extensões de linha, que os varejistas muitas vezes pedem para os resets; movimentos datados |
+| ★ Reviews e notas em varejistas | Notas exibidas nas páginas de produto da Walmart, Target e Amazon, ao longo do tempo | Um indicador de velocidade por varejista e programas de amostragem de reviews |
+| Frequência de preço e promoção | Páginas de produto e encartes de varejistas, conferidos ao longo do tempo | Quanto da verba de trade vai para promoções de preço |
+| Degustações e demonstrações | Páginas de eventos, posts sociais sobre degustações em loja, plataformas de amostragem | A ativação em loja pela qual pagam |
+| Programas de criadores e UGC | Social, TikTok e páginas de links de criadores | O motor de demanda por trás da velocidade no varejo |
+| Feiras do setor | Listas de expositores da Expo West, Expo East e Fancy Food Show | Quando investiram em distribuição e junto a quais compradores |
+| Loja DTC | `teardown.mjs shopify <domain>` se estiver na Shopify | Se o DTC é um canal real ou uma amostra e fonte de dados |
+| Contratação de categoria e brokers | Vagas, datadas | Expansão para novos canais ou regiões |
 
-## Going Inside
+## Entrando por Dentro
 
-With approval, under the user's real identity:
-- **Buy the product** at a retailer and through their DTC shop (within budget). Note packaging, on-pack offers, QR codes, and inserts. On-pack QR codes often show the loyalty or data capture play.
-- **Email capture:** subscribe and log the welcome series and coupons.
-- **Rebates and coupons:** check rebate apps and digital coupons in retailer apps for the brand.
-- Don't contact retailers' buyers or the brand's brokers pretending to be a buyer, and don't buy or move product in ways meant to distort a store's sales data.
+Com aprovação, sob a identidade real do usuário:
+- **Compre o produto** em um varejista e na loja DTC deles (dentro do orçamento). Anote embalagem, ofertas na embalagem, QR codes e encartes. QR codes na embalagem muitas vezes revelam a jogada de fidelidade ou de captura de dados.
+- **Captura de e-mail:** assine e registre a série de boas-vindas e os cupons.
+- **Reembolsos e cupons:** verifique apps de cashback e cupons digitais em apps de varejistas para a marca.
+- Não contate compradores de varejistas nem brokers da marca fingindo ser um comprador e não compre nem mova produto de modo a distorcer os dados de vendas de uma loja.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **FDA labeling rules (US):** nutrition facts, ingredient lists, allergen labeling, and claims are regulated. The FDA updated the "healthy" nutrient content claim in a final rule in December 2024, and structure-function claims on supplements need a disclaimer. Don't copy a claim without checking the current rules.
-- **FTC substantiation:** taste, sustainability, and "natural" claims need evidence. "Green" claims fall under the FTC Green Guides.
-- **Alcohol:** TTB rules govern labels and advertising in the US, the three-tier system limits direct sales, and state rules vary. Platform ad policies also restrict alcohol targeting by age and country. Check with counsel.
-- **Retailer agreements:** slotting and promotion terms are private contracts. You can see the result (price, placement), not the terms.
-- **Creator disclosure:** FTC Endorsement Guides apply to paid and gifted creator posts.
+- **Regras de rotulagem da FDA (EUA):** tabela nutricional, listas de ingredientes, rotulagem de alérgenos e alegações são regulados. A FDA atualizou a alegação de conteúdo de nutrientes "healthy" em uma regra final em dezembro de 2024, e alegações de estrutura-função em suplementos exigem um aviso. Não copie uma alegação sem conferir as regras atuais.
+- **Comprovação pela FTC:** alegações de sabor, sustentabilidade e "natural" precisam de evidência. Alegações "verdes" estão sujeitas aos Green Guides da FTC.
+- **Álcool:** as regras do TTB regulam rótulos e publicidade nos EUA, o sistema de três camadas limita vendas diretas e as regras estaduais variam. As políticas de anúncios das plataformas também restringem a segmentação de álcool por idade e país. Consulte um advogado.
+- **Contratos com varejistas:** os termos de slotting e promoção são contratos privados. Você vê o resultado (preço, posicionamento), não os termos.
+- **Divulgação de criadores:** o Endorsement Guides da FTC se aplica a posts de criadores pagos e de produto cedido.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Creator and sampling program to build pull | **influencer-marketing**, **events** |
-| Retailer launch announcements and PR | **public-relations**, **launch** |
-| Store locator and "where to buy" pages for search | **programmatic-seo**, **seo-audit** |
-| Email capture with coupons and recipes | **emails**, **lead-magnets** |
-| Social content formats that drive store visits | **social**, **video** |
-| DTC bundles and subscriptions as a sampler | **offers**, **pricing** |
+| Programa de criadores e degustação para construir atração | **influencer-marketing**, **events** |
+| Anúncios de lançamento em varejistas e PR | **public-relations**, **launch** |
+| Localizador de lojas e páginas "onde comprar" para busca | **programmatic-seo**, **seo-audit** |
+| Captura de e-mail com cupons e receitas | **emails**, **lead-magnets** |
+| Formatos de conteúdo social que levam a visitas à loja | **social**, **video** |
+| Kits e assinaturas DTC como amostra | **offers**, **pricing** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **ACV or points of distribution:** how many stores and how much of the market carries the product.
-- **Velocity:** units per store per week, by retailer.
-- **Trade spend rate:** trade spend as a share of gross sales.
-- **Retail media ROAS:** sales from retail media ads divided by their cost.
-- **Promo lift:** extra units sold during a promotion compared with the base.
-- **Repeat rate:** share of buyers who buy again, from panel or loyalty data.
-- **Brand search and social share of voice:** demand signals that lead new retailer wins.
+- **ACV ou pontos de distribuição:** quantas lojas e quanto do mercado vende o produto.
+- **Velocidade:** unidades por loja por semana, por varejista.
+- **Taxa de verba de trade:** a verba de trade como parcela das vendas brutas.
+- **ROAS de retail media:** vendas dos anúncios de retail media divididas pelo custo deles.
+- **Lift de promoção:** unidades extras vendidas durante uma promoção em comparação com a base.
+- **Taxa de recompra:** parcela de compradores que compram de novo, a partir de dados de painel ou de fidelidade.
+- **Busca pela marca e share of voice social:** sinais de demanda que antecedem novas conquistas de varejistas.

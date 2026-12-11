@@ -1,207 +1,207 @@
-# Ad Copy Templates Reference
+# Referência de templates de copy de anúncio
 
-Detailed formulas and templates for writing high-converting ad copy.
+Fórmulas e templates detalhados para escrever copy de anúncio que converte.
 
-## Contents
-- Primary Text Formulas (Problem-Agitate-Solve, Before-After-Bridge, Social Proof Lead, Feature-Benefit Bridge, Direct Response)
-- Headline Formulas (For Search Ads, For Social Ads)
-- CTA Variations (Soft CTAs, Hard CTAs, Urgency CTAs, Action-Oriented CTAs)
-- Platform-Specific Copy Guidelines (Google Search Ads, Meta Ads, LinkedIn Ads)
-- Copy Testing Priority
+## Conteúdo
+- Fórmulas de texto principal (Problema-Agitação-Solução, Antes-Depois-Ponte, Abertura com prova social, Ponte Funcionalidade-Benefício, Resposta direta)
+- Fórmulas de headline (para anúncios de busca, para anúncios sociais)
+- Variações de CTA (CTAs suaves, CTAs diretos, CTAs de urgência, CTAs orientados à ação)
+- Diretrizes de copy por plataforma (Google Search Ads, Meta Ads, LinkedIn Ads)
+- Prioridade de testes de copy
 
-## Primary Text Formulas
+## Fórmulas de texto principal
 
-### Problem-Agitate-Solve (PAS)
+### Problema-Agitação-Solução (PAS)
 
 ```
-[Problem statement]
-[Agitate the pain]
-[Introduce solution]
+[Enunciado do problema]
+[Agite a dor]
+[Apresente a solução]
 [CTA]
 ```
 
-**Example:**
-> Spending hours on manual reporting every week?
-> While you're buried in spreadsheets, your competitors are making decisions.
-> [Product] automates your reports in minutes.
-> Start your free trial →
+**Exemplo:**
+> Gastando horas em relatórios manuais toda semana?
+> Enquanto você está soterrado em planilhas, seus concorrentes estão tomando decisões.
+> O [Produto] automatiza seus relatórios em minutos.
+> Comece seu teste grátis →
 
 ---
 
-### Before-After-Bridge (BAB)
+### Antes-Depois-Ponte (BAB)
 
 ```
-[Current painful state]
-[Desired future state]
-[Your product as the bridge]
+[Estado atual doloroso]
+[Estado futuro desejado]
+[Seu produto como a ponte]
 ```
 
-**Example:**
-> Before: Chasing down approvals across email, Slack, and spreadsheets.
-> After: Every approval tracked, automated, and on time.
-> [Product] connects your tools and keeps projects moving.
+**Exemplo:**
+> Antes: correndo atrás de aprovações por e-mail, Slack e planilhas.
+> Depois: toda aprovação rastreada, automatizada e no prazo.
+> O [Produto] conecta suas ferramentas e mantém os projetos andando.
 
 ---
 
-### Social Proof Lead
+### Abertura com prova social
 
 ```
-[Impressive stat or testimonial]
-[What you do]
+[Estatística impressionante ou depoimento]
+[O que você faz]
 [CTA]
 ```
 
-**Example:**
-> "We cut our reporting time by 75%." — Sarah K., Marketing Director
-> [Product] automates the reports you hate building.
-> See how it works →
+**Exemplo:**
+> "Reduzimos o tempo de relatórios em 75%." — Sarah K., Diretora de Marketing
+> O [Produto] automatiza os relatórios que você odeia montar.
+> Veja como funciona →
 
 ---
 
-### Feature-Benefit Bridge
+### Ponte Funcionalidade-Benefício
 
 ```
-[Feature]
-[So that...]
-[Which means...]
+[Funcionalidade]
+[Para que...]
+[O que significa que...]
 ```
 
-**Example:**
-> Real-time collaboration on documents
-> So your team always works from the latest version
-> Which means no more version confusion or lost work
+**Exemplo:**
+> Colaboração em tempo real nos documentos
+> Para que seu time sempre trabalhe na versão mais recente
+> O que significa o fim da confusão de versões e do trabalho perdido
 
 ---
 
-### Direct Response
+### Resposta direta
 
 ```
-[Bold claim/outcome]
-[Proof point]
-[CTA with urgency if genuine]
+[Afirmação ousada/resultado]
+[Ponto de prova]
+[CTA com urgência, se for genuína]
 ```
 
-**Example:**
-> Cut your reporting time by 80%
-> Join 5,000+ marketing teams already using [Product]
-> Start free → First month 50% off
+**Exemplo:**
+> Reduza o tempo de relatórios em 80%
+> Junte-se a mais de 5.000 times de marketing que já usam o [Produto]
+> Comece grátis → 50% de desconto no primeiro mês
 
 ---
 
-## Headline Formulas
+## Fórmulas de headline
 
-### For Search Ads
+### Para anúncios de busca
 
-| Formula | Example |
+| Fórmula | Exemplo |
 |---------|---------|
-| [Keyword] + [Benefit] | "Project Management That Teams Actually Use" |
-| [Action] + [Outcome] | "Automate Reports \| Save 10 Hours Weekly" |
-| [Question] | "Tired of Manual Data Entry?" |
-| [Number] + [Benefit] | "500+ Teams Trust [Product] for [Outcome]" |
-| [Keyword] + [Differentiator] | "CRM Built for Small Teams" |
-| [Price/Offer] + [Keyword] | "Free Project Management \| No Credit Card" |
+| [Palavra-chave] + [Benefício] | "Gestão de projetos que o time realmente usa" |
+| [Ação] + [Resultado] | "Automatize relatórios \| Economize 10 horas por semana" |
+| [Pergunta] | "Cansado de digitar dados na mão?" |
+| [Número] + [Benefício] | "Mais de 500 times confiam no [Produto] para [Resultado]" |
+| [Palavra-chave] + [Diferencial] | "CRM feito para times pequenos" |
+| [Preço/Oferta] + [Palavra-chave] | "Gestão de projetos grátis \| Sem cartão de crédito" |
 
-### For Social Ads
+### Para anúncios sociais
 
-| Type | Example |
+| Tipo | Exemplo |
 |------|---------|
-| Outcome hook | "How we 3x'd our conversion rate" |
-| Curiosity hook | "The reporting hack no one talks about" |
-| Contrarian hook | "Why we stopped using [common tool]" |
-| Specificity hook | "The exact template we use for..." |
-| Question hook | "What if you could cut your admin time in half?" |
-| Number hook | "7 ways to improve your workflow today" |
-| Story hook | "We almost gave up. Then we found..." |
+| Gancho de resultado | "Como triplicamos nossa taxa de conversão" |
+| Gancho de curiosidade | "O hack de relatórios de que ninguém fala" |
+| Gancho contrário | "Por que paramos de usar [ferramenta comum]" |
+| Gancho de especificidade | "O template exato que usamos para..." |
+| Gancho de pergunta | "E se você pudesse cortar seu tempo administrativo pela metade?" |
+| Gancho de número | "7 formas de melhorar seu fluxo de trabalho hoje" |
+| Gancho de história | "Quase desistimos. Então encontramos..." |
 
 ---
 
-## CTA Variations
+## Variações de CTA
 
-### Soft CTAs (awareness/consideration)
+### CTAs suaves (awareness/consideração)
 
-Best for: Top of funnel, cold audiences, complex products
+Melhores para: topo de funil, públicos frios, produtos complexos
 
-- Learn More
-- See How It Works
-- Watch Demo
-- Get the Guide
-- Explore Features
-- See Examples
-- Read the Case Study
+- Saiba mais
+- Veja como funciona
+- Assista à demo
+- Baixe o guia
+- Explore as funcionalidades
+- Veja exemplos
+- Leia o case
 
-### Hard CTAs (conversion)
+### CTAs diretos (conversão)
 
-Best for: Bottom of funnel, warm audiences, clear offers
+Melhores para: fundo de funil, públicos quentes, ofertas claras
 
-- Start Free Trial
-- Get Started Free
-- Book a Demo
-- Claim Your Discount
-- Buy Now
-- Sign Up Free
-- Get Instant Access
+- Comece o teste grátis
+- Comece grátis
+- Agende uma demo
+- Garanta seu desconto
+- Compre agora
+- Cadastre-se grátis
+- Tenha acesso imediato
 
-### Urgency CTAs (use when genuine)
+### CTAs de urgência (use quando for genuína)
 
-Best for: Limited-time offers, scarcity situations
+Melhores para: ofertas por tempo limitado, situações de escassez
 
-- Limited Time: 30% Off
-- Offer Ends [Date]
-- Only X Spots Left
-- Last Chance
-- Early Bird Pricing Ends Soon
+- Tempo limitado: 30% de desconto
+- Oferta termina em [Data]
+- Restam só X vagas
+- Última chance
+- Preço de lançamento termina em breve
 
-### Action-Oriented CTAs
+### CTAs orientados à ação
 
-Best for: Active voice, clear next step
+Melhores para: voz ativa, próximo passo claro
 
-- Start Saving Time Today
-- Get Your Free Report
-- See Your Score
-- Calculate Your ROI
-- Build Your First Project
+- Comece a economizar tempo hoje
+- Receba seu relatório grátis
+- Veja sua pontuação
+- Calcule seu ROI
+- Crie seu primeiro projeto
 
 ---
 
-## Platform-Specific Copy Guidelines
+## Diretrizes de copy por plataforma
 
 ### Google Search Ads
 
-- **Headline limits:** 30 characters each (up to 15 headlines)
-- **Description limits:** 90 characters each (up to 4 descriptions)
-- Include keywords naturally
-- Use all available headline slots
-- Include numbers and stats when possible
-- Test dynamic keyword insertion
+- **Limite de headlines:** 30 caracteres cada (até 15 headlines)
+- **Limite de descrições:** 90 caracteres cada (até 4 descrições)
+- Inclua as palavras-chave de forma natural
+- Use todos os espaços de headline disponíveis
+- Inclua números e estatísticas sempre que possível
+- Teste a inserção dinâmica de palavras-chave
 
 ### Meta Ads (Facebook/Instagram)
 
-- **Primary text:** 125 characters visible (can be longer, gets truncated)
-- **Headline:** 40 characters recommended
-- Front-load the hook (first line matters most)
-- Emojis can work but test
-- Questions perform well
-- Keep image text under 20%
+- **Texto principal:** 125 caracteres visíveis (pode ser mais longo, mas é truncado)
+- **Headline:** 40 caracteres recomendados
+- Coloque o gancho na frente (a primeira linha é a que mais importa)
+- Emojis podem funcionar, mas teste
+- Perguntas funcionam bem
+- Mantenha o texto da imagem abaixo de 20%
 
 ### LinkedIn Ads
 
-- **Intro text:** 600 characters max (150 recommended)
-- **Headline:** 200 characters max (70 recommended)
-- Professional tone (but not boring)
-- Specific job outcomes resonate
-- Stats and social proof important
-- Avoid consumer-style hype
+- **Texto de introdução:** máximo de 600 caracteres (150 recomendados)
+- **Headline:** máximo de 200 caracteres (70 recomendados)
+- Tom profissional (mas não chato)
+- Resultados específicos de cargo ressoam
+- Estatísticas e prova social são importantes
+- Evite hype de estilo consumidor
 
 ---
 
-## Copy Testing Priority
+## Prioridade de testes de copy
 
-When testing ad copy, focus on these elements in order of impact:
+Ao testar copy de anúncio, foque nestes elementos em ordem de impacto:
 
-1. **Hook/angle** (biggest impact on performance)
+1. **Gancho/ângulo** (maior impacto na performance)
 2. **Headline**
-3. **Primary benefit**
+3. **Benefício principal**
 4. **CTA**
-5. **Supporting proof points**
+5. **Pontos de prova de apoio**
 
-Test one element at a time for clean data.
+Teste um elemento por vez para ter dados limpos.

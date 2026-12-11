@@ -1,14 +1,14 @@
-# Format Volatility — Which Content Formats AI Cites (and How Fast That Changes)
+# Volatilidade de formatos: que formatos de conteúdo a IA cita (e com que rapidez isso muda)
 
-Citation-*source* volatility (Reddit wiped overnight, Gemini favoring owned sites) is covered in [agent-readiness.md](agent-readiness.md). This reference covers the second volatility axis: citation-*format* — which page types AI engines retrieve and cite, and the August 2026 evidence that heavily-exploited formats get demoted.
+A volatilidade das *fontes* de citação (Reddit eliminado da noite para o dia, Gemini favorecendo sites próprios) está em [agent-readiness.md](agent-readiness.md). Esta referência cobre o segundo eixo de volatilidade: o *formato* das citações, ou seja, que tipos de página os mecanismos de IA recuperam e citam, e as evidências de agosto de 2026 de que formatos muito explorados são rebaixados.
 
-Read this before recommending comparison pages, listicles, or "best X" content for AI visibility. The advice changed materially with ChatGPT 5.6.
+Leia isto antes de recomendar páginas de comparação, listicles ou conteúdo "melhor X" para visibilidade em IA. A orientação mudou de forma material com o ChatGPT 5.6.
 
-## The ChatGPT 5.6 format shift (August 2026)
+## A virada de formatos do ChatGPT 5.6 (agosto de 2026)
 
-Data from Peec AI (shared by Tomek Rudzki via Lily Ray, Aug 2026), comparing ChatGPT retrieval behavior before and after the 5.6 launch:
+Dados da Peec AI (compartilhados por Tomek Rudzki via Lily Ray, ago/2026), comparando o comportamento de recuperação do ChatGPT antes e depois do lançamento do 5.6:
 
-**Fan-out queries** — the modifiers that declined most as a share of ChatGPT's background searches:
+**Consultas de fan-out**: os modificadores que mais perderam participação nas buscas de fundo do ChatGPT:
 
 - "vs"
 - "comparison"
@@ -16,80 +16,80 @@ Data from Peec AI (shared by Tomek Rudzki via Lily Ray, Aug 2026), comparing Cha
 - "best"
 - "reviews"
 
-At the same time: a surge in `site:` searches and modifiers like **"official"**.
+Ao mesmo tempo: um aumento nas buscas `site:` e em modificadores como **"official"**.
 
-**Citations by page type** — share of total ChatGPT citations:
+**Citações por tipo de página**: participação no total de citações do ChatGPT:
 
-| Page type | Pre-5.6 | Post-5.6 | Change |
+| Tipo de página | Pré-5.6 | Pós-5.6 | Variação |
 |---|---:|---:|---:|
-| Listicles ("Top 10 X," "8 best Y") | 15.77% | 7.80% | **−50.5%** |
-| Comparison pages ("X vs Y," alternatives) | 9.08% | 6.17% | **−32.1%** |
+| Listicles ("Top 10 X", "8 melhores Y") | 15,77% | 7,80% | **−50,5%** |
+| Páginas de comparação ("X vs Y", alternativas) | 9,08% | 6,17% | **−32,1%** |
 
-The interpretation (Lily Ray's, and it fits the fan-out data): these are exactly the two formats companies scaled for GEO over the prior 18 months, and ChatGPT adjusted retrieval to mitigate the spam. The `site:`/"official" surge points the same direction — **toward primary sources and owned domains, away from aggregator formats**.
+A interpretação (de Lily Ray, e que combina com os dados de fan-out): esses são exatamente os dois formatos que as empresas escalaram para GEO nos 18 meses anteriores, e o ChatGPT ajustou a recuperação para mitigar o spam. O aumento de `site:`/"official" aponta na mesma direção: **rumo a fontes primárias e domínios próprios, longe de formatos de agregadores**.
 
-## What this changes (and what it doesn't)
+## O que isso muda (e o que não muda)
 
-**It does NOT mean "stop making comparison pages."** Comparison and best-of content still:
+**NÃO significa "pare de fazer páginas de comparação".** O conteúdo de comparação e de "melhores" ainda:
 
-- Converts human buyers (its original job)
-- Gets cited by Google AI Overviews (which follow core rankings, not ChatGPT's retrieval)
-- Feeds Gemini and Perplexity, which haven't shown the same demotion
-- Answers real mid-funnel queries on your own site
+- Converte compradores humanos (a função original dele)
+- É citado pelo Google AI Overviews (que segue os rankings centrais, não a recuperação do ChatGPT)
+- Alimenta o Gemini e o Perplexity, que não mostraram o mesmo rebaixamento
+- Responde a consultas reais de meio de funil no seu próprio site
 
-**It DOES mean:**
+**SIGNIFICA que:**
 
-1. **Stop justifying scaled listicle/comparison production with "it wins AI citations."** On ChatGPT — the largest AI answer surface — that rationale lost half its force in one release.
-2. **The "official"/primary-source shift favors your owned pages.** Product pages, docs, pricing pages, original research — the pages only you can publish — are rising as the citable class. This compounds the Gemini finding (business-owned sites ≈ 60% of citations).
-3. **Format strategy is now per-platform.** Check which engines matter for your category before choosing formats:
+1. **Pare de justificar a produção em escala de listicles/comparações com "ele ganha citações de IA".** No ChatGPT, a maior superfície de respostas de IA, essa justificativa perdeu metade da força em um único lançamento.
+2. **A virada para "official"/fonte primária favorece as suas páginas próprias.** Páginas de produto, docs, páginas de preços, pesquisa original: as páginas que só você pode publicar estão subindo como a classe citável. Isso se soma ao achado do Gemini (sites próprios das empresas ≈ 60% das citações).
+3. **A estratégia de formato agora é por plataforma.** Confira quais mecanismos importam para a sua categoria antes de escolher os formatos:
 
-| Format | ChatGPT (post-5.6) | Google AIO | Gemini | Perplexity |
+| Formato | ChatGPT (pós-5.6) | Google AIO | Gemini | Perplexity |
 |---|---|---|---|---|
-| Listicles / best-of | Demoted | Rankings-dependent | OK | OK |
-| Comparison / vs pages | Demoted | Rankings-dependent | OK | OK |
-| Original research + data | Strong | Strong | Strong | Strong |
-| Product/docs/pricing (owned, "official") | **Rising** | Strong | **Dominant** | Strong |
-| How-to / guides | Steady | Strong | OK | Strong |
+| Listicles / melhores | Rebaixado | Depende do ranking | OK | OK |
+| Páginas de comparação / vs | Rebaixado | Depende do ranking | OK | OK |
+| Pesquisa original + dados | Forte | Forte | Forte | Forte |
+| Produto/docs/preços (próprios, "official") | **Em alta** | Forte | **Dominante** | Forte |
+| How-to / guias | Estável | Forte | OK | Forte |
 
-*(Table caveat: the demotion was measured on ChatGPT only. "OK" for Gemini/Perplexity means no demotion has been reported there — not that stability was measured. Any engine can ship its own 5.6-style shift.)*
+*(Ressalva da tabela: o rebaixamento foi medido só no ChatGPT. "OK" para Gemini/Perplexity significa que nenhum rebaixamento foi reportado ali, não que a estabilidade tenha sido medida. Qualquer mecanismo pode lançar a sua própria virada no estilo do 5.6.)*
 
-4. **Treat every number above as a dated snapshot.** Same doctrine as source volatility: these are Aug 2026 measurements of a moving system. Verify against your own citation monitoring before betting budget.
+4. **Trate todo número acima como um retrato datado.** Mesma doutrina da volatilidade de fontes: são medições de agosto de 2026 de um sistema em movimento. Verifique contra o seu próprio monitoramento de citações antes de apostar orçamento.
 
-## LinkedIn as a citation surface
+## O LinkedIn como superfície de citação
 
-LinkedIn is among the most-cited domains for professional queries, but the surface mix shifted during 2026 and differs by engine: ChatGPT moved from Pulse articles to feed posts, Perplexity and Copilot still cite articles and company pages, and Gemini barely cites LinkedIn at all. A post's first words still become its URL slug, so front-load the target phrase.
+O LinkedIn está entre os domínios mais citados em consultas profissionais, mas o mix de superfícies mudou durante 2026 e difere por mecanismo: o ChatGPT passou de artigos Pulse para posts do feed, Perplexity e Copilot ainda citam artigos e páginas de empresas, e o Gemini quase não cita o LinkedIn. As primeiras palavras de um post ainda viram o slug da URL, então coloque a frase-alvo no começo.
 
-Correction: LinkedIn's guide doesn't say Articles get ~60% of citations versus ~40% for Posts. It says articles, newsletters, and posts *combined* account for 60%. Third-party splits put Articles ahead overall (roughly 60–70% vs 25–35%), but not on ChatGPT anymore.
+Correção: o guia do LinkedIn não diz que os artigos recebem ~60% das citações contra ~40% dos posts. Ele diz que artigos, newsletters e posts *somados* respondem por 60%. Divisões de terceiros põem os artigos à frente no geral (cerca de 60–70% vs 25–35%), mas não mais no ChatGPT.
 
-Full breakdown by engine, crawler access, a `noindex` self-check, and what makes posts citable: [linkedin-ai-citations.md](linkedin-ai-citations.md).
+Detalhamento completo por mecanismo, acesso de crawlers, uma autoverificação de `noindex` e o que torna os posts citáveis: [linkedin-ai-citations.md](linkedin-ai-citations.md).
 
-## DIY diagnostic: extract ChatGPT's real fan-out queries
+## Diagnóstico DIY: extraia as consultas reais de fan-out do ChatGPT
 
-You don't need a tool to see what ChatGPT actually searches for in your niche (method circulating publicly, Aug 2026):
+Você não precisa de uma ferramenta para ver o que o ChatGPT de fato busca no seu nicho (método que circula publicamente, ago/2026):
 
-1. Run an important query for your category in ChatGPT (with search).
-2. Open DevTools → Network tab, refresh the conversation (URL id after `/c/`).
-3. Find the conversation response payload and search it for `queries`.
-4. You'll see the literal background searches ChatGPT fanned out to.
+1. Rode no ChatGPT (com busca) uma consulta importante da sua categoria.
+2. Abra o DevTools → aba Network e atualize a conversa (o id da URL depois de `/c/`).
+3. Ache o payload de resposta da conversa e procure nele por `queries`.
+4. Você verá as buscas de fundo literais para as quais o ChatGPT fez o fan-out.
 
-**Use it for:** building your query-test list from *real* fan-out behavior instead of guesses; checking whether your category's fan-outs still use "best/vs" modifiers or have shifted to `site:`/"official" patterns; finding sub-topics your content doesn't cover.
+**Use para:** montar a sua lista de consultas de teste a partir do comportamento *real* de fan-out em vez de palpites; conferir se os fan-outs da sua categoria ainda usam modificadores "best/vs" ou mudaram para padrões `site:`/"official"; achar subtemas que o seu conteúdo não cobre.
 
-**Then work backwards from the domains.** If the fan-out runs `site:` searches on third-party sources (Gartner, G2, Capterra) for your category, those profiles are your priority list, often ahead of new pages on your own site. See [positioning-and-consensus.md](positioning-and-consensus.md).
+**Depois trabalhe de trás para a frente a partir dos domínios.** Se o fan-out roda buscas `site:` em fontes de terceiros (Gartner, G2, Capterra) para a sua categoria, esses perfis são a sua lista de prioridades, muitas vezes à frente de novas páginas no seu próprio site. Veja [positioning-and-consensus.md](positioning-and-consensus.md).
 
-**Do not use it for:** auto-generating and mass-publishing an article per fan-out query. That's the exact scaled-content pattern 5.6 demoted (and Google's scaled content abuse policy names). The diagnostic is for coverage planning, not content spam.
+**Não use para:** gerar automaticamente e publicar em massa um artigo por consulta de fan-out. Esse é exatamente o padrão de conteúdo em escala que o 5.6 rebaixou (e que a política de abuso de conteúdo em escala do Google nomeia). O diagnóstico serve ao planejamento de cobertura, não a spam de conteúdo.
 
-## Measurement rigor: AI answers are non-deterministic
+## Rigor de medição: as respostas de IA são não determinísticas
 
-A single ChatGPT answer is an anecdote, not a measurement — the same prompt returns different sources run-to-run. (The statistical-rigor framing here is popularized by Initial Commit's AEO audit skill, Josh Pigford, Aug 2026; the practice stands on its own.)
+Uma única resposta do ChatGPT é uma anedota, não uma medição: o mesmo prompt devolve fontes diferentes de uma execução para a outra. (O enquadramento de rigor estatístico aqui foi popularizado pela skill de auditoria de AEO da Initial Commit, Josh Pigford, ago/2026; a prática se sustenta por si.)
 
-When auditing or monitoring:
+Ao auditar ou monitorar:
 
-- **Track prompts like keywords.** "I'm looking for the best X," "what is the best X," and "find me the best X" usually return the same brands. Collapse wording variants into one core prompt per intent, and spend the budget on repeat runs instead.
-- **Run each query 3–5 times per platform**, fresh session each time.
-- **Track mention/citation *rate*** ("cited in 3 of 5 runs"), never a yes/no from one run.
-- **Report the sample size** with every number ("40% mention rate, n=5") so future-you knows how much to trust it.
-- **Compare rates over time, not runs.** A drop from 4/5 to 3/5 is noise; a drop from 4/5 to 0/5 sustained across a month is signal.
-- Before diagnosing *why* you're not cited, split causes the way an audit should: **technical** (can't be crawled/parsed — see agent-readiness.md), **comprehension** (AI describes you inaccurately or vaguely), or **trust** (understood but not selected — see citations-vs-recommendations.md).
+- **Acompanhe prompts como palavras-chave.** "Estou procurando o melhor X", "qual é o melhor X" e "ache para mim o melhor X" normalmente devolvem as mesmas marcas. Reúna as variações de redação em um único prompt central por intenção e gaste o orçamento em execuções repetidas.
+- **Rode cada consulta de 3 a 5 vezes por plataforma**, em uma sessão nova a cada vez.
+- **Acompanhe a *taxa* de menção/citação** ("citado em 3 de 5 execuções"), nunca um sim/não de uma única execução.
+- **Reporte o tamanho da amostra** junto a cada número ("40% de taxa de menção, n=5") para que o você do futuro saiba quanto confiar.
+- **Compare taxas ao longo do tempo, não execuções.** Uma queda de 4/5 para 3/5 é ruído; uma queda de 4/5 para 0/5 sustentada ao longo de um mês é sinal.
+- Antes de diagnosticar *por que* você não é citado, separe as causas do jeito que uma auditoria deve: **técnica** (não consegue ser rastreado/analisado: veja agent-readiness.md), **compreensão** (a IA descreve você de forma imprecisa ou vaga) ou **confiança** (entendido, mas não selecionado: veja citations-vs-recommendations.md).
 
 ---
 
-*Sources, all labeled and dated: Peec AI pre/post-5.6 citation data via Tomek Rudzki and Lily Ray (Aug 2026); LinkedIn's AEO guide numbers via Chris Long (Sep 2026, platform-reported); fan-out extraction method as publicly circulated (Aug 2026); measurement-rigor framing credited to Initial Commit's AEO audit skill (Josh Pigford, Aug 2026). All snapshots of a volatile system — verify against your own monitoring.*
+*Fontes, todas rotuladas e datadas: dados de citação pré/pós-5.6 da Peec AI via Tomek Rudzki e Lily Ray (ago/2026); números do guia de AEO do LinkedIn via Chris Long (set/2026, reportados pela plataforma); método de extração de fan-out como circula publicamente (ago/2026); enquadramento de rigor de medição creditado à skill de auditoria de AEO da Initial Commit (Josh Pigford, ago/2026). Todos são retratos de um sistema volátil: verifique contra o seu próprio monitoramento.*

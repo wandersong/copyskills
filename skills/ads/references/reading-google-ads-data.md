@@ -1,20 +1,20 @@
-# Reading Google Ads Data Without False Conclusions
+# Lendo os dados do Google Ads sem chegar a conclusões falsas
 
-Load this before analyzing, auditing, or reporting on a Google Ads account, or before deciding whether to pause, keep, or scale anything in one. [audit-guardrails.md](audit-guardrails.md) covers how to *grade* what you find. This file covers how the data *misleads* you before you get that far.
+Carregue este arquivo antes de analisar, auditar ou reportar sobre uma conta do Google Ads, ou antes de decidir se deve pausar, manter ou escalar qualquer coisa nela. O [audit-guardrails.md](audit-guardrails.md) cobre como *pontuar* o que você achar. Este arquivo cobre como os dados *enganam* você antes de chegar lá.
 
-Google Ads reports are partial by design and plausible by accident. Default views omit data without saying so, resource names suggest contents they don't have, and small accounts produce numbers that look like findings. Most wrong conclusions come from not knowing that, not from bad reasoning.
+Os relatórios do Google Ads são parciais por desenho e plausíveis por acidente. As visões padrão omitem dados sem avisar, os nomes de recursos sugerem conteúdos que eles não têm e contas pequenas produzem números que parecem achados. A maioria das conclusões erradas vem de não saber disso, não de raciocínio ruim.
 
-Query patterns and API gotchas live in [google-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/google-ads.md).
+Padrões de consulta e pegadinhas da API estão em [google-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/google-ads.md).
 
-## What the data hides
+## O que os dados escondem
 
-### Search terms are a sample, not the total
+### Termos de busca são uma amostra, não o total
 
-Google withholds any query searched by too few people. On low-volume accounts, **50–65% of clicks routinely have no disclosed search term.** The visible terms are a non-random sample skewed toward common searches.
+O Google oculta qualquer busca feita por pessoas de menos. Em contas de baixo volume, **50–65% dos cliques costumam não ter termo de busca divulgado.** Os termos visíveis são uma amostra não aleatória, enviesada para buscas comuns.
 
-- Any claim about "what this campaign is buying" carries the ratio: *of the 13 clicks Google discloses, out of 33 total.*
-- Pull the report **unfiltered first**. Filtering by `clicks > 0` also drops every impression-only term, and combined with a low `LIMIT` it hides most of the picture.
-- **Nothing recovers the withheld queries.** The query is never passed to the site, so GA4, PostHog, or a CRM can show what every session *did* (joined on gclid), never what was *typed*.
+- Qualquer afirmação sobre "o que esta campanha está comprando" carrega a proporção: *dos 13 cliques que o Google divulga, de 33 no total.*
+- Puxe o relatório **sem filtros primeiro**. Filtrar por `clicks > 0` também derruba todo termo só com impressões e, combinado com um `LIMIT` baixo, esconde a maior parte do quadro.
+- **Nada recupera as buscas ocultas.** A busca nunca é repassada ao site, então GA4, PostHog ou um CRM conseguem mostrar o que cada sessão *fez* (cruzando por gclid), nunca o que foi *digitado*.
 
 ```
 disclosed clicks = SUM(clicks in the search terms report)
@@ -22,100 +22,100 @@ total clicks     = campaign clicks for the same window
 withheld         = total - disclosed
 ```
 
-### Names describe intentions, not contents
+### Nomes descrevem intenções, não conteúdos
 
-An ad group called "Competitor - Commercial" can hold entirely informational keywords. A campaign named for one theme can target another. Read the keyword list and the search terms; treat every name as a label someone typed once.
+Um grupo de anúncios chamado "Competitor - Commercial" pode conter palavras-chave inteiramente informacionais. Uma campanha com nome de um tema pode segmentar outro. Leia a lista de palavras-chave e os termos de busca; trate todo nome como uma etiqueta que alguém digitou uma vez.
 
-### "Conversions" is several things in one column
+### "Conversões" são várias coisas em uma coluna
 
-`metrics.conversions` counts actions marked primary, plus any secondary action a campaign's custom goal pulls in. `metrics.all_conversions` adds the rest. Check campaign goals as well as action settings. One campaign's conversions might mix a page-view proxy, a trial signup, and a booked demo.
+`metrics.conversions` conta as ações marcadas como primárias, mais qualquer ação secundária que a meta personalizada de uma campanha traga. `metrics.all_conversions` soma o resto. Confira as metas da campanha, além das configurações das ações. As conversões de uma campanha podem misturar um proxy de visualização de página, um cadastro de trial e uma demo agendada.
 
-- Segment by conversion action before calling anything a lead or a demo.
-- Check each action's attribution model and click window while you're there.
-- Data-driven attribution runs on low volume too, but with few conversions its individual credit assignments are soft. Don't read much into one campaign's share.
+- Segmente por ação de conversão antes de chamar qualquer coisa de lead ou de demo.
+- Confira o modelo de atribuição e a janela de clique de cada ação enquanto estiver lá.
+- A atribuição baseada em dados também funciona com baixo volume, mas, com poucas conversões, a atribuição individual de crédito é frágil. Não leia muito na parcela de uma única campanha.
 
-### One ad group can send traffic to several pages
+### Um grupo de anúncios pode mandar tráfego para várias páginas
 
-Ads carry their own final URLs, and stale pages linger in rotation long after a new landing page ships. Before concluding anything about landing page performance, check which destinations are serving and how traffic splits between them.
+Os anúncios carregam as próprias URLs finais, e páginas antigas ficam em rotação muito depois de uma nova landing page ir ao ar. Antes de concluir qualquer coisa sobre a performance de uma landing page, confira quais destinos estão sendo servidos e como o tráfego se divide entre eles.
 
-### Dates are click dates
+### As datas são datas de clique
 
-Conversions are attributed back to the originating click. A conversion recorded today can appear dated a week earlier. When a client says "we got a conversion today" and your pull says the 11th, both are right. Say "clicked on the 11th."
+As conversões são atribuídas de volta ao clique de origem. Uma conversão registrada hoje pode aparecer datada de uma semana antes. Quando um cliente diz "tivemos uma conversão hoje" e a sua extração diz dia 11, os dois estão certos. Diga "clicou no dia 11".
 
-### Identical campaign names are usually experiment arms
+### Nomes de campanha idênticos costumam ser braços de experimento
 
-Expired experiment arms inherit the base campaign's name and can keep an ENABLED status while serving nothing. Check `campaign.experiment_type` and `campaign.serving_status` before believing a duplicate exists.
+Braços de experimentos expirados herdam o nome da campanha-base e podem manter o status ENABLED sem servir nada. Confira `campaign.experiment_type` e `campaign.serving_status` antes de acreditar que existe uma duplicata.
 
-### Change history is short: 30 days with detail, 90 without
+### O histórico de alterações é curto: 30 dias com detalhe, 90 sem
 
-`change_event` (field-level before and after) covers 30 days. `change_status` covers 90 days but only says which resource changed, not what. Past that, the API has nothing. A performance shift four months ago may have no recoverable explanation, so say that instead of guessing one.
+`change_event` (antes e depois no nível do campo) cobre 30 dias. `change_status` cobre 90 dias, mas só diz qual recurso mudou, não o quê. Depois disso, a API não tem nada. Uma mudança de performance de quatro meses atrás pode não ter nenhuma explicação recuperável, então diga isso em vez de chutar uma.
 
-### Other people are changing the account
+### Outras pessoas estão mudando a conta
 
-Client staff, automated rules, scripts, and agents all leave changes. In `change_event`, `client_type` says which client made the change: `GOOGLE_ADS_WEB_CLIENT` (the UI), `GOOGLE_ADS_API`, `GOOGLE_ADS_SCRIPTS`, `GOOGLE_ADS_AUTOMATED_RULE`, `GOOGLE_ADS_BULK_UPLOAD`, `GOOGLE_ADS_RECOMMENDATIONS`, `INTERNAL_TOOL` (Google-side tooling), and others in the enum. Report the client, not a guess at who or why: an API change could be an agency tool or a script. Google Ads Editor changes aren't returned at all, so a missing edit doesn't mean nobody made one. A repeating weekday-and-time pattern under one user is a scheduled job, not a person.
+Equipe do cliente, regras automatizadas, scripts e agentes deixam alterações. Em `change_event`, `client_type` diz qual cliente fez a mudança: `GOOGLE_ADS_WEB_CLIENT` (a UI), `GOOGLE_ADS_API`, `GOOGLE_ADS_SCRIPTS`, `GOOGLE_ADS_AUTOMATED_RULE`, `GOOGLE_ADS_BULK_UPLOAD`, `GOOGLE_ADS_RECOMMENDATIONS`, `INTERNAL_TOOL` (ferramentas do lado do Google) e outros no enum. Reporte o cliente, não um palpite sobre quem ou por quê: uma mudança via API pode ser uma ferramenta de agência ou um script. As mudanças do Google Ads Editor não são devolvidas de forma alguma, então uma edição ausente não significa que ninguém a fez. Um padrão repetido de dia da semana e horário sob um mesmo usuário é um job agendado, não uma pessoa.
 
-## The window is not the picture
+## A janela não é o quadro
 
-A 30-day pull on a campaign that has run since spring is a slice of a longer series. Recent CPA can differ sharply from lifetime CPA.
+Uma extração de 30 dias de uma campanha que roda desde a primavera é um recorte de uma série mais longa. O CPA recente pode diferir bastante do CPA de toda a vida.
 
-- **Establish how long something has run** before quoting any efficiency number. Quote both recent and lifetime when they diverge.
-- **Don't pool across configuration changes.** If bids, keywords, budget, ads, or targeting changed mid-window, the period is several experiments averaged together.
-- **Bid-only changes are a special case.** They invalidate cost and volume comparisons but leave intent and audience questions readable.
-- **Bid strategies in learning are unreadable.** `primary_status = LEARNING` means don't judge performance or optimize on it. Fixing a verified break (tracking down, wrong URL) still comes first; see [audit-guardrails.md](audit-guardrails.md).
+- **Estabeleça há quanto tempo algo está rodando** antes de citar qualquer número de eficiência. Cite o recente e o de toda a vida quando divergirem.
+- **Não agrupe através de mudanças de configuração.** Se lances, palavras-chave, orçamento, anúncios ou segmentação mudaram no meio da janela, o período é vários experimentos tirados em média.
+- **Mudanças só de lance são um caso especial.** Invalidam comparações de custo e volume, mas deixam legíveis as questões de intenção e de público.
+- **Estratégias de lances em aprendizado são ilegíveis.** `primary_status = LEARNING` significa: não julgue a performance nem otimize sobre ela. Consertar uma quebra verificada (rastreamento fora do ar, URL errada) continua vindo primeiro; veja [audit-guardrails.md](audit-guardrails.md).
 
-## Small numbers
+## Números pequenos
 
-Most false findings in small accounts are sample-size errors that look like insight. Skepticism runs both ways: one conversion on one click proves no more than zero conversions on five clicks disproves.
+A maioria dos falsos achados em contas pequenas são erros de tamanho de amostra com cara de insight. O ceticismo vale nos dois sentidos: uma conversão em um clique não prova mais do que zero conversões em cinco cliques refuta.
 
-Zero conversions in N clicks only rules out conversion rates at or above (95% confidence):
+Zero conversões em N cliques só descarta taxas de conversão iguais ou acima de (95% de confiança):
 
-| Clicks | Rules out CVR ≥ | What you can say |
+| Cliques | Descarta CVR ≥ | O que dá para dizer |
 |---|---|---|
-| 5 | 45% | Nothing. Zero is the expected outcome |
-| 10 | 26% | Still nothing useful |
-| 30 | 10% | Can begin doubting a strong CVR |
-| 50 | 6% | Meaningful for high-intent search |
-| 100 | 3% | Underperforming if break-even CVR is above 3% |
+| 5 | 45% | Nada. Zero é o resultado esperado |
+| 10 | 26% | Ainda nada de útil |
+| 30 | 10% | Dá para começar a duvidar de um CVR forte |
+| 50 | 6% | Significativo para busca de alta intenção |
+| 100 | 3% | Desempenho abaixo se o CVR de equilíbrio estiver acima de 3% |
 
-Before calling spend wasted, work out what it would have to convert at to be worth keeping:
+Antes de chamar um gasto de desperdício, calcule com que taxa ele teria de converter para valer a pena mantê-lo:
 
 ```
 break-even CVR = CPC ÷ target CPA
 ```
 
-If break-even CVR is below the plausible range for that traffic, the term isn't failing, it's unmeasured. Then estimate how long a readable sample takes at current click volume. "Let it run" is only an honest answer when it comes with a date you'll actually know by. At five clicks a month, sometimes the honest answer is that you never will.
+Se o CVR de equilíbrio estiver abaixo da faixa plausível para aquele tráfego, o termo não está falhando: está sem medição. Depois estime quanto tempo leva uma amostra legível ao volume atual de cliques. "Deixe rodar" só é uma resposta honesta quando vem com uma data em que você de fato vai saber. Com cinco cliques por mês, às vezes a resposta honesta é que você nunca vai saber.
 
-## Documents describe a day; accounts move
+## Documentos descrevem um dia; as contas se movem
 
-Audits, status docs, and proposals were true when written. Every performance number in them is stale until re-pulled. The claims most likely to be repeated confidently ("zero conversions," "wasted spend," "wrong intent") are exactly the ones that change. Carry the date with the claim: *as of the audit on the 2nd*.
+Auditorias, documentos de status e propostas eram verdadeiros quando escritos. Todo número de performance neles está desatualizado até ser puxado de novo. As afirmações com mais chance de serem repetidas com confiança ("zero conversões", "verba desperdiçada", "intenção errada") são exatamente as que mudam. Leve a data junto com a afirmação: *conforme a auditoria do dia 2*.
 
-## Stating findings
+## Declarando os achados
 
-Know which of these each claim is:
+Saiba qual destes cada afirmação é:
 
-- **Verified**: pulled live this session, unfiltered, and reconciled against a total
-- **Inferred**: reasoned from verified data, could be wrong
-- **Stale**: from a document, an earlier session, or the client, with its date attached
+- **Verificada**: puxada ao vivo nesta sessão, sem filtros e conciliada com um total
+- **Inferida**: deduzida de dados verificados, pode estar errada
+- **Defasada**: vinda de um documento, de uma sessão anterior ou do cliente, com a data anexada
 
-Keep stale claims out of client-facing sentences unless they're labeled as such.
+Mantenha afirmações defasadas fora das frases voltadas ao cliente, a menos que estejam rotuladas como tais.
 
-**The test before anything reaches a client: can they disprove this in a minute with their own account access?** They have the same reports. Volunteer the limits first (the disclosed-clicks ratio, the sample size, the config changes). It costs nothing, since they'd find them anyway, and it's what makes the rest credible.
+**O teste antes de qualquer coisa chegar a um cliente: ele consegue desmentir isto em um minuto com o próprio acesso à conta?** Ele tem os mesmos relatórios. Antecipe os limites primeiro (a proporção de cliques divulgados, o tamanho da amostra, as mudanças de configuração). Não custa nada, já que ele os acharia de qualquer forma, e é o que torna o resto crível.
 
-If a claim touches a landing page, open it. Don't characterize a page from its URL, a status doc, or what the client says is on it. Calendar embeds and chat widgets load via JavaScript and won't show in a static fetch, so absence there isn't evidence.
+Se uma afirmação toca uma landing page, abra-a. Não caracterize uma página pela URL, por um documento de status ou pelo que o cliente diz que está nela. Embeds de agenda e widgets de chat carregam por JavaScript e não aparecem em uma busca estática, então a ausência ali não é evidência.
 
-When a client challenges a finding and they're right, concede the substance plainly and move on. Stacked retractions cost more credibility than the original error.
+Quando um cliente contesta um achado e tem razão, conceda a substância com clareza e siga em frente. Retratações empilhadas custam mais credibilidade que o erro original.
 
-## Conclusions that sound right
+## Conclusões que parecem certas
 
-| Sounds like | Usually |
+| Soa como | Normalmente |
 |---|---|
-| "This campaign has zero conversions" | True on the day the doc was written |
-| "The search terms are junk" | You're seeing ~40% of the clicks |
-| "That ad group is wrong-intent" | It's *named* that; the keywords say otherwise |
-| "$X wasted on those terms" | Below any readable sample size |
-| "It converted, so the term works" | One conversion on one click is noise |
-| "Performance declined in August" | Bids changed three times that month |
-| "Traffic lands on the new page" | Two ads serve; one points at the old page |
-| "It got a demo" | It got a conversion; check which action |
-| "There are duplicate campaigns" | Expired experiment arms with the base name |
-| "Nobody touched it last quarter" | Change history only covers 30 days |
+| "Esta campanha tem zero conversões" | Verdade no dia em que o documento foi escrito |
+| "Os termos de busca são lixo" | Você está vendo ~40% dos cliques |
+| "Esse grupo de anúncios é de intenção errada" | Ele é *chamado* assim; as palavras-chave dizem outra coisa |
+| "US$ X desperdiçados nesses termos" | Abaixo de qualquer tamanho de amostra legível |
+| "Converteu, então o termo funciona" | Uma conversão em um clique é ruído |
+| "A performance caiu em agosto" | Os lances mudaram três vezes naquele mês |
+| "O tráfego cai na página nova" | Dois anúncios rodam; um aponta para a página antiga |
+| "Gerou uma demo" | Gerou uma conversão; confira qual ação |
+| "Há campanhas duplicadas" | Braços de experimentos expirados com o nome-base |
+| "Ninguém mexeu no trimestre passado" | O histórico de alterações só cobre 30 dias |

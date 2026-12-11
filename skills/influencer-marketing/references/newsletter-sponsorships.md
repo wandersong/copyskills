@@ -1,76 +1,76 @@
-# Newsletter Sponsorships
+# Patrocínios de Newsletter
 
-Buying a placement in someone else's newsletter. For B2B and prosumer products it's often the cleanest creator channel: the writer has already earned the reader's attention, the audience is easy to describe, and every placement can carry its own tracked link.
+Comprar um espaço na newsletter de outra pessoa. Para produtos B2B e prosumer, costuma ser o canal de criadores mais limpo: o autor já conquistou a atenção do leitor, a audiência é fácil de descrever e cada inserção pode carregar o seu próprio link rastreado.
 
-This reference covers picking newsletters, reading past results before you book again, writing to placement specs, and tracking each send. The deal terms, disclosure rules, and brief elements in this skill's main sections apply here too.
+Esta referência cobre como escolher newsletters, ler os resultados passados antes de reservar de novo, escrever dentro das especificações do espaço e rastrear cada envio. Os termos de acordo, as regras de divulgação e os elementos do briefing das seções principais desta skill também valem aqui.
 
-## Choosing and vetting newsletters
+## Escolher e avaliar newsletters
 
-Judge a newsletter by who reads it and what earlier sponsors got. List size matters least.
+Julgue uma newsletter por quem a lê e pelo que os patrocinadores anteriores obtiveram. O tamanho da lista é o que menos importa.
 
-- **Read three recent issues.** Is the content close to your category? Do the other sponsors sell to your buyer? Do readers reply or comment?
-- **Ask for the audience breakdown:** role, seniority, company size, geography. Writers who know their readers can answer quickly.
-- **Ask for clicks per sponsor placement,** as a median across recent sends. Open rates are inflated by Apple Mail Privacy Protection, which has opened mail automatically since 2021, so treat opens as a ceiling.
-- **Ask how many sponsors renew.** Sponsors that book again are the best evidence the list converts. Ask for one to contact.
-- **Turn the price into a cost per click.** Divide the price by the median clicks, then compare it with your best channel's cost per click. The placement has to beat what the same money would buy there.
-- **Test before buying a bundle.** Run one placement, read the result, then negotiate a package with what you learned.
+- **Leia três edições recentes.** O conteúdo é próximo da sua categoria? Os outros patrocinadores vendem para o seu comprador? Os leitores respondem ou comentam?
+- **Peça a composição da audiência:** cargo, senioridade, porte da empresa, geografia. Autores que conhecem seus leitores respondem rápido.
+- **Peça os cliques por espaço patrocinado,** como mediana dos envios recentes. As taxas de abertura são infladas pelo Apple Mail Privacy Protection, que abre os e-mails automaticamente desde 2021; por isso, trate as aberturas como um teto.
+- **Pergunte quantos patrocinadores renovam.** Patrocinadores que reservam de novo são a melhor evidência de que a lista converte. Peça o contato de um deles.
+- **Transforme o preço em custo por clique.** Divida o preço pela mediana de cliques e compare com o custo por clique do seu melhor canal. O espaço precisa superar o que o mesmo dinheiro compraria lá.
+- **Teste antes de comprar um pacote.** Rode uma inserção, leia o resultado e só então negocie um pacote com o que aprendeu.
 
-Sponsorship marketplaces (for example Passionfroot, Paved, or beehiiv's ad network) make finding and booking newsletters faster. The vetting questions above still apply.
+Marketplaces de patrocínio (por exemplo, Passionfroot, Paved ou a rede de anúncios do beehiiv) tornam mais rápido encontrar e reservar newsletters. As perguntas de avaliação acima continuam valendo.
 
-## Read past results before you book again
+## Leia os resultados passados antes de reservar de novo
 
-For any newsletter you've sponsored before, read what each earlier placement did before you write the next one. Past results are the best guide to which angle to run.
+Para qualquer newsletter que você já patrocinou, leia o que cada inserção anterior gerou antes de escrever a próxima. Os resultados passados são o melhor guia sobre qual ângulo rodar.
 
-Build one row per earlier placement:
+Monte uma linha para cada inserção anterior:
 
-| Send date | Publication | Placement | Angle | Clicks | Signups | Revenue | Signup rate |
+| Data do envio | Publicação | Espaço | Ângulo | Cliques | Cadastros | Receita | Taxa de cadastro |
 |---|---|---|---|---|---|---|---|
 
-Then write a few lines under it:
+Depois escreva algumas linhas abaixo da tabela:
 
-- **Top placement by clicks or revenue.** What about its structure is worth repeating?
-- **Top placement by signup rate.** Which hook brought the right readers?
-- **Near-zero clicks.** This usually means the placement didn't go out (the issue slipped, the link broke, the ad was cut). Confirm with the newsletter before you blame the angle.
-- **Angles run on this list in the last 30 days.** Don't repeat them. Readers who saw the angle recently tune it out, and lists with overlapping readers count as the same list.
-- **The call for this placement:** the angle you're choosing and why. If you go against what the data shows, say why.
+- **Melhor inserção em cliques ou receita.** O que na estrutura dela vale repetir?
+- **Melhor inserção em taxa de cadastro.** Qual gancho trouxe os leitores certos?
+- **Cliques próximos de zero.** Em geral significa que a inserção não saiu (a edição atrasou, o link quebrou, o anúncio foi cortado). Confirme com a newsletter antes de culpar o ângulo.
+- **Ângulos rodados nessa lista nos últimos 30 dias.** Não os repita. Leitores que viram o ângulo recentemente passam a ignorá-lo, e listas com leitores em comum contam como a mesma lista.
+- **A decisão para esta inserção:** o ângulo que você está escolhendo e por quê. Se for contra o que os dados mostram, explique o motivo.
 
-The angle has to be recorded with each placement for this to work. A click count with no angle attached tells you nothing about what to write next.
+O ângulo precisa ser registrado junto a cada inserção para isso funcionar. Uma contagem de cliques sem o ângulo associado não diz nada sobre o que escrever em seguida.
 
-## Placement specs
+## Especificações do espaço
 
-These are one program's specs (Wispr Flow's). Every newsletter sets its own limits, so confirm them with the writer before drafting.
+Estas são as especificações de um programa (o do Wispr Flow). Cada newsletter define seus próprios limites, então confirme com o autor antes de redigir.
 
-| Placement | Length | Notes |
+| Espaço | Tamanho | Observações |
 |---|---|---|
-| Subject line | 45 characters or fewer | Rarely sold; usually only with a dedicated send |
-| Preheader | 50–90 characters | The preview text next to the subject |
-| Primary | 150–250 words | The main sponsor slot, and the most common |
-| Secondary | 100–125 words | A shorter slot lower in the issue |
+| Assunto (subject line) | 45 caracteres ou menos | Raramente é vendido; geralmente só com um envio dedicado |
+| Preheader | 50–90 caracteres | O texto de pré-visualização ao lado do assunto |
+| Principal | 150–250 palavras | O espaço principal de patrocinador, e o mais comum |
+| Secundário | 100–125 palavras | Um espaço menor, mais abaixo na edição |
 
-## Writing the placement
+## Escrever a inserção
 
-- **Write 2–3 variants per placement** so you and the writer have options and something to compare against later.
-- **One angle and one call to action.** A primary slot has room for one argument and one link.
-- **Match the list.** A developer newsletter gets the developer angle and proof, even if your homepage leads with something else.
-- **Use only claims you can back.** Keep a list of approved claims and proof points, and draw from it.
-- **Fit the newsletter's voice.** Many writers rewrite sponsor copy in their own voice, and those versions usually do better. Send talking points, the required lines (offer, link, disclosure), and permission to rework the rest.
-- **Disclose.** The placement needs a clear "Sponsored" or "Presented by" label; see the disclosure section of this skill.
+- **Escreva 2–3 variações por inserção** para que você e o autor tenham opções e algo para comparar depois.
+- **Um ângulo e um call to action.** Um espaço principal comporta um argumento e um link.
+- **Combine com a lista.** Uma newsletter de desenvolvedores recebe o ângulo e as provas para desenvolvedores, mesmo que a sua homepage abra com outra coisa.
+- **Use só alegações que você consegue sustentar.** Mantenha uma lista de alegações e provas aprovadas e tire dela.
+- **Encaixe na voz da newsletter.** Muitos autores reescrevem o texto do patrocinador com a própria voz, e essas versões costumam render mais. Envie os pontos-chave, as linhas obrigatórias (oferta, link, divulgação) e a permissão para retrabalhar o resto.
+- **Divulgue.** A inserção precisa de um rótulo claro de "Patrocinado" ou "Oferecido por"; veja a seção de divulgação desta skill.
 
-For the copy itself, see **copywriting**. For tightening a draft, see **copy-editing**.
+Para o texto em si, veja **copywriting**. Para lapidar um rascunho, veja **copy-editing**.
 
-## One file and one tracked link per placement
+## Um arquivo e um link rastreado por inserção
 
-- **One file per send date and placement,** for example `sponsorships/{partner}/2026-04-17-{publication}-primary.md`. Never combine two send dates in one file. Each placement needs its own link, its own checks, and its own record of who approved it.
-- **Record the angle in that file.** That's where the read-past-results step gets it later.
-- **One tracked link per placement,** even for two sends in the same week. A short link makes the copy cleaner and lets you change the destination after the issue ships. Build the UTMs with the newsletter pattern in **analytics** (UTM Patterns by Partner Type): the campaign rolls up the month, and the content value names the placement and date.
-- **Add a promo code** when the newsletter allows it. It catches readers who type the URL instead of clicking.
+- **Um arquivo por data de envio e espaço,** por exemplo `sponsorships/{partner}/2026-04-17-{publication}-primary.md`. Nunca junte duas datas de envio num único arquivo. Cada inserção precisa do próprio link, das próprias checagens e do próprio registro de quem aprovou.
+- **Registre o ângulo nesse arquivo.** É de lá que a etapa de ler resultados passados o puxa depois.
+- **Um link rastreado por inserção,** mesmo para dois envios na mesma semana. Um link curto deixa o texto mais limpo e permite mudar o destino depois que a edição for enviada. Monte as UTMs com o padrão de newsletter em **analytics** (UTM Patterns by Partner Type): a campanha consolida o mês, e o valor de content nomeia o espaço e a data.
+- **Adicione um código promocional** quando a newsletter permitir. Ele captura leitores que digitam a URL em vez de clicar.
 
-## Reporting
+## Relatórios
 
-- **Per placement:** clicks, signups, activated or paying users, revenue, cost per click, and cost per signup.
-- **Check that the clicks are people.** B2B lists can pick up clicks from corporate email-security scanners that follow every link. If clicks far outnumber analytics sessions from that link, discount them.
-- **Add a "How did you hear about us?" question** to signup. Newsletter readers often search for you later instead of clicking, and that shows up as branded search or direct (see **attribution**).
-- **Decide after 2–3 placements per newsletter:** renew, change the angle or slot, or drop it. One bad send is too little data to judge, unless it never went out.
-- **Feed the results back.** Add each placement's angle and result to the table above, so the next brief starts from it.
+- **Por inserção:** cliques, cadastros, usuários ativados ou pagantes, receita, custo por clique e custo por cadastro.
+- **Confira se os cliques são pessoas.** Listas B2B podem receber cliques de scanners corporativos de segurança de e-mail que seguem todos os links. Se os cliques superarem de longe as sessões do analytics vindas daquele link, faça um desconto.
+- **Adicione a pergunta "Como você conheceu a gente?"** ao cadastro. Leitores de newsletter muitas vezes pesquisam por você depois em vez de clicar, e isso aparece como busca de marca ou tráfego direto (veja **attribution**).
+- **Decida após 2–3 inserções por newsletter:** renovar, mudar o ângulo ou o espaço, ou abandonar. Um envio ruim é pouco dado para julgar, a menos que ele nem tenha saído.
+- **Realimente os resultados.** Adicione o ângulo e o resultado de cada inserção à tabela acima, para que o próximo briefing comece a partir dela.
 
-*Adapted from Wispr Flow's newsletter-copy and link-creator skills (MIT), published in the skills.marketing library in 2026.*
+*Adaptado das skills de newsletter-copy e link-creator do Wispr Flow (MIT), publicadas na biblioteca skills.marketing em 2026.*

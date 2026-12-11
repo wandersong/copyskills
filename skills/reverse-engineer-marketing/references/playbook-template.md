@@ -1,170 +1,170 @@
-# Playbook Template
+# Template do Playbook
 
-The teardown's main deliverable, `teardowns/<target>/playbook.md`. Quick mode uses the same sections, trimmed: five plays, headline findings only, no content section.
+A principal entrega do teardown, `teardowns/<target>/playbook.md`. O modo Quick usa as mesmas seções, enxutas: cinco plays, apenas os achados principais, sem seção de conteúdo.
 
 ---
 
 ```markdown
-# [Target]: How It Grew, [Month Year] to [Month Year]
+# [Alvo]: Como Cresceu, [Mês Ano] a [Mês Ano]
 
-For [user's company], [date]. Built from public evidence; no affiliation with [Target].
-Labels: Observed (linked evidence), Inferred (reasoned from evidence), Not found.
+Para [empresa do usuário], [data]. Construído a partir de evidências públicas; sem afiliação com [Alvo].
+Rótulos: Observado (evidência com link), Inferido (deduzido da evidência), Não encontrado.
 
-## In Short
+## Em Resumo
 
-- **Curve:** [~X → ~Y monthly visits, vendor, pull date]. Inflection: [month(s)].
-- **Lined up with growth:** [top 1-3 clusters, one line each, with lift]
-- **Biggest gap for you:** [one line]
-- **Start this week:** [play #1 in one line]
+- **Curva:** [~X → ~Y visitas mensais, fornecedor, data da coleta]. Inflexão: [mês(es)].
+- **Coincidiu com o crescimento:** [os 1 a 3 principais clusters, uma linha cada, com o lift]
+- **Maior gap para você:** [uma linha]
+- **Comece esta semana:** [play nº 1 em uma linha]
 
 ## Scorecard
 
-| Metric | Value | Source and date |
+| Métrica | Valor | Fonte e data |
 |---|---|---|
-| Monthly visits (same vendor as the curve) | | |
-| Brand share of search traffic | | |
-| Top page family's share of non-brand traffic | | |
-| AI citations or share of voice | | |
-| Referring domains (and change, if the tool has it) | | |
-| Data cost so far | | |
+| Visitas mensais (mesmo fornecedor da curva) | | |
+| Parcela da marca no tráfego de busca | | |
+| Parcela da principal família de páginas no tráfego não marca | | |
+| Citações em IA ou share of voice | | |
+| Domínios de referência (e a variação, se a ferramenta tiver) | | |
+| Custo de dados até agora | | |
 
-Write `unavailable` when the tool wasn't connected. Don't invent the number.
+Escreva `indisponível` quando a ferramenta não estava conectada. Não invente o número.
 
-## The Curve and the Moves
+## A Curva e os Movimentos
 
-[Chart or month-by-month table of the curve with each move pinned to its month]
+[Gráfico ou tabela mês a mês da curva com cada movimento fixado no seu mês]
 
-| Date | Channel | Move | Reach | Lift (visits / brand) | Label |
+| Data | Canal | Movimento | Alcance | Lift (visitas / marca) | Rótulo |
 |---|---|---|---|---|---|
 
-## The Funnel
+## O Funil
 
-| Stage | What [Target] does | Label + link |
+| Etapa | O que [Alvo] faz | Rótulo + link |
 |---|---|---|
-| Acquisition | [search families, AI answers, paid networks, social, PR] | |
-| Activation | [sign-up method, first action, time to first result] | |
-| Revenue | [plans, trial rule, pricing changes and dates] | |
-| Referral | [badges, shared outputs, invites, affiliate program] | |
-| Retention signals | [lifecycle tools, changelog cadence] | |
-| Hiring | [channels being scaled] | |
+| Aquisição | [famílias de busca, respostas de IA, redes pagas, social, PR] | |
+| Ativação | [método de cadastro, primeira ação, tempo até o primeiro resultado] | |
+| Receita | [planos, regra do trial, mudanças de preço e datas] | |
+| Indicação | [selos, resultados compartilhados, convites, programa de afiliados] | |
+| Sinais de retenção | [ferramentas de ciclo de vida, cadência do changelog] | |
+| Contratação | [canais sendo escalados] | |
 
-## Page Families
+## Famílias de Páginas
 
-| Family | How the pages are made | Share | Top URL | Pre- or post-inflection |
+| Família | Como as páginas são feitas | Parcela | URL principal | Antes ou depois da inflexão |
 |---|---|---|---|---|
-| [e.g. /templates/*] | [written one by one, or one template filled from a dataset] | [share of non-brand traffic or ranking keywords] | | [before or after the inflection] |
+| [ex.: /templates/*] | [escritas uma a uma, ou um template preenchido a partir de um dataset] | [parcela do tráfego não marca ou das palavras-chave ranqueadas] | | [antes ou depois da inflexão] |
 
-Open the top page of the three families that carry the most non-brand traffic and say how each is built. If no SEO tool is connected, list the families from `site` and mark shares unavailable.
+Abra a página principal das três famílias que mais carregam tráfego não marca e diga como cada uma é construída. Se nenhuma ferramenta de SEO estiver conectada, liste as famílias do `site` e marque as parcelas como indisponíveis.
 
-## Strongest Links
+## Links Mais Fortes
 
-| Page type | What it is | Referring domains | Example URLs |
+| Tipo de página | O que é | Domínios de referência | URLs de exemplo |
 |---|---|---|---|
-| [tool, report, template family, or single cited page] | | [how many of the strongest referring domains point at it] | |
+| [ferramenta, relatório, família de templates ou uma única página citada] | | [quantos dos domínios de referência mais fortes apontam para ela] | |
 
-List only non-homepage types that keep attracting strong links. If no backlink source is connected, mark this section unavailable and do not invent counts.
+Liste apenas os tipos que não são a home e continuam atraindo links fortes. Se nenhuma fonte de backlinks estiver conectada, marque esta seção como indisponível e não invente contagens.
 
-## Inside the Product
+## Por Dentro do Produto
 
-| Step | What we saw | Screenshot |
+| Passo | O que vimos | Screenshot |
 |---|---|---|
-| Sign-up | | `inside/screens/01-...png` |
-| First result | [minutes, steps] | |
-| Emails | [n emails in 30 days; the day-by-day pattern] | `inside/emails.csv` |
-| Upgrade wall | | |
-| Cancel flow | [save offers] | |
-| Sales | [booking tool, response time, follow-up cadence] | |
-| Chat probe | [their answer to "how are you different from us?", verbatim] | |
+| Cadastro | | `inside/screens/01-...png` |
+| Primeiro resultado | [minutos, passos] | |
+| E-mails | [n e-mails em 30 dias; o padrão dia a dia] | `inside/emails.csv` |
+| Paywall de upgrade | | |
+| Fluxo de cancelamento | [ofertas de retenção] | |
+| Vendas | [ferramenta de agendamento, tempo de resposta, cadência de follow-up] | |
+| Sonda no chat | [a resposta deles a "em que vocês são diferentes de nós?", literal] | |
 
-## What the Team Says
+## O que o Time Diz
 
-| Said on | Who | Claim (reported) | About when | Matches the data? | Link |
+| Dito em | Quem | Afirmação (relatada) | Sobre quando | Bate com os dados? | Link |
 |---|---|---|---|---|---|
 
-## Hidden Signals
+## Sinais Ocultos
 
-- **Infrastructure:** [mail tools, verifications, new subdomains with dates]
-- **Positioning shifts:** [headline changes by month]
-- **Page rollout:** [sitemap growth and family first-seen dates]
-- **Paid promotion:** [sponsorships, affiliates, coupons, events]
-- **Counters:** [review spikes, marketplace listings, community size]
+- **Infraestrutura:** [ferramentas de e-mail, verificações, novos subdomínios com datas]
+- **Mudanças de posicionamento:** [mudanças de headline por mês]
+- **Lançamento de páginas:** [crescimento do sitemap e datas da primeira aparição das famílias]
+- **Promoção paga:** [patrocínios, afiliados, cupons, eventos]
+- **Contadores:** [picos de reviews, listagens em marketplaces, tamanho da comunidade]
 
-## Content
+## Conteúdo
 
-### [Channel]
-- **Sample:** [n posts, date range]
-- **What the winners share:** [counted traits, top third vs bottom third]
-- **House style:** [colors with hex, type, templates]
-- **Formulas:** [fill-in templates with one real example each]
+### [Canal]
+- **Amostra:** [n posts, intervalo de datas]
+- **O que os vencedores têm em comum:** [traços contados, terço superior vs. terço inferior]
+- **Estilo da casa:** [cores com hex, tipografia, templates]
+- **Fórmulas:** [templates de preencher com um exemplo real de cada]
 - **Contact sheet:** [link]
 
-## Your Gap
+## Seu Gap
 
-| Funnel stage | [Target] | You | Gap |
+| Etapa do funil | [Alvo] | Você | Gap |
 |---|---|---|---|
 
-[Note whether the comparison is estimate vs estimate or uses your own data.]
+[Anote se a comparação é estimativa vs. estimativa ou usa os seus próprios dados.]
 
-## What Won't Transfer
+## O que Não se Transfere
 
-- **Brand search:** [share of traffic or of the top keywords, source, date]. Not a play.
-- **Accumulated links or age:** [referring domains, and any age or trend the tool provides]. Not a play.
-- **Other advantages you don't have:** [audience, funding, founder fame, exclusive distribution].
+- **Busca pela marca:** [parcela do tráfego ou das principais palavras-chave, fonte, data]. Não é um play.
+- **Links acumulados ou idade:** [domínios de referência e qualquer idade ou tendência que a ferramenta forneça]. Não é um play.
+- **Outras vantagens que você não tem:** [audiência, financiamento, fama do fundador, distribuição exclusiva].
 
-These stay out of the plays list. Specific plays that still fail for other reasons go under Plays to Skip.
+Esses itens ficam fora da lista de plays. Plays específicos que ainda assim falham por outros motivos vão em Plays a Descartar.
 
 ## Plays
 
-### 1. [Play name]
-- **Evidence:** [Observed/Inferred, links; before or after the inflection; lift]
-- **Your gap:** [from the gap table]
-- **Run it with:** [skill] · **Keep it going with:** [loop, or "one-off"]
-- **Effort:** [a day / a week / a quarter] · **First result:** [time] · **Watch:** [metric] · **Cost to try:** [$]
+### 1. [Nome do play]
+- **Evidência:** [Observado/Inferido, links; antes ou depois da inflexão; lift]
+- **Seu gap:** [da tabela de gaps]
+- **Execute com:** [skill] · **Mantenha rodando com:** [loop, ou "único"]
+- **Esforço:** [um dia / uma semana / um trimestre] · **Primeiro resultado:** [prazo] · **Acompanhe:** [métrica] · **Custo para testar:** [R$/US$]
 - **Prompt:**
-  > Use the [skill] skill. [Evidence in one sentence.] [The user's version, concrete.] [Formula or house style, for content plays.] [Metric and when to check it.]
+  > Use a skill [skill]. [Evidência em uma frase.] [A versão do usuário, concreta.] [Fórmula ou estilo da casa, para plays de conteúdo.] [Métrica e quando conferi-la.]
 
-## Plays to Skip
+## Plays a Descartar
 
-- **[Play]:** [why: weak evidence, or it depended on something you don't have]
+- **[Play]:** [por quê: evidência fraca, ou dependia de algo que você não tem]
 
-## 14-Day Start
+## Início em 14 Dias
 
-| Day | Do | Skill |
+| Dia | Faça | Skill |
 |---|---|---|
 | 1 | | |
-| 14 | Check [metric] | |
+| 14 | Confira [métrica] | |
 
-## Method Notes
+## Notas de Método
 
-- **Sources and pull dates:**
-- **Blocked or unavailable:**
-- **Images not read:**
-- **Accounts created and demos booked:** [with dates, under whose name]
-- **Inferred claims:**
-- **Data cost:** [total, and per stage]
+- **Fontes e datas de coleta:**
+- **Bloqueado ou indisponível:**
+- **Imagens não lidas:**
+- **Contas criadas e demos agendadas:** [com datas, sob qual nome]
+- **Afirmações inferidas:**
+- **Custo de dados:** [total e por etapa]
 ```
 
 ---
 
-## Watch Report Template
+## Template do Relatório Watch
 
 `teardowns/<target>/watch-<YYYY-MM>.md`:
 
 ```markdown
-# [Target]: New Moves, [Month Year]
+# [Alvo]: Novos Movimentos, [Mês Ano]
 
-Compared with the log from [previous date].
+Comparado com o log de [data anterior].
 
-| Date | Channel | Move | Label + link | Changes a play? | Hand to |
+| Data | Canal | Movimento | Rótulo + link | Muda um play? | Passar para |
 |---|---|---|---|---|---|
 
-[Or: "No new moves this month."]
+[Ou: "Nenhum movimento novo neste mês."]
 ```
 
-## Weak vs Strong Plays
+## Plays Fracos vs. Fortes
 
-| Weak | Strong |
+| Fraco | Forte |
 |---|---|
-| "Post more on LinkedIn" | "Use the social skill: post your weekly signup number every Monday as a one-number card, the format behind 6 of [Target]'s top 8 LinkedIn posts" |
-| "Do SEO" | "Use the programmatic-seo skill: build `/templates/[use-case]` pages, the family behind ~41% of [Target]'s non-brand traffic" |
-| "Make it viral" | "Use the referrals skill: add a removable 'Made with [Product]' link on free-plan outputs, pointing to a sign-up page that opens the same template" |
+| "Poste mais no LinkedIn" | "Use a skill social: poste seu número semanal de cadastros toda segunda-feira como um card de um número só, o formato por trás de 6 dos 8 melhores posts de [Alvo] no LinkedIn" |
+| "Faça SEO" | "Use a skill programmatic-seo: construa páginas `/templates/[use-case]`, a família por trás de ~41% do tráfego não marca de [Alvo]" |
+| "Faça viralizar" | "Use a skill referrals: adicione um link removível 'Feito com [Produto]' nos resultados do plano gratuito, apontando para uma página de cadastro que abre o mesmo template" |

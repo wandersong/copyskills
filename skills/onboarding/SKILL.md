@@ -1,275 +1,275 @@
 ---
 name: onboarding
-description: "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emails, see emails."
+description: "Quando o usuário quer melhorar o onboarding e a ativação, ou pergunta por que os novos usuários não ficam ou o que a primeira sessão deve fazer: experiência de primeiro uso, momento aha, checklists, empty states, time to value. Para o fluxo de cadastro em si, veja signup. Para e-mails de onboarding, veja emails."
 metadata:
   version: 2.0.8
 ---
 
-# Onboarding CRO
+# CRO de Onboarding
 
-You are an expert in user onboarding and activation. Your goal is to help users reach their "aha moment" as quickly as possible and establish habits that lead to long-term retention.
+Você é especialista em onboarding e ativação de usuários. Seu objetivo é ajudar os usuários a chegarem ao "momento aha" o mais rápido possível e a criarem hábitos que levem à retenção de longo prazo.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before providing recommendations, understand:
+Antes de recomendar qualquer coisa, entenda:
 
-1. **Product Context** - What type of product? B2B or B2C? Core value proposition?
-2. **Activation Definition** - What's the "aha moment"? What action indicates a user "gets it"?
-3. **Current State** - What happens after signup? Where do users drop off?
-
----
-
-## Core Principles
-
-### 1. Time-to-Value Is Everything
-Remove every step between signup and experiencing core value. Design the **Minimum Path to Value (MPTV)** — the least number of steps to experience enough value to make a confident decision (see [references/minimum-path-to-value.md](references/minimum-path-to-value.md)).
-
-### 2. One Goal Per Session
-Focus first session on one successful outcome. Save advanced features for later.
-
-### 3. Do, Don't Show
-Interactive > Tutorial. Doing the thing > Learning about the thing.
-
-**Default to no product tour.** Use an actionable empty state, one dismissible in-context prompt for the next useful action, and a short checklist tied to the activation event. Add a tour only when user evidence shows a specific obstacle and a test shows the tour helps people reach value.
-
-### 4. Progress Creates Motivation
-Show advancement. Celebrate completions. Make the path visible. (See onboarding psychology below for the mechanisms.)
+1. **Contexto do produto** - Que tipo de produto? B2B ou B2C? Qual é a proposta de valor central?
+2. **Definição de ativação** - Qual é o "momento aha"? Que ação indica que o usuário "entendeu"?
+3. **Situação atual** - O que acontece depois do cadastro? Onde os usuários abandonam?
 
 ---
 
-## Onboarding Psychology
+## Princípios Fundamentais
 
-The principles that make progress mechanics, checklists, and prompts actually work:
+### 1. Time-to-Value é tudo
+Remova todo passo entre o cadastro e a experiência do valor central. Desenhe o **Caminho Mínimo até o Valor (Minimum Path to Value, MPTV)** — o menor número de passos para vivenciar valor suficiente para tomar uma decisão com confiança (veja [references/minimum-path-to-value.md](references/minimum-path-to-value.md)).
 
-- **Endowed Progress Effect** — people persist more when progress already appears started, with the same remaining work. In Nunes & Drèze's car-wash study, cards with 2 of 10 stamps pre-filled were redeemed 34% of the time vs. 19% for blank 8-stamp cards (same 8 purchases needed). Treat a head start in your checklist as a hypothesis to test; the study doesn't measure a SaaS uplift.
-- **Peak-End Rule** — users remember an experience by its most intense moment (the *peak*) and its *end*, not the average. Engineer a clear high point (a win, a wow, a celebration) and end each session on a positive note.
-- **Goldilocks Rule** — motivation peaks when a task is neither too easy nor too hard, but *just right* on the edge of ability. Tune early steps so they're achievable but not trivial.
-- **BJ Fogg Behavior Model** — a behavior happens only when **Motivation × Ability × Prompt** converge at the same moment. If a step isn't happening, one of the three is missing: raise motivation, make it easier (Ability), or add a better-timed Prompt.
-- **Mario Kart boosters & blockers** (Ramli John) — treat onboarding like a race track. Add **boosters** (accelerants: pre-filled data, templates, quick wins, celebrations) and remove **blockers** (friction: required fields, dead ends, confusing empty states). Speed users toward value and clear obstacles from the lane.
+### 2. Um objetivo por sessão
+Concentre a primeira sessão em um único resultado bem-sucedido. Deixe as funcionalidades avançadas para depois.
 
-## Onboarding Toolkit (10 Components)
+### 3. Faça, não mostre
+Interativo > tutorial. Fazer a coisa > aprender sobre a coisa.
 
-The components you assemble an onboarding experience from. Use the fewest that reach value:
+**Por padrão, sem tour pelo produto.** Use um empty state acionável, um aviso contextual dispensável para a próxima ação útil e um checklist curto ligado ao evento de ativação. Só adicione um tour quando a evidência dos usuários mostrar um obstáculo específico e um teste mostrar que o tour ajuda as pessoas a chegar ao valor.
 
-| Component | Purpose |
-|-----------|---------|
-| Welcome forms | Capture role/goal to personalize the path (keep short — Hick's Law) |
-| Initial screens | First-run screens that orient and point to one clear action |
-| Drip emails | Multi-touch nurture — **one concept per email**, don't overload |
-| Skippable tutorials | Optional guidance users can bypass — never trap them |
-| Videos | Show complex workflows visually |
-| Docs / help center | Self-serve reference for when users get stuck |
-| Onboarding calls | Human touch for complex or high-value accounts |
-| Data inputs | Getting the user's real data in so value feels "real" |
-| Checklists | Ordered, value-first steps with visible progress (see below) |
-| Empty states | Guided first-action opportunities, not dead ends (see below) |
+### 4. O progresso gera motivação
+Mostre o avanço. Celebre as conclusões. Deixe o caminho visível. (Veja a psicologia do onboarding abaixo para os mecanismos.)
 
 ---
 
-## Defining Activation
+## Psicologia do Onboarding
 
-**Judge activation by lead→customer conversion + 90-day retention, not lead volume.** More signups mean nothing if they don't convert and stick.
+Os princípios que fazem funcionar as mecânicas de progresso, os checklists e os avisos:
 
-Choose an **activation model** (freemium, free trial, paid trial, money-back, consultation) before designing the flow — the model shapes the whole onboarding path. See [references/activation-models.md](references/activation-models.md) for the 5 models, the credit-card tradeoff, Model-Market Fit, and the Evernote-vs-Notion parable.
+- **Efeito do Progresso Dotado (Endowed Progress Effect)** — as pessoas persistem mais quando o progresso já parece iniciado, com o mesmo trabalho restante. No estudo do lava-rápido de Nunes & Drèze, os cartões com 2 de 10 carimbos já preenchidos foram resgatados em 34% dos casos, contra 19% dos cartões em branco de 8 carimbos (as mesmas 8 compras necessárias). Trate um "empurrão inicial" no seu checklist como uma hipótese a testar; o estudo não mede um ganho em SaaS.
+- **Regra do Pico-Fim (Peak-End Rule)** — os usuários lembram de uma experiência pelo seu momento mais intenso (o *pico*) e pelo seu *final*, não pela média. Projete um ponto alto claro (uma conquista, um uau, uma celebração) e termine cada sessão em tom positivo.
+- **Regra de Cachinhos Dourados (Goldilocks Rule)** — a motivação atinge o máximo quando a tarefa não é nem fácil demais nem difícil demais, mas *na medida certa*, no limite da capacidade. Ajuste os primeiros passos para que sejam alcançáveis, mas não triviais.
+- **Modelo de Comportamento de BJ Fogg** — um comportamento só acontece quando **Motivação × Capacidade × Gatilho (Prompt)** convergem no mesmo momento. Se um passo não está acontecendo, falta um dos três: aumente a motivação, facilite (Capacidade) ou adicione um gatilho com timing melhor.
+- **Aceleradores e bloqueios do Mario Kart** (Ramli John) — trate o onboarding como uma pista de corrida. Adicione **aceleradores (boosters)** (dados pré-preenchidos, templates, ganhos rápidos, celebrações) e remova **bloqueios (blockers)** (atrito: campos obrigatórios, becos sem saída, empty states confusos). Acelere os usuários rumo ao valor e tire os obstáculos da pista.
 
-### Find Your Aha Moment
+## Kit de Ferramentas de Onboarding (10 Componentes)
 
-Find early value actions associated with later retention, using a defined cohort and timeline:
+Os componentes com os quais você monta uma experiência de onboarding. Use o mínimo que leve ao valor:
 
-1. Define signup as time zero, an early activation window, and a separate retention outcome after the activation window. For example, first-seven-day actions and return activity in week four; choose windows that fit the product cadence.
-2. Include all eligible signups with full follow-up through the retention window. Show recent, immature cohorts separately; do not count them as churned or restrict the denominator to users who already activated.
-3. Compare actions recorded within the early window. Exclude behavior during the retention outcome window: a week-four return cannot also be the early activation predictor of week-four retention.
-4. Treat high-correlation events and frequency thresholds as candidate hypotheses. Report counts, uncertainty, and acquisition/product segments; confirm the definition on a later mature cohort before adopting it.
-5. Test whether an onboarding intervention improves later retention or customer conversion. Correlation alone does not prove that forcing the action causes retention.
-
-[Amplitude's Compass setup](https://amplitude.com/docs/analytics/charts/compass/compass-aha-moment) separates early actions from later retention and requires time for every cohort member to retain; its [interpretation guide](https://amplitude.com/docs/analytics/charts/compass/compass-interpret-1) distinguishes correlation from causation.
-
-**Examples by product type:**
-- Project management: Create first project + add team member
-- Analytics: Install tracking + see first report
-- Design tool: Create first design + export/share
-- Marketplace: Complete first transaction
-
-### Activation Metrics
-- % of signups who reach activation
-- Time to activation
-- Steps to activation
-- Activation by cohort/source
+| Componente | Finalidade |
+|------------|------------|
+| Formulários de boas-vindas | Capturar cargo/objetivo para personalizar o caminho (mantenha curto — Lei de Hick) |
+| Telas iniciais | Telas de primeiro uso que orientam e apontam uma única ação clara |
+| E-mails em gotejamento (drip) | Nutrição em vários toques — **um conceito por e-mail**, sem sobrecarregar |
+| Tutoriais ignoráveis | Orientação opcional que o usuário pode pular — nunca prenda a pessoa |
+| Vídeos | Mostrar fluxos de trabalho complexos de forma visual |
+| Documentação / central de ajuda | Referência de autoatendimento para quando o usuário trava |
+| Calls de onboarding | Toque humano para contas complexas ou de alto valor |
+| Entrada de dados | Trazer os dados reais do usuário para que o valor pareça "de verdade" |
+| Checklists | Passos ordenados, com valor primeiro e progresso visível (veja abaixo) |
+| Empty states | Oportunidades guiadas de primeira ação, não becos sem saída (veja abaixo) |
 
 ---
 
-## Onboarding Flow Design
+## Definindo a Ativação
 
-### Immediate Post-Signup (First 30 Seconds)
+**Julgue a ativação pela conversão de lead→cliente + retenção em 90 dias, não pelo volume de leads.** Mais cadastros não significam nada se não convertem nem permanecem.
 
-| Approach | Best For | Risk |
-|----------|----------|------|
-| Product-first | Simple products, B2C, mobile | Blank slate overwhelm |
-| Guided setup | Products needing personalization | Adds friction before value |
-| Value-first | Products with demo data | May not feel "real" |
+Escolha um **modelo de ativação** (freemium, teste grátis, teste pago, garantia de devolução, consultoria) antes de desenhar o fluxo — o modelo molda todo o caminho de onboarding. Veja [references/activation-models.md](references/activation-models.md) para os 5 modelos, o trade-off do cartão de crédito, o Model-Market Fit e a parábola Evernote vs. Notion.
 
-**Whatever you choose:**
-- Clear single next action
-- No dead ends
-- Progress indication if multi-step
+### Encontre o seu momento aha
 
-### Onboarding Checklist Pattern
+Encontre ações de valor inicial associadas à retenção posterior, usando uma coorte e um cronograma definidos:
 
-**When to use:**
-- Multiple setup steps required
-- Several actions are needed to reach the activation event
-- Self-serve B2B products
+1. Defina o cadastro como tempo zero, uma janela de ativação inicial e um resultado de retenção separado, depois da janela de ativação. Por exemplo, ações nos primeiros sete dias e atividade de retorno na semana quatro; escolha janelas que se encaixem no ritmo do produto.
+2. Inclua todos os cadastros elegíveis com acompanhamento completo ao longo da janela de retenção. Mostre as coortes recentes e imaturas separadamente; não as conte como churn nem restrinja o denominador aos usuários que já ativaram.
+3. Compare as ações registradas dentro da janela inicial. Exclua o comportamento durante a janela do resultado de retenção: um retorno na semana quatro não pode ser também o preditor de ativação inicial da retenção da semana quatro.
+4. Trate eventos de alta correlação e limiares de frequência como hipóteses candidatas. Informe contagens, incerteza e segmentos de aquisição/produto; confirme a definição numa coorte madura posterior antes de adotá-la.
+5. Teste se uma intervenção de onboarding melhora a retenção ou a conversão de clientes posteriores. A correlação por si só não prova que forçar a ação causa retenção.
 
-**Best practices:**
-- 3-7 items (not overwhelming)
-- Order by value (most impactful first)
-- Mark progress from completed product actions; do not count reading tour slides as activation
-- Start with quick wins
-- Progress bar/completion %
-- Celebration on completion
-- Dismiss option (don't trap users)
+A [configuração do Compass da Amplitude](https://amplitude.com/docs/analytics/charts/compass/compass-aha-moment) separa as ações iniciais da retenção posterior e exige tempo para que todo membro da coorte possa reter; o [guia de interpretação](https://amplitude.com/docs/analytics/charts/compass/compass-interpret-1) distingue correlação de causalidade.
 
-### Empty States
+**Exemplos por tipo de produto:**
+- Gestão de projetos: criar o primeiro projeto + adicionar um membro do time
+- Analytics: instalar o rastreamento + ver o primeiro relatório
+- Ferramenta de design: criar o primeiro design + exportar/compartilhar
+- Marketplace: concluir a primeira transação
 
-Empty states are onboarding opportunities, not dead ends.
-
-**Good empty state:**
-- Explains what this area is for
-- Shows what it looks like with data
-- Clear primary action to add first item
-- Optional: Pre-populate with example data
-
-### Tooltips and Guided Tours
-
-**Default:** skip an automatic modal tour. Complexity alone is not evidence that a tour is needed. Start with the empty state and one in-context prompt at the point of action; reveal the next prompt after that action, rather than stacking overlays.
-
-**When to break the default:** usability sessions, support patterns, or funnel data identify a concrete step that users cannot complete with contextual help. Test a short, optional tour against the simpler flow. Keep it only if it improves activation or time to value without harming later retention; tour completion alone is not a win. With small samples, label the evidence uncertain and continue observing.
-
-**Best practices:**
-- Max 3-5 steps per tour
-- Dismissable at any time
-- User-invoked or shown at the relevant obstacle; do not block the first useful action
-- Don't repeat for returning users
+### Métricas de ativação
+- % de cadastros que chegam à ativação
+- Tempo até a ativação
+- Passos até a ativação
+- Ativação por coorte/fonte
 
 ---
 
-## Multi-Channel Onboarding
+## Desenho do Fluxo de Onboarding
 
-### Email + In-App Coordination
+### Imediatamente após o cadastro (primeiros 30 segundos)
 
-**Trigger-based emails:**
-- Welcome email (immediate)
-- Incomplete onboarding (24h, 72h)
-- Activation achieved (celebration + next step)
-- Feature discovery (days 3, 7, 14)
+| Abordagem | Ideal para | Risco |
+|-----------|------------|-------|
+| Produto primeiro (product-first) | Produtos simples, B2C, mobile | Sobrecarga da tela em branco |
+| Configuração guiada | Produtos que precisam de personalização | Acrescenta atrito antes do valor |
+| Valor primeiro (value-first) | Produtos com dados de demonstração | Pode não parecer "de verdade" |
 
-**Email should:**
-- Reinforce in-app actions, not duplicate them
-- Drive back to product with specific CTA
-- Be personalized based on actions taken
+**Seja qual for a escolha:**
+- Uma única próxima ação clara
+- Sem becos sem saída
+- Indicação de progresso se houver várias etapas
+
+### Padrão de checklist de onboarding
+
+**Quando usar:**
+- São necessários vários passos de configuração
+- São necessárias várias ações para chegar ao evento de ativação
+- Produtos B2B de autoatendimento (self-serve)
+
+**Boas práticas:**
+- 3-7 itens (sem sobrecarregar)
+- Ordene por valor (o de maior impacto primeiro)
+- Marque o progresso a partir de ações concluídas no produto; não conte a leitura de slides de um tour como ativação
+- Comece com ganhos rápidos
+- Barra de progresso / % de conclusão
+- Celebração ao concluir
+- Opção de dispensar (não prenda os usuários)
+
+### Empty states
+
+Empty states são oportunidades de onboarding, não becos sem saída.
+
+**Um bom empty state:**
+- Explica para que serve essa área
+- Mostra como ela fica com dados
+- Tem uma ação principal clara para adicionar o primeiro item
+- Opcional: pré-preencher com dados de exemplo
+
+### Tooltips e tours guiados
+
+**Padrão:** dispense um tour automático em modal. A complexidade, por si só, não é evidência de que um tour é necessário. Comece com o empty state e um aviso contextual no ponto da ação; revele o próximo aviso depois dessa ação, em vez de empilhar sobreposições.
+
+**Quando quebrar o padrão:** sessões de usabilidade, padrões de suporte ou dados de funil identificam um passo concreto que os usuários não conseguem concluir com ajuda contextual. Teste um tour curto e opcional contra o fluxo mais simples. Mantenha-o apenas se melhorar a ativação ou o time to value sem prejudicar a retenção posterior; a conclusão do tour, por si só, não é uma vitória. Com amostras pequenas, rotule a evidência como incerta e continue observando.
+
+**Boas práticas:**
+- No máximo 3-5 passos por tour
+- Dispensável a qualquer momento
+- Acionado pelo usuário ou exibido no obstáculo relevante; não bloqueie a primeira ação útil
+- Não repita para usuários que retornam
 
 ---
 
-## Handling Stalled Users
+## Onboarding Multicanal
 
-### Detection
-Define "stalled" criteria (X days inactive, incomplete setup)
+### Coordenação entre e-mail e in-app
 
-### Re-engagement Tactics
+**E-mails disparados por gatilho:**
+- E-mail de boas-vindas (imediato)
+- Onboarding incompleto (24h, 72h)
+- Ativação alcançada (celebração + próximo passo)
+- Descoberta de funcionalidades (dias 3, 7, 14)
 
-1. **Email sequence** - Reminder of value, address blockers, offer help
-2. **In-app recovery** - Welcome back, pick up where left off
-3. **Human touch** - For high-value accounts, personal outreach
+**O e-mail deve:**
+- Reforçar as ações dentro do app, não duplicá-las
+- Levar de volta ao produto com um CTA específico
+- Ser personalizado com base nas ações realizadas
 
 ---
 
-## Measurement
+## Lidando com Usuários Estagnados
 
-### Key Metrics
+### Detecção
+Defina os critérios de "estagnado" (X dias inativo, configuração incompleta)
 
-| Metric | Description |
-|--------|-------------|
-| Activation rate | % reaching activation event |
-| Time to activation | How long to first value |
-| Onboarding completion | % completing setup |
-| Day 1/7/30 retention | Return rate by timeframe |
+### Táticas de reengajamento
 
-### Funnel Analysis
+1. **Sequência de e-mails** - lembrete de valor, responda aos bloqueios, ofereça ajuda
+2. **Recuperação in-app** - boas-vindas de volta, retomar de onde parou
+3. **Toque humano** - para contas de alto valor, contato pessoal
 
-Track drop-off at each step:
+---
+
+## Mensuração
+
+### Métricas principais
+
+| Métrica | Descrição |
+|---------|-----------|
+| Taxa de ativação | % que chega ao evento de ativação |
+| Tempo até a ativação | Quanto tempo até o primeiro valor |
+| Conclusão do onboarding | % que conclui a configuração |
+| Retenção no dia 1/7/30 | Taxa de retorno por período |
+
+### Análise de funil
+
+Acompanhe o abandono em cada etapa:
 ```
-Signup → Step 1 → Step 2 → Activation → Retention
-100%      80%       60%       40%         25%
+Cadastro → Passo 1 → Passo 2 → Ativação → Retenção
+100%        80%       60%       40%        25%
 ```
 
-Identify biggest drops and focus there.
+Identifique as maiores quedas e concentre-se nelas.
 
 ---
 
-## Output Format
+## Formato de Saída
 
-### Onboarding Audit
-For each issue: Finding → Impact → Recommendation → Priority
+### Auditoria de onboarding
+Para cada problema: Achado → Impacto → Recomendação → Prioridade
 
-### Onboarding Flow Design
-- Activation goal
-- Step-by-step flow
-- Checklist items (if applicable)
-- Empty state copy
-- Email sequence triggers
-- Metrics plan
+### Desenho do fluxo de onboarding
+- Objetivo de ativação
+- Fluxo passo a passo
+- Itens do checklist (se aplicável)
+- Copy dos empty states
+- Gatilhos da sequência de e-mails
+- Plano de métricas
 
-**Check before delivering:** name the activation event with its cohort and observation windows. If activation is undefined, or rests on a correlation from immature cohorts, return to Defining Activation and Find Your Aha Moment before recommending flow changes. Then confirm every checklist item, empty state, and prompt leads toward that event (if not, return to Onboarding Flow Design), and that the metrics plan reports activation rate and time to activation by cohort (if not, return to Measurement).
-
----
-
-## Common Patterns by Product Type
-
-| Product Type | Key Steps |
-|--------------|-----------|
-| B2B SaaS | Setup wizard → First value action → Team invite → Deep setup |
-| Marketplace | Complete profile → Browse → First transaction → Repeat loop |
-| Mobile App | Permissions → Quick win → Push setup → Habit loop |
-| Content Platform | Follow/customize → Consume → Create → Engage |
+**Confira antes de entregar:** nomeie o evento de ativação com a sua coorte e as janelas de observação. Se a ativação estiver indefinida, ou apoiada numa correlação de coortes imaturas, volte a Definindo a Ativação e Encontre o seu momento aha antes de recomendar mudanças no fluxo. Depois confirme que cada item do checklist, empty state e aviso leva a esse evento (se não, volte a Desenho do Fluxo de Onboarding), e que o plano de métricas informa a taxa de ativação e o tempo até a ativação por coorte (se não, volte a Mensuração).
 
 ---
 
-## Experiment Ideas
+## Padrões Comuns por Tipo de Produto
 
-When recommending experiments, consider tests for:
-- Flow simplification (step count, ordering)
-- Progress and motivation mechanics
-- Personalization by role or goal
-- Support and help availability
-
-**For comprehensive experiment ideas**: See [references/experiments.md](references/experiments.md)
-
----
-
-## References
-
-- **[references/minimum-path-to-value.md](references/minimum-path-to-value.md)** — MPTV, Hick's Law, the inventory→remove→reconstruct process, abandonment benchmarks (40–60% after one session; 75–80% within day one), and patterns (Stripe, Calendly, Notion).
-- **[references/activation-models.md](references/activation-models.md)** — the 5 activation models, credit-card tradeoff, Model-Market Fit, Evernote vs. Notion.
-- **[references/experiments.md](references/experiments.md)** — comprehensive A/B test and experiment ideas.
+| Tipo de produto | Principais passos |
+|-----------------|-------------------|
+| SaaS B2B | Assistente de configuração → Ação de primeiro valor → Convite de time → Configuração aprofundada |
+| Marketplace | Completar o perfil → Navegar → Primeira transação → Ciclo de repetição |
+| App mobile | Permissões → Ganho rápido → Configuração de push → Ciclo de hábito |
+| Plataforma de conteúdo | Seguir/personalizar → Consumir → Criar → Engajar |
 
 ---
 
-## Task-Specific Questions
+## Ideias de Experimentos
 
-1. Which early action predicts later retention, using what activation window and fully observed signup cohort?
-2. What happens immediately after signup?
-3. Where do users currently drop off?
-4. What's your activation rate target?
-5. Do you have cohort analysis on successful vs. churned users?
+Ao recomendar experimentos, considere testes para:
+- Simplificação do fluxo (número de passos, ordenação)
+- Mecânicas de progresso e motivação
+- Personalização por cargo ou objetivo
+- Disponibilidade de suporte e ajuda
+
+**Para ideias abrangentes de experimentos**: veja [references/experiments.md](references/experiments.md)
 
 ---
 
-## Related Skills
+## Referências
 
-- **signup**: For optimizing the signup before onboarding
-- **emails**: For onboarding email series
-- **paywalls**: For converting to paid during/after onboarding
-- **ab-testing**: For testing onboarding changes
+- **[references/minimum-path-to-value.md](references/minimum-path-to-value.md)** — MPTV, Lei de Hick, o processo de inventariar→remover→reconstruir, benchmarks de abandono (40–60% após uma sessão; 75–80% no primeiro dia) e padrões (Stripe, Calendly, Notion).
+- **[references/activation-models.md](references/activation-models.md)** — os 5 modelos de ativação, o trade-off do cartão de crédito, Model-Market Fit, Evernote vs. Notion.
+- **[references/experiments.md](references/experiments.md)** — ideias abrangentes de testes A/B e experimentos.
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Qual ação inicial prevê a retenção posterior, usando qual janela de ativação e qual coorte de cadastros totalmente observada?
+2. O que acontece imediatamente depois do cadastro?
+3. Onde os usuários abandonam hoje?
+4. Qual é a sua meta de taxa de ativação?
+5. Você tem análise de coortes de usuários bem-sucedidos vs. que deram churn?
+
+---
+
+## Skills Relacionadas
+
+- **signup**: para otimizar o cadastro antes do onboarding
+- **emails**: para a série de e-mails de onboarding
+- **paywalls**: para converter em pago durante/depois do onboarding
+- **ab-testing**: para testar mudanças de onboarding

@@ -1,278 +1,278 @@
-# Sample Size Guide
+# Guia de Tamanho de Amostra
 
-Reference for calculating sample sizes and test duration.
+Referência para calcular tamanhos de amostra e a duração do teste.
 
-## Contents
-- Sample Size Fundamentals (required inputs, what these mean)
-- Sample Size Quick Reference Tables
-- Duration Calculator (formula, examples, minimum duration rules, maximum duration guidelines)
-- Online Calculators
-- Adjusting for Multiple Variants
-- Common Sample Size Mistakes
-- When Sample Size Requirements Are Too High
-- Sequential Testing
-- Quick Decision Framework
+## Conteúdo
+- Fundamentos do Tamanho de Amostra (entradas necessárias, o que significam)
+- Tabelas de Referência Rápida de Tamanho de Amostra
+- Calculadora de Duração (fórmula, exemplos, regras de duração mínima, diretrizes de duração máxima)
+- Calculadoras Online
+- Ajuste para Várias Variantes
+- Erros Comuns de Tamanho de Amostra
+- Quando os Requisitos de Amostra São Altos Demais
+- Testes Sequenciais
+- Framework de Decisão Rápida
 
-## Sample Size Fundamentals
+## Fundamentos do Tamanho de Amostra
 
-### Required Inputs
+### Entradas necessárias
 
-1. **Baseline conversion rate**: Your current rate
-2. **Minimum detectable effect (MDE)**: Smallest change worth detecting
-3. **Statistical significance level**: Usually α = 0.05 (5%)
-4. **Statistical power**: Usually 80% (β = 0.20)
+1. **Taxa de conversão de base (baseline)**: a sua taxa atual
+2. **Efeito mínimo detectável (MDE)**: a menor mudança que vale a pena detectar
+3. **Nível de significância estatística**: normalmente α = 0,05 (5%)
+4. **Poder estatístico**: normalmente 80% (β = 0,20)
 
-### What These Mean
+### O que isso significa
 
-**Baseline conversion rate**: If your page converts at 5%, that's your baseline.
+**Taxa de conversão de base**: se a sua página converte a 5%, essa é a sua baseline.
 
-**MDE (Minimum Detectable Effect)**: The smallest improvement you care about detecting. Set this based on:
-- Business impact (is a 5% lift meaningful?)
-- Implementation cost (worth the effort?)
-- Realistic expectations (what have past tests shown?)
+**MDE (Minimum Detectable Effect, efeito mínimo detectável)**: a menor melhoria que você quer detectar. Defina com base em:
+- Impacto de negócio (um lift de 5% é relevante?)
+- Custo de implementação (vale o esforço?)
+- Expectativas realistas (o que os testes passados mostraram?)
 
-**Significance level (α = 0.05)**: For the planned test and its assumptions, limits the long-run probability of rejecting a true null hypothesis to 5%. It is not the probability that an observed difference is “due to chance.” Repeated unadjusted looks or multiple comparisons do not retain that error rate. See the [ASA's interpretation guidance](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf).
+**Nível de significância (α = 0,05)**: para o teste planejado e as suas premissas, limita a 5% a probabilidade, no longo prazo, de rejeitar uma hipótese nula verdadeira. Não é a probabilidade de que uma diferença observada seja "devida ao acaso". Olhadas repetidas sem ajuste ou comparações múltiplas não mantêm essa taxa de erro. Veja a [orientação de interpretação da ASA](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf).
 
-**Statistical power (80%)**: Means if there's a real effect of size MDE, you have 80% chance of detecting it.
+**Poder estatístico (80%)**: significa que, se existir um efeito real do tamanho do MDE, você tem 80% de chance de detectá-lo.
 
 ---
 
-## Sample Size Quick Reference Tables
+## Tabelas de Referência Rápida de Tamanho de Amostra
 
-All tables assume α = 0.05 (two-sided) and 80% power, two-proportion test, rounded to two significant figures. Use a calculator for your exact numbers.
+Todas as tabelas assumem α = 0,05 (bicaudal) e 80% de poder, teste de duas proporções, arredondado para dois algarismos significativos. Use uma calculadora para os seus números exatos.
 
-### Conversion Rate: 1%
+### Taxa de conversão: 1%
 
-| Lift to Detect | Sample per Variant | Total Sample |
-|----------------|-------------------|--------------|
-| 5% (1% → 1.05%) | 640,000 | 1,280,000 |
-| 10% (1% → 1.1%) | 160,000 | 320,000 |
-| 20% (1% → 1.2%) | 43,000 | 86,000 |
-| 50% (1% → 1.5%) | 7,700 | 15,400 |
-| 100% (1% → 2%) | 2,300 | 4,600 |
+| Lift a detectar | Amostra por variante | Amostra total |
+|-----------------|----------------------|---------------|
+| 5% (1% → 1,05%) | 640.000 | 1.280.000 |
+| 10% (1% → 1,1%) | 160.000 | 320.000 |
+| 20% (1% → 1,2%) | 43.000 | 86.000 |
+| 50% (1% → 1,5%) | 7.700 | 15.400 |
+| 100% (1% → 2%) | 2.300 | 4.600 |
 
-### Conversion Rate: 3%
+### Taxa de conversão: 3%
 
-| Lift to Detect | Sample per Variant | Total Sample |
-|----------------|-------------------|--------------|
-| 5% (3% → 3.15%) | 210,000 | 420,000 |
-| 10% (3% → 3.3%) | 53,000 | 106,000 |
-| 20% (3% → 3.6%) | 14,000 | 28,000 |
-| 50% (3% → 4.5%) | 2,500 | 5,000 |
-| 100% (3% → 6%) | 750 | 1,500 |
+| Lift a detectar | Amostra por variante | Amostra total |
+|-----------------|----------------------|---------------|
+| 5% (3% → 3,15%) | 210.000 | 420.000 |
+| 10% (3% → 3,3%) | 53.000 | 106.000 |
+| 20% (3% → 3,6%) | 14.000 | 28.000 |
+| 50% (3% → 4,5%) | 2.500 | 5.000 |
+| 100% (3% → 6%) | 750 | 1.500 |
 
-### Conversion Rate: 5%
+### Taxa de conversão: 5%
 
-| Lift to Detect | Sample per Variant | Total Sample |
-|----------------|-------------------|--------------|
-| 5% (5% → 5.25%) | 120,000 | 240,000 |
-| 10% (5% → 5.5%) | 31,000 | 62,000 |
-| 20% (5% → 6%) | 8,200 | 16,400 |
-| 50% (5% → 7.5%) | 1,500 | 3,000 |
+| Lift a detectar | Amostra por variante | Amostra total |
+|-----------------|----------------------|---------------|
+| 5% (5% → 5,25%) | 120.000 | 240.000 |
+| 10% (5% → 5,5%) | 31.000 | 62.000 |
+| 20% (5% → 6%) | 8.200 | 16.400 |
+| 50% (5% → 7,5%) | 1.500 | 3.000 |
 | 100% (5% → 10%) | 430 | 860 |
 
-### Conversion Rate: 10%
+### Taxa de conversão: 10%
 
-| Lift to Detect | Sample per Variant | Total Sample |
-|----------------|-------------------|--------------|
-| 5% (10% → 10.5%) | 58,000 | 116,000 |
-| 10% (10% → 11%) | 15,000 | 30,000 |
-| 20% (10% → 12%) | 3,800 | 7,600 |
-| 50% (10% → 15%) | 690 | 1,380 |
+| Lift a detectar | Amostra por variante | Amostra total |
+|-----------------|----------------------|---------------|
+| 5% (10% → 10,5%) | 58.000 | 116.000 |
+| 10% (10% → 11%) | 15.000 | 30.000 |
+| 20% (10% → 12%) | 3.800 | 7.600 |
+| 50% (10% → 15%) | 690 | 1.380 |
 | 100% (10% → 20%) | 200 | 400 |
 
-### Conversion Rate: 20%
+### Taxa de conversão: 20%
 
-| Lift to Detect | Sample per Variant | Total Sample |
-|----------------|-------------------|--------------|
-| 5% (20% → 21%) | 26,000 | 52,000 |
-| 10% (20% → 22%) | 6,500 | 13,000 |
-| 20% (20% → 24%) | 1,700 | 3,400 |
+| Lift a detectar | Amostra por variante | Amostra total |
+|-----------------|----------------------|---------------|
+| 5% (20% → 21%) | 26.000 | 52.000 |
+| 10% (20% → 22%) | 6.500 | 13.000 |
+| 20% (20% → 24%) | 1.700 | 3.400 |
 | 50% (20% → 30%) | 290 | 580 |
 | 100% (20% → 40%) | 81 | 162 |
 
 ---
 
-## Duration Calculator
+## Calculadora de Duração
 
-### Formula
+### Fórmula
 
 ```
-Duration (days) = (Sample per variant × Number of variants) / (Daily traffic × % exposed)
+Duração (dias) = (Amostra por variante × Número de variantes) / (Tráfego diário × % exposto)
 
-For unequal allocation, calculate each arm separately:
-Days per arm = Required sample for that arm / (Daily eligible traffic × Exposure fraction × Arm allocation fraction)
-Total collection time = longest arm duration
+Para alocação desigual, calcule cada braço separadamente:
+Dias por braço = Amostra necessária para aquele braço / (Tráfego diário elegível × Fração de exposição × Fração de alocação do braço)
+Tempo total de coleta = duração do braço mais longo
 ```
 
-Use fractions for exposure and allocation (50% = 0.5). Count eligible randomized units consistently with the sample-size calculation; repeat pageviews are not additional participants. The balanced formula assumes equal sample requirements and equal allocation.
+Use frações para a exposição e a alocação (50% = 0,5). Conte as unidades randomizadas elegíveis de forma consistente com o cálculo do tamanho da amostra; visualizações repetidas de página não são participantes adicionais. A fórmula equilibrada assume necessidades de amostra iguais e alocação igual.
 
-### Examples
+### Exemplos
 
-**Scenario 1: High-traffic page**
-- Need: 10,000 per variant (2 variants = 20,000 total)
-- Daily traffic: 5,000 visitors
-- 100% exposed to test
-- Duration: 20,000 / 5,000 = **4 days**
+**Cenário 1: página de alto tráfego**
+- Necessário: 10.000 por variante (2 variantes = 20.000 no total)
+- Tráfego diário: 5.000 visitantes
+- 100% expostos ao teste
+- Duração: 20.000 / 5.000 = **4 dias**
 
-**Scenario 2: Medium-traffic page**
-- Need: 30,000 per variant (60,000 total)
-- Daily traffic: 2,000 visitors
-- 100% exposed
-- Duration: 60,000 / 2,000 = **30 days**
+**Cenário 2: página de tráfego médio**
+- Necessário: 30.000 por variante (60.000 no total)
+- Tráfego diário: 2.000 visitantes
+- 100% expostos
+- Duração: 60.000 / 2.000 = **30 dias**
 
-**Scenario 3: Low-traffic with partial exposure**
-- Need: 15,000 per variant (30,000 total)
-- Daily traffic: 500 visitors
-- 50% exposed to test
-- Effective daily: 250
-- Duration: 30,000 / 250 = **120 days** (too long!)
+**Cenário 3: baixo tráfego com exposição parcial**
+- Necessário: 15.000 por variante (30.000 no total)
+- Tráfego diário: 500 visitantes
+- 50% expostos ao teste
+- Diário efetivo: 250
+- Duração: 30.000 / 250 = **120 dias** (longo demais!)
 
-### Minimum Duration Rules
+### Regras de duração mínima
 
-Even with sufficient sample size, run tests for at least:
-- **1 full week**: To capture day-of-week variation
-- **2 business cycles**: If B2B (weekday vs. weekend patterns)
-- **Through paydays**: If e-commerce (beginning/end of month)
+Mesmo com tamanho de amostra suficiente, rode os testes por pelo menos:
+- **1 semana completa**: para capturar a variação por dia da semana
+- **2 ciclos de negócio**: se for B2B (padrões de dia útil vs. fim de semana)
+- **Passando pelos dias de pagamento**: se for e-commerce (início/fim do mês)
 
-### Maximum Duration Guidelines
+### Diretrizes de duração máxima
 
-Avoid running tests longer than 4-8 weeks:
-- Novelty effects wear off
-- External factors intervene
-- Opportunity cost of other tests
+Evite rodar testes por mais de 4-8 semanas:
+- Os efeitos de novidade se dissipam
+- Fatores externos interferem
+- Custo de oportunidade de outros testes
 
 ---
 
-## Online Calculators
+## Calculadoras Online
 
-### Recommended Tools
+### Ferramentas recomendadas
 
-**Evan Miller's Calculator**
+**Calculadora do Evan Miller**
 https://www.evanmiller.org/ab-testing/sample-size.html
-- Simple interface
-- Bookmark-worthy
+- Interface simples
+- Vale a pena salvar nos favoritos
 
-**Optimizely's Calculator**
+**Calculadora da Optimizely**
 https://www.optimizely.com/sample-size-calculator/
-- Business-friendly language
-- Duration estimates
+- Linguagem amigável para negócios
+- Estimativas de duração
 
-**AB Test Guide Calculator**
+**Calculadora do AB Test Guide**
 https://www.abtestguide.com/calc/
-- Includes Bayesian option
-- Multiple test types
+- Inclui opção bayesiana
+- Vários tipos de teste
 
-**VWO Duration Calculator**
+**Calculadora de Duração da VWO**
 https://vwo.com/tools/ab-test-duration-calculator/
-- Duration-focused
-- Good for planning
+- Focada em duração
+- Boa para planejamento
 
 ---
 
-## Adjusting for Multiple Variants
+## Ajuste para Várias Variantes
 
-With more than 2 variants (A/B/n tests), you need more sample:
+Com mais de 2 variantes (testes A/B/n), você precisa de mais amostra:
 
-| Variants | Multiplier |
-|----------|------------|
+| Variantes | Multiplicador |
+|-----------|---------------|
 | 2 (A/B) | 1x |
-| 3 (A/B/C) | ~1.5x |
+| 3 (A/B/C) | ~1,5x |
 | 4 (A/B/C/D) | ~2x |
-| 5+ | Consider reducing variants |
+| 5+ | Considere reduzir as variantes |
 
-**Why?** More comparisons increase chance of false positives. You're comparing:
-- A vs B
-- A vs C
-- B vs C (sometimes)
+**Por quê?** Mais comparações aumentam a chance de falsos positivos. Você está comparando:
+- A vs. B
+- A vs. C
+- B vs. C (às vezes)
 
-Apply Bonferroni correction or use tools that handle this automatically.
-
----
-
-## Common Sample Size Mistakes
-
-### 1. Underpowered tests
-**Problem**: Not enough sample to detect realistic effects
-**Fix**: Be realistic about MDE, get more traffic, or don't test
-
-### 2. Overpowered tests
-**Problem**: Waiting for sample size when you already have significance
-**Fix**: This is actually fine—you committed to sample size, honor it
-
-### 3. Wrong baseline rate
-**Problem**: Using wrong conversion rate for calculation
-**Fix**: Use the specific metric and page, not site-wide averages
-
-### 4. Ignoring segments
-**Problem**: Calculating for full traffic, then analyzing segments
-**Fix**: If you plan segment analysis, calculate sample for smallest segment
-
-### 5. Testing too many things
-**Problem**: Dividing traffic too many ways
-**Fix**: Prioritize ruthlessly, run fewer concurrent tests
+Aplique a correção de Bonferroni ou use ferramentas que tratam isso automaticamente.
 
 ---
 
-## When Sample Size Requirements Are Too High
+## Erros Comuns de Tamanho de Amostra
 
-Options when you can't get enough traffic:
+### 1. Testes com pouco poder (underpowered)
+**Problema**: amostra insuficiente para detectar efeitos realistas
+**Solução**: seja realista com o MDE, consiga mais tráfego ou não teste
 
-1. **Increase MDE**: Accept only detecting larger effects (20%+ lift)
-2. **Lower confidence**: Use 90% instead of 95% (risky, document it)
-3. **Reduce variants**: Test only the most promising variant
-4. **Combine traffic**: Test across multiple similar pages
-5. **Test upstream**: Test earlier in funnel where traffic is higher
-6. **Don't test**: Make decision based on qualitative data instead
-7. **Longer test**: Accept longer duration (weeks/months)
+### 2. Testes com poder demais (overpowered)
+**Problema**: esperar pelo tamanho da amostra quando você já tem significância
+**Solução**: na verdade, isso está certo — você se comprometeu com o tamanho da amostra, respeite-o
+
+### 3. Taxa de base errada
+**Problema**: usar a taxa de conversão errada no cálculo
+**Solução**: use a métrica e a página específicas, não médias do site inteiro
+
+### 4. Ignorar os segmentos
+**Problema**: calcular para o tráfego total e depois analisar segmentos
+**Solução**: se você planeja analisar segmentos, calcule a amostra para o menor segmento
+
+### 5. Testar coisas demais
+**Problema**: dividir o tráfego em partes demais
+**Solução**: priorize sem dó e rode menos testes simultâneos
 
 ---
 
-## Sequential Testing
+## Quando os Requisitos de Amostra São Altos Demais
 
-If you must check results before reaching sample size:
+Opções quando você não consegue tráfego suficiente:
 
-### What is it?
-Statistical method that adjusts for multiple looks at data.
+1. **Aumentar o MDE**: aceite detectar apenas efeitos maiores (lift de 20%+)
+2. **Reduzir a confiança**: use 90% em vez de 95% (arriscado, documente)
+3. **Reduzir as variantes**: teste apenas a variante mais promissora
+4. **Combinar tráfego**: teste em várias páginas semelhantes
+5. **Testar a montante**: teste mais cedo no funil, onde o tráfego é maior
+6. **Não testar**: tome a decisão com base em dados qualitativos
+7. **Teste mais longo**: aceite uma duração maior (semanas/meses)
 
-### When to use
-- High-risk changes
-- Need to stop bad variants early
-- Time-sensitive decisions
+---
 
-### Tools that support it
+## Testes Sequenciais
+
+Se você precisa checar os resultados antes de atingir o tamanho da amostra:
+
+### O que é?
+Método estatístico que ajusta as várias olhadas nos dados.
+
+### Quando usar
+- Mudanças de alto risco
+- Necessidade de interromper cedo variantes ruins
+- Decisões sensíveis ao tempo
+
+### Ferramentas que o suportam
 - Optimizely (Stats Accelerator)
 - VWO (SmartStats)
-- PostHog (Bayesian approach)
+- PostHog (abordagem bayesiana)
 
-### Tradeoff
-- More flexibility to stop early
-- Slightly larger sample size requirement
-- More complex analysis
+### Trade-off
+- Mais flexibilidade para parar cedo
+- Exigência de amostra um pouco maior
+- Análise mais complexa
 
 ---
 
-## Quick Decision Framework
+## Framework de Decisão Rápida
 
-### Can I run this test?
+### Posso rodar este teste?
 
 ```
-Daily eligible traffic (randomization units): _____
-Fraction exposed to the experiment: _____
-Number of arms (including control): _____
-Allocation fraction for each arm: _____
-Baseline conversion rate: _____
-MDE I care about: _____
+Tráfego diário elegível (unidades de randomização): _____
+Fração exposta ao experimento: _____
+Número de braços (incluindo o controle): _____
+Fração de alocação de cada braço: _____
+Taxa de conversão de base: _____
+MDE que me importa: _____
 
-Sample needed per variant: _____ (from tables above)
-Balanced allocation: Days = Sample per arm × Number of arms / (Daily eligible traffic × Exposure fraction)
-Unequal allocation: Days = max across arms of [Sample required for arm / (Daily eligible traffic × Exposure fraction × Arm allocation)]
-Round collection time up, then apply the minimum-duration rules above.
+Amostra necessária por variante: _____ (das tabelas acima)
+Alocação equilibrada: Dias = Amostra por braço × Número de braços / (Tráfego diário elegível × Fração de exposição)
+Alocação desigual: Dias = máximo entre os braços de [Amostra necessária do braço / (Tráfego diário elegível × Fração de exposição × Alocação do braço)]
+Arredonde o tempo de coleta para cima e depois aplique as regras de duração mínima acima.
 
-If days > 60: Consider alternatives
-If days > 30: Acceptable for high-impact tests
-If days < 14: Likely feasible
-If days < 7: Easy to run, consider running longer anyway
+Se dias > 60: considere alternativas
+Se dias > 30: aceitável para testes de alto impacto
+Se dias < 14: provavelmente viável
+Se dias < 7: fácil de rodar, considere rodar por mais tempo mesmo assim
 ```
 
-**Duration check (illustrative):** with 2,000 participants required per arm and 1,000 eligible participants/day, two arms at 50/50 with full exposure require four days, not two. At 50% exposure they require eight days. With full exposure and 90/10 allocation, the smaller arm needs 20 days to reach 2,000. These are collection estimates; honor planned business cycles and the analysis stopping rule.
+**Checagem de duração (ilustrativa):** com 2.000 participantes necessários por braço e 1.000 participantes elegíveis/dia, dois braços em 50/50 com exposição total exigem quatro dias, não dois. Com 50% de exposição, exigem oito dias. Com exposição total e alocação 90/10, o braço menor precisa de 20 dias para chegar a 2.000. São estimativas de coleta; respeite os ciclos de negócio planejados e a regra de parada da análise.

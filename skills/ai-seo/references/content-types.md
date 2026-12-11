@@ -1,82 +1,82 @@
-# AI SEO by Content Type
+# AI SEO por tipo de conteúdo
 
-Tactical guidance for optimizing specific content types for AI search citation. These tactics work for non-Google AI engines (ChatGPT, Claude, Perplexity, Copilot) and don't hurt Google AI Overviews / AI Mode.
+Orientação tática para otimizar tipos específicos de conteúdo para citação na busca por IA. Estas táticas funcionam para os mecanismos de IA que não são do Google (ChatGPT, Claude, Perplexity, Copilot) e não prejudicam o Google AI Overviews / AI Mode.
 
-For the cross-cutting strategy, see [SKILL.md](../SKILL.md).
-
----
-
-## SaaS Product Pages
-
-**Goal:** Get cited in "What is [category]?" and "Best [category]" queries. (Citation is the realistic goal here; being *recommended* in the answer depends on offsite consensus — see [citations-vs-recommendations.md](citations-vs-recommendations.md).)
-
-**Optimize:**
-- Clear product description in first paragraph (what it does, who it's for)
-- Feature comparison tables (you vs. category, not just competitors)
-- Specific metrics ("processes 10,000 transactions/sec" not "blazing fast")
-- Customer count or social proof with numbers
-- Pricing transparency (AI cites pages with visible pricing) — add a `/pricing.md` file so AI agents can parse your plans without rendering your page (see "Machine-Readable Files" in the main skill)
-- FAQ section addressing common buyer questions
+Para a estratégia transversal, veja [SKILL.md](../SKILL.md).
 
 ---
 
-## Blog Content
+## Páginas de produto SaaS
 
-**Goal:** Get cited as an authoritative source on topics in your space.
+**Objetivo:** ser citado em consultas "O que é [categoria]?" e "Melhor [categoria]". (A citação é o objetivo realista aqui; ser *recomendado* na resposta depende do consenso fora do site: veja [citations-vs-recommendations.md](citations-vs-recommendations.md).)
 
-**Optimize:**
-- One clear target query per post (match heading to query)
-- Definition in first paragraph for "What is" queries
-- Original data, research, or expert quotes
-- "Last updated" date visible
-- Author bio with relevant credentials
-- Internal links to related product/feature pages
-
----
-
-## Comparison / Alternative Pages
-
-**Goal:** Get cited in "[X] vs [Y]" and "Best [X] alternatives" queries.
-
-**Optimize:**
-- Structured comparison tables (not just prose)
-- Fair and balanced (AI penalizes obviously biased comparisons)
-- Specific criteria with ratings or scores
-- Updated pricing and feature data
-- Cite the `competitors` skill for building these pages
+**Otimize:**
+- Descrição clara do produto no primeiro parágrafo (o que faz, para quem é)
+- Tabelas comparativas de funcionalidades (você vs. a categoria, não só os concorrentes)
+- Métricas específicas ("processa 10.000 transações/s" e não "ultrarrápido")
+- Número de clientes ou prova social com números
+- Transparência de preços (a IA cita páginas com preços visíveis): adicione um arquivo `/pricing.md` para que os agentes de IA analisem os seus planos sem renderizar a sua página (veja "Arquivos legíveis por máquina" na skill principal)
+- Seção de FAQ respondendo às dúvidas comuns dos compradores
 
 ---
 
-## Industry / Segment Pages
+## Conteúdo de blog
 
-**Goal:** Get recommended when a prompt names an industry or company size ("email marketing software for e-commerce," "RFP software for government," "enterprise [category]"). Models increasingly sort brands into segments and personalize answers, so a generic page can lose to a competitor's segment page.
+**Objetivo:** ser citado como fonte com autoridade sobre os temas do seu espaço.
 
-**Optimize:**
-- One page per core industry or segment you actually serve, with industry-specific workflows, integrations, compliance, and customer proof
-- Start with core segments. Many pages are fine if each adds real, segment-specific value; templated pages that only swap the industry name are what the scaled-content policy targets (see the `programmatic-seo` skill)
-- Match the segment language used on your third-party profiles (see [positioning-and-consensus.md](positioning-and-consensus.md))
-
----
-
-## Documentation / Help Content
-
-**Goal:** Get cited in "How to [X] with [your product]" queries.
-
-**Optimize:**
-- Step-by-step format with numbered lists
-- Code examples where relevant
-- HowTo schema markup
-- Screenshots with descriptive alt text
-- Clear prerequisites and expected outcomes
+**Otimize:**
+- Uma consulta-alvo clara por post (combine o título com a consulta)
+- Definição no primeiro parágrafo para consultas "O que é"
+- Dados originais, pesquisa ou citações de especialistas
+- Data de "Última atualização" visível
+- Bio do autor com credenciais relevantes
+- Links internos para páginas de produto/funcionalidade relacionadas
 
 ---
 
-## Local Business / Ecom (Google emphasis)
+## Páginas de comparação / alternativas
 
-Google's AI features pull from product feeds and business profiles for local + ecom queries. Optimize:
+**Objetivo:** ser citado em consultas "[X] vs [Y]" e "Melhores alternativas a [X]".
 
-- **Merchant Center feeds** kept current with accurate inventory, pricing, attributes
-- **Google Business Profile** complete with hours, services, photos, posts, Q&A answered
-- **Reviews** — recent + sufficient volume; respond to reviews to signal active management
-- **Service area schema** for local services
-- **Business Agent** (where available) for conversational customer engagement
+**Otimize:**
+- Tabelas comparativas estruturadas (não só prosa)
+- Justas e equilibradas (a IA penaliza comparações obviamente enviesadas)
+- Critérios específicos com notas ou pontuações
+- Dados de preços e funcionalidades atualizados
+- Use a skill `competitors` para montar essas páginas
+
+---
+
+## Páginas de setor / segmento
+
+**Objetivo:** ser recomendado quando um prompt cita um setor ou porte de empresa ("software de e-mail marketing para e-commerce", "software de licitação para governo", "[categoria] enterprise"). Os modelos cada vez mais separam as marcas por segmento e personalizam as respostas, então uma página genérica pode perder para a página de segmento de um concorrente.
+
+**Otimize:**
+- Uma página por setor ou segmento central que você realmente atende, com fluxos de trabalho, integrações, compliance e provas de clientes específicos do setor
+- Comece pelos segmentos centrais. Muitas páginas são aceitáveis se cada uma acrescentar valor real e específico do segmento; páginas em template que só trocam o nome do setor são o alvo da política de conteúdo em escala (veja a skill `programmatic-seo`)
+- Combine com a linguagem de segmento usada nos seus perfis de terceiros (veja [positioning-and-consensus.md](positioning-and-consensus.md))
+
+---
+
+## Documentação / conteúdo de ajuda
+
+**Objetivo:** ser citado em consultas "Como fazer [X] com [seu produto]".
+
+**Otimize:**
+- Formato passo a passo com listas numeradas
+- Exemplos de código onde for relevante
+- Schema markup de HowTo
+- Screenshots com texto alt descritivo
+- Pré-requisitos e resultados esperados claros
+
+---
+
+## Negócios locais / e-commerce (ênfase do Google)
+
+Os recursos de IA do Google puxam de feeds de produtos e perfis de empresas para consultas locais e de e-commerce. Otimize:
+
+- **Feeds do Merchant Center** mantidos em dia, com estoque, preços e atributos corretos
+- **Perfil da Empresa no Google** completo, com horários, serviços, fotos, posts e perguntas e respostas respondidas
+- **Avaliações**: recentes e em volume suficiente; responda às avaliações para sinalizar uma gestão ativa
+- **Schema de área de atendimento** para serviços locais
+- **Business Agent** (onde disponível) para engajamento conversacional com o cliente

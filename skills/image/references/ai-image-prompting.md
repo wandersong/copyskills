@@ -1,20 +1,20 @@
-# AI Image Prompting Guide
+# Guia de Prompts para Imagens com IA
 
-How to write effective prompts for AI image generation models (Gemini image, Flux, Ideogram, GPT Image, Midjourney).
+Como escrever prompts eficazes para modelos de geração de imagens por IA (Gemini image, Flux, Ideogram, GPT Image, Midjourney). Os prompts de exemplo e as palavras-chave de estilo ficam em inglês, de propósito: é o idioma em que a maioria dos modelos responde melhor.
 
 ---
 
-## Prompt Structure
+## Estrutura do Prompt
 
-A strong image prompt follows this formula:
+Um bom prompt de imagem segue esta fórmula:
 
 ```
 [Subject] + [Setting/context] + [Visual style] + [Lighting] + [Composition] + [Technical specs]
 ```
 
-### Example Prompts by Use Case
+### Exemplos de prompts por caso de uso
 
-**Blog hero — SaaS product:**
+**Hero de blog — produto SaaS:**
 ```
 A clean workspace with a laptop displaying a colorful analytics dashboard,
 minimalist desk with a coffee cup and notebook,
@@ -23,7 +23,7 @@ shallow depth of field, commercial photography style,
 1200x630, high resolution
 ```
 
-**Social media graphic — announcement:**
+**Gráfico para redes sociais — anúncio:**
 ```
 Abstract flowing gradient in deep purple and electric blue,
 geometric shapes forming a network pattern,
@@ -32,7 +32,7 @@ modern tech aesthetic, clean and minimal,
 1080x1080, vibrant colors
 ```
 
-**Product lifestyle shot:**
+**Foto lifestyle de produto:**
 ```
 A person in a modern office smiling while looking at a tablet,
 showing a project management interface on screen,
@@ -40,7 +40,7 @@ warm candid photography, natural lighting,
 medium shot, shallow depth of field, editorial style
 ```
 
-**Profile banner — professional:**
+**Banner de perfil — profissional:**
 ```
 Wide panoramic abstract background in navy blue and teal,
 subtle geometric grid pattern with soft gradient,
@@ -48,7 +48,7 @@ clean corporate aesthetic, muted lighting,
 1584x396, no text, space for logo overlay on left third
 ```
 
-**Directory listing — Product Hunt:**
+**Listagem em diretório — Product Hunt:**
 ```
 Product screenshot on a clean gradient background,
 soft shadow underneath, slight 3D perspective tilt,
@@ -58,30 +58,30 @@ modern SaaS product presentation style,
 
 ---
 
-## Style Keywords
+## Palavras-Chave de Estilo
 
-### Photorealistic
+### Fotorrealista (Photorealistic)
 - "commercial photography"
 - "shot on Canon EOS R5"
 - "editorial style"
 - "natural lighting"
 - "shallow depth of field"
 
-### Clean/Corporate
+### Limpo/Corporativo (Clean/Corporate)
 - "clean modern aesthetic"
 - "minimal design"
 - "professional corporate style"
 - "bright and airy"
 - "white background"
 
-### Illustrative
+### Ilustrativo (Illustrative)
 - "flat vector illustration"
 - "isometric 3D render"
 - "hand-drawn sketch style"
 - "watercolor illustration"
 - "line art"
 
-### Abstract/Brand
+### Abstrato/Marca (Abstract/Brand)
 - "flowing gradient"
 - "geometric pattern"
 - "abstract data visualization"
@@ -97,133 +97,133 @@ modern SaaS product presentation style,
 
 ---
 
-## Lighting Keywords
+## Palavras-Chave de Iluminação
 
-| Term | Effect | Best For |
-|------|--------|----------|
-| **Natural light** | Warm, organic feel | Lifestyle, editorial |
-| **Studio lighting** | Even, controlled | Product shots |
-| **Rim lighting** | Edge highlights, dramatic | Hero images, abstract |
-| **Soft directional** | Gentle shadows, dimensional | Blog headers |
-| **Volumetric** | Light rays, atmospheric | Dramatic, cinematic |
-| **Flat/even** | No shadows, clean | Icons, diagrams |
-| **Golden hour** | Warm orange tones | Lifestyle, outdoor |
-| **High key** | Bright, minimal shadows | Clean, corporate |
-
----
-
-## Composition Keywords
-
-| Term | Effect | Best For |
-|------|--------|----------|
-| **Rule of thirds** | Subject off-center | Editorial, lifestyle |
-| **Centered** | Subject in middle | Product shots, icons |
-| **Wide/panoramic** | Expansive view | Banners, headers |
-| **Close-up/macro** | Detail focus | Texture, product detail |
-| **Bird's eye/overhead** | Top-down view | Desk setups, flat lays |
-| **Negative space** | Room for text overlay | Blog headers, banners |
-| **Symmetrical** | Balanced, formal | Corporate, luxury |
+| Termo | Efeito | Ideal para |
+|-------|--------|------------|
+| **Natural light** | Sensação quente e orgânica | Lifestyle, editorial |
+| **Studio lighting** | Uniforme, controlada | Fotos de produto |
+| **Rim lighting** | Realce nas bordas, dramática | Imagens hero, abstratos |
+| **Soft directional** | Sombras suaves, dá dimensão | Cabeçalhos de blog |
+| **Volumetric** | Raios de luz, atmosférica | Dramático, cinematográfico |
+| **Flat/even** | Sem sombras, limpa | Ícones, diagramas |
+| **Golden hour** | Tons laranja quentes | Lifestyle, externas |
+| **High key** | Clara, sombras mínimas | Limpo, corporativo |
 
 ---
 
-## Model-Specific Tips
+## Palavras-Chave de Composição
+
+| Termo | Efeito | Ideal para |
+|-------|--------|------------|
+| **Rule of thirds** | Assunto fora do centro | Editorial, lifestyle |
+| **Centered** | Assunto no meio | Fotos de produto, ícones |
+| **Wide/panoramic** | Visão ampla | Banners, cabeçalhos |
+| **Close-up/macro** | Foco no detalhe | Textura, detalhe de produto |
+| **Bird's eye/overhead** | Visão de cima para baixo | Mesas de trabalho, flat lays |
+| **Negative space** | Espaço para sobreposição de texto | Cabeçalhos de blog, banners |
+| **Symmetrical** | Equilibrada, formal | Corporativo, luxo |
+
+---
+
+## Dicas Específicas por Modelo
 
 ### Gemini Image (Google)
 
-- A general-purpose option for marketing images
-- Supports **image editing** — upload an existing image and describe changes
-- Renders text; keep it to short headlines
-- Specify "high resolution" for best output
-- Works well with detailed, descriptive prompts
-- Called through the Gemini API; takes up to 14 reference images in one request
+- Uma opção de uso geral para imagens de marketing
+- Suporta **edição de imagem** — envie uma imagem existente e descreva as mudanças
+- Renderiza texto; mantenha em headlines curtas
+- Especifique "high resolution" para o melhor resultado
+- Funciona bem com prompts detalhados e descritivos
+- Chamado pela Gemini API; aceita até 14 imagens de referência em uma única requisição
 
 ### Flux (Black Forest Labs)
 
-- **Multi-image reference** is the main reason to pick it: upload product screenshots, brand assets, or style references (up to ten on FLUX 3 Image)
-- Fits **brand consistency** across a set of images
-- Use FLUX 3 Image for final assets and a Klein tier for drafts. FLUX.2 [dev] has open weights for local, non-commercial use only
-- The Klein tiers are the lower-cost option for high-volume batches (check [BFL pricing](https://docs.bfl.ai/quick_start/pricing))
-- Style transfer via reference images > style keywords in prompt
-- Prompts can be shorter than other models — the references do heavy lifting
+- A **referência com várias imagens** é o principal motivo para escolhê-lo: envie screenshots de produto, ativos de marca ou referências de estilo (até dez no FLUX 3 Image)
+- Serve para **consistência de marca** em um conjunto de imagens
+- Use o FLUX 3 Image para os ativos finais e um nível Klein para rascunhos. O FLUX.2 [dev] tem pesos abertos apenas para uso local e não comercial
+- Os níveis Klein são a opção de menor custo para lotes de alto volume (confira os [preços da BFL](https://docs.bfl.ai/quick_start/pricing))
+- Transferência de estilo via imagens de referência > palavras-chave de estilo no prompt
+- Os prompts podem ser mais curtos que em outros modelos — as referências fazem o trabalho pesado
 
 ### Ideogram
 
-- **Strong text rendering**, its main differentiator
-- Use when you need headlines, taglines, or brand names in the image
-- Style references (up to 10 images through the API) for brand consistency
-- Supports "Magic Prompt" auto-enhancement
-- Keep text requests simple — 3-5 words max for reliability
-- Fits social graphics and banners that need text baked in
+- **Renderização de texto forte**, seu principal diferencial
+- Use quando precisar de headlines, slogans ou nomes de marca na imagem
+- Referências de estilo (até 10 imagens via API) para consistência de marca
+- Suporta o aprimoramento automático "Magic Prompt"
+- Mantenha os pedidos de texto simples — no máximo 3-5 palavras, para ter confiabilidade
+- Serve para gráficos sociais e banners que precisam do texto embutido
 
 ### GPT Image (OpenAI)
 
-- OpenAI points new integrations to `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` (checked 2026-11-19). Older IDs are on a shutdown schedule; check OpenAI's deprecations page before pinning one
-- Integrated with ChatGPT — conversational image generation
-- Good at following detailed prompts
-- Renders text; test your headline before relying on it
-- Automatic prompt rewriting — may deviate from exact request
-- Fits quick one-offs through the ChatGPT interface
-- API gives more control than ChatGPT interface
+- A OpenAI direciona as novas integrações para o `gpt-image-2.6-sunburst` ou o `gpt-image-2.6-flare` (conferido em 2026-11-19). Os IDs mais antigos têm cronograma de desativação; confira a página de descontinuações da OpenAI antes de fixar um
+- Integrado ao ChatGPT — geração de imagem conversacional
+- Bom em seguir prompts detalhados
+- Renderiza texto; teste a sua headline antes de confiar nela
+- Reescrita automática do prompt — pode se desviar do pedido exato
+- Serve para trabalhos pontuais rápidos pela interface do ChatGPT
+- A API dá mais controle que a interface do ChatGPT
 
 ### Midjourney
 
-- Known for stylised, art-directed output
-- No official API — Discord-based or web interface
-- **Not agent-friendly** — use for manual creative exploration only
-- Style flags: `--style raw` for less stylized, `--ar 16:9` for aspect ratio
-- Fits hero images where art direction matters more than exact control
-- Text rendering has improved across versions but is harder to control than in the text-focused models. Check the current version's notes
+- Conhecido pela saída estilizada e com direção de arte
+- Sem API oficial — interface via Discord ou web
+- **Não é amigável a agentes** — use apenas para exploração criativa manual
+- Flags de estilo: `--style raw` para menos estilização, `--ar 16:9` para a proporção
+- Serve para imagens hero em que a direção de arte importa mais que o controle exato
+- A renderização de texto melhorou ao longo das versões, mas é mais difícil de controlar do que nos modelos focados em texto. Confira as notas da versão atual
 
 ---
 
-## Common Prompt Mistakes
+## Erros Comuns de Prompt
 
-| Mistake | Why It Fails | Fix |
-|---------|-------------|-----|
-| "A professional image" | No visual detail | Describe subject, setting, style, lighting |
-| Long paragraph of text in image | Models can't render paragraphs | 3-5 words max; add text in post |
-| "Make it look good" | Not actionable | Specify style: "commercial photography, bright" |
-| 200+ word prompts | Models lose focus | 40-80 words, specific over comprehensive |
-| No aspect ratio | Random output size | Always specify dimensions or ratio |
-| "Logo in bottom right" | Unreliable placement | Add logos in post-processing |
-| "Make it viral" | Not a visual instruction | Describe the aesthetic you want |
-| Requesting UI screenshots | AI hallucinates interfaces | Capture real screenshots instead |
-
----
-
-## Batch Generation Workflow
-
-When you need multiple images with consistent style (e.g., a blog series or social campaign):
-
-1. **Generate 3-4 test images** with different style prompts
-2. **Pick the winning style** based on brand fit
-3. **Save the exact prompt** as your template
-4. **Use Flux multi-reference** — upload the winning image as a style reference
-5. **Batch generate** variations with the same style, different subjects
-6. **Post-process** — add text overlays, logos, crop to platform sizes
+| Erro | Por que falha | Correção |
+|------|---------------|----------|
+| "A professional image" | Sem detalhe visual | Descreva assunto, cenário, estilo, iluminação |
+| Longo parágrafo de texto na imagem | Os modelos não conseguem renderizar parágrafos | 3-5 palavras no máximo; adicione o texto no pós-processamento |
+| "Make it look good" | Não é acionável | Especifique o estilo: "commercial photography, bright" |
+| Prompts com mais de 200 palavras | Os modelos perdem o foco | 40-80 palavras, específico em vez de abrangente |
+| Sem proporção | Tamanho de saída aleatório | Sempre especifique as dimensões ou a proporção |
+| "Logo in bottom right" | Posicionamento pouco confiável | Adicione os logos no pós-processamento |
+| "Make it viral" | Não é uma instrução visual | Descreva a estética que você quer |
+| Pedir screenshots de UI | A IA alucina interfaces | Capture screenshots reais |
 
 ---
 
-## Aspect Ratios Quick Reference
+## Fluxo de Geração em Lote
 
-| Use Case | Ratio | Pixels | Notes |
-|----------|-------|--------|-------|
-| Blog hero / OG image | 1.91:1 | 1200x630 | Universal web standard |
-| Full-width hero | 16:9 | 1920x1080 | Website headers |
-| Instagram Feed | 1:1 | 1080x1080 | Square |
-| Instagram Feed (tall) | 4:5 | 1080x1350 | More screen real estate |
-| Stories / Reels | 9:16 | 1080x1920 | Vertical full screen |
-| LinkedIn cover | 4:1 | 1584x396 | Personal profile |
-| Twitter/X header | 3:1 | 1500x500 | Profile banner |
-| Product Hunt gallery | 5:3 | 1270x760 | Launch page |
-| GitHub social preview | 2:1 | 1280x640 | Repo link card |
+Quando precisar de várias imagens com estilo consistente (por exemplo, uma série de blog ou uma campanha social):
+
+1. **Gere de 3 a 4 imagens de teste** com prompts de estilo diferentes
+2. **Escolha o estilo vencedor** com base no encaixe com a marca
+3. **Salve o prompt exato** como o seu template
+4. **Use a multirreferência do Flux** — envie a imagem vencedora como referência de estilo
+5. **Gere em lote** variações com o mesmo estilo e assuntos diferentes
+6. **Pós-processe** — adicione sobreposições de texto, logos e recortes para os tamanhos de cada plataforma
 
 ---
 
-## Cost Optimization
+## Referência Rápida de Proporções
 
-- **Iterate at low quality first** — use FLUX.2 [dev] or Gemini Flash for drafts, upgrade for finals
-- **Use references over long prompts** — Flux multi-reference produces more consistent results with fewer retries
-- **Batch similar requests** — generate all blog headers in one session with the same style
-- **Cache and reuse** — abstract backgrounds, patterns, and textures can be reused across multiple images
-- **Post-process instead of re-generate** — crop, overlay text, and adjust color in code rather than generating new images
+| Caso de uso | Proporção | Pixels | Observações |
+|-------------|-----------|--------|-------------|
+| Hero de blog / imagem OG | 1,91:1 | 1200x630 | Padrão universal da web |
+| Hero em largura total | 16:9 | 1920x1080 | Cabeçalhos de site |
+| Instagram Feed | 1:1 | 1080x1080 | Quadrado |
+| Instagram Feed (alto) | 4:5 | 1080x1350 | Mais área de tela |
+| Stories / Reels | 9:16 | 1080x1920 | Vertical em tela cheia |
+| Capa do LinkedIn | 4:1 | 1584x396 | Perfil pessoal |
+| Cabeçalho do Twitter/X | 3:1 | 1500x500 | Banner de perfil |
+| Galeria do Product Hunt | 5:3 | 1270x760 | Página de lançamento |
+| Prévia social do GitHub | 2:1 | 1280x640 | Card de link do repositório |
+
+---
+
+## Otimização de Custos
+
+- **Itere primeiro em baixa qualidade** — use o FLUX.2 [dev] ou o Gemini Flash para rascunhos e suba de nível nas versões finais
+- **Use referências em vez de prompts longos** — a multirreferência do Flux produz resultados mais consistentes com menos tentativas
+- **Agrupe pedidos semelhantes** — gere todos os cabeçalhos de blog numa mesma sessão com o mesmo estilo
+- **Armazene e reaproveite** — fundos abstratos, padrões e texturas podem ser reaproveitados em várias imagens
+- **Pós-processe em vez de gerar de novo** — recorte, sobreponha texto e ajuste a cor em código, em vez de gerar novas imagens

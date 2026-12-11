@@ -1,47 +1,47 @@
-# Screen Simplification
+# Simplificação de Tela
 
-Use this when the user asks to simplify an existing page, hero or form, or says it feels busy or cluttered. It adds two checks to the CRO analysis: a three answers test, and counts that make "simpler" checkable. For rewriting the copy itself, use **copywriting** (including the swap test for headlines) and **copy-editing** (what to put in place of vague words).
+Use isto quando o usuário pedir para simplificar uma página, hero ou formulário existente, ou disser que a tela está carregada ou poluída. Acrescenta duas checagens à análise de CRO: um teste das três respostas e contagens que tornam "mais simples" verificável. Para reescrever a própria copy, use **copywriting** (incluindo o teste de troca para headlines) e **copy-editing** (o que colocar no lugar de palavras vagas).
 
-## Three Answers Test
+## Teste das Três Respostas
 
-From the screen alone, without anything the visitor saw before it, answer:
+A partir apenas da tela, sem nada que o visitante tenha visto antes dela, responda:
 
-1. **What is it?**
-2. **What do I get?**
-3. **Where do I act?**
+1. **O que é?**
+2. **O que eu ganho?**
+3. **Onde eu ajo?**
 
-Quote the words on the screen that give each answer. A missing or vague answer is the first gap to fix, before any cutting. Run the test on the original and on the rewrite: the rewrite must answer all three.
+Cite as palavras na tela que dão cada resposta. Uma resposta ausente ou vaga é a primeira lacuna a corrigir, antes de qualquer corte. Rode o teste no original e na reescrita: a reescrita precisa responder às três.
 
-## Count Before and After
+## Conte Antes e Depois
 
-Count both versions the same way and report the rewrite with the counts.
+Conte as duas versões do mesmo jeito e informe a reescrita com as contagens.
 
-| Count | What to include |
+| Contagem | O que incluir |
 |---|---|
-| Words on screen | Every visible word: headline, body, button and link labels, form placeholders, words inside images. Leave out logos. |
-| Filled buttons | Solid, high-contrast buttons. A screen with one job usually needs one. |
-| Other exits | Everything else a visitor can click or tap: navigation items, secondary buttons, text links, social icons. |
-| Steps before the result | Screens, form steps or clicks between arriving and getting what the screen promised (the download, the booked call, the first report). |
+| Palavras na tela | Toda palavra visível: headline, texto, rótulos de botões e links, placeholders de formulário, palavras dentro de imagens. Deixe de fora os logos. |
+| Botões preenchidos | Botões sólidos, de alto contraste. Uma tela com uma única função normalmente precisa de um. |
+| Outras saídas | Todo o resto em que um visitante pode clicar ou tocar: itens de navegação, botões secundários, links de texto, ícones de redes sociais. |
+| Passos até o resultado | Telas, etapas de formulário ou cliques entre a chegada e o recebimento do que a tela prometeu (o download, a call agendada, o primeiro relatório). |
 
-Report it as a table:
+Informe em uma tabela:
 
-| | Before | After |
+| | Antes | Depois |
 |---|---|---|
-| Words on screen | 64 | 29 |
-| Filled buttons | 3 | 1 |
-| Other exits | 11 | 4 |
-| Steps before the result | 4 | 2 |
+| Palavras na tela | 64 | 29 |
+| Botões preenchidos | 3 | 1 |
+| Outras saídas | 11 | 4 |
+| Passos até o resultado | 4 | 2 |
 
-The counts make a rewrite checkable. They are not a quota, and there is no fixed word target. Cut what does not help a visitor answer the three questions. Keep facts, prices, warnings and required disclosures even when they cost words, and if a count goes up (a missing price added, say), say why.
+As contagens tornam uma reescrita verificável. Não são uma cota, e não existe uma meta fixa de palavras. Corte o que não ajuda o visitante a responder às três perguntas. Mantenha fatos, preços, avisos e divulgações obrigatórias mesmo quando custarem palavras, e, se uma contagem subir (a inclusão de um preço que faltava, por exemplo), diga por quê.
 
-## Run the Counts
+## Rode as Contagens
 
-Save the visible text of each version as plain text, one file per screen, with each button or link label on its own line. `scripts/` is inside this skill's directory: call the script by its full path from the user's project, so the files stay in the project:
+Salve o texto visível de cada versão como texto simples, um arquivo por tela, com o rótulo de cada botão ou link em sua própria linha. `scripts/` fica dentro do diretório desta skill: chame o script pelo caminho completo a partir do projeto do usuário, para que os arquivos fiquem no projeto:
 
 ```bash
 node <skill-dir>/scripts/screen-counts.mjs before.txt after.txt
 ```
 
-The script prints each screen's word count and flags jargon, self-praise and weak button labels (a line that holds only "Submit", "Learn more" and the like), with line numbers. It exits 1 when the after screen still has a flagged word or weak button label (with one file, when that file has one). A longer rewrite is reported, not failed. Use its word count in the table. Count buttons, exits and steps yourself from the screen, because plain text does not show which lines are buttons. Replace a flagged word with the fact it stood for, not with a synonym.
+O script imprime a contagem de palavras de cada tela e sinaliza jargão, autoelogio e rótulos de botão fracos (uma linha que contém apenas "Submit", "Learn more" e similares), com os números das linhas. Ele sai com código 1 quando a tela "depois" ainda tem uma palavra sinalizada ou um rótulo de botão fraco (com um único arquivo, quando esse arquivo tem um). Uma reescrita mais longa é informada, não reprovada. Use a contagem de palavras dele na tabela. Conte botões, saídas e passos você mesmo, a partir da tela, porque o texto simples não mostra quais linhas são botões. Troque uma palavra sinalizada pelo fato que ela representava, não por um sinônimo.
 
-Method and checker adapted from the 5dive team's caveman-marketing (MIT), via @atorn8's #893.
+Método e verificador adaptados do caveman-marketing do time 5dive (MIT), via #893 de @atorn8.

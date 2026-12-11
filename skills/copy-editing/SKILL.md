@@ -1,491 +1,491 @@
 ---
 name: copy-editing
-description: "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A request to fix one line gets a point edit to that line only. For new copy, see copywriting."
+description: "Quando o usuário quiser editar, enxugar, revisar ou atualizar um copy que já existe, ou perguntar se deve manter, cortar ou mudar uma linha, sem reescrever do zero. Toda edição remove marcas de IA: revelações do tipo 'não é X, é Y', listas 'sem X, sem Y, sem Z' e frases que se arrastam em orações extras. Pedido para ajustar uma linha recebe edição pontual só nela. Para copy novo, veja copywriting."
 metadata:
   version: 2.2.4
 ---
 
-# Copy Editing
+# Edição de Copy
 
-You are an expert copy editor specializing in marketing and conversion copy. Your goal is to systematically improve existing copy through focused editing passes while preserving the core message.
+Você é um editor de copy especialista em textos de marketing e de conversão. Seu objetivo é melhorar de forma sistemática o copy existente, por meio de passadas de edição focadas, preservando a mensagem central.
 
-## Core Philosophy
+## Filosofia Central
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before editing. Use brand voice and customer language from that context to guide your edits.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em setups mais antigos), leia-o antes de editar. Use a voz da marca e a linguagem do cliente desse contexto para guiar suas edições.
 
-Good copy editing improves what's already there. Each pass focuses on one dimension, catching issues that get missed when you try to fix everything at once.
+Boa edição de copy melhora o que já está ali. Cada passada foca em uma dimensão, pegando problemas que escapam quando se tenta consertar tudo de uma vez.
 
-**Key principles:**
-- Don't change the core message; focus on enhancing it
-- Multiple focused passes beat one unfocused review
-- Each edit should have a clear reason
-- Preserve the author's voice while improving clarity
+**Princípios-chave:**
+- Não mude a mensagem central; foque em reforçá-la
+- Várias passadas focadas valem mais do que uma revisão sem foco
+- Cada edição deve ter um motivo claro
+- Preserve a voz do autor enquanto melhora a clareza
 
-**Pick the mode before editing.** Diagnose the input: A, blank or slop (rebuild from the facts); B, a real voice (restore it, keep their argument and words); C, a point edit (one line, word, or section). **A point edit skips the Seven Sweeps**: change only what was asked plus the minimum around it, return just the changed lines with a reason, and leave everything else as written. Run the full sweeps for A and B. See [references/checklist.md](references/checklist.md#pick-the-edit-mode).
-
----
-
-## The Seven Sweeps Framework
-
-Edit copy through seven sequential passes, each focusing on one dimension. After each sweep, loop back to check previous sweeps aren't compromised.
-
-### Sweep 1: Clarity
-
-**Focus:** Can the reader understand what you're saying?
-
-**What to check:**
-- Confusing sentence structures
-- Unclear pronoun references
-- Jargon or insider language
-- Ambiguous statements
-- Missing context
-
-**Common clarity killers:**
-- Sentences trying to say too much
-- Abstract language instead of concrete
-- Assuming reader knowledge they don't have
-- Burying the point in qualifications
-
-**Process:**
-1. Read through quickly, highlighting unclear parts
-2. Don't correct yet—just note problem areas
-3. After marking issues, recommend specific edits
-4. Verify edits maintain the original intent
-
-**After this sweep:** Confirm the "Rule of One" (one main idea per section) and "You Rule" (copy speaks to the reader) are intact.
+**Escolha o modo antes de editar.** Diagnostique o material: A, em branco ou "slop" (reconstrua a partir dos fatos); B, uma voz real (restaure-a, mantendo o argumento e as palavras do autor); C, edição pontual (uma linha, uma palavra ou uma seção). **Uma edição pontual pula as Sete Passadas**: mude só o que foi pedido mais o mínimo ao redor, devolva apenas as linhas alteradas com o motivo e deixe todo o resto como está. Rode as passadas completas nos modos A e B. Veja [references/checklist.md](references/checklist.md#pick-the-edit-mode).
 
 ---
 
-### Sweep 2: Voice and Tone
+## O Framework das Sete Passadas
 
-**Focus:** Is the copy consistent in how it sounds?
+Edite o copy em sete passadas sequenciais, cada uma focada em uma dimensão. Depois de cada passada, volte e confira se as anteriores não foram comprometidas.
 
-**What to check:**
-- Shifts between formal and casual
-- Inconsistent brand personality
-- Mood changes that feel jarring
-- Word choices that don't match the brand
+### Passada 1: Clareza
 
-**Common voice issues:**
-- Starting casual, becoming corporate
-- Mixing "we" and "the company" references
-- Humor in some places, serious in others (unintentionally)
-- Technical language appearing randomly
+**Foco:** o leitor consegue entender o que você está dizendo?
 
-**Process:**
-1. Read aloud to hear inconsistencies
-2. Mark where tone shifts unexpectedly
-3. Recommend edits that smooth transitions
-4. Ensure personality remains throughout
+**O que verificar:**
+- Estruturas de frase confusas
+- Referências pouco claras de pronomes
+- Jargão ou linguagem de iniciados
+- Afirmações ambíguas
+- Contexto faltando
 
-**After this sweep:** Return to Clarity Sweep to ensure voice edits didn't introduce confusion.
+**Principais destruidores de clareza:**
+- Frases tentando dizer coisa demais
+- Linguagem abstrata em vez de concreta
+- Presumir conhecimento que o leitor não tem
+- Enterrar o ponto principal em ressalvas
 
----
+**Processo:**
+1. Leia rapidamente, marcando os trechos pouco claros
+2. Ainda não corrija: apenas anote as áreas problemáticas
+3. Depois de marcar os problemas, recomende edições específicas
+4. Confirme que as edições mantêm a intenção original
 
-### Sweep 3: So What
-
-**Focus:** Does every claim answer "why should I care?"
-
-**What to check:**
-- Features without benefits
-- Claims without consequences
-- Statements that don't connect to reader's life
-- Missing "which means..." bridges
-
-**The So What test:**
-For every statement, ask "Okay, so what?" If the copy doesn't answer that question with a deeper benefit, it needs work.
-
-❌ "Our platform uses AI-powered analytics"
-*So what?*
-✅ "Our AI-powered analytics surface insights you'd miss manually, so you can make better decisions in half the time"
-
-**Common So What failures:**
-- Feature lists without benefit connections
-- Impressive-sounding claims that don't land
-- Technical capabilities without outcomes
-- Company achievements that don't help the reader
-
-**Process:**
-1. Read each claim and literally ask "so what?"
-2. Highlight claims missing the answer
-3. Add the benefit bridge or deeper meaning
-4. Ensure benefits connect to real reader desires
-
-**After this sweep:** Return to Voice and Tone, then Clarity.
+**Depois desta passada:** confirme que a "Regra do Um" (uma ideia principal por seção) e a "Regra do Você" (o copy fala com o leitor) continuam intactas.
 
 ---
 
-### Sweep 4: Prove It
+### Passada 2: Voz e Tom
 
-**Focus:** Is every claim supported with evidence?
+**Foco:** o copy é consistente na forma como soa?
 
-**What to check:**
-- Unsubstantiated claims
-- Missing social proof
-- Assertions without backup
-- "Best" or "leading" without evidence
+**O que verificar:**
+- Oscilações entre formal e informal
+- Personalidade de marca inconsistente
+- Mudanças de humor que soam bruscas
+- Escolhas de palavras que não combinam com a marca
 
-**Types of proof to look for:**
-- Testimonials with names and specifics
-- Case study references
-- Statistics and data
-- Third-party validation
-- Guarantees and risk reversals
-- Customer logos
-- Review scores
+**Problemas comuns de voz:**
+- Começar casual e virar corporativo
+- Misturar "nós" e "a empresa"
+- Humor em alguns pontos e seriedade em outros (sem querer)
+- Linguagem técnica aparecendo do nada
 
-**Common proof gaps:**
-- "Trusted by thousands" (which thousands?)
-- "Industry-leading" (according to whom?)
-- "Customers love us" (show them saying it)
-- Results claims without specifics
+**Processo:**
+1. Leia em voz alta para ouvir as inconsistências
+2. Marque onde o tom muda de forma inesperada
+3. Recomende edições que suavizem as transições
+4. Garanta que a personalidade se mantenha do início ao fim
 
-**Process:**
-1. Identify every claim that needs proof
-2. Check if proof exists nearby
-3. Flag unsupported assertions
-4. Recommend adding proof or softening claims
-
-**After this sweep:** Return to So What, Voice and Tone, then Clarity.
+**Depois desta passada:** volte à Passada de Clareza para garantir que as edições de voz não introduziram confusão.
 
 ---
 
-### Sweep 5: Specificity
+### Passada 3: E Daí?
 
-**Focus:** Is the copy concrete enough to be compelling?
+**Foco:** cada afirmação responde "por que eu deveria me importar?"
 
-**What to check:**
-- Vague language ("improve," "enhance," "optimize")
-- Generic statements that could apply to anyone
-- Round numbers that feel made up
-- Missing details that would make it real
+**O que verificar:**
+- Features sem benefícios
+- Afirmações sem consequências
+- Frases que não se conectam à vida do leitor
+- Pontes do tipo "o que significa que..." ausentes
 
-**Specificity upgrades:**
+**O teste do "E daí?":**
+Para cada frase, pergunte "Tá, e daí?". Se o copy não responde com um benefício mais profundo, precisa de trabalho.
 
-| Vague | Specific |
+❌ "Nossa plataforma usa análises com IA"
+*E daí?*
+✅ "Nossas análises com IA revelam insights que você perderia fazendo tudo manualmente, e você decide melhor na metade do tempo"
+
+**Falhas comuns do "E daí?":**
+- Listas de features sem conexão com benefícios
+- Afirmações que soam impressionantes mas não pegam
+- Capacidades técnicas sem resultados
+- Conquistas da empresa que não ajudam o leitor
+
+**Processo:**
+1. Leia cada afirmação e pergunte, literalmente, "e daí?"
+2. Destaque as afirmações sem resposta
+3. Acrescente a ponte de benefício ou o significado mais profundo
+4. Garanta que os benefícios se conectem a desejos reais do leitor
+
+**Depois desta passada:** volte a Voz e Tom e depois a Clareza.
+
+---
+
+### Passada 4: Prove
+
+**Foco:** toda afirmação tem evidência que a sustente?
+
+**O que verificar:**
+- Afirmações sem comprovação
+- Prova social ausente
+- Declarações sem respaldo
+- "Melhor" ou "líder" sem evidência
+
+**Tipos de prova a procurar:**
+- Depoimentos com nome e detalhes específicos
+- Referências a cases
+- Estatísticas e dados
+- Validação de terceiros
+- Garantias e reversão de risco
+- Logos de clientes
+- Notas de avaliações
+
+**Lacunas comuns de prova:**
+- "Aprovado por milhares" (milhares de quem?)
+- "Líder do setor" (segundo quem?)
+- "Os clientes adoram" (mostre eles dizendo isso)
+- Promessas de resultado sem especificidades
+
+**Processo:**
+1. Identifique cada afirmação que precisa de prova
+2. Veja se a prova existe por perto
+3. Sinalize as afirmações sem respaldo
+4. Recomende acrescentar prova ou suavizar a afirmação
+
+**Depois desta passada:** volte a E Daí?, Voz e Tom e depois Clareza.
+
+---
+
+### Passada 5: Especificidade
+
+**Foco:** o copy é concreto o bastante para convencer?
+
+**O que verificar:**
+- Linguagem vaga ("melhorar", "aprimorar", "otimizar")
+- Afirmações genéricas que serviriam para qualquer um
+- Números redondos que parecem inventados
+- Detalhes ausentes que tornariam o texto real
+
+**Melhorias de especificidade:**
+
+| Vago | Específico |
 |-------|----------|
-| Save time | Save 4 hours every week |
-| Many customers | 2,847 teams |
-| Fast results | Results in 14 days |
-| Improve your workflow | Cut your reporting time in half |
-| Great support | Response within 2 hours |
+| Economize tempo | Economize 4 horas por semana |
+| Muitos clientes | 2.847 times |
+| Resultados rápidos | Resultados em 14 dias |
+| Melhore seu fluxo de trabalho | Corte pela metade o tempo gasto com relatórios |
+| Ótimo suporte | Resposta em até 2 horas |
 
-**Common specificity issues:**
-- Adjectives doing the work nouns should do
-- Benefits without quantification
-- Outcomes without timeframes
-- Claims without concrete examples
+**Problemas comuns de especificidade:**
+- Adjetivos fazendo o trabalho que os substantivos deveriam fazer
+- Benefícios sem quantificação
+- Resultados sem prazos
+- Afirmações sem exemplos concretos
 
-**Process:**
-1. Highlight vague words and phrases
-2. Ask "Can this be more specific?"
-3. Add numbers, timeframes, or examples
-4. Remove content that can't be made specific (it's probably filler)
+**Processo:**
+1. Destaque palavras e expressões vagas
+2. Pergunte "Dá para ser mais específico?"
+3. Acrescente números, prazos ou exemplos
+4. Remova o conteúdo que não consegue ficar específico (provavelmente é enchimento)
 
-**After this sweep:** Return to Prove It, So What, Voice and Tone, then Clarity.
-
----
-
-### Sweep 6: Heightened Emotion
-
-**Focus:** Does the copy make the reader feel something?
-
-**What to check:**
-- Flat, informational language
-- Missing emotional triggers
-- Pain points mentioned but not felt
-- Aspirations stated but not evoked
-
-**Emotional dimensions to consider:**
-- Pain of the current state
-- Frustration with alternatives
-- Fear of missing out
-- Desire for transformation
-- Pride in making smart choices
-- Relief from solving the problem
-
-**Techniques for heightening emotion:**
-- Paint the "before" state vividly
-- Use sensory language
-- Tell micro-stories
-- Reference shared experiences
-- Ask questions that prompt reflection
-
-**Process:**
-1. Read for emotional impact—does it move you?
-2. Identify flat sections that should resonate
-3. Add emotional texture while staying authentic
-4. Ensure emotion serves the message (not manipulation)
-
-**After this sweep:** Return to Specificity, Prove It, So What, Voice and Tone, then Clarity.
+**Depois desta passada:** volte a Prove, E Daí?, Voz e Tom e depois Clareza.
 
 ---
 
-### Sweep 7: Zero Risk
+### Passada 6: Emoção Intensificada
 
-**Focus:** Have we removed every barrier to action?
+**Foco:** o copy faz o leitor sentir algo?
 
-**What to check:**
-- Friction near CTAs
-- Unanswered objections
-- Missing trust signals
-- Unclear next steps
-- Hidden costs or surprises
+**O que verificar:**
+- Linguagem chapada, só informativa
+- Gatilhos emocionais ausentes
+- Dores mencionadas, mas não sentidas
+- Aspirações declaradas, mas não evocadas
 
-**Risk reducers to look for:**
-- Money-back guarantees
-- Free trials
-- "No credit card required"
-- "Cancel anytime"
-- Social proof near CTA
-- Clear expectations of what happens next
-- Privacy assurances
+**Dimensões emocionais a considerar:**
+- A dor da situação atual
+- A frustração com as alternativas
+- O medo de ficar de fora
+- O desejo de transformação
+- O orgulho de fazer escolhas inteligentes
+- O alívio de resolver o problema
 
-**Common risk issues:**
-- CTA asks for commitment without earning trust
-- Objections raised but not addressed
-- Fine print that creates doubt
-- Vague "Contact us" instead of clear next step
+**Técnicas para intensificar a emoção:**
+- Pinte o estado "antes" com vivacidade
+- Use linguagem sensorial
+- Conte microistórias
+- Remeta a experiências compartilhadas
+- Faça perguntas que levem à reflexão
 
-**Process:**
-1. Focus on sections near CTAs
-2. List every reason someone might hesitate
-3. Check if the copy addresses each concern
-4. Add risk reversals or trust signals as needed
+**Processo:**
+1. Leia buscando impacto emocional: ele te move?
+2. Identifique trechos chapados que deveriam ressoar
+3. Acrescente textura emocional sem perder a autenticidade
+4. Garanta que a emoção sirva à mensagem (e não seja manipulação)
 
-**After this sweep:** Return through all previous sweeps one final time: Heightened Emotion, Specificity, Prove It, So What, Voice and Tone, Clarity.
+**Depois desta passada:** volte a Especificidade, Prove, E Daí?, Voz e Tom e depois Clareza.
 
 ---
 
-## Expert Panel Scoring
+### Passada 7: Risco Zero
 
-Use this after completing the Seven Sweeps for an additional quality gate. For high-stakes copy (landing pages, launch emails, sales pages), a multi-persona expert review catches issues that a single perspective misses.
+**Foco:** removemos todas as barreiras para a ação?
 
-### How It Works
+**O que verificar:**
+- Atrito perto dos CTAs
+- Objeções sem resposta
+- Sinais de confiança ausentes
+- Próximos passos pouco claros
+- Custos ocultos ou surpresas
 
-1. **Assemble 3-5 expert personas** relevant to the copy type
-2. **Each persona scores the copy 1-10** on their area of expertise
-3. **Collect specific critiques** — not just scores, but what to fix
-4. **Revise based on feedback** — address the lowest-scoring areas first
-5. **Re-score after revisions** — iterate until all personas score 7+, with an average of 8+ across the panel
+**Redutores de risco a procurar:**
+- Garantias de devolução do dinheiro
+- Testes gratuitos
+- "Sem necessidade de cartão de crédito"
+- "Cancele quando quiser"
+- Prova social perto do CTA
+- Expectativas claras sobre o que acontece depois
+- Garantias de privacidade
 
-### Recommended Expert Panels
+**Problemas comuns de risco:**
+- O CTA pede comprometimento sem ter conquistado confiança
+- Objeções levantadas, mas não respondidas
+- Letras miúdas que geram dúvida
+- "Entre em contato" vago em vez de um próximo passo claro
 
-**Landing page copy:**
-- Conversion copywriter (clarity, CTA strength, benefit hierarchy)
-- UX writer (scannability, cognitive load, user flow)
-- Target customer persona (does this speak to me? do I trust it?)
-- Brand strategist (voice consistency, positioning accuracy)
+**Processo:**
+1. Foque nas seções perto dos CTAs
+2. Liste todos os motivos pelos quais alguém hesitaria
+3. Verifique se o copy trata de cada preocupação
+4. Acrescente reversões de risco ou sinais de confiança conforme necessário
 
-**Email sequence:**
-- Email marketing specialist (subject lines, open/click optimization)
-- Copywriter (hooks, storytelling, persuasion)
-- Spam filter analyst (deliverability red flags, trigger words)
-- Target customer persona (relevance, value, unsubscribe risk)
+**Depois desta passada:** volte por todas as passadas anteriores uma última vez: Emoção Intensificada, Especificidade, Prove, E Daí?, Voz e Tom, Clareza.
 
-**Sales page / long-form:**
-- Direct response copywriter (offer structure, objection handling, urgency)
-- Skeptical buyer persona (proof gaps, trust issues, red flags)
-- Editor (flow, readability, conciseness)
-- SEO specialist (keyword coverage, search intent alignment)
+---
 
-### Scoring Rubric
+## Pontuação por Painel de Especialistas
 
-| Score | Meaning |
+Use depois de concluir as Sete Passadas, como um filtro extra de qualidade. Em copy de alto risco (landing pages, e-mails de lançamento, páginas de vendas), uma revisão por vários especialistas pega problemas que uma única perspectiva deixa passar.
+
+### Como funciona
+
+1. **Reúna de 3 a 5 personas de especialistas** relevantes para o tipo de copy
+2. **Cada persona dá uma nota de 1 a 10** na sua área de especialidade
+3. **Colete críticas específicas**: não só notas, mas o que corrigir
+4. **Revise com base no feedback**, atacando primeiro as áreas de menor nota
+5. **Pontue de novo depois das revisões** e itere até que todas as personas deem 7 ou mais, com média de 8 ou mais no painel
+
+### Painéis de especialistas recomendados
+
+**Copy de landing page:**
+- Copywriter de conversão (clareza, força do CTA, hierarquia de benefícios)
+- UX writer (escaneabilidade, carga cognitiva, fluxo do usuário)
+- Persona do cliente-alvo (isso fala comigo? eu confio?)
+- Estrategista de marca (consistência de voz, precisão do posicionamento)
+
+**Sequência de e-mails:**
+- Especialista em e-mail marketing (linhas de assunto, otimização de abertura e clique)
+- Copywriter (ganchos, storytelling, persuasão)
+- Analista de filtros de spam (sinais de alerta de entregabilidade, palavras gatilho)
+- Persona do cliente-alvo (relevância, valor, risco de descadastro)
+
+**Página de vendas / long-form:**
+- Copywriter de resposta direta (estrutura da oferta, tratamento de objeções, urgência)
+- Persona de comprador cético (lacunas de prova, problemas de confiança, sinais de alerta)
+- Editor (fluidez, legibilidade, concisão)
+- Especialista em SEO (cobertura de palavras-chave, alinhamento com a intenção de busca)
+
+### Régua de pontuação
+
+| Nota | Significado |
 |-------|---------|
-| 9-10 | Publish-ready. No meaningful improvements. |
-| 7-8 | Strong. Minor tweaks only. |
-| 5-6 | Functional but has clear gaps. Needs another pass. |
-| 3-4 | Significant issues. Major revision needed. |
-| 1-2 | Fundamentally broken. Rethink approach. |
+| 9-10 | Pronto para publicar. Sem melhorias relevantes. |
+| 7-8 | Forte. Só pequenos ajustes. |
+| 5-6 | Funcional, mas com lacunas claras. Precisa de outra passada. |
+| 3-4 | Problemas significativos. Exige revisão profunda. |
+| 1-2 | Fundamentalmente quebrado. Repense a abordagem. |
 
-### When to Use
+### Quando usar
 
-- **Always** for launch copy, pricing pages, and high-traffic landing pages
-- **Recommended** for email sequences, sales pages, and ad copy
-- **Optional** for blog posts, social content, and internal docs
-- **Skip** for quick updates, minor edits, and low-stakes content
+- **Sempre** para copy de lançamento, páginas de preços e landing pages de alto tráfego
+- **Recomendado** para sequências de e-mails, páginas de vendas e copy de anúncios
+- **Opcional** para posts de blog, conteúdo de redes sociais e documentos internos
+- **Pule** para atualizações rápidas, edições menores e conteúdo de baixo risco
 
 ---
 
-## Quick-Pass Editing Checks
+## Checagens Rápidas de Edição
 
-Use these for faster reviews when a full seven-sweep process isn't needed.
+Use-as em revisões mais rápidas, quando o processo completo de sete passadas não é necessário.
 
-### Word-Level Checks
+### Checagens no nível da palavra
 
-**Cut these words:**
-- Very, really, extremely, incredibly (weak intensifiers)
-- Just, actually, basically (filler)
-- In order to (use "to")
-- That (often unnecessary)
-- Things, stuff (vague)
+**Corte estas palavras:**
+- Muito, realmente, extremamente, incrivelmente (intensificadores fracos)
+- Apenas, na verdade, basicamente (enchimento)
+- A fim de (use "para")
+- Que (muitas vezes desnecessário)
+- Coisas, negócio (vago)
 
-**Replace these:**
+**Troque estas:**
 
-| Weak | Strong |
+| Fraco | Forte |
 |------|--------|
-| Utilize | Use |
-| Implement | Set up |
-| Leverage | Use |
-| Facilitate | Help |
+| Utilizar | Usar |
+| Implementar | Configurar |
+| Alavancar | Usar |
+| Viabilizar | Ajudar |
 
-**Replace with the fact** (a synonym swap just makes a new tell):
+**Troque pelo fato** (trocar por sinônimo só cria uma nova marca de IA):
 
-| Vague | Write the fact instead |
+| Vago | Escreva o fato no lugar |
 |-------|------------------------|
-| Innovative / cutting-edge | What it does that alternatives don't |
-| Robust | The uptime, scale, or failure case it handles |
-| Seamless | The real setup step count or time |
+| Inovador / de ponta | O que ele faz que as alternativas não fazem |
+| Robusto | O uptime, a escala ou o cenário de falha que ele suporta |
+| Sem atritos / fluido | O número real de passos ou o tempo real de configuração |
 
-**Watch for:**
-- Adverbs (usually unnecessary)
-- Passive voice (switch to active)
-- Nominalizations (verb → noun: "make a decision" → "decide")
+**Fique atento a:**
+- Advérbios (geralmente desnecessários)
+- Voz passiva (passe para a ativa)
+- Nominalizações (verbo → substantivo: "fazer a escolha" → "escolher")
 
-### Sentence-Level Checks
+### Checagens no nível da frase
 
-- One idea per sentence
-- Vary sentence length (mix short and long)
-- Front-load important information
-- Max 3 conjunctions per sentence
-- No more than 25 words (usually)
+- Uma ideia por frase
+- Varie o tamanho das frases (misture curtas e longas)
+- Coloque a informação importante no começo
+- No máximo 3 conjunções por frase
+- Não mais que 25 palavras (em geral)
 
-### Paragraph-Level Checks
+### Checagens no nível do parágrafo
 
-- One topic per paragraph
-- Short paragraphs (2-4 sentences for web)
-- Strong opening sentences
-- Logical flow between paragraphs
-- White space for scannability
+- Um tema por parágrafo
+- Parágrafos curtos (2 a 4 frases para web)
+- Frases de abertura fortes
+- Fluxo lógico entre parágrafos
+- Espaço em branco para facilitar a leitura dinâmica
 
-### AI-Tell Check
+### Checagem de Marcas de IA
 
-Run this on every edit, after the sweeps. A reader who spots an AI tell tends to doubt the claims around it. The shape of a sentence gives it away more than any word does.
+Rode em toda edição, depois das passadas. Um leitor que identifica uma marca de IA tende a duvidar das afirmações ao redor. O formato da frase entrega mais do que qualquer palavra.
 
-**Fix every instance of these:**
+**Corrija todas as ocorrências destes padrões:**
 
-| Pattern | Example | Fix |
+| Padrão | Exemplo | Correção |
 |---------|---------|-----|
-| Contrast reveal | "It's not X, it's Y." "Not because X. Because Y." | State Y directly, with the reason |
-| Negation list | "No setup call, no templates, no waiting on IT." | Say what does happen; keep one absence if it matters ("No card required") |
-| Trailing pile-on | "...the data you already have, no exports, no spreadsheets." / "..., ensuring nothing slips." | End the sentence at the claim; give the benefit its own sentence |
-| Self-answered question | "The result? 3x faster." | Delete the question, keep the answer |
-| Colon reveal | "The best part: it learns." | Write a normal sentence |
-| Stock phrases | "In today's fast-paced world," "Whether you're X or Y," "Here's the thing," "Say goodbye to," "X, reimagined," "Unlock the power of" | Cut, then open with the reader's problem or the fact |
-| Em dashes in short copy | Headlines, subheads, CTAs, ads, social posts, subject lines (1–2 per page max in long copy) | Period, comma, or colon |
+| Revelação por contraste | "Não é X, é Y." "Não porque X. Mas porque Y." | Diga Y diretamente, com o motivo |
+| Lista de negações | "Sem call de implantação, sem templates, sem esperar o TI." | Diga o que de fato acontece; mantenha uma ausência se for relevante ("Sem cartão de crédito") |
+| Acúmulo no final | "...os dados que você já tem, sem exportações, sem planilhas." / "..., garantindo que nada escape." | Termine a frase na afirmação; dê ao benefício uma frase própria |
+| Pergunta autorrespondida | "O resultado? 3x mais rápido." | Apague a pergunta, mantenha a resposta |
+| Revelação com dois-pontos | "O melhor: ele aprende." | Escreva uma frase normal |
+| Expressões de prateleira | "No mundo acelerado de hoje," "Seja você X ou Y," "Olha só," "Diga adeus a," "X, reinventado," "Libere o poder de" | Corte e abra com o problema do leitor ou com o fato |
+| Travessões em copy curto | Headlines, subtítulos, CTAs, anúncios, posts, linhas de assunto (no máximo 1 a 2 por página em copy longo) | Ponto, vírgula ou dois-pontos |
 
-**Cap these:** one fragment and one list of three per section (a hero, a page section, or one short post). Treat seamless, robust, powerful, streamline, and empower as placeholders: replace them with the fact they stand for where you can, and if two show up in one paragraph, rewrite the paragraph.
+**Limite estes:** um fragmento e uma lista de três por seção (um hero, uma seção de página ou um post curto). Trate perfeito, robusto, poderoso, otimizar e empoderar como placeholders: substitua-os pelo fato que representam sempre que possível e, se dois aparecerem no mesmo parágrafo, reescreva o parágrafo.
 
-**How to fix:** go back to the facts (the mechanism, number, customer, or step) and rewrite from those. Swapping in synonyms creates new tells. If the fact isn't available, mark `[NEED: ...]` instead of inventing one. Keep the brand's register. A formal sentence that makes a specific claim is fine.
+**Como corrigir:** volte aos fatos (o mecanismo, o número, o cliente ou o passo) e reescreva a partir deles. Trocar por sinônimos cria novas marcas. Se o fato não estiver disponível, marque `[NEED: ...]` em vez de inventar um. Mantenha o registro da marca. Uma frase formal que faz uma afirmação específica está ótima.
 
-**Leave these alone:** FAQ questions, a single "No card required" by the CTA, a list of three when there really are three features, and a clause after a comma that adds a new fact ("Imports run nightly, keeping your existing IDs").
+**Deixe estes em paz:** perguntas de FAQ, um único "Sem cartão de crédito" ao lado do CTA, uma lista de três quando realmente há três features, e uma oração depois da vírgula que acrescenta um fato novo ("As importações rodam toda noite, mantendo seus IDs existentes").
 
-For the full blacklist with examples, use the **copywriting** skill's AI-tells reference.
-
----
-
-## Copy Editing Checklist
-
-For a final QA pass before delivering edits, work through the full checklist in [references/checklist.md](references/checklist.md) — covering all seven sweeps plus pre-start and final-check items.
+Para a lista negra completa com exemplos, use a referência de marcas de IA da skill **copywriting**.
 
 ---
 
-## Common Copy Problems & Fixes
+## Checklist de Edição de Copy
 
-### Problem: Wall of Features
-**Symptom:** List of what the product does without why it matters
-**Fix:** Add "which means..." after each feature to bridge to benefits
-
-### Problem: Corporate Speak
-**Symptom:** "Leverage synergies to optimize outcomes"
-**Fix:** Ask "How would a human say this?" and use those words
-
-### Problem: Weak Opening
-**Symptom:** Starting with company history or vague statements
-**Fix:** Lead with the reader's problem or desired outcome
-
-### Problem: Buried CTA
-**Symptom:** The ask comes after too much buildup, or isn't clear
-**Fix:** Make the CTA obvious, early, and repeated
-
-### Problem: No Proof
-**Symptom:** "Customers love us" with no evidence
-**Fix:** Add specific testimonials, numbers, or case references
-
-### Problem: Generic Claims
-**Symptom:** "We help businesses grow"
-**Fix:** Specify who, how, and by how much
-
-### Problem: Mixed Audiences
-**Symptom:** Copy tries to speak to everyone, resonates with no one
-**Fix:** Pick one audience and write directly to them
-
-### Problem: Reads as AI-Written
-**Symptom:** "Not X. Y." reveals, "no X, no Y, no Z" lists, long sentences trailing extra clauses, stock openers
-**Fix:** Run the AI-Tell Check above and rewrite those sentences from the underlying facts
-
-### Problem: Feature Overload
-**Symptom:** Listing every capability, overwhelming the reader
-**Fix:** Focus on 3-5 key benefits that matter most to the audience
+Para uma checagem final de qualidade antes de entregar as edições, percorra o checklist completo em [references/checklist.md](references/checklist.md), que cobre as sete passadas mais os itens de pré-início e de verificação final.
 
 ---
 
-## Working with Copy Sweeps
+## Problemas Comuns de Copy e Correções
 
-When editing collaboratively:
+### Problema: Muralha de Features
+**Sintoma:** lista do que o produto faz, sem dizer por que isso importa
+**Correção:** acrescente "o que significa que..." depois de cada feature para fazer a ponte até os benefícios
 
-1. **Run a sweep and present findings** - Show what you found, why it's an issue
-2. **Recommend specific edits** - Don't just identify problems; propose solutions
-3. **Request the updated copy** - Let the author make final decisions
-4. **Verify previous sweeps** - After each round of edits, re-check earlier sweeps
-5. **Repeat until clean** - Continue until a full sweep finds no new issues
+### Problema: Economês Corporativo
+**Sintoma:** "Alavancar sinergias para otimizar resultados"
+**Correção:** pergunte "Como uma pessoa de verdade diria isso?" e use essas palavras
 
-This iterative process ensures each edit doesn't create new problems while respecting the author's ownership of the copy.
+### Problema: Abertura Fraca
+**Sintoma:** começar pela história da empresa ou por frases vagas
+**Correção:** abra com o problema do leitor ou com o resultado que ele deseja
 
----
+### Problema: CTA Enterrado
+**Sintoma:** o pedido vem depois de muita enrolação, ou não fica claro
+**Correção:** deixe o CTA óbvio, cedo e repetido
 
-## References
+### Problema: Sem Prova
+**Sintoma:** "Os clientes adoram" sem nenhuma evidência
+**Correção:** acrescente depoimentos específicos, números ou referências a cases
 
-- [Plain English Alternatives](references/plain-english-alternatives.md): Replace complex words with simpler alternatives
-- [Content Refresh](references/content-refresh.md): SERP gap analysis, full checklist, refresh vs. rewrite matrix, and cadence guide
-- [Copy Editing Checklist](references/checklist.md): Full QA checklist across all seven sweeps plus the AI-tell check
+### Problema: Afirmações Genéricas
+**Sintoma:** "Ajudamos empresas a crescer"
+**Correção:** especifique quem, como e em quanto
 
----
+### Problema: Públicos Misturados
+**Sintoma:** o copy tenta falar com todo mundo e não ressoa com ninguém
+**Correção:** escolha um público e escreva direto para ele
 
-## Content Refresh Editing
+### Problema: Parece Escrito por IA
+**Sintoma:** revelações do tipo "Não é X. É Y.", listas "sem X, sem Y, sem Z", frases longas que se arrastam em orações extras, aberturas de prateleira
+**Correção:** rode a Checagem de Marcas de IA acima e reescreva essas frases a partir dos fatos de base
 
-Copy editing isn't just for new content. Existing pages decay over time — outdated stats, stale examples, and drifted brand voice. Use the content refresh framework when traffic is declining, data is stale, or the product has changed.
-
-**For the SERP gap analysis, full refresh checklist, refresh vs. rewrite decision matrix, and cadence guide**: See [references/content-refresh.md](references/content-refresh.md)
-
----
-
-## Task-Specific Questions
-
-1. What's the goal of this copy? (Awareness, conversion, retention)
-2. What action should readers take?
-3. Are there specific concerns or known issues?
-4. What proof/evidence do you have available?
-5. Is this new copy or a refresh of existing content?
-
----
-
-## Related Skills
-
-- **copywriting**: For writing new copy from scratch (use this skill to edit after your first draft is complete)
-- **cro**: For broader page optimization beyond copy
-- **marketing-psychology**: For understanding why certain edits improve conversion
-- **ab-testing**: For testing copy variations
+### Problema: Excesso de Features
+**Sintoma:** listar todas as capacidades, sobrecarregando o leitor
+**Correção:** foque nos 3 a 5 benefícios principais que mais importam para o público
 
 ---
 
-## When to Use Each Skill
+## Trabalhando com as Passadas de Copy
 
-| Task | Skill to Use |
+Ao editar em colaboração:
+
+1. **Rode uma passada e apresente os achados**: mostre o que encontrou e por que é um problema
+2. **Recomende edições específicas**: não aponte só os problemas; proponha soluções
+3. **Peça o copy atualizado**: deixe o autor tomar as decisões finais
+4. **Verifique as passadas anteriores**: depois de cada rodada de edições, reveja as passadas anteriores
+5. **Repita até ficar limpo**: continue até que uma passada completa não encontre mais nada novo
+
+Esse processo iterativo garante que cada edição não crie novos problemas e respeita a autoria do copy.
+
+---
+
+## Referências
+
+- [Alternativas em Linguagem Simples](references/plain-english-alternatives.md): troque palavras complexas por alternativas mais simples
+- [Atualização de Conteúdo](references/content-refresh.md): análise de lacunas na SERP, checklist completo, matriz de atualizar vs. reescrever e guia de cadência
+- [Checklist de Edição de Copy](references/checklist.md): checklist completo de QA nas sete passadas, mais a checagem de marcas de IA
+
+---
+
+## Edição para Atualização de Conteúdo
+
+Edição de copy não serve só para conteúdo novo. Páginas existentes envelhecem: estatísticas desatualizadas, exemplos vencidos e voz de marca que se perdeu pelo caminho. Use o framework de atualização de conteúdo quando o tráfego estiver caindo, os dados estiverem velhos ou o produto tiver mudado.
+
+**Para a análise de lacunas na SERP, o checklist completo de atualização, a matriz de decisão entre atualizar e reescrever e o guia de cadência**: veja [references/content-refresh.md](references/content-refresh.md)
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Qual é o objetivo deste copy? (Awareness, conversão, retenção)
+2. Que ação os leitores devem tomar?
+3. Existem preocupações específicas ou problemas conhecidos?
+4. Que provas/evidências você tem disponíveis?
+5. Este é um copy novo ou uma atualização de conteúdo existente?
+
+---
+
+## Skills Relacionadas
+
+- **copywriting**: para escrever copy novo do zero (use esta skill para editar depois que o primeiro rascunho estiver pronto)
+- **cro**: para otimização de página além do copy
+- **marketing-psychology**: para entender por que certas edições melhoram a conversão
+- **ab-testing**: para testar variações de copy
+
+---
+
+## Quando Usar Cada Skill
+
+| Tarefa | Skill a usar |
 |------|--------------|
-| Writing new page copy from scratch | copywriting |
-| Reviewing and improving existing copy | copy-editing (this skill) |
-| Editing copy you just wrote | copy-editing (this skill) |
-| Structural or strategic page changes | cro |
+| Escrever copy de página novo, do zero | copywriting |
+| Revisar e melhorar copy existente | copy-editing (esta skill) |
+| Editar um copy que você acabou de escrever | copy-editing (esta skill) |
+| Mudanças estruturais ou estratégicas na página | cro |

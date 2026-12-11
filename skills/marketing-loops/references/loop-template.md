@@ -1,12 +1,12 @@
-# Loop Template
+# Template de Loop
 
-A copy-paste template for authoring your own marketing loop. Fill every one of the nine parts — a loop missing its **state/idempotency**, **self-check**, or **stop/bail-out** isn't a system, it's a way to do the wrong thing on a schedule.
+Um template de copiar e colar para criar o seu próprio loop de marketing. Preencha as nove partes: um loop sem **estado/idempotência**, **autoverificação** ou **parada/saída de emergência** não é um sistema, é uma forma de fazer a coisa errada em uma agenda.
 
-Before you start, sanity-check that this *should* be a loop at all (see "When NOT to loop" in `SKILL.md`): it's recurring, signal-driven, and doesn't require human judgment to set strategy or creative direction each run.
+Antes de começar, confira se isto *deve* mesmo ser um loop (veja "Quando NÃO usar um loop" em `SKILL.md`): ele é recorrente, movido por sinais e não exige julgamento humano para definir estratégia ou direção criativa a cada execução.
 
 ---
 
-## Blank template (copy this)
+## Template em branco (copie isto)
 
 ```markdown
 ### The <name> loop
@@ -26,23 +26,23 @@ Before you start, sanity-check that this *should* be a loop at all (see "When NO
 
 ---
 
-## Fill-in prompts (answer these, in order)
+## Perguntas de preenchimento (responda na ordem)
 
-1. **What outcome does this protect or grow?** (rankings, ad efficiency, activation, retention, revenue, referrals) → *Purpose*
-2. **How fast does that signal actually change?** (hours / days / weeks / months) → *Check cadence*
-3. **What has to be true before it's worth acting?** (a threshold crossed, a new item appeared, a regression vs. baseline) → *Acts when*
-4. **What data does it read and what does it produce each run?** → *Loop body* + *Output*
-5. **What would make it act on a false signal?** (noise, seasonality, a tracking break, too-small a sample) → *Self-check*
-6. **What must it remember so it doesn't repeat itself?** (dedupe key, cooldown, last-run marker) → *State / idempotency*
-7. **When should it stop, skip, or hand off to a human?** (no action needed, error, spend/publish decision, N failed attempts) → *Stop / bail-out*
+1. **Que resultado isto protege ou faz crescer?** (rankings, eficiência de anúncios, ativação, retenção, receita, indicações) → *Purpose*
+2. **Com que velocidade esse sinal realmente muda?** (horas / dias / semanas / meses) → *Check cadence*
+3. **O que precisa ser verdade para valer a pena agir?** (um limite cruzado, um item novo apareceu, uma regressão em relação à linha de base) → *Acts when*
+4. **Que dados ele lê e o que produz a cada execução?** → *Loop body* + *Output*
+5. **O que o faria agir sobre um sinal falso?** (ruído, sazonalidade, uma quebra de tracking, amostra pequena demais) → *Self-check*
+6. **O que ele precisa lembrar para não se repetir?** (chave de deduplicação, cooldown, marcador da última execução) → *State / idempotency*
+7. **Quando ele deve parar, pular ou passar para um humano?** (nenhuma ação necessária, erro, decisão de gasto/publicação, N tentativas fracassadas) → *Stop / bail-out*
 
-If you can't answer 5, 6, and 7 concretely, the loop isn't ready to run.
+Se você não consegue responder às perguntas 5, 6 e 7 de forma concreta, o loop não está pronto para rodar.
 
 ---
 
-## Worked example (blank → filled)
+## Exemplo prático (de em branco a preenchido)
 
-Say you sell a freemium API tool and want to stop losing signups who never make their first API call.
+Digamos que você venda uma ferramenta de API freemium e queira parar de perder cadastros que nunca fazem a primeira chamada de API.
 
 ```markdown
 ### The first-call activation loop
@@ -60,20 +60,20 @@ Say you sell a freemium API tool and want to stop losing signups who never make 
 - **Output**: A staged activation email per qualifying user + a daily count of new activations.
 ```
 
-Notice what makes it safe: the **self-check** guards against a tracking bug emailing active users, the **state** stops it re-nagging, and the **stop** caps attempts and hands off instead of looping forever.
+Repare no que o torna seguro: a **autoverificação** protege contra um bug de tracking que mandaria e-mail para usuários ativos, o **estado** impede que ele incomode as mesmas pessoas de novo, e a **parada** limita as tentativas e passa a bola em vez de ficar em loop para sempre.
 
 ---
 
-## Ship checklist
+## Checklist de lançamento
 
-Before you schedule a new loop, confirm:
+Antes de agendar um novo loop, confirme:
 
-- [ ] All nine parts are filled — especially self-check, state, and stop.
-- [ ] Cadence matches signal speed (you're not checking daily for a weekly-moving signal).
-- [ ] It's designed so **most runs do nothing** — it acts only on a real condition.
-- [ ] Anything that **spends money or publishes** has a human checkpoint (unless caps + an allowlist are explicitly authorized).
-- [ ] State prevents double-acting and re-nagging the same people.
-- [ ] There's an error path (stale data → report "stale," don't fabricate movement) and a manual off switch.
-- [ ] For scheduling mechanics, see the "Scheduling a loop" section in `SKILL.md`.
+- [ ] As nove partes estão preenchidas, especialmente autoverificação, estado e parada.
+- [ ] A cadência combina com a velocidade do sinal (você não está checando diariamente um sinal que se move semanalmente).
+- [ ] Ele foi desenhado para que **a maioria das execuções não faça nada**: só age diante de uma condição real.
+- [ ] Qualquer coisa que **gasta dinheiro ou publica** tem um checkpoint humano (a menos que tetos + uma allowlist estejam explicitamente autorizados).
+- [ ] O estado impede agir em dobro e incomodar as mesmas pessoas de novo.
+- [ ] Existe um caminho de erro (dados desatualizados → relate "desatualizado", não fabrique movimento) e um interruptor manual de desligamento.
+- [ ] Para a mecânica de agendamento, veja a seção "Agendando um loop" em `SKILL.md`.
 
-Once it runs, give it a few cycles and ask the "is this a vanity loop?" question: if nobody acts on the output, delete it.
+Depois que ele rodar, dê alguns ciclos e faça a pergunta "é um loop de vaidade?": se ninguém age sobre a saída, apague-o.

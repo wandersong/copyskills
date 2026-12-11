@@ -1,135 +1,135 @@
-# Pipeline & Funnel Math
+# Matemática de pipeline e funil
 
-Load this when the user asks how much pipeline or how many leads they need, whether their coverage is enough, why conversion rates disagree between reports, or what marketing-sourced pipeline is worth. It covers planning backward from a bookings target, measuring stage conversion honestly, velocity, coverage, and the CRM data to pull. For which touch deserves credit, see the **attribution** skill. For CAC payback, see the **ads** skill's payback reference.
+Carregue este playbook quando o usuário perguntar quanto pipeline ou quantos leads precisa, se a cobertura (coverage) é suficiente, por que as taxas de conversão divergem entre relatórios, ou quanto vale o pipeline originado por marketing. Cobre planejar de trás para frente a partir de uma meta de bookings, medir a conversão por etapa com honestidade, velocidade, cobertura e os dados do CRM a extrair. Para saber qual toque merece o crédito, veja a skill **attribution**. Para o payback do CAC, veja a referência de payback da skill **ads**.
 
-## Plan Backward From the Target
+## Planeje de trás para frente a partir da meta
 
-Start from bookings and divide by each conversion rate, top to bottom of the funnel in reverse. Use rates from your own matured cohorts (see the next section), not benchmarks.
+Comece pelos bookings e divida por cada taxa de conversão, do fundo ao topo do funil. Use taxas das suas próprias coortes maduras (veja a próxima seção), não benchmarks.
 
 ```
-Wins needed        = bookings target ÷ average deal size
-Opportunities      = wins ÷ opportunity win rate
-SQLs               = opportunities ÷ SQL-to-opportunity rate
-MQLs               = SQLs ÷ MQL-to-SQL rate
-Leads              = MQLs ÷ lead-to-MQL rate
-Pipeline value     = opportunities × average deal size
+Vitórias necessárias  = meta de bookings ÷ ticket médio
+Oportunidades         = vitórias ÷ win rate das oportunidades
+SQLs                  = oportunidades ÷ taxa de SQL para oportunidade
+MQLs                  = SQLs ÷ taxa de MQL para SQL
+Leads                 = MQLs ÷ taxa de lead para MQL
+Valor do pipeline     = oportunidades × ticket médio
 ```
 
-### Worked example
+### Exemplo prático
 
-New-business target next quarter: **$1,200,000**. Trailing four quarters: average closed-won deal **$30,000**, opportunity win rate **25%**, SQL→opportunity **60%**, MQL→SQL **35%**, lead→MQL **10%**.
+Meta de novos negócios no próximo trimestre: **US$ 1.200.000**. Últimos quatro trimestres: ticket médio de closed-won **US$ 30.000**, win rate das oportunidades **25%**, SQL→oportunidade **60%**, MQL→SQL **35%**, lead→MQL **10%**.
 
-| Step | Calculation | Result |
-|------|-------------|--------|
-| Wins | 1,200,000 ÷ 30,000 | 40 |
-| Opportunities | 40 ÷ 0.25 | 160 |
-| SQLs | 160 ÷ 0.60 | 266.7 → **267** |
-| MQLs | 266.7 ÷ 0.35 | 761.9 → **762** |
-| Leads | 761.9 ÷ 0.10 | 7,619.05 → **7,620** |
-| Pipeline value | 160 × 30,000 | **$4,800,000** (4.0× target) |
+| Etapa | Cálculo | Resultado |
+|-------|---------|-----------|
+| Vitórias | 1.200.000 ÷ 30.000 | 40 |
+| Oportunidades | 40 ÷ 0,25 | 160 |
+| SQLs | 160 ÷ 0,60 | 266,7 → **267** |
+| MQLs | 266,7 ÷ 0,35 | 761,9 → **762** |
+| Leads | 761,9 ÷ 0,10 | 7.619,05 → **7.620** |
+| Valor do pipeline | 160 × 30.000 | **US$ 4.800.000** (4,0x a meta) |
 
-- **Carry unrounded values down the chain and round up only at the end.** Rounding up at every step gives 267 → 763 → 7,630 leads; the drift grows with each stage.
-- **Shift by cycle length.** If the median opportunity takes 90 days to close, the 160 opportunities must be *created* roughly one cycle before the quarter they close in. A plan that generates them inside the quarter misses it.
-- **Split by source before handing out targets.** If marketing historically sources 60% of opportunities, marketing's share is 96 opportunities ($2.88M of pipeline), not all 160. Use the same source definition you use in reporting (see "Sourced vs. Influenced" below).
-- **Segment when deal size or win rate differs by more than a little.** One blended chain for SMB and enterprise hides the fact that one segment may need 3× the leads per dollar. Run the chain per segment and add the results.
+- **Carregue os valores sem arredondar ao longo da cadeia e arredonde para cima só no final.** Arredondar para cima a cada passo dá 267 → 763 → 7.630 leads; o desvio cresce a cada estágio.
+- **Desloque pelo tamanho do ciclo.** Se a oportunidade mediana leva 90 dias para fechar, as 160 oportunidades precisam ser *criadas* mais ou menos um ciclo antes do trimestre em que fecham. Um plano que as gera dentro do trimestre erra o alvo.
+- **Divida por origem antes de distribuir metas.** Se o marketing historicamente origina 60% das oportunidades, a parte do marketing é de 96 oportunidades (US$ 2,88 milhões de pipeline), não as 160. Use a mesma definição de origem que você usa nos relatórios (veja "Originado vs. influenciado" abaixo).
+- **Segmente quando o ticket ou o win rate diferem mais do que pouco.** Uma única cadeia combinada de SMB e enterprise esconde que um segmento pode precisar de 3x mais leads por dólar. Rode a cadeia por segmento e some os resultados.
 
-## Measure Conversion by Cohort, Not by Period
+## Meça a conversão por coorte, não por período
 
-A **period ratio** divides this quarter's SQLs by this quarter's MQLs. The SQLs often came from last quarter's MQLs, so the ratio mixes two populations and swings with volume changes.
+Uma **razão de período** divide os SQLs deste trimestre pelos MQLs deste trimestre. Os SQLs muitas vezes vieram dos MQLs do trimestre passado, então a razão mistura duas populações e oscila com mudanças de volume.
 
-A **cohort rate** follows one group: of the MQLs created in Q1, how many reached SQL within a fixed window (say 60 days)?
+Uma **taxa de coorte** acompanha um grupo: dos MQLs criados no T1, quantos chegaram a SQL dentro de uma janela fixa (digamos, 60 dias)?
 
-| Method | Numbers | Rate |
+| Método | Números | Taxa |
 |--------|---------|------|
-| Period ratio | 150 SQLs in Q2 ÷ 400 MQLs in Q2 | 37.5% |
-| Cohort rate | 133 of 380 Q1 MQLs reached SQL within 60 days | 35.0% |
+| Razão de período | 150 SQLs no T2 ÷ 400 MQLs no T2 | 37,5% |
+| Taxa de coorte | 133 de 380 MQLs do T1 chegaram a SQL em 60 dias | 35,0% |
 
-Use cohort rates for planning. Rules that keep them honest:
+Use taxas de coorte para planejar. Regras que as mantêm honestas:
 
-- **Only use matured cohorts.** A cohort whose window has not closed is still converting. Show it as pending, not as a low rate.
-- **Count "ever reached," not current stage.** A deal now closed-lost still passed through SQL and opportunity. Counting current stage undercounts every upstream conversion.
-- **Set one rule for skipped stages.** An opportunity created straight from a demo request skipped MQL. Decide once whether it counts in the MQL denominator, write it down, and apply it to every cohort.
-- **Fix the window per stage.** Use a window around the 80th-90th percentile of observed time between the two stages, so slow converters are counted without waiting forever.
-- **Report counts with rates.** 3 of 8 is not a reliable 37.5%. Below roughly 30 entrants per cohort, pool quarters or segments before planning on the rate.
+- **Use apenas coortes maduras.** Uma coorte cuja janela ainda não fechou continua convertendo. Mostre-a como pendente, não como uma taxa baixa.
+- **Conte "chegou alguma vez", não o estágio atual.** Um negócio hoje closed-lost passou por SQL e oportunidade. Contar o estágio atual subestima todas as conversões anteriores.
+- **Defina uma regra para estágios pulados.** Uma oportunidade criada direto de um pedido de demo pulou o MQL. Decida uma vez se ela entra no denominador de MQL, escreva e aplique a toda coorte.
+- **Fixe a janela por estágio.** Use uma janela em torno do percentil 80-90 do tempo observado entre os dois estágios, para contar os convertedores lentos sem esperar para sempre.
+- **Reporte contagens junto com as taxas.** 3 de 8 não é um 37,5% confiável. Abaixo de cerca de 30 entrantes por coorte, agrupe trimestres ou segmentos antes de planejar com a taxa.
 
-## Pipeline Velocity
+## Velocidade do pipeline
 
 ```
-Velocity (per day) = (open opportunities × win rate × average deal size) ÷ average cycle length in days
+Velocidade (por dia) = (oportunidades abertas × win rate × ticket médio) ÷ duração média do ciclo em dias
 ```
 
-120 open opportunities × 0.25 × $30,000 ÷ 90 days = **$10,000 per day**.
+120 oportunidades abertas × 0,25 × US$ 30.000 ÷ 90 dias = **US$ 10.000 por dia**.
 
-Velocity is a **diagnostic for which lever to pull**, not a forecast:
+A velocidade é um **diagnóstico de qual alavanca puxar**, não um forecast:
 
-- Each numerator term moves velocity proportionally: a 10% better win rate is +10%.
-- Cycle length is in the denominator: cutting 90 days to 81 (−10%) raises velocity by **11.1%**, slightly more than a 10% numerator gain.
-- It mixes a snapshot (open opportunities) with historical rates. $10,000 × 90 = $900,000 does not mean $900,000 will close next quarter; use the coverage check below for that.
-- Compute it per segment. A blended figure with a few large enterprise deals tells an SMB team little.
+- Cada termo do numerador move a velocidade proporcionalmente: um win rate 10% melhor é +10%.
+- A duração do ciclo está no denominador: cortar de 90 para 81 dias (−10%) eleva a velocidade em **11,1%**, um pouco mais que um ganho de 10% no numerador.
+- Ela mistura uma foto do momento (oportunidades abertas) com taxas históricas. US$ 10.000 × 90 = US$ 900.000 não significa que US$ 900.000 vão fechar no próximo trimestre; para isso, use a checagem de cobertura abaixo.
+- Calcule por segmento. Um número combinado com alguns negócios enterprise grandes diz pouco a um time de SMB.
 
-## Coverage: Weight by Stage, Then Compare
+## Cobertura: pondere por etapa e depois compare
 
-"3-4× coverage" is a shortcut. The coverage you need is **1 ÷ the win rate of the pipeline you are counting**: at a 25% win rate you need 4×; at 40% you need 2.5×.
+"Cobertura de 3-4x" é um atalho. A cobertura de que você precisa é **1 ÷ o win rate do pipeline que você está contando**: com win rate de 25% você precisa de 4x; com 40%, de 2,5x.
 
-Check a quarter in three steps:
+Cheque um trimestre em três passos:
 
-1. **Count only pipeline that can close this quarter**: close date inside the period, not closed, and past your first qualified stage.
-2. **Weight each stage by its historical in-quarter win rate**: of deals that sat in that stage with a close date in the quarter, what share closed-won *in that quarter*? Slipped deals count as not won.
-3. **Compare expected value with the remaining target.**
+1. **Conte apenas o pipeline que pode fechar neste trimestre**: data de fechamento dentro do período, não fechado e além da sua primeira etapa qualificada.
+2. **Pondere cada etapa pelo seu win rate histórico dentro do trimestre**: dos negócios que estavam naquela etapa com data de fechamento no trimestre, que fração fechou como closed-won *naquele trimestre*? Negócios que escorregaram contam como não ganhos.
+3. **Compare o valor esperado com a meta restante.**
 
-### Worked example
+### Exemplo prático
 
-Quarter target $1,200,000; already closed-won $300,000; remaining **$900,000**.
+Meta do trimestre US$ 1.200.000; já closed-won US$ 300.000; restante **US$ 900.000**.
 
-| Stage | Open amount | In-quarter win rate | Expected |
-|-------|-------------|---------------------|----------|
-| Discovery | $1,000,000 | 15% | $150,000 |
-| Proposal | $800,000 | 40% | $320,000 |
-| Negotiation | $500,000 | 70% | $350,000 |
-| **Total** | **$2,300,000** | | **$820,000** |
+| Etapa | Valor em aberto | Win rate no trimestre | Esperado |
+|-------|-----------------|-----------------------|----------|
+| Discovery | US$ 1.000.000 | 15% | US$ 150.000 |
+| Proposta | US$ 800.000 | 40% | US$ 320.000 |
+| Negociação | US$ 500.000 | 70% | US$ 350.000 |
+| **Total** | **US$ 2.300.000** | | **US$ 820.000** |
 
-Raw coverage is 2,300,000 ÷ 900,000 = **2.56×**, which looks thin but close. Expected value is **$820,000**, an **$80,000 gap**. Closing it with new Discovery-stage pipeline at 15% would take about $533,000 created *and* closed in-quarter, which is unlikely for a 90-day cycle. The decision is to pull in late-stage deals or reset the forecast, not to ask marketing for more top-of-funnel this quarter.
+A cobertura bruta é 2.300.000 ÷ 900.000 = **2,56x**, o que parece apertado, mas próximo. O valor esperado é de **US$ 820.000**, uma **lacuna de US$ 80.000**. Fechá-la com novo pipeline de Discovery a 15% exigiria cerca de US$ 533.000 criados *e* fechados no trimestre, o que é improvável num ciclo de 90 dias. A decisão é antecipar negócios em estágio avançado ou redefinir o forecast, não pedir mais topo de funil ao marketing neste trimestre.
 
-## Sourced vs. Influenced Pipeline
+## Pipeline originado vs. influenciado
 
-Agree on these definitions before reporting marketing's contribution:
+Concorde com estas definições antes de reportar a contribuição do marketing:
 
-| Term | Definition | Adds up to total pipeline? |
-|------|------------|---------------------------|
-| **Sourced** | One source per opportunity, set from a locked field at creation (e.g., the original source of the account or primary contact before the opportunity existed) | Yes, every opportunity counted once |
-| **Influenced** | Opportunity had at least one marketing touch in a defined window before creation or close | No, the same deal counts for every channel that touched it |
+| Termo | Definição | Soma o pipeline total? |
+|-------|-----------|------------------------|
+| **Originado (sourced)** | Uma origem por oportunidade, definida a partir de um campo travado na criação (por ex., a origem original da conta ou do contato principal antes de a oportunidade existir) | Sim, cada oportunidade é contada uma vez |
+| **Influenciado (influenced)** | A oportunidade teve pelo menos um toque de marketing em uma janela definida antes da criação ou do fechamento | Não, o mesmo negócio conta para cada canal que o tocou |
 
-- **Lock the sourced field.** If reps can overwrite source after creation, sourced pipeline drifts toward whoever edits last.
-- **Never sum influenced pipeline across channels** and compare it to total pipeline. It will exceed 100% by design.
-- **Report "unknown" as its own row.** Spreading unknown-source deals proportionally across channels hides a tracking problem.
-- **Sourced is not incremental.** A deal marketing sourced might have arrived anyway. For whether a channel caused pipeline, use a holdout or incrementality test (see the **attribution** skill).
+- **Trave o campo de origem.** Se os vendedores podem sobrescrever a origem depois da criação, o pipeline originado deriva para quem editou por último.
+- **Nunca some o pipeline influenciado entre canais** para compará-lo ao pipeline total. Ele passará de 100% por construção.
+- **Reporte "desconhecido" como uma linha própria.** Espalhar proporcionalmente os negócios de origem desconhecida entre os canais esconde um problema de rastreamento.
+- **Originado não é incremental.** Um negócio que o marketing originou poderia ter chegado de qualquer jeito. Para saber se um canal causou pipeline, use um teste de holdout ou de incrementalidade (veja a skill **attribution**).
 
-## What to Pull From the CRM
+## O que extrair do CRM
 
-| Need | HubSpot | Salesforce |
-|------|---------|------------|
-| Opportunity cohort | Deals: Create date, Close date, Amount, Deal stage, Pipeline | `Opportunity`: `CreatedDate`, `CloseDate`, `Amount`, `StageName`, `IsClosed`, `IsWon` |
-| Stage entry dates | `hs_v2_date_entered_{stage_id}` on deals and contacts | `OpportunityHistory` (changes to Stage, Amount, Probability, Close Date) |
-| Lead → opportunity link | Contact lifecycle stage entry dates plus deal associations | `Lead`: `IsConverted`, `ConvertedDate`, `ConvertedOpportunityId` |
-| Source | Original source on contact/company, copied to a locked deal property by your own workflow at creation | `Opportunity.LeadSource` or a locked custom source field |
+| Necessidade | HubSpot | Salesforce |
+|-------------|---------|------------|
+| Coorte de oportunidades | Deals: Create date, Close date, Amount, Deal stage, Pipeline | `Opportunity`: `CreatedDate`, `CloseDate`, `Amount`, `StageName`, `IsClosed`, `IsWon` |
+| Datas de entrada nas etapas | `hs_v2_date_entered_{stage_id}` em deals e contatos | `OpportunityHistory` (mudanças em Stage, Amount, Probability, Close Date) |
+| Ligação lead → oportunidade | Datas de entrada nos lifecycle stages do contato mais as associações com deals | `Lead`: `IsConverted`, `ConvertedDate`, `ConvertedOpportunityId` |
+| Origem | Original source no contato/empresa, copiada para uma propriedade travada do deal por um workflow seu na criação | `Opportunity.LeadSource` ou um campo customizado de origem travado |
 
-- HubSpot's v2 stage-entry properties do not fill in a date for a skipped stage, so a blank entry date can mean "skipped," not "never reached." Apply your skipped-stage rule explicitly.
-- Check the earliest date each history source is reliable (for example, when field history tracking was turned on) and do not compute cohorts before it.
-- Exclude test and internal accounts the same way as the pipeline metrics section in the main skill.
-- Pull closed-lost and disqualified records too. Analysing only won deals inflates every rate.
+- As propriedades v2 de entrada em etapa do HubSpot não preenchem uma data para uma etapa pulada, então uma data de entrada em branco pode significar "pulou", não "nunca chegou". Aplique sua regra de estágio pulado de forma explícita.
+- Verifique a data mais antiga em que cada fonte de histórico é confiável (por exemplo, quando o rastreamento do histórico de campos foi ativado) e não calcule coortes anteriores a ela.
+- Exclua contas de teste e internas da mesma forma que na seção de métricas de pipeline da skill principal.
+- Extraia também os registros closed-lost e desqualificados. Analisar só os negócios ganhos infla todas as taxas.
 
-Field references: [Salesforce Opportunity](https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-opportunity.html), [OpportunityHistory](https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-opportunityhistory.html), [Lead](https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-lead.html); [HubSpot v2 stage properties announcement](https://community.hubspot.com/t/upcoming-sunset-of-legacy-stage-calculated-properties-for-contacts-and-deals/114378).
+Referências de campos: [Salesforce Opportunity](https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-opportunity.html), [OpportunityHistory](https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-opportunityhistory.html), [Lead](https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-lead.html); [anúncio das propriedades de etapa v2 do HubSpot](https://community.hubspot.com/t/upcoming-sunset-of-legacy-stage-calculated-properties-for-contacts-and-deals/114378).
 
-## Common Failure Modes
+## Modos de falha comuns
 
-- **Planning on benchmarks.** Industry ranges are for sanity checks; plans use your matured cohorts.
-- **Period ratios in the plan.** They swing with volume and mix two cohorts.
-- **One blended funnel** across segments with very different deal sizes or cycles.
-- **Ignoring lag.** Pipeline created this quarter mostly closes next quarter at a 90-day cycle.
-- **Flat coverage rules.** 3× is too little at a 20% win rate and too much at 50%.
-- **Counting slipped deals as open wins.** Push history is part of the in-quarter win rate.
-- **Influenced pipeline presented as sourced**, or summed across channels.
+- **Planejar com benchmarks.** Faixas do setor servem para checagem de sanidade; os planos usam suas coortes maduras.
+- **Razões de período no plano.** Elas oscilam com o volume e misturam duas coortes.
+- **Um funil combinado** entre segmentos com tickets ou ciclos muito diferentes.
+- **Ignorar o lag.** O pipeline criado neste trimestre, num ciclo de 90 dias, fecha em sua maioria no próximo.
+- **Regras de cobertura fixas.** 3x é pouco com win rate de 20% e demais com 50%.
+- **Contar negócios que escorregaram como vitórias em aberto.** O histórico de adiamentos faz parte do win rate dentro do trimestre.
+- **Pipeline influenciado apresentado como originado**, ou somado entre canais.
 
-## Output
+## Saída
 
-When asked for pipeline math, deliver: the inputs used and their source cohorts (with counts), the backward chain per segment, the timing shift, a stage-weighted coverage table for the current quarter, and the single decision it points to. Flag any rate based on an immature or small cohort.
+Ao ser pedido para fazer a matemática de pipeline, entregue: os dados de entrada usados e as coortes de origem (com contagens), a cadeia de trás para frente por segmento, o deslocamento de tempo, uma tabela de cobertura ponderada por etapa para o trimestre atual e a única decisão para a qual ela aponta. Sinalize qualquer taxa baseada em coorte imatura ou pequena.

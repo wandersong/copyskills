@@ -1,86 +1,86 @@
-# Crypto and Web3: Teardown Pack
+# Cripto e Web3: Pacote de Teardown
 
-Load this pack for exchanges, wallets, DeFi protocols, layer-1 and layer-2 networks, and NFT or token projects. Crypto is the one industry where much of the growth evidence is public by design: activity is recorded on-chain, and incentive programs are announced openly.
+Carregue este pacote para exchanges, carteiras, protocolos DeFi, redes layer-1 e layer-2 e projetos de NFT ou token. Cripto é o único setor em que boa parte da evidência de crescimento é pública por desenho: a atividade é registrada on-chain e os programas de incentivo são anunciados abertamente.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Wallet connection libraries (WalletConnect, RainbowKit, wagmi, ethers, web3.js) in the app's scripts. `teardown.mjs stack` flags WalletConnect; check the app page's source for the others
-- "Connect wallet" buttons, `app.` subdomains for the protocol interface, and links to block explorers
-- Token tickers, contract addresses, audits, docs on GitBook or Mintlify, and governance forums (often Discourse at `gov.` or `forum.`)
-- Community links to Discord, Telegram, and X before any email signup
-- `teardown.mjs detect <domain>` flags WalletConnect and wallet and on-chain language; `teardown.mjs subdomains <domain>` shows `app.`, `gov.`, `bridge.`, `stake.` launches by date
+- Bibliotecas de conexão de carteiras (WalletConnect, RainbowKit, wagmi, ethers, web3.js) nos scripts do app. O `teardown.mjs stack` sinaliza o WalletConnect; confira o código-fonte da página do app para as demais
+- Botões "Connect wallet", subdomínios `app.` para a interface do protocolo e links para exploradores de blocos
+- Tickers de tokens, endereços de contratos, auditorias, documentação no GitBook ou Mintlify e fóruns de governança (muitas vezes Discourse em `gov.` ou `forum.`)
+- Links de comunidade para Discord, Telegram e X antes de qualquer cadastro por e-mail
+- `teardown.mjs detect <domain>` sinaliza WalletConnect e linguagem de carteira e on-chain; `teardown.mjs subdomains <domain>` mostra lançamentos de `app.`, `gov.`, `bridge.`, `stake.` por data
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Incentives drive most spikes.** Points programs, airdrops, liquidity mining, and fee rebates bring users fast. The question is how many stay after the incentive ends.
-- **Market cycles move everything.** Activity across the whole category rises and falls with prices. Compare the target against peers in the same period before crediting any move.
-- **Community is the main owned channel.** Discord, Telegram, and X often matter more than email or search, and founders' accounts carry outsized reach.
-- **Integrations are distribution.** Being listed in wallets, aggregators, and other protocols' interfaces brings volume without marketing spend.
-- **Exchanges grow on listings and regions.** New token listings, new country licenses, and fiat on-ramps change what users can do.
+- **Incentivos geram a maioria dos picos.** Programas de pontos, airdrops, liquidity mining e rebates de taxas trazem usuários rápido. A questão é quantos ficam depois que o incentivo acaba.
+- **Ciclos de mercado movem tudo.** A atividade em toda a categoria sobe e desce com os preços. Compare o alvo com pares no mesmo período antes de creditar qualquer movimento.
+- **A comunidade é o principal canal próprio.** Discord, Telegram e X muitas vezes importam mais do que e-mail ou busca, e as contas dos fundadores têm alcance desproporcional.
+- **Integrações são distribuição.** Estar listado em carteiras, agregadores e interfaces de outros protocolos traz volume sem gasto de marketing.
+- **Exchanges crescem com listagens e regiões.** Novas listagens de tokens, novas licenças por país e on-ramps em moeda fiduciária mudam o que os usuários podem fazer.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ On-chain activity over time | Block explorers and public analytics dashboards (Dune, DefiLlama, Token Terminal) | Daily active addresses, transactions, volume, and fees: real usage, not estimates |
-| ★ Total value locked (TVL) by day | DefiLlama for DeFi protocols | Deposits over time, by chain. Jumps line up with incentive launches |
-| ★ Points and airdrop announcements | The project's blog, docs, X, and governance forum | Dated incentive moves. Each launch, season, and end becomes a move in moves.csv |
-| ★ Retention after incentives | On-chain activity in the weeks after a points season or airdrop ends | Whether the incentive bought lasting users or only mercenary activity |
-| Governance proposals | The governance forum and voting platform (Snapshot, Tally) | Budgets for growth, grants, incentives, and partnerships, with amounts and dates |
-| Ecosystem grants | The foundation's grants page and announcements | Which builders and integrations they fund to grow usage |
-| Integration listings | Wallet app directories, aggregators, partner pages | Where they get distribution, and when each listing started |
-| Exchange listings | Exchange announcement pages | Dated listings that changed liquidity and reach |
-| Referral and affiliate codes | Their referral page; creator links with codes | The reward structure and who promotes them |
-| ★ Token unlocks and treasury moves | The token's vesting schedule in docs, and treasury addresses on explorers | Dated supply unlocks and treasury spending; growth pushes often cluster around unlocks |
-| Paid attention programs | Creator or KOL rounds, posting leaderboards that reward mentions, ambassador programs | Whether reach on X was bought; label these posts as paid, not organic |
-| Community size over time | Discord and Telegram member counts, X followers (Wayback for older counts) | Community growth around launches and incentives |
-| Audits and incidents | Audit reports, post-mortems, incident trackers | Exploits and outages that stalled growth |
-| Licensing by region | Their legal or regions page; regulator registers | Countries added or exited, dated |
+| ★ Atividade on-chain ao longo do tempo | Exploradores de blocos e painéis públicos de analytics (Dune, DefiLlama, Token Terminal) | Endereços ativos diários, transações, volume e taxas: uso real, não estimativas |
+| ★ Total value locked (TVL) por dia | DefiLlama para protocolos DeFi | Depósitos ao longo do tempo, por chain. Os saltos coincidem com lançamentos de incentivos |
+| ★ Anúncios de pontos e airdrops | O blog, a documentação, o X e o fórum de governança do projeto | Movimentos de incentivo datados. Cada lançamento, temporada e encerramento vira um movimento no moves.csv |
+| ★ Retenção após incentivos | Atividade on-chain nas semanas após o fim de uma temporada de pontos ou airdrop | Se o incentivo comprou usuários duradouros ou apenas atividade mercenária |
+| Propostas de governança | O fórum de governança e a plataforma de votação (Snapshot, Tally) | Orçamentos para crescimento, grants, incentivos e parcerias, com valores e datas |
+| Grants do ecossistema | A página de grants da fundação e os anúncios | Quais construtores e integrações eles financiam para crescer o uso |
+| Listagens de integração | Diretórios de apps de carteiras, agregadores, páginas de parceiros | De onde vem a distribuição deles e quando cada listagem começou |
+| Listagens em exchanges | Páginas de anúncios das exchanges | Listagens datadas que mudaram liquidez e alcance |
+| Códigos de indicação e afiliados | A página de indicação deles; links de criadores com códigos | A estrutura de recompensas e quem os promove |
+| ★ Desbloqueios de tokens e movimentos do tesouro | O cronograma de vesting do token na documentação e os endereços do tesouro em exploradores | Desbloqueios de oferta e gastos do tesouro datados; as investidas de crescimento muitas vezes se concentram em torno de desbloqueios |
+| Programas de atenção paga | Rodadas de criadores ou KOLs, leaderboards de posts que premiam menções, programas de embaixadores | Se o alcance no X foi comprado; rotule esses posts como pagos, não orgânicos |
+| Tamanho da comunidade ao longo do tempo | Número de membros no Discord e Telegram, seguidores no X (Wayback para contagens antigas) | Crescimento da comunidade em torno de lançamentos e incentivos |
+| Auditorias e incidentes | Relatórios de auditoria, post-mortems, rastreadores de incidentes | Exploits e quedas que travaram o crescimento |
+| Licenciamento por região | A página jurídica ou de regiões deles; registros de reguladores | Países adicionados ou abandonados, datados |
 
-## Going Inside
+## Entrando por Dentro
 
-- Use a wallet the user controls and approves for research. Never ask for seed phrases or private keys, and never sign transactions the user hasn't reviewed.
-- Don't move or spend funds without explicit approval, including gas fees.
-- Screenshot onboarding: wallet connection, the first-action prompt, the points dashboard, and the referral prompt.
-- For exchanges, account creation means identity verification (KYC). Do it only under the user's real identity with approval.
-- Never farm an airdrop or points program with multiple wallets, wash trade, or game any incentive. That breaks the program's rules and often the law.
+- Use uma carteira que o usuário controle e aprove para a pesquisa. Nunca peça seed phrases ou chaves privadas e nunca assine transações que o usuário não tenha revisado.
+- Não mova nem gaste fundos sem aprovação explícita, incluindo taxas de gas.
+- Tire screenshot do onboarding: conexão da carteira, o prompt da primeira ação, o painel de pontos e o convite de indicação.
+- Em exchanges, criar conta significa verificação de identidade (KYC). Faça isso apenas sob a identidade real do usuário e com aprovação.
+- Nunca faça farm de um airdrop ou programa de pontos com várias carteiras, wash trading ou burle qualquer incentivo. Isso viola as regras do programa e, muitas vezes, a lei.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Securities rules:** regulators in the US and elsewhere can treat some tokens, yield products, and staking programs as securities, and the US position has been shifting. Copying a token incentive or a yield claim can carry legal risk. Check with counsel.
-- **Stablecoins:** the US GENIUS Act (signed July 18, 2025) set federal rules for payment stablecoin issuers, including limits on marketing them as government-backed or insured.
-- **Ad platform policies:** Google Ads requires certification for crypto exchange and wallet ads in many countries and bans some products outright. Meta requires prior written permission or a qualifying license for most crypto ads. Both vary by country.
-- **Regional rules:** the EU's MiCA framework, the UK FCA's financial promotions regime, and others limit how crypto can be marketed to retail users.
-- **Sanctions and KYC rules** limit where exchanges can operate and who they can serve.
-- **Influencer disclosure:** paid promotion must be disclosed under FTC rules in the US and similar rules elsewhere.
+- **Regras de valores mobiliários:** reguladores nos EUA e em outros lugares podem tratar alguns tokens, produtos de rendimento e programas de staking como valores mobiliários, e a posição dos EUA vem mudando. Copiar um incentivo de token ou uma alegação de rendimento pode trazer risco jurídico. Consulte um advogado.
+- **Stablecoins:** o GENIUS Act dos EUA (assinado em 18 de julho de 2025) estabeleceu regras federais para emissores de stablecoins de pagamento, incluindo limites para divulgá-las como garantidas pelo governo ou seguradas.
+- **Políticas das plataformas de anúncios:** o Google Ads exige certificação para anúncios de exchanges e carteiras cripto em muitos países e proíbe alguns produtos por completo. A Meta exige permissão prévia por escrito ou uma licença qualificada para a maioria dos anúncios de cripto. Ambos variam por país.
+- **Regras regionais:** o marco MiCA da UE, o regime de promoções financeiras da FCA do Reino Unido e outros limitam como cripto pode ser divulgado a investidores de varejo.
+- **Regras de sanções e KYC** limitam onde as exchanges podem operar e a quem podem servir.
+- **Divulgação de influenciadores:** a promoção paga deve ser divulgada conforme as regras da FTC nos EUA e regras semelhantes em outros lugares.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A referral program with on-chain or account rewards | **referrals** |
-| Integration and partner listings that bring distribution | **co-marketing** |
-| A founder-led presence on X with build-in-public updates | **social** |
-| Docs and guides that rank for "how to" searches in the category | **content-strategy**, **programmatic-seo** |
-| A community program with clear roles and recognition | **community-marketing** |
-| A launch sequence for new features, chains, or seasons | **launch** |
+| Um programa de indicação com recompensas on-chain ou na conta | **referrals** |
+| Listagens de integração e de parceiros que trazem distribuição | **co-marketing** |
+| Uma presença liderada pelo fundador no X com atualizações de build in public | **social** |
+| Documentação e guias que ranqueiam em buscas de "como fazer" na categoria | **content-strategy**, **programmatic-seo** |
+| Um programa de comunidade com papéis e reconhecimento claros | **community-marketing** |
+| Uma sequência de lançamento para novas funcionalidades, chains ou temporadas | **launch** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Daily and monthly active addresses:** unique wallets interacting with the contracts
-- **TVL:** value deposited in the protocol
-- **Volume and fees:** trading or transaction volume, and fees earned
-- **Retention after incentives:** share of users still active weeks after a program ends
-- **Cost per retained user:** incentive spend divided by users still active later
-- **Verified accounts:** for exchanges, accounts that finished KYC and funded
+- **Endereços ativos diários e mensais:** carteiras únicas interagindo com os contratos
+- **TVL:** valor depositado no protocolo
+- **Volume e taxas:** volume de negociação ou de transações e taxas auferidas
+- **Retenção após incentivos:** parcela dos usuários ainda ativos semanas depois do fim de um programa
+- **Custo por usuário retido:** gasto com incentivos dividido pelos usuários ainda ativos depois
+- **Contas verificadas:** para exchanges, contas que concluíram o KYC e fizeram depósito

@@ -1,85 +1,85 @@
-# Media and Creators: Teardown Pack
+# Mídia e Criadores: Pacote de Teardown
 
-Load this pack for publishers, newsletters, podcasts, YouTube channels, and creator businesses. The product is attention, so growth means audience growth plus how that audience gets monetized, and much of it comes from other creators through cross-promotion, recommendations, and guest spots.
+Carregue este pacote para veículos de publicação, newsletters, podcasts, canais do YouTube e negócios de criadores. O produto é atenção, então crescimento significa crescimento de audiência mais a forma como essa audiência é monetizada, e boa parte dele vem de outros criadores por meio de promoção cruzada, recomendações e participações como convidado.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- A subscribe form as the main call to action, with an archive of past issues or episodes.
-- Newsletter platforms as CNAMEs or hosts in `teardown.mjs dns <domain>` (beehiiv, Substack, Ghost, Kit, and others), and podcast hosts in feed URLs.
-- A "Sponsor" or "Advertise" page, often with a media kit.
-- Membership, paid subscription, course, or merch pages tied to the same audience.
-- `teardown.mjs detect <domain>` flags these together as media or creator.
+- Um formulário de inscrição como principal chamada para ação, com um arquivo de edições ou episódios passados.
+- Plataformas de newsletter como CNAMEs ou hosts no `teardown.mjs dns <domain>` (beehiiv, Substack, Ghost, Kit e outras) e hosts de podcast nas URLs de feed.
+- Uma página "Patrocine" ou "Anuncie", muitas vezes com um media kit.
+- Páginas de assinatura de membros, assinatura paga, cursos ou merchandising ligadas à mesma audiência.
+- `teardown.mjs detect <domain>` sinaliza esses itens em conjunto como mídia ou criador.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Other creators are the main channel.** Cross-promotions, recommendations inside newsletter platforms, guest appearances, and collaborations drive most audience growth for many creators.
-- **Paid subscriber acquisition.** Many newsletters buy subscribers through ads, paid recommendation networks, and referral programs, then earn it back through sponsorships.
-- **The format and cadence.** A consistent format, title pattern, and schedule compound; changes in cadence often line up with growth.
-- **Monetization mix.** Sponsorships, paid subscriptions, products, and affiliate income each push the creator toward different growth tactics.
-- **Platform algorithms.** On YouTube, TikTok, and podcasts, a single breakout piece of content can step up the whole curve.
+- **Outros criadores são o principal canal.** Promoções cruzadas, recomendações dentro de plataformas de newsletter, participações como convidado e colaborações impulsionam a maior parte do crescimento de audiência de muitos criadores.
+- **Aquisição paga de assinantes.** Muitas newsletters compram assinantes por anúncios, redes de recomendação paga e programas de indicação e depois recuperam o investimento com patrocínios.
+- **O formato e a cadência.** Um formato, um padrão de título e uma agenda consistentes se acumulam; mudanças de cadência muitas vezes coincidem com o crescimento.
+- **O mix de monetização.** Patrocínios, assinaturas pagas, produtos e receita de afiliados empurram, cada um, o criador para táticas de crescimento diferentes.
+- **Algoritmos de plataformas.** No YouTube, no TikTok e em podcasts, um único conteúdo de grande sucesso pode elevar toda a curva.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Subscriber or audience claims over time | `teardown.mjs history <url>` and `teardown.mjs hero <url>` on the homepage, sponsor page, and media kit | Self-reported audience size by date; label it reported, and each jump becomes a move in moves.csv |
-| ★ Sponsorship rate card | The "Advertise" page and media kit, plus archived versions | Prices, open rates they claim, and how pricing rose with audience |
-| Sponsors over time | Issue archives and episode notes, listing every sponsor and date | Who pays them and how full the ad inventory is |
-| ★ Cross-promotions and recommendations | Recommendation lists on their sign-up page and profile (Substack recommendations, beehiiv's recommendations), "I also read" sections, and mentions in other newsletters | Which creators swap audiences with them; dated swaps become moves |
-| ★ Paid recommendation networks | The post-sign-up "you might also like" screen on their form and on others' forms (beehiiv Boosts, SparkLoop, Kit's Creator Network) | Whether they buy subscribers per head through recommendations, or sell recommendations to others |
-| Sponsorship marketplaces | Their listings on creator sponsorship marketplaces and newsletter ad networks | Public prices and audience claims, often more detailed than the media kit |
-| Referral program | Referral pages with reward tiers, plus archives | How much growth comes from readers recruiting readers |
-| Paid growth | `teardown.mjs sc-ads` and ad libraries for subscribe-focused ads | Whether they buy subscribers, and the lead magnet they use |
-| Content cadence and format | Issue or episode archives, dated | Publishing rhythm and format changes |
-| Breakout content | ScrapeCreators pulls on YouTube, TikTok, X, and Instagram, ranked within each channel | The pieces that stepped up the curve |
-| Guest appearances | Podcast guest lists and YouTube collaborations, from transcripts and show notes | Borrowed audiences and when they started |
-| Product and membership launches | `teardown.mjs sitemap-growth <domain>` and archived pricing pages | When they added paid tiers, courses, or communities |
-| Social follower history | Archived profile pages and public trackers such as Social Blade for YouTube | Audience growth on each platform, dated |
-| ★ Podcast rankings and reviews | Podcast chart positions and review counts over time | Ranking moves and listener growth proxies |
+| ★ Alegações de assinantes ou audiência ao longo do tempo | `teardown.mjs history <url>` e `teardown.mjs hero <url>` na home, na página de patrocínio e no media kit | Tamanho de audiência autodeclarado por data; rotule como relatado, e cada salto vira um movimento no moves.csv |
+| ★ Tabela de preços de patrocínio | A página "Anuncie" e o media kit, além de versões arquivadas | Preços, taxas de abertura que alegam e como o preço subiu com a audiência |
+| Patrocinadores ao longo do tempo | Arquivos de edições e notas de episódios, listando cada patrocinador e data | Quem os paga e quão cheio está o inventário de anúncios |
+| ★ Promoções cruzadas e recomendações | Listas de recomendação na página de inscrição e no perfil (recomendações do Substack, recomendações do beehiiv), seções "também leio" e menções em outras newsletters | Quais criadores trocam audiência com eles; trocas datadas viram movimentos |
+| ★ Redes de recomendação paga | A tela "você também pode gostar" após a inscrição, no formulário deles e nos de outros (beehiiv Boosts, SparkLoop, Creator Network do Kit) | Se compram assinantes por cabeça via recomendações ou vendem recomendações a outros |
+| Marketplaces de patrocínio | As listagens deles em marketplaces de patrocínio de criadores e redes de anúncios de newsletters | Preços públicos e alegações de audiência, muitas vezes mais detalhados do que o media kit |
+| Programa de indicação | Páginas de indicação com níveis de recompensa, além de arquivos | Quanto do crescimento vem de leitores recrutando leitores |
+| Crescimento pago | `teardown.mjs sc-ads` e bibliotecas de anúncios para anúncios focados em inscrição | Se compram assinantes e a isca digital que usam |
+| Cadência e formato do conteúdo | Arquivos de edições ou episódios, datados | Ritmo de publicação e mudanças de formato |
+| Conteúdos de grande sucesso | Coletas do ScrapeCreators no YouTube, TikTok, X e Instagram, ranqueadas dentro de cada canal | As peças que elevaram a curva |
+| Participações como convidado | Listas de convidados de podcasts e colaborações no YouTube, a partir de transcrições e notas dos programas | Audiências emprestadas e quando começaram |
+| Lançamentos de produtos e assinaturas de membros | `teardown.mjs sitemap-growth <domain>` e páginas de preços arquivadas | Quando adicionaram planos pagos, cursos ou comunidades |
+| Histórico de seguidores em redes sociais | Páginas de perfil arquivadas e rastreadores públicos como o Social Blade para o YouTube | Crescimento de audiência em cada plataforma, datado |
+| ★ Rankings e reviews de podcasts | Posições em paradas de podcasts e contagens de reviews ao longo do tempo | Movimentos de ranking e indicadores de crescimento de ouvintes |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Subscribe** with approval, under the user's real identity, and log the welcome sequence, every issue, every sponsor, and every upsell for 30 days.
-- **Walk the paid tier sign-up** to the final step and stop; note the price, trial, and what's behind the paywall.
-- **Request the media kit** only if the user is genuinely open to sponsoring; otherwise use the public sponsor page.
-- **Guardrails:** don't sign up many fake addresses to test referral rewards; that inflates their numbers and breaks most referral terms. Don't pitch a cross-promotion you don't intend to run.
+- **Inscreva-se** com aprovação, sob a identidade real do usuário, e registre a sequência de boas-vindas, cada edição, cada patrocinador e cada upsell por 30 dias.
+- **Percorra o cadastro do plano pago** até a etapa final e pare; anote o preço, o trial e o que fica atrás do paywall.
+- **Solicite o media kit** apenas se o usuário estiver genuinamente aberto a patrocinar; caso contrário, use a página pública de patrocínio.
+- **Salvaguardas:** não cadastre vários endereços falsos para testar recompensas de indicação; isso infla os números deles e viola a maioria dos termos de indicação. Não proponha uma promoção cruzada que você não pretende executar.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Sponsorship disclosure:** the FTC's Endorsement Guides (US, revised in 2023), the UK's CAP Code, and platform policies (YouTube's paid promotion label, Instagram's paid partnership label) require clear disclosure of paid sponsorships and affiliate links.
-- **Email law:** CAN-SPAM (US), GDPR and ePrivacy (EU), and CASL (Canada) govern consent, especially for co-registration and paid subscriber acquisition.
-- **Platform rules:** podcast platform policies, and newsletter platform rules against bought or rented lists and imported contacts without consent.
-- **Copyright:** reusing clips, music, or another creator's format word for word can infringe; formats are free to learn from, content isn't.
+- **Divulgação de patrocínio:** o Endorsement Guides da FTC (EUA, revisado em 2023), o CAP Code do Reino Unido e as políticas das plataformas (o rótulo de promoção paga do YouTube, o rótulo de parceria paga do Instagram) exigem divulgação clara de patrocínios pagos e links de afiliados.
+- **Lei de e-mail:** CAN-SPAM (EUA), GDPR e ePrivacy (UE) e CASL (Canadá) regem o consentimento, especialmente na co-registration e na aquisição paga de assinantes.
+- **Regras das plataformas:** as políticas de plataformas de podcast e as regras de plataformas de newsletter contra listas compradas ou alugadas e contatos importados sem consentimento.
+- **Direitos autorais:** reutilizar trechos, música ou o formato de outro criador palavra por palavra pode configurar violação; formatos são livres para aprender, conteúdo não.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A reader referral program with milestone rewards | **referrals** |
-| Cross-promotion swaps with creators of similar size | **co-marketing** |
-| A lead magnet that grows the list | **lead-magnets** |
-| A consistent title and thumbnail formula per channel | **social**, **video** |
-| A sponsor page with a clear rate card and audience profile | **sales-enablement**, **copywriting** |
-| Guest appearances on shows with the target audience | **public-relations** |
-| A welcome sequence that sets expectations and earns replies | **emails** |
+| Um programa de indicação de leitores com recompensas por marcos | **referrals** |
+| Trocas de promoção cruzada com criadores de porte semelhante | **co-marketing** |
+| Uma isca digital que faz a lista crescer | **lead-magnets** |
+| Uma fórmula consistente de título e thumbnail por canal | **social**, **video** |
+| Uma página de patrocínio com tabela de preços clara e perfil da audiência | **sales-enablement**, **copywriting** |
+| Participações como convidado em programas com o público-alvo | **public-relations** |
+| Uma sequência de boas-vindas que alinha expectativas e conquista respostas | **emails** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Subscriber growth rate:** net new subscribers per period, after unsubscribes.
-- **Open and click rates:** for newsletters, measured the same way over time. Apple Mail Privacy Protection inflates opens, so ask for clicks and replies too, and treat claimed open rates in media kits as reported.
-- **Subscriber acquisition cost:** for paid growth, cost per new subscriber.
-- **Revenue per subscriber:** sponsorship, paid, and product revenue divided by audience.
-- **Sponsor fill rate:** share of ad slots sold.
-- **Paid conversion rate:** free subscribers who upgrade.
-- **Downloads or views per episode or issue:** for podcasts and video.
+- **Taxa de crescimento de assinantes:** novos assinantes líquidos por período, após os cancelamentos.
+- **Taxas de abertura e de clique:** para newsletters, medidas da mesma forma ao longo do tempo. O Apple Mail Privacy Protection infla as aberturas, então peça também cliques e respostas e trate as taxas de abertura alegadas em media kits como relatadas.
+- **Custo de aquisição de assinantes:** para crescimento pago, custo por novo assinante.
+- **Receita por assinante:** receita de patrocínio, planos pagos e produtos dividida pela audiência.
+- **Taxa de preenchimento de patrocinadores:** parcela dos espaços de anúncio vendidos.
+- **Taxa de conversão para pago:** assinantes gratuitos que fazem upgrade.
+- **Downloads ou visualizações por episódio ou edição:** para podcasts e vídeo.

@@ -1,282 +1,282 @@
-# SMS Sequence Templates
+# Modelos de Sequência de SMS
 
-Full copy templates with character counts, timing, and segmentation logic for every major SMS flow.
+Modelos de texto completos, com contagem de caracteres, timing e lógica de segmentação, para todos os principais fluxos de SMS.
 
-> Character counts shown assume GSM-7 encoding. Emojis force UCS-2 (70 chars/segment instead of 160). All templates use `[Brand]`, `[FirstName]`, and `[short.link]` as substitution tokens.
-
----
-
-## Welcome / Opt-In Confirmation
-
-### Send 1 — Immediate (after opt-in)
-
-```
-From [Brand]: Welcome! Here's your 10% off code: WELCOME10. Shop now: [short.link]
-Reply STOP to opt out, HELP for help. Msg & data rates may apply.
-```
-~155 chars / 1 segment (just). Footer required on first send.
-
-### Send 2 — 24 hours later (optional)
-
-```
-From [Brand]: Don't forget your code WELCOME10 — expires in 48hrs. Top picks: [short.link]
-```
-~108 chars / 1 segment.
-
-### Send 3 — 7 days later (optional, conditional on no purchase)
-
-```
-From [Brand]: Last chance for 10% off with WELCOME10. Expires tonight at midnight: [short.link]
-```
-~107 chars / 1 segment.
+> As contagens de caracteres assumem a codificação GSM-7. Emojis forçam a UCS-2 (70 caracteres por segmento em vez de 160), e o mesmo vale para vogais acentuadas do português que ficam fora do alfabeto GSM-7 (ã, á, ê, ó, ú e outras): se a sua plataforma enviar em UCS-2, o limite cai para 70 caracteres por segmento. Todos os modelos usam `[Marca]`, `[Nome]` e `[short.link]` como tokens de substituição.
 
 ---
 
-## Abandoned Cart (highest-ROI flow for ecom)
+## Boas-Vindas / Confirmação de Opt-In
 
-### Send 1 — 30 minutes after abandon
-
-```
-From [Brand]: Hey [FirstName], you left something behind! Your cart's here: [short.link]
-```
-~95 chars / 1 segment.
-
-### Send 2 — 4 hours after abandon (if no purchase)
+### Envio 1: imediato (após o opt-in)
 
 ```
-From [Brand]: Items in your cart are selling fast. Reserved for you for 24hrs: [short.link]
+[Marca]: Boas-vindas! Seu código de 10% de desconto: BEMVINDO10. Compre: [short.link]
+STOP p/ sair, HELP p/ ajuda. Tarifas de msg/dados podem ser aplicadas.
 ```
-~98 chars / 1 segment.
+~156 caracteres / 1 segmento (no limite). Rodapé obrigatório no primeiro envio.
 
-### Send 3 — 24 hours after abandon (if no purchase, discount allowed)
+### Envio 2: 24 horas depois (opcional)
 
 ```
-From [Brand]: Still thinking? Here's 10% off to seal the deal: SAVE10. Shop: [short.link]
+[Marca]: Não esqueça seu código BEMVINDO10, expira em 48h. Mais vendidos: [short.link]
 ```
-~99 chars / 1 segment.
+~86 caracteres / 1 segmento.
 
-**Notes**:
-- Discount on Send 1 trains customers to abandon. Reserve for Send 2 or 3.
-- Exclude customers who abandoned <$X in cart value or repeat abandoners (gaming the discount).
-- Stop sequence on purchase, opt-out, or 48 hours elapsed.
+### Envio 3: 7 dias depois (opcional, condicionado a não ter comprado)
+
+```
+[Marca]: Última chance de 10% de desconto com BEMVINDO10. Expira hoje à meia-noite: [short.link]
+```
+~96 caracteres / 1 segmento.
 
 ---
 
-## Browse Abandonment
+## Carrinho Abandonado (fluxo de maior ROI no e-commerce)
 
-### Send 1 — 1 hour after browse (single product or category)
+### Envio 1: 30 minutos após o abandono
 
 ```
-From [Brand]: Still thinking about [product]? Take another look: [short.link]
+[Marca]: Oi, [Nome], você deixou algo para trás! Seu carrinho está aqui: [short.link]
 ```
-~84 chars / 1 segment.
+~85 caracteres / 1 segmento.
 
-**Notes**:
-- Trigger only after meaningful browse signal (3+ product views or 2+ min on product page).
-- Exclude if a purchase happened on a different product.
+### Envio 2: 4 horas após o abandono (se não houve compra)
+
+```
+[Marca]: Os itens do seu carrinho estão saindo rápido. Reservados para você por 24h: [short.link]
+```
+~97 caracteres / 1 segmento.
+
+### Envio 3: 24 horas após o abandono (se não houve compra, desconto permitido)
+
+```
+[Marca]: Ainda pensando? Aqui vai 10% de desconto para fechar negócio: ECONOMIZE10. Compre: [short.link]
+```
+~104 caracteres / 1 segmento.
+
+**Observações**:
+- Desconto no Envio 1 ensina os clientes a abandonar. Reserve para o Envio 2 ou 3.
+- Exclua clientes que abandonaram carrinhos com valor abaixo de $X ou que abandonam repetidamente (abusando do desconto).
+- Interrompa a sequência na compra, no opt-out ou após 48 horas.
 
 ---
 
-## Post-Purchase Flow
+## Abandono de Navegação
 
-### Send 1 — Immediately after purchase (transactional, separate consent)
-
-```
-From [Brand]: Order #12345 confirmed! We'll text shipping updates here. Track: [short.link]
-```
-~95 chars / 1 segment.
-
-### Send 2 — Day of shipment
+### Envio 1: 1 hora após a navegação (produto único ou categoria)
 
 ```
-From [Brand]: Your order's on the way. Estimated delivery: [date]. Track: [short.link]
+[Marca]: Ainda pensando em [produto]? Dê outra olhada: [short.link]
 ```
-~92 chars / 1 segment.
+~67 caracteres / 1 segmento.
 
-### Send 3 — Day of delivery
-
-```
-From [Brand]: Your order should arrive today! Questions? Reply or visit [short.link]
-```
-~88 chars / 1 segment.
-
-### Send 4 — 2 days after delivery (marketing consent required)
-
-```
-From [Brand]: How are you liking your [product]? Share a review for 15% off next order: [short.link]
-```
-~108 chars / 1 segment.
-
-### Send 5 — 14 days after delivery (cross-sell, marketing consent)
-
-```
-From [Brand]: Goes great with your [product]: [related-item]. 10% off bundle: [short.link]
-```
-~99 chars / 1 segment.
+**Observações**:
+- Acione apenas após um sinal relevante de navegação (3+ visualizações de produto ou 2+ min na página do produto).
+- Exclua se houve uma compra de um produto diferente.
 
 ---
 
-## Win-Back (Lapsed Customers)
+## Fluxo de Pós-Compra
 
-### Send 1 — 60-90 days after last purchase
-
-```
-From [Brand]: [FirstName], we miss you! Picks we think you'll love: [short.link]
-```
-~84 chars / 1 segment.
-
-### Send 2 — 14 days later (if no purchase)
+### Envio 1: imediatamente após a compra (transacional, consentimento separado)
 
 ```
-From [Brand]: Come back for 15% off your next order: COMEBACK15. Expires in 7 days: [short.link]
+[Marca]: Pedido #12345 confirmado! Mandaremos as atualizações de envio por aqui. Rastreie: [short.link]
 ```
-~106 chars / 1 segment.
+~103 caracteres / 1 segmento.
 
-### Send 3 — 14 days after Send 2 (final, if no purchase)
+### Envio 2: no dia do despacho
 
 ```
-From [Brand]: Last chance — 20% off ends tonight: COMEBACK20. We'll stop texting if you'd rather: reply STOP. [short.link]
+[Marca]: Seu pedido está a caminho. Entrega estimada: [data]. Rastreie: [short.link]
 ```
-~130 chars / 1 segment.
+~84 caracteres / 1 segmento.
 
-**Notes**:
-- After Send 3 with no engagement, suppress for 90 days minimum.
-- After two full win-back cycles with no engagement, sunset (remove from active list).
+### Envio 3: no dia da entrega
+
+```
+[Marca]: Seu pedido deve chegar hoje! Dúvidas? Responda ou acesse [short.link]
+```
+~78 caracteres / 1 segmento.
+
+### Envio 4: 2 dias após a entrega (consentimento de marketing necessário)
+
+```
+[Marca]: O que está achando do seu [produto]? Deixe uma avaliação e ganhe 15% de desconto no próximo pedido: [short.link]
+```
+~121 caracteres / 1 segmento.
+
+### Envio 5: 14 dias após a entrega (cross-sell, consentimento de marketing)
+
+```
+[Marca]: Combina muito com o seu [produto]: [item-relacionado]. 10% de desconto no kit: [short.link]
+```
+~100 caracteres / 1 segmento.
 
 ---
 
-## Promotional / Campaign Sends
+## Win-Back (Clientes Inativos)
 
-### Flash sale (single send)
-
-```
-From [Brand]: 24-HOUR FLASH: 25% off everything with FLASH25. Ends midnight: [short.link]
-```
-~94 chars / 1 segment.
-
-### Limited drop / launch
+### Envio 1: 60-90 dias após a última compra
 
 ```
-From [Brand]: New drop just landed: [product-name]. Limited stock, members get early access: [short.link]
+[Marca]: [Nome], sentimos sua falta! Seleção que achamos que você vai amar: [short.link]
 ```
-~115 chars / 1 segment.
+~88 caracteres / 1 segmento.
 
-### Holiday / BFCM (2-send sequence)
+### Envio 2: 14 dias depois (se não houve compra)
 
-Send 1 — Day of launch:
 ```
-From [Brand]: Black Friday is LIVE — up to 50% off sitewide. Shop now: [short.link]
+[Marca]: Volte com 15% de desconto no próximo pedido: VOLTEI15. Expira em 7 dias: [short.link]
 ```
-~92 chars / 1 segment.
+~94 caracteres / 1 segmento.
 
-Send 2 — Day of (or evening, expiration push):
+### Envio 3: 14 dias após o Envio 2 (final, se não houve compra)
+
 ```
-From [Brand]: Last 6 hours of BFCM savings. Don't miss out: [short.link]
+[Marca]: Última chance: 20% de desconto só até hoje à noite: VOLTEI20. Se preferir parar de receber, responda STOP. [short.link]
 ```
-~73 chars / 1 segment.
+~128 caracteres / 1 segmento.
+
+**Observações**:
+- Após o Envio 3 sem engajamento, suprima por no mínimo 90 dias.
+- Após dois ciclos completos de win-back sem engajamento, faça o sunset (remova da lista ativa).
 
 ---
 
-## Transactional / Account Notifications
+## Envios Promocionais / de Campanha
 
-### Order confirmation
-
-```
-[Brand]: Order #12345 confirmed. Total $XX.XX. Track at [short.link]. Reply HELP for help.
-```
-
-### Shipping update
+### Venda relâmpago (envio único)
 
 ```
-[Brand]: Your order #12345 shipped! Track: [short.link]. ETA [date].
+[Marca]: RELÂMPAGO DE 24H: 25% de desconto em tudo com RELAMPAGO25. Termina à meia-noite: [short.link]
 ```
+~102 caracteres / 1 segmento.
 
-### Delivery confirmation
-
-```
-[Brand]: Order #12345 delivered. Enjoy! Issues? Reply or [support-link].
-```
-
-### Auth code (2FA)
+### Drop limitado / lançamento
 
 ```
-[Brand] verification code: 123456. Expires in 10 min. Do not share.
+[Marca]: Lançamento novo chegou: [nome-do-produto]. Estoque limitado, membros têm acesso antecipado: [short.link]
+```
+~113 caracteres / 1 segmento.
+
+### Datas comemorativas / BFCM (sequência de 2 envios)
+
+Envio 1: dia do lançamento:
+```
+[Marca]: A Black Friday está NO AR: até 50% de desconto em todo o site. Compre agora: [short.link]
+```
+~98 caracteres / 1 segmento.
+
+Envio 2: no mesmo dia (ou à noite, empurrão de expiração):
+```
+[Marca]: Últimas 6 horas de ofertas da Black Friday. Não fique de fora: [short.link]
+```
+~84 caracteres / 1 segmento.
+
+---
+
+## Transacional / Notificações de Conta
+
+### Confirmação de pedido
+
+```
+[Marca]: Pedido #12345 confirmado. Total R$ XX,XX. Rastreie em [short.link]. Responda HELP para ajuda.
 ```
 
-### Account alert
+### Atualização de envio
 
 ```
-[Brand]: Sign-in from new device in [location]. Wasn't you? Secure: [short.link]
+[Marca]: Seu pedido #12345 foi enviado! Rastreie: [short.link]. Previsão: [data].
+```
+
+### Confirmação de entrega
+
+```
+[Marca]: Pedido #12345 entregue. Aproveite! Algum problema? Responda ou acesse [link-de-suporte].
+```
+
+### Código de autenticação (2FA)
+
+```
+Código de verificação [Marca]: 123456. Expira em 10 min. Não compartilhe.
+```
+
+### Alerta de conta
+
+```
+[Marca]: Login em um novo dispositivo em [local]. Não foi você? Proteja sua conta: [short.link]
 ```
 
 ---
 
-## Re-Engagement / Reactivation (Subscribers Who've Gone Cold)
+## Reengajamento / Reativação (Assinantes que Esfriaram)
 
-For SMS subscribers who haven't engaged with any send in 60+ days.
+Para assinantes de SMS que não interagiram com nenhum envio em 60+ dias.
 
-### Send 1 — Soft reactivation
-
-```
-From [Brand]: We've missed you, [FirstName]! Here's what's new: [short.link]
-```
-~80 chars / 1 segment.
-
-### Send 2 — Confirm interest (if no engagement)
+### Envio 1: reativação suave
 
 ```
-From [Brand]: Want to keep hearing from us? Reply YES to stay on the list, or STOP to opt out.
+[Marca]: Sentimos sua falta, [Nome]! Veja as novidades: [short.link]
 ```
-~98 chars / 1 segment.
+~68 caracteres / 1 segmento.
 
-After no reply: suppress for 60 days, then remove from active list. This protects opt-out rate metrics and reduces wasted spend.
+### Envio 2: confirmar interesse (se não houve engajamento)
+
+```
+[Marca]: Quer continuar recebendo nossas mensagens? Responda SIM para ficar na lista, ou STOP para sair.
+```
+~104 caracteres / 1 segmento.
+
+Sem resposta: suprima por 60 dias e depois remova da lista ativa. Isso protege as métricas de taxa de opt-out e reduz gasto desperdiçado.
 
 ---
 
-## Replenishment (Consumables Ecom)
+## Reposição (E-commerce de Consumíveis)
 
-For products with predictable usage cycles (skincare, supplements, coffee, pet food).
+Para produtos com ciclos de uso previsíveis (skincare, suplementos, café, ração para pets).
 
-### Send 1 — At expected reorder window (e.g., 28 days for a 30-day supply)
-
-```
-From [Brand]: Running low on [product]? Reorder in one tap: [short.link]
-```
-~73 chars / 1 segment.
-
-### Send 2 — 7 days later (if no purchase)
+### Envio 1: na janela esperada de recompra (ex.: 28 dias para um suprimento de 30 dias)
 
 ```
-From [Brand]: Don't run out! 10% off your reorder of [product]: REFILL10 [short.link]
+[Marca]: Seu [produto] está acabando? Reponha com um toque: [short.link]
 ```
-~92 chars / 1 segment.
+~72 caracteres / 1 segmento.
+
+### Envio 2: 7 dias depois (se não houve compra)
+
+```
+[Marca]: Não fique sem! 10% de desconto na reposição de [produto]: REPOR10 [short.link]
+```
+~87 caracteres / 1 segmento.
 
 ---
 
-## VIP / Loyalty Members
+## VIP / Membros de Fidelidade
 
-Higher frequency, exclusive offers, early access — different cadence rules apply but quiet hours and STOP still required.
+Frequência maior, ofertas exclusivas, acesso antecipado: valem regras de cadência diferentes, mas o horário de silêncio e o STOP continuam obrigatórios.
 
-### Early access
-
-```
-From [Brand]: VIPs get the new drop 24hrs early. Yours now: [short.link]
-```
-~72 chars / 1 segment.
-
-### Loyalty milestone
+### Acesso antecipado
 
 ```
-From [Brand]: You've reached Gold status! Your perks: 15% off + free shipping. [short.link]
+[Marca]: VIPs recebem o lançamento 24h antes. O seu já está liberado: [short.link]
 ```
-~95 chars / 1 segment.
+~82 caracteres / 1 segmento.
+
+### Marco de fidelidade
+
+```
+[Marca]: Você chegou ao nível Ouro! Seus benefícios: 15% de desconto + frete grátis. [short.link]
+```
+~97 caracteres / 1 segmento.
 
 ---
 
-## Segmentation rules across all flows
+## Regras de segmentação para todos os fluxos
 
-- **Suppress** customers in active sequences from promotional sends (no double-tap)
-- **Suppress** opted-out subscribers from everything (platform handles this)
-- **Frequency cap**: max 4–6 marketing sends/week per subscriber (lower for newer subscribers)
-- **Quiet hours**: 9am–8pm recipient-local time
-- **Cool-off**: After a discount-driven purchase, suppress promotional sends for 14 days
+- **Suprima** clientes em sequências ativas dos envios promocionais (sem duplo toque)
+- **Suprima** assinantes que fizeram opt-out de tudo (a plataforma cuida disso)
+- **Limite de frequência**: no máximo 4–6 envios de marketing/semana por assinante (menos para assinantes mais novos)
+- **Horário de silêncio**: 9h–20h no horário local do destinatário
+- **Período de descanso**: após uma compra motivada por desconto, suprima os envios promocionais por 14 dias

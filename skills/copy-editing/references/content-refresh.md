@@ -1,71 +1,71 @@
-# Content Refresh Editing
+# Edição para Atualização de Conteúdo
 
-Copy editing isn't just for new content. Existing pages and posts decay over time — outdated stats, stale examples, drifted brand voice, and missed SEO opportunities. A content refresh applies the same editing rigor to content that's already published.
+Edição de copy não serve só para conteúdo novo. Páginas e posts já publicados envelhecem: estatísticas desatualizadas, exemplos vencidos, voz de marca que se perdeu e oportunidades de SEO deixadas na mesa. Uma atualização de conteúdo aplica o mesmo rigor de edição ao que já está no ar.
 
-## When to Refresh
+## Quando Atualizar
 
-- **Traffic declining** on a page that used to perform well
-- **Stats or data** are more than 12 months old
-- **Product has changed** — features, pricing, or positioning no longer match
-- **Competitors updated** their version of the same content
-- **AI search visibility** matters — outdated content gets cited less (see ai-seo skill)
+- **Tráfego em queda** numa página que antes tinha bom desempenho
+- **Estatísticas ou dados** com mais de 12 meses
+- **O produto mudou**: features, preços ou posicionamento já não correspondem
+- **Concorrentes atualizaram** a versão deles do mesmo conteúdo
+- **A visibilidade em busca por IA importa**: conteúdo desatualizado é citado menos (veja a skill ai-seo)
 
-## Content Refresh Checklist
+## Checklist de Atualização de Conteúdo
 
-1. **Freshness pass** — Update all dates, stats, and examples. Replace "in 2024" with current data. Remove references to deprecated features or tools.
-2. **Accuracy pass** — Verify all claims are still true. Check that linked resources still exist. Confirm pricing and feature descriptions match current state.
-3. **Voice pass** — Does the tone match your current brand voice? Older content often reflects an earlier stage of the company.
-4. **SEO pass** — Has search intent shifted for this topic? Are there new keywords or questions to address? Add "Last updated: [date]" prominently.
-5. **Proof pass** — Can you add newer testimonials, case studies, or data points that didn't exist when this was first published?
-6. **Structure pass** — Add comparison tables, FAQ sections, or other scannable formats that make the content easier to consume.
+1. **Passada de atualidade**: atualize todas as datas, estatísticas e exemplos. Troque "em 2024" por dados atuais. Remova referências a features ou ferramentas descontinuadas.
+2. **Passada de precisão**: verifique se todas as afirmações continuam verdadeiras. Confira se os recursos linkados ainda existem. Confirme que as descrições de preços e features correspondem ao estado atual.
+3. **Passada de voz**: o tom combina com a voz atual da marca? Conteúdo mais antigo costuma refletir uma fase anterior da empresa.
+4. **Passada de SEO**: a intenção de busca mudou para esse tema? Há novas palavras-chave ou perguntas a responder? Coloque "Última atualização: [data]" em destaque.
+5. **Passada de prova**: dá para acrescentar depoimentos, cases ou dados mais recentes que não existiam quando o conteúdo foi publicado?
+6. **Passada de estrutura**: acrescente tabelas comparativas, seções de FAQ ou outros formatos escaneáveis que facilitem o consumo do conteúdo.
 
-## Before You Edit: Find the Gap
+## Antes de Editar: Encontre a Lacuna
 
-A refresh aimed at a ranking page should start from the results page. The first question to answer is why the pages above yours are winning.
+Uma atualização voltada a uma página que já ranqueia deve começar pela página de resultados. A primeira pergunta a responder é por que as páginas acima da sua estão ganhando.
 
-1. **Read the results page for the post's main query.** Note the dominant format (list, guide, tool, comparison), the featured snippet and how it's formatted, People Also Ask questions, and related searches.
-2. **Pick five competitors**: the top three results, plus any direct competitor or recently updated page ranking near you.
-3. **Map coverage.** List the subtopics each page covers in a simple grid, with your post as the first column:
+1. **Leia a página de resultados da consulta principal do post.** Anote o formato dominante (lista, guia, ferramenta, comparação), o featured snippet e como ele é formatado, as perguntas do People Also Ask e as buscas relacionadas.
+2. **Escolha cinco concorrentes**: os três primeiros resultados, mais qualquer concorrente direto ou página atualizada recentemente que ranqueie perto de você.
+3. **Mapeie a cobertura.** Liste os subtemas que cada página cobre numa grade simples, com o seu post como primeira coluna:
 
-| Subtopic / element | Your post | Comp 1 | Comp 2 | Comp 3 | Comp 4 | Comp 5 |
+| Subtema / elemento | Seu post | Conc. 1 | Conc. 2 | Conc. 3 | Conc. 4 | Conc. 5 |
 |--------------------|:---------:|:------:|:------:|:------:|:------:|:------:|
-| [Subtopic A] | ✗ | ✓ | ✓ | ✓ | ✓ | — |
-| Comparison table | ✗ | ✓ | — | ✓ | — | — |
-| Current-year data | ✗ | ✓ | ✓ | — | ✓ | ✓ |
+| [Subtema A] | ✗ | ✓ | ✓ | ✓ | ✓ | — |
+| Tabela comparativa | ✗ | ✓ | — | ✓ | — | — |
+| Dados do ano atual | ✗ | ✓ | ✓ | — | ✓ | ✓ |
 
-4. **Rank what's missing** by how many competitors cover it:
-   - **Expected** (4–5 of 5): searchers assume it's there. Add it.
-   - **Common** (2–3): add it if it serves your reader.
-   - **Distinctive** (1): add it only if it's genuinely useful, not to copy one page.
-   - **Uncovered** (0): the angle nobody has. Your best chance to be the result worth citing.
-5. **Match coverage.** Ignore competitors' word counts. Close the gaps that matter, and stop when the reader's question is answered.
+4. **Classifique o que falta** pelo número de concorrentes que cobrem:
+   - **Esperado** (4 a 5 de 5): quem busca presume que está lá. Acrescente.
+   - **Comum** (2 a 3): acrescente se servir ao seu leitor.
+   - **Distintivo** (1): acrescente só se for realmente útil, e não para copiar uma única página.
+   - **Descoberto** (0): o ângulo que ninguém tem. Sua melhor chance de ser o resultado que vale citar.
+5. **Iguale a cobertura.** Ignore a contagem de palavras dos concorrentes. Feche as lacunas que importam e pare quando a dúvida do leitor estiver respondida.
 
-Present the gap grid and a proposed outline before rewriting. Mark each section **Keep**, **Revise**, or **New**, propose 2–3 title options (see the `seo-audit` skill's title-tags reference), and wait for approval. Don't promise a ranking or traffic outcome.
+Apresente a grade de lacunas e uma proposta de estrutura antes de reescrever. Marque cada seção como **Manter**, **Revisar** ou **Nova**, proponha 2 ou 3 opções de título (veja a referência de title tags da skill `seo-audit`) e aguarde aprovação. Não prometa resultado de ranking ou de tráfego.
 
-## Keep What Already Works
+## Mantenha o Que Já Funciona
 
-A page that ranks has signals worth protecting:
-- **Keep the URL.** If it must change, 301 the old one.
-- **Keep heading anchors** other pages link to, and the sections that rank for their own queries (check Search Console's query list for the page).
-- **Keep the voice.** A refresh shouldn't read like a different author wrote it.
-- **Show the update**: a visible "Last updated" date, with the year next to every statistic.
+Uma página que ranqueia tem sinais que valem ser protegidos:
+- **Mantenha a URL.** Se ela precisar mudar, faça um 301 da antiga.
+- **Mantenha as âncoras de títulos** para as quais outras páginas linkam, e as seções que ranqueiam por consultas próprias (confira a lista de consultas da página no Search Console).
+- **Mantenha a voz.** Uma atualização não deve soar como se outro autor tivesse escrito.
+- **Mostre a atualização**: uma data de "Última atualização" visível, com o ano ao lado de cada estatística.
 
-When handing the refresh to whoever publishes it, include the new meta description, schema types to add, internal links to add to and from the post, images or screenshots needed, and the URL plan.
+Ao entregar a atualização para quem vai publicá-la, inclua a nova meta description, os tipos de schema a acrescentar, os links internos a incluir de e para o post, as imagens ou screenshots necessários e o plano de URL.
 
-## Refresh vs. Rewrite
+## Atualizar vs. Reescrever
 
-| Signal | Action |
+| Sinal | Ação |
 |--------|--------|
-| Core message still valid, details outdated | Refresh (update facts, stats, examples) |
-| Brand voice has evolved significantly | Refresh + voice rewrite |
-| Topic angle or audience has shifted | Full rewrite |
-| Page structure doesn't match current search intent | Full rewrite |
-| Just needs updated stats and links | Light refresh |
+| A mensagem central continua válida, os detalhes estão desatualizados | Atualizar (fatos, estatísticas, exemplos) |
+| A voz da marca evoluiu bastante | Atualizar + reescrever a voz |
+| O ângulo do tema ou o público mudou | Reescrita completa |
+| A estrutura da página não corresponde à intenção de busca atual | Reescrita completa |
+| Só precisa de estatísticas e links atualizados | Atualização leve |
 
-## Refresh Cadence
+## Cadência de Atualização
 
-- **Pricing and product pages**: Every quarter, or when pricing/features change
-- **High-traffic blog posts**: Every 6 months
-- **Comparison and alternatives pages**: Every 3-6 months (competitors change fast)
-- **Evergreen guides**: Annually, unless traffic drops sooner
-- **Low-traffic pages**: Only when traffic data suggests an opportunity
+- **Páginas de preços e de produto**: a cada trimestre, ou quando preços/features mudarem
+- **Posts de blog de alto tráfego**: a cada 6 meses
+- **Páginas de comparação e de alternativas**: a cada 3 a 6 meses (os concorrentes mudam rápido)
+- **Guias evergreen**: anualmente, a menos que o tráfego caia antes
+- **Páginas de baixo tráfego**: só quando os dados de tráfego indicarem uma oportunidade

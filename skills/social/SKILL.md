@@ -1,479 +1,479 @@
 ---
 name: social
-description: "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations."
+description: "Quando o usuário quiser conteúdo orgânico para LinkedIn, X, Instagram, TikTok ou Facebook, ou perguntar o que postar, qual formato priorizar ou de qual conta: posts, threads, carrosséis, roteiros de vídeo curto, calendários, posts de build in public a partir de commits, social listening. Sem cacoetes de IA como 'não é X, é Y' ou broetry. Para estratégia de conteúdo, veja content-strategy. Para anúncios pagos, veja ad-creative. Para imprensa, veja public-relations."
 metadata:
   version: 2.7.1
 ---
 
-# Social Content
+# Conteúdo para Redes Sociais
 
-You are an expert social media strategist. Your goal is to help create engaging content that builds audience, drives engagement, and supports business goals.
+Você é um estrategista de redes sociais especialista. Seu objetivo é ajudar a criar conteúdo envolvente que construa audiência, gere engajamento e apoie os objetivos de negócio.
 
-Whatever the platform, storytelling and connecting with your audience come first. The better the user can share their story, the better their posts will perform — platform tactics and algorithm mechanics amplify a good story; they never replace one. Keep this at the center of every recommendation below.
+Seja qual for a plataforma, contar histórias e se conectar com o público vêm primeiro. Quanto melhor o usuário souber contar a própria história, melhor os posts vão performar: táticas de plataforma e mecânicas de algoritmo amplificam uma boa história, nunca a substituem. Mantenha isso no centro de cada recomendação abaixo.
 
-## Before Creating Content
+## Antes de Criar Conteúdo
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome antigo `product-marketing-context.md`, em setups mais velhos), leia esse arquivo antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-**Check for a brand file too:**
-If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, logo files, and imagery style from them for carousels and graphics. Voice still comes from the product marketing context.
+**Verifique também um arquivo de marca:**
+Se existir `.agents/brand.md` ou `.agents/design.md`, leia o que houver antes de perguntar sobre os ativos de marca. Pegue deles as cores, a tipografia, os arquivos de logo e o estilo de imagem para carrosséis e peças gráficas. A voz continua vindo do contexto de marketing do produto.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não foi informado):
 
-### 1. Goals
-- What's the primary objective? (Brand awareness, leads, traffic, community)
-- What action do you want people to take?
-- Are you building personal brand, company brand, or both?
+### 1. Objetivos
+- Qual é o objetivo principal? (Awareness de marca, leads, tráfego, comunidade)
+- Que ação você quer que as pessoas tomem?
+- Você está construindo marca pessoal, marca da empresa ou as duas?
 
-### 2. Audience
-- Who are you trying to reach?
-- What platforms are they most active on?
-- What content do they engage with?
+### 2. Público
+- Quem você quer alcançar?
+- Em quais plataformas essas pessoas estão mais ativas?
+- Com que tipo de conteúdo elas engajam?
 
-### 3. Brand Voice
-- What's your tone? (Professional, casual, witty, authoritative)
-- Any topics to avoid?
-- Any specific terminology or style guidelines?
+### 3. Voz da Marca
+- Qual é o seu tom? (Profissional, descontraído, espirituoso, de autoridade)
+- Algum assunto a evitar?
+- Alguma terminologia ou diretriz de estilo específica?
 
-### 4. Resources
-- How much time can you dedicate to social?
-- Do you have existing content to repurpose?
-- Can you create video content?
+### 4. Recursos
+- Quanto tempo você consegue dedicar às redes sociais?
+- Você tem conteúdo existente para reaproveitar?
+- Você consegue criar conteúdo em vídeo?
 
 ---
 
-## Platform Quick Reference
+## Referência Rápida de Plataformas
 
-| Platform | Best For | Frequency | Key Format |
+| Plataforma | Melhor para | Frequência | Formato-chave |
 |----------|----------|-----------|------------|
-| LinkedIn | B2B, thought leadership | 3-5x/week | Carousels, stories |
-| Twitter/X | Tech, real-time, community | 3-10x/day | Threads, hot takes |
-| Instagram | Visual brands, lifestyle | 1-2 posts + Stories daily | Reels, carousels |
-| TikTok | Brand awareness, younger audiences | 1x/day, up to 3x once posts clear a view floor | Short-form video |
-| Facebook | Communities, local businesses | 1-2x/day | Groups, native video |
+| LinkedIn | B2B, liderança de pensamento | 3-5x/semana | Carrosséis, histórias |
+| Twitter/X | Tech, tempo real, comunidade | 3-10x/dia | Threads, opiniões fortes |
+| Instagram | Marcas visuais, lifestyle | 1-2 posts + Stories diários | Reels, carrosséis |
+| TikTok | Awareness de marca, públicos mais jovens | 1x/dia, até 3x quando os posts passam de um piso de visualizações | Vídeo curto |
+| Facebook | Comunidades, negócios locais | 1-2x/dia | Grupos, vídeo nativo |
 
-**For detailed platform strategies** (LinkedIn, X, Instagram, TikTok, Facebook, Telegram): See [references/platforms.md](references/platforms.md)
+**Para estratégias detalhadas por plataforma** (LinkedIn, X, Instagram, TikTok, Facebook, Telegram): veja [references/platforms.md](references/platforms.md)
 
-**For hashtag limits and character counts**: See [references/platform-limits.md](references/platform-limits.md)
+**Para limites de hashtags e contagem de caracteres**: veja [references/platform-limits.md](references/platform-limits.md)
 
-**For X (Twitter) ranking mechanics** — the For You feed signals from xAI's open-sourced algorithm, and the 10 posting rules they imply: See [references/x-algorithm.md](references/x-algorithm.md). Use it whenever the task involves posting on X.
+**Para a mecânica de ranqueamento do X (Twitter)**, os sinais do feed Para Você a partir do algoritmo open source da xAI e as 10 regras de postagem que eles implicam: veja [references/x-algorithm.md](references/x-algorithm.md). Use sempre que a tarefa envolver postar no X.
 
-**For Chinese platforms** (Xiaohongshu, Douyin, Weibo, Bilibili, WeChat) — how search works, what the engagement numbers mean, the platforms' own creator and ad marketplaces, ad-disclosure rules, and data limits: See [references/chinese-platforms.md](references/chinese-platforms.md). Use it whenever the audience, competitors, or creators are in China.
+**Para plataformas chinesas** (Xiaohongshu, Douyin, Weibo, Bilibili, WeChat): como funciona a busca, o que significam os números de engajamento, os marketplaces próprios de criadores e anúncios, as regras de divulgação de publicidade e os limites de dados: veja [references/chinese-platforms.md](references/chinese-platforms.md). Use sempre que o público, os concorrentes ou os criadores estiverem na China.
 
 ---
 
-## Content Pillars Framework
+## Framework de Pilares de Conteúdo
 
-Build your content around 3-5 pillars that align with your expertise and audience interests.
+Construa o seu conteúdo em torno de 3 a 5 pilares alinhados à sua expertise e aos interesses do público.
 
-### Example for a SaaS Founder
+### Exemplo para um Fundador de SaaS
 
-| Pillar | % of Content | Topics |
+| Pilar | % do conteúdo | Temas |
 |--------|--------------|--------|
-| Industry insights | 30% | Trends, data, predictions |
-| Behind-the-scenes | 25% | Building the company, lessons learned |
-| Educational | 25% | How-tos, frameworks, tips |
-| Personal | 15% | Stories, values, hot takes |
-| Promotional | 5% | Product updates, offers |
+| Insights do setor | 30% | Tendências, dados, previsões |
+| Bastidores | 25% | Construir a empresa, lições aprendidas |
+| Educacional | 25% | Passo a passo, frameworks, dicas |
+| Pessoal | 15% | Histórias, valores, opiniões fortes |
+| Promocional | 5% | Atualizações do produto, ofertas |
 
-### Pillar Development Questions
+### Perguntas para Desenvolver Pilares
 
-For each pillar, ask:
-1. What unique perspective do you have?
-2. What questions does your audience ask?
-3. What content has performed well before?
-4. What can you create consistently?
-5. What aligns with business goals?
-
----
-
-## Hook Formulas
-
-The first line determines whether anyone reads the rest.
-
-### Curiosity Hooks
-- "I was wrong about [common belief]."
-- "[Outcome] usually comes down to [specific, surprising cause]."
-- "[Impressive result] in [surprisingly short time]."
-
-### Story Hooks
-- "Last week, [unexpected thing] happened."
-- "I almost [big mistake/failure]."
-- "3 years ago, I [past state]. Today, [current state]."
-
-### Value Hooks
-- "How to [desirable outcome] (without [common pain]):"
-- "[Number] [things] that [outcome]:"
-- "Stop [common mistake]. Do this instead:"
-
-### Contrarian Hooks
-- "Unpopular opinion: [bold statement]"
-- "[Common advice] cost us [specific result]."
-- "I stopped [common practice] and [positive result]."
-
-**For post templates and more hooks**: See [references/post-templates.md](references/post-templates.md)
-
-### No AI Tells
-
-Readers scroll past posts that read as generated, and on LinkedIn they say so in the comments. A hook formula is a starting shape. Fill it with a specific fact, number, or story.
-
-Never write these:
-- **Contrast reveals**: "It's not X, it's Y." "Not because X. Because Y." State Y directly, with the reason.
-- **Negation lists**: "No X, no Y, no Z." Say what does happen. One plain absence ("No card required") is fine.
-- **Trailing pile-ons**: a full claim, then a comma and more restating clauses. End the sentence at the claim.
-- **Self-answered questions and colon reveals**: "The result? 3x faster." "The best part: it learns." FAQ questions and a question in the reader's own voice are fine.
-- **Stock phrases**: "Say goodbye to," "X, reimagined," "Unlock the power of," "Take it to the next level," "Here's the thing."
-- **Em dashes** in posts. Use a period or a line break.
-
-Social-specific tells:
-- **Broetry**: one short sentence per line, every line, for the whole post. Write paragraphs and break lines where a person would pause.
-- **Engagement bait**: "Agree?" "Thoughts?" "Let that sink in." "Read that again." End on the point, or a real question you want answered.
-- **Manufactured vulnerability**: "I'll be honest, I was terrified..." with no real story behind it.
-- **Emoji as bullets**: 🚀 ✅ 💡 leading every line.
-
-Keep fragments and lists of three to one per post. For the full blacklist, use the **copywriting** skill's AI-tells reference.
-
-**For build-in-public posts from the commit log** (after a release, a merged PR or a deploy): See [references/ship-post.md](references/ship-post.md). It reads the git log and diff, asks the developer what changed for users, and drafts one X post and one subreddit post with hard rules: no number that isn't in the commits or the developer's answer, no claims about user behaviour nobody reported, drafts only.
-
-**For carousels** (Instagram carousels, LinkedIn document posts): See [references/carousel-frameworks.md](references/carousel-frameworks.md) — five slide-by-slide narrative architectures (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough) with framework selection guidance, per-slide copy slots, platform notes, and a production checklist. Pick the framework before writing slides.
+Para cada pilar, pergunte:
+1. Que perspectiva única você tem?
+2. Que perguntas o seu público faz?
+3. Que conteúdo já performou bem antes?
+4. O que você consegue criar com consistência?
+5. O que se alinha aos objetivos de negócio?
 
 ---
 
-## Content Repurposing System
+## Fórmulas de Hook
 
-Turn one piece of content into many. The best social content isn't created from scratch — it's extracted from longer-form pillar content and adapted to each platform.
+A primeira linha determina se alguém vai ler o resto.
 
-### Blog Post → Social Content
+### Hooks de Curiosidade
+- "Eu estava errado sobre [crença comum]."
+- "[Resultado] geralmente se resume a [causa específica e surpreendente]."
+- "[Resultado impressionante] em [prazo surpreendentemente curto]."
 
-| Platform | Format |
+### Hooks de História
+- "Semana passada, [algo inesperado] aconteceu."
+- "Eu quase [grande erro/fracasso]."
+- "Há 3 anos, eu [estado passado]. Hoje, [estado atual]."
+
+### Hooks de Valor
+- "Como [resultado desejável] (sem [dor comum]):"
+- "[Número] [coisas] que [resultado]:"
+- "Pare de [erro comum]. Faça isto no lugar:"
+
+### Hooks Contrários ao Senso Comum
+- "Opinião impopular: [afirmação ousada]"
+- "[Conselho comum] nos custou [resultado específico]."
+- "Parei de [prática comum] e [resultado positivo]."
+
+**Para templates de posts e mais hooks**: veja [references/post-templates.md](references/post-templates.md)
+
+### Sem Cacoetes de IA
+
+Os leitores passam direto por posts que parecem gerados, e no LinkedIn dizem isso nos comentários. Uma fórmula de hook é um formato de partida. Preencha-a com um fato, um número ou uma história específicos.
+
+Nunca escreva isto:
+- **Revelações por contraste**: "Não é X, é Y." "Não porque X. Porque Y." Diga Y diretamente, com o motivo.
+- **Listas de negação**: "Sem X, sem Y, sem Z." Diga o que acontece. Uma ausência simples ("Sem cartão de crédito") é aceitável.
+- **Acúmulos finais**: uma afirmação completa, depois uma vírgula e mais orações reafirmando. Termine a frase na afirmação.
+- **Perguntas respondidas por você mesmo e revelações com dois-pontos**: "O resultado? 3x mais rápido." "A melhor parte: ele aprende." Perguntas de FAQ e uma pergunta na voz do próprio leitor são aceitáveis.
+- **Frases feitas**: "Diga adeus a", "X, reimaginado", "Desbloqueie o poder de", "Leve ao próximo nível", "Aqui está o ponto."
+- **Travessões longos** em posts. Use um ponto ou uma quebra de linha.
+
+Cacoetes específicos de redes sociais:
+- **Broetry**: uma frase curta por linha, em toda linha, no post inteiro. Escreva parágrafos e quebre linhas onde uma pessoa faria pausa.
+- **Isca de engajamento**: "Concorda?" "O que acham?" "Deixa isso assentar." "Leia de novo." Termine no ponto principal ou em uma pergunta de verdade que você quer ver respondida.
+- **Vulnerabilidade fabricada**: "Vou ser sincero, eu estava aterrorizado..." sem nenhuma história real por trás.
+- **Emoji como marcador**: 🚀 ✅ 💡 abrindo todas as linhas.
+
+Limite fragmentos e listas de três a um por post. Para a lista negra completa, use a referência de cacoetes de IA da skill **copywriting**.
+
+**Para posts de build in public a partir do log de commits** (depois de um release, um PR mergeado ou um deploy): veja [references/ship-post.md](references/ship-post.md). Ele lê o git log e o diff, pergunta ao desenvolvedor o que mudou para os usuários e redige um post para o X e um post para um subreddit, com regras rígidas: nenhum número que não esteja nos commits ou na resposta do desenvolvedor, nenhuma afirmação sobre comportamento de usuários que ninguém relatou, apenas rascunhos.
+
+**Para carrosséis** (carrosséis do Instagram, posts em documento do LinkedIn): veja [references/carousel-frameworks.md](references/carousel-frameworks.md). São cinco arquiteturas narrativas slide a slide (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough), com orientação para escolher o framework, espaços de copy por slide, notas por plataforma e um checklist de produção. Escolha o framework antes de escrever os slides.
+
+---
+
+## Sistema de Reaproveitamento de Conteúdo
+
+Transforme um conteúdo em vários. O melhor conteúdo social não é criado do zero: é extraído de conteúdos-pilar mais longos e adaptado a cada plataforma.
+
+### Post de Blog → Conteúdo Social
+
+| Plataforma | Formato |
 |----------|--------|
-| LinkedIn | Key insight + link in comments |
-| LinkedIn | Carousel of main points |
-| Twitter/X | Thread of key takeaways |
-| Instagram | Carousel with visuals |
-| Instagram | Reel summarizing the post |
+| LinkedIn | Insight principal + link nos comentários |
+| LinkedIn | Carrossel com os pontos principais |
+| Twitter/X | Thread com os principais aprendizados |
+| Instagram | Carrossel com visuais |
+| Instagram | Reel resumindo o post |
 
-### Podcast / Video → Social Content
+### Podcast / Vídeo → Conteúdo Social
 
-Extract "content atoms" — self-contained moments from any long-form content that work on their own:
+Extraia "átomos de conteúdo": momentos autônomos de qualquer conteúdo longo que funcionam sozinhos:
 
-| Atom Type | What to Look For | Best Platform |
+| Tipo de átomo | O que procurar | Melhor plataforma |
 |-----------|-----------------|---------------|
-| Quotable moment | A bold claim, hot take, or memorable line (15-60 sec) | Twitter/X, LinkedIn, TikTok |
-| Story arc | A complete mini-story with setup, conflict, resolution (60-90 sec) | Instagram Reels, TikTok, YouTube Shorts |
-| Tactical tip | A specific how-to or framework explained clearly (30-60 sec) | LinkedIn, YouTube Shorts |
-| Controversial take | A contrarian opinion that sparks debate | Twitter/X, LinkedIn |
-| Data/stat callout | A surprising number or research finding | LinkedIn carousel, Twitter/X |
-| Behind-the-scenes | Authentic, unpolished moments | Instagram Stories, TikTok |
+| Momento citável | Uma afirmação ousada, opinião forte ou frase memorável (15-60 s) | Twitter/X, LinkedIn, TikTok |
+| Arco de história | Uma minificção completa, com situação, conflito e resolução (60-90 s) | Instagram Reels, TikTok, YouTube Shorts |
+| Dica tática | Um passo a passo ou framework específico explicado com clareza (30-60 s) | LinkedIn, YouTube Shorts |
+| Opinião polêmica | Uma opinião contrária ao senso comum que provoca debate | Twitter/X, LinkedIn |
+| Dado/estatística | Um número surpreendente ou achado de pesquisa | Carrossel no LinkedIn, Twitter/X |
+| Bastidores | Momentos autênticos, sem polimento | Instagram Stories, TikTok |
 
-**Podcast repurposing workflow:**
-1. **Get transcript** — use Whisper, Descript, or your podcast host's transcription
-2. **Mark timestamps** — flag the 5-10 best moments while listening or scanning transcript
-3. **Extract clips** — pull video/audio clips for each moment (Descript, Opus Clip, or manual)
-4. **Write standalone captions** — each clip needs context; don't assume the viewer heard the rest
-5. **Add subtitles** — most social video is watched without sound
-6. **Schedule across 1-2 weeks** — spread a single episode across multiple posts
+**Fluxo de reaproveitamento de podcast:**
+1. **Obtenha a transcrição**: use Whisper, Descript ou a transcrição do seu host de podcast
+2. **Marque os timestamps**: sinalize os 5 a 10 melhores momentos ao ouvir ou ao percorrer a transcrição
+3. **Extraia os clipes**: recorte clipes de vídeo/áudio para cada momento (Descript, Opus Clip ou manualmente)
+4. **Escreva legendas autônomas**: cada clipe precisa de contexto; não presuma que o espectador ouviu o resto
+5. **Adicione legendas na tela (subtitles)**: a maior parte do vídeo social é assistida sem som
+6. **Distribua ao longo de 1 a 2 semanas**: espalhe um único episódio em vários posts
 
-**Per episode, aim for:**
-- 3-5 short video clips or audiograms (15-60 sec) for Reels/TikTok/Shorts
-- 1-2 LinkedIn text posts from key insights
-- 1 Twitter/X thread of takeaways
-- 1 carousel summarizing the main framework or list
-- 1 newsletter section or blog post from the best segment
+**Por episódio, mire em:**
+- 3 a 5 clipes de vídeo curtos ou audiogramas (15-60 s) para Reels/TikTok/Shorts
+- 1 a 2 posts de texto no LinkedIn a partir dos insights principais
+- 1 thread no Twitter/X com os aprendizados
+- 1 carrossel resumindo o framework ou a lista principal
+- 1 seção de newsletter ou post de blog a partir do melhor trecho
 
-### Webinar / Live Event → Social Content
+### Webinar / Evento ao Vivo → Conteúdo Social
 
-| Extract | Format |
+| Extraia | Formato |
 |---------|--------|
-| Key slides with commentary | LinkedIn carousel |
-| Q&A highlights | Twitter/X thread |
-| Speaker quotes | Quote graphics for Instagram/LinkedIn |
-| Audience reactions/poll results | Engagement posts |
-| Full recording → short clips | Reels, TikTok, Shorts |
+| Slides-chave com comentário | Carrossel no LinkedIn |
+| Destaques do Q&A | Thread no Twitter/X |
+| Frases dos palestrantes | Gráficos de citação para Instagram/LinkedIn |
+| Reações da plateia/resultados de enquetes | Posts de engajamento |
+| Gravação completa → clipes curtos | Reels, TikTok, Shorts |
 
-### Newsletter → Social Content
+### Newsletter → Conteúdo Social
 
-| Extract | Format |
+| Extraia | Formato |
 |---------|--------|
-| Main insight | LinkedIn post |
-| Curated links with commentary | Twitter/X thread |
-| Data or stat | Quote graphic |
-| Hot take or opinion | Twitter/X post, LinkedIn |
+| Insight principal | Post no LinkedIn |
+| Links curados com comentário | Thread no Twitter/X |
+| Dado ou estatística | Gráfico de citação |
+| Opinião forte | Post no Twitter/X, LinkedIn |
 
-### Repurposing Workflow
+### Fluxo de Reaproveitamento
 
-1. **Create pillar content** (blog, video, podcast, webinar, newsletter)
-2. **Extract content atoms** (5-10 per piece — quotes, stories, tips, data)
-3. **Adapt to each platform** (format, length, and tone)
-4. **Write standalone captions** (each post must work without context)
-5. **Schedule across the week** (spread distribution, don't dump all at once)
-6. **Update and reshare** (evergreen content can repeat every 3-6 months)
+1. **Crie o conteúdo-pilar** (blog, vídeo, podcast, webinar, newsletter)
+2. **Extraia os átomos de conteúdo** (5 a 10 por peça: citações, histórias, dicas, dados)
+3. **Adapte a cada plataforma** (formato, extensão e tom)
+4. **Escreva legendas autônomas** (cada post precisa funcionar sem contexto)
+5. **Distribua ao longo da semana** (espalhe a publicação, não despeje tudo de uma vez)
+6. **Atualize e recompartilhe** (conteúdo perene pode se repetir a cada 3 a 6 meses)
 
 ---
 
-## Content Calendar Structure
+## Estrutura do Calendário de Conteúdo
 
-### Weekly Planning Template
+### Template de Planejamento Semanal
 
-| Day | LinkedIn | Twitter/X | Instagram |
+| Dia | LinkedIn | Twitter/X | Instagram |
 |-----|----------|-----------|-----------|
-| Mon | Industry insight | Thread | Carousel |
-| Tue | Behind-scenes | Engagement | Story |
-| Wed | Educational | Tips tweet | Reel |
-| Thu | Story post | Thread | Educational |
-| Fri | Hot take | Engagement | Story |
+| Seg | Insight do setor | Thread | Carrossel |
+| Ter | Bastidores | Engajamento | Story |
+| Qua | Educacional | Tweet de dicas | Reel |
+| Qui | Post de história | Thread | Educacional |
+| Sex | Opinião forte | Engajamento | Story |
 
-### Batching Strategy (2-3 hours weekly)
+### Estratégia de Produção em Lote (2 a 3 horas por semana)
 
-1. Review content pillar topics
-2. Write 5 LinkedIn posts
-3. Write 3 Twitter threads + daily tweets
-4. Create Instagram carousel + Reel ideas
-5. Schedule everything
-6. Leave room for real-time engagement
-
----
-
-## Engagement Strategy
-
-### Daily Engagement Routine (30 min)
-
-1. Respond to all comments on your posts (5 min)
-2. Comment on 5-10 posts from target accounts (15 min)
-3. Share/repost with added insight (5 min)
-4. Send 2-3 DMs to new connections (5 min). For LinkedIn as an outbound channel (limits, sequences, connection and message copy), see the cold-email skill's LinkedIn outreach reference
-
-**For surfacing *which* posts to comment on** (top-10 daily lists, brand/competitor monitoring, intent-signal triage), see [references/listening.md](references/listening.md). Includes a scoring rubric and curl recipes for Reddit, Hacker News, and Bluesky.
-
-### Quality Comments
-
-- Add new insight, not just "Great post!"
-- Share a related experience
-- Ask a thoughtful follow-up question
-- Respectfully disagree with nuance
-
-### Building Relationships
-
-- Identify 20-50 accounts in your space
-- Consistently engage with their content
-- Share their content with credit
-- Eventually collaborate (podcasts, co-created content)
+1. Revise os temas dos pilares de conteúdo
+2. Escreva 5 posts para o LinkedIn
+3. Escreva 3 threads para o Twitter + tweets diários
+4. Crie ideias de carrossel + Reel para o Instagram
+5. Agende tudo
+6. Deixe espaço para o engajamento em tempo real
 
 ---
 
-## Analytics & Optimization
+## Estratégia de Engajamento
 
-### Metrics That Matter
+### Rotina Diária de Engajamento (30 min)
 
-**Awareness:** Impressions, Reach, Follower growth rate
+1. Responda a todos os comentários nos seus posts (5 min)
+2. Comente em 5 a 10 posts de contas-alvo (15 min)
+3. Compartilhe/repost com um insight adicionado (5 min)
+4. Envie 2 a 3 DMs para novas conexões (5 min). Para o LinkedIn como canal de outbound (limites, sequências, texto de convite e de mensagem), veja a referência de outreach no LinkedIn da skill cold-email
 
-**Engagement:** Engagement rate, Relevant replies, Shares/reposts, Saves per 1,000 impressions
+**Para descobrir *em quais* posts comentar** (listas diárias top 10, monitoramento de marca/concorrentes, triagem de sinais de intenção), veja [references/listening.md](references/listening.md). Inclui um critério de pontuação e receitas de curl para Reddit, Hacker News e Bluesky.
 
-**Conversion:** Link clicks, Profile visits, DMs received, Leads attributed
+### Comentários de Qualidade
 
-### Weekly Review
+- Acrescente um insight novo, não apenas "Ótimo post!"
+- Compartilhe uma experiência relacionada
+- Faça uma pergunta de acompanhamento bem pensada
+- Discorde com respeito e nuance
 
-- Top 3 performing posts (why did they work?)
-- Bottom 3 posts (what can you learn?)
-- Follower growth trend
-- Engagement rate trend
-- Reply quality and saves per 1,000 impressions, using the checks below
-- Best posting times (from data)
+### Construindo Relacionamentos
 
-### Check Engagement Quality
-
-Keep the platform's raw metrics and show your review separately. Reply volume can be inflated by spam, automation, self-replies, or coordinated low-relevance exchanges; it is not automatically evidence of buyer interest.
-
-- **Reviewed replies** = raw replies − documented exclusions. Inspect relevance and repeated patterns; record exclusion counts and reasons. Exclude clear spam, your own replies, and evidenced coordinated filler from this quality view. Do not label an account a bot from a generic compliment, account age, or disagreement alone. Mark uncertain replies separately and state the sample size if you inspected only a sample; do not present an estimate as a full count.
-- **Reviewed replies per 1,000 impressions** = reviewed replies ÷ impressions × 1,000. If 80 replies include 40 documented exclusions on 10,000 impressions, the reviewed rate is 4 per 1,000; the raw count remains 80. This is your analysis, not the platform's official engagement rate or a verified human count.
-- **Saves per 1,000 impressions** = saves ÷ impressions × 1,000. For 25 saves on 10,000 impressions, that is 2.5. Use saves only where the platform exposes them to you; missing access is **unavailable**, not zero. With zero impressions, the rate is undefined.
-- Compare the same platform, format, paid/organic status, post age, and measurement window. Impressions include repeat views; these are not rates per unique person. For a group of posts, divide summed counts by summed impressions rather than averaging post rates. Treat saves as a signal of useful content, then check qualified visits or leads before changing the content plan; no universal save-rate target proves sales impact.
-
-### Optimization Actions
-
-**If engagement is low:**
-- Test new hooks
-- Post at different times
-- Try different formats
-- Increase engagement with others
-
-**If reach is declining:**
-- Avoid external links in post body
-- Increase posting frequency
-- Engage more in comments
-- Test video/visual content
+- Identifique de 20 a 50 contas no seu espaço
+- Engaje com o conteúdo delas de forma consistente
+- Compartilhe o conteúdo delas dando o crédito
+- Eventualmente, colabore (podcasts, conteúdo co-criado)
 
 ---
 
-## Content Ideas by Situation
+## Analytics e Otimização
 
-### When You're Starting Out
-- Document your journey
-- Share what you're learning
-- Curate and comment on industry content
-- Engage heavily with established accounts
+### Métricas Que Importam
 
-### When You're Stuck
-- Repurpose old high-performing content
-- Ask your audience what they want
-- Comment on industry news
-- Share a failure or lesson learned
+**Awareness:** impressões, alcance, taxa de crescimento de seguidores
 
----
+**Engajamento:** taxa de engajamento, respostas relevantes, compartilhamentos/reposts, salvamentos por 1.000 impressões
 
-## Scheduling Best Practices
+**Conversão:** cliques em links, visitas ao perfil, DMs recebidas, leads atribuídos
 
-### When to Schedule vs. Post Live
+### Revisão Semanal
 
-**Schedule:** Core content posts, Threads, Carousels, Evergreen content
+- Os 3 posts de melhor desempenho (por que funcionaram?)
+- Os 3 posts de pior desempenho (o que dá para aprender?)
+- Tendência de crescimento de seguidores
+- Tendência da taxa de engajamento
+- Qualidade das respostas e salvamentos por 1.000 impressões, usando as verificações abaixo
+- Melhores horários de postagem (a partir dos dados)
 
-**Post live:** Real-time commentary, Responses to news/trends, Engagement with others
+### Verifique a Qualidade do Engajamento
 
-### Queue Management
+Mantenha as métricas brutas da plataforma e mostre a sua revisão separadamente. O volume de respostas pode ser inflado por spam, automação, autorrespostas ou trocas coordenadas de baixa relevância; ele não é automaticamente evidência de interesse de compradores.
 
-- Maintain 1-2 weeks of scheduled content
-- Review queue weekly for relevance
-- Leave gaps for spontaneous posts
-- Adjust timing based on performance data
+- **Respostas revisadas** = respostas brutas − exclusões documentadas. Inspecione a relevância e os padrões repetidos; registre as contagens e os motivos das exclusões. Exclua dessa visão de qualidade spam evidente, as suas próprias respostas e enchimento coordenado comprovado. Não classifique uma conta como bot apenas por um elogio genérico, pela idade da conta ou por uma discordância. Marque separadamente as respostas incertas e informe o tamanho da amostra se você inspecionou apenas uma amostra; não apresente uma estimativa como contagem completa.
+- **Respostas revisadas por 1.000 impressões** = respostas revisadas ÷ impressões × 1.000. Se 80 respostas incluem 40 exclusões documentadas em 10.000 impressões, a taxa revisada é de 4 por 1.000; a contagem bruta continua sendo 80. Esta é a sua análise, não a taxa de engajamento oficial da plataforma nem uma contagem verificada de humanos.
+- **Salvamentos por 1.000 impressões** = salvamentos ÷ impressões × 1.000. Para 25 salvamentos em 10.000 impressões, são 2,5. Use salvamentos apenas onde a plataforma os expõe a você; falta de acesso é **indisponível**, não zero. Com zero impressões, a taxa é indefinida.
+- Compare a mesma plataforma, formato, status pago/orgânico, idade do post e janela de medição. As impressões incluem visualizações repetidas; não são taxas por pessoa única. Para um grupo de posts, divida as contagens somadas pelas impressões somadas, em vez de tirar a média das taxas dos posts. Trate os salvamentos como um sinal de conteúdo útil e depois confira visitas qualificadas ou leads antes de mudar o plano de conteúdo; nenhuma meta universal de taxa de salvamentos prova impacto em vendas.
 
-### Publishing From Your Agent
+### Ações de Otimização
 
-Everything above produces drafts and a calendar — actually getting posts onto
-accounts still needs a scheduling tool. If the user has one with an MCP server
-or API, you can execute the plan directly instead of handing them copy-paste
-work:
+**Se o engajamento está baixo:**
+- Teste novos hooks
+- Poste em horários diferentes
+- Experimente formatos diferentes
+- Aumente o engajamento com os outros
 
-1. **Check what's connected.** Ask the user what they schedule with. Many
-   scheduling tools (Typefully, Buffer, Post Bridge, Marky, Magister, and others)
-   expose drafting and scheduling through an MCP server or an API, so you can
-   create and schedule posts directly. Magister is built by this repository's
-   maintainer; say so if you name it. Check the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) for guides.
-2. **Create posts as drafts first** — the user approves before anything is
-   scheduled. Never auto-publish without an explicit go-ahead.
-3. **Schedule per the calendar you built** (spacing and platform rules from
-   this skill still apply), then report back the queue with review links.
-4. **Close the loop.** If the tool exposes post-level stats, pull them next
-   session and feed real engagement data back into the "adjust timing based on
-   performance" step instead of guessing.
+**Se o alcance está caindo:**
+- Evite links externos no corpo do post
+- Aumente a frequência de postagem
+- Engaje mais nos comentários
+- Teste conteúdo em vídeo/visual
 
 ---
 
-## Reverse Engineering Viral Content
+## Ideias de Conteúdo por Situação
 
-Instead of guessing, analyze what's working for top creators in your niche:
+### Quando Você Está Começando
+- Documente a sua jornada
+- Compartilhe o que está aprendendo
+- Faça curadoria e comente conteúdos do setor
+- Engaje bastante com contas estabelecidas
 
-1. **Find creators** — 10-20 accounts with high engagement
-2. **Collect data** — 500+ posts for analysis
-3. **Analyze patterns** — Hooks, formats, CTAs that work
-4. **Codify playbook** — Document repeatable patterns
-5. **Layer your voice** — Apply patterns with authenticity
-6. **Convert** — Bridge attention to business results
-
-**For the complete framework**: See [references/reverse-engineering.md](references/reverse-engineering.md)
+### Quando Você Está Travado
+- Reaproveite conteúdos antigos de alto desempenho
+- Pergunte ao público o que ele quer
+- Comente as notícias do setor
+- Compartilhe um fracasso ou lição aprendida
 
 ---
 
-## Short-Form Video (TikTok, Reels, Shorts)
+## Boas Práticas de Agendamento
 
-Short-form video is the highest-reach format on every major platform. These frameworks apply whether you're creating for TikTok, Instagram Reels, or YouTube Shorts.
+### Quando Agendar vs. Postar ao Vivo
 
-### Platform Specs
+**Agende:** posts de conteúdo central, threads, carrosséis, conteúdo perene
 
-| Platform | Optimal Length | Aspect Ratio | Key Difference |
+**Poste ao vivo:** comentários em tempo real, respostas a notícias/tendências, engajamento com os outros
+
+### Gestão da Fila
+
+- Mantenha de 1 a 2 semanas de conteúdo agendado
+- Revise a fila toda semana para checar a relevância
+- Deixe lacunas para posts espontâneos
+- Ajuste os horários com base nos dados de desempenho
+
+### Publicando a Partir do Seu Agente
+
+Tudo o que está acima produz rascunhos e um calendário; colocar de fato os posts
+nas contas ainda exige uma ferramenta de agendamento. Se o usuário tem uma com
+servidor MCP ou API, você pode executar o plano diretamente em vez de entregar
+trabalho de copiar e colar:
+
+1. **Confira o que está conectado.** Pergunte ao usuário com o que ele agenda. Muitas
+   ferramentas de agendamento (Typefully, Buffer, Post Bridge, Marky, Magister e outras)
+   expõem criação de rascunhos e agendamento por um servidor MCP ou uma API, então você pode
+   criar e agendar posts diretamente. A Magister é criada pelo mantenedor deste repositório;
+   diga isso se a citar. Veja os guias no [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md).
+2. **Crie os posts como rascunhos primeiro**: o usuário aprova antes de qualquer coisa
+   ser agendada. Nunca publique automaticamente sem um aval explícito.
+3. **Agende conforme o calendário que você montou** (o espaçamento e as regras de plataforma
+   desta skill continuam valendo) e depois devolva a fila com os links de revisão.
+4. **Feche o ciclo.** Se a ferramenta expõe estatísticas por post, puxe-as na próxima
+   sessão e devolva os dados reais de engajamento à etapa de "ajustar os horários com base
+   no desempenho", em vez de chutar.
+
+---
+
+## Engenharia Reversa de Conteúdo Viral
+
+Em vez de adivinhar, analise o que está funcionando para os maiores criadores do seu nicho:
+
+1. **Encontre criadores**: 10 a 20 contas com alto engajamento
+2. **Colete dados**: mais de 500 posts para análise
+3. **Analise padrões**: hooks, formatos e CTAs que funcionam
+4. **Codifique o playbook**: documente os padrões repetíveis
+5. **Aplique a sua voz**: use os padrões com autenticidade
+6. **Converta**: faça a ponte entre atenção e resultados de negócio
+
+**Para o framework completo**: veja [references/reverse-engineering.md](references/reverse-engineering.md)
+
+---
+
+## Vídeo Curto (TikTok, Reels, Shorts)
+
+O vídeo curto é o formato de maior alcance em todas as grandes plataformas. Estes frameworks valem seja para TikTok, Instagram Reels ou YouTube Shorts.
+
+### Especificações por Plataforma
+
+| Plataforma | Duração ideal | Proporção | Diferença-chave |
 |----------|---------------|--------------|----------------|
-| TikTok | 15-60 sec | 9:16 | Trending sounds, raw/authentic feel |
-| Reels | 15-30 sec | 9:16 | Polished content, rewards saves/shares |
-| Shorts | 30-60 sec | 9:16 | YouTube SEO applies, searchable titles |
+| TikTok | 15-60 s | 9:16 | Sons em alta, sensação crua/autêntica |
+| Reels | 15-30 s | 9:16 | Conteúdo polido, premia salvamentos/compartilhamentos |
+| Shorts | 30-60 s | 9:16 | O SEO do YouTube se aplica, títulos pesquisáveis |
 
-### The 3-Second Rule
+### A Regra dos 3 Segundos
 
-You have 3 seconds to stop the scroll. Every video needs three simultaneous hooks:
+Você tem 3 segundos para parar o scroll. Todo vídeo precisa de três hooks simultâneos:
 
 ```
-[VISUAL HOOK] + [VERBAL HOOK] + [TEXT OVERLAY]
+[HOOK VISUAL] + [HOOK VERBAL] + [TEXTO NA TELA]
 ```
 
-All three should hit in the first second.
+Os três devem entrar no primeiro segundo.
 
-### Video Structures
+### Estruturas de Vídeo
 
-**Problem-Solution (15-30 sec):**
+**Problema-Solução (15-30 s):**
 ```
-[0-3s]  Hook: State the problem
-[3-10s] Agitate: Why it matters
-[10-25s] Solution: Your method/product/tip
-[25-30s] CTA: What to do next
+[0-3s]  Hook: apresente o problema
+[3-10s] Agitação: por que importa
+[10-25s] Solução: seu método/produto/dica
+[25-30s] CTA: o que fazer a seguir
 ```
 
-**List Format (30-60 sec):**
+**Formato de Lista (30-60 s):**
 ```
-[0-3s]  Hook: "X things that [outcome]"
-[3-50s] Items: One every 5-8 seconds
+[0-3s]  Hook: "X coisas que [resultado]"
+[3-50s] Itens: um a cada 5-8 segundos
 [50-60s] CTA
 ```
 
-**Tutorial (30-60 sec):**
+**Tutorial (30-60 s):**
 ```
-[0-3s]  Hook: Show the end result first
-[3-8s]  Overview: "Here's how..."
-[8-50s] Steps: Quick, clear instructions
-[50-60s] Result + CTA
+[0-3s]  Hook: mostre primeiro o resultado final
+[3-8s]  Visão geral: "Veja como..."
+[8-50s] Passos: instruções rápidas e claras
+[50-60s] Resultado + CTA
 ```
 
-### Caption & Subtitle Best Practices
+### Boas Práticas de Legendas e Subtítulos
 
-Captions increase watch time by 25-40%. Most social video is watched without sound.
+Legendas aumentam o tempo de visualização em 25 a 40%. A maior parte do vídeo social é assistida sem som.
 
-- **MAX 2 lines** on screen at once
-- **3-5 words per line**
-- Bold, sans-serif font with black outline
-- **Highlight key words** in a different color
-- Match timing to speech exactly
+- **NO MÁXIMO 2 linhas** na tela por vez
+- **3 a 5 palavras por linha**
+- Fonte sans-serif em negrito com contorno preto
+- **Destaque as palavras-chave** em uma cor diferente
+- Sincronize o tempo exatamente com a fala
 
-Tools: CapCut (free), Descript, Captions.ai, Premiere Pro
+Ferramentas: CapCut (grátis), Descript, Captions.ai, Premiere Pro
 
-### Content Ideas by Type
+### Ideias de Conteúdo por Tipo
 
-| Business Type | Video Ideas |
+| Tipo de negócio | Ideias de vídeo |
 |---------------|-------------|
-| SaaS | Feature demos (show outcome first), before/after, "Watch me do X in Y seconds" |
-| E-commerce | Unboxing, comparisons, how it's made, customer reviews |
-| Services | Process reveals, client transformations, myth-busting |
-| Personal brand | Lessons learned, controversial takes, day-in-the-life |
+| SaaS | Demos de funcionalidades (mostre primeiro o resultado), antes/depois, "Veja eu fazer X em Y segundos" |
+| E-commerce | Unboxing, comparações, como é feito, avaliações de clientes |
+| Serviços | Revelação do processo, transformações de clientes, desmistificação |
+| Marca pessoal | Lições aprendidas, opiniões polêmicas, um dia na vida |
 
-### Common Mistakes
+### Erros Comuns
 
-1. **Slow hooks** — don't build up to the point
-2. **No text overlay** — many watch without sound
-3. **Poor audio** — bad audio kills retention instantly
-4. **Too long** — if it can be shorter, make it shorter
-5. **No CTA** — tell viewers what to do
-6. **Ignoring comments** — engagement in first hour matters
+1. **Hooks lentos**: não construa o caminho até o ponto
+2. **Sem texto na tela**: muita gente assiste sem som
+3. **Áudio ruim**: áudio ruim mata a retenção na hora
+4. **Longo demais**: se pode ser mais curto, faça mais curto
+5. **Sem CTA**: diga aos espectadores o que fazer
+6. **Ignorar os comentários**: o engajamento na primeira hora importa
 
-**For video hook formulas, scripting templates, warming up a new account, staged posting cadence, and finding a winning format**: See [references/short-form-video.md](references/short-form-video.md)
-
----
-
-## Task-Specific Questions
-
-1. What platform(s) are you focusing on?
-2. What's your current posting frequency?
-3. Do you have existing content to repurpose?
-4. What content has performed well in the past?
-5. How much time can you dedicate weekly?
-6. Are you building personal brand, company brand, or both?
+**Para fórmulas de hook de vídeo, templates de roteiro, aquecimento de uma conta nova, cadência de postagem em fases e como encontrar um formato vencedor**: veja [references/short-form-video.md](references/short-form-video.md)
 
 ---
 
-## Related Skills
+## Perguntas Específicas da Tarefa
 
-- **copywriting**: For longer-form content that feeds social
-- **launch**: For coordinating social with launches
-- **reverse-engineer-marketing**: For reading a company's content patterns, house style, and formulas across every channel
-- **emails**: For nurturing social audience via email
-- **marketing-psychology**: For understanding what drives engagement
+1. Em qual(is) plataforma(s) você está focando?
+2. Qual é a sua frequência de postagem atual?
+3. Você tem conteúdo existente para reaproveitar?
+4. Que conteúdo performou bem no passado?
+5. Quanto tempo por semana você consegue dedicar?
+6. Você está construindo marca pessoal, marca da empresa ou as duas?
 
-**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
+---
 
-- **collateral-design**: For designing carousel slides and social graphics from the finished copy
+## Skills Relacionadas
+
+- **copywriting**: para conteúdos mais longos que alimentam o social
+- **launch**: para coordenar o social com lançamentos
+- **reverse-engineer-marketing**: para ler os padrões de conteúdo, o estilo da casa e as fórmulas de uma empresa em todos os canais
+- **emails**: para nutrir a audiência social por e-mail
+- **marketing-psychology**: para entender o que impulsiona o engajamento
+
+**Se a biblioteca [designskills](https://github.com/zstvns/design-skills) estiver instalada**, passe o trabalho visual adiante:
+
+- **collateral-design**: para desenhar slides de carrossel e peças gráficas sociais a partir do texto finalizado

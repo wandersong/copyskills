@@ -1,468 +1,468 @@
-# Generative AI Tools for Ad Creative
+# Ferramentas de IA Generativa para Criativos de Anúncio
 
-Reference for using AI image generators, video generators, and code-based video tools to produce ad visuals at scale.
-
----
-
-## When to Use Generative Tools
-
-| Need | Tool Category | Best Fit |
-|------|---------------|----------|
-| Static ad images (banners, social) | Image generation | GPT Image, Gemini image, Flux, Ideogram |
-| Ad images with text overlays | Image generation (text-capable) | Ideogram, Gemini image, Recraft |
-| Short video ads (6-30 sec) | Video generation | Veo, Kling, Runway, Seedance |
-| Video ads with voiceover | Video gen + voice | Veo (native), or Runway + ElevenLabs |
-| Voiceover tracks for ads | Voice generation | ElevenLabs, OpenAI TTS, Cartesia |
-| Multi-language ad versions | Voice generation | ElevenLabs, Cartesia |
-| Brand voice cloning | Voice generation | ElevenLabs, Resemble AI |
-| Product mockups and variations | Image generation + references | Flux (multi-image reference) |
-| Templated video ads at scale | Code-based video | Remotion, Hyperframes |
-| Personalized video (name, data) | Code-based video | Remotion, Hyperframes |
-| Brand-consistent variations | Image gen + style refs | Flux, Ideogram, Gemini image |
+Referência para usar geradores de imagem, geradores de vídeo e ferramentas de vídeo por código para produzir visuais de anúncio em escala.
 
 ---
 
-## Image Generation
+## Quando Usar Ferramentas Generativas
 
-Models, versions, and prices here were checked against the vendors' docs on 2026-11-19. They change every few months, so follow the links before pinning a model ID or quoting a price.
+| Necessidade | Categoria de Ferramenta | Melhor Opção |
+|-------------|-------------------------|--------------|
+| Imagens de anúncios estáticos (banners, social) | Geração de imagem | GPT Image, Gemini image, Flux, Ideogram |
+| Imagens de anúncio com texto sobreposto | Geração de imagem (com suporte a texto) | Ideogram, Gemini image, Recraft |
+| Anúncios curtos em vídeo (6-30 s) | Geração de vídeo | Veo, Kling, Runway, Seedance |
+| Anúncios em vídeo com locução | Geração de vídeo + voz | Veo (nativo), ou Runway + ElevenLabs |
+| Faixas de locução para anúncios | Geração de voz | ElevenLabs, OpenAI TTS, Cartesia |
+| Versões de anúncio em vários idiomas | Geração de voz | ElevenLabs, Cartesia |
+| Clonagem da voz da marca | Geração de voz | ElevenLabs, Resemble AI |
+| Mockups e variações de produto | Geração de imagem + referências | Flux (referência de várias imagens) |
+| Anúncios em vídeo com template em escala | Vídeo por código | Remotion, Hyperframes |
+| Vídeo personalizado (nome, dados) | Vídeo por código | Remotion, Hyperframes |
+| Variações consistentes com a marca | Geração de imagem + referências de estilo | Flux, Ideogram, Gemini image |
+
+---
+
+## Geração de Imagem
+
+Os modelos, versões e preços aqui foram conferidos na documentação dos fornecedores em 19/11/2026. Eles mudam a cada poucos meses, então siga os links antes de fixar um ID de modelo ou citar um preço.
 
 ### Gemini Image ("Nano Banana", Google)
 
-Google's image generation models, available through the Gemini API.
+Modelos de geração de imagem do Google, disponíveis pela Gemini API.
 
-**Fits:** Ad images, product visuals, images with short text, edits to existing images
+**Serve para:** imagens de anúncio, visuais de produto, imagens com texto curto, edições de imagens existentes
 **API:** Gemini API (Google AI Studio, Vertex AI)
-**Pricing:** Per image, by model tier and resolution. See [pricing](https://ai.google.dev/gemini-api/docs/pricing)
+**Preço:** por imagem, conforme o nível do modelo e a resolução. Veja os [preços](https://ai.google.dev/gemini-api/docs/pricing)
 
-**What the docs describe:**
-- Text rendering in images (logos, headlines)
-- Image editing: modify an existing image with a prompt
-- Up to 14 reference images in one request
-- Several tiers, from a low-cost Lite model to Pro
+**O que a documentação descreve:**
+- Renderização de texto em imagens (logos, headlines)
+- Edição de imagem: modificar uma imagem existente com um prompt
+- Até 14 imagens de referência em uma única requisição
+- Vários níveis, de um modelo Lite de baixo custo até o Pro
 
-**Ad creative use cases:**
-- Generate social media ad images from text descriptions
-- Create product mockup variations
-- Edit existing ad images (swap backgrounds, change colors)
-- Generate images with headline text baked in
+**Casos de uso em criativos de anúncio:**
+- Gerar imagens de anúncio para redes sociais a partir de descrições em texto
+- Criar variações de mockups de produto
+- Editar imagens de anúncio existentes (trocar fundos, mudar cores)
+- Gerar imagens com o texto da headline já embutido
 
-**Calling it:** Google's docs now show the Interactions API (`POST /v1beta/interactions`) for image generation and mark `gemini-2.5-flash-image` as a legacy model. Copy the current request and model ID from the docs instead of an example pinned here.
+**Como chamar:** a documentação do Google agora mostra a Interactions API (`POST /v1beta/interactions`) para geração de imagem e marca o `gemini-2.5-flash-image` como modelo legado. Copie a requisição e o ID de modelo atuais da documentação, e não de um exemplo fixado aqui.
 
-**Docs:** [Gemini Image Generation](https://ai.google.dev/gemini-api/docs/image-generation)
+**Documentação:** [Gemini Image Generation](https://ai.google.dev/gemini-api/docs/image-generation)
 
 ---
 
 ### Flux (Black Forest Labs)
 
-Image models with API access through BFL's own API, Replicate, and fal.ai.
+Modelos de imagem com acesso por API pela própria API da BFL, pelo Replicate e pelo fal.ai.
 
-**Fits:** Photorealistic images, brand-consistent variations, multi-reference generation
+**Serve para:** imagens fotorrealistas, variações consistentes com a marca, geração com várias referências
 **API:** BFL API, Replicate, fal.ai
-**Pricing:** FLUX 3 Image is priced per image by resolution; FLUX.2 by megapixel. See [pricing](https://docs.bfl.ai/quick_start/pricing)
+**Preço:** o FLUX 3 Image é cobrado por imagem, conforme a resolução; o FLUX.2, por megapixel. Veja os [preços](https://docs.bfl.ai/quick_start/pricing)
 
-**Model lineup:**
-| Model | What it is |
-|-------|------------|
-| FLUX 3 Image | The current family; takes up to ten reference images |
-| FLUX 3 Image Klein | The lower-cost tier of the current family |
-| FLUX.2 [pro], [max], [flex], [klein] | The previous family, still supported |
-| FLUX.2 [dev] | Open weights for local, non-commercial use; no hosted API |
+**Linha de modelos:**
+| Modelo | O que é |
+|--------|---------|
+| FLUX 3 Image | A família atual; aceita até dez imagens de referência |
+| FLUX 3 Image Klein | O nível de menor custo da família atual |
+| FLUX.2 [pro], [max], [flex], [klein] | A família anterior, ainda com suporte |
+| FLUX.2 [dev] | Pesos abertos para uso local e não comercial; sem API hospedada |
 
-**What the docs describe:**
-- Multi-image reference for consistent identity across ads
-- Product consistency: the same product in different contexts
-- Style transfer from reference images
+**O que a documentação descreve:**
+- Referência de várias imagens para manter a identidade consistente entre anúncios
+- Consistência de produto: o mesmo produto em contextos diferentes
+- Transferência de estilo a partir de imagens de referência
 
-**Ad creative use cases:**
-- Generate 50+ ad variations with consistent product/person identity
-- Create product-in-context images (your SaaS on different devices)
-- Style-match to existing brand assets using reference images
-- Rapid A/B test image variations
+**Casos de uso em criativos de anúncio:**
+- Gerar mais de 50 variações de anúncio com identidade de produto/pessoa consistente
+- Criar imagens do produto em contexto (seu SaaS em diferentes dispositivos)
+- Combinar o estilo com ativos de marca existentes usando imagens de referência
+- Variações de imagem para testes A/B rápidos
 
-**Docs:** [BFL API](https://docs.bfl.ai/), [Replicate Flux](https://replicate.com/black-forest-labs)
+**Documentação:** [BFL API](https://docs.bfl.ai/), [Replicate Flux](https://replicate.com/black-forest-labs)
 
 ---
 
 ### Ideogram
 
-Image models focused on typography and text rendering within images.
+Modelos de imagem focados em tipografia e renderização de texto dentro das imagens.
 
-**Fits:** Ad banners with text, branded graphics, social ad images with headlines
+**Serve para:** banners de anúncio com texto, gráficos de marca, imagens de anúncio social com headlines
 **API:** Ideogram API, Runware
-**Pricing:** Per image, by model and quality tier. See [pricing](https://ideogram.ai/pricing/?pricing_tab=api)
+**Preço:** por imagem, conforme o modelo e o nível de qualidade. Veja os [preços](https://ideogram.ai/pricing/?pricing_tab=api)
 
-**What the docs describe:**
-- Text and typography in the image as the stated focus
-- Style references (up to 10 images through the API), style presets, and color palettes
-- Magic Prompt, which rewrites the prompt automatically unless turned off
-- The 4.x models are current; 3.0 is still available
+**O que a documentação descreve:**
+- Texto e tipografia na imagem como foco declarado
+- Referências de estilo (até 10 imagens pela API), presets de estilo e paletas de cores
+- Magic Prompt, que reescreve o prompt automaticamente, a menos que seja desligado
+- Os modelos 4.x são os atuais; o 3.0 ainda está disponível
 
-**Ad creative use cases:**
-- Generate ad banners with headline text directly in the image
-- Create social media graphics with branded text overlays
-- Produce multiple design variations with consistent typography
-- Generate promotional materials without needing a designer for each iteration
+**Casos de uso em criativos de anúncio:**
+- Gerar banners de anúncio com o texto da headline direto na imagem
+- Criar gráficos para redes sociais com sobreposições de texto da marca
+- Produzir várias variações de design com tipografia consistente
+- Gerar materiais promocionais sem precisar de um designer a cada iteração
 
-**Docs:** [Ideogram API](https://developer.ideogram.ai/), [Ideogram](https://ideogram.ai/)
-
----
-
-### Other Image Tools
-
-| Tool | Fits | API Status | Notes |
-|------|------|------------|-------|
-| **GPT Image** (OpenAI) | General image generation and editing | Official API | DALL-E 2 and 3 were shut down in May 2026. Take the current model ID from [OpenAI's docs](https://platform.openai.com/docs/guides/image-generation) |
-| **Recraft** | Vector (SVG) output and illustration | Official API | V4.1 is the default model |
-| **Midjourney** | Stylised, art-directed images | No official public API | Discord and web; unofficial APIs exist but risk bans |
-| **Stable Diffusion** | Self-hosted, customizable | Open weights | Fits teams with GPU infrastructure |
+**Documentação:** [Ideogram API](https://developer.ideogram.ai/), [Ideogram](https://ideogram.ai/)
 
 ---
 
-## Video Generation
+### Outras Ferramentas de Imagem
 
-Models, limits, and prices here were checked on 2026-11-19. They change every few months, so follow the links before planning around a clip length or quoting a price. Where a vendor's own docs did not load, the row says which listing the fact came from.
+| Ferramenta | Serve para | Status da API | Observações |
+|------------|------------|---------------|-------------|
+| **GPT Image** (OpenAI) | Geração e edição de imagem em geral | API oficial | O DALL-E 2 e o 3 foram desativados em maio de 2026. Pegue o ID de modelo atual na [documentação da OpenAI](https://platform.openai.com/docs/guides/image-generation) |
+| **Recraft** | Saída vetorial (SVG) e ilustração | API oficial | O V4.1 é o modelo padrão |
+| **Midjourney** | Imagens estilizadas, com direção de arte | Sem API pública oficial | Discord e web; existem APIs não oficiais, mas com risco de banimento |
+| **Stable Diffusion** | Hospedagem própria, personalizável | Pesos abertos | Serve a times com infraestrutura de GPU |
+
+---
+
+## Geração de Vídeo
+
+Os modelos, limites e preços aqui foram conferidos em 19/11/2026. Eles mudam a cada poucos meses, então siga os links antes de planejar em torno da duração de um clipe ou de citar um preço. Quando a documentação do próprio fornecedor não carregou, a linha informa de qual listagem o dado veio.
 
 ### Google Veo
 
-Google's video generation models.
+Modelos de geração de vídeo do Google.
 
-**Fits:** Short video clips with generated sound, in vertical or landscape
-**API:** Google Cloud (Vertex AI). Third parties such as Runway's API also host it
-**Pricing:** Per second, by model. See [Google Cloud pricing](https://cloud.google.com/vertex-ai/generative-ai/pricing)
+**Serve para:** clipes curtos de vídeo com som gerado, em vertical ou horizontal
+**API:** Google Cloud (Vertex AI). Terceiros como a API da Runway também o hospedam
+**Preço:** por segundo, conforme o modelo. Veja os [preços do Google Cloud](https://cloud.google.com/vertex-ai/generative-ai/pricing)
 
-**What the docs describe:**
-- Veo 3.1 and Veo 3.1 Fast are generally available on Google Cloud (`veo-3.1-generate-001`, `veo-3.1-fast-generate-001`)
-- Clips of 4, 6, or 8 seconds, so longer ads are assembled from several clips
-- 9:16 and 16:9; 720p and 1080p, plus 4K on the standard model
-- Sound generation, text-to-video, image-to-video, first-and-last-frame, extension, and reference images
-- The Veo 3.1 preview models in the Gemini API were shut down on 22 Oct 2026. Google's Gemini API docs now point to Gemini Omni Flash, which makes 3 to 15 second clips with audio
+**O que a documentação descreve:**
+- O Veo 3.1 e o Veo 3.1 Fast estão em disponibilidade geral no Google Cloud (`veo-3.1-generate-001`, `veo-3.1-fast-generate-001`)
+- Clipes de 4, 6 ou 8 segundos, então anúncios mais longos são montados a partir de vários clipes
+- 9:16 e 16:9; 720p e 1080p, mais 4K no modelo padrão
+- Geração de som, texto para vídeo, imagem para vídeo, primeiro e último quadro, extensão e imagens de referência
+- Os modelos de prévia do Veo 3.1 na Gemini API foram desativados em 22/10/2026. A documentação da Gemini API do Google agora aponta para o Gemini Omni Flash, que gera clipes de 3 a 15 segundos com áudio
 
-**Ad creative use cases:**
-- Generate short clips and assemble 15-30 second ads from them
-- Create vertical video ads for TikTok, Reels, Shorts
-- Produce product clips with generated sound
-- Generate several variations of the same prompt in different styles
+**Casos de uso em criativos de anúncio:**
+- Gerar clipes curtos e montar anúncios de 15 a 30 segundos com eles
+- Criar anúncios em vídeo vertical para TikTok, Reels, Shorts
+- Produzir clipes de produto com som gerado
+- Gerar várias variações do mesmo prompt em estilos diferentes
 
-**Docs:** [Veo on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/video/overview), [Gemini API video](https://ai.google.dev/gemini-api/docs/video)
+**Documentação:** [Veo on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/video/overview), [Gemini API video](https://ai.google.dev/gemini-api/docs/video)
 
 ---
 
 ### Kling (Kuaishou)
 
-Video generation with audio and reference inputs.
+Geração de vídeo com áudio e entradas de referência.
 
-**Fits:** Longer single clips, image-to-video, clips with sound
-**API:** Kling's developer platform. Third parties such as Runway and fal.ai also host it
-**Pricing:** Per second, by model and resolution. Check the provider you call it through
+**Serve para:** clipes únicos mais longos, imagem para vídeo, clipes com som
+**API:** plataforma de desenvolvedores da Kling. Terceiros como Runway e fal.ai também o hospedam
+**Preço:** por segundo, conforme o modelo e a resolução. Confira no provedor pelo qual você o chama
 
-**What could be checked** (from Runway's listing of the models; Kling's own developer docs did not load):
-- Kling 4.0 makes 3 to 30 second clips at 720p or 1080p, with audio included
-- Kling 3.0 makes 3 to 15 second clips, up to 4K
-- Text, frames, and image or video references as inputs
+**O que foi possível conferir** (pela listagem de modelos da Runway; a documentação de desenvolvedores da própria Kling não carregou):
+- O Kling 4.0 gera clipes de 3 a 30 segundos em 720p ou 1080p, com áudio incluído
+- O Kling 3.0 gera clipes de 3 a 15 segundos, até 4K
+- Texto, quadros e referências de imagem ou vídeo como entradas
 
-**Ad creative use cases:**
-- Longer single-take product clips
-- Brand videos with synchronized audio
-- Animate product images into video ads
+**Casos de uso em criativos de anúncio:**
+- Clipes de produto em plano único mais longos
+- Vídeos de marca com áudio sincronizado
+- Animar imagens de produto em anúncios de vídeo
 
-**Docs:** [Kling AI Developer](https://kling.ai/dev/model/video)
+**Documentação:** [Kling AI Developer](https://kling.ai/dev/model/video)
 
 ---
 
 ### Runway
 
-Video generation and editing, with an API that also hosts other labs' models.
+Geração e edição de vídeo, com uma API que também hospeda modelos de outros laboratórios.
 
-**Fits:** Text and image to video, editing existing footage, comparing several models through one API
+**Serve para:** texto e imagem para vídeo, edição de filmagens existentes, comparar vários modelos por uma única API
 **API:** Runway API
-**Pricing:** Credits at $0.01 each, charged per second by model. See [API pricing](https://docs.dev.runwayml.com/guides/pricing/)
+**Preço:** créditos a US$ 0,01 cada, cobrados por segundo conforme o modelo. Veja os [preços da API](https://docs.dev.runwayml.com/guides/pricing/)
 
-**What the docs describe:**
-- Gen-4.5 for text and image to video, Gen-4 Turbo for image to video, and Aleph for video-to-video editing
-- Other labs' models through the same API, including Veo, Kling, and Seedance
-- Duration, resolution, and control features differ by model; check the model page before planning a shot
+**O que a documentação descreve:**
+- Gen-4.5 para texto e imagem para vídeo, Gen-4 Turbo para imagem para vídeo e Aleph para edição de vídeo para vídeo
+- Modelos de outros laboratórios pela mesma API, incluindo Veo, Kling e Seedance
+- Duração, resolução e recursos de controle variam conforme o modelo; confira a página do modelo antes de planejar uma cena
 
-**Ad creative use cases:**
-- Generate video ads from a reference frame
-- Restyle or edit existing footage to match brand aesthetics
-- Run the same brief through several models with one key
+**Casos de uso em criativos de anúncio:**
+- Gerar anúncios em vídeo a partir de um quadro de referência
+- Reestilizar ou editar filmagens existentes para combinar com a estética da marca
+- Rodar o mesmo briefing em vários modelos com uma única chave
 
-**Docs:** [Runway API](https://docs.dev.runwayml.com/)
+**Documentação:** [Runway API](https://docs.dev.runwayml.com/)
 
 ---
 
 ### Seedance (ByteDance)
 
-ByteDance's video models, which generate audio and video together and take several kinds of reference.
+Modelos de vídeo da ByteDance, que geram áudio e vídeo juntos e aceitam vários tipos de referência.
 
-**Fits:** Clips with sound generated in one pass, generation guided by image, video, and audio references
-**API:** BytePlus ModelArk (official). Third parties such as Runway, Replicate, and fal.ai also host it
-**Pricing:** Per second, by model and resolution. Check the provider you call it through
+**Serve para:** clipes com som gerado em uma única passada, geração guiada por referências de imagem, vídeo e áudio
+**API:** BytePlus ModelArk (oficial). Terceiros como Runway, Replicate e fal.ai também o hospedam
+**Preço:** por segundo, conforme o modelo e a resolução. Confira no provedor pelo qual você o chama
 
-**What could be checked:**
-- ByteDance describes Seedance 2.0 as joint audio-video generation that accepts text, image, audio, and video inputs and references
-- Seedance 2.5 is listed next to 2.0 on BytePlus. Runway's listing gives it up to 30 seconds per clip and resolutions up to 4K
-- Lower-cost Fast and Mini tiers exist for 2.0
+**O que foi possível conferir:**
+- A ByteDance descreve o Seedance 2.0 como geração conjunta de áudio e vídeo que aceita entradas e referências de texto, imagem, áudio e vídeo
+- O Seedance 2.5 aparece ao lado do 2.0 na BytePlus. A listagem da Runway informa até 30 segundos por clipe e resoluções de até 4K
+- Existem níveis Fast e Mini, de menor custo, para o 2.0
 
-**Ad creative use cases:**
-- Video ads with synchronized voiceover and sound effects in one pass
-- Multi-reference generation (product images, brand assets, style references)
-- Fast iteration on video ad concepts with the lower-cost tiers
+**Casos de uso em criativos de anúncio:**
+- Anúncios em vídeo com locução e efeitos sonoros sincronizados em uma única passada
+- Geração com várias referências (imagens de produto, ativos de marca, referências de estilo)
+- Iteração rápida em conceitos de anúncio em vídeo com os níveis de menor custo
 
-**Docs:** [Seedance](https://seed.bytedance.com/en/seedance2_0)
+**Documentação:** [Seedance](https://seed.bytedance.com/en/seedance2_0)
 
 ---
 
 ### Higgsfield
 
-A video creation app built around camera-move control.
+Um app de criação de vídeo construído em torno do controle de movimento de câmera.
 
-**Fits:** Social video ads where the camera move is the idea
-**Platform:** [higgsfield.ai](https://higgsfield.ai/), web and mobile. No public API is stated; its site lists an MCP connector for Claude
+**Serve para:** anúncios em vídeo para redes sociais em que o movimento de câmera é a ideia
+**Plataforma:** [higgsfield.ai](https://higgsfield.ai/), web e mobile. Nenhuma API pública é informada; o site lista um conector MCP para o Claude
 
-**What the site describes:**
-- Camera moves chosen as tags (static, handheld, zoom, pan)
-- An editing room that changes the angle, light, and camera of an existing video
-- Cinema Studio: up to one minute per generation, in 4K
-- Other labs' models available inside the app
+**O que o site descreve:**
+- Movimentos de câmera escolhidos como tags (estático, câmera na mão, zoom, pan)
+- Uma sala de edição que muda o ângulo, a luz e a câmera de um vídeo existente
+- Cinema Studio: até um minuto por geração, em 4K
+- Modelos de outros laboratórios disponíveis dentro do app
 
-**Ad creative use cases:**
-- Social media video ads with a deliberate camera move
-- Animate product images into dynamic video
-- Several variations of one shot with different camera styles
-
----
-
-### Video Tool Comparison
-
-| Tool | Clip length | Audio | API | Fits |
-|------|-------------|-------|-----|------|
-| **Veo 3.1** | 4, 6, or 8 sec | Generated | Google Cloud; third parties | Short clips with sound, vertical or landscape |
-| **Kling 4.0** | 3-30 sec (Runway's listing) | Included | Kling; third parties | Longer single clips |
-| **Runway Gen-4.5** | See docs | See docs | Official | Reference-frame generation, video-to-video editing |
-| **Seedance 2.5** | Up to 30 sec (Runway's listing) | Generated with the video | BytePlus; third parties | Multi-reference generation |
-| **Higgsfield** | Up to 1 min (Cinema Studio) | See site | None stated | Camera-move control |
+**Casos de uso em criativos de anúncio:**
+- Anúncios em vídeo para redes sociais com um movimento de câmera deliberado
+- Animar imagens de produto em vídeo dinâmico
+- Várias variações de uma mesma cena com estilos de câmera diferentes
 
 ---
 
-## Voice & Audio Generation
+### Comparação de Ferramentas de Vídeo
 
-For layering realistic voiceovers onto video ads, adding narration to product demos, or generating audio for code-rendered videos. These tools turn ad scripts into natural-sounding voice tracks.
+| Ferramenta | Duração do clipe | Áudio | API | Serve para |
+|------------|------------------|-------|-----|------------|
+| **Veo 3.1** | 4, 6 ou 8 s | Gerado | Google Cloud; terceiros | Clipes curtos com som, vertical ou horizontal |
+| **Kling 4.0** | 3-30 s (listagem da Runway) | Incluído | Kling; terceiros | Clipes únicos mais longos |
+| **Runway Gen-4.5** | Veja a documentação | Veja a documentação | Oficial | Geração a partir de quadro de referência, edição de vídeo para vídeo |
+| **Seedance 2.5** | Até 30 s (listagem da Runway) | Gerado junto com o vídeo | BytePlus; terceiros | Geração com várias referências |
+| **Higgsfield** | Até 1 min (Cinema Studio) | Veja o site | Nenhuma informada | Controle de movimento de câmera |
 
-### When to Use Voice Tools
+---
 
-Many video generators (Veo, Kling, Seedance) now include native audio. Use standalone voice tools when you need:
+## Geração de Voz e Áudio
 
-- **Voiceover on silent video** — add a voice track to silent AI-generated clips or code-rendered templates
-- **Brand voice consistency** — Clone a specific voice for all ads
-- **Multi-language versions** — Same ad script in 20+ languages
-- **Script iteration** — Re-record voiceover without reshooting video
-- **Precise control** — Exact timing, emotion, and pacing
+Para sobrepor locuções realistas a anúncios em vídeo, acrescentar narração a demos de produto ou gerar áudio para vídeos renderizados por código. Essas ferramentas transformam roteiros de anúncio em faixas de voz com som natural.
+
+### Quando Usar Ferramentas de Voz
+
+Muitos geradores de vídeo (Veo, Kling, Seedance) hoje incluem áudio nativo. Use ferramentas de voz independentes quando precisar de:
+
+- **Locução em vídeo mudo**: adicionar uma faixa de voz a clipes mudos gerados por IA ou a templates renderizados por código
+- **Consistência de voz da marca**: clonar uma voz específica para todos os anúncios
+- **Versões em vários idiomas**: o mesmo roteiro de anúncio em mais de 20 idiomas
+- **Iteração de roteiro**: regravar a locução sem refilmar o vídeo
+- **Controle preciso**: tempo, emoção e ritmo exatos
 
 ---
 
 ### ElevenLabs
 
-Voice generation and voice cloning platform.
+Plataforma de geração e clonagem de voz.
 
-**Fits:** Voiceovers, brand voice cloning, multilingual versions
-**API:** REST API with streaming support
-**Pricing:** Plans with monthly credits; text to speech costs about 1 credit per character. See [pricing](https://elevenlabs.io/pricing)
+**Serve para:** locuções, clonagem da voz da marca, versões multilíngues
+**API:** API REST com suporte a streaming
+**Preço:** planos com créditos mensais; texto para fala custa cerca de 1 crédito por caractere. Veja os [preços](https://elevenlabs.io/pricing)
 
-**What the docs describe:**
-- 90+ languages on the v4 models; 29 on Multilingual v2
-- Voice cloning from a short clip (instant) or longer recordings (professional)
-- Streaming for real-time generation
-- A voice library of pre-built voices
+**O que a documentação descreve:**
+- Mais de 90 idiomas nos modelos v4; 29 no Multilingual v2
+- Clonagem de voz a partir de um clipe curto (instantânea) ou de gravações mais longas (profissional)
+- Streaming para geração em tempo real
+- Uma biblioteca de vozes prontas
 
-**Ad creative use cases:**
-- Generate voiceover tracks for video ads
-- Clone your brand spokesperson's voice for all ad variations
-- Produce the same ad in 10+ languages from one script
-- A/B test different voice styles (authoritative vs. friendly vs. urgent)
+**Casos de uso em criativos de anúncio:**
+- Gerar faixas de locução para anúncios em vídeo
+- Clonar a voz do porta-voz da sua marca para todas as variações de anúncio
+- Produzir o mesmo anúncio em mais de 10 idiomas a partir de um único roteiro
+- Testar A/B diferentes estilos de voz (autoritária vs. amigável vs. urgente)
 
-**API example:**
+**Exemplo de API:**
 ```bash
 curl -X POST "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}" \
   -H "xi-api-key: $ELEVENLABS_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "text": "Stop wasting hours on manual reporting. Try DataFlow free for 14 days.",
+    "text": "Chega de perder horas com relatórios manuais. Teste o DataFlow grátis por 14 dias.",
     "model_id": "eleven_multilingual_v2",
     "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}
   }' --output voiceover.mp3
 ```
 
-`eleven_multilingual_v2` is the API's default model. The vendor's [models page](https://elevenlabs.io/docs/models) lists the newer `eleven_v4` for quality and `eleven_v4_turbo` for low latency.
+O `eleven_multilingual_v2` é o modelo padrão da API. A [página de modelos](https://elevenlabs.io/docs/models) do fornecedor lista o `eleven_v4`, mais novo, para qualidade, e o `eleven_v4_turbo` para baixa latência.
 
-**Docs:** [ElevenLabs API](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
+**Documentação:** [ElevenLabs API](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
 
 ---
 
 ### OpenAI TTS
 
-Text-to-speech in the OpenAI API.
+Texto para fala na API da OpenAI.
 
-**Fits:** Quick voiceovers and drafts when you already use the OpenAI API
-**API:** OpenAI API (same SDK as the GPT models)
-**Pricing:** See [OpenAI pricing](https://platform.openai.com/docs/pricing)
+**Serve para:** locuções rápidas e rascunhos quando você já usa a API da OpenAI
+**API:** API da OpenAI (mesmo SDK dos modelos GPT)
+**Preço:** veja os [preços da OpenAI](https://platform.openai.com/docs/pricing)
 
-**What the docs describe:**
-- Built-in voices (the guide lists 13)
-- Custom voices created from a speaker's consent recording and a matching sample
-- Real-time streaming
-- **A shutdown date:** `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` shut down on 6 Jan 2027. Check the guide for the replacement before building on them
+**O que a documentação descreve:**
+- Vozes integradas (o guia lista 13)
+- Vozes personalizadas criadas a partir de uma gravação de consentimento do locutor e de uma amostra correspondente
+- Streaming em tempo real
+- **Uma data de desativação:** `tts-1`, `tts-1-hd` e `gpt-4o-mini-tts` serão desativados em 06/01/2027. Confira no guia qual é o substituto antes de construir em cima deles
 
-**Ad creative use cases:**
-- Fast voiceover for draft and test ad versions
-- High-volume narration
-- Prototype ad audio before investing in a cloned voice
+**Casos de uso em criativos de anúncio:**
+- Locução rápida para versões de rascunho e de teste dos anúncios
+- Narração em alto volume
+- Prototipar o áudio do anúncio antes de investir em uma voz clonada
 
-**Docs:** [OpenAI TTS](https://platform.openai.com/docs/guides/text-to-speech)
+**Documentação:** [OpenAI TTS](https://platform.openai.com/docs/guides/text-to-speech)
 
 ---
 
 ### Cartesia Sonic
 
-Voice generation built for real-time applications.
+Geração de voz construída para aplicações em tempo real.
 
-**Fits:** Real-time and interactive voice, streaming
-**API:** REST + WebSocket streaming
-**Pricing:** A free tier and paid plans, billed in credits at about 1 per character. See [pricing](https://cartesia.ai/pricing)
+**Serve para:** voz em tempo real e interativa, streaming
+**API:** REST + streaming por WebSocket
+**Preço:** um plano gratuito e planos pagos, cobrados em créditos a cerca de 1 por caractere. Veja os [preços](https://cartesia.ai/pricing)
 
-**What the docs describe:**
-- `sonic-3.6` is the current model
-- 44 languages
-- Instant and professional voice cloning
-- Pacing and intonation that follow the emotional context of the text, without markup tags
-- Streaming API for real-time generation
+**O que a documentação descreve:**
+- `sonic-3.6` é o modelo atual
+- 44 idiomas
+- Clonagem de voz instantânea e profissional
+- Ritmo e entonação que acompanham o contexto emocional do texto, sem tags de marcação
+- API de streaming para geração em tempo real
 
-**Ad creative use cases:**
-- Real-time ad preview during creative iteration
-- Interactive demo videos with dynamic narration
-- Voiceovers in a cloned brand voice
+**Casos de uso em criativos de anúncio:**
+- Prévia do anúncio em tempo real durante a iteração criativa
+- Vídeos de demonstração interativos com narração dinâmica
+- Locuções em uma voz de marca clonada
 
-**Docs:** [Cartesia Sonic](https://docs.cartesia.ai/build-with-cartesia/tts-models/latest)
+**Documentação:** [Cartesia Sonic](https://docs.cartesia.ai/build-with-cartesia/tts-models/latest)
 
 ---
 
-### Voicebox (Open Source)
+### Voicebox (Código Aberto)
 
-A free voice synthesis studio that runs on your own machine, with several open TTS engines behind it.
+Um estúdio gratuito de síntese de voz que roda na sua própria máquina, com vários motores de TTS abertos por trás.
 
-**Fits:** Voice cloning at no per-character cost, private or pre-launch material that shouldn't leave the machine
-**API:** Local REST API at `http://127.0.0.1:17493`
-**Pricing:** Free (MIT license). Runs entirely on your machine.
+**Serve para:** clonagem de voz sem custo por caractere, material privado ou de pré-lançamento que não deve sair da máquina
+**API:** API REST local em `http://127.0.0.1:17493`
+**Preço:** gratuito (licença MIT). Roda inteiramente na sua máquina.
 **Stack:** Tauri (Rust) + React + FastAPI (Python)
 
-**What the project describes:**
-- Eight TTS engines, including Qwen3-TTS, Chatterbox, and Kokoro
-- 23 languages across the engines; some engines are English only
-- Voice cloning from short audio samples
-- Multi-track timeline editor for composing conversations
-- GPU acceleration on Apple Silicon, NVIDIA, and AMD
-- No cloud dependency: all processing on-device
+**O que o projeto descreve:**
+- Oito motores de TTS, incluindo Qwen3-TTS, Chatterbox e Kokoro
+- 23 idiomas entre os motores; alguns motores só funcionam em inglês
+- Clonagem de voz a partir de amostras curtas de áudio
+- Editor de timeline com várias faixas para compor conversas
+- Aceleração por GPU em Apple Silicon, NVIDIA e AMD
+- Sem dependência de nuvem: todo o processamento no próprio dispositivo
 
-**Ad creative use cases:**
-- Voice cloning for a brand spokesperson across all ad variations
-- Batch-generate voiceovers without per-character costs
-- Private, local generation when ad content is sensitive or pre-launch
-- Prototype voice variations before committing to a paid service
+**Casos de uso em criativos de anúncio:**
+- Clonagem de voz de um porta-voz da marca em todas as variações de anúncio
+- Gerar locuções em lote sem custo por caractere
+- Geração privada e local quando o conteúdo do anúncio é sensível ou de pré-lançamento
+- Prototipar variações de voz antes de se comprometer com um serviço pago
 
-**API example:**
+**Exemplo de API:**
 ```bash
 curl -X POST http://127.0.0.1:17493/generate \
   -H "Content-Type: application/json" \
-  -d '{"text": "Stop wasting hours on manual reporting.", "profile_id": "abc123", "language": "en"}'
+  -d '{"text": "Chega de perder horas com relatórios manuais.", "profile_id": "abc123", "language": "pt"}'
 ```
 
-**Install:** Desktop apps for macOS and Windows at [voicebox.sh](https://voicebox.sh); Linux builds from source:
+**Instalação:** apps de desktop para macOS e Windows em [voicebox.sh](https://voicebox.sh); builds para Linux a partir do código-fonte:
 ```bash
 git clone https://github.com/jamiepine/voicebox.git
 cd voicebox && make setup && make dev
 ```
 
-**Docs:** [GitHub](https://github.com/jamiepine/voicebox)
+**Documentação:** [GitHub](https://github.com/jamiepine/voicebox)
 
 ---
 
-### Other Voice Tools
+### Outras Ferramentas de Voz
 
-| Tool | Fits | What the vendor states | Site |
-|------|------|------------------------|------|
-| **Resemble AI** | Enterprise voice work that must stay in-house | On-premise, containerized deployment | [resemble.ai](https://www.resemble.ai/) |
-| **WellSaid Labs** | Licensed voices for commercial use | Voices recorded by consenting, paid voice actors; 55+ languages and accents | [wellsaid.io](https://www.wellsaid.io/) |
-| **Fish Audio** | Voice cloning with emotion control | Cloning from a short sample, emotion tags, 30+ languages | [fish.audio](https://fish.audio/) |
-| **Murf AI** | Non-technical teams | Browser-based studio, 200+ voices, 35+ languages | [murf.ai](https://murf.ai/) |
-| **Google Cloud TTS** | Teams on Google Cloud | Part of Google Cloud; check its voice list | [Google TTS](https://cloud.google.com/text-to-speech) |
-| **Amazon Polly** | Teams on AWS | SSML control; 100+ voices in 40+ languages and variants | [Amazon Polly](https://aws.amazon.com/polly/) |
+| Ferramenta | Serve para | O que o fornecedor declara | Site |
+|------------|------------|----------------------------|------|
+| **Resemble AI** | Trabalho de voz corporativo que precisa ficar internamente | Implantação on-premise, em contêineres | [resemble.ai](https://www.resemble.ai/) |
+| **WellSaid Labs** | Vozes licenciadas para uso comercial | Vozes gravadas por dubladores que consentiram e foram remunerados; mais de 55 idiomas e sotaques | [wellsaid.io](https://www.wellsaid.io/) |
+| **Fish Audio** | Clonagem de voz com controle de emoção | Clonagem a partir de uma amostra curta, tags de emoção, mais de 30 idiomas | [fish.audio](https://fish.audio/) |
+| **Murf AI** | Times não técnicos | Estúdio no navegador, mais de 200 vozes, mais de 35 idiomas | [murf.ai](https://murf.ai/) |
+| **Google Cloud TTS** | Times que já usam o Google Cloud | Parte do Google Cloud; confira a lista de vozes | [Google TTS](https://cloud.google.com/text-to-speech) |
+| **Amazon Polly** | Times na AWS | Controle por SSML; mais de 100 vozes em mais de 40 idiomas e variantes | [Amazon Polly](https://aws.amazon.com/polly/) |
 
 ---
 
-### Voice Tool Comparison
+### Comparação de Ferramentas de Voz
 
-Vendor-stated facts, checked 2026-11-19. Quality is a matter of ear: test a short script in two or three.
+Fatos declarados pelos fornecedores, conferidos em 19/11/2026. Qualidade é questão de ouvido: teste um roteiro curto em duas ou três.
 
-| Tool | Voice cloning | Languages | Runs |
-|------|---------------|-----------|------|
-| **ElevenLabs** | Instant and professional | 90+ on v4 models | Cloud API |
-| **OpenAI TTS** | Custom voices from a consent recording | See the guide | Cloud API |
-| **Cartesia Sonic** | Instant and professional | 44 | Cloud API |
-| **Fish Audio** | From a short sample | 30+ | Cloud API |
-| **WellSaid** | Licensed actor voices | 55+ languages and accents | Cloud API |
-| **Voicebox** | Yes, local | 23 across engines | Your machine (open source) |
+| Ferramenta | Clonagem de voz | Idiomas | Onde roda |
+|------------|-----------------|---------|-----------|
+| **ElevenLabs** | Instantânea e profissional | Mais de 90 nos modelos v4 | API na nuvem |
+| **OpenAI TTS** | Vozes personalizadas a partir de uma gravação de consentimento | Veja o guia | API na nuvem |
+| **Cartesia Sonic** | Instantânea e profissional | 44 | API na nuvem |
+| **Fish Audio** | A partir de uma amostra curta | Mais de 30 | API na nuvem |
+| **WellSaid** | Vozes licenciadas de dubladores | Mais de 55 idiomas e sotaques | API na nuvem |
+| **Voicebox** | Sim, local | 23 entre os motores | Sua máquina (código aberto) |
 
-### Voice Tool Options by Need
+### Opções de Ferramentas de Voz por Necessidade
 
-These are options to evaluate, not rankings. Test a short script in two or three tools and judge by ear; check each vendor's current pricing and language list.
-
-```
-Need voiceover for ads?
-├── Clone a specific brand voice → options include ElevenLabs, Cartesia, Fish Audio, Resemble AI (on-premise)
-├── Multilingual (same ad, many languages) → options include ElevenLabs, Cartesia, WellSaid Labs
-├── Free / open source / local → options include Voicebox
-├── Already on the OpenAI API → options include OpenAI TTS (check the model shutdown date)
-├── Actor-compensated voice licensing → options include WellSaid Labs
-└── Real-time / interactive → options include Cartesia Sonic
-```
-
-### Workflow: Voice + Video
+São opções para avaliar, não rankings. Teste um roteiro curto em duas ou três ferramentas e julgue de ouvido; confira os preços e as listas de idiomas atuais de cada fornecedor.
 
 ```
-1. Write ad script (use ad-creative skill for copy)
-2. Generate voiceover with ElevenLabs/OpenAI TTS
-3. Generate or render video:
-   a. Silent video (AI-generated or code-rendered) → layer voice track
-   b. Or use Veo/Seedance with native audio (skip separate VO)
-4. Combine with ffmpeg if layering separately:
+Precisa de locução para anúncios?
+├── Clonar uma voz de marca específica → opções incluem ElevenLabs, Cartesia, Fish Audio, Resemble AI (on-premise)
+├── Multilíngue (o mesmo anúncio, vários idiomas) → opções incluem ElevenLabs, Cartesia, WellSaid Labs
+├── Gratuito / código aberto / local → opções incluem Voicebox
+├── Já usa a API da OpenAI → opções incluem OpenAI TTS (confira a data de desativação do modelo)
+├── Licenciamento de voz com remuneração de dubladores → opções incluem WellSaid Labs
+└── Tempo real / interativo → opções incluem Cartesia Sonic
+```
+
+### Fluxo: Voz + Vídeo
+
+```
+1. Escreva o roteiro do anúncio (use a skill ad-creative para a copy)
+2. Gere a locução com ElevenLabs/OpenAI TTS
+3. Gere ou renderize o vídeo:
+   a. Vídeo mudo (gerado por IA ou renderizado por código) → sobreponha a faixa de voz
+   b. Ou use Veo/Seedance com áudio nativo (dispensa a locução separada)
+4. Combine com ffmpeg se estiver sobrepondo separadamente:
    ffmpeg -i video.mp4 -i voiceover.mp3 -c:v copy -c:a aac output.mp4
-5. Generate variations (different scripts, voices, or languages)
+5. Gere variações (roteiros, vozes ou idiomas diferentes)
 ```
 
 ---
 
-## Code-Based Video
+## Vídeo por Código
 
-For templated, data-driven video ads, render video from code instead of prompts. Unlike AI video generators that produce unique video each time, code-based frameworks render deterministic, brand-exact video from templates and data. Two common options are **Remotion** (React components) and **Hyperframes** (HTML files). For how they differ and how to pick, see the `video` skill; for licensing and current features, check each project's docs ([remotion.dev](https://www.remotion.dev/docs), [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction)).
+Para anúncios em vídeo com template e orientados a dados, renderize o vídeo a partir de código em vez de prompts. Ao contrário dos geradores de vídeo por IA, que produzem um vídeo único a cada vez, os frameworks de vídeo por código renderizam vídeos determinísticos e fiéis à marca a partir de templates e dados. Duas opções comuns são o **Remotion** (componentes React) e o **Hyperframes** (arquivos HTML). Para saber como diferem e como escolher, veja a skill `video`; para licenciamento e recursos atuais, confira a documentação de cada projeto ([remotion.dev](https://www.remotion.dev/docs), [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction)).
 
-**Fits:** Templated ad variations, personalized video, brand-consistent production
+**Serve para:** variações de anúncio com template, vídeo personalizado, produção consistente com a marca
 
-### Why Code-Based Video for Ads
+### Por Que Vídeo por Código para Anúncios
 
-| AI Video Generators | Code-based video |
-|---------------------|----------|
-| Unique output each time | Deterministic, pixel-perfect |
-| Prompt-based, less control | Full code control over every frame |
-| Hard to match brand exactly | Exact brand colors, fonts, spacing |
-| One-at-a-time generation | Batch render hundreds from data |
-| No dynamic data insertion | Personalize with names, prices, stats |
+| Geradores de vídeo por IA | Vídeo por código |
+|---------------------------|------------------|
+| Resultado único a cada vez | Determinístico, perfeito no pixel |
+| Baseado em prompt, menos controle | Controle total em código sobre cada quadro |
+| Difícil acertar a marca com exatidão | Cores, fontes e espaçamentos exatos da marca |
+| Geração um por vez | Renderização em lote de centenas a partir de dados |
+| Sem inserção de dados dinâmicos | Personalização com nomes, preços, estatísticas |
 
-### Ad Creative Use Cases
+### Casos de Uso em Criativos de Anúncio
 
-**1. Dynamic product ads**
-Feed a JSON array of products and render a unique video ad for each. Example in Remotion (the same template works as an HTML composition in Hyperframes):
+**1. Anúncios dinâmicos de produto**
+Alimente um array JSON de produtos e renderize um anúncio em vídeo único para cada um. Exemplo em Remotion (o mesmo template funciona como composição HTML no Hyperframes):
 ```tsx
-// Simplified Remotion component for product ads
+// Componente Remotion simplificado para anúncios de produto
 export const ProductAd: React.FC<{
   productName: string;
   price: string;
@@ -475,124 +475,124 @@ export const ProductAd: React.FC<{
       <h1>{productName}</h1>
       <p>{tagline}</p>
       <div className="price">{price}</div>
-      <div className="cta">Shop Now</div>
+      <div className="cta">Compre Agora</div>
     </AbsoluteFill>
   );
 };
 ```
 
-**2. A/B test video variations**
-Render the same template with different headlines, CTAs, or color schemes:
+**2. Variações de vídeo para teste A/B**
+Renderize o mesmo template com headlines, CTAs ou esquemas de cor diferentes:
 ```tsx
 const variations = [
-  {headline: "Save 50% Today", cta: "Get the Deal", theme: "urgent"},
-  {headline: "Join 10K+ Teams", cta: "Start Free", theme: "social-proof"},
-  {headline: "Built for Speed", cta: "Try It Now", theme: "benefit"},
+  {headline: "50% de Desconto Hoje", cta: "Aproveite a Oferta", theme: "urgent"},
+  {headline: "Mais de 10 Mil Times Usam", cta: "Comece Grátis", theme: "social-proof"},
+  {headline: "Feito para Ser Rápido", cta: "Teste Agora", theme: "benefit"},
 ];
-// Render all variations programmatically
+// Renderize todas as variações de forma programática
 ```
 
-**3. Personalized outreach videos**
-Generate videos addressing prospects by name for cold outreach or sales.
+**3. Vídeos de prospecção personalizados**
+Gere vídeos que se dirigem aos prospects pelo nome, para prospecção fria ou vendas.
 
-**4. Social ad batch production**
-Render the same content in each aspect ratio, with one composition (layout) per ratio:
-- 1:1 for feed
-- 9:16 for Stories/Reels
-- 16:9 for YouTube
+**4. Produção em lote de anúncios sociais**
+Renderize o mesmo conteúdo em cada proporção de tela, com uma composição (layout) por proporção:
+- 1:1 para o feed
+- 9:16 para Stories/Reels
+- 16:9 para o YouTube
 
-Each ratio needs its own layout: a Hyperframes file renders only at its own ratio, and a product photo framed for 9:16 crops in 16:9. Check the peak-zoom frame of every size for a cut-off product, logo, or text (see the [Hyperframes guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md#product-photos)).
+Cada proporção precisa do seu próprio layout: um arquivo Hyperframes só renderiza na sua própria proporção, e uma foto de produto enquadrada para 9:16 é cortada em 16:9. Confira o quadro de zoom máximo de cada tamanho para ver se há produto, logo ou texto cortados (veja o [guia do Hyperframes](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hyperframes.md#product-photos)).
 
-### Code-Based Workflow for Ad Creative
+### Fluxo de Vídeo por Código para Criativos de Anúncio
 
 ```
-1. Design the template, one layout per aspect ratio (or have an AI agent write it)
-2. Define data schema (products, headlines, CTAs, images)
-3. Feed data array into template
-4. Batch render all variations and check frames in every size
-5. Upload to ad platform
+1. Desenhe o template, um layout por proporção de tela (ou peça a um agente de IA que o escreva)
+2. Defina o esquema de dados (produtos, headlines, CTAs, imagens)
+3. Alimente o template com o array de dados
+4. Renderize todas as variações em lote e confira os quadros em cada tamanho
+5. Suba para a plataforma de anúncios
 ```
 
-### Getting Started
+### Primeiros Passos
 
-Remotion commands below; for Hyperframes setup, see the `video` skill.
+Comandos do Remotion abaixo; para a configuração do Hyperframes, veja a skill `video`.
 
 ```bash
-# Create a new Remotion project
+# Criar um novo projeto Remotion
 npx create-video@latest
 
-# Render a single video
+# Renderizar um único vídeo
 npx remotion render src/index.ts MyComposition out/video.mp4
 
-# Batch render from data
+# Renderizar em lote a partir de dados
 npx remotion render src/index.ts MyComposition --props='{"data": [...]}'
 ```
 
 ---
 
-## Choosing the Right Tool
+## Escolhendo a Ferramenta Certa
 
-### Options by Need
+### Opções por Necessidade
 
-Start from the approach (code-based vs AI generation), then pick a tool. The tools listed are options to evaluate, not rankings: models change quickly, so run the same brief through two or three and compare the output, and check current versions and pricing on each vendor's site.
+Comece pela abordagem (vídeo por código vs. geração por IA) e depois escolha a ferramenta. As ferramentas listadas são opções para avaliar, não rankings: os modelos mudam rápido, então rode o mesmo briefing em duas ou três e compare os resultados, e confira as versões e os preços atuais no site de cada fornecedor.
 
 ```
-Need video ads?
-├── Templated, data-driven (same structure, different data)
-│   └── Code-based video (Remotion, Hyperframes; see the video skill)
-├── Unique creative from prompts (exploratory)
-│   ├── Dialogue/voiceover in the clip → options include Veo, Kling, Seedance
-│   ├── Consistency across scenes → options include models that take reference images (Veo, Seedance, Kling)
-│   ├── Native vertical (9:16) output → options include Veo
-│   ├── High volume at low cost → options include the Fast, Lite, or Mini tiers of Veo, Kling, and Seedance
-│   └── Cinematic camera work → options include Higgsfield, Kling
-└── Both → AI generation for hero creative, code-based video for variations
+Precisa de anúncios em vídeo?
+├── Com template, orientado a dados (mesma estrutura, dados diferentes)
+│   └── Vídeo por código (Remotion, Hyperframes; veja a skill video)
+├── Criativo único a partir de prompts (exploratório)
+│   ├── Diálogo/locução no clipe → opções incluem Veo, Kling, Seedance
+│   ├── Consistência entre cenas → opções incluem modelos que aceitam imagens de referência (Veo, Seedance, Kling)
+│   ├── Saída nativa vertical (9:16) → opções incluem Veo
+│   ├── Alto volume a baixo custo → opções incluem os níveis Fast, Lite ou Mini de Veo, Kling e Seedance
+│   └── Trabalho de câmera cinematográfico → opções incluem Higgsfield, Kling
+└── Ambos → geração por IA para o criativo principal, vídeo por código para as variações
 
-Need image ads?
-├── Text/headlines in the image → options include Ideogram, Gemini image, Recraft
-├── Product consistency across variations → options include Flux and Gemini image (multi-reference)
-├── Quick iterations on existing images → options include Gemini image, GPT Image
-├── Polished final assets → options include Flux, Midjourney
-└── High volume at low cost → options include Flux's Klein tier, Gemini's Lite image model
+Precisa de anúncios em imagem?
+├── Texto/headlines na imagem → opções incluem Ideogram, Gemini image, Recraft
+├── Consistência de produto entre variações → opções incluem Flux e Gemini image (várias referências)
+├── Iterações rápidas em imagens existentes → opções incluem Gemini image, GPT Image
+├── Ativos finais bem acabados → opções incluem Flux, Midjourney
+└── Alto volume a baixo custo → opções incluem o nível Klein do Flux, o modelo de imagem Lite do Gemini
 ```
 
-### Cost Comparison for 100 Ad Variations
+### Comparação de Custo para 100 Variações de Anúncio
 
-Rough order-of-magnitude estimates to compare approaches, not quotes. Prices change often; verify on each vendor's pricing page before budgeting.
+Estimativas grosseiras de ordem de grandeza para comparar abordagens, não orçamentos. Os preços mudam com frequência; confira na página de preços de cada fornecedor antes de orçar.
 
-| Approach | Tool | Approximate Cost |
-|----------|------|-----------------|
-| 100 static images | An image API | ~$3-25, at the $0.03-0.25 per image published by the vendors checked on 2026-11-19 |
-| 100 × 15-sec videos | Veo 3.1 Fast through Runway's API ($0.15 per second with audio, checked 2026-11-19) | ~$225 |
-| 100 × 15-sec videos | Code-based video (templated) | Render compute only (self-hosted); check license terms |
-| 10 hero videos + 90 templated | Veo + code-based video | ~$22 + render time |
+| Abordagem | Ferramenta | Custo Aproximado |
+|-----------|------------|------------------|
+| 100 imagens estáticas | Uma API de imagem | ~US$ 3-25, com base em US$ 0,03-0,25 por imagem publicados pelos fornecedores conferidos em 19/11/2026 |
+| 100 vídeos de 15 s | Veo 3.1 Fast pela API da Runway (US$ 0,15 por segundo com áudio, conferido em 19/11/2026) | ~US$ 225 |
+| 100 vídeos de 15 s | Vídeo por código (com template) | Apenas o custo de renderização (hospedagem própria); confira os termos da licença |
+| 10 vídeos principais + 90 com template | Veo + vídeo por código | ~US$ 22 + tempo de renderização |
 
-### Workflow for Scaled Ad Production
+### Fluxo para Produção de Anúncios em Escala
 
-1. **Generate hero creative** with AI (Nano Banana, Flux, Veo) — high-quality, exploratory
-2. **Build templates** in code (Remotion or Hyperframes) based on winning creative patterns
-3. **Batch produce variations** from data (products, headlines, CTAs)
-4. **Iterate** — use AI tools for new angles, code-based templates for scale
+1. **Gere o criativo principal** com IA (Nano Banana, Flux, Veo): alta qualidade, exploratório
+2. **Construa templates** em código (Remotion ou Hyperframes) com base nos padrões criativos vencedores
+3. **Produza variações em lote** a partir de dados (produtos, headlines, CTAs)
+4. **Itere**: use ferramentas de IA para ângulos novos e templates em código para escala
 
-This hybrid approach gives you the creative exploration of AI generators and the consistency and scale of code-based rendering.
+Essa abordagem híbrida dá a exploração criativa dos geradores de IA e a consistência e a escala da renderização por código.
 
 ---
 
-## Platform-Specific Image Specs
+## Specs de Imagem por Plataforma
 
-When generating images for ads, request the correct dimensions:
+Ao gerar imagens para anúncios, peça as dimensões corretas:
 
-| Platform | Placement | Aspect Ratio | Recommended Size |
-|----------|-----------|-------------|-----------------|
-| Meta Feed | Single image | 1:1 | 1080x1080 |
+| Plataforma | Posicionamento | Proporção | Tamanho Recomendado |
+|------------|----------------|-----------|---------------------|
+| Meta Feed | Imagem única | 1:1 | 1080x1080 |
 | Meta Stories/Reels | Vertical | 9:16 | 1080x1920 |
-| Meta Carousel | Square | 1:1 | 1080x1080 |
-| Google Display | Landscape | 1.91:1 | 1200x628 |
-| Google Display | Square | 1:1 | 1200x1200 |
-| LinkedIn Feed | Landscape | 1.91:1 | 1200x627 |
-| LinkedIn Feed | Square | 1:1 | 1200x1200 |
+| Meta Carrossel | Quadrado | 1:1 | 1080x1080 |
+| Google Display | Horizontal | 1,91:1 | 1200x628 |
+| Google Display | Quadrado | 1:1 | 1200x1200 |
+| LinkedIn Feed | Horizontal | 1,91:1 | 1200x627 |
+| LinkedIn Feed | Quadrado | 1:1 | 1200x1200 |
 | TikTok Feed | Vertical | 9:16 | 1080x1920 |
-| Twitter/X Feed | Landscape | 16:9 | 1200x675 |
-| Twitter/X Card | Landscape | 1.91:1 | 800x418 |
+| Twitter/X Feed | Horizontal | 16:9 | 1200x675 |
+| Twitter/X Card | Horizontal | 1,91:1 | 800x418 |
 
-Include these dimensions in your generation prompts to avoid needing to crop or resize.
+Inclua essas dimensões nos seus prompts de geração para evitar ter de cortar ou redimensionar depois.

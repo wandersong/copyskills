@@ -1,88 +1,88 @@
-# Events and Entertainment: Teardown Pack
+# Eventos e Entretenimento: Pacote de Teardown
 
-Load this pack for ticketed events, venues, festivals, conferences run as businesses, sports teams, live entertainment, and attractions. Every event is a launch with a hard deadline: demand builds through a sequence of announcements and sales phases, and inventory expires on the day. The growth story is how they sequence announcements, price phases, and fill the last seats.
+Carregue este pacote para eventos com ingresso, casas de show e espaços, festivais, conferências operadas como negócio, times esportivos, entretenimento ao vivo e atrações. Todo evento é um lançamento com prazo final inflexível: a demanda se constrói por uma sequência de anúncios e fases de venda, e o estoque expira no dia. A história de crescimento é como eles sequenciam anúncios, fases de preço e como preenchem os últimos lugares.
 
-For a company that runs webinars or events as a marketing channel, use the **events** skill instead.
+Para uma empresa que faz webinars ou eventos como canal de marketing, use a skill **events**.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Get tickets", "Buy passes", or "Register" as the main call to action, linking to a ticketing platform (Ticketmaster, AXS, Eventbrite, Dice, See Tickets, Tixr, or a conference platform).
-- Ticketing on a `tickets.` or `register.` subdomain, which `teardown.mjs dns <domain>` and `teardown.mjs subdomains <domain>` surface.
-- Lineup, speaker, or schedule pages; dates and a venue on the homepage; sponsor logos and a "Sponsor" or "Partner with us" page.
-- `Event`, `MusicEvent`, `SportsEvent`, or `Festival` schema on event pages.
-- `teardown.mjs detect <domain>` flags ticketing platforms (Ticketmaster, Eventbrite, AXS, DICE, Tixr), ticket and lineup calls to action, and event schema types. Confirm the industry with the user.
+- "Compre ingressos", "Compre passes" ou "Inscreva-se" como principal chamada para ação, com link para uma plataforma de ingressos (Ticketmaster, AXS, Eventbrite, Dice, See Tickets, Tixr ou uma plataforma de conferências).
+- Ingressos em um subdomínio `tickets.` ou `register.`, que o `teardown.mjs dns <domain>` e o `teardown.mjs subdomains <domain>` revelam.
+- Páginas de line-up, palestrantes ou programação; datas e um local na home; logos de patrocinadores e uma página "Patrocine" ou "Seja nosso parceiro".
+- Schema `Event`, `MusicEvent`, `SportsEvent` ou `Festival` nas páginas de eventos.
+- `teardown.mjs detect <domain>` sinaliza plataformas de ingressos (Ticketmaster, Eventbrite, AXS, DICE, Tixr), CTAs de ingressos e line-up e tipos de schema de eventos. Confirme o setor com o usuário.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Announcement sequencing.** Date reveal, first lineup or speakers, headliner, schedule, and final additions are each a demand spike. The order and spacing are deliberate.
-- **Price phases create urgency.** Early bird, tiered general admission, group and VIP packages, and late price increases move buyers forward. Dynamic pricing on major platforms changes prices with demand.
-- **Presales build the list.** Fan club, credit card, sponsor, and email presales reward sign-ups before the public on-sale, and the list is the real asset across years.
-- **Repeat attendance and community.** For recurring festivals and conferences, alumni, returning-buyer offers, and year-round content decide how much each edition costs to sell.
-- **Sponsorship can matter more than tickets.** For conferences and many festivals, sponsor revenue funds the event, so the sponsor deck and sponsor roster tell you how the business works.
+- **Sequenciamento de anúncios.** A revelação da data, o primeiro line-up ou palestrantes, o headliner, a programação e as adições finais são, cada um, um pico de demanda. A ordem e o espaçamento são deliberados.
+- **Fases de preço criam urgência.** Early bird, ingresso geral em faixas, pacotes para grupos e VIP e aumentos de preço de última hora levam os compradores a antecipar a compra. A precificação dinâmica nas grandes plataformas muda os preços conforme a demanda.
+- **Pré-vendas constroem a lista.** Pré-vendas para fã-clube, cartão de crédito, patrocinadores e e-mail premiam quem se cadastra antes da venda geral, e a lista é o verdadeiro ativo ao longo dos anos.
+- **Frequência recorrente e comunidade.** Em festivais e conferências recorrentes, ex-participantes, ofertas para quem volta a comprar e conteúdo o ano todo decidem quanto custa vender cada edição.
+- **O patrocínio pode importar mais do que os ingressos.** Em conferências e muitos festivais, a receita de patrocínio financia o evento, então o deck de patrocínio e a lista de patrocinadores mostram como o negócio funciona.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Announcement timeline | `teardown.mjs hero <url>` and `teardown.mjs history <url>` on the homepage and lineup or speaker page; their social posts by date | Each reveal, dated; every announcement becomes a move in moves.csv |
-| ★ Price phase history | `teardown.mjs history <url>` on the tickets page, plus archived ticketing pages | When each price tier opened and sold out, and how much prices rose |
-| Presale structure | Presale sign-up pages, sponsor and card presales, email announcements | Which partners get early access and how they grow the list |
-| Sell-out and low-inventory messages | Archived ticket pages and their social posts ("Tier 2 sold out") | Pace of sales by phase; label sell-out claims as reported |
-| ★ Secondary market prices | Resale listings on secondary ticket marketplaces, checked over time | Real demand: resale above face value means underpricing or strong demand |
-| Sponsor roster over time | Archived sponsor pages and logos by edition | Sponsor growth, churn, and which categories pay |
-| Sponsorship deck | Their public "Sponsor" page and any public prospectus | Packages, prices, and the audience claims they sell to sponsors |
-| Speaker or artist promotion | ScrapeCreators pulls on the artists' and speakers' own channels about the event | How much reach comes from the lineup promoting themselves |
-| Paid ads | `teardown.mjs sc-ads <name> --domain <domain>` and ad libraries, by date | Spend timing around on-sale dates and the final weeks |
-| Email and SMS capture | Sign-up forms, waitlists, and "notify me" pages | How they collect demand before tickets go on sale |
-| Group and affiliate programs | Group discount pages, ambassador or promoter codes, affiliate links | Peer-to-peer and promoter-driven sales |
-| Content between editions | Recordings, recaps, podcasts, and year-round newsletters | How they keep the audience warm for the next edition |
-| Public company filings | `teardown.mjs filings <company>` for listed promoters, ticketing companies, and teams' parent companies | Attendance, ticket fees, and sponsorship revenue at scale |
+| ★ Linha do tempo de anúncios | `teardown.mjs hero <url>` e `teardown.mjs history <url>` na home e na página de line-up ou palestrantes; os posts sociais deles por data | Cada revelação, datada; todo anúncio vira um movimento no moves.csv |
+| ★ Histórico de fases de preço | `teardown.mjs history <url>` na página de ingressos, além de páginas de ingressos arquivadas | Quando cada faixa de preço abriu e esgotou e quanto os preços subiram |
+| Estrutura de pré-venda | Páginas de cadastro de pré-venda, pré-vendas de patrocinadores e cartões, anúncios por e-mail | Quais parceiros recebem acesso antecipado e como eles crescem a lista |
+| Mensagens de esgotado e de pouco estoque | Páginas de ingressos arquivadas e os posts sociais deles ("Lote 2 esgotado") | Ritmo de vendas por fase; rotule alegações de esgotado como relatadas |
+| ★ Preços no mercado secundário | Listagens de revenda em marketplaces secundários de ingressos, conferidas ao longo do tempo | Demanda real: revenda acima do valor de face significa subprecificação ou demanda forte |
+| Lista de patrocinadores ao longo do tempo | Páginas e logos arquivados de patrocinadores por edição | Crescimento e rotatividade de patrocinadores e quais categorias pagam |
+| Deck de patrocínio | A página pública "Patrocine" deles e qualquer prospecto público | Pacotes, preços e as alegações de audiência que vendem aos patrocinadores |
+| Divulgação por palestrantes ou artistas | Coletas do ScrapeCreators nos canais dos próprios artistas e palestrantes sobre o evento | Quanto alcance vem do line-up divulgando por conta própria |
+| Anúncios pagos | `teardown.mjs sc-ads <name> --domain <domain>` e bibliotecas de anúncios, por data | O timing do gasto em torno das datas de venda e das semanas finais |
+| Captura de e-mail e SMS | Formulários de cadastro, listas de espera e páginas "avise-me" | Como coletam demanda antes de os ingressos irem à venda |
+| Programas de grupos e afiliados | Páginas de desconto para grupos, códigos de embaixadores ou promotores, links de afiliados | Vendas peer-to-peer e lideradas por promotores |
+| Conteúdo entre edições | Gravações, resumos, podcasts e newsletters o ano inteiro | Como mantêm a audiência aquecida para a próxima edição |
+| Documentos de empresas de capital aberto | `teardown.mjs filings <company>` para promotores listados, empresas de ingressos e controladoras de times | Público, taxas de ingressos e receita de patrocínio em escala |
 
-## Going Inside
+## Entrando por Dentro
 
-- With approval and under the user's real identity, join the email list, presale sign-up, and waitlist, and log every message by date and offer through an on-sale.
-- Walk the ticket checkout to the final payment step and stop. Screenshot the price at the first screen and at checkout, every fee, and any upsells (parking, VIP, merch, insurance).
-- Only buy tickets the user will use, with explicit approval and a set amount. Never use bots, multiple accounts, or tools that get around purchase limits; they're illegal for most US public events under the BOTS Act and break platform terms.
-- For conferences, request the sponsor prospectus only if the user is genuinely considering sponsoring.
+- Com aprovação e sob a identidade real do usuário, entre na lista de e-mail, no cadastro de pré-venda e na lista de espera e registre cada mensagem por data e oferta ao longo de uma venda.
+- Percorra o checkout de ingressos até a etapa final de pagamento e pare. Tire screenshot do preço na primeira tela e no checkout, de cada taxa e de eventuais upsells (estacionamento, VIP, merchandising, seguro).
+- Compre ingressos apenas se o usuário for usá-los, com aprovação explícita e um valor definido. Nunca use bots, várias contas ou ferramentas que burlem limites de compra; são ilegais para a maioria dos eventos públicos nos EUA pelo BOTS Act e violam os termos das plataformas.
+- Para conferências, peça o prospecto de patrocínio apenas se o usuário estiver de fato considerando patrocinar.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **All-in pricing:** the FTC's Rule on Unfair or Deceptive Fees, in effect since May 12, 2025, requires sellers and resellers of live-event tickets to show the total price, including mandatory fees, upfront. Several states have their own ticket pricing laws.
-- **Bots and resale:** the US BOTS Act bans using software to get around ticket purchase limits, and some states regulate resale and speculative listings.
-- **Scarcity claims:** "only a few left" and sell-out claims must be true; deceptive urgency falls under the FTC Act and state consumer protection laws.
-- **Sweepstakes and giveaways:** ticket giveaways that require a purchase or social action follow sweepstakes law and platform promotion rules.
-- **Talent and venue contracts:** artist, speaker, and venue agreements often restrict how names, logos, and recordings can be used in marketing.
-- **Sponsorship disclosure:** paid speaker slots and sponsored content need clear disclosure under the FTC's Endorsement Guides.
+- **Preço all-in:** a Rule on Unfair or Deceptive Fees da FTC, em vigor desde 12 de maio de 2025, exige que vendedores e revendedores de ingressos de eventos ao vivo mostrem antecipadamente o preço total, incluindo as taxas obrigatórias. Vários estados têm suas próprias leis de preços de ingressos.
+- **Bots e revenda:** o BOTS Act dos EUA proíbe usar software para burlar limites de compra de ingressos, e alguns estados regulam a revenda e listagens especulativas.
+- **Alegações de escassez:** "restam poucos" e alegações de esgotado devem ser verdadeiras; urgência enganosa está sujeita ao FTC Act e às leis estaduais de defesa do consumidor.
+- **Sorteios e giveaways:** sorteios de ingressos que exigem compra ou ação social seguem a lei de sorteios e as regras de promoção das plataformas.
+- **Contratos com artistas e locais:** acordos com artistas, palestrantes e locais muitas vezes restringem como nomes, logos e gravações podem ser usados no marketing.
+- **Divulgação de patrocínio:** vagas pagas de palestrantes e conteúdo patrocinado exigem divulgação clara pelo Endorsement Guides da FTC.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A dated announcement calendar with a demand spike at each reveal | **launch**, **social** |
-| Price phases with clear deadlines | **pricing**, **offers** |
-| A presale list built months before on-sale | **lead-magnets**, **emails**, **sms** |
-| Lineup or speaker co-promotion kits | **co-marketing**, **influencer-marketing** |
-| Group and ambassador ticket codes | **referrals** |
-| A sponsor page with packages and audience proof | **sales-enablement** |
-| Year-round content that keeps past attendees engaged | **content-strategy**, **events** |
+| Um calendário de anúncios datado com um pico de demanda a cada revelação | **launch**, **social** |
+| Fases de preço com prazos claros | **pricing**, **offers** |
+| Uma lista de pré-venda construída meses antes da venda | **lead-magnets**, **emails**, **sms** |
+| Kits de co-divulgação para line-up ou palestrantes | **co-marketing**, **influencer-marketing** |
+| Códigos de ingresso para grupos e embaixadores | **referrals** |
+| Uma página de patrocínio com pacotes e prova de audiência | **sales-enablement** |
+| Conteúdo o ano todo que mantém engajados os participantes anteriores | **content-strategy**, **events** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Sell-through by phase:** tickets sold per price tier and the date each tier sold out.
-- **Average ticket price and fee revenue:** after discounts and comps.
-- **Repeat attendance rate:** buyers who return the next edition.
-- **List size and presale conversion:** sign-ups and the share who buy.
-- **Sponsorship revenue and renewal rate.**
-- **Cost per ticket sold:** marketing spend divided by paid tickets, by channel.
-- **Show-up rate:** scanned tickets as a share of tickets sold.
+- **Sell-through por fase:** ingressos vendidos por faixa de preço e a data em que cada faixa esgotou.
+- **Preço médio do ingresso e receita de taxas:** após descontos e cortesias.
+- **Taxa de recorrência de público:** compradores que voltam na edição seguinte.
+- **Tamanho da lista e conversão da pré-venda:** cadastros e a parcela que compra.
+- **Receita de patrocínio e taxa de renovação.**
+- **Custo por ingresso vendido:** gasto de marketing dividido pelos ingressos pagos, por canal.
+- **Taxa de comparecimento:** ingressos lidos na entrada como parcela dos ingressos vendidos.

@@ -1,201 +1,201 @@
-# LinkedIn, TikTok, Microsoft, and the rest
+# LinkedIn, TikTok, Microsoft e as demais
 
-## Part A: setup from zero
+## Parte A: configuração do zero
 
-Contents:
-1. Before you start (applies to all 3)
-2. LinkedIn Ads (Insight Tag and conversion rules)
-3. Microsoft Ads (UET tag and conversion goals)
-4. TikTok Ads (pixel and form events)
-5. Verification and common failures
+Conteúdo:
+1. Antes de começar (vale para as 3)
+2. LinkedIn Ads (Insight Tag e regras de conversão)
+3. Microsoft Ads (tag UET e metas de conversão)
+4. TikTok Ads (pixel e eventos de formulário)
+5. Verificação e falhas comuns
 
-Before you start. You usually cannot log into the user's ad accounts, so account steps are guided. Give exact clicks and ask what they see. Website and GTM steps you can do yourself with access. Conversion moments come from this repo's detection snippets, which push canonical dataLayer events at the true submission moment. The names live in ../assets/gtm-recipes/event-map.json and snippets/README.md (for example, Typeform pushes typeform_form_submitted). And set expectations once, up front. Even a perfect browser-side setup misses typically 10–30% (depending on audience) of conversions to ad blockers, Safari cookie limits, and cross-device journeys the browser can't connect back to the ad click. See discrepancies.md.
+Antes de começar. Você geralmente não consegue entrar nas contas de anúncios do usuário, então os passos de conta são guiados. Dê os cliques exatos e pergunte o que ele vê. Os passos do site e do GTM você mesmo consegue fazer com acesso. Os momentos de conversão vêm dos snippets de detecção deste repositório, que enviam eventos canônicos de dataLayer no momento real do envio. Os nomes estão em ../assets/gtm-recipes/event-map.json e snippets/README.md (por exemplo, o Typeform envia typeform_form_submitted). E defina as expectativas uma vez, logo de início. Mesmo uma configuração perfeita do lado do navegador perde tipicamente 10–30% (dependendo do público) das conversões para bloqueadores de anúncios, limites de cookie do Safari e jornadas entre dispositivos que o navegador não consegue ligar de volta ao clique do anúncio. Veja discrepancies.md.
 
 ### LinkedIn Ads
 
-LinkedIn is mid-rollout on menu names. Newer accounts show Data in the left menu, older accounts show Analyze. If the user cannot find a screen under one, have them check the other.
+O LinkedIn está no meio de uma troca de nomes de menu. Contas novas mostram Data no menu à esquerda, contas mais antigas mostram Analyze. Se o usuário não encontra uma tela sob um deles, peça que confira o outro.
 
-**Step 1 - Create the Insight Tag**
-- Goal. Generate the sitewide tag and its Partner ID.
-- Do this. In Campaign Manager, ask the user to click Data in the left menu, then Signals Manager, scroll to the Sources catalog section, and click Insight Tag (older accounts use Analyze, then Insight Tag). Then they choose "I will use a tag manager" to get the Partner ID, or "I will install the tag myself" to get the full code. Ask them to paste back the Partner ID or code.
-- Expect to see. A short numeric Partner ID, or a code block containing _linkedin_partner_id.
-- On error. If neither Data nor Analyze shows the option, the user's Campaign Manager role is too limited (needs Account Manager or higher). If a tag already exists, reuse it. Only 1 Insight Tag may run per page.
+**Passo 1 - Crie a Insight Tag**
+- Objetivo. Gerar a tag de site inteiro e o Partner ID dela.
+- Faça isto. No Campaign Manager, peça ao usuário que clique em Data no menu à esquerda, depois Signals Manager, role até a seção Sources catalog e clique em Insight Tag (contas mais antigas usam Analyze, depois Insight Tag). Depois ele escolhe "I will use a tag manager" para obter o Partner ID, ou "I will install the tag myself" para obter o código completo. Peça que cole de volta o Partner ID ou o código.
+- Espere ver. Um Partner ID numérico curto, ou um bloco de código contendo _linkedin_partner_id.
+- Em caso de erro. Se nem Data nem Analyze mostram a opção, o papel do usuário no Campaign Manager é limitado demais (precisa de Account Manager ou superior). Se já existe uma tag, reutilize-a. Apenas 1 Insight Tag pode rodar por página.
 
-**Step 2 - Install the tag**
-- Goal. Load the Insight Tag on every page.
-- Do this. With GTM, create a new tag using the LinkedIn Insight community template (or a Custom HTML tag with the full code), enter the Partner ID, set the trigger to All Pages, then Submit and Publish. Without GTM, paste the full code into the site's global footer, just before the closing body tag, on every page.
-- Expect to see. The Network tab on any page shows requests to snap.licdn.com and px.ads.linkedin.com/collect.
-- On error. Installed only on the landing page means retargeting and page-based conversions silently miss everything else, so it must be sitewide. If the requests never appear, a consent banner or content blocker is stopping snap.licdn.com.
+**Passo 2 - Instale a tag**
+- Objetivo. Carregar a Insight Tag em todas as páginas.
+- Faça isto. Com o GTM, crie uma nova tag usando o template da comunidade LinkedIn Insight (ou uma tag Custom HTML com o código completo), informe o Partner ID, defina o gatilho como All Pages, depois Submit e Publish. Sem o GTM, cole o código completo no rodapé global do site, logo antes da tag de fechamento do body, em todas as páginas.
+- Espere ver. A aba Network em qualquer página mostra requisições para snap.licdn.com e px.ads.linkedin.com/collect.
+- Em caso de erro. Instalada só na página de destino significa que o retargeting e as conversões baseadas em página perdem todo o resto em silêncio, então precisa ser no site inteiro. Se as requisições nunca aparecem, um banner de consentimento ou um bloqueador de conteúdo está impedindo o snap.licdn.com.
 
-**Step 3 - Create the conversion rule**
-- Goal. Tell LinkedIn what counts as a lead.
-- Do this. Ask the user to click Analyze, then Conversion tracking (some accounts show this under Data or Measurement), then Create conversion. Name it, pick Lead as the type, and choose how it is detected. Prefer an event-specific conversion, or a page-load rule matching the thank-you page URL. If a URL rule, choose "contains" on a stable path fragment like /thank-you. Do not use Exact match. LinkedIn appends its own parameters (including li_fat_id) to landing URLs, and exact-match rules break on them.
-- Expect to see. The new rule listed in Conversion tracking.
-- On error. Exact-match rules record nothing even when everything else works, which is the top LinkedIn-specific failure. And "contains /thank-you" also matches sub-pages, so check for overlapping rules that double count.
+**Passo 3 - Crie a regra de conversão**
+- Objetivo. Dizer ao LinkedIn o que conta como lead.
+- Faça isto. Peça ao usuário que clique em Analyze, depois Conversion tracking (algumas contas mostram isso em Data ou Measurement), depois Create conversion. Dê um nome, escolha Lead como tipo e escolha como será detectada. Prefira uma conversão baseada em evento específico, ou uma regra de carregamento de página que corresponda à URL da página de agradecimento. Se for uma regra de URL, escolha "contains" em um fragmento de caminho estável como /thank-you. Não use Exact match. O LinkedIn anexa os próprios parâmetros (incluindo li_fat_id) às URLs de destino, e as regras de correspondência exata quebram com eles.
+- Espere ver. A nova regra listada em Conversion tracking.
+- Em caso de erro. Regras de correspondência exata não registram nada mesmo quando todo o resto funciona, que é a principal falha específica do LinkedIn. E "contains /thank-you" também corresponde a subpáginas, então confira regras sobrepostas que contam em dobro.
 
-**Step 4 - Associate the rule with campaigns**
-- Goal. Make conversions actually record. This is the critical LinkedIn gotcha.
-- Do this. In the creation flow's final step, tick the campaigns the conversion applies to before clicking Create. For existing rules, open the conversion and edit its associated campaigns.
-- Expect to see. The conversion's row shows 1 or more associated campaigns.
-- On error. A rule with no campaign association records nothing, forever, with no warning. Whenever LinkedIn shows 0 conversions, check association first.
+**Passo 4 - Associe a regra às campanhas**
+- Objetivo. Fazer as conversões realmente serem registradas. Esta é a pegadinha crítica do LinkedIn.
+- Faça isto. No último passo do fluxo de criação, marque as campanhas às quais a conversão se aplica antes de clicar em Create. Para regras existentes, abra a conversão e edite as campanhas associadas dela.
+- Espere ver. A linha da conversão mostra 1 ou mais campanhas associadas.
+- Em caso de erro. Uma regra sem associação a campanhas não registra nada, para sempre, sem aviso. Sempre que o LinkedIn mostrar 0 conversões, confira primeiro a associação.
 
-Testing reality. Only a real ad click can produce a LinkedIn conversion. Ad previews, direct visits, and test submissions never count. Test with a real ad click in an incognito window and allow up to 24 hours for it to appear.
+Realidade dos testes. Apenas um clique real em anúncio pode produzir uma conversão no LinkedIn. Pré-visualizações de anúncio, visitas diretas e envios de teste nunca contam. Teste com um clique real em anúncio numa janela anônima e espere até 24 horas para que apareça.
 
 ### Microsoft Ads
 
-**Step 1 - Get the UET tag**
-- Goal. Find the tag ID and code.
-- Do this. Ask the user to click Conversions in the left menu, then UET tag (older layouts use Tools, then Conversion tracking). New accounts usually have a tag auto-created. In the Action column they click View tag to see the code, and paste back the tag ID.
-- Expect to see. A numeric tag ID and a code block referencing bat.bing.com/bat.js.
-- On error. No tag listed means click Create UET tag and name it after the site. Multiple tags means confirm which one the account's goals use, and install only that one.
+**Passo 1 - Pegue a tag UET**
+- Objetivo. Encontrar o ID e o código da tag.
+- Faça isto. Peça ao usuário que clique em Conversions no menu à esquerda, depois UET tag (layouts mais antigos usam Tools, depois Conversion tracking). Contas novas geralmente têm uma tag criada automaticamente. Na coluna Action ele clica em View tag para ver o código e cola de volta o ID da tag.
+- Espere ver. Um ID de tag numérico e um bloco de código que referencia bat.bing.com/bat.js.
+- Em caso de erro. Nenhuma tag listada significa clicar em Create UET tag e dar a ela o nome do site. Várias tags significam confirmar qual delas as metas da conta usam e instalar apenas essa.
 
-**Step 2 - Install the tag**
-- Goal. Load UET on every page, including the thank-you page.
-- Do this. With GTM, create a tag with the built-in Microsoft Advertising Universal Event Tracking template, enter the tag ID, trigger on All Pages, Submit and Publish. Without GTM, paste the code into the site's global head.
-- Expect to see. The Network tab shows bat.bing.com/bat.js loading and a beacon to bat.bing.com/action/0.
-- On error. Tag only on landing pages misses the thank-you page, so destination goals never fire. Theme or plugin updates silently removing the tag is common, so recheck after site changes.
+**Passo 2 - Instale a tag**
+- Objetivo. Carregar a UET em todas as páginas, incluindo a página de agradecimento.
+- Faça isto. Com o GTM, crie uma tag com o template nativo Microsoft Advertising Universal Event Tracking, informe o ID da tag, gatilho em All Pages, Submit e Publish. Sem o GTM, cole o código no head global do site.
+- Espere ver. A aba Network mostra o bat.bing.com/bat.js carregando e um beacon para bat.bing.com/action/0.
+- Em caso de erro. Tag só nas páginas de destino perde a página de agradecimento, então as metas de destino nunca disparam. Atualizações de tema ou plugin removendo a tag em silêncio são comuns, então reconfira depois de mudanças no site.
 
-**Step 3 - Create a conversion goal**
-- Goal. Make anything count at all. The number 1 Microsoft failure is a UET tag installed with no goal, and nothing counts until a goal exists.
-- Do this. Ask the user to click Conversions, then Conversion goals, then Create. Choose Website as the type, then either a Destination URL goal (thank-you page) or an Event goal. For URL goals, use "Contains" with a short stable fragment like /thank-you, never Equals, since trailing slashes, https variants, and appended parameters all break exact matches. For Event goals, the action and category values are case-sensitive and must match the uetq.push call exactly.
-- Expect to see. The goal listed with Tag status Unverified at first.
-- On error. Goal created but stuck Unverified for days means the tag never fired once (revisit Step 2). "No recent conversions" with a working tag usually means the URL rule does not match the real thank-you URL, so compare character for character.
+**Passo 3 - Crie uma meta de conversão**
+- Objetivo. Fazer qualquer coisa contar. A falha nº 1 da Microsoft é uma tag UET instalada sem meta, e nada conta até que exista uma meta.
+- Faça isto. Peça ao usuário que clique em Conversions, depois Conversion goals, depois Create. Escolha Website como tipo, depois uma meta Destination URL (página de agradecimento) ou uma meta Event. Para metas de URL, use "Contains" com um fragmento curto e estável como /thank-you, nunca Equals, já que barras finais, variantes https e parâmetros anexados quebram correspondências exatas. Para metas de Event, os valores de action e category diferenciam maiúsculas de minúsculas e precisam corresponder exatamente à chamada uetq.push.
+- Espere ver. A meta listada com Tag status Unverified no início.
+- Em caso de erro. Meta criada mas travada em Unverified por dias significa que a tag nunca disparou uma vez (revise o Passo 2). "No recent conversions" com uma tag funcionando geralmente significa que a regra de URL não corresponde à URL real de agradecimento, então compare caractere por caractere.
 
-**Step 4 - Fire the lead moment and verify**
-- Goal. Send the conversion event and prove the install.
-- Do this. For a destination goal, nothing more is needed if the form redirects to the thank-you page. Otherwise, fire a custom event on the canonical dataLayer event from ../assets/gtm-recipes/event-map.json via a GTM Custom HTML tag containing window.uetq = window.uetq || []; uetq.push('event', 'submit_lead_form', {}); and create a matching Event goal with that exact action string. Then install the UET Tag Helper Chrome extension, load the site, and turn it on.
-- Expect to see. UET Tag Helper reports "This UET tag is set up correctly", and a test submission shows the custom event in the helper plus a bat.bing.com/action/0 request.
-- On error. Helper is real-time but the goal status UI lags up to 24 hours, so do not panic at a lagging dashboard when the helper is green. Event fires but the goal stays at 0 usually means a case mismatch between the push and the goal.
+**Passo 4 - Dispare o momento do lead e verifique**
+- Objetivo. Enviar o evento de conversão e provar a instalação.
+- Faça isto. Para uma meta de destino, nada mais é necessário se o formulário redireciona para a página de agradecimento. Do contrário, dispare um evento personalizado no evento canônico de dataLayer de ../assets/gtm-recipes/event-map.json, por uma tag Custom HTML do GTM contendo window.uetq = window.uetq || []; uetq.push('event', 'submit_lead_form', {}); e crie uma meta Event correspondente com essa string exata de action. Depois instale a extensão do Chrome UET Tag Helper, carregue o site e ative-a.
+- Espere ver. O UET Tag Helper reporta "This UET tag is set up correctly", e um envio de teste mostra o evento personalizado no helper mais uma requisição bat.bing.com/action/0.
+- Em caso de erro. O helper é em tempo real, mas a UI de status da meta atrasa até 24 horas, então não entre em pânico com um painel atrasado quando o helper está verde. O evento dispara mas a meta fica em 0 geralmente significa divergência de maiúsculas e minúsculas entre o push e a meta.
 
 ### TikTok Ads
 
-**Step 1 - Create the pixel**
-- Goal. Create the web data source and get the pixel ID.
-- Do this. Ask the user to open TikTok Ads Manager, go to Tools, then Events Manager. Click Connect Data Source, select Web, enter the website URL, and pick Manual Setup (not a partner integration). They create and name the pixel, then paste back the pixel ID and code.
-- Expect to see. A pixel listed in Events Manager with its ID and an install code block referencing analytics.tiktok.com.
-- On error. Choosing a partner integration flow when the site's platform is not listed dead-ends. Back out and use Manual Setup. A pixel that already exists should be reused, not duplicated.
+**Passo 1 - Crie o pixel**
+- Objetivo. Criar a fonte de dados web e obter o ID do pixel.
+- Faça isto. Peça ao usuário que abra o TikTok Ads Manager, vá a Tools, depois Events Manager. Clique em Connect Data Source, selecione Web, informe a URL do site e escolha Manual Setup (não uma integração com parceiro). Ele cria e nomeia o pixel e depois cola de volta o ID do pixel e o código.
+- Espere ver. Um pixel listado no Events Manager com seu ID e um bloco de código de instalação que referencia analytics.tiktok.com.
+- Em caso de erro. Escolher um fluxo de integração com parceiro quando a plataforma do site não está listada leva a um beco sem saída. Volte e use o Manual Setup. Um pixel que já existe deve ser reutilizado, não duplicado.
 
-**Step 2 - Install the base code**
-- Goal. Load the pixel sitewide, early in the page.
-- Do this. With GTM, use the official TikTok Pixel template from the community gallery with the pixel ID, trigger on All Pages, Submit and Publish. Without GTM, paste the code high in the site's global head.
-- Expect to see. The Network tab shows analytics.tiktok.com loading on every page.
-- On error. TikTok flags "code not installed in header" when the script loads late, and queued events get dropped. Move it up in the head. No requests at all points to a consent banner or blocker.
+**Passo 2 - Instale o código base**
+- Objetivo. Carregar o pixel em todo o site, cedo na página.
+- Faça isto. Com o GTM, use o template oficial TikTok Pixel da galeria da comunidade com o ID do pixel, gatilho em All Pages, Submit e Publish. Sem o GTM, cole o código no alto do head global do site.
+- Espere ver. A aba Network mostra o analytics.tiktok.com carregando em todas as páginas.
+- Em caso de erro. O TikTok sinaliza "code not installed in header" quando o script carrega tarde, e os eventos em fila são descartados. Suba-o no head. Nenhuma requisição aponta para um banner de consentimento ou bloqueador.
 
-**Step 3 - Fire the form event**
-- Goal. Report the lead moment. This skill's recipes send SubmitForm, which TikTok supports indefinitely and reports as Lead. TikTok's May 2025 guidance says new setups should use Lead, while its April 2026 event list still shows Submit Form, so either works. Use CompleteRegistration for account signups.
-- Do this. In GTM, create a Custom Event trigger for the canonical dataLayer event from ../assets/gtm-recipes/event-map.json, and attach a Custom HTML tag containing a script with ttq.track('SubmitForm');. Without GTM, use the same dataLayer watcher pattern shown in meta.md (Step 7, the small dataLayer watcher), calling ttq.track('SubmitForm') instead of fbq.
-- Expect to see. On a test submission, a request to analytics.tiktok.com carrying the SubmitForm event.
-- On error. Event name typos or old names silently record nothing, so copy SubmitForm exactly. If the tag fires but nothing reaches TikTok, the base code loaded after the event fired.
+**Passo 3 - Dispare o evento de formulário**
+- Objetivo. Reportar o momento do lead. As receitas desta skill enviam SubmitForm, que o TikTok suporta indefinidamente e reporta como Lead. A orientação do TikTok de maio de 2025 diz que novas configurações devem usar Lead, enquanto a lista de eventos de abril de 2026 ainda mostra Submit Form, então qualquer um funciona. Use CompleteRegistration para cadastros de conta.
+- Faça isto. No GTM, crie um gatilho Custom Event para o evento canônico de dataLayer de ../assets/gtm-recipes/event-map.json e anexe uma tag Custom HTML contendo um script com ttq.track('SubmitForm');. Sem o GTM, use o mesmo padrão de observador de dataLayer mostrado em meta.md (Passo 7, o pequeno observador de dataLayer), chamando ttq.track('SubmitForm') em vez de fbq.
+- Espere ver. Num envio de teste, uma requisição para analytics.tiktok.com carregando o evento SubmitForm.
+- Em caso de erro. Erros de digitação no nome do evento ou nomes antigos não registram nada em silêncio, então copie SubmitForm exatamente. Se a tag dispara mas nada chega ao TikTok, o código base carregou depois que o evento disparou.
 
-**Step 4 - Test it**
-- Goal. Confirm events arrive in TikTok.
-- Do this. Ask the user to open Events Manager, select the pixel, and use the Test Events feature while they load the site and submit a test entry. The TikTok Pixel Helper Chrome extension gives a page-level readout, and the Diagnostics tab surfaces install warnings.
-- Expect to see. Pageview on load, then SubmitForm once per submission, with no Diagnostics warnings.
-- On error. Events show in Pixel Helper but not in Events Manager usually means a wrong pixel ID. Duplicate SubmitForm rows mean 2 installs of the event tag.
+**Passo 4 - Teste**
+- Objetivo. Confirmar que os eventos chegam ao TikTok.
+- Faça isto. Peça ao usuário que abra o Events Manager, selecione o pixel e use o recurso Test Events enquanto carrega o site e envia uma entrada de teste. A extensão do Chrome TikTok Pixel Helper dá uma leitura no nível da página, e a aba Diagnostics mostra avisos de instalação.
+- Espere ver. Pageview no carregamento, depois SubmitForm uma vez por envio, sem avisos em Diagnostics.
+- Em caso de erro. Eventos aparecem no Pixel Helper mas não no Events Manager geralmente significa um ID de pixel errado. Linhas duplicadas de SubmitForm significam 2 instalações da tag de evento.
 
-Lead quality note. TikTok strongly pushes pairing the pixel with its Events API for lead campaigns, and that is a server-side job with tokens and hashing, not a paste-in snippet. When the user wants it, route through server-side.md.
+Nota sobre qualidade de leads. O TikTok empurra com força o pareamento do pixel com a Events API para campanhas de leads, e isso é um trabalho server-side com tokens e hash, não um snippet de colar. Quando o usuário quiser, encaminhe por server-side.md.
 
-### Verification
+### Verificação
 
-All observable, per platform:
+Tudo observável, por plataforma:
 
-- LinkedIn. The Insight Tag shows as active in Signals Manager after real traffic (allow up to 24 hours). The conversion rule lists associated campaigns. A real ad click followed by a test submission appears in Campaign Manager within 24 hours.
-- Microsoft. UET Tag Helper shows green on every key page. A submission produces a bat.bing.com/action/0 request. The goal's status moves from Unverified to Recording after the first real conversion.
-- TikTok. Test Events shows exactly 1 SubmitForm per submission, Pixel Helper reports the correct pixel ID, and Diagnostics shows no header or coverage warnings.
+- LinkedIn. A Insight Tag aparece como ativa no Signals Manager depois de tráfego real (conte até 24 horas). A regra de conversão lista campanhas associadas. Um clique real em anúncio seguido de um envio de teste aparece no Campaign Manager em até 24 horas.
+- Microsoft. O UET Tag Helper mostra verde em toda página-chave. Um envio produz uma requisição bat.bing.com/action/0. O status da meta passa de Unverified para Recording depois da primeira conversão real.
+- TikTok. O Test Events mostra exatamente 1 SubmitForm por envio, o Pixel Helper reporta o ID de pixel correto e o Diagnostics não mostra avisos de header ou de cobertura.
 
-### Common failures
+### Falhas comuns
 
-When a check fails or numbers look wrong later, diagnose against the per-platform failure catalogs in Part B of this file (LinkedIn L1 to L8, Microsoft B1 to B9, TikTok T1 to T10, plus the cross-platform cheatsheet).
+Quando uma checagem falha ou os números parecem errados mais tarde, diagnostique pelos catálogos de falha por plataforma na Parte B deste arquivo (LinkedIn L1 a L8, Microsoft B1 a B9, TikTok T1 a T10, mais a folha de consulta entre plataformas).
 
-## Part B: diagnostic reference
+## Parte B: referência de diagnóstico
 
-### LinkedIn diagnostics
+### Diagnóstico do LinkedIn
 
-#### Insight Tag anatomy
-- `_linkedin_partner_id = "1234567"` variable; script `snap.licdn.com/li.lms-analytics/insight.min.js`
+#### Anatomia da Insight Tag
+- variável `_linkedin_partner_id = "1234567"`; script `snap.licdn.com/li.lms-analytics/insight.min.js`
 - Noscript: `px.ads.linkedin.com/collect/?pid=<id>&fmt=gif`
-- Event conversions: `window.lintrk('track', { conversion_id: 12345678 })`
+- Conversões por evento: `window.lintrk('track', { conversion_id: 12345678 })`
 - Console: `window._linkedin_data_partner_ids`, `typeof window.lintrk`
 
 #### Click ID
-- `li_fat_id` appended with Enhanced Conversion Tracking enabled (default on new tags); stored in first-party cookie `li_fat_id`, 30 days. CAPI idType: LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID - strongest match key besides hashed email.
-- Browser matching otherwise depends on logged-in LinkedIn session (third-party cookies) - degrades badly with cookie blocking; non-member traffic never matches.
+- `li_fat_id` é anexado com o Enhanced Conversion Tracking ativado (padrão em tags novas); armazenado no cookie first-party `li_fat_id`, 30 dias. idType da CAPI: LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID: a chave de match mais forte além do e-mail em hash.
+- O match no navegador, fora isso, depende da sessão logada no LinkedIn (cookies de terceiros): degrada muito com o bloqueio de cookies; tráfego de não membros nunca casa.
 
-#### Failure modes
-- **L1. Tag not installed/verified** (VERY COMMON)
-- **L2. Wrong partner ID or conversion_id mismatch** (COMMON)
-- **L3. Conversion rule URL-matching misconfiguration** (VERY COMMON, top LinkedIn-specific cause): "Exact" breaks on appended params INCLUDING LinkedIn's own li_fat_id; "Starts with" + protocol breaks on http/https; the tag can REORDER URL parameters. Use "contains" on stable path fragments.
-- **L4. Conversion not attached to a campaign** (COMMON, LinkedIn-specific): unassociated conversion rules record NOTHING.
-- **L5. Member-match dependency & testing pitfalls** (COMMON false alarm): ad preview clicks never convert; testing while logged into advertiser account suppressed; 2-24h lag. Test via real ad click in incognito; wait 24h.
-- **L6. Double-counting via overlapping URL rules** (OCCASIONAL): "contains /thank-you" also matches sub-pages.
-- **L7. CSP / ad blocker / duplicate tags** (COMMON): CSP must allow snap.licdn.com + px.ads.linkedin.com; only ONE Insight Tag per page.
-- **L8. SPA route changes untracked** (COMMON): call `window.lintrk('track')` on route changes.
+#### Modos de falha
+- **L1. Tag não instalada/verificada** (MUITO COMUM)
+- **L2. Partner ID errado ou conversion_id divergente** (COMUM)
+- **L3. Regra de conversão com correspondência de URL mal configurada** (MUITO COMUM, a principal causa específica do LinkedIn): "Exact" quebra com parâmetros anexados INCLUINDO o próprio li_fat_id do LinkedIn; "Starts with" + protocolo quebra em http/https; a tag pode REORDENAR parâmetros de URL. Use "contains" em fragmentos de caminho estáveis.
+- **L4. Conversão não vinculada a uma campanha** (COMUM, específico do LinkedIn): regras de conversão sem associação NÃO registram NADA.
+- **L5. Dependência de member-match e armadilhas de teste** (falso alarme COMUM): cliques de pré-visualização de anúncio nunca convertem; testar logado na conta do anunciante é suprimido; atraso de 2-24 h. Teste por um clique real em anúncio em aba anônima; espere 24 h.
+- **L6. Contagem em dobro por regras de URL sobrepostas** (OCASIONAL): "contains /thank-you" também corresponde a subpáginas.
+- **L7. CSP / bloqueador de anúncios / tags duplicadas** (COMUM): a CSP precisa permitir snap.licdn.com + px.ads.linkedin.com; apenas UMA Insight Tag por página.
+- **L8. Mudanças de rota em SPA sem rastreamento** (COMUM): chame `window.lintrk('track')` nas mudanças de rota.
 
-#### LinkedIn CAPI
-Direct API path: non-expiring token from Campaign Manager > Signals Manager > Direct API (SMB-viable). Developer Portal path needs approved app + review (slow). Identifiers: SHA-256 email or li_fat_id. B2B reality: personal-vs-work email mismatch caps match rates. No official browser test extension - use Campaign Manager status + network checks.
+#### CAPI do LinkedIn
+Caminho de API direta: token sem expiração do Campaign Manager > Signals Manager > Direct API (viável para pequenas empresas). O caminho do Developer Portal precisa de app aprovado + revisão (lento). Identificadores: e-mail em SHA-256 ou li_fat_id. Realidade B2B: a divergência entre e-mail pessoal e corporativo limita as taxas de match. Não há extensão oficial de teste no navegador: use o status do Campaign Manager + checagens de rede.
 
-### TikTok diagnostics
+### Diagnóstico do TikTok
 
-#### Pixel anatomy
+#### Anatomia do pixel
 - Global `ttq`; script `analytics.tiktok.com/i18n/pixel/events.js`
 - `ttq.load('<id>')`, `ttq.page()`, `ttq.track('SubmitForm'|'Lead'|'Contact')`
 - Advanced matching: `ttq.identify({email, phone_number})`
 
 #### Click ID
-- `ttclid` → first-party `ttclid` cookie. `_ttp` browser ID. TikTok pixel cookies expire 13 months. ttclid strongest Events API match signal, _ttp second. Same strip risks as fbclid.
+- `ttclid` → cookie first-party `ttclid`. `_ttp` é o ID do navegador. Os cookies do pixel do TikTok expiram em 13 meses. O ttclid é o sinal de match mais forte da Events API, o _ttp o segundo. Os mesmos riscos de remoção do fbclid.
 
-#### Failure modes
-- **T1. Base code missing / wrong ID** (VERY COMMON)
-- **T2. "Code not installed in header"** (COMMON): loads too late, queued events dropped
-- **T3. Lead fires at wrong moment / missing params** (COMMON): redirect race, GTM selector issues
-- **T4. "First-party cookies not found"** (OCCASIONAL): disabled in pixel settings
-- **T5. Advanced Matching format errors** (COMMON): email lowercase, phone E.164, else silently useless
-- **T6. Consent/ad-blocker suppression** (VERY COMMON): typically 10–30% loss, depending on audience
-- **T7. Dedup misconfigured Pixel vs Events API** (COMMON): dedup on event_id + name within 48h window
-- **T8. Events API auth/payload failures** (COMMON): expired token, malformed timestamps, unhashed PII
-- **T9. SPA navigation untracked** (COMMON): call ttq.page() on route changes
-- **T10. Legacy/misspelled event names** (OCCASIONAL)
+#### Modos de falha
+- **T1. Código base ausente / ID errado** (MUITO COMUM)
+- **T2. "Code not installed in header"** (COMUM): carrega tarde demais, eventos em fila descartados
+- **T3. Lead dispara no momento errado / parâmetros ausentes** (COMUM): condição de corrida com redirecionamento, problemas de seletor no GTM
+- **T4. "First-party cookies not found"** (OCASIONAL): desativado nas configurações do pixel
+- **T5. Erros de formato no Advanced Matching** (COMUM): e-mail em minúsculas, telefone em E.164, senão fica inútil em silêncio
+- **T6. Supressão por consentimento/bloqueador de anúncios** (MUITO COMUM): tipicamente 10–30% de perda, dependendo do público
+- **T7. Deduplicação mal configurada entre Pixel e Events API** (COMUM): dedup por event_id + nome em uma janela de 48 h
+- **T8. Falhas de autenticação/payload na Events API** (COMUM): token expirado, timestamps malformados, PII sem hash
+- **T9. Navegação em SPA sem rastreamento** (COMUM): chame ttq.page() nas mudanças de rota
+- **T10. Nomes de evento legados/com erro de grafia** (OCASIONAL)
 
 #### Events API
-Pixel code + self-serve access token (easier than LinkedIn). event_id mirrored with pixel; email SHA-256 lowercased; phone SHA-256 E.164; raw IP+UA; ttclid from URL/cookie. Test tooling: TikTok Pixel Helper extension, Test Events tab, Diagnostics tab.
+Código do pixel + token de acesso de autoatendimento (mais fácil que o do LinkedIn). event_id espelhado com o pixel; e-mail em SHA-256 minúsculo; telefone em SHA-256 E.164; IP+UA brutos; ttclid da URL/cookie. Ferramentas de teste: extensão TikTok Pixel Helper, aba Test Events, aba Diagnostics.
 
-### Microsoft Ads (UET) diagnostics
+### Diagnóstico do Microsoft Ads (UET)
 
-#### UET anatomy
-- Script `bat.bing.com/bat.js`; global queue `window.uetq`; tag ID `{ti:"XXXXXXXX"}`
-- Custom events: `window.uetq.push('event', 'action', {event_category, event_label, event_value})`
+#### Anatomia da UET
+- Script `bat.bing.com/bat.js`; fila global `window.uetq`; ID da tag `{ti:"XXXXXXXX"}`
+- Eventos personalizados: `window.uetq.push('event', 'action', {event_category, event_label, event_value})`
 - Beacons: `bat.bing.com/action/0?ti=...`
 
 #### Click ID
-- MSCLKID auto-tagging on by default (Settings > Account level options); `msclkid=` → first-party cookie `_uetmsclkid` (~90d); `_uetsid` session, `_uetvid` visitor (13mo). Strip risks: redirects, cross-domain (must be manually carried).
+- O auto-tagging MSCLKID vem ligado por padrão (Settings > Account level options); `msclkid=` → cookie first-party `_uetmsclkid` (~90 d); `_uetsid` sessão, `_uetvid` visitante (13 meses). Riscos de remoção: redirecionamentos, entre domínios (precisa ser carregado manualmente).
 
-#### Failure modes
-- **B1. "UET installed = conversions tracked" fallacy** (VERY COMMON, the #1 Microsoft failure): UET only records raw activity; NOTHING counts until a conversion goal is created.
-- **B2. Destination-URL goal never matches** (VERY COMMON): trailing slashes, http/https, case, .html, appended params. Use "contains".
-- **B3. Goal status decoder**: Unverified (no activity yet, wait 24h) / Tag inactive (no hits 24h) / InactiveDueToTagUnavailable (permission change) / No recent conversions (rule not matching) / Recording. UI lags up to 24h; UET Tag Helper is real-time.
-- **B4. Event goal case sensitivity** (COMMON): action/category/label matching is case-sensitive.
-- **B5. Tag only on landing pages / removed by theme update** (COMMON): must be site-wide incl. thank-you.
-- **B6. GTM misconfiguration** (COMMON)
-- **B7. Consent Mode gap** (VERY COMMON since May 2025, widely missed): Microsoft requires consent signals since May 5 2025; basic mode denied conversions are LOST ENTIRELY (no modeling, unlike Google). Advanced Consent Mode opt-in since Feb 2026. GTM users can inherit Google Consent Mode via the UET tag's "Consent settings" toggle - must be explicitly enabled.
-- **B8. Duplicate UET tags** (OCCASIONAL)
-- **B9. Copying goals from Google without adjustment** (OCCASIONAL): imported campaigns don't import working tracking.
+#### Modos de falha
+- **B1. A falácia "UET instalada = conversões rastreadas"** (MUITO COMUM, a falha nº 1 da Microsoft): a UET só registra atividade bruta; NADA conta até que uma meta de conversão seja criada.
+- **B2. Meta de URL de destino nunca corresponde** (MUITO COMUM): barras finais, http/https, maiúsculas e minúsculas, .html, parâmetros anexados. Use "contains".
+- **B3. Decodificador de status da meta**: Unverified (ainda sem atividade, espere 24 h) / Tag inactive (sem hits em 24 h) / InactiveDueToTagUnavailable (mudança de permissão) / No recent conversions (a regra não está correspondendo) / Recording. A UI atrasa até 24 h; o UET Tag Helper é em tempo real.
+- **B4. Sensibilidade a maiúsculas e minúsculas em metas de evento** (COMUM): a correspondência de action/category/label diferencia maiúsculas de minúsculas.
+- **B5. Tag só nas páginas de destino / removida por atualização de tema** (COMUM): precisa estar no site inteiro, incluindo o agradecimento.
+- **B6. GTM mal configurado** (COMUM)
+- **B7. Lacuna de Consent Mode** (MUITO COMUM desde maio de 2025, amplamente ignorada): a Microsoft exige sinais de consentimento desde 5 de maio de 2025; no modo básico as conversões com consentimento negado são PERDIDAS POR COMPLETO (sem modelagem, ao contrário do Google). Opt-in do Advanced Consent Mode desde fev. de 2026. Usuários de GTM podem herdar o Google Consent Mode pelo toggle "Consent settings" da tag UET: precisa ser ativado explicitamente.
+- **B8. Tags UET duplicadas** (OCASIONAL)
+- **B9. Copiar metas do Google sem ajustar** (OCASIONAL): campanhas importadas não importam um rastreamento que funcione.
 
 #### Server-side
-Microsoft has a Conversions API (UET CAPI). It's self-serve where available, using a token from the UET tag settings (edit the tag, choose Use Conversions API, then Copy Token), though Microsoft's help page still says not every account has it yet (checked October 2026). It takes web, CRM, offline and app events whose eventTime is within the last 7 days, up to 1,000 per batch. It deduplicates against UET when both send the same eventId and eventName on the same tag (UET's `event_id`). Otherwise: offline conversion imports via msclkid captured to CRM, or UET enhanced conversions with hashed email/phone. Failure: msclkid never captured in hidden field or auto-tagging off. Test: UET Tag Helper extension (green/yellow/red), bat.bing.com/action/0 requests, goal Tracking Status.
+A Microsoft tem uma Conversions API (UET CAPI). É de autoatendimento onde disponível, usando um token das configurações da tag UET (edite a tag, escolha Use Conversions API, depois Copy Token), embora a página de ajuda da Microsoft ainda diga que nem toda conta a tem (verificado em outubro de 2026). Aceita eventos web, de CRM, offline e de app cujo eventTime esteja nos últimos 7 dias, até 1.000 por lote. Deduplica contra a UET quando ambas enviam o mesmo eventId e eventName na mesma tag (o `event_id` da UET). Fora isso: importações de conversões offline via msclkid capturado no CRM, ou enhanced conversions da UET com e-mail/telefone em hash. Falha: msclkid nunca capturado em campo oculto ou auto-tagging desligado. Teste: extensão UET Tag Helper (verde/amarelo/vermelho), requisições bat.bing.com/action/0, Tracking Status da meta.
 
-### Cross-platform cheatsheet
+### Folha de consulta entre plataformas
 
 | | Meta | LinkedIn | TikTok | Microsoft |
 |---|---|---|---|---|
-| Script host | connect.facebook.net | snap.licdn.com | analytics.tiktok.com | bat.bing.com |
+| Host do script | connect.facebook.net | snap.licdn.com | analytics.tiktok.com | bat.bing.com |
 | Beacon | facebook.com/tr | px.ads.linkedin.com/collect | analytics.tiktok.com | bat.bing.com/action/0 |
 | Global | fbq | lintrk, _linkedin_data_partner_ids | ttq | uetq |
-| Click ID → cookie | fbclid → _fbc (90d; ITP 24h/7d) | li_fat_id → li_fat_id (30d) | ttclid → ttclid (13mo) | msclkid → _uetmsclkid (~90d) |
-| Browser ID | _fbp (90d) | member cookies (3rd party) | _ttp (13mo) | _uetvid (13mo) |
-| Dedup key | event_name + event_id | eventId shared by Insight Tag and CAPI, one conversion rule per source | event_id + name, 48h | goal-level |
-| Server-side | CAPI (token, hashed em/ph, event_id) | CAPI (Direct API token, email/li_fat_id) | Events API (token, em/ph, ttclid) | Conversions API (token from the UET tag, still rolling out), or offline imports via msclkid |
-| Test tool | Test Events + Meta Ads Data Advisor (formerly Pixel Helper) | Campaign Manager status only | Test Events + Pixel Helper | UET Tag Helper |
+| Click ID → cookie | fbclid → _fbc (90 d; ITP 24 h/7 d) | li_fat_id → li_fat_id (30 d) | ttclid → ttclid (13 meses) | msclkid → _uetmsclkid (~90 d) |
+| ID do navegador | _fbp (90 d) | cookies de membro (terceiros) | _ttp (13 meses) | _uetvid (13 meses) |
+| Chave de dedup | event_name + event_id | eventId compartilhado entre Insight Tag e CAPI, uma regra de conversão por fonte | event_id + nome, 48 h | no nível da meta |
+| Server-side | CAPI (token, em/ph em hash, event_id) | CAPI (token Direct API, e-mail/li_fat_id) | Events API (token, em/ph, ttclid) | Conversions API (token da tag UET, ainda em liberação gradual), ou importações offline via msclkid |
+| Ferramenta de teste | Test Events + Meta Ads Data Advisor (antes Pixel Helper) | Apenas o status do Campaign Manager | Test Events + Pixel Helper | UET Tag Helper |
 
-Universal checks every audit: consent banner (accept vs decline test); ad-blocker attrition typically 10–30% (depending on audience); redirect-before-beacon race; iframe embeds; SPA routes; thank-you missing base tag; duplicate installs; wrong account/ID; URL-rule mismatches; testing hygiene (incognito, real ad clicks, 24h lags).
+Checagens universais em toda auditoria: banner de consentimento (teste de aceitar vs. recusar); atrito de bloqueadores de anúncios tipicamente 10–30% (dependendo do público); condição de corrida redirecionamento-antes-do-beacon; embeds em iframe; rotas de SPA; agradecimento sem a tag base; instalações duplicadas; conta/ID errado; divergências em regras de URL; higiene de teste (aba anônima, cliques reais em anúncio, atrasos de 24 h).
 
-Key sources: trackingplan.com meta pixel; watsspace.com dedup; niblin.com EMQ; ego-digital.io _fbc; measureschool.com; jonloomer.com AEM; bluefroganalytics.com LinkedIn; jacobfilipp.com LinkedIn; b2linked.com ep38; learn.microsoft.com LinkedIn CAPI + click IDs; benly.ai TikTok; admanage.ai TikTok helper; ads.tiktok.com cookies; conversios.io UET; mbadv.agency Microsoft UET; help.ads.microsoft.com.
+Fontes principais: trackingplan.com meta pixel; watsspace.com dedup; niblin.com EMQ; ego-digital.io _fbc; measureschool.com; jonloomer.com AEM; bluefroganalytics.com LinkedIn; jacobfilipp.com LinkedIn; b2linked.com ep38; learn.microsoft.com LinkedIn CAPI + click IDs; benly.ai TikTok; admanage.ai TikTok helper; ads.tiktok.com cookies; conversios.io UET; mbadv.agency Microsoft UET; help.ads.microsoft.com.

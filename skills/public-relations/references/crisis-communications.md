@@ -1,113 +1,113 @@
-# Crisis Communications
+# Comunicação de crise
 
-Adapted from a contribution by @fyscleaning-jpg (PR #381).
+Adaptado de uma contribuição de @fyscleaning-jpg (PR #381).
 
-Reactive PR for when something has gone wrong: a breach, an outage, a viral complaint, an executive controversy. Proactive PR runs on your timeline. In a crisis, the story is already running, and your job is to respond quickly, honestly, and without making it worse.
+RP reativo para quando algo deu errado: um vazamento, uma queda de serviço, uma reclamação viral, uma polêmica de executivo. O RP proativo segue o seu calendário. Em uma crise, a história já está rodando, e o seu trabalho é responder com rapidez, honestidade e sem piorar a situação.
 
-## Contents
-- Get the facts first
-- Legal, regulatory, and safety exposure
-- Principles
-- Severity tiers
-- The first 60 minutes
-- Channel order
-- Playbooks by crisis type
-- What not to do
-- After the crisis
-- Review checklist
+## Sumário
+- Primeiro, os fatos
+- Exposição jurídica, regulatória e de segurança
+- Princípios
+- Níveis de severidade
+- Os primeiros 60 minutos
+- Ordem dos canais
+- Playbooks por tipo de crise
+- O que não fazer
+- Depois da crise
+- Checklist de revisão
 
-## Get the Facts First
+## Primeiro, os fatos
 
-Before drafting anything, establish:
+Antes de redigir qualquer coisa, estabeleça:
 
-1. **What actually happened.** The confirmed fact, separate from the rumor. If it's unconfirmed, the statement says so.
-2. **Who is affected.** Customers, employees, the public, a specific group, regulators.
-3. **The exposure.** Contained, still unfolding, or likely to get worse (more data exposed, more people harmed, outage ongoing).
-4. **What's already public.** Breaking on social, covered by press, or known only internally.
-5. **What legal, security, or engineering can confirm right now** versus what's still under investigation.
+1. **O que realmente aconteceu.** O fato confirmado, separado do boato. Se não está confirmado, a declaração diz isso.
+2. **Quem é afetado.** Clientes, funcionários, o público, um grupo específico, órgãos reguladores.
+3. **A exposição.** Contida, ainda em andamento ou com probabilidade de piorar (mais dados expostos, mais pessoas prejudicadas, queda em curso).
+4. **O que já é público.** Circulando nas redes, coberto pela imprensa ou conhecido apenas internamente.
+5. **O que o jurídico, a segurança ou a engenharia conseguem confirmar agora** versus o que ainda está sob investigação.
 
-Never draft a statement that asserts something not yet confirmed. A statement you walk back 24 hours later does more damage than a slower, accurate one.
+Nunca redija uma declaração que afirme algo ainda não confirmado. Uma declaração que você precisa retirar 24 horas depois faz mais estrago do que uma mais lenta e precisa.
 
-## Legal, Regulatory, and Safety Exposure
+## Exposição jurídica, regulatória e de segurança
 
-If the incident involves a data breach, physical injury or safety risk, a lawsuit, or a regulator, loop in legal counsel before you admit fault, describe cause, or publish anything beyond a holding statement.
+Se o incidente envolve vazamento de dados, lesão física ou risco à segurança, processo judicial ou um órgão regulador, chame o jurídico antes de admitir culpa, descrever a causa ou publicar qualquer coisa além de uma declaração provisória (holding statement).
 
-Data breaches can carry mandatory notification deadlines and required content, and these vary by jurisdiction and by the type of data involved. Counsel determines which apply. Don't state a specific deadline unless counsel has confirmed it.
+Vazamentos de dados podem ter prazos obrigatórios de notificação e conteúdo exigido, e isso varia conforme a jurisdição e o tipo de dado envolvido. Cabe ao jurídico determinar o que se aplica. Não cite um prazo específico, a menos que o jurídico o tenha confirmado.
 
-Keep the legal posture and the public statement as separate documents. Counsel decides what you can say. The public statement says it in plain human language.
+Mantenha a postura jurídica e a declaração pública como documentos separados. O jurídico decide o que você pode dizer. A declaração pública diz isso em linguagem humana e clara.
 
-## Principles
+## Princípios
 
-- **Speed matters, accuracy matters more.** Silence in the first hours reads as incompetence or concealment. A wrong statement reads as dishonesty.
-- **One source of truth.** Designate a single spokesperson and a single channel of record. Mixed messages from different staff become their own crisis.
-- **Acknowledge before you explain.** Open with what happened and who it affects. Readers scan for "am I affected and what do I do."
-- **Apologize without a "but."** "We're sorry this happened, but our systems generally..." is a defense with an apology in front. Once counsel has cleared accepting responsibility, say sorry, say what you're doing, and stop.
-- **Keep updating.** A crisis is a sequence of updates. Commit to a cadence ("next update by 6pm ET") and keep it, even when the update is "still investigating."
+- **A velocidade importa, a precisão importa mais.** O silêncio nas primeiras horas soa como incompetência ou ocultação. Uma declaração errada soa como desonestidade.
+- **Uma única fonte de verdade.** Designe um único porta-voz e um único canal oficial. Mensagens desencontradas de pessoas diferentes viram uma crise à parte.
+- **Reconheça antes de explicar.** Abra com o que aconteceu e quem é afetado. Os leitores procuram "isso me afeta e o que eu faço".
+- **Peça desculpas sem um "mas".** "Pedimos desculpas, mas nossos sistemas geralmente..." é uma defesa com um pedido de desculpas na frente. Depois que o jurídico liberar assumir a responsabilidade, peça desculpas, diga o que você está fazendo e pare.
+- **Continue atualizando.** Uma crise é uma sequência de atualizações. Comprometa-se com uma cadência ("próxima atualização até as 18h, horário de Brasília") e cumpra, mesmo quando a atualização for "ainda investigando".
 
-## Severity Tiers
+## Níveis de severidade
 
-Match the response to the actual severity. When unsure, tier up: under-responding to a Tier 3 looks worse than over-responding to a Tier 2.
+Ajuste a resposta à severidade real. Na dúvida, suba de nível: reagir de menos a um Nível 3 fica pior do que reagir demais a um Nível 2.
 
-| Tier | Examples | Response |
+| Nível | Exemplos | Resposta |
 |------|----------|----------|
-| **1. Contained** | Single feature bug, isolated complaint thread, minor copy mistake | Support or community team replies directly. No public statement. |
-| **2. Visible** | Service degradation, a complaint gaining traction, a marketing claim called out | Public acknowledgment on status page or social, owned by the support or marketing lead |
-| **3. Significant** | Full outage, billing error across many customers, a widely shared customer-harm story | Formal exec-reviewed statement on status page, email, and social. Spokesperson designated. |
-| **4. Severe** | Data breach, security incident, executive misconduct, safety issue, regulatory inquiry | Counsel-reviewed statement, exec-level spokesperson, dedicated incident page. Notification obligations may apply. |
+| **1. Contida** | Bug em uma funcionalidade, thread de reclamação isolada, erro menor de texto | O time de suporte ou de comunidade responde diretamente. Sem declaração pública. |
+| **2. Visível** | Degradação do serviço, uma reclamação ganhando tração, uma alegação de marketing questionada | Reconhecimento público na página de status ou nas redes, sob responsabilidade do líder de suporte ou de marketing |
+| **3. Significativa** | Queda total, erro de cobrança em muitos clientes, uma história de dano ao cliente amplamente compartilhada | Declaração formal revisada pela diretoria na página de status, por e-mail e nas redes. Porta-voz designado. |
+| **4. Grave** | Vazamento de dados, incidente de segurança, conduta indevida de executivo, questão de segurança física, consulta de órgão regulador | Declaração revisada pelo jurídico, porta-voz de nível executivo, página dedicada ao incidente. Podem se aplicar obrigações de notificação. |
 
-## The First 60 Minutes
+## Os primeiros 60 minutos
 
-1. **Confirm the facts** with the people who have direct knowledge (engineering, security, legal, support lead), not secondhand summaries.
-2. **Assess the tier.** For Tier 4, bring in legal counsel now.
-3. **Designate the spokesperson** and the channel of record (status page, pinned post, or both).
-4. **Publish a holding statement.** It says you know about the issue and are working on it, with zero unconfirmed claims about cause or scope. See [statement-templates.md](statement-templates.md).
-5. **Notify staff before or alongside going public.** A short internal note covers what's happening, what to say if asked, and where to route press and customer questions.
-6. **Set the next update time** and state it publicly.
+1. **Confirme os fatos** com as pessoas que têm conhecimento direto (engenharia, segurança, jurídico, líder de suporte), não com resumos de segunda mão.
+2. **Avalie o nível.** Para o Nível 4, chame o jurídico agora.
+3. **Designe o porta-voz** e o canal oficial (página de status, post fixado ou ambos).
+4. **Publique uma declaração provisória.** Ela diz que você sabe do problema e está trabalhando nele, sem nenhuma alegação não confirmada sobre causa ou alcance. Veja [statement-templates.md](statement-templates.md).
+5. **Avise a equipe antes de divulgar ou junto com a divulgação.** Uma nota interna curta cobre o que está acontecendo, o que dizer se perguntarem e para onde encaminhar perguntas da imprensa e de clientes.
+6. **Defina o horário da próxima atualização** e informe-o publicamente.
 
-## Channel Order
+## Ordem dos canais
 
-Getting the order wrong, such as posting publicly before telling affected customers, creates a second crisis.
+Errar a ordem, como postar publicamente antes de avisar os clientes afetados, cria uma segunda crise.
 
-1. **Directly affected parties first.** Individual email or in-app notice to the people actually impacted, especially for breaches and billing errors.
-2. **Internal note**, in parallel with step 1.
-3. **Status page or incident page.** The linkable source of truth you control and update.
-4. **Owned social channels.** A short post linking to the full statement. Character limits force omissions that read as evasive.
-5. **Press.** If reporters are already asking, respond directly instead of waiting. Press should never get the news before affected customers.
+1. **Primeiro, as partes diretamente afetadas.** E-mail individual ou aviso no app para as pessoas realmente impactadas, principalmente em vazamentos e erros de cobrança.
+2. **Nota interna**, em paralelo com o passo 1.
+3. **Página de status ou página do incidente.** A fonte de verdade linkável que você controla e atualiza.
+4. **Redes sociais próprias.** Um post curto com link para a declaração completa. Limites de caracteres forçam omissões que soam evasivas.
+5. **Imprensa.** Se os repórteres já estão perguntando, responda diretamente em vez de esperar. A imprensa nunca deve receber a notícia antes dos clientes afetados.
 
-## Playbooks by Crisis Type
+## Playbooks por tipo de crise
 
-| Type | First move | Watch for |
+| Tipo | Primeiro movimento | Atenção para |
 |------|-----------|-----------|
-| **Data breach / security incident** | Confirm scope with security and bring in counsel before any public claim about what was or wasn't exposed. Counsel checks notification obligations. | "No sensitive data was affected" is the statement most often walked back. Don't say it until security confirms it. |
-| **Product outage** | Status page update within minutes, even if it only says "investigating." | Don't commit to an ETA you can't keep. "Next update by [time]" is safer than a guessed fix time. |
-| **Executive misconduct** | Legal and board involvement before any statement. Here, getting it right outranks speed. | A statement that reads as protecting the executive over the people affected. |
-| **Customer-harm story going viral** | Contact the customer privately before replying publicly. | Arguing facts in public reply threads. Resolve privately, then post a brief update if appropriate. |
-| **Billing / pricing error** | Confirm scope (how many customers, how much money) before announcing the fix. | Waiting to be asked. Refund or credit proactively; refunds after public pressure read as conceding under fire. |
-| **Layoffs leak early** | Move the internal announcement up so employees hear it from the company. | Letting the leak stand without an official statement. |
-| **Misleading marketing claim called out** | Name the specific claim, correct it, and explain the fix. | Defending intent. The audience cares about the correction. |
+| **Vazamento de dados / incidente de segurança** | Confirme o alcance com a segurança e chame o jurídico antes de qualquer alegação pública sobre o que foi ou não exposto. O jurídico verifica as obrigações de notificação. | "Nenhum dado sensível foi afetado" é a declaração mais retirada depois. Não diga isso até a segurança confirmar. |
+| **Queda do produto** | Atualização da página de status em minutos, mesmo que diga apenas "investigando". | Não se comprometa com um prazo que você não consegue cumprir. "Próxima atualização às [hora]" é mais seguro do que um horário de correção chutado. |
+| **Conduta indevida de executivo** | Envolva o jurídico e o conselho antes de qualquer declaração. Aqui, acertar vale mais que velocidade. | Uma declaração que soe como proteger o executivo em vez das pessoas afetadas. |
+| **História de dano ao cliente viralizando** | Contate o cliente em particular antes de responder publicamente. | Discutir fatos em threads públicas de resposta. Resolva em particular e depois publique uma atualização breve, se for apropriado. |
+| **Erro de cobrança / preço** | Confirme o alcance (quantos clientes, quanto dinheiro) antes de anunciar a correção. | Esperar que perguntem. Reembolse ou dê crédito de forma proativa; reembolsos depois de pressão pública soam como ceder sob fogo. |
+| **Vazamento antecipado de demissões** | Antecipe o comunicado interno para que os funcionários ouçam da empresa. | Deixar o vazamento correr sem uma declaração oficial. |
+| **Alegação de marketing enganosa questionada** | Cite a alegação específica, corrija-a e explique a correção. | Defender a intenção. O público se importa com a correção. |
 
-## What Not to Do
+## O que não fazer
 
-- **Go silent.** "No new information yet, next update at [time]" beats nothing.
-- **Delete criticism.** Deleted threads get screenshotted and become a second story about a cover-up.
-- **Issue a non-apology.** "We're sorry if anyone was affected" puts the burden on the reader's reaction instead of owning the action.
-- **Speculate.** "We believe this may have also affected..." starts a correction cycle. State what's confirmed and name what's still under investigation.
-- **Admit fault or cause before the facts and counsel allow it.** You can acknowledge the issue and the impact without assigning blame you can't yet support.
-- **Let legal language into the human statement.** "The Company denies any wrongdoing" inside a customer apology reads as insincere.
-- **Bury the lede.** Don't open with paragraphs of context before saying what happened and who's affected.
+- **Ficar em silêncio.** "Ainda sem novas informações, próxima atualização às [hora]" é melhor que nada.
+- **Apagar críticas.** Threads apagadas viram print e se tornam uma segunda história, a de acobertamento.
+- **Emitir um pedido de desculpas que não é um.** "Lamentamos se alguém foi afetado" joga o peso na reação do leitor em vez de assumir a ação.
+- **Especular.** "Acreditamos que isso também pode ter afetado..." inicia um ciclo de correções. Diga o que está confirmado e nomeie o que ainda está sob investigação.
+- **Admitir culpa ou causa antes que os fatos e o jurídico permitam.** Você pode reconhecer o problema e o impacto sem atribuir uma culpa que ainda não consegue sustentar.
+- **Deixar juridiquês entrar na declaração humana.** "A Empresa nega qualquer irregularidade" dentro de um pedido de desculpas ao cliente soa insincero.
+- **Enterrar o lide.** Não abra com parágrafos de contexto antes de dizer o que aconteceu e quem foi afetado.
 
-## After the Crisis
+## Depois da crise
 
-1. **Public postmortem** for Tier 3 and 4: what happened, root cause, and what's changing. Specific, checkable commitments build trust; "we take this seriously" doesn't.
-2. **Internal retro**, separate from the postmortem, on what should change in the response process itself.
-3. **Track every promise.** If the statement promised a fix, credit, or policy change, see it through and post a follow-up when it ships.
-4. **Watch sentiment for 1-2 weeks.** Crises often get a second wave when a new detail surfaces.
+1. **Postmortem público** para os Níveis 3 e 4: o que aconteceu, a causa raiz e o que vai mudar. Compromissos específicos e verificáveis constroem confiança; "levamos isso a sério" não.
+2. **Retrospectiva interna**, separada do postmortem, sobre o que deve mudar no próprio processo de resposta.
+3. **Acompanhe cada promessa.** Se a declaração prometeu uma correção, um crédito ou uma mudança de política, cumpra e publique um acompanhamento quando for entregue.
+4. **Monitore o sentimento por 1 a 2 semanas.** As crises muitas vezes têm uma segunda onda quando um novo detalhe aparece.
 
-## Review Checklist
+## Checklist de revisão
 
-- Does the response match the tier?
-- Have directly affected parties been notified before any public statement?
-- Does the draft claim only what's confirmed?
-- For breaches, injuries, lawsuits, or regulators: has counsel reviewed it?
-- Is there one spokesperson and one channel of record?
-- What's the next update commitment, and who owns it?
+- A resposta corresponde ao nível?
+- As partes diretamente afetadas foram avisadas antes de qualquer declaração pública?
+- O rascunho afirma apenas o que está confirmado?
+- Em vazamentos, lesões, processos ou órgãos reguladores: o jurídico revisou?
+- Há um porta-voz e um canal oficial?
+- Qual é o compromisso da próxima atualização e quem é o responsável por ele?

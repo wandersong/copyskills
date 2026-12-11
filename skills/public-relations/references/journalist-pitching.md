@@ -1,77 +1,77 @@
-# Journalist Pitching — Proactive PR Workflow
+# Pitching a jornalistas: fluxo de RP proativo
 
-Building a media list, scoring journalist fit, and crafting pitches that actually get opened. This is a 4–8 week practice, not a one-shot.
+Montar um mailing de mídia, pontuar a adequação dos jornalistas e escrever pitches que realmente são abertos. É uma prática de 4 a 8 semanas, não um tiro único.
 
-## Contents
-- Building the media list
-- Scoring journalist fit
-- Pitch templates by angle
-- Subject lines that get opened
-- Voice and structure
-- Embargoes, exclusives, and follow-up etiquette
-- Pitch killers
-- Tooling
+## Sumário
+- Montando o mailing de mídia
+- Pontuando a adequação do jornalista
+- Modelos de pitch por ângulo
+- Assuntos de e-mail que são abertos
+- Voz e estrutura
+- Embargos, exclusivas e etiqueta de follow-up
+- Assassinos de pitch
+- Ferramentas
 
 ---
 
-## Building the Media List
+## Montando o mailing de mídia
 
-The goal: a list of 20–40 journalists who actually cover your beat. Not 500 names from a database.
+O objetivo: uma lista de 20 a 40 jornalistas que realmente cobrem a sua área (beat). Não 500 nomes de um banco de dados.
 
-### Discovery checklist
+### Checklist de descoberta
 
-For each candidate journalist:
+Para cada jornalista candidato:
 
-- [ ] Read their **last 5 articles** — are they covering your beat right now?
-- [ ] Note their **publication** — does it reach your ICP?
-- [ ] Check their **bio** on the outlet site — what topics do they own?
-- [ ] Check **X/LinkedIn** for what they're posting about this week
-- [ ] Note their **email** (usually on outlet author page, Muck Rack, or company About page)
-- [ ] Check **Muck Rack** if available — it shows recent topics and pitch preferences
+- [ ] Leia as **últimas 5 matérias** dele: ele está cobrindo a sua área agora?
+- [ ] Anote o **veículo**: ele alcança o seu ICP?
+- [ ] Confira a **bio** no site do veículo: de quais temas ele é dono?
+- [ ] Veja o **X/LinkedIn** para saber sobre o que ele está postando esta semana
+- [ ] Anote o **e-mail** (geralmente na página do autor no veículo, no Muck Rack ou na página Sobre da empresa)
+- [ ] Consulte o **Muck Rack**, se disponível: mostra temas recentes e preferências de pitch
 
-### Where to find candidates
+### Onde encontrar candidatos
 
-| Method | How |
+| Método | Como |
 |--------|-----|
-| **Reverse lookup from coverage you want** | Find 5 articles about competitors / your category, note bylines |
-| **Topic search on Muck Rack** | Free tier shows journalists by topic |
-| **X / Twitter lists** | "[your niche] reporters" lists already exist |
-| **LinkedIn search** | "Journalist" + "[your category]" — filter by recent activity |
-| **Newsletter author pages** | Beehiiv, Substack, ConvertKit creators are pitchable |
-| **Podcast host research** | Listen to 1 episode before pitching — non-negotiable |
+| **Busca reversa a partir da cobertura que você quer** | Encontre 5 matérias sobre concorrentes / sua categoria e anote as assinaturas |
+| **Busca por tema no Muck Rack** | O plano gratuito mostra jornalistas por tema |
+| **Listas no X / Twitter** | Já existem listas de "repórteres de [seu nicho]" |
+| **Busca no LinkedIn** | "Journalist" + "[sua categoria]": filtre por atividade recente |
+| **Páginas de autores de newsletters** | Criadores no Beehiiv, Substack e ConvertKit aceitam pitch |
+| **Pesquisa de apresentadores de podcast** | Ouça 1 episódio antes de fazer o pitch: inegociável |
 
-### Don't waste time on
+### Não perca tempo com
 
-- **Mass media databases** (Cision, Meltwater) for early-stage — overkill and expensive
-- **Journalists who haven't posted in 6+ months** — they may have left
-- **"Editor-in-chief" generic addresses** — pitches there get ignored or routed to interns
-- **Journalists who explicitly state "no PR pitches" in bio** — respect it
+- **Bancos de dados de mídia em massa** (Cision, Meltwater) em estágio inicial: exagero e caro
+- **Jornalistas que não postam há mais de 6 meses**: podem ter saído
+- **Endereços genéricos de "editor-chefe"**: pitches ali são ignorados ou repassados a estagiários
+- **Jornalistas que declaram na bio "sem pitches de RP"**: respeite
 
 ---
 
-## Scoring Journalist Fit
+## Pontuando a adequação do jornalista
 
-Score each journalist 1–10 across four dimensions. Sum and rank. Focus on top 20.
+Dê a cada jornalista uma nota de 1 a 10 em quatro dimensões. Some e ranqueie. Foque nos 20 primeiros.
 
-| Dimension | What it measures | Weight |
+| Dimensão | O que mede | Peso |
 |-----------|------------------|--------|
-| **Beat match** | Do they cover your category specifically? | 3x |
-| **Reach** | Outlet's audience size + their byline traction | 2x |
-| **Engagement** | Do they respond to pitches publicly / on X? | 2x |
-| **Recency** | Have they written about a related topic in last 30d? | 1x |
+| **Aderência à área** | Cobrem especificamente a sua categoria? | 3x |
+| **Alcance** | Tamanho da audiência do veículo + tração da assinatura dele | 2x |
+| **Engajamento** | Respondem a pitches publicamente / no X? | 2x |
+| **Atualidade** | Escreveram sobre um tema relacionado nos últimos 30 dias? | 1x |
 
-**Tiering:**
-- **Tier 1 (8–10):** Personal pitch with original angle. Custom each time.
-- **Tier 2 (5–7):** Standard pitch, lightly customized.
-- **Tier 3 (below 5):** Skip or pitch only when story is exceptional.
+**Faixas:**
+- **Tier 1 (8 a 10):** pitch pessoal com ângulo original. Personalizado a cada vez.
+- **Tier 2 (5 a 7):** pitch padrão, levemente personalizado.
+- **Tier 3 (abaixo de 5):** pule, ou faça pitch só quando a história for excepcional.
 
 ---
 
-## Pitch Templates by Angle
+## Modelos de pitch por ângulo
 
-Six structures that work. Pick the one that matches your story.
+Seis estruturas que funcionam. Escolha a que combina com a sua história.
 
-### 1. Data story
+### 1. História de dados
 
 ```
 Subject: [Specific stat] — [implication]
@@ -96,7 +96,7 @@ Happy to share the raw dataset, jump on a call, or connect you with
 [your name + 1-line credential]
 ```
 
-### 2. Exclusive launch / milestone
+### 2. Exclusiva de lançamento / marco
 
 ```
 Subject: Exclusive: [specific milestone] at [company]
@@ -117,7 +117,7 @@ Free to talk [two specific time options].
 [your name]
 ```
 
-### 3. Op-ed / contributed piece
+### 3. Artigo de opinião / texto colaborativo
 
 ```
 Subject: Op-ed pitch: [provocative thesis]
@@ -141,7 +141,7 @@ Can have a draft to you by [date]. Happy to adapt to your house style.
 [your name]
 ```
 
-### 4. Customer story
+### 4. História de cliente
 
 ```
 Subject: Customer story for [their beat] — [specific outcome]
@@ -165,7 +165,7 @@ Happy to coordinate the intro.
 [your name]
 ```
 
-### 5. Trend piece / connector
+### 5. Matéria de tendência / conector
 
 ```
 Subject: Trend forming in [space] — three signals
@@ -187,7 +187,7 @@ with others seeing the same.
 [your name]
 ```
 
-### 6. Newsjack response
+### 6. Resposta de newsjacking
 
 ```
 Subject: Re: [their article headline] — quick data point
@@ -211,110 +211,110 @@ If useful for a follow-up, I'm around all day at this number: [phone].
 
 ---
 
-## Subject Lines That Get Opened
+## Assuntos de e-mail que são abertos
 
-Journalists open pitches based on the subject line alone. Rules:
+Os jornalistas abrem pitches só pelo assunto. Regras:
 
-- **Under 50 characters** — mobile preview cuts off
-- **Lead with the specific** — "73% of devs deploy to prod on Fridays" beats "New data on developer workflows"
-- **Promise a story, not a product** — "Why [trend]" beats "[Company] launches [thing]"
-- **Use prefixes that signal value** — "Exclusive:", "Data:", "Op-ed pitch:", "Re: [their article]"
+- **Menos de 50 caracteres**: a prévia no celular corta
+- **Comece pelo específico**: "73% dos devs fazem deploy em produção às sextas" vence "Novos dados sobre fluxos de trabalho de desenvolvedores"
+- **Prometa uma história, não um produto**: "Por que [tendência]" vence "[Empresa] lança [coisa]"
+- **Use prefixos que sinalizam valor**: "Exclusive:", "Data:", "Op-ed pitch:", "Re: [matéria deles]"
 
-**Test against this question:** would *you* open this in a 200-email inbox?
+**Teste com esta pergunta:** *você* abriria isso em uma caixa de entrada com 200 e-mails?
 
-**Patterns that work:**
-- "[Specific stat] — [implication]" — "73% of agents fail this test"
-- "Exclusive: [milestone]" — "Exclusive: Anthropic launches AgentOS"
-- "Re: [their headline]" — direct response to recent coverage
-- "[Provocative thesis]" — "Why VC funding is bad for AI safety"
+**Padrões que funcionam:**
+- "[Dado específico] — [implicação]": "73% dos agentes falham neste teste"
+- "Exclusive: [marco]": "Exclusive: Anthropic launches AgentOS"
+- "Re: [título deles]": resposta direta a uma cobertura recente
+- "[Tese provocativa]": "Por que o venture capital é ruim para a segurança em IA"
 
-**Patterns that get deleted:**
-- "Press release: [boring]"
-- "[Company] announces [thing]"
-- "Story idea for you!"
-- "Following up on my previous email"
-- Any subject line with "innovative," "disruptive," "revolutionary"
-
----
-
-## Voice and Structure
-
-### Length
-
-**150 words max for the pitch.** If you can't say it in 150 words, you don't know what your story is yet.
-
-### Structure
-
-1. **One-line context** — why you're emailing them specifically (their recent article, their beat)
-2. **The story** — what it is, in one sentence
-3. **Why it matters to their readers** — not why it matters to you
-4. **Proof** — data, customer, quote, link
-5. **The ask** — interview, embargo, quote, link
-
-### Voice
-
-- Sound like a person, not a press release
-- Reference their actual recent work — proves you read them
-- Don't use emoji unless they do
-- Don't open with "I hope this finds you well" — burn it
-- Don't ask "did you get my email?" follow-ups (see [Follow-up](#embargoes-exclusives-and-follow-up-etiquette))
-
-### Banned vocabulary
-
-Revolutionary, disruptive, game-changing, paradigm shift, leverage, synergy, robust, seamless, holistic, world-class, best-in-class, next-generation, cutting-edge, AI-powered (unless that's the actual differentiation), at-the-end-of-the-day.
+**Padrões que vão para a lixeira:**
+- "Press release: [algo chato]"
+- "[Empresa] anuncia [coisa]"
+- "Ideia de pauta para você!"
+- "Retomando meu e-mail anterior"
+- Qualquer assunto com "inovador", "disruptivo", "revolucionário"
 
 ---
 
-## Embargoes, Exclusives, and Follow-Up Etiquette
+## Voz e estrutura
 
-### Embargoes
+### Tamanho
 
-An embargo is "you can write this story, but don't publish until [time]."
+**Máximo de 150 palavras no pitch.** Se você não consegue dizer em 150 palavras, ainda não sabe qual é a sua história.
 
-- **Only offer embargoes to journalists you've worked with** or have strong reputations for honoring them
-- State the embargo time clearly: day, time, timezone
-- If they break embargo, your relationship with them is over
+### Estrutura
 
-### Exclusives
+1. **Contexto em uma linha**: por que você está escrevendo para essa pessoa especificamente (a matéria recente, a área dela)
+2. **A história**: o que é, em uma frase
+3. **Por que importa para os leitores dela**: não por que importa para você
+4. **Prova**: dados, cliente, declaração, link
+5. **O pedido**: entrevista, embargo, declaração, link
 
-"Only you get this story" — powerful tool, use sparingly.
+### Voz
 
-- **First-tier outlet only** — exclusives to tier 2/3 outlets waste the lever
-- **Be honest about scope** — "exclusive to [outlet] in the US" is fine
-- **Have a parallel plan** — what you publish/pitch the next day after the exclusive runs
+- Soe como uma pessoa, não como um press release
+- Cite o trabalho recente real dela: prova que você a leu
+- Não use emoji, a menos que ela use
+- Não abra com "Espero que este e-mail o(a) encontre bem": queime isso
+- Não faça follow-ups do tipo "você recebeu meu e-mail?" (veja [Follow-up](#embargoes-exclusives-and-follow-up-etiquette))
 
-### Follow-up cadence
+### Vocabulário proibido
 
-- **Day 0** — initial pitch
-- **Day 3** — one follow-up if you have new information ("Just talked to [customer] who can join us")
-- **Day 7** — final check-in with a fresh hook ("This came out today, still relevant?")
-- **After day 7** — let it go. Re-pitch when you have something genuinely new.
-
-**Never:**
-- "Bumping this up" / "Did you see my email?"
-- Multi-day silent follow-ups with no new value
-- Same pitch reformatted
+Revolucionário, disruptivo, game-changing, mudança de paradigma, alavancar (leverage), sinergia, robusto, perfeito (seamless), holístico, de classe mundial, best-in-class, de próxima geração, de ponta (cutting-edge), movido a IA (a menos que seja o diferencial real), no fim das contas.
 
 ---
 
-## Pitch Killers
+## Embargos, exclusivas e etiqueta de follow-up
 
-Things that instantly disqualify your pitch:
+### Embargos
 
-- Wrong name / wrong outlet (autoreplace fail)
-- Pitching topics they explicitly don't cover
-- Press release attached as PDF (just paste the key bits)
-- Long signature with logos and disclaimers
-- CC'ing 5 other journalists on the same email
-- "Per my last email" energy
-- Asking them to sign an NDA before talking
-- Pitching a story you can't actually tell (no customer willing to talk, no data ready to share)
+Um embargo é "você pode escrever esta história, mas não publique até [horário]".
+
+- **Ofereça embargos apenas a jornalistas com quem você já trabalhou** ou que tenham forte reputação de honrá-los
+- Informe o horário do embargo com clareza: dia, hora, fuso horário
+- Se quebrarem o embargo, seu relacionamento com eles acabou
+
+### Exclusivas
+
+"Só você recebe esta história": uma ferramenta poderosa, use com moderação.
+
+- **Apenas veículos de primeira linha**: exclusivas para veículos de tier 2/3 desperdiçam a alavanca
+- **Seja honesto sobre o escopo**: "exclusiva para [veículo] nos EUA" é aceitável
+- **Tenha um plano paralelo**: o que você publica/oferece no dia seguinte, depois que a exclusiva sair
+
+### Cadência de follow-up
+
+- **Dia 0**: pitch inicial
+- **Dia 3**: um follow-up, se tiver informação nova ("Acabei de falar com [cliente], que pode participar")
+- **Dia 7**: último contato com um gancho novo ("Isso saiu hoje, ainda é relevante?")
+- **Depois do dia 7**: deixe para lá. Refaça o pitch quando tiver algo genuinamente novo.
+
+**Nunca:**
+- "Trazendo isto de volta ao topo" / "Você viu meu e-mail?"
+- Follow-ups silenciosos de vários dias sem valor novo
+- O mesmo pitch reformatado
 
 ---
 
-## Tooling
+## Assassinos de pitch
 
-### Finding journalist contact info
+Coisas que desqualificam o seu pitch na hora:
+
+- Nome errado / veículo errado (falha de substituição automática)
+- Fazer pitch de temas que eles dizem explicitamente não cobrir
+- Press release anexado em PDF (cole só os trechos principais)
+- Assinatura longa com logos e avisos legais
+- Copiar outros 5 jornalistas no mesmo e-mail
+- A energia de "conforme meu último e-mail"
+- Pedir que assinem um NDA antes de conversar
+- Fazer pitch de uma história que você não consegue de fato contar (nenhum cliente disposto a falar, nenhum dado pronto para compartilhar)
+
+---
+
+## Ferramentas
+
+### Encontrando o contato dos jornalistas
 
 ```bash
 # Most journalists' emails follow patterns:
@@ -324,14 +324,14 @@ Things that instantly disqualify your pitch:
 # Use Hunter.io, RocketReach, or just guess and bounce-check
 ```
 
-### Researching their recent work (browser-driven)
+### Pesquisando o trabalho recente deles (via navegador)
 
-Use `dev-browser` (persistent session, no rate limits) to:
-- Open the journalist's outlet author page → scrape last 5 article headlines + dates
-- Open their X/Twitter profile → note recent topics
-- Open their LinkedIn → confirm current role
+Use o `dev-browser` (sessão persistente, sem limites de taxa) para:
+- Abrir a página de autor do jornalista no veículo → extrair os títulos e datas das últimas 5 matérias
+- Abrir o perfil dele no X/Twitter → anotar os temas recentes
+- Abrir o LinkedIn dele → confirmar o cargo atual
 
-Output what you find as:
+Apresente o que encontrar assim:
 
 ```
 JOURNALIST PROFILE — [name]
@@ -344,9 +344,9 @@ Best pitch angle: [from template library]
 Email: [confirmed]
 ```
 
-### Maintaining the media list
+### Mantendo o mailing de mídia
 
-Store in `.agents/media-list.md` (or `.csv` if you prefer). Update monthly — journalists move jobs constantly.
+Guarde em `.agents/media-list.md` (ou `.csv`, se preferir). Atualize todo mês: jornalistas mudam de emprego o tempo todo.
 
 ```markdown
 ## Tier 1 (top 20)
@@ -355,14 +355,14 @@ Store in `.agents/media-list.md` (or `.csv` if you prefer). Update monthly — j
 | ...  | ...    | ...  | 2026-05-15   | none yet      | ...   | 9/10  |
 ```
 
-### Pitch tracking
+### Acompanhamento de pitches
 
-Track in a simple spreadsheet:
-- Date sent
-- Subject line
-- Journalist
-- Outlet
-- Response (open / reply / pass / coverage)
-- What they said
+Acompanhe em uma planilha simples:
+- Data de envio
+- Assunto do e-mail
+- Jornalista
+- Veículo
+- Resposta (abriu / respondeu / recusou / cobertura)
+- O que disseram
 
-After 30 pitches, you'll see which subject patterns and which angles work for you specifically.
+Depois de 30 pitches, você verá quais padrões de assunto e quais ângulos funcionam para você especificamente.

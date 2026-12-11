@@ -1,79 +1,79 @@
-# Existing-Customer Price-Change Sequence
+# Sequência de Mudança de Preço para Clientes Existentes
 
-Use after the owner approves the pricing policy. These templates communicate the decision; they do not set prices, modify subscriptions, or authorize sending. Replace every bracketed field with verified account data before scheduling.
+Use depois que o responsável aprovar a política de preços. Estes templates comunicam a decisão; eles não definem preços, não alteram assinaturas nem autorizam o envio. Substitua todos os campos entre colchetes por dados de conta verificados antes de agendar.
 
-## Prepare the audience and billing facts
+## Prepare o público e os fatos de cobrança
 
-- Confirm affected plans, currency, billing interval, seats/usage rules, taxes, discounts, notice requirements, and whether the change applies at renewal or mid-term. Use the actual contract; do not invent a universal notice period.
-- Store the old and new account price, policy effective date, first invoice date at the new rate, and grandfathering end date if applicable. Annual prepaid terms may have a different billing date from the public pricing change.
-- Use a concrete reason supported by what changed. Name shipped value if relevant; do not invent features, savings, or customer praise to justify the increase.
-- Link to a signed-in billing page and a support contact. Confirm downgrade, pause, cancellation, and any time-limited offer work as described. Never imply a save offer is required to cancel.
-- Segment per account and billing contact. Avoid duplicate notices to every member. Re-evaluate eligibility before each send and suppress obsolete reminders after cancellation, plan changes, or a granted exception.
+- Confirme os planos afetados, a moeda, o intervalo de cobrança, as regras de usuários/uso, impostos, descontos, exigências de aviso prévio e se a mudança vale na renovação ou no meio do período. Use o contrato real; não invente um prazo de aviso universal.
+- Guarde o preço antigo e o novo da conta, a data de vigência da política, a data da primeira fatura na nova taxa e a data de fim do grandfathering, se houver. Períodos anuais pré-pagos podem ter uma data de cobrança diferente da mudança de preço pública.
+- Use um motivo concreto, sustentado pelo que mudou. Cite o valor entregue, se for relevante; não invente features, economias ou elogios de clientes para justificar o aumento.
+- Linke para uma página de cobrança com login e um contato de suporte. Confirme que downgrade, pausa, cancelamento e qualquer oferta por tempo limitado funcionam como descrito. Nunca insinue que uma oferta de retenção é obrigatória para cancelar.
+- Segmente por conta e por contato de cobrança. Evite avisos duplicados para todos os membros. Reavalie a elegibilidade antes de cada envio e suprima lembretes obsoletos após cancelamento, mudança de plano ou exceção concedida.
 
-## Choose the grandfathering branch
+## Escolha o caminho de grandfathering
 
-| Policy | Wording to use | Which emails apply |
+| Política | Redação a usar | Quais e-mails se aplicam |
 |--------|----------------|--------------------|
-| No grandfathering | "Your [plan] price changes from [old amount/interval] to [new amount/interval]. Your first invoice at this rate is [date]." | All three, timed to the account's billing dates |
-| Temporary grandfathering | "Your current rate stays until [end date]. Your first invoice at [new amount/interval] is [date]." | Heads-up now; reminder and effective notice for the account's actual change |
-| Permanent grandfathering | "Public pricing changes on [date]. Your [plan] rate remains [amount/interval] under [exact eligibility conditions]." | Heads-up only if useful; do not send a higher-price reminder or effective notice to an unaffected account |
+| Sem grandfathering | "O preço do seu [plano] muda de [valor/intervalo antigo] para [valor/intervalo novo]. Sua primeira fatura nesta taxa é em [data]." | Os três, no timing das datas de cobrança da conta |
+| Grandfathering temporário | "Sua taxa atual continua até [data final]. Sua primeira fatura de [valor/intervalo novo] é em [data]." | Aviso prévio agora; lembrete e aviso de vigência para a mudança real da conta |
+| Grandfathering permanente | "O preço público muda em [data]. A taxa do seu [plano] continua [valor/intervalo] sob [condições exatas de elegibilidade]." | Aviso prévio apenas se for útil; não envie lembrete de preço mais alto nem aviso de vigência a uma conta não afetada |
 
-If a customer must actively choose a new plan, say what happens if they do nothing. Do not manufacture a deadline or promise a permanent rate beyond the approved terms.
+Se o cliente precisar escolher ativamente um novo plano, diga o que acontece se ele não fizer nada. Não fabrique um prazo nem prometa uma taxa permanente além dos termos aprovados.
 
-## Email 1: Heads-up
+## E-mail 1: Aviso prévio
 
-**Timing:** early enough to satisfy the account's notice requirements and give the customer a practical decision window.
+**Timing:** com antecedência suficiente para cumprir as exigências de aviso da conta e dar ao cliente uma janela prática de decisão.
 
-**Subject:** An upcoming change to your [Product] price
+**Assunto:** Uma mudança no preço do seu [Produto]
 
-Hi [first name],
+Oi, [primeiro nome],
 
-[Account-specific price and first-invoice sentence from the selected branch.]
+[Frase específica da conta sobre preço e primeira fatura, do caminho selecionado.]
 
-We're changing pricing because [specific, factual reason]. [One sentence on what the customer receives or what changes for their plan.]
+Estamos mudando os preços porque [motivo específico e factual]. [Uma frase sobre o que o cliente recebe ou o que muda no plano dele.]
 
-You can review your plan, billing date, and options here: [billing link].
+Você pode ver seu plano, sua data de cobrança e suas opções aqui: [link de cobrança].
 
-[Optional save line, only if offered: "If the new price no longer fits, [available lower-cost plan/pause option] may help. You can also cancel before [actual cutoff] at [cancellation link]."]
+[Linha opcional de retenção, só se for oferecida: "Se o novo preço deixar de caber no seu orçamento, [plano mais barato/opção de pausa disponível] pode ajudar. Você também pode cancelar até [prazo real] em [link de cancelamento]."]
 
-Reply to this email if you need help with your account.
+Responda a este e-mail se precisar de ajuda com a sua conta.
 
-[Name / role]
+[Nome / cargo]
 
-## Email 2: Reminder
+## E-mail 2: Lembrete
 
-**Timing:** before the first higher invoice, leaving time to act. Seven days is an example reminder interval, not a substitute for the required advance notice.
+**Timing:** antes da primeira fatura mais alta, deixando tempo para agir. Sete dias é um exemplo de intervalo de lembrete, não um substituto para o aviso prévio exigido.
 
-**Subject:** Reminder: your [Product] price changes on [date]
+**Assunto:** Lembrete: o preço do seu [Produto] muda em [data]
 
-Hi [first name],
+Oi, [primeiro nome],
 
-As we shared on [notice date], your [plan] changes from [old amount/interval] to [new amount/interval]. Your first invoice at the new rate is [date]. [If relevant: your temporary rate protection ends on [date].]
+Como avisamos em [data do aviso], o seu [plano] passa de [valor/intervalo antigo] para [valor/intervalo novo]. Sua primeira fatura na nova taxa é em [data]. [Se relevante: a proteção temporária da sua taxa termina em [data].]
 
-[Verified sentence stating what happens without action, including renewal or plan-selection behavior.]
+[Frase verificada dizendo o que acontece sem nenhuma ação, incluindo o comportamento de renovação ou de escolha de plano.]
 
-Review your billing and available options: [billing link]. If you have questions, reply and we'll help.
+Veja sua cobrança e as opções disponíveis: [link de cobrança]. Se tiver dúvidas, responda e a gente ajuda.
 
-[Name / role]
+[Nome / cargo]
 
-## Email 3: Effective-date confirmation
+## E-mail 3: Confirmação da data de vigência
 
-**Timing:** when the account's new price actually takes effect. Check the billing system first; a scheduled date alone does not prove the update happened.
+**Timing:** quando o novo preço da conta realmente entra em vigor. Confira antes o sistema de cobrança; uma data agendada, por si só, não prova que a atualização aconteceu.
 
-**Subject:** Your [Product] pricing update is now in effect
+**Assunto:** A atualização de preço do seu [Produto] já está em vigor
 
-Hi [first name],
+Oi, [primeiro nome],
 
-Your [plan] price is now [new amount/interval]. [State the verified next invoice date, or link to the issued invoice if it was actually charged.]
+O preço do seu [plano] agora é [valor/intervalo novo]. [Informe a data verificada da próxima fatura, ou linke a fatura emitida, se ela foi de fato cobrada.]
 
-[One factual sentence about the plan or relevant change.]
+[Uma frase factual sobre o plano ou a mudança relevante.]
 
-Your billing details and plan options are here: [billing link]. Reply if anything looks different from the notice we sent.
+Seus dados de cobrança e as opções de plano estão aqui: [link de cobrança]. Responda se algo parecer diferente do aviso que enviamos.
 
-[Name / role]
+[Nome / cargo]
 
-## Verify and measure
+## Verifique e meça
 
-Preview each branch with monthly, annual, discounted, exempt, canceled, and recently changed accounts. Confirm amounts, dates, links, sender replies, and that no unresolved placeholders remain. Keep billing-required notices distinct from optional promotional content and follow the account's communication rules.
+Faça a prévia de cada caminho com contas mensais, anuais, com desconto, isentas, canceladas e alteradas recentemente. Confirme valores, datas, links, respostas do remetente e que não sobraram placeholders sem resolver. Mantenha os avisos exigidos pela cobrança separados de conteúdo promocional opcional e siga as regras de comunicação da conta.
 
-Measure delivery failures, support contacts, downgrades, cancellations, retained revenue, and realized price changes by affected cohort and renewal date. Compare mature renewal cohorts; do not count customers who have not reached the new invoice as retained at the new price. Do not judge the rollout from opens alone.
+Meça falhas de entrega, contatos de suporte, downgrades, cancelamentos, receita retida e mudanças de preço efetivadas, por coorte afetada e data de renovação. Compare coortes de renovação já maduras; não conte como retidos no novo preço os clientes que ainda não chegaram à nova fatura. Não julgue o rollout só pelas aberturas.

@@ -1,10 +1,10 @@
-# Schema Markup Examples
+# Exemplos de Schema Markup
 
-Complete JSON-LD examples for common schema types.
+Exemplos completos de JSON-LD para os tipos de schema mais comuns.
 
-## Contents
+## Conteúdo
 - Organization
-- WebSite (site identity)
+- WebSite (identidade do site)
 - Article / BlogPosting
 - Product
 - SoftwareApplication
@@ -13,12 +13,12 @@ Complete JSON-LD examples for common schema types.
 - BreadcrumbList
 - LocalBusiness
 - Event
-- Multiple Schema Types
-- Implementation Example (Next.js)
+- Vários Tipos de Schema
+- Exemplo de Implementação (Next.js)
 
 ## Organization
 
-For company/brand homepage or about page.
+Para a home ou a página institucional da empresa/marca.
 
 ```json
 {
@@ -42,9 +42,9 @@ For company/brand homepage or about page.
 
 ---
 
-## WebSite (site identity)
+## WebSite (identidade do site)
 
-For homepage/site identity. Google retired the sitelinks search box in November 2024; adding `SearchAction` cannot restore it. Keep useful `WebSite` markup for site names. See the [search box announcement](https://developers.google.com/search/blog/2024/10/sitelinks-search-box).
+Para a home/identidade do site. O Google aposentou a caixa de busca de sitelinks em novembro de 2024; adicionar `SearchAction` não a traz de volta. Mantenha a marcação `WebSite` útil para os nomes de site. Veja o [anúncio sobre a caixa de busca](https://developers.google.com/search/blog/2024/10/sitelinks-search-box).
 
 ```json
 {
@@ -59,13 +59,13 @@ For homepage/site identity. Google retired the sitelinks search box in November 
 
 ## Article / BlogPosting
 
-For blog posts and news articles.
+Para posts de blog e artigos de notícias.
 
 ```json
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "How to Implement Schema Markup",
+  "headline": "Como Implementar Schema Markup",
   "image": "https://example.com/image.jpg",
   "datePublished": "2024-01-15T08:00:00+00:00",
   "dateModified": "2024-01-20T10:00:00+00:00",
@@ -82,7 +82,7 @@ For blog posts and news articles.
       "url": "https://example.com/logo.png"
     }
   },
-  "description": "A complete guide to implementing schema markup...",
+  "description": "Um guia completo para implementar schema markup...",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://example.com/schema-guide"
@@ -94,7 +94,7 @@ For blog posts and news articles.
 
 ## Product
 
-For product pages (e-commerce or SaaS).
+Para páginas de produto (e-commerce ou SaaS).
 
 ```json
 {
@@ -102,7 +102,7 @@ For product pages (e-commerce or SaaS).
   "@type": "Product",
   "name": "Premium Widget",
   "image": "https://example.com/widget.jpg",
-  "description": "Our best-selling widget for professionals",
+  "description": "Nosso widget mais vendido para profissionais",
   "sku": "WIDGET-001",
   "brand": {
     "@type": "Brand",
@@ -128,7 +128,7 @@ For product pages (e-commerce or SaaS).
 
 ## SoftwareApplication
 
-For SaaS product pages and app landing pages.
+Para páginas de produto SaaS e landing pages de apps.
 
 ```json
 {
@@ -154,7 +154,7 @@ For SaaS product pages and app landing pages.
 
 ## FAQPage
 
-For visible frequently asked questions when a consumer needs Schema.org semantics. Google FAQ rich results were retired in May 2026; this example cannot enable expandable Google search results. Use the Schema.org Validator for vocabulary validation, not missing Rich Results Test detection as a failure. See [Google's documentation updates](https://developers.google.com/search/updates).
+Para perguntas frequentes visíveis, quando um consumidor precisa da semântica do Schema.org. Os rich results de FAQ do Google foram aposentados em maio de 2026; este exemplo não habilita resultados de busca expansíveis no Google. Use o Schema.org Validator para validar o vocabulário e não trate a falta de detecção no Rich Results Test como uma falha. Veja as [atualizações da documentação do Google](https://developers.google.com/search/updates).
 
 ```json
 {
@@ -163,18 +163,18 @@ For visible frequently asked questions when a consumer needs Schema.org semantic
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is schema markup?",
+      "name": "O que é schema markup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Schema markup is a structured data vocabulary that helps search engines understand your content..."
+        "text": "Schema markup é um vocabulário de dados estruturados que ajuda os mecanismos de busca a entenderem o seu conteúdo..."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I implement schema?",
+      "name": "Como implemento o schema?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The recommended approach is to use JSON-LD format, placing the script in your page's head..."
+        "text": "A abordagem recomendada é usar o formato JSON-LD, colocando o script no head da página..."
       }
     }
   ]
@@ -185,32 +185,32 @@ For visible frequently asked questions when a consumer needs Schema.org semantic
 
 ## HowTo
 
-For instructional content and tutorials when a consumer needs Schema.org semantics. Google retired HowTo rich results in September 2023; this example does not restore that appearance. See the [retirement announcement](https://developers.google.com/search/blog/2023/08/howto-faq-changes).
+Para conteúdo instrucional e tutoriais, quando um consumidor precisa da semântica do Schema.org. O Google aposentou os rich results de HowTo em setembro de 2023; este exemplo não restaura essa aparência. Veja o [anúncio da aposentadoria](https://developers.google.com/search/blog/2023/08/howto-faq-changes).
 
 ```json
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Add Schema Markup to Your Website",
-  "description": "A step-by-step guide to implementing JSON-LD schema",
+  "name": "Como Adicionar Schema Markup ao Seu Site",
+  "description": "Um passo a passo para implementar schema em JSON-LD",
   "totalTime": "PT15M",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Choose your schema type",
-      "text": "Identify the appropriate schema type for your page content...",
+      "name": "Escolha o tipo de schema",
+      "text": "Identifique o tipo de schema adequado ao conteúdo da sua página...",
       "url": "https://example.com/guide#step1"
     },
     {
       "@type": "HowToStep",
-      "name": "Write the JSON-LD",
-      "text": "Create the JSON-LD markup following schema.org specifications...",
+      "name": "Escreva o JSON-LD",
+      "text": "Crie a marcação JSON-LD seguindo as especificações do schema.org...",
       "url": "https://example.com/guide#step2"
     },
     {
       "@type": "HowToStep",
-      "name": "Add to your page",
-      "text": "Insert the script tag in your page's head section...",
+      "name": "Adicione à sua página",
+      "text": "Insira a tag script na seção head da sua página...",
       "url": "https://example.com/guide#step3"
     }
   ]
@@ -221,7 +221,7 @@ For instructional content and tutorials when a consumer needs Schema.org semanti
 
 ## BreadcrumbList
 
-For any page with breadcrumb navigation.
+Para qualquer página com navegação em breadcrumbs.
 
 ```json
 {
@@ -243,7 +243,7 @@ For any page with breadcrumb navigation.
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "SEO Guide",
+      "name": "Guia de SEO",
       "item": "https://example.com/blog/seo-guide"
     }
   ]
@@ -254,7 +254,7 @@ For any page with breadcrumb navigation.
 
 ## LocalBusiness
 
-For local business location pages.
+Para páginas de unidades de negócios locais.
 
 ```json
 {
@@ -292,13 +292,13 @@ For local business location pages.
 
 ## Event
 
-For event pages, webinars, conferences.
+Para páginas de eventos, webinars e conferências.
 
 ```json
 {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Annual Marketing Conference",
+  "name": "Conferência Anual de Marketing",
   "startDate": "2024-06-15T09:00:00-07:00",
   "endDate": "2024-06-15T17:00:00-07:00",
   "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
@@ -308,7 +308,7 @@ For event pages, webinars, conferences.
     "url": "https://example.com/conference"
   },
   "image": "https://example.com/conference.jpg",
-  "description": "Join us for our annual marketing conference...",
+  "description": "Participe da nossa conferência anual de marketing...",
   "offers": {
     "@type": "Offer",
     "url": "https://example.com/conference/tickets",
@@ -331,9 +331,9 @@ For event pages, webinars, conferences.
 
 ---
 
-## Multiple Schema Types
+## Vários Tipos de Schema
 
-Combine multiple schema types using @graph.
+Combine vários tipos de schema usando @graph.
 
 ```json
 {
@@ -364,7 +364,7 @@ Combine multiple schema types using @graph.
 
 ---
 
-## Implementation Example (Next.js)
+## Exemplo de Implementação (Next.js)
 
 ```jsx
 export default function ProductPage({ product }) {
@@ -372,7 +372,7 @@ export default function ProductPage({ product }) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    // ... other properties
+    // ... outras propriedades
   };
 
   return (
@@ -383,10 +383,10 @@ export default function ProductPage({ product }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
         />
       </Head>
-      {/* Page content */}
+      {/* Conteúdo da página */}
     </>
   );
 }
 ```
 
-When JSON-LD is inserted as raw HTML, JSON escaping alone does not stop a product string containing a script-closing tag from terminating the element. Escape every `<` in the serialized JSON as `\u003c`, as in the example above; parsing the JSON recovers the original product text. Do this at the HTML embedding boundary, without deleting legitimate characters from the source data. See the [Next.js JSON-LD guide](https://nextjs.org/docs/app/guides/json-ld).
+Quando o JSON-LD é inserido como HTML bruto, apenas o escape do JSON não impede que uma string de produto contendo uma tag de fechamento de script encerre o elemento. Escape todo `<` no JSON serializado como `<`, como no exemplo acima; ao interpretar o JSON, o texto original do produto é recuperado. Faça isso na fronteira de incorporação ao HTML, sem apagar caracteres legítimos dos dados de origem. Veja o [guia de JSON-LD do Next.js](https://nextjs.org/docs/app/guides/json-ld).

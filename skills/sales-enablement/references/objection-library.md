@@ -1,270 +1,270 @@
-# Objection Library
+# Biblioteca de objeções
 
-Common B2B SaaS objections with response frameworks. Organized by category for quick reference.
+Objeções comuns de SaaS B2B com frameworks de resposta. Organizada por categoria para consulta rápida.
 
-## Quick-Reference Table
+## Tabela de consulta rápida
 
-For live calls. Find the objection, scan the response, reference the proof.
+Para calls ao vivo. Encontre a objeção, passe os olhos na resposta, cite a prova.
 
-| Objection | Response (1-line) | Proof Point |
-|-----------|--------------------|-------------|
-| "Too expensive" | "Compared to what? Let's look at what the problem costs you today." | ROI case study showing payback in X months |
-| "No budget" | "When budget opens up, what would need to be true for this to be a priority?" | Customer who started with a pilot to prove value |
-| "Competitor is cheaper" | "They are — here's what you give up at that price point." | Feature comparison + customer who switched |
-| "Not the right time" | "What changes next quarter that makes it better timing?" | Cost-of-delay calculation |
-| "Maybe next quarter" | "Happy to reconnect. What would a pilot look like before then?" | Customer who started small and expanded |
-| "We use X already" | "How's that working for [specific pain area]?" | Customer who switched from X |
-| "What makes you different?" | "For teams like yours, the biggest difference is [specific differentiator]." | Side-by-side comparison for their use case |
-| "Need to check with my boss" | "Absolutely. What would help you make the case? I can send materials." | Champion one-pager, ROI calculator |
-| "The committee decides" | "Who's on the committee and what does each person care about?" | Multi-persona case study |
-| "What we have works fine" | "It does work — the question is whether it's costing you more than it should." | Benchmark data showing efficiency gaps |
-| "Not broken, don't fix it" | "Agreed — this isn't about fixing, it's about the opportunity cost of the current approach." | Customer who didn't know what they were missing |
-| "Does it integrate with X?" | "Yes / Let me check and get you specifics by end of day." | Integration documentation, customer using same stack |
-| "Security concerns" | "Completely fair. Here's our security overview — happy to loop in our team." | SOC 2 report, security whitepaper |
-| "Can it scale?" | "We serve companies from [small] to [large]. Here's an example at your scale." | Case study at similar scale |
-| "We tried something like this before" | "What went wrong? Understanding that helps me show how we're different." | Customer with same failed experience who succeeded with you |
+| Objeção | Resposta (1 linha) | Prova |
+|---------|--------------------|-------|
+| "Está caro demais" | "Comparado a quê? Vamos ver quanto o problema custa a vocês hoje." | Case de ROI mostrando payback em X meses |
+| "Sem orçamento" | "Quando o orçamento abrir, o que precisaria ser verdade para isso virar prioridade?" | Cliente que começou com um piloto para provar valor |
+| "O concorrente é mais barato" | "É, sim. Veja o que você abre mão nessa faixa de preço." | Comparação de funcionalidades + cliente que migrou |
+| "Não é o momento" | "O que muda no próximo trimestre que torna o timing melhor?" | Cálculo do custo do atraso |
+| "Talvez no próximo trimestre" | "Combinado, vamos retomar. Como seria um piloto antes disso?" | Cliente que começou pequeno e expandiu |
+| "Já usamos X" | "Como está funcionando para [área de dor específica]?" | Cliente que migrou do X |
+| "O que diferencia vocês?" | "Para times como o seu, a maior diferença é [diferencial específico]." | Comparação lado a lado para o caso de uso deles |
+| "Preciso falar com meu chefe" | "Claro. O que ajudaria você a defender isso? Posso enviar materiais." | One-pager para champion, calculadora de ROI |
+| "Quem decide é um comitê" | "Quem está no comitê e com o que cada pessoa se importa?" | Case multi-persona |
+| "O que temos funciona bem" | "Funciona, sim. A questão é se está custando mais do que deveria." | Dados de benchmark mostrando lacunas de eficiência |
+| "Não está quebrado, não mexa" | "Concordo. Não se trata de consertar, e sim do custo de oportunidade da abordagem atual." | Cliente que não sabia o que estava perdendo |
+| "Integra com X?" | "Sim / Deixa eu verificar e te passo os detalhes até o fim do dia." | Documentação de integração, cliente com a mesma stack |
+| "Preocupações com segurança" | "Totalmente justo. Aqui está nossa visão geral de segurança; posso envolver nosso time." | Relatório SOC 2, whitepaper de segurança |
+| "Escala?" | "Atendemos empresas de [pequeno porte] a [grande porte]. Aqui está um exemplo na escala de vocês." | Case em escala semelhante |
+| "Já tentamos algo parecido antes" | "O que deu errado? Entender isso me ajuda a mostrar como somos diferentes." | Cliente com a mesma experiência frustrada que deu certo com você |
 
 ---
 
-## Detailed Objection Responses
+## Respostas detalhadas às objeções
 
-### Price Objections
+### Objeções de preço
 
-#### "It's too expensive"
+#### "Está caro demais"
 
-**Why they say it:** May be genuine budget constraint, sticker shock, or negotiation tactic. Often means they don't yet see enough value to justify the cost.
+**Por que dizem isso:** pode ser restrição real de orçamento, susto com o preço ou tática de negociação. Muitas vezes significa que ainda não veem valor suficiente para justificar o custo.
 
-**Response approach:**
-1. Don't defend the price immediately. Ask "Compared to what?"
-2. Reframe from cost to investment — what does the problem cost them today?
-3. Walk through the ROI calculation together
-4. If budget is real, explore smaller starting points
+**Abordagem de resposta:**
+1. Não defenda o preço de imediato. Pergunte "Comparado a quê?"
+2. Reenquadre de custo para investimento: quanto o problema custa a eles hoje?
+3. Percorram o cálculo de ROI juntos
+4. Se o orçamento for real, explore pontos de partida menores
 
 **Talk track:**
-> "I hear that. Let me ask — what's the cost of the problem we discussed? You mentioned your team spends [X hours] on [task] every week. At your team's loaded cost, that's roughly [$ amount] per year. Our solution runs [$ price] — so the question is whether eliminating that problem is worth the investment."
+> "Entendo. Deixa eu perguntar: qual é o custo do problema que conversamos? Você mencionou que seu time gasta [X horas] com [tarefa] toda semana. Ao custo total do seu time, isso dá cerca de [R$ valor] por ano. Nossa solução custa [R$ preço]. Então a questão é se eliminar esse problema vale o investimento."
 
-**Proof point:** ROI calculator or case study showing payback period.
+**Prova:** calculadora de ROI ou case mostrando o payback.
 
-**Follow-up question:** "If the ROI was clear, is this something you'd prioritize this quarter?"
+**Pergunta de follow-up:** "Se o ROI estivesse claro, isso seria algo que vocês priorizariam neste trimestre?"
 
 ---
 
-#### "We don't have budget for this"
+#### "Não temos orçamento para isso"
 
-**Why they say it:** Budget may genuinely be allocated. Or they haven't identified budget because priority isn't established.
+**Por que dizem isso:** o orçamento pode de fato estar comprometido. Ou eles ainda não identificaram verba porque a prioridade não está estabelecida.
 
-**Response approach:**
-1. Validate — budget constraints are real
-2. Understand timing — when does budget cycle reset?
-3. Explore alternatives — pilot, smaller scope, different budget line
-4. Help them build the business case to create budget
+**Abordagem de resposta:**
+1. Valide: restrições de orçamento são reais
+2. Entenda o timing: quando o ciclo de orçamento reinicia?
+3. Explore alternativas: piloto, escopo menor, outra linha de orçamento
+4. Ajude-os a construir o business case para criar o orçamento
 
 **Talk track:**
-> "Totally understand. Two questions: When does your next budget cycle open? And — if we could show clear ROI with a limited pilot, is that something you could fund from a different line item? Sometimes teams fund this from the efficiency savings it creates."
+> "Entendo totalmente. Duas perguntas: quando abre o próximo ciclo de orçamento de vocês? E, se conseguíssemos mostrar um ROI claro com um piloto limitado, isso poderia ser financiado por outra linha de despesa? Às vezes os times pagam isso com a economia de eficiência que ele gera."
 
-**Proof point:** Customer who started with a small pilot and expanded after proving ROI.
+**Prova:** cliente que começou com um piloto pequeno e expandiu depois de provar o ROI.
 
-**Follow-up question:** "Would it help if I put together an ROI brief you could share with your finance team?"
+**Pergunta de follow-up:** "Ajudaria se eu montasse um resumo de ROI para você compartilhar com o financeiro?"
 
 ---
 
-#### "Competitor X is cheaper"
+#### "O concorrente X é mais barato"
 
-**Why they say it:** They're comparing prices, possibly without comparing capabilities. May be using competitor price as leverage.
+**Por que dizem isso:** estão comparando preços, possivelmente sem comparar capacidades. Podem estar usando o preço do concorrente como alavanca.
 
-**Response approach:**
-1. Acknowledge the price difference — don't pretend it doesn't exist
-2. Shift to total cost of ownership and value delivered
-3. Highlight what they lose at the lower price point
-4. Share proof from customers who evaluated both
+**Abordagem de resposta:**
+1. Reconheça a diferença de preço: não finja que ela não existe
+2. Mude o foco para custo total de propriedade e valor entregue
+3. Destaque o que eles perdem na faixa de preço mais baixa
+4. Compartilhe provas de clientes que avaliaram os dois
 
 **Talk track:**
-> "You're right, [Competitor] is less expensive. Here's what I've seen from teams who evaluated both: [Competitor] works well for [their strength]. Where it falls short is [specific gap]. Customers like [name] actually switched to us after starting with [Competitor] because [specific reason]. The question is whether [specific capability] is worth the difference for your team."
+> "Você tem razão, a [Concorrente] é mais barata. Veja o que tenho visto em times que avaliaram os dois: a [Concorrente] funciona bem para [ponto forte dela]. Onde fica devendo é em [lacuna específica]. Clientes como a [nome] migraram para nós depois de começar com a [Concorrente] por causa de [motivo específico]. A questão é se [capacidade específica] vale a diferença para o seu time."
 
-**Proof point:** Customer who switched from the competitor, with specific reasons.
+**Prova:** cliente que migrou do concorrente, com os motivos específicos.
 
-**Follow-up question:** "What's most important to your team — the lowest price or the best fit for [their specific need]?"
+**Pergunta de follow-up:** "O que é mais importante para seu time: o menor preço ou o melhor fit para [necessidade específica deles]?"
 
 ---
 
-### Timing Objections
+### Objeções de timing
 
-#### "Not the right time"
+#### "Não é o momento"
 
-**Why they say it:** Competing priorities, organizational change, genuine capacity constraint, or lack of urgency.
+**Por que dizem isso:** prioridades concorrentes, mudança organizacional, restrição real de capacidade ou falta de urgência.
 
-**Response approach:**
-1. Understand what's competing for their attention
-2. Quantify the cost of waiting
-3. Explore low-commitment next steps that keep momentum
-4. Set a concrete follow-up date
+**Abordagem de resposta:**
+1. Entenda o que está disputando a atenção deles
+2. Quantifique o custo de esperar
+3. Explore próximos passos de baixo compromisso que mantenham o ritmo
+4. Defina uma data concreta de follow-up
 
 **Talk track:**
-> "I get it — timing matters. Can I ask what's taking priority right now? The reason I bring up timing is that every month of [problem], based on our earlier conversation, costs your team roughly [$ amount]. A 3-month delay is [$ amount]. What if we mapped out a start date that works with your calendar so you're not losing that value?"
+> "Entendo, o timing importa. Posso perguntar o que está tendo prioridade agora? Falo de timing porque cada mês de [problema], com base na nossa conversa anterior, custa ao seu time cerca de [R$ valor]. Um atraso de 3 meses dá [R$ valor]. E se mapeássemos uma data de início que funcione com a agenda de vocês, para não perderem esse valor?"
 
-**Proof point:** Cost-of-delay calculation based on their specific numbers.
+**Prova:** cálculo do custo do atraso com base nos números específicos deles.
 
-**Follow-up question:** "What would need to change for this to move up in priority?"
+**Pergunta de follow-up:** "O que precisaria mudar para isso subir na prioridade?"
 
 ---
 
-#### "Maybe next quarter"
+#### "Talvez no próximo trimestre"
 
-**Why they say it:** Genuine scheduling, or a polite way of saying "not interested enough right now."
+**Por que dizem isso:** agenda real ou uma forma educada de dizer "não tenho interesse suficiente agora".
 
-**Response approach:**
-1. Accept the timeline gracefully
-2. Propose a small action now that maintains momentum
-3. Get a specific date for follow-up
-4. Send value in the meantime (content, benchmarks, insights)
+**Abordagem de resposta:**
+1. Aceite o prazo com elegância
+2. Proponha uma pequena ação agora que mantenha o ritmo
+3. Obtenha uma data específica de follow-up
+4. Envie valor nesse meio-tempo (conteúdo, benchmarks, insights)
 
 **Talk track:**
-> "Next quarter works. To make sure we hit the ground running, would it make sense to do [small next step] now? That way when Q[X] starts, you're not starting from scratch. I'll also send over [relevant content] in the meantime. Can we lock in [specific date] to reconnect?"
+> "Próximo trimestre funciona. Para largarmos com tudo, faria sentido fazer [pequeno próximo passo] agora? Assim, quando o T[X] começar, vocês não partem do zero. Também vou enviar [conteúdo relevante] nesse meio-tempo. Podemos fechar [data específica] para retomar?"
 
-**Proof point:** Customer who started the evaluation process early and was live by their target date.
+**Prova:** cliente que iniciou o processo de avaliação cedo e entrou no ar na data-alvo.
 
-**Follow-up question:** "Is there anything I can send between now and then that would be helpful?"
+**Pergunta de follow-up:** "Há algo que eu possa enviar até lá que seria útil?"
 
 ---
 
-### Competition Objections
+### Objeções de concorrência
 
-#### "We already use X"
+#### "Já usamos X"
 
-**Why they say it:** They have an existing solution and switching has real costs. May be satisfied, or may have frustrations they haven't voiced.
+**Por que dizem isso:** já têm uma solução e trocar tem custos reais. Podem estar satisfeitos ou ter frustrações que ainda não verbalizaram.
 
-**Response approach:**
-1. Don't trash the competitor — ask how it's working
-2. Probe for specific pain points with their current solution
-3. Position as complementary if possible, replacement if not
-4. Offer a side-by-side comparison or trial
+**Abordagem de resposta:**
+1. Não fale mal do concorrente: pergunte como está funcionando
+2. Sonde dores específicas com a solução atual
+3. Posicione como complementar, se possível; como substituto, se não
+4. Ofereça uma comparação lado a lado ou um trial
 
 **Talk track:**
-> "How's that working for you? Specifically, when it comes to [area where you're stronger] — is that meeting your needs? The reason I ask is that most teams who come to us from [Competitor] tell us [specific pain point] was the tipping point. Not saying that's you, but worth exploring."
+> "Como está funcionando para vocês? Especificamente em [área em que você é mais forte]: está atendendo às necessidades? Pergunto porque a maioria dos times que vem para nós vindo da [Concorrente] diz que [dor específica] foi o ponto de virada. Não estou dizendo que é o seu caso, mas vale explorar."
 
-**Proof point:** Customer who switched from that specific competitor.
+**Prova:** cliente que migrou desse concorrente específico.
 
-**Follow-up question:** "If you could change one thing about your current setup, what would it be?"
+**Pergunta de follow-up:** "Se você pudesse mudar uma coisa na configuração atual, o que seria?"
 
 ---
 
-#### "What makes you different?"
+#### "O que diferencia vocês?"
 
-**Why they say it:** They're evaluating options and want a clear differentiator. Sometimes a genuine question, sometimes a test.
+**Por que dizem isso:** estão avaliando opções e querem um diferencial claro. Às vezes é uma pergunta genuína, às vezes um teste.
 
-**Response approach:**
-1. Don't list features — give the one thing that matters most for their situation
-2. Tie the differentiator to their specific pain
-3. Back it up with proof
-4. Offer to show, not just tell
+**Abordagem de resposta:**
+1. Não liste funcionalidades: dê a única coisa que mais importa para a situação deles
+2. Amarre o diferencial à dor específica deles
+3. Sustente com prova
+4. Ofereça mostrar, não só contar
 
 **Talk track:**
-> "For teams like yours — [their industry/size/use case] — the biggest difference is [specific differentiator]. That matters because [connection to their pain]. For example, [Customer] was evaluating us alongside [Competitor] and chose us because [specific reason]. Want me to walk you through how that works?"
+> "Para times como o seu ([setor/porte/caso de uso]), a maior diferença é [diferencial específico]. Isso importa porque [conexão com a dor deles]. Por exemplo, a [Cliente] nos avaliou junto com a [Concorrente] e nos escolheu por [motivo específico]. Quer que eu mostre como isso funciona?"
 
-**Proof point:** Case study of a customer who chose you over alternatives.
+**Prova:** case de um cliente que escolheu você entre as alternativas.
 
-**Follow-up question:** "What's the most important criteria for your decision?"
+**Pergunta de follow-up:** "Qual é o critério mais importante na sua decisão?"
 
 ---
 
-### Authority Objections
+### Objeções de autoridade
 
-#### "I need to check with my boss"
+#### "Preciso falar com meu chefe"
 
-**Why they say it:** They may not be the decision maker, or they need internal buy-in to proceed. Could also be a stall tactic.
+**Por que dizem isso:** podem não ser o decisor, ou precisam de adesão interna para avançar. Também pode ser uma tática de enrolação.
 
-**Response approach:**
-1. Support them, don't pressure them
-2. Arm them with materials to sell internally
-3. Offer to join a meeting with their boss
-4. Understand what their boss cares about
+**Abordagem de resposta:**
+1. Apoie-os, não os pressione
+2. Arme-os com materiais para vender internamente
+3. Ofereça participar de uma reunião com o chefe
+4. Entenda com o que o chefe se importa
 
 **Talk track:**
-> "Absolutely — what would help you make the case? I can put together a one-pager that covers the ROI and addresses the concerns your boss is likely to have. Also happy to jump on a quick call with them if that would be helpful. What does your boss typically prioritize — cost savings, risk reduction, or efficiency?"
+> "Claro. O que ajudaria você a defender isso? Posso montar um one-pager com o ROI e que trate das preocupações que seu chefe provavelmente terá. Também posso entrar numa call rápida com ele(a), se ajudar. O que seu chefe costuma priorizar: economia de custo, redução de risco ou eficiência?"
 
-**Proof point:** Champion enablement one-pager, ROI calculator.
+**Prova:** one-pager de enablement para champion, calculadora de ROI.
 
-**Follow-up question:** "What questions do you think your boss will ask?"
+**Pergunta de follow-up:** "Que perguntas você acha que seu chefe vai fazer?"
 
 ---
 
-#### "A committee decides this"
+#### "Quem decide é um comitê"
 
-**Why they say it:** Enterprise buying involves multiple stakeholders. Genuine process, not a brush-off.
+**Por que dizem isso:** a compra enterprise envolve vários stakeholders. É um processo genuíno, não uma desculpa para se livrar de você.
 
-**Response approach:**
-1. Map the buying committee — who's involved and what each person cares about
-2. Provide persona-specific materials
-3. Offer to present to the committee
-4. Help your champion navigate the internal process
+**Abordagem de resposta:**
+1. Mapeie o comitê de compra: quem está envolvido e com o que cada um se importa
+2. Forneça materiais específicos por persona
+3. Ofereça-se para apresentar ao comitê
+4. Ajude seu champion a navegar o processo interno
 
 **Talk track:**
-> "That makes sense. Can you walk me through who's on the committee and what each person cares about? I can tailor materials for each stakeholder so you're not doing all the heavy lifting. I've also got a deck designed for executive presentations if that would be useful."
+> "Faz sentido. Pode me explicar quem está no comitê e com o que cada pessoa se importa? Posso adaptar os materiais para cada stakeholder, para você não carregar todo o peso sozinho. Também tenho um deck pensado para apresentações executivas, se for útil."
 
-**Proof point:** Multi-stakeholder case study showing how different personas were addressed.
+**Prova:** case com vários stakeholders mostrando como cada persona foi atendida.
 
-**Follow-up question:** "Who on the committee is most likely to push back, and what would their concern be?"
+**Pergunta de follow-up:** "Quem no comitê tem mais chance de resistir e qual seria a preocupação dele?"
 
 ---
 
-### Status Quo Objections
+### Objeções de status quo
 
-#### "What we have works fine"
+#### "O que temos funciona bem"
 
-**Why they say it:** Inertia is real. The current solution may be adequate, and change has real costs.
+**Por que dizem isso:** a inércia é real. A solução atual pode ser adequada e mudar tem custos reais.
 
-**Response approach:**
-1. Agree — don't argue with their experience
-2. Shift from "broken vs. fixed" to "good vs. great"
-3. Introduce the concept of opportunity cost
-4. Show what peers are achieving
+**Abordagem de resposta:**
+1. Concorde: não discuta com a experiência deles
+2. Desloque de "quebrado vs. consertado" para "bom vs. ótimo"
+3. Introduza o conceito de custo de oportunidade
+4. Mostre o que os pares estão conquistando
 
 **Talk track:**
-> "It probably does work — and I wouldn't suggest changing something that's truly meeting your needs. The question I'd ask is: is 'works fine' the bar? Teams using [your product] are seeing [specific outcome]. If you're leaving [X% improvement] on the table, is that worth exploring?"
+> "Provavelmente funciona, e eu não sugeriria mudar algo que de fato atende às suas necessidades. A pergunta que eu faria é: 'funciona bem' é a régua? Times que usam [seu produto] estão vendo [resultado específico]. Se vocês estão deixando [X% de melhoria] na mesa, vale explorar?"
 
-**Proof point:** Benchmark data showing what's possible vs. status quo.
+**Prova:** dados de benchmark mostrando o que é possível vs. o status quo.
 
-**Follow-up question:** "If there were one area where your current approach could be better, what would it be?"
-
----
-
-### Technical Objections
-
-#### "Does it integrate with X?"
-
-**Why they say it:** Integration is a real requirement. They need to know your product fits their stack.
-
-**Response approach:**
-1. Answer directly — yes, no, or "let me check"
-2. If yes, provide specifics (native, API, Zapier, etc.)
-3. If no, explain alternatives or workarounds
-4. Never bluff — they'll find out during evaluation
-
-**Talk track (if yes):**
-> "Yes, we integrate with [X] natively. It takes about [time] to set up. [Customer] runs the same stack and here's how they have it configured."
-
-**Talk track (if no):**
-> "We don't have a native integration with [X] today. Here's what customers typically do: [alternative]. We also have an open API that [description]. Would it help to get our technical team on a call to explore options?"
-
-**Proof point:** Customer using the same tech stack, integration documentation.
-
-**Follow-up question:** "What other tools are in your stack that we'd need to work with?"
+**Pergunta de follow-up:** "Se houvesse uma área em que a abordagem atual poderia ser melhor, qual seria?"
 
 ---
 
-#### "We have security concerns"
+### Objeções técnicas
 
-**Why they say it:** Legitimate concern, especially in regulated industries or enterprise. Non-negotiable for many buyers.
+#### "Integra com X?"
 
-**Response approach:**
-1. Take it seriously — never dismiss security concerns
-2. Provide documentation proactively (SOC 2, security whitepaper)
-3. Offer to loop in your security team
-4. Ask about their specific requirements
+**Por que dizem isso:** a integração é um requisito real. Precisam saber se seu produto se encaixa na stack deles.
+
+**Abordagem de resposta:**
+1. Responda direto: sim, não ou "deixa eu verificar"
+2. Se sim, dê detalhes (nativa, API, Zapier etc.)
+3. Se não, explique alternativas ou soluções de contorno
+4. Nunca blefe: eles descobrem durante a avaliação
+
+**Talk track (se sim):**
+> "Sim, integramos com [X] de forma nativa. Leva cerca de [tempo] para configurar. A [Cliente] roda a mesma stack e veja como eles configuraram."
+
+**Talk track (se não):**
+> "Hoje não temos integração nativa com [X]. Veja o que os clientes costumam fazer: [alternativa]. Também temos uma API aberta que [descrição]. Ajudaria colocar nosso time técnico em uma call para explorar opções?"
+
+**Prova:** cliente que usa a mesma stack de tecnologia, documentação de integração.
+
+**Pergunta de follow-up:** "Que outras ferramentas da sua stack precisaríamos atender?"
+
+---
+
+#### "Temos preocupações com segurança"
+
+**Por que dizem isso:** preocupação legítima, especialmente em setores regulados ou enterprise. Inegociável para muitos compradores.
+
+**Abordagem de resposta:**
+1. Leve a sério: nunca descarte preocupações de segurança
+2. Forneça documentação de forma proativa (SOC 2, whitepaper de segurança)
+3. Ofereça envolver seu time de segurança
+4. Pergunte sobre os requisitos específicos deles
 
 **Talk track:**
-> "That's exactly the right question to ask. Here's our security overview — we're [SOC 2 Type II / ISO 27001 / etc.] certified, and I can share our full security documentation. We also have a security team that's happy to do a review call with your infosec team. What are your specific requirements?"
+> "Essa é exatamente a pergunta certa. Aqui está nossa visão geral de segurança: somos certificados [SOC 2 Type II / ISO 27001 / etc.] e posso compartilhar toda a nossa documentação de segurança. Também temos um time de segurança que faz com prazer uma call de revisão com o time de infosec de vocês. Quais são seus requisitos específicos?"
 
-**Proof point:** Security certifications, compliance documentation, customers in regulated industries.
+**Prova:** certificações de segurança, documentação de compliance, clientes em setores regulados.
 
-**Follow-up question:** "Do you have a security questionnaire you'd like us to fill out?"
+**Pergunta de follow-up:** "Vocês têm um questionário de segurança que gostariam que preenchêssemos?"

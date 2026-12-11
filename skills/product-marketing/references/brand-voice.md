@@ -1,103 +1,103 @@
-# Brand Voice
+# Voz da Marca
 
-Voice is how the brand sounds everywhere. Tone is how much of that voice you turn up or down for a given moment. A support reply to someone whose payroll failed and a launch post use the same voice at very different tones.
+A voz é como a marca soa em todo lugar. O tom é o quanto dessa voz você aumenta ou diminui em um determinado momento. Uma resposta de suporte a alguém cuja folha de pagamento falhou e um post de lançamento usam a mesma voz em tons muito diferentes.
 
-The context file keeps a short voice summary that every skill reads. This reference covers how to build the full profile, how to adjust tone by context, and how other skills should apply it.
+O arquivo de contexto guarda um resumo curto da voz que todas as skills leem. Esta referência cobre como construir o perfil completo, como ajustar o tom por contexto e como as outras skills devem aplicá-lo.
 
-## Build the profile from evidence
+## Construa o perfil a partir de evidências
 
-Three adjectives picked in a meeting ("friendly, bold, expert") don't constrain anything, because every brand claims them. Build the profile from writing that already exists and already works.
+Três adjetivos escolhidos numa reunião ("amigável, ousada, especialista") não restringem nada, porque toda marca os reivindica. Construa o perfil a partir de textos que já existem e já funcionam.
 
-**Sources, strongest first:**
+**Fontes, das mais fortes para as mais fracas:**
 
-1. **Copy that performed.** The email with the best reply rate, the ad that scaled, the landing page that converts. Pick by the numbers. What the team likes is a weaker signal.
-2. **The founder's or team's own writing.** Posts, memos, talks, sales emails they wrote themselves. Early-stage brands usually sound like the founder, whether or not anyone decided that.
-3. **Sales and support conversations.** How the team explains the product out loud is often clearer than the website.
-4. **Customer reviews and interviews.** These give vocabulary more than voice: the words buyers use for the problem and for you. They feed **Customer Language** in the context file.
-5. **Copy you'd never write.** A competitor page or a draft that felt wrong. Saying why it's wrong defines the edges of your voice faster than describing the middle.
+1. **Copy que performou.** O e-mail com a melhor taxa de resposta, o anúncio que escalou, a landing page que converte. Escolha pelos números. O que o time gosta é um sinal mais fraco.
+2. **A escrita do próprio fundador ou do time.** Posts, memorandos, palestras, e-mails de vendas que eles mesmos escreveram. Marcas em estágio inicial costumam soar como o fundador, quer alguém tenha decidido isso ou não.
+3. **Conversas de vendas e de suporte.** O jeito como o time explica o produto em voz alta costuma ser mais claro do que o site.
+4. **Avaliações e entrevistas com clientes.** Elas dão vocabulário mais do que voz: as palavras que os compradores usam para o problema e para você. Alimentam a **Linguagem do Cliente** no arquivo de contexto.
+5. **Copy que você nunca escreveria.** A página de um concorrente ou um rascunho que pareceu errado. Dizer por que está errado define os limites da sua voz mais rápido do que descrever o meio.
 
-**Steps:**
+**Passos:**
 
-1. Collect 10–20 samples, each labeled with its channel and, where you have it, how it performed.
-2. Note traits you can observe: sentence length, first person ("we," "I") or not, contractions, how much jargon, whether claims are backed by numbers or stories, whether there's humor and where, how bad news is handled.
-3. Write 3–5 voice attributes. Each one needs a **means**, a **doesn't mean**, and a real line from the samples. The "doesn't mean" column does the work: "direct" that doesn't rule out curt, or "playful" that doesn't rule out jokes in an outage notice, won't change a draft.
-4. Test it. Put an unlabeled draft written to the profile next to a competitor's copy and ask someone who knows the brand which is yours. If they can't tell, the attributes are too generic.
-5. Confirm with the user. Voice is a choice the brand makes. You can infer a draft from samples, but the user decides.
+1. Reúna de 10 a 20 amostras, cada uma rotulada com o canal e, quando você tiver, o desempenho.
+2. Anote traços observáveis: tamanho das frases, primeira pessoa ("nós", "eu") ou não, contrações, quanto jargão, se as afirmações são sustentadas por números ou por histórias, se há humor e onde, como as más notícias são tratadas.
+3. Escreva de 3 a 5 atributos de voz. Cada um precisa de um **significa**, um **não significa** e uma linha real das amostras. A coluna "não significa" faz o trabalho: um "direto" que não exclui o ríspido, ou um "brincalhão" que não exclui piadas num aviso de instabilidade, não vai mudar um rascunho.
+4. Teste. Coloque um rascunho sem identificação, escrito conforme o perfil, ao lado da copy de um concorrente e peça a alguém que conhece a marca para dizer qual é a sua. Se a pessoa não souber distinguir, os atributos são genéricos demais.
+5. Confirme com o usuário. A voz é uma escolha que a marca faz. Você pode inferir um rascunho a partir das amostras, mas quem decide é o usuário.
 
-**Example profile** (a fictional invoicing tool for freelancers):
+**Perfil de exemplo** (uma ferramenta fictícia de faturamento para freelancers):
 
-| Attribute | Means | Doesn't mean | Line from the samples |
+| Atributo | Significa | Não significa | Linha das amostras |
 |---|---|---|---|
-| Plain-spoken | Short words, numbers over adjectives, money stated in dollars | Dumbed down or vague | "You'll get paid in 2 days instead of 30." |
-| On the freelancer's side | Takes the user's view against slow-paying clients | Snarky about clients by name | "We'll chase the late ones so you can get back to work." |
-| Calm about money | States fees, failures, and fixes without drama | Cold or legalistic | "Your payout is late because the bank flagged it. Here's what to send them." |
-| Dry humor, rarely | One light line where the stakes are low | Jokes in billing, errors, or anything about late payment | "Yes, you can invoice in your pajamas." |
+| Fala com clareza | Palavras curtas, números em vez de adjetivos, dinheiro dito em dólares | Simplório ou vago | "Você recebe em 2 dias, em vez de 30." |
+| Do lado do freelancer | Assume o ponto de vista do usuário contra clientes que pagam devagar | Ironizar clientes pelo nome | "A gente cobra os atrasados para você voltar ao trabalho." |
+| Calma com dinheiro | Fala de taxas, falhas e correções sem drama | Fria ou juridiquês | "Seu repasse atrasou porque o banco sinalizou. Veja o que enviar a ele." |
+| Humor seco, raramente | Uma linha leve onde o risco é baixo | Piadas em cobrança, erros ou qualquer coisa sobre atraso de pagamento | "Sim, dá para faturar de pijama." |
 
-## Tone by context
+## Tom por contexto
 
-Hold the attributes constant and change the intensity. Fill one row per context the brand writes in.
+Mantenha os atributos constantes e mude a intensidade. Preencha uma linha por contexto em que a marca escreve.
 
-| Context | Turn up | Turn down | Rule of thumb |
+| Contexto | Aumente | Diminua | Regra de ouro |
 |---|---|---|---|
-| **Support** | Calm, plain steps, ownership of the problem | Humor, marketing claims | Answer first. If it's our fault, say so in the first line. |
-| **Launch** | Energy carried by specifics: what's new, who it's for, one number | Superlatives and adjectives | If the launch post would read the same with a competitor's name in it, it's too generic. |
-| **Errors and in-product messages** | What happened and what to do next | Blame, cleverness, apology loops | One sentence on what happened, one on the fix. No jokes when someone is blocked. |
-| **Sales and outbound** | Peer-to-peer, short, one ask | Hype, feature lists | Write like one operator emailing another. |
-| **Social** | Opinions, personality, the founder's voice | Corporate hedging | The loosest the brand gets, still inside the attributes. |
-| **Billing, legal, incidents** | Precision | Personality | Exact numbers, dates, and next steps. Voice shows only in plainness. |
+| **Suporte** | Calma, passos simples, assumir o problema | Humor, promessas de marketing | Responda primeiro. Se a culpa for nossa, diga na primeira linha. |
+| **Lançamento** | Energia sustentada por especificidades: o que é novo, para quem, um número | Superlativos e adjetivos | Se o post de lançamento fosse igual com o nome de um concorrente no lugar, está genérico demais. |
+| **Erros e mensagens no produto** | O que aconteceu e o que fazer em seguida | Culpa, esperteza, ciclos de pedido de desculpas | Uma frase sobre o que aconteceu, uma sobre a solução. Sem piadas quando alguém está travado. |
+| **Vendas e outbound** | De igual para igual, curto, um único pedido | Exagero, listas de funcionalidades | Escreva como um operador escrevendo a outro. |
+| **Redes sociais** | Opiniões, personalidade, a voz do fundador | Rodeios corporativos | O ponto em que a marca fica mais solta, ainda dentro dos atributos. |
+| **Cobrança, jurídico, incidentes** | Precisão | Personalidade | Números, datas e próximos passos exatos. A voz aparece apenas na clareza. |
 
-## Before and after
+## Antes e depois
 
-Same fictional brand. The "before" versions are what a generic draft looks like; the "after" versions apply the profile and the tone row.
+A mesma marca fictícia. As versões "antes" são o que um rascunho genérico parece; as versões "depois" aplicam o perfil e a linha de tom.
 
-**Launch announcement**
-- Before: "We're excited to announce our powerful new automated reminders feature, designed to help you streamline your invoicing workflow."
-- After: "Invoices now chase themselves. Turn on reminders and we'll nudge late clients at 3, 7, and 14 days, from your email address, in your words."
+**Anúncio de lançamento**
+- Antes: "Temos o prazer de anunciar o nosso poderoso novo recurso de lembretes automáticos, desenvolvido para ajudar você a otimizar o seu fluxo de faturamento."
+- Depois: "Agora as faturas se cobram sozinhas. Ative os lembretes e a gente cutuca os clientes atrasados aos 3, 7 e 14 dias, pelo seu e-mail, com as suas palavras."
 
-**Support reply**
-- Before: "Thank you for reaching out. We apologize for any inconvenience this may have caused. Our team is looking into the matter."
-- After: "That payout should have landed Tuesday. It's stuck because the bank asked for a tax form, which we should have told you about. Upload it here and the money moves the same day."
+**Resposta de suporte**
+- Antes: "Agradecemos o seu contato. Pedimos desculpas por qualquer inconveniente que isso possa ter causado. Nossa equipe está analisando a questão."
+- Depois: "Esse repasse devia ter caído na terça. Ele travou porque o banco pediu um formulário fiscal, e a gente deveria ter te avisado. Envie por aqui e o dinheiro sai no mesmo dia."
 
-**Error message**
-- Before: "Error: Invalid input. Please try again."
-- After: "That client email has a typo in it (gmial.com). Fix it and we'll send the invoice."
+**Mensagem de erro**
+- Antes: "Erro: entrada inválida. Tente novamente."
+- Depois: "O e-mail desse cliente tem um erro de digitação (gmial.com). Corrija e a gente envia a fatura."
 
-**Sales email opener**
-- Before: "I hope this email finds you well. I wanted to reach out to introduce our innovative invoicing solution."
-- After: "Saw you're hiring two more contractors. More projects usually means more client invoices to chase. Worth a 10-minute look at how we handle that?"
+**Abertura de e-mail de vendas**
+- Antes: "Espero que este e-mail o encontre bem. Gostaria de entrar em contato para apresentar a nossa inovadora solução de faturamento."
+- Depois: "Vi que você está contratando mais dois prestadores. Mais projetos costuma significar mais faturas para cobrar. Vale 10 minutos para ver como a gente cuida disso?"
 
-## Words
+## Palavras
 
-General AI-sounding words and plain swaps are already covered in **copywriting** (`references/ai-tells.md`) and **copy-editing** (`references/plain-english-alternatives.md`). The brand word list is for terms specific to this brand:
+As palavras com cara de texto de IA e as trocas por alternativas simples já estão cobertas em **copywriting** (`references/ai-tells.md`) e **copy-editing** (`references/plain-english-alternatives.md`). A lista de palavras da marca é para termos específicos desta marca:
 
-| List | What goes in it | Example |
+| Lista | O que entra | Exemplo |
 |---|---|---|
-| **Terms we own** | What the product calls things, used the same way everywhere | "Payout," never "withdrawal" or "transfer" |
-| **Customer words** | The buyer's phrases for the problem, from reviews and calls | "Chasing invoices," "net-60 hell" |
-| **Never use** | Words that break the voice, with the reason | "Seamless" (we have edge cases and say so); "hustle" (our users are tired of it) |
-| **Category words to avoid** | Terms every competitor uses that make you sound like them | "All-in-one financial platform" |
+| **Termos que são nossos** | Como o produto chama as coisas, usado do mesmo jeito em todo lugar | "Repasse", nunca "saque" ou "transferência" |
+| **Palavras do cliente** | As frases do comprador para o problema, vindas de avaliações e ligações | "Cobrar fatura", "inferno do net-60" |
+| **Nunca usar** | Palavras que quebram a voz, com o motivo | "Perfeito, sem fricção" (nós temos casos de borda e dizemos isso); "hustle" (os nossos usuários estão cansados disso) |
+| **Palavras de categoria a evitar** | Termos que todo concorrente usa e que fazem você soar igual a eles | "Plataforma financeira tudo-em-um" |
 
-Keep the reason next to each "never use" word. A list without reasons gets ignored or overapplied.
+Mantenha o motivo ao lado de cada palavra de "nunca usar". Uma lista sem motivos é ignorada ou aplicada em excesso.
 
-## Personal voice
+## Voz pessoal
 
-When drafting as a specific person (a founder's posts, an exec's emails, a CEO's launch note), keep a separate short profile for that person and read it before the brand profile. Capture:
+Ao redigir como uma pessoa específica (posts de um fundador, e-mails de um executivo, o comunicado de lançamento de um CEO), mantenha um perfil curto separado para essa pessoa e leia-o antes do perfil da marca. Registre:
 
-- How they open and close messages
-- Sentence habits (length, fragments, questions, favorite phrases)
-- Emoji, punctuation, and formatting habits
-- Templates for message types they send often
-- Things they never say
+- Como ela abre e fecha as mensagens
+- Hábitos de frase (tamanho, fragmentos, perguntas, expressões favoritas)
+- Hábitos de emoji, pontuação e formatação
+- Modelos para os tipos de mensagem que ela envia com frequência
+- Coisas que ela nunca diz
 
-Refresh it from their recent writing every quarter or so, and fold in the edits they make to your drafts. Their edits are the most accurate voice data you'll get. Store these next to the context file, for example `.agents/voice/<name>.md`.
+Atualize-o a partir da escrita recente dela mais ou menos a cada trimestre e incorpore as edições que ela faz nos seus rascunhos. As edições dela são os dados de voz mais precisos que você vai ter. Guarde-os ao lado do arquivo de contexto, por exemplo `.agents/voice/<name>.md`.
 
-## How other skills apply it
+## Como as outras skills aplicam isso
 
-- **Drafting skills** (copywriting, emails, social, ad-creative, cold-email, launch): read the attributes and the tone row for the channel before writing. Check the draft against each attribute's "doesn't mean" column before handing it over.
-- **copy-editing**: in its voice pass, judge the draft against the profile instead of general taste. Flag lines that break an attribute and say which one.
-- **Brand-voice review output:** the revised copy, then one line per change naming the attribute or tone rule it serves. Skip the line when the change is a plain typo or fact fix.
-- **When samples conflict with the profile:** if top-performing copy keeps breaking the profile in the same way, the profile is probably wrong. Raise it with the user, log it in the **Learnings** section of the context file, and update the profile if they agree.
+- **Skills de redação** (copywriting, emails, social, ad-creative, cold-email, launch): leem os atributos e a linha de tom do canal antes de escrever. Conferem o rascunho com a coluna "não significa" de cada atributo antes de entregá-lo.
+- **copy-editing**: na sua passada de voz, avalia o rascunho com base no perfil, e não no gosto geral. Sinaliza as linhas que quebram um atributo e diz qual.
+- **Saída da revisão de voz da marca:** a copy revisada, depois uma linha por alteração citando o atributo ou a regra de tom que ela atende. Dispense a linha quando a mudança for apenas um erro de digitação ou de fato.
+- **Quando as amostras conflitam com o perfil:** se a copy de melhor desempenho continua quebrando o perfil do mesmo jeito, provavelmente o perfil está errado. Levante isso com o usuário, registre na seção **Aprendizados** do arquivo de contexto e atualize o perfil se ele concordar.
 
 ---
 
-*Tone-by-context, word lists, and per-person voice guides adapted from Wispr Flow's brand-voice skill, published under MIT in [skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library). Rewritten and extended here.*
+*Tom por contexto, listas de palavras e guias de voz por pessoa adaptados da skill de brand-voice da Wispr Flow, publicada sob MIT na [skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library). Reescritos e ampliados aqui.*

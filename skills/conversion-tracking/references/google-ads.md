@@ -1,94 +1,94 @@
 # Google Ads
 
-## Part A: setup from zero
+## Parte A: configuração do zero
 
-Guided setup for wiring a form or booking tool to Google Ads. The agent usually cannot log into the user's ad account, so account steps say exactly where to click and what to report back. Website and GTM steps the agent may be able to do directly.
+Configuração guiada para ligar uma ferramenta de formulário ou de agendamento ao Google Ads. O agente normalmente não consegue entrar na conta de anúncios do usuário, então os passos de conta dizem exatamente onde clicar e o que reportar de volta. Os passos do site e do GTM o agente talvez consiga fazer diretamente.
 
-**Contents**
-- Before you start (pick Path A or Path B)
-- Path A, with Google Tag Manager (Steps 1 to 5, recommended)
-- Path B, no Google Tag Manager (Steps 6 to 8)
-- Step 9, auto-tagging check (both paths)
-- Enhanced conversions note, then Verification and Common failures
+**Conteúdo**
+- Antes de começar (escolha o Caminho A ou o Caminho B)
+- Caminho A, com Google Tag Manager (Passos 1 a 5, recomendado)
+- Caminho B, sem Google Tag Manager (Passos 6 a 8)
+- Passo 9, checagem do auto-tagging (ambos os caminhos)
+- Nota sobre enhanced conversions, depois Verificação e Falhas comuns
 
-### Before you start
+### Antes de começar
 
-You need three things:
+Você precisa de três coisas:
 
-- Access to the Google Ads account (the user has this, you guide them).
-- The form or booking tool in play. This skill has detection recipes for 22 form and booking tools, plus 4 universal patterns (phone clicks, file downloads, thank-you pages, and generic AJAX forms). The full list with canonical dataLayer event names lives in `../assets/gtm-recipes/event-map.json` and `../assets/snippets/README.md`. Example, Gravity Forms pushes `gravity_form_submitted`. Supported tools are Acuity Scheduling, Cal.com, Calendly, Contact Form 7, Divi Forms, Elementor Forms, Fluent Forms, Formidable Forms, Forminator, Framer Forms, Gravity Forms, HubSpot Forms, Jotform, Ninja Forms, Squarespace Forms, Tally, Typeform, Webflow Forms, Wix Forms, Wix Bookings, WPForms, and WS Form.
-- A decision on the install path. Check the site's page source for a `GTM-` container snippet, or ask the user. If GTM is installed, use Path A. If not, use Path B. Never do both, that double counts.
+- Acesso à conta do Google Ads (o usuário tem, você o guia).
+- A ferramenta de formulário ou de agendamento em jogo. Esta skill tem receitas de detecção para 22 ferramentas de formulário e agendamento, mais 4 padrões universais (cliques em telefone, downloads de arquivo, páginas de agradecimento e formulários AJAX genéricos). A lista completa com os nomes canônicos de evento de dataLayer está em `../assets/gtm-recipes/event-map.json` e `../assets/snippets/README.md`. Exemplo: o Gravity Forms envia `gravity_form_submitted`. As ferramentas suportadas são Acuity Scheduling, Cal.com, Calendly, Contact Form 7, Divi Forms, Elementor Forms, Fluent Forms, Formidable Forms, Forminator, Framer Forms, Gravity Forms, HubSpot Forms, Jotform, Ninja Forms, Squarespace Forms, Tally, Typeform, Webflow Forms, Wix Forms, Wix Bookings, WPForms e WS Form.
+- Uma decisão sobre o caminho de instalação. Verifique no código-fonte da página do site se há um snippet de contêiner `GTM-`, ou pergunte ao usuário. Se o GTM está instalado, use o Caminho A. Se não, use o Caminho B. Nunca os dois, isso conta em dobro.
 
-Also do a quick duplicate pre-check before installing anything. Fetch the page source and look for an existing `AW-` ID, a `gtag('event', 'conversion'` call, or an existing Google Ads conversion tag inside the GTM container. If the same real-world action is already being tracked, fix or replace that setup rather than adding a second one on top. Two tags for one form is the classic overcounting setup.
+Faça também uma rápida pré-checagem de duplicatas antes de instalar qualquer coisa. Busque o código-fonte da página e procure um ID `AW-` existente, uma chamada `gtag('event', 'conversion'` ou uma tag de conversão do Google Ads já existente dentro do contêiner do GTM. Se a mesma ação do mundo real já está sendo rastreada, corrija ou substitua essa configuração em vez de adicionar uma segunda por cima. Duas tags para um formulário é a configuração clássica de contagem excessiva.
 
-How the pieces fit, so you can explain it to the user:
+Como as peças se encaixam, para você poder explicar ao usuário:
 
-1. The detection code watches the form and pushes a dataLayer event the moment someone actually submits.
-2. The Google Ads conversion tag hears that event and reports a conversion using the Conversion ID and Label.
-3. The Conversion Linker (Path A) or the Google tag (Path B) stores the gclid, the click ID Google appends to ad URLs when auto-tagging is on.
-4. Google matches the conversion to the stored click ID, and the conversion shows up against the campaign that earned it.
+1. O código de detecção observa o formulário e envia um evento de dataLayer no instante em que alguém realmente o envia.
+2. A tag de conversão do Google Ads ouve esse evento e reporta uma conversão usando o Conversion ID e o Label.
+3. O Conversion Linker (Caminho A) ou a Google tag (Caminho B) armazena o gclid, o click ID que o Google anexa às URLs dos anúncios quando o auto-tagging está ligado.
+4. O Google casa a conversão com o click ID armazenado, e a conversão aparece na campanha que a conquistou.
 
-Values to collect from the user along the way, so nothing stalls mid-flow:
+Valores a coletar do usuário ao longo do caminho, para que nada trave no meio do fluxo:
 
-- The Conversion ID and Conversion label (Step 2).
-- Whether auto-tagging is on (Step 9).
-- The conversion action's Status column reading, any time verification is in question.
+- O Conversion ID e o Conversion label (Passo 2).
+- Se o auto-tagging está ligado (Passo 9).
+- A leitura da coluna Status da ação de conversão, sempre que a verificação estiver em dúvida.
 
-### Path A, with Google Tag Manager (recommended)
+### Caminho A, com Google Tag Manager (recomendado)
 
-End state, GTM does all the listening and firing, and nothing gets pasted into the site's code. The user does Steps 1 and 2 in their Google Ads account and reports 2 values back. The agent can usually do Steps 3 to 5 itself if it has GTM access, otherwise guide the user through them.
+Estado final: o GTM faz toda a escuta e o disparo, e nada é colado no código do site. O usuário faz os Passos 1 e 2 na conta do Google Ads e reporta 2 valores de volta. O agente normalmente consegue fazer os Passos 3 a 5 sozinho se tiver acesso ao GTM; do contrário, guie o usuário por eles.
 
-**Step 1 - Create the conversion action in Google Ads**
-- **Goal.** Create a Website conversion action so Google Ads has something to record submissions against.
-- **Do this.** Ask the user to sign in to Google Ads, click the Goals icon in the left menu, then Conversions, then Summary, then click + Create conversion action (older accounts show + New conversion action). Choose Website. If Google asks for the website address and scans the site, skip the "Automatically without code" suggestions and choose to add a conversion action manually. Set the category to Submit lead form (use Book appointment for Acuity Scheduling, Cal.com, Calendly or Wix Bookings), give it a clear name like "Lead form submitted", leave value off or use one value per conversion, set counting to One, then save.
-- **Expect to see.** The new action appears under Goals, Conversions, Summary with status "Unverified". That status is normal at this point.
-- **On error.** If the user only sees a simplified screen with no Goals menu, the account is in Smart Mode and needs switching to expert mode first. If the only option offered tracks page visits by URL, they went down the "Automatically without code" route, which counts page loads rather than real submissions. Go back and add the action manually.
+**Passo 1 - Crie a ação de conversão no Google Ads**
+- **Objetivo.** Criar uma ação de conversão do tipo Website para que o Google Ads tenha algo contra o qual registrar os envios.
+- **Faça isto.** Peça ao usuário que entre no Google Ads, clique no ícone Goals no menu à esquerda, depois Conversions, depois Summary, depois clique em + Create conversion action (contas mais antigas mostram + New conversion action). Escolha Website. Se o Google pedir o endereço do site e escanear o site, ignore as sugestões "Automatically without code" e opte por adicionar uma ação de conversão manualmente. Defina a categoria como Submit lead form (use Book appointment para Acuity Scheduling, Cal.com, Calendly ou Wix Bookings), dê um nome claro como "Formulário de lead enviado", deixe o valor desligado ou use um valor por conversão, defina a contagem como One e salve.
+- **Espere ver.** A nova ação aparece em Goals, Conversions, Summary com o status "Unverified". Esse status é normal neste ponto.
+- **Em caso de erro.** Se o usuário vê apenas uma tela simplificada sem o menu Goals, a conta está em Smart Mode e precisa passar primeiro para o modo expert. Se a única opção oferecida rastreia visitas de página por URL, ele seguiu o caminho "Automatically without code", que conta carregamentos de página em vez de envios reais. Volte e adicione a ação manualmente.
 
-**Step 2 - Grab the Conversion ID and Conversion Label**
-- **Goal.** Get the 2 values the tag needs, the Conversion ID (the digits after AW-) and the Conversion Label.
-- **Do this.** Ask the user to click the new conversion action's name in the Summary table, scroll to the "Tag setup" section, and click "Use Google Tag Manager". Have them read back the Conversion ID and Conversion label shown there. The "Install the tag yourself" option shows the same 2 values inside the code, after `AW-` and after the slash in `send_to`.
-- **Expect to see.** A Conversion ID that is all digits (like 123456789) and a Conversion label that is a short mixed-case string (like AbCdEfGhIj).
-- **On error.** No "Tag setup" section usually means the action was created as a URL-based or imported action, which has no label. Recreate it manually per Step 1. If the ID they read starts with AW-, just strip that prefix, the script also strips it for you.
+**Passo 2 - Pegue o Conversion ID e o Conversion Label**
+- **Objetivo.** Obter os 2 valores de que a tag precisa: o Conversion ID (os dígitos depois de AW-) e o Conversion Label.
+- **Faça isto.** Peça ao usuário que clique no nome da nova ação de conversão na tabela Summary, role até a seção "Tag setup" e clique em "Use Google Tag Manager". Peça que leia de volta o Conversion ID e o Conversion label mostrados ali. A opção "Install the tag yourself" mostra os mesmos 2 valores dentro do código, depois de `AW-` e depois da barra em `send_to`.
+- **Espere ver.** Um Conversion ID só com dígitos (como 123456789) e um Conversion label que é uma string curta com maiúsculas e minúsculas (como AbCdEfGhIj).
+- **Em caso de erro.** Nenhuma seção "Tag setup" geralmente significa que a ação foi criada como uma ação baseada em URL ou importada, que não tem label. Recrie manualmente conforme o Passo 1. Se o ID que ele leu começa com AW-, basta remover esse prefixo; o script também o remove por você.
 
-**Step 3 - Build the import file**
-- **Goal.** Produce 1 GTM container file that bundles the tool's detection tag, the Google Ads conversion tag, and a Conversion Linker tag.
-- **Do this.** Run this, substituting the tool key from `../assets/gtm-recipes/event-map.json` and the 2 values from Step 2. `python3 ../scripts/build_recipe.py --tool {tool} --send google-ads --conversion-id {id} --conversion-label {label} -o import-me.json` The script uses only the Python standard library and can run from any folder, paths resolve relative to the script file.
-- **Expect to see.** The script prints "wrote import-me.json" plus which dataLayer event it detects and where it sends.
-- **On error.** "invalid choice" on --tool means the tool key is misspelled or unsupported, check the 26 keys in `../assets/gtm-recipes/event-map.json`. A complaint about missing --conversion-id or --conversion-label means Step 2 values were not passed.
-- **Acuity only.** Acuity needs a second file. Paste `../assets/snippets/acuity-scheduling-field.html` into Acuity's Custom Conversion Tracking field (Integrations, then Custom Conversion Tracking) with the site's own address in `SITES`, or no booking ever reaches the page. Acuity runs that field for package and gift certificate purchases too, so count only events where `acuity_type` is `appointment`.
+**Passo 3 - Construa o arquivo de importação**
+- **Objetivo.** Produzir 1 arquivo de contêiner do GTM que reúne a tag de detecção da ferramenta, a tag de conversão do Google Ads e uma tag Conversion Linker.
+- **Faça isto.** Rode o comando a seguir, substituindo a chave da ferramenta de `../assets/gtm-recipes/event-map.json` e os 2 valores do Passo 2. `python3 ../scripts/build_recipe.py --tool {tool} --send google-ads --conversion-id {id} --conversion-label {label} -o import-me.json` O script usa apenas a biblioteca padrão do Python e pode rodar de qualquer pasta; os caminhos são resolvidos em relação ao arquivo do script.
+- **Espere ver.** O script imprime "wrote import-me.json" mais qual evento de dataLayer ele detecta e para onde envia.
+- **Em caso de erro.** "invalid choice" em --tool significa que a chave da ferramenta está escrita errada ou não é suportada; confira as 26 chaves em `../assets/gtm-recipes/event-map.json`. Uma reclamação sobre --conversion-id ou --conversion-label ausentes significa que os valores do Passo 2 não foram passados.
+- **Apenas Acuity.** O Acuity precisa de um segundo arquivo. Cole `../assets/snippets/acuity-scheduling-field.html` no campo Custom Conversion Tracking do Acuity (Integrations, depois Custom Conversion Tracking) com o endereço do próprio site em `SITES`, ou nenhum agendamento jamais chega à página. O Acuity executa esse campo também para compras de pacotes e vales-presente, então conte apenas eventos em que `acuity_type` é `appointment`.
 
-**Step 4 - Import the file into GTM**
-- **Goal.** Load the 3 tags and their trigger into the site's existing GTM container without touching anything already there.
-- **Do this.** In Google Tag Manager open the site's container, click Admin, then Import Container. Choose the import-me.json file, pick the Existing workspace (usually Default Workspace), choose Merge, then Rename conflicting tags, triggers, and variables. Review the preview dialog and click Confirm.
-- **Expect to see.** The preview dialog lists roughly 3 added tags and 1 added trigger, no deletions. After confirming, the workspace shows the new tags.
-- **On error.** If the container already had a Conversion Linker tag, the import creates a renamed duplicate. Keep 1 and delete the other. If the preview shows deletions, stop, Overwrite was selected instead of Merge.
+**Passo 4 - Importe o arquivo no GTM**
+- **Objetivo.** Carregar as 3 tags e o gatilho delas no contêiner do GTM já existente do site sem tocar em nada que já esteja lá.
+- **Faça isto.** No Google Tag Manager, abra o contêiner do site, clique em Admin, depois Import Container. Escolha o arquivo import-me.json, selecione o workspace Existing (geralmente o Default Workspace), escolha Merge, depois Rename conflicting tags, triggers, and variables. Revise a caixa de prévia e clique em Confirm.
+- **Espere ver.** A caixa de prévia lista cerca de 3 tags adicionadas e 1 gatilho adicionado, sem exclusões. Depois de confirmar, o workspace mostra as novas tags.
+- **Em caso de erro.** Se o contêiner já tinha uma tag Conversion Linker, a importação cria uma duplicata renomeada. Mantenha 1 e exclua a outra. Se a prévia mostra exclusões, pare: Overwrite foi selecionado em vez de Merge.
 
-**Step 5 - Preview, test, publish**
-- **Goal.** Prove the tags fire on a real submission before making them live.
-- **Do this.** In GTM click Preview, connect to the page carrying the form, and submit a test entry (ask the user first before submitting on a production site). In the Tag Assistant window, look for the tool's event (for example `gravity_form_submitted`) in the left timeline and confirm the "Google Ads Conversion" tag fired on it. Then go back to GTM and click Submit, then Publish.
-- **Expect to see.** The detection event appears exactly once per submission, and the conversion tag shows as Fired.
-- **On error.** If the detection event never appears, the form may sit inside an iframe from another domain, or the tool guess was wrong. Recheck against the table in `../assets/snippets/README.md`. If the event appears twice, the detection snippet is installed twice (pasted in the site head and imported into GTM), remove one.
+**Passo 5 - Preview, teste, publicação**
+- **Objetivo.** Provar que as tags disparam num envio real antes de colocá-las no ar.
+- **Faça isto.** No GTM clique em Preview, conecte-se à página com o formulário e envie uma entrada de teste (pergunte antes ao usuário se for enviar em um site de produção). Na janela do Tag Assistant, procure o evento da ferramenta (por exemplo `gravity_form_submitted`) na linha do tempo à esquerda e confirme que a tag "Google Ads Conversion" disparou nele. Depois volte ao GTM e clique em Submit, depois Publish.
+- **Espere ver.** O evento de detecção aparece exatamente uma vez por envio, e a tag de conversão aparece como Fired.
+- **Em caso de erro.** Se o evento de detecção nunca aparece, o formulário pode estar dentro de um iframe de outro domínio, ou o palpite sobre a ferramenta estava errado. Confira de novo a tabela em `../assets/snippets/README.md`. Se o evento aparece duas vezes, o snippet de detecção está instalado duas vezes (colado no head do site e importado no GTM); remova um.
 
-### Path B, no Google Tag Manager
+### Caminho B, sem Google Tag Manager
 
-End state, 3 pieces of code sit in the site's `<head>` via the platform's custom code setting. The detection snippet, the Google tag, and a small listener that fires the conversion. No GTM account needed.
+Estado final: 3 peças de código ficam no `<head>` do site pela configuração de código personalizado da plataforma. O snippet de detecção, a Google tag e um pequeno listener que dispara a conversão. Não é preciso uma conta do GTM.
 
-**Step 6 - Create the conversion action and grab the IDs**
-- **Goal.** Same as Path A, get a conversion action plus its Conversion ID and Conversion Label.
-- **Do this.** Follow Steps 1 and 2 above exactly. On the Tag setup screen, "Install the tag yourself" is the natural choice here, and both values are visible inside the code it shows.
-- **Expect to see.** A conversion action with status "Unverified", plus the ID and label written down.
-- **On error.** Same failure modes as Steps 1 and 2.
+**Passo 6 - Crie a ação de conversão e pegue os IDs**
+- **Objetivo.** O mesmo do Caminho A: obter uma ação de conversão mais o Conversion ID e o Conversion Label dela.
+- **Faça isto.** Siga os Passos 1 e 2 acima exatamente. Na tela Tag setup, "Install the tag yourself" é a escolha natural aqui, e os dois valores são visíveis dentro do código que ela mostra.
+- **Espere ver.** Uma ação de conversão com status "Unverified", mais o ID e o label anotados.
+- **Em caso de erro.** Os mesmos modos de falha dos Passos 1 e 2.
 
-**Step 7 - Install the detection snippet**
-- **Goal.** Make the site announce each submission as a dataLayer event.
-- **Do this.** Copy the matching `../assets/snippets/{tool}.js` file from this repo and paste it inside a `<script>` tag in the site's `<head>`, using the platform's custom code setting (for example WordPress header scripts, Webflow custom code, Framer custom code).
-- **Expect to see.** After a test submission, running `window.dataLayer.filter(e => e.event)` in the browser console shows the tool's event (for example `typeform_form_submitted`) exactly once.
-- **On error.** Nothing in the dataLayer means the snippet is not on the page carrying the form, or the wrong tool's snippet was used. The event firing twice means it was installed twice.
-- **Acuity only.** Acuity needs a second file. Paste `../assets/snippets/acuity-scheduling-field.html` into Acuity's Custom Conversion Tracking field (Integrations, then Custom Conversion Tracking) with the site's own address in `SITES`, or no booking ever reaches the page. Acuity runs that field for package and gift certificate purchases too, so count only events where `acuity_type` is `appointment`.
+**Passo 7 - Instale o snippet de detecção**
+- **Objetivo.** Fazer o site anunciar cada envio como um evento de dataLayer.
+- **Faça isto.** Copie o arquivo `../assets/snippets/{tool}.js` correspondente deste repositório e cole-o dentro de uma tag `<script>` no `<head>` do site, usando a configuração de código personalizado da plataforma (por exemplo scripts de cabeçalho do WordPress, código personalizado do Webflow, código personalizado do Framer).
+- **Espere ver.** Depois de um envio de teste, rodar `window.dataLayer.filter(e => e.event)` no console do navegador mostra o evento da ferramenta (por exemplo `typeform_form_submitted`) exatamente uma vez.
+- **Em caso de erro.** Nada no dataLayer significa que o snippet não está na página com o formulário, ou que foi usado o snippet da ferramenta errada. O evento disparando duas vezes significa que foi instalado duas vezes.
+- **Apenas Acuity.** O Acuity precisa de um segundo arquivo. Cole `../assets/snippets/acuity-scheduling-field.html` no campo Custom Conversion Tracking do Acuity (Integrations, depois Custom Conversion Tracking) com o endereço do próprio site em `SITES`, ou nenhum agendamento jamais chega à página. O Acuity executa esse campo também para compras de pacotes e vales-presente, então conte apenas eventos em que `acuity_type` é `appointment`.
 
-**Step 8 - Add the Google tag and the conversion listener**
-- **Goal.** Load Google's tag and fire a conversion whenever the detection event appears.
-- **Do this.** Paste this into the site's `<head>`, after the detection snippet is also in place. Replace `AW-XXXXXXXXX` with AW- plus the Conversion ID, `YYYYYYYYYYY` with the Conversion Label, and `TOOL_EVENT_NAME` with the canonical event from `../assets/gtm-recipes/event-map.json`.
+**Passo 8 - Adicione a Google tag e o listener de conversão**
+- **Objetivo.** Carregar a tag do Google e disparar uma conversão sempre que o evento de detecção aparecer.
+- **Faça isto.** Cole isto no `<head>` do site, depois que o snippet de detecção também estiver no lugar. Substitua `AW-XXXXXXXXX` por AW- mais o Conversion ID, `YYYYYYYYYYY` pelo Conversion Label e `TOOL_EVENT_NAME` pelo evento canônico de `../assets/gtm-recipes/event-map.json`.
 
 ```html
 <!-- Google tag (gtag.js) -->
@@ -100,7 +100,7 @@ End state, 3 pieces of code sit in the site's `<head>` via the platform's custom
   gtag('config', 'AW-XXXXXXXXX');
 </script>
 
-<!-- Conversion listener. Fires when the detection event is pushed -->
+<!-- Listener de conversão. Dispara quando o evento de detecção é enviado -->
 <script>
   (function () {
     window.dataLayer = window.dataLayer || [];
@@ -118,107 +118,107 @@ End state, 3 pieces of code sit in the site's `<head>` via the platform's custom
 </script>
 ```
 
-- **Expect to see.** On a test submission, the browser's Network tab shows a request to googleadservices.com or google.com containing `/pagead/conversion/` with the ID and label.
-- **On error.** No conversion request usually means a placeholder was left unreplaced (search the page source for XXXXXXXXX) or the event name does not match the canonical name exactly. A 400 style response often means the label is wrong.
+- **Espere ver.** Num envio de teste, a aba Network do navegador mostra uma requisição para googleadservices.com ou google.com contendo `/pagead/conversion/` com o ID e o label.
+- **Em caso de erro.** Nenhuma requisição de conversão geralmente significa que um placeholder ficou sem substituir (procure XXXXXXXXX no código-fonte da página) ou que o nome do evento não corresponde exatamente ao nome canônico. Uma resposta no estilo 400 geralmente significa que o label está errado.
 
-### Auto-tagging check (both paths)
+### Checagem do auto-tagging (ambos os caminhos)
 
-**Step 9 - Confirm auto-tagging is on**
-- **Goal.** Make sure every ad click carries a gclid, the click ID Google uses to match a conversion back to the ad. Without it, tagged conversions cannot be credited.
-- **Do this.** Ask the user to click the Admin icon in Google Ads, then Account settings, then the Auto-tagging section, and confirm the box "Tag the URL that people click through from my ad" is checked. If not, check it and click Save.
-- **Expect to see.** The box checked. Clicking one of their own ads lands on a URL containing `?gclid=`.
-- **On error.** If the box is on but landing URLs have no gclid, the site is stripping URL parameters through a redirect. See the click ID chain checks in Part B below and in `audit-playbook.md`.
+**Passo 9 - Confirme que o auto-tagging está ligado**
+- **Objetivo.** Garantir que todo clique em anúncio carregue um gclid, o click ID que o Google usa para casar uma conversão de volta com o anúncio. Sem ele, conversões com tag não podem ser creditadas.
+- **Faça isto.** Peça ao usuário que clique no ícone Admin no Google Ads, depois Account settings, depois a seção Auto-tagging, e confirme que a caixa "Tag the URL that people click through from my ad" está marcada. Se não estiver, marque-a e clique em Save.
+- **Espere ver.** A caixa marcada. Clicar em um dos próprios anúncios dele leva a uma URL contendo `?gclid=`.
+- **Em caso de erro.** Se a caixa está marcada mas as URLs de destino não têm gclid, o site está removendo parâmetros de URL por um redirecionamento. Veja as checagens da cadeia do click ID na Parte B abaixo e em `audit-playbook.md`.
 
 ### Enhanced conversions
 
-This setup records the conversion but does not send the lead's email with it. The free next step is browser-side: enable enhanced conversions on the conversion action and supply user-provided data in GTM (automatic detection, a CSS selector, or a dataLayer variable) or the Google tag. It rides the same blocker and cookie losses as the tag. Server-side paths (an uploader, a managed tool, or your own backend send) are the alternative where blockers or iframes keep the browser from seeing the email. See `server-side.md` if match quality matters to the account.
+Esta configuração registra a conversão, mas não envia junto o e-mail do lead. O próximo passo gratuito é do lado do navegador: ative as enhanced conversions na ação de conversão e forneça dados fornecidos pelo usuário no GTM (detecção automática, um seletor CSS ou uma variável de dataLayer) ou na Google tag. Ele sofre as mesmas perdas de bloqueadores e de cookies da tag. Caminhos server-side (um uploader, uma ferramenta gerenciada ou um envio do seu próprio back-end) são a alternativa onde bloqueadores ou iframes impedem o navegador de ver o e-mail. Veja `server-side.md` se a qualidade do match importa para a conta.
 
-### Verification
+### Verificação
 
-Observable checks only, in order:
+Apenas checagens observáveis, em ordem:
 
-1. **Tag Assistant.** Open tagassistant.google.com, connect to the site, submit a test, and confirm the Google Ads conversion tag fires on the detection event.
-2. **Status column.** In Goals, Conversions, Summary, the action shows "Unverified" at first. That is normal for up to 48 hours, occasionally 72. It should then move to "Recording conversions". "No recent conversions" after that still means the tag is healthy, just quiet.
-3. **Troubleshoot link.** Hovering a stuck "Unverified" or "Tag inactive" status shows a Troubleshoot link that launches Tag Assistant against the site. Use it before assuming the worst.
-4. **Real ad click test.** Website conversions only count after an ad click. A bare test submission proves the tag fires but will not appear as a conversion. Click a live ad, submit, then check the next day.
-5. **The 3 day rule.** Never judge a reporting window that ends less than 3 days ago. Conversions post against the click date and keep arriving late, so recent totals always grow retroactively.
-6. **Duplicate scan.** In the Summary table, confirm only 1 Primary conversion action exists for this real-world action. If a GA4 key event import for the same form also sits at Primary, demote one to Secondary or bidding counts every lead twice (details in Part B below).
-7. **Set expectations.** Even a perfect browser-side setup misses typically 10–30% (depending on audience) of conversions to ad blockers, Safari cookie limits, and cross-device journeys (clicked on a phone, converted on a laptop). That gap is environmental, not a bug. See `discrepancies.md`.
+1. **Tag Assistant.** Abra tagassistant.google.com, conecte-se ao site, envie um teste e confirme que a tag de conversão do Google Ads dispara no evento de detecção.
+2. **Coluna Status.** Em Goals, Conversions, Summary, a ação mostra "Unverified" no começo. Isso é normal por até 48 horas, ocasionalmente 72. Depois ela deve passar para "Recording conversions". "No recent conversions" depois disso ainda significa que a tag está saudável, só quieta.
+3. **Link Troubleshoot.** Passar o mouse sobre um status "Unverified" ou "Tag inactive" travado mostra um link Troubleshoot que lança o Tag Assistant contra o site. Use-o antes de presumir o pior.
+4. **Teste com clique real em anúncio.** Conversões de site só contam depois de um clique em anúncio. Um envio de teste solto prova que a tag dispara, mas não aparecerá como conversão. Clique em um anúncio no ar, envie e confira no dia seguinte.
+5. **A regra dos 3 dias.** Nunca julgue uma janela de relatório que terminou há menos de 3 dias. As conversões são lançadas contra a data do clique e continuam chegando atrasadas, então os totais recentes sempre crescem retroativamente.
+6. **Varredura de duplicatas.** Na tabela Summary, confirme que existe apenas 1 ação de conversão Primária para esta ação do mundo real. Se uma importação de key event do GA4 para o mesmo formulário também está como Primária, rebaixe uma para Secundária, ou os lances contam cada lead duas vezes (detalhes na Parte B abaixo).
+7. **Defina expectativas.** Mesmo uma configuração perfeita do lado do navegador perde tipicamente 10–30% (dependendo do público) das conversões para bloqueadores de anúncios, limites de cookie do Safari e jornadas entre dispositivos (clicou no celular, converteu no notebook). Essa diferença é ambiental, não um bug. Veja `discrepancies.md`.
 
-### Common failures
+### Falhas comuns
 
-For anything that goes wrong after setup (statuses stuck on Unverified, Tag inactive dates, double counting, consent mode killing conversions, gclid stripping), work through the failure catalog in Part B below.
+Para qualquer coisa que dê errado depois da configuração (status travado em Unverified, datas de Tag inactive, contagem em dobro, consent mode matando conversões, remoção do gclid), percorra o catálogo de falhas da Parte B abaixo.
 
-## Call conversions: setup from zero
+## Conversões por ligação: configuração do zero
 
-Guided setup for phone-led businesses running Google Ads. This covers picking the right call-conversion type and wiring Google's two native call paths (**Calls from ads** and **Website call conversions**). Form and booking setup lives in Part A above; offline CRM and call-log uploads live in Part B Category G and `server-side.md`.
+Configuração guiada para negócios que vivem de telefone e rodam Google Ads. Cobre a escolha do tipo certo de conversão por ligação e a ligação dos dois caminhos nativos de chamadas do Google (**Calls from ads** e **Website call conversions**). A configuração de formulários e agendamentos está na Parte A acima; os uploads offline de CRM e de registro de chamadas estão na Categoria G da Parte B e em `server-side.md`.
 
-### Choose the right call-conversion path
+### Escolha o caminho certo de conversão por ligação
 
-Phone-led businesses have five distinct options. Pick on what you actually want Google Ads to optimize toward, and be explicit about what each one measures:
+Negócios que vivem de telefone têm cinco opções distintas. Escolha pelo que você realmente quer que o Google Ads otimize e seja explícito sobre o que cada uma mede:
 
-| Option | What it counts | Cost & scope | When to use it |
+| Opção | O que conta | Custo e escopo | Quando usar |
 |---|---|---|---|
-| **`tel:` click (`phone_click`)** | Taps or clicks on `tel:` links on the site | Free, browser-side, works in every country | Baseline when forwarding numbers or call trackers are not available, or as a **Secondary** intent signal. **Not answered-call tracking** |
-| **Calls from ads** (Google forwarding number on ad assets) | Calls placed directly from call assets, location assets, or call ads that meet a minimum call length | Free in Google Ads (eligible countries only); Google Ads traffic only | Always enable when running call or location assets so SERP calls are measured alongside site calls |
-| **Website call conversions** (Google number swap) | Calls to a dynamically swapped Google forwarding number after a Google ad click that meet a minimum call length | Free in Google Ads (eligible countries only); Google Ads traffic only; plain-text numbers only | Default free answered-call path for Google-Ads-only local businesses on an eligible site |
-| **Third-party call tracker** (CallRail, CallTrackingMetrics, Invoca, WhatConverts) | Answered calls, recordings, call duration, and qualification across Google Ads, Meta, organic, and direct via dynamic number insertion (DNI) | Paid monthly plan plus number/minute usage | When attribution across non-Google channels, call recordings, IVR/whisper, or regions without Google forwarding numbers matter |
-| **Offline import of answered or booked calls** | Qualified calls, booked jobs, or closed deals pushed back from a CRM or call log | $0 via Google Data Manager API (or paid sync tools in `server-side.md`); needs `gclid` or normalized lead phone/email capture. Google's own **Calls via uploads** import matches on caller number and call start time instead (needs Google forwarding numbers, no gclid) and isn't available in the **Phone call lead** category | When bidding should optimize on booked/qualified calls rather than every 60-second ring, or when pairing with a third-party tracker |
+| **Clique em `tel:` (`phone_click`)** | Toques ou cliques em links `tel:` no site | Grátis, do lado do navegador, funciona em todo país | Linha de base quando números de encaminhamento ou rastreadores de chamadas não estão disponíveis, ou como sinal de intenção **Secundário**. **Não é rastreamento de chamadas atendidas** |
+| **Calls from ads** (número de encaminhamento do Google nos assets de anúncio) | Ligações feitas diretamente de assets de chamada, assets de local ou anúncios de chamada que atendem a uma duração mínima | Grátis no Google Ads (apenas países elegíveis); apenas tráfego do Google Ads | Ative sempre ao rodar assets de chamada ou de local, para que as ligações a partir da SERP sejam medidas junto com as do site |
+| **Website call conversions** (troca de número do Google) | Ligações para um número de encaminhamento do Google trocado dinamicamente após um clique em anúncio do Google que atendem a uma duração mínima | Grátis no Google Ads (apenas países elegíveis); apenas tráfego do Google Ads; apenas números em texto simples | Caminho gratuito padrão de chamadas atendidas para negócios locais só de Google Ads em um site elegível |
+| **Rastreador de chamadas de terceiros** (CallRail, CallTrackingMetrics, Invoca, WhatConverts) | Chamadas atendidas, gravações, duração da chamada e qualificação em Google Ads, Meta, orgânico e direto, via inserção dinâmica de número (DNI) | Plano mensal pago mais uso de número/minutos | Quando importam a atribuição entre canais que não são do Google, gravações de chamadas, IVR/whisper, ou regiões sem números de encaminhamento do Google |
+| **Importação offline de chamadas atendidas ou agendadas** | Chamadas qualificadas, serviços agendados ou negócios fechados enviados de volta de um CRM ou de um registro de chamadas | US$ 0 pela Data Manager API do Google (ou ferramentas de sincronização pagas em `server-side.md`); precisa de `gclid` ou de captura normalizada do telefone/e-mail do lead. O **Calls via uploads** do próprio Google casa pelo número de quem ligou e pelo horário de início da chamada (precisa de números de encaminhamento do Google, sem gclid) e não está disponível na categoria **Phone call lead** | Quando os lances devem otimizar chamadas agendadas/qualificadas em vez de cada toque de 60 segundos, ou ao combinar com um rastreador de terceiros |
 
-**Rules for `../assets/snippets/phone-click.js` (the `tel:` click detector):**
-- `phone-click.js` measures **call intent** (someone tapped or clicked a `tel:` link), not an answered call. On desktop especially, many clicks never dial; on mobile, visitors can tap and cancel.
-- Use `phone-click.js` via `../assets/gtm-recipes/README.md` (`build_recipe.py --tool phone-click --send google-ads --conversion-id {id} --conversion-label {label}`) or Part A's Path A/B flow when no forwarding-number or call-tracker path is available, and state clearly to the user that it counts intent rather than answered calls. (Note the PII rule in `../assets/snippets/README.md`: drop `phone_number` and `link_text` from the push if the page shows visitor-specific rep numbers.)
-- **Replace or demote it when real call tracking goes live.** As soon as Website call conversions, a third-party tracker, or offline call imports are active for the same phone number, remove the `tel:` click action or demote it to **Secondary** so Smart Bidding does not count one caller twice (once for the tap and once for the call).
-- **Layer Calls from ads with Website call conversions.** They cover different surfaces (dialing from the ad vs. dialing on the website) and do not overlap.
+**Regras para `../assets/snippets/phone-click.js` (o detector de cliques em `tel:`):**
+- O `phone-click.js` mede **intenção de ligar** (alguém tocou ou clicou em um link `tel:`), não uma chamada atendida. No desktop especialmente, muitos cliques nunca discam; no celular, os visitantes podem tocar e cancelar.
+- Use o `phone-click.js` via `../assets/gtm-recipes/README.md` (`build_recipe.py --tool phone-click --send google-ads --conversion-id {id} --conversion-label {label}`) ou o fluxo Caminho A/B da Parte A quando não houver caminho de número de encaminhamento ou rastreador de chamadas, e diga claramente ao usuário que ele conta intenção, não chamadas atendidas. (Observe a regra de PII em `../assets/snippets/README.md`: retire `phone_number` e `link_text` do push se a página mostra números de atendente específicos por visitante.)
+- **Substitua-o ou rebaixe-o quando o rastreamento real de chamadas entrar no ar.** Assim que Website call conversions, um rastreador de terceiros ou importações offline de chamadas estiverem ativos para o mesmo número de telefone, remova a ação de clique em `tel:` ou rebaixe-a para **Secundária**, para que o Smart Bidding não conte uma mesma pessoa duas vezes (uma pelo toque e outra pela chamada).
+- **Combine Calls from ads com Website call conversions.** Elas cobrem superfícies diferentes (ligar a partir do anúncio vs. ligar no site) e não se sobrepõem.
 
-### Before you start (call conversions)
+### Antes de começar (conversões por ligação)
 
-Do a duplicate and conflict pre-check before touching tags:
-1. Check the page source and GTM container for existing `AW-` tags, `phone_conversion_number` snippets, GTM "Google Ads Calls from Website Conversion" tags, and any third-party DNI script (CallRail, CallTrackingMetrics, Invoca, WhatConverts, etc.). Never run two number-swap scripts on the same displayed phone number.
-2. Check **Goals > Conversions > Summary** for existing Phone calls actions or a Primary `tel:` click action so you do not create a duplicate Primary goal.
-3. Confirm the business is in a country where Google forwarding numbers are available, and collect the exact phone number text as displayed on the site (header, footer, hero, and contact page).
+Faça uma pré-checagem de duplicatas e conflitos antes de mexer nas tags:
+1. Confira o código-fonte da página e o contêiner do GTM em busca de tags `AW-` existentes, snippets `phone_conversion_number`, tags "Google Ads Calls from Website Conversion" do GTM e qualquer script de DNI de terceiros (CallRail, CallTrackingMetrics, Invoca, WhatConverts etc.). Nunca rode dois scripts de troca de número sobre o mesmo telefone exibido.
+2. Confira **Goals > Conversions > Summary** em busca de ações de Phone calls existentes ou de uma ação Primária de clique em `tel:`, para não criar uma meta Primária duplicada.
+3. Confirme que o negócio está em um país onde existem números de encaminhamento do Google e colete o texto exato do número de telefone como exibido no site (cabeçalho, rodapé, hero e página de contato).
 
-### Path 1: Calls from ads (ad-level call and location assets)
+### Caminho 1: Calls from ads (assets de chamada e de local no nível do anúncio)
 
-End state: account-level Call reporting is on, and a single Primary "Calls from ads" action filters out short wrong-number hangups. No website code is needed.
+Estado final: o Call reporting no nível da conta está ligado, e uma única ação Primária "Calls from ads" filtra desligamentos curtos por número errado. Nenhum código no site é necessário.
 
-**Step 1 - Enable account-level Call reporting**
-- **Goal.** Let Google Ads assign Google forwarding numbers to call assets, location assets, and call ads so it can measure call duration.
-- **Do this.** Ask the user to sign in to Google Ads, click the **Admin** icon, open **Account settings**, expand **Call reporting**, set it to **On**, and click **Save**. Have them confirm that **Call reporting** stays **On** and note their business country.
-- **Expect to see.** Call reporting shows as **On** in Account settings.
-- **On error.** If Call reporting is unavailable or Google forwarding numbers are not supported in the target country, Google cannot track call duration from ads. Use `phone-click.js` for site `tel:` intent, a third-party call tracker, or offline call imports instead.
+**Passo 1 - Ative o Call reporting no nível da conta**
+- **Objetivo.** Deixar o Google Ads atribuir números de encaminhamento do Google a assets de chamada, assets de local e anúncios de chamada para poder medir a duração da chamada.
+- **Faça isto.** Peça ao usuário que entre no Google Ads, clique no ícone **Admin**, abra **Account settings**, expanda **Call reporting**, defina como **On** e clique em **Save**. Peça que confirme que o **Call reporting** continua **On** e anote o país do negócio.
+- **Espere ver.** O Call reporting aparece como **On** em Account settings.
+- **Em caso de erro.** Se o Call reporting não estiver disponível ou os números de encaminhamento do Google não forem suportados no país de destino, o Google não consegue rastrear a duração das chamadas vindas dos anúncios. Use o `phone-click.js` para a intenção de `tel:` no site, um rastreador de chamadas de terceiros ou importações offline de chamadas.
 
-**Step 2 - Create or verify the Calls from ads conversion action**
-- **Goal.** Have one enabled conversion action measuring calls from ads with an appropriate minimum duration.
-- **Do this.** Ask the user to open **Goals** > **Conversions** > **Summary**. First check whether an active "Calls from ads" action already exists. If not, click **+ Create conversion action**, choose **Conversions from phone calls**, pick a category, click **+ Create conversion**, and choose **Calls from ads**. Set category to **Phone call lead** (or **Contact**), name it clearly (for example `Calls from ads (60s+)`), set **Count** to **One**, set **Call length** to the minimum seconds that qualify a real inquiry (default **60** seconds; shorten to 30s only if quick bookings finish faster, or raise to 90-120s for noisy categories), set **Primary** if bidding should optimize on calls, and save. Have the user report back the action's **Status**, **Primary/Secondary** setting, and **Call length**.
-- **Expect to see.** The action appears in Summary as Enabled (no website tag setup step is shown for Calls from ads).
-- **On error.** If a default Calls from ads action already exists, edit its settings rather than creating a second one. Confirm campaigns with call or location assets include this conversion goal (not a custom goal excluding it).
+**Passo 2 - Crie ou verifique a ação de conversão Calls from ads**
+- **Objetivo.** Ter uma ação de conversão ativa medindo as chamadas dos anúncios com uma duração mínima adequada.
+- **Faça isto.** Peça ao usuário que abra **Goals** > **Conversions** > **Summary**. Primeiro verifique se já existe uma ação "Calls from ads" ativa. Se não, clique em **+ Create conversion action**, escolha **Conversions from phone calls**, escolha uma categoria, clique em **+ Create conversion** e escolha **Calls from ads**. Defina a categoria como **Phone call lead** (ou **Contact**), dê um nome claro (por exemplo `Calls from ads (60s+)`), defina **Count** como **One**, defina **Call length** como o mínimo de segundos que qualifica uma consulta real (padrão **60** segundos; reduza para 30 s só se agendamentos rápidos terminam antes, ou suba para 90-120 s em categorias ruidosas), defina **Primary** se os lances devem otimizar por chamadas e salve. Peça ao usuário que reporte de volta o **Status**, a configuração **Primary/Secondary** e o **Call length** da ação.
+- **Espere ver.** A ação aparece em Summary como Enabled (nenhum passo de configuração de tag do site é mostrado para Calls from ads).
+- **Em caso de erro.** Se já existir uma ação padrão Calls from ads, edite as configurações dela em vez de criar uma segunda. Confirme que as campanhas com assets de chamada ou de local incluem esta meta de conversão (e não uma meta personalizada que a exclua).
 
-### Path 2: Website call conversions (number swap on the site)
+### Caminho 2: Website call conversions (troca de número no site)
 
-End state: visitors arriving from a Google Ad see a dynamically swapped Google forwarding number on the site, and calls meeting the minimum duration record in Google Ads. The user does Step 1 in Google Ads and reports 3 values back (Conversion ID, Conversion Label, exact displayed phone number); the agent or user does Step 2 and Step 3.
+Estado final: os visitantes que chegam de um anúncio do Google veem no site um número de encaminhamento do Google trocado dinamicamente, e as chamadas que atendem à duração mínima são registradas no Google Ads. O usuário faz o Passo 1 no Google Ads e reporta 3 valores de volta (Conversion ID, Conversion Label, número de telefone exatamente como exibido); o agente ou o usuário faz o Passo 2 e o Passo 3.
 
-**Step 1 - Create the Website call conversion action in Google Ads**
-- **Goal.** Create the conversion action and collect the Conversion ID, Conversion Label, and exact displayed phone number.
-- **Do this.** Confirm **Call reporting** is **On** (Path 1, Step 1). Then ask the user to go to **Goals** > **Conversions** > **Summary**, click **+ Create conversion action**, choose **Conversions from phone calls**, pick a category, click **+ Create conversion**, choose **Calls from website visits**, and select **Someone calls a number shown on my website**. This action also needs a **call asset** linked at account, campaign, or ad group level. Set category (**Phone call lead** or **Contact**), name (for example `Website calls (60s+)`), **Count** to **One**, **Call length** (default **60** seconds), and enter the **Phone number** and **Destination number** matching the business number on the site. Save, scroll to **Tag setup**, open **Use Google Tag Manager** (or **Install the tag yourself**), and report back:
-  1. **Conversion ID** (digits after `AW-`)
+**Passo 1 - Crie a ação de conversão Website call no Google Ads**
+- **Objetivo.** Criar a ação de conversão e coletar o Conversion ID, o Conversion Label e o número de telefone exato exibido.
+- **Faça isto.** Confirme que o **Call reporting** está **On** (Caminho 1, Passo 1). Depois peça ao usuário que vá a **Goals** > **Conversions** > **Summary**, clique em **+ Create conversion action**, escolha **Conversions from phone calls**, escolha uma categoria, clique em **+ Create conversion**, escolha **Calls from website visits** e selecione **Someone calls a number shown on my website**. Esta ação também precisa de um **call asset** vinculado no nível da conta, da campanha ou do grupo de anúncios. Defina a categoria (**Phone call lead** ou **Contact**), o nome (por exemplo `Website calls (60s+)`), **Count** como **One**, **Call length** (padrão **60** segundos) e informe o **Phone number** e o **Destination number** correspondentes ao número do negócio no site. Salve, role até **Tag setup**, abra **Use Google Tag Manager** (ou **Install the tag yourself**) e reporte de volta:
+  1. **Conversion ID** (dígitos depois de `AW-`)
   2. **Conversion Label**
-  3. Exact **displayed phone number string** on the site (formatting, spaces, parentheses, hyphens)
-- **Expect to see.** The new action sits in Summary with status **Unverified** until the tag runs on the site.
-- **On error.** If **Calls from website visits** cannot use a forwarding number, check that Call reporting is On and the country is supported. The default tag tracks **one number per page**. If a page shows several numbers (per branch or location), install the tag yourself with one config per number; `phone_conversion_css_class` only marks which elements show a number, it doesn't add numbers.
+  3. A **string exata do número de telefone exibido** no site (formatação, espaços, parênteses, hífens)
+- **Espere ver.** A nova ação fica em Summary com o status **Unverified** até que a tag rode no site.
+- **Em caso de erro.** Se **Calls from website visits** não puder usar um número de encaminhamento, confira se o Call reporting está On e se o país é suportado. A tag padrão rastreia **um número por página**. Se uma página mostra vários números (por filial ou local), instale a tag você mesmo com uma configuração por número; `phone_conversion_css_class` apenas marca quais elementos mostram um número, não adiciona números.
 
-**Step 2 - Install the website number-swap tag**
+**Passo 2 - Instale a tag de troca de número no site**
 
-Pick GTM if the site already runs a `GTM-` container, or `gtag.js` if it does not. Never install both. Make sure auto-tagging is **On** (Step 9 in Part A above) in either path, because Google only swaps the number when it detects an ad click (`gclid` / `_gcl_aw`).
+Escolha o GTM se o site já roda um contêiner `GTM-`, ou o `gtag.js` se não roda. Nunca instale os dois. Garanta que o auto-tagging esteja **On** (Passo 9 na Parte A acima) em qualquer caminho, porque o Google só troca o número quando detecta um clique em anúncio (`gclid` / `_gcl_aw`).
 
-*Option A, with Google Tag Manager:*
-- **Goal.** Fire Google's number-swap tag alongside Conversion Linker without pasting raw scripts into the site.
-- **Do this.** In GTM, create a **Google Ads Calls from Website Conversion** tag. Fill **Displayed Phone Number to Replace** with the exact string visible on the page in national format without a leading `+` (character-for-character, including spaces, brackets, or hyphens, or use the CSS selector option if formatting varies across locations), **Conversion ID**, and **Conversion Label**. Set the trigger to **All Pages** (or every page displaying the number). Confirm a **Conversion Linker** tag is present and firing on **All Pages**. Preview in Tag Assistant, then **Submit** and **Publish**.
-- **Expect to see.** Tag Assistant shows both **Conversion Linker** and **Google Ads Calls from Website Conversion** firing on page load.
+*Opção A, com Google Tag Manager:*
+- **Objetivo.** Disparar a tag de troca de número do Google junto com o Conversion Linker sem colar scripts brutos no site.
+- **Faça isto.** No GTM, crie uma tag **Google Ads Calls from Website Conversion**. Preencha **Displayed Phone Number to Replace** com a string exata visível na página, em formato nacional e sem `+` à frente (caractere por caractere, incluindo espaços, colchetes ou hífens, ou use a opção de seletor CSS se a formatação varia entre locais), o **Conversion ID** e o **Conversion Label**. Defina o gatilho como **All Pages** (ou todas as páginas que exibem o número). Confirme que uma tag **Conversion Linker** está presente e disparando em **All Pages**. Faça o Preview no Tag Assistant, depois **Submit** e **Publish**.
+- **Espere ver.** O Tag Assistant mostra tanto o **Conversion Linker** quanto o **Google Ads Calls from Website Conversion** disparando no carregamento da página.
 
-*Option B, without Google Tag Manager (`gtag.js`):*
-- **Goal.** Load the Google tag once and attach the `phone_conversion_number` config in `<head>`.
-- **Do this.** Ensure the base Google tag (`gtag.js` for `AW-XXXXXXXXX`) is present in `<head>` once (if Part A Path B already installed it, do not paste a second base script), then add the phone config snippet right after `gtag('config', 'AW-XXXXXXXXX');`:
+*Opção B, sem Google Tag Manager (`gtag.js`):*
+- **Objetivo.** Carregar a Google tag uma vez e anexar a configuração `phone_conversion_number` no `<head>`.
+- **Faça isto.** Garanta que a Google tag base (`gtag.js` para `AW-XXXXXXXXX`) esteja presente no `<head>` uma única vez (se o Caminho B da Parte A já a instalou, não cole um segundo script base), depois adicione o snippet de configuração do telefone logo após `gtag('config', 'AW-XXXXXXXXX');`:
 
 ```html
 <script>
@@ -228,77 +228,67 @@ Pick GTM if the site already runs a `GTM-` container, or `gtag.js` if it does no
 </script>
 ```
 
-Replace `AW-XXXXXXXXX` with `AW-` plus the Conversion ID, `YYYYYYYYYYY` with the Conversion Label, and `'1-650-555-5555'` with the exact phone string displayed in the page HTML (or supply `'phone_conversion_css_class'` if multiple formats share a class).
-- **Expect to see.** The phone number in the page HTML is plain continuous text (the default snippet swaps only the visible text; on mobile click-to-call links, also update the `tel:` href with a `phone_conversion_callback`, per Google's example, or taps dial the business number and the call isn't counted) and matches `'phone_conversion_number'` exactly.
-- **On error.** Do not combine this tag with a third-party DNI script (CallRail, CallTrackingMetrics, Invoca, WhatConverts) on the same phone number. Pick one swap owner; if a third-party tracker owns the swap, use offline call imports instead (Category G and `server-side.md`).
+Substitua `AW-XXXXXXXXX` por `AW-` mais o Conversion ID, `YYYYYYYYYYY` pelo Conversion Label e `'1-650-555-5555'` pela string exata do telefone exibida no HTML da página (ou informe `'phone_conversion_css_class'` se vários formatos compartilham uma classe).
+- **Espere ver.** O número de telefone no HTML da página é texto simples contínuo (o snippet padrão troca apenas o texto visível; em links de clique para ligar no celular, atualize também o href `tel:` com um `phone_conversion_callback`, conforme o exemplo do Google, ou os toques discarão o número do negócio e a chamada não será contada) e corresponde exatamente a `'phone_conversion_number'`.
+- **Em caso de erro.** Não combine esta tag com um script de DNI de terceiros (CallRail, CallTrackingMetrics, Invoca, WhatConverts) no mesmo número de telefone. Escolha um único responsável pela troca; se um rastreador de terceiros é o dono da troca, use importações offline de chamadas (Categoria G e `server-side.md`).
 
-**Step 3 - Verify the swap and conversion arrival**
-- **Goal.** Prove the swap works in the browser without wasting ad spend, then confirm live arrival in Google Ads.
-- **Do this.**
-  1. **Run the `#google-wcc-debug` Force test.** Open the live page with `#google-wcc-debug` appended to the URL (for example `https://example.com/contact#google-wcc-debug`) in an incognito window with ad blockers off. A small Google debug box appears in the bottom-left corner; click **Force** and verify that every instance of the phone number on the page (header, footer, body, mobile sticky bar) swaps to a Google test placeholder (such as `(999) 999-9999` or `999-999-9999`).
-  2. **Check Tag Assistant.** Connect `tagassistant.google.com` and confirm the Website Call Conversion tag / `gtag('config', 'AW-.../...')` and Conversion Linker both executed.
-  3. **Verify live account status and lag.** Real Google forwarding numbers only appear on genuine ad-click visits (not direct visits), and conversions only record when calls pass the minimum call length. In **Goals > Conversions > Summary**, expect **Unverified** to move to **No recent conversions** or **Recording conversions** within 48 hours of tagged ad traffic, and apply the 3-day reporting lag rule before judging totals.
-  4. **Confirm no double counting.** Verify any `tel:` click action (`phone_click`) for the same number is removed or set to **Secondary**.
-- **Expect to see.** Clicking **Force** in `#google-wcc-debug` updates the displayed number across the page. Check each click-to-call link's href too, not only its text.
-- **On error.** If **Force** leaves the number unchanged, check Category H below (image/SVG numbers, split HTML tags, format mismatches, caching/CSP, or a third-party call tracker overwriting the DOM).
+**Passo 3 - Verifique a troca e a chegada da conversão**
+- **Objetivo.** Provar que a troca funciona no navegador sem desperdiçar verba de anúncios, e depois confirmar a chegada ao vivo no Google Ads.
+- **Faça isto.**
+  1. **Rode o teste Force com `#google-wcc-debug`.** Abra a página no ar com `#google-wcc-debug` anexado à URL (por exemplo `https://example.com/contact#google-wcc-debug`) numa janela anônima com bloqueadores de anúncios desligados. Uma pequena caixa de depuração do Google aparece no canto inferior esquerdo; clique em **Force** e verifique se toda ocorrência do número de telefone na página (cabeçalho, rodapé, corpo, barra fixa mobile) é trocada por um placeholder de teste do Google (como `(999) 999-9999` ou `999-999-9999`).
+  2. **Confira o Tag Assistant.** Conecte `tagassistant.google.com` e confirme que a tag Website Call Conversion / `gtag('config', 'AW-.../...')` e o Conversion Linker foram ambos executados.
+  3. **Verifique o status da conta ao vivo e o atraso.** Números de encaminhamento reais do Google só aparecem em visitas genuínas vindas de cliques em anúncio (não em visitas diretas), e as conversões só são registradas quando as chamadas passam da duração mínima. Em **Goals > Conversions > Summary**, espere que **Unverified** passe para **No recent conversions** ou **Recording conversions** em até 48 horas de tráfego de anúncios com tag, e aplique a regra do atraso de relatório de 3 dias antes de julgar os totais.
+  4. **Confirme que não há contagem em dobro.** Verifique se qualquer ação de clique em `tel:` (`phone_click`) para o mesmo número foi removida ou definida como **Secondary**.
+- **Espere ver.** Clicar em **Force** no `#google-wcc-debug` atualiza o número exibido em toda a página. Confira também o href de cada link de clique para ligar, não só o texto.
+- **Em caso de erro.** Se **Force** deixa o número inalterado, confira a Categoria H abaixo (números em imagem/SVG, tags HTML divididas, divergências de formato, cache/CSP ou um rastreador de chamadas de terceiros sobrescrevendo o DOM).
 
-## Part B: diagnostic reference
+## Parte B: referência de diagnóstico
 
-Compiled August 2026 from Google Ads Help documentation, practitioner blogs (Analytics Mania, Adalysis, Adnan Agic, PPC Land, Cometly, TagFly, Elevar, ConversionTracking.io), and community threads.
+Compilado em agosto de 2026 a partir da documentação de ajuda do Google Ads, blogs de praticantes (Analytics Mania, Adalysis, Adnan Agic, PPC Land, Cometly, TagFly, Elevar, ConversionTracking.io) e threads de comunidade.
 
-**Fix assets.** From-zero setup steps are in Part A above. Missing or wrong triggers are usually fixed by this skill's tested assets: `../assets/snippets/`, `../assets/gtm-recipes/`, merged and ID-injected by `../scripts/build_recipe.py`.
+**Assets de correção.** Os passos de configuração do zero estão na Parte A acima. Gatilhos ausentes ou errados geralmente são corrigidos pelos assets testados desta skill: `../assets/snippets/`, `../assets/gtm-recipes/`, mesclados e com IDs injetados por `../scripts/build_recipe.py`.
 
-### Part B.1: Diagnostic Surfaces (check these first, in this order)
+### Parte B.1: Superfícies de diagnóstico (confira estas primeiro, nesta ordem)
 
-### 1.1 Conversion action status - Goals > Conversions > Summary
+### 1.1 Status da ação de conversão - Goals > Conversions > Summary
 
-The "Status" column per conversion action is the single highest-value diagnostic signal:
+A coluna "Status" por ação de conversão é o sinal de diagnóstico de maior valor:
 
-| Status | Meaning | Implication |
+| Status | Significado | Implicação |
 |---|---|---|
-| **Unverified** | Google has never seen the tag fire for this action. Normal for a few hours (up to 48h) after setup; if it persists for days, the tag was never installed, has the wrong ID/label, or fires on a page nobody visits | Broken setup - tag never fired once |
-| **Recording conversions** | Tag seen and conversions recorded in last 7 days | Healthy |
-| **No recent conversions** | Tag IS detected, but zero conversions in last 7 days | Tag works; either no conversions actually happened, low volume, or the event snippet page is unreachable. Not necessarily broken |
-| **Tag inactive** / **Inactive** | Google no longer sees the tag AND no conversions in 7 days. UI shows last-detected date and last-conversion date | Tag was removed/broken on a specific date - correlate with site redesigns, GTM publishes, plugin updates |
-| **Needs attention** | Active but has errors (commonly enhanced-conversions data problems) | Partially working; open Diagnostics |
-| **Removed** | Conversion action deleted/disabled in the account | Re-enable the action |
+| **Unverified** | O Google nunca viu a tag disparar para esta ação. Normal por algumas horas (até 48 h) após a configuração; se persistir por dias, a tag nunca foi instalada, tem o ID/label errado ou dispara em uma página que ninguém visita | Configuração quebrada: a tag nunca disparou nem uma vez |
+| **Recording conversions** | Tag vista e conversões registradas nos últimos 7 dias | Saudável |
+| **No recent conversions** | A tag FOI detectada, mas zero conversões nos últimos 7 dias | A tag funciona; ou não houve conversões de fato, ou o volume é baixo, ou a página do event snippet está inacessível. Não necessariamente quebrado |
+| **Tag inactive** / **Inactive** | O Google não vê mais a tag E não há conversões em 7 dias. A UI mostra a data da última detecção e a da última conversão | A tag foi removida/quebrada em uma data específica: correlacione com redesenhos do site, publicações no GTM, atualizações de plugin |
+| **Needs attention** | Ativa, mas com erros (comumente problemas de dados de enhanced conversions) | Parcialmente funcionando; abra Diagnostics |
+| **Removed** | Ação de conversão excluída/desativada na conta | Reative a ação |
 
-**Three more statuses the table above misses.** Harvested from Google's own status
-documentation, and each means something different from the four above:
+**Mais três status que a tabela acima não traz.** Colhidos da própria documentação de status do Google, e cada um significa algo diferente dos quatro acima:
 
-- **Misconfigured.** Conversions have stopped recording *entirely* because of a setup error
-  or a broken tag. This is the most urgent status there is and it is not the same as
-  Unverified: Unverified means never seen, Misconfigured means it worked and now does not.
-- **Awaiting conversions.** No conversions in 7 days, expected when the action was created
-  under 48 hours ago, the campaigns are paused, or traffic is too low to produce one. Do not
-  diagnose a tag problem from this without first checking whether campaigns are even running.
-- **Removed (deleted or archived).** Distinct from the disabled "Removed" row above: the action
-  was manually deleted or archived. Nothing is broken; someone did this on purpose, possibly a
-  previous agency. Ask before recreating it.
+- **Misconfigured.** As conversões pararam de ser registradas *por completo* por causa de um erro de configuração ou de uma tag quebrada. É o status mais urgente que existe e não é o mesmo que Unverified: Unverified significa nunca vista, Misconfigured significa que funcionava e agora não funciona.
+- **Awaiting conversions.** Nenhuma conversão em 7 dias, esperado quando a ação foi criada há menos de 48 horas, as campanhas estão pausadas ou o tráfego é baixo demais para produzir uma. Não diagnostique um problema de tag a partir disto sem antes checar se as campanhas sequer estão rodando.
+- **Removed (deleted or archived).** Distinto da linha "Removed" desativada acima: a ação foi excluída ou arquivada manualmente. Nada está quebrado; alguém fez isso de propósito, possivelmente uma agência anterior. Pergunte antes de recriá-la.
 
-Separately, Tag Diagnostics grades tags **excellent / good / needs attention / urgent**, and
-there are three distinct enhanced-conversions diagnostic reports (web tag, web API, and
-leads). A user saying "diagnostics says there's a problem" could mean any of them, so ask
-which screen they are looking at before interpreting it.
+Separadamente, o Tag Diagnostics classifica as tags como **excellent / good / needs attention / urgent**, e existem três relatórios de diagnóstico distintos de enhanced conversions (web tag, web API e leads). Um usuário dizendo "o diagnóstico diz que há um problema" pode estar se referindo a qualquer um deles, então pergunte a qual tela ele está olhando antes de interpretá-la.
 
-The **last detected date** on Tag inactive dates the breakage - ask "what changed on the site/GTM/plugins on that date?"
+A **data da última detecção** em Tag inactive data a quebra: pergunte "o que mudou no site/GTM/plugins nessa data?"
 
-### 1.2 Built-in Troubleshoot flow / Tag Assistant
-Hovering an "Unverified"/"Tag inactive"/"Needs attention" status shows a **Troubleshoot** link that launches Google Tag Assistant (tagassistant.google.com).
+### 1.2 Fluxo Troubleshoot embutido / Tag Assistant
+Passar o mouse sobre um status "Unverified"/"Tag inactive"/"Needs attention" mostra um link **Troubleshoot** que lança o Google Tag Assistant (tagassistant.google.com).
 
-### 1.3 Diagnostics tab (enhanced conversions)
-Goals > Summary > Diagnostics: grades Excellent / Good / Needs attention / No recent data / Urgent, plus alerts (missing user_data fields, formatting errors, low match rate).
+### 1.3 Aba Diagnostics (enhanced conversions)
+Goals > Summary > Diagnostics: classifica como Excellent / Good / Needs attention / No recent data / Urgent, mais alertas (campos de user_data ausentes, erros de formatação, taxa de match baixa).
 
-### 1.4 Auto-tagging setting
-Admin > Account settings > Auto-tagging - must be ON for gclid attribution and any offline/CRM import.
+### 1.4 Configuração de auto-tagging
+Admin > Account settings > Auto-tagging: precisa estar ON para a atribuição por gclid e para qualquer importação offline/CRM.
 
-### 1.5 Other account-level surfaces
-- "Maintain your Google tag" - surfaces "Website redirects are losing click data" warning
-- Conversion action settings: count (One/Every), click-through window (default 30d), attribution model, Primary/Secondary
-- Segment > Conversions > Conversion action on campaign tables - reveals WHICH action generated the numbers (catches double counting)
-- "by conv. time" columns - conversions are otherwise reported against click date, not conversion date
+### 1.5 Outras superfícies no nível da conta
+- "Maintain your Google tag": mostra o aviso "Website redirects are losing click data"
+- Configurações da ação de conversão: contagem (One/Every), janela de clique (padrão 30 d), modelo de atribuição, Primary/Secondary
+- Segment > Conversions > Conversion action nas tabelas de campanha: revela QUAL ação gerou os números (pega a contagem em dobro)
+- Colunas "by conv. time": as conversões são, de outra forma, reportadas pela data do clique, não pela data da conversão
 
-### Part B.2: Tag anatomy
+### Parte B.2: Anatomia das tags
 
 ### 2.1 Google tag (gtag.js)
 ```html
@@ -310,106 +300,106 @@ Admin > Account settings > Auto-tagging - must be ON for gclid attribution and a
   gtag('config', 'AW-XXXXXXXXXX');
 </script>
 ```
-IDs: `AW-` Google Ads, `G-` GA4, `GTM-` container, `DC-` Floodlight. A page with only `G-`/`GTM-` can still work if Ads conversions run through GTM - check container contents before declaring missing.
+IDs: `AW-` Google Ads, `G-` GA4, `GTM-` contêiner, `DC-` Floodlight. Uma página só com `G-`/`GTM-` ainda pode funcionar se as conversões do Ads rodam pelo GTM: confira o conteúdo do contêiner antes de declarar ausente.
 
 ### 2.2 Event snippet
 ```html
 gtag('event', 'conversion', {'send_to': 'AW-XXXXXXXXXX/AbCdEfGhIj0123456789', 'value': 0.0, 'currency': 'USD'});
 ```
-`send_to` = `AW-CONVERSION_ID/CONVERSION_LABEL`. Google offers "page load" (thank-you page) or "click" (`gtag_report_conversion(url)`) variants.
+`send_to` = `AW-CONVERSION_ID/CONVERSION_LABEL`. O Google oferece as variantes "page load" (página de agradecimento) ou "click" (`gtag_report_conversion(url)`).
 
-### 2.3 GTM pattern
-`GTM-XXXXXXX` snippet in head + noscript iframe. Inside: a Google Ads Conversion Tracking tag (ID + Label) plus a Conversion Linker tag on All Pages.
+### 2.3 Padrão do GTM
+Snippet `GTM-XXXXXXX` no head + iframe noscript. Dentro: uma tag Google Ads Conversion Tracking (ID + Label) mais uma tag Conversion Linker em All Pages.
 
-### 2.4 Network requests that prove a conversion fired
-- Classic ping: `googleadservices.com/pagead/conversion/{ID}/?...label={LABEL}`
-- Consent-aware paths: `google.com/pagead/1p-conversion/...` and `.../ccm/collect`
-- `gcs` param encodes consent (`G111` granted, `G100` denied); `gcd` = Consent Mode v2 state. `gcs=G100` on the ping = conversion modeled at best, not recorded.
+### 2.4 Requisições de rede que provam que uma conversão disparou
+- Ping clássico: `googleadservices.com/pagead/conversion/{ID}/?...label={LABEL}`
+- Caminhos com consentimento: `google.com/pagead/1p-conversion/...` e `.../ccm/collect`
+- O parâmetro `gcs` codifica o consentimento (`G111` concedido, `G100` negado); `gcd` = estado do Consent Mode v2. `gcs=G100` no ping = conversão modelada no máximo, não registrada.
 
-### 2.5 gclid lifecycle
-1. Auto-tagging appends `?gclid=` at click time (iOS/privacy contexts use `gbraid`/`wbraid`)
-2. gclid must survive every redirect to the tagged page
-3. Google tag / Conversion Linker stores it in first-party cookies: `_gcl_aw` (gclid), `_gcl_gb` (wbraid/gbraid), `_gcl_dc` (dclid). Linker must fire on ALL pages, before conversion tags.
-4. Event snippet reads the cookie and sends it with the ping
-5. Google keeps gclid 90 days; offline imports referencing older clicks fail. Conversion must land inside the action's click window (default 30d).
+### 2.5 Ciclo de vida do gclid
+1. O auto-tagging anexa `?gclid=` no momento do clique (contextos iOS/privacidade usam `gbraid`/`wbraid`)
+2. O gclid precisa sobreviver a todo redirecionamento até a página com tag
+3. A Google tag / Conversion Linker o armazena em cookies first-party: `_gcl_aw` (gclid), `_gcl_gb` (wbraid/gbraid), `_gcl_dc` (dclid). O Linker precisa disparar em TODAS as páginas, antes das tags de conversão.
+4. O event snippet lê o cookie e o envia com o ping
+5. O Google guarda o gclid por 90 dias; importações offline que referenciam cliques mais antigos falham. A conversão precisa cair dentro da janela de clique da ação (padrão 30 d).
 
-Chain test: visit `landingpage?gclid=TEST123` → confirm survives redirects → check cookies for `_gcl_aw` containing TEST123 → submit form → look for conversion ping in Network.
+Teste da cadeia: visite `landingpage?gclid=TEST123` → confirme que sobrevive aos redirecionamentos → confira nos cookies se `_gcl_aw` contém TEST123 → envie o formulário → procure o ping de conversão no Network.
 
-### Part B.3: Failure catalog
+### Parte B.3: Catálogo de falhas
 
-### Category A - Tag missing or never firing
-- **A1. Tag never installed / wrong pages** (VERY COMMON): status stuck Unverified; spend with zero conversions ever. Check landing AND thank-you page source for `AW-`/`GTM-`.
-- **A2. Tag removed during redesign/migration/theme or plugin update** (VERY COMMON): was Recording, now Tag inactive; conversions flatline on a date. Correlate last-detected date with deploys.
-- **A3. GTM changes never published** (VERY COMMON): tags exist only in an unpublished workspace draft. Check GTM Versions.
-- **A4. Wrong Conversion ID or Label** (COMMON): GTM Preview shows tag firing, Ads records nothing. Compare GTM values against the action's Tag setup character-for-character.
-- **A5. Tag from the wrong account / MCC confusion** (OCCASIONAL, agency-specific): conversions land in a previous agency's account, or MCC cross-account tracking conflicts. Compare on-page AW- ID with the account's conversion tracking ID.
-- **A6. Performance/caching layers blocking the tag** (OCCASIONAL): Cloudflare Rocket Loader/APO, WP Rocket JS-delay, CSP blocks. Console errors; no request to googletagmanager.com.
+### Categoria A - Tag ausente ou nunca disparando
+- **A1. Tag nunca instalada / páginas erradas** (MUITO COMUM): status travado em Unverified; gasto com zero conversões desde sempre. Confira o código-fonte da página de destino E da de agradecimento em busca de `AW-`/`GTM-`.
+- **A2. Tag removida em redesenho/migração/atualização de tema ou plugin** (MUITO COMUM): estava Recording, agora Tag inactive; as conversões estagnam em uma data. Correlacione a data da última detecção com os deploys.
+- **A3. Alterações do GTM nunca publicadas** (MUITO COMUM): as tags existem apenas em um rascunho de workspace não publicado. Confira as Versions do GTM.
+- **A4. Conversion ID ou Label errado** (COMUM): o GTM Preview mostra a tag disparando, o Ads não registra nada. Compare os valores do GTM com o Tag setup da ação caractere por caractere.
+- **A5. Tag da conta errada / confusão de MCC** (OCASIONAL, específico de agências): as conversões caem na conta de uma agência anterior, ou o rastreamento entre contas do MCC entra em conflito. Compare o ID AW- na página com o ID de rastreamento de conversão da conta.
+- **A6. Camadas de desempenho/cache bloqueando a tag** (OCASIONAL): Rocket Loader/APO do Cloudflare, JS-delay do WP Rocket, bloqueios de CSP. Erros no console; nenhuma requisição para googletagmanager.com.
 
-### Category B - Tag fires but the conversion moment is missed (heart of lead-gen audits)
-- **B1. GTM Form Submission trigger doesn't fire** (VERY COMMON): AJAX forms without standard submit events, misconfigured validation/conditions, broken dataLayer. Fix: thank-you pageview, Element Visibility on success message, platform callback, or dataLayer push.
-- **B2. Form in a cross-origin iframe** (VERY COMMON): Typeform, Calendly, HubSpot, Jotform. Parent GTM can't see submissions; iframe can't see parent's `_gcl_aw`. Fix: postMessage listeners, provider redirect to first-party thank-you, or capture gclid to hidden field + server-side import.
-- **B3. Conversion fires on a page that redirects before ping completes** (COMMON): browser kills the request in flight. Fix: thank-you page firing or gtag_report_conversion callback.
-- **B4. Thank-you page URL changed / trigger mismatch** (VERY COMMON): trigger matches `/thank-you`, page became `/thanks`; trailing-slash or query-string breaking "equals" conditions.
-- **B5. No thank-you page at all, inline success message** (COMMON): Element Visibility trigger or provider callback needed.
-- **B6. Overcounting: wrong page / per-pageview / double implementation** (COMMON): snippet on every page; thank-you reload recounts (Count=Every); hardcoded gtag AND GTM tag both firing; website tag AND imported GA4 key event both Primary.
+### Categoria B - A tag dispara, mas o momento da conversão é perdido (o coração das auditorias de geração de leads)
+- **B1. O gatilho Form Submission do GTM não dispara** (MUITO COMUM): formulários AJAX sem eventos de envio padrão, validação/condições mal configuradas, dataLayer quebrado. Correção: pageview de agradecimento, Element Visibility na mensagem de sucesso, callback da plataforma ou push no dataLayer.
+- **B2. Formulário em iframe de origem cruzada** (MUITO COMUM): Typeform, Calendly, HubSpot, Jotform. O GTM da página-mãe não vê os envios; o iframe não vê o `_gcl_aw` da página-mãe. Correção: listeners de postMessage, redirecionamento do provedor para um agradecimento first-party, ou captura do gclid em um campo oculto + importação server-side.
+- **B3. A conversão dispara numa página que redireciona antes de o ping terminar** (COMUM): o navegador mata a requisição em andamento. Correção: disparo na página de agradecimento ou o callback do gtag_report_conversion.
+- **B4. URL da página de agradecimento mudou / gatilho divergente** (MUITO COMUM): o gatilho corresponde a `/thank-you`, a página virou `/thanks`; barra final ou query string quebrando condições "equals".
+- **B5. Nenhuma página de agradecimento, mensagem de sucesso inline** (COMUM): é preciso um gatilho Element Visibility ou um callback do provedor.
+- **B6. Contagem excessiva: página errada / por pageview / implementação dupla** (COMUM): snippet em todas as páginas; recarregar o agradecimento recontabiliza (Count=Every); gtag no código fixo E tag do GTM disparando juntos; tag de site E key event do GA4 importado ambos Primários.
 
-### Category C - Click ID / attribution chain broken
-- **C1. Auto-tagging disabled** (COMMON): tag verified, conversions near zero; no gclid in landing URLs; GA4 shows Ads traffic as organic.
-- **C2. gclid stripped by redirects** (VERY COMMON, invisible): http→https, non-www→www, trailing slash, geo redirects, shorteners. Test: `curl -IL "https://landingpage?gclid=TEST123"` and watch each hop. Fix: final URLs in ads, or forward query strings (Apache QSA, Nginx `$is_args$args`).
-- **C3. Conversion Linker missing** (COMMON in GTM setups): no `_gcl_aw` cookie; heavy undercount especially Safari.
-- **C4. Cross-domain journey** (COMMON): `_gcl_aw` scoped to first domain. Fix: Linker cross-domain linking or pass gclid in URL.
-- **C5. gclid mutated** (RARE): CMS/scripts lowercase or truncate the gclid - Google treats as different ID.
-- **C6. No ad click in the test path** (COMMON false alarm): website conversions only count after an ad click. Direct test submissions never appear in Ads.
+### Categoria C - Cadeia de click ID / atribuição quebrada
+- **C1. Auto-tagging desativado** (COMUM): tag verificada, conversões próximas de zero; sem gclid nas URLs de destino; o GA4 mostra o tráfego do Ads como orgânico.
+- **C2. gclid removido por redirecionamentos** (MUITO COMUM, invisível): http→https, não-www→www, barra final, redirecionamentos geográficos, encurtadores. Teste: `curl -IL "https://landingpage?gclid=TEST123"` e observe cada salto. Correção: URLs finais nos anúncios, ou encaminhar as query strings (Apache QSA, Nginx `$is_args$args`).
+- **C3. Conversion Linker ausente** (COMUM em configurações de GTM): sem cookie `_gcl_aw`; subcontagem forte, especialmente no Safari.
+- **C4. Jornada entre domínios** (COMUM): `_gcl_aw` limitado ao primeiro domínio. Correção: cross-domain linking do Linker ou passar o gclid na URL.
+- **C5. gclid alterado** (RARO): CMS/scripts põem em minúsculas ou truncam o gclid: o Google o trata como um ID diferente.
+- **C6. Nenhum clique em anúncio no caminho de teste** (falso alarme COMUM): conversões de site só contam depois de um clique em anúncio. Envios de teste diretos nunca aparecem no Ads.
 
-### Category D - Consent & privacy
-- **D1. Consent Mode misconfigured** (VERY COMMON in EEA/UK): conversions drop 30-90% after CMP install; CMP never flips ad_storage/ad_user_data to granted. Confirm: Tag Assistant Consent tab; `gcs=G100` persisting after accept. Since March 2024 Google requires ad_user_data/ad_personalization for EEA; stricter enforcement from July 2025 has been widely reported (not a formal Google announcement).
-- **D2. Consent denied traffic + modeling gaps**: denied conversions dropped or modeled; Ads and GA4 model independently. URL passthrough (`url_passthrough: true`) partially recovers.
-- **D3. Ad blockers / ITP baseline loss** (ALWAYS PRESENT): typically 10–30% never track client-side, depending on audience. Mitigate with enhanced conversions / server-side.
+### Categoria D - Consentimento e privacidade
+- **D1. Consent Mode mal configurado** (MUITO COMUM no EEE/Reino Unido): as conversões caem 30-90% após a instalação da CMP; a CMP nunca muda ad_storage/ad_user_data para granted. Confirme: aba Consent do Tag Assistant; `gcs=G100` persistindo após aceitar. Desde março de 2024 o Google exige ad_user_data/ad_personalization para o EEE; uma fiscalização mais rígida a partir de julho de 2025 é amplamente relatada (não é um anúncio formal do Google).
+- **D2. Tráfego com consentimento negado + lacunas de modelagem**: conversões negadas descartadas ou modeladas; o Ads e o GA4 modelam de forma independente. A URL passthrough (`url_passthrough: true`) recupera parcialmente.
+- **D3. Perda de base por bloqueadores de anúncios / ITP** (SEMPRE PRESENTE): tipicamente 10–30% nunca são rastreados no cliente, dependendo do público. Mitigue com enhanced conversions / server-side.
 
-### Category E - Account configuration
-- **E1. Action set to Secondary** (VERY COMMON confusion): only counts in "All conversions", not "Conversions"; doesn't drive Smart Bidding. Inverse: two Primaries for same event = double counting.
-- **E2. Conversion window too short / lag misread** (COMMON): conversions back-dated to click date; recent days fill in retroactively; processing hours to 72h (gbraid/wbraid); GA4 imports +1-2 days. Don't judge the last 3 days.
-- **E3. Count Every vs One** (COMMON): leads should be One.
-- **E4. Campaign-level goal exclusions**: campaign uses custom goals excluding the action.
+### Categoria E - Configuração da conta
+- **E1. Ação definida como Secundária** (confusão MUITO COMUM): só conta em "All conversions", não em "Conversions"; não alimenta o Smart Bidding. Inverso: duas Primárias para o mesmo evento = contagem em dobro.
+- **E2. Janela de conversão curta demais / atraso mal interpretado** (COMUM): conversões lançadas retroativamente na data do clique; os dias recentes se preenchem retroativamente; processamento de horas a 72 h (gbraid/wbraid); importações do GA4 +1-2 dias. Não julgue os últimos 3 dias.
+- **E3. Count Every vs One** (COMUM): leads devem ser One.
+- **E4. Exclusões de meta no nível da campanha**: a campanha usa metas personalizadas que excluem a ação.
 
-### Category F - GA4-imported conversions
-- **F1. GA4 key event not imported** (VERY COMMON): not marked Key event, never imported, accounts not linked, or data-sharing disabled. Import only counts forward.
-- **F2. GA4 vs Ads numbers "don't match"** (CONSTANT, not a bug): click-date vs event-date, double counting when both Primary, different attribution models, Ads counts view-through/cross-device, separate consent modeling, lag, timezone. 10-30% divergence is normal. Pick ONE source of truth per action; demote the other to Secondary.
+### Categoria F - Conversões importadas do GA4
+- **F1. Key event do GA4 não importado** (MUITO COMUM): não marcado como Key event, nunca importado, contas não vinculadas ou compartilhamento de dados desativado. A importação só conta daí em diante.
+- **F2. Números do GA4 vs Ads "não batem"** (CONSTANTE, não é um bug): data do clique vs data do evento, contagem em dobro quando ambos são Primários, modelos de atribuição diferentes, o Ads conta view-through/entre dispositivos, modelagem de consentimento separada, atraso, fuso horário. Uma divergência de 10-30% é normal. Escolha UMA fonte da verdade por ação; rebaixe a outra para Secundária.
 
-### Category G - Offline / CRM imports & enhanced conversions
-- **G1. Upload errors**: "identifiers too old" (gclid 90d), "click too recent" (wait ~6h), "invalid conversion time" (timezone bugs), "unknown click" (malformed gclid, Excel mangling, wrong account, auto-tagging off at click time), "conversion action not found" (must be source Import from clicks), unhashed/badly formatted user data (lowercase emails, E.164 phones, SHA-256).
-- **G2. gclid never captured into the CRM** (VERY COMMON root failure): no hidden field, or reads URL only (lost on multi-page journeys - read from `_gcl_aw` cookie), multi-step forms dropping it.
-- **G3. Enhanced conversions (web) not providing user_data** (COMMON): EC enabled but no user_data mapping; broken CSS selectors; format errors. Verify Tag Assistant shows hashed `em`/`pn` on the ping.
-- **G4. Enhanced conversions for leads misconfigured** (COMMON): tag must capture hashed email/phone at submit; upload same normalized identifiers later; failure points: terms not accepted, wrong action source, non-normalized uploads.
-- **G5. Lead form assets (Google-hosted)**: conversions counted natively; leads sit in Ads 30 days unless webhook/CRM integration delivers them. Website tags irrelevant to these.
+### Categoria G - Importações offline / CRM e enhanced conversions
+- **G1. Erros de upload**: "identifiers too old" (gclid de 90 d), "click too recent" (espere ~6 h), "invalid conversion time" (bugs de fuso horário), "unknown click" (gclid malformado, deformado pelo Excel, conta errada, auto-tagging desligado no momento do clique), "conversion action not found" (a fonte deve ser Import from clicks), dados de usuário sem hash ou mal formatados (e-mails em minúsculas, telefones em E.164, SHA-256).
+- **G2. gclid nunca capturado no CRM** (falha raiz MUITO COMUM): sem campo oculto, ou lê apenas a URL (perdido em jornadas de várias páginas: leia do cookie `_gcl_aw`), formulários de várias etapas que o perdem.
+- **G3. Enhanced conversions (web) sem fornecer user_data** (COMUM): EC ativado mas sem mapeamento de user_data; seletores CSS quebrados; erros de formato. Verifique se o Tag Assistant mostra `em`/`pn` em hash no ping.
+- **G4. Enhanced conversions for leads mal configurado** (COMUM): a tag deve capturar e-mail/telefone em hash no envio; faça upload depois dos mesmos identificadores normalizados; pontos de falha: termos não aceitos, fonte de ação errada, uploads não normalizados.
+- **G5. Lead form assets (hospedados pelo Google)**: as conversões são contadas nativamente; os leads ficam no Ads por 30 dias, a menos que um webhook/integração com CRM os entregue. As tags de site são irrelevantes para eles.
 
-### Category H - Phone-call conversions
-- **H1. Phone number not swapped: format mismatch, split markup, or image/SVG** (VERY COMMON): Google's website call script scans the DOM for an exact text match to `phone_conversion_number`. It fails silently when the number is an image or SVG, formatted inconsistently across header/footer/mobile bar (for example `(650) 555-5555` on the page vs `1-650-555-5555` in the tag), or split across nested HTML tags (`<span>(650)</span> <span>555-5555</span>`). Test by opening the URL with `#google-wcc-debug` and clicking **Force**. Fix: render continuous plain text matching the tag string character-for-character (a `tel:` link's href is swapped only with a `phone_conversion_callback`) or target a shared CSS class via `phone_conversion_css_class`.
-- **H2. Third-party call tracker conflict (competing number swaps)** (COMMON): a third-party dynamic number insertion (DNI) script (CallRail, CallTrackingMetrics, Invoca, WhatConverts) swaps the page number before Google's script runs so Google cannot find the original number, or overwrites Google's forwarding number afterward. Google Ads stays Unverified or shows zero website calls while the tracker logs calls. Fix: keep one swap owner per phone number. Either import qualified calls from the tracker / CRM into Google Ads (Category G) and remove Google's website call tag, or disable third-party DNI on Google Ads traffic if using Google forwarding numbers.
-- **H3. Minimum call length filter mismatched to real inquiries** (COMMON): the default is 60 seconds. Businesses where receptionists book or dispatch in 30 to 45 seconds lose valid conversions to the threshold; conversely, a 5 to 15 second threshold counts wrong numbers, hang-ups, and IVR drop-offs as leads. Check call duration distributions in Google Ads or the call tracker and tune the minimum call length to actual qualified-call durations.
-- **H4. Auto-tagging off, Conversion Linker missing, or gclid stripped** (COMMON): Google only swaps the website phone number when the visit carries Google Ads click attribution (`gclid` / `_gcl_aw`). Direct visitors and ad clicks whose `gclid` was stripped by redirects (C2) or dropped because Conversion Linker is missing (C3) see the static number and never register a website call. Run the `?gclid=TEST123` + `_gcl_aw` check before assuming the call snippet is broken.
-- **H5. `tel:` click tracking mistaken for answered calls or double-counted** (VERY COMMON): `phone-click.js` (or a GTM `tel:` click trigger) counts intent (the tap), including desktop clicks with no dialer and unanswered dials. If both a `tel:` click action and a Website call conversion (or call-tracker import) are set to **Primary**, one phone call records two conversions. Fix: remove the `tel:` click action or demote it to **Secondary** once answered-call tracking is active.
-- **H6. Account Call reporting off, ineligible country, or ad asset mismatch** (OCCASIONAL): **Calls from ads** stays at zero when **Call reporting** is off in `Admin > Account settings`, when the business country does not support Google forwarding numbers, or when call/location assets are disapproved or excluded by campaign conversion goals (E4). Check Call reporting, country eligibility, asset approval, and campaign goals.
-- **H7. Consent Mode denial, ad blockers, or SPA route timing** (COMMON): when Consent Mode keeps `ad_storage` denied or a blocker prevents `gtag.js`/`gtm.js` from loading, the swap script never runs and visitors dial the static number. In single-page apps (React, Next.js), a phone number rendered on a later client-side route or lazy component after initial page load can miss a Pageview-only tag; re-fire the website call tag on History Change or after the component mounts.
+### Categoria H - Conversões por ligação
+- **H1. Número de telefone não trocado: divergência de formato, marcação dividida ou imagem/SVG** (MUITO COMUM): o script de chamadas do site do Google varre o DOM em busca de uma correspondência exata de texto com `phone_conversion_number`. Ele falha em silêncio quando o número é uma imagem ou SVG, é formatado de forma inconsistente entre cabeçalho/rodapé/barra mobile (por exemplo `(650) 555-5555` na página vs `1-650-555-5555` na tag) ou está dividido entre tags HTML aninhadas (`<span>(650)</span> <span>555-5555</span>`). Teste abrindo a URL com `#google-wcc-debug` e clicando em **Force**. Correção: renderize texto simples contínuo correspondente à string da tag caractere por caractere (o href de um link `tel:` só é trocado com um `phone_conversion_callback`) ou mire uma classe CSS compartilhada via `phone_conversion_css_class`.
+- **H2. Conflito com rastreador de chamadas de terceiros (trocas de número concorrentes)** (COMUM): um script de inserção dinâmica de número (DNI) de terceiros (CallRail, CallTrackingMetrics, Invoca, WhatConverts) troca o número da página antes de o script do Google rodar, de modo que o Google não encontra o número original, ou sobrescreve depois o número de encaminhamento do Google. O Google Ads fica Unverified ou mostra zero chamadas de site enquanto o rastreador registra chamadas. Correção: mantenha um único responsável pela troca por número de telefone. Ou importe as chamadas qualificadas do rastreador / CRM para o Google Ads (Categoria G) e remova a tag de chamadas do site do Google, ou desative o DNI de terceiros no tráfego do Google Ads se usar números de encaminhamento do Google.
+- **H3. Filtro de duração mínima de chamada incompatível com as consultas reais** (COMUM): o padrão é 60 segundos. Negócios em que recepcionistas agendam ou despacham em 30 a 45 segundos perdem conversões válidas para o limite; por outro lado, um limite de 5 a 15 segundos conta números errados, desligamentos e abandonos de IVR como leads. Confira as distribuições de duração das chamadas no Google Ads ou no rastreador e ajuste a duração mínima às durações reais de chamadas qualificadas.
+- **H4. Auto-tagging desligado, Conversion Linker ausente ou gclid removido** (COMUM): o Google só troca o número de telefone do site quando a visita carrega atribuição de clique do Google Ads (`gclid` / `_gcl_aw`). Visitantes diretos e cliques em anúncios cujo `gclid` foi removido por redirecionamentos (C2) ou perdido porque o Conversion Linker está ausente (C3) veem o número estático e nunca registram uma chamada de site. Rode a checagem `?gclid=TEST123` + `_gcl_aw` antes de presumir que o snippet de chamadas está quebrado.
+- **H5. Rastreamento de cliques em `tel:` confundido com chamadas atendidas ou contado em dobro** (MUITO COMUM): o `phone-click.js` (ou um gatilho de clique em `tel:` do GTM) conta intenção (o toque), incluindo cliques no desktop sem discador e ligações não atendidas. Se uma ação de clique em `tel:` e uma Website call conversion (ou importação de rastreador de chamadas) estão ambas como **Primary**, uma ligação registra duas conversões. Correção: remova a ação de clique em `tel:` ou rebaixe-a para **Secondary** assim que o rastreamento de chamadas atendidas estiver ativo.
+- **H6. Call reporting da conta desligado, país inelegível ou divergência de asset de anúncio** (OCASIONAL): **Calls from ads** fica em zero quando o **Call reporting** está desligado em `Admin > Account settings`, quando o país do negócio não suporta números de encaminhamento do Google, ou quando assets de chamada/local são reprovados ou excluídos pelas metas de conversão da campanha (E4). Confira o Call reporting, a elegibilidade do país, a aprovação dos assets e as metas da campanha.
+- **H7. Negação do Consent Mode, bloqueadores de anúncios ou timing de rota em SPA** (COMUM): quando o Consent Mode mantém `ad_storage` negado ou um bloqueador impede o `gtag.js`/`gtm.js` de carregar, o script de troca nunca roda e os visitantes discam o número estático. Em single-page apps (React, Next.js), um número de telefone renderizado numa rota posterior do cliente ou num componente carregado sob demanda depois do carregamento inicial da página pode escapar de uma tag só de Pageview; dispare de novo a tag de chamadas do site em History Change ou depois que o componente for montado.
 
-### Part B.4: Ranked prevalence
-1. Tag/trigger never fires for the real form flow (B1/B2/B4)
-2. Tag removed or GTM unpublished after site changes (A2/A3)
-3. Secondary vs Primary / column misreading (E1)
-4. Consent Mode misconfiguration post-CMP (D1)
-5. gclid chain broken (C1-C3)
-6. Wrong ID/label or wrong account (A4/A5)
-7. GA4-import confusion and mismatch panic (F1/F2)
-8. Timing misreads (E2)
-9. Duplicate counting (B6)
-10. Offline/EC import failures (G1-G4) - lower volume, highest per-case complexity
+### Parte B.4: Prevalência ranqueada
+1. A tag/gatilho nunca dispara no fluxo real do formulário (B1/B2/B4)
+2. Tag removida ou GTM não publicado após mudanças no site (A2/A3)
+3. Secundária vs Primária / leitura errada de colunas (E1)
+4. Consent Mode mal configurado após a CMP (D1)
+5. Cadeia do gclid quebrada (C1-C3)
+6. ID/label errado ou conta errada (A4/A5)
+7. Confusão com importação do GA4 e pânico por divergência (F1/F2)
+8. Leituras erradas de timing (E2)
+9. Contagem duplicada (B6)
+10. Falhas de importação offline/EC (G1-G4): volume menor, maior complexidade por caso
 
-### Part B.5: Suggested audit order
-1. Account surface first: statuses + last-detected dates; Primary/Secondary; counts; windows; auto-tagging; campaign goals; Diagnostics; segment by action
-2. Date correlation: flatline date vs deploys/GTM versions/CMP installs
-3. Page source: AW-/GTM- on landing + thank-you pages; duplicates; consent defaults
-4. Live walk: `?gclid=TEST` → redirect survival → `_gcl_aw` → submit → conversion ping + gcs value; Tag Assistant
-5. Attribution back-end: GA4 link/import; CRM gclid capture; upload errors; EC diagnostics
-6. Only then conclude "tracking is fine, the campaign just isn't converting"
+### Parte B.5: Ordem de auditoria sugerida
+1. Primeiro a superfície da conta: status + datas da última detecção; Primary/Secondary; contagens; janelas; auto-tagging; metas das campanhas; Diagnostics; segmentar por ação
+2. Correlação de datas: data da estagnação vs deploys/versões do GTM/instalações de CMP
+3. Código-fonte da página: AW-/GTM- nas páginas de destino + agradecimento; duplicatas; padrões de consentimento
+4. Percurso ao vivo: `?gclid=TEST` → sobrevivência ao redirecionamento → `_gcl_aw` → envio → ping de conversão + valor de gcs; Tag Assistant
+5. Back-end de atribuição: vínculo/importação do GA4; captura de gclid no CRM; erros de upload; diagnósticos de EC
+6. Só então concluir "o rastreamento está bom, a campanha é que simplesmente não está convertendo"
 
-Key sources: support.google.com/google-ads (answers 7548399, 15629968, 13321563, 11956168, 15713840, 10989978), analyticsmania.com (28 reasons; form triggers; conversion linker), adalysis.com top-10 mistakes, adnanagic.com gclid redirects, ppc.land consent mode v2 enforcement, nicelookingdata.com GA4 vs Ads, conversiontracking.io iframes, cometly.com, tagfly.io, freak.marketing inactive tags, playhouse.digital gclid hidden field, pemavor.com offline imports.
+Fontes principais: support.google.com/google-ads (answers 7548399, 15629968, 13321563, 11956168, 15713840, 10989978), analyticsmania.com (28 reasons; form triggers; conversion linker), adalysis.com top-10 mistakes, adnanagic.com gclid redirects, ppc.land consent mode v2 enforcement, nicelookingdata.com GA4 vs Ads, conversiontracking.io iframes, cometly.com, tagfly.io, freak.marketing inactive tags, playhouse.digital gclid hidden field, pemavor.com offline imports.

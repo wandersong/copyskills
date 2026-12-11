@@ -1,208 +1,208 @@
-# One-Pager Templates
+# Templates de one-pager
 
-Templates for different one-pager use cases, with layout guidance and copy prompts.
+Templates para diferentes usos de one-pager, com orientação de layout e prompts de copy.
 
-## Product Overview One-Pager
+## One-pager de visão geral do produto
 
-The default one-pager. Introduces your product to someone who knows nothing about you.
+O one-pager padrão. Apresenta seu produto a alguém que não sabe nada sobre você.
 
-### Structure
+### Estrutura
 
 ```
 [Logo]                                              [Tagline]
 
-HEADLINE: One sentence describing what you do and who it's for.
+HEADLINE: Uma frase descrevendo o que você faz e para quem.
 
-THE PROBLEM
-2-3 sentences describing the pain your buyer faces.
+O PROBLEMA
+2-3 frases descrevendo a dor que seu comprador enfrenta.
 
-THE SOLUTION
-2-3 sentences describing how your product solves it.
+A SOLUÇÃO
+2-3 frases descrevendo como seu produto a resolve.
 
-WHY [YOUR PRODUCT]
-• Differentiator 1 — One sentence explaining the benefit
-• Differentiator 2 — One sentence explaining the benefit
-• Differentiator 3 — One sentence explaining the benefit
+POR QUE [SEU PRODUTO]
+• Diferencial 1 — Uma frase explicando o benefício
+• Diferencial 2 — Uma frase explicando o benefício
+• Diferencial 3 — Uma frase explicando o benefício
 
-PROOF
-"Customer quote with specific result." — Name, Title, Company
-[Optional: 2-3 metric callouts: "X% improvement", "Y hours saved"]
+PROVA
+"Citação do cliente com resultado específico." — Nome, Cargo, Empresa
+[Opcional: 2-3 destaques de métricas: "X% de melhoria", "Y horas economizadas"]
 
-[CTA Button/Link]                    [Contact: name@company.com]
+[Botão/Link de CTA]                    [Contato: nome@empresa.com]
 ```
 
-### Copy Prompts
+### Prompts de copy
 
-- Headline: "What do you do, in one sentence, that makes someone say 'tell me more'?"
-- Problem: "What is your buyer struggling with before they find you?"
-- Differentiators: "If you could only tell them 3 things, what would make them choose you?"
+- Headline: "O que você faz, em uma frase, que faz alguém dizer 'conta mais'?"
+- Problema: "Com o que seu comprador está lutando antes de encontrar você?"
+- Diferenciais: "Se você pudesse contar só 3 coisas, o que faria a pessoa escolher você?"
 
 ---
 
-## Use-Case Specific One-Pager
+## One-pager específico por caso de uso
 
-Tailored to a specific workflow, vertical, or problem. More targeted than the product overview.
+Adaptado a um fluxo, vertical ou problema específico. Mais direcionado que a visão geral do produto.
 
-### Structure
+### Estrutura
 
 ```
-[Logo]                                    [Use Case: e.g., "For Sales Teams"]
+[Logo]                                    [Caso de uso: ex.: "Para times de vendas"]
 
-HEADLINE: How [your product] helps [persona] [achieve outcome].
+HEADLINE: Como [seu produto] ajuda [persona] a [alcançar resultado].
 
-THE CHALLENGE
-When [persona] needs to [task], they face [specific pain].
-This leads to [consequence]: [time wasted / money lost / risk].
+O DESAFIO
+Quando [persona] precisa [tarefa], enfrenta [dor específica].
+Isso leva a [consequência]: [tempo perdido / dinheiro perdido / risco].
 
-HOW IT WORKS
-1. [Step 1] — What happens and why it matters
-2. [Step 2] — What happens and why it matters
-3. [Step 3] — What happens and why it matters
+COMO FUNCIONA
+1. [Passo 1] — O que acontece e por que importa
+2. [Passo 2] — O que acontece e por que importa
+3. [Passo 3] — O que acontece e por que importa
 
-RESULTS
-• [Metric 1]: Before → After
-• [Metric 2]: Before → After
-• [Metric 3]: Before → After
+RESULTADOS
+• [Métrica 1]: Antes → Depois
+• [Métrica 2]: Antes → Depois
+• [Métrica 3]: Antes → Depois
 
-CUSTOMER SPOTLIGHT
-"Quote about this specific use case." — Name, Title, Company
+DESTAQUE DE CLIENTE
+"Citação sobre este caso de uso específico." — Nome, Cargo, Empresa
 
-[CTA: "See it in action" or "Start a pilot"]       [Contact info]
+[CTA: "Veja funcionando" ou "Comece um piloto"]       [Informações de contato]
 ```
 
-### When to Use
+### Quando usar
 
-- Different buyer personas need different one-pagers
-- Industry-specific versions (healthcare, fintech, e-commerce)
-- Use-case versions (reporting, onboarding, security)
+- Personas de comprador diferentes precisam de one-pagers diferentes
+- Versões específicas por setor (saúde, fintech, e-commerce)
+- Versões por caso de uso (relatórios, onboarding, segurança)
 
 ---
 
-## Post-Meeting Leave-Behind
+## Leave-behind pós-reunião
 
-Designed to reinforce a conversation that already happened. Summarizes what you discussed and proposes next steps.
+Pensado para reforçar uma conversa que já aconteceu. Resume o que vocês discutiram e propõe os próximos passos.
 
-### Structure
+### Estrutura
 
 ```
-[Logo]                                            [Date of Meeting]
+[Logo]                                            [Data da reunião]
 
-MEETING RECAP: [Company Name]
+RECAP DA REUNIÃO: [Nome da empresa]
 
-WHAT WE DISCUSSED
-• [Pain point 1 they mentioned]
-• [Pain point 2 they mentioned]
-• [Goal they're trying to achieve]
+O QUE DISCUTIMOS
+• [Dor 1 que mencionaram]
+• [Dor 2 que mencionaram]
+• [Objetivo que estão tentando alcançar]
 
-HOW [YOUR PRODUCT] HELPS
-• [Solution to pain 1] — [Specific capability or workflow]
-• [Solution to pain 2] — [Specific capability or workflow]
-• [How you help them reach their goal]
+COMO [SEU PRODUTO] AJUDA
+• [Solução para a dor 1] — [Capacidade ou fluxo específico]
+• [Solução para a dor 2] — [Capacidade ou fluxo específico]
+• [Como você os ajuda a atingir o objetivo]
 
-RELEVANT PROOF
-"Quote from a similar customer." — Name, Title, Company
-[1-2 metrics from a similar customer]
+PROVA RELEVANTE
+"Citação de um cliente parecido." — Nome, Cargo, Empresa
+[1-2 métricas de um cliente parecido]
 
-PROPOSED NEXT STEPS
-1. [Next step with date]
-2. [Follow-up action]
-3. [Decision timeline]
+PRÓXIMOS PASSOS PROPOSTOS
+1. [Próximo passo com data]
+2. [Ação de follow-up]
+3. [Prazo da decisão]
 
-[Your name]  |  [Your title]  |  [Email]  |  [Phone]
+[Seu nome]  |  [Seu cargo]  |  [E-mail]  |  [Telefone]
 ```
 
-### Tips
+### Dicas
 
-- Send within 24 hours of the meeting
-- Reference specific things they said (shows you listened)
-- Keep proposed next steps concrete and time-bound
-- This is the asset your champion forwards to their boss
+- Envie em até 24 horas depois da reunião
+- Cite coisas específicas que eles disseram (mostra que você ouviu)
+- Mantenha os próximos passos concretos e com prazo
+- Este é o material que seu champion encaminha ao chefe
 
 ---
 
-## Champion Enablement One-Pager
+## One-pager de enablement para champion
 
-Designed specifically for your internal champion to share with their team and leadership. Written to make them look smart.
+Pensado especificamente para seu champion interno compartilhar com o time e a liderança. Escrito para fazê-lo parecer inteligente.
 
-### Structure
+### Estrutura
 
 ```
 [Logo]
 
-WHY WE'RE EVALUATING [YOUR PRODUCT]
+POR QUE ESTAMOS AVALIANDO [SEU PRODUTO]
 
-THE SITUATION
-[2-3 sentences about the internal challenge, written as if the champion
-is explaining it to their team. Use "we" and "our" language.]
+A SITUAÇÃO
+[2-3 frases sobre o desafio interno, escritas como se o champion
+estivesse explicando ao próprio time. Use a linguagem de "nós" e "nosso".]
 
-WHAT [YOUR PRODUCT] DOES
-[1-2 sentences. Plain language, no jargon.]
+O QUE [SEU PRODUTO] FAZ
+[1-2 frases. Linguagem simples, sem jargão.]
 
-WHY THIS SOLUTION
-• [Reason 1] — How it solves our specific problem
-• [Reason 2] — How it compares to what we do today
-• [Reason 3] — How it compares to alternatives we evaluated
+POR QUE ESTA SOLUÇÃO
+• [Motivo 1] — Como resolve nosso problema específico
+• [Motivo 2] — Como se compara ao que fazemos hoje
+• [Motivo 3] — Como se compara às alternativas que avaliamos
 
-EXPECTED IMPACT
-• [Metric]: Current state → Expected state
-• [Metric]: Current state → Expected state
-• [Time to value]: Live within [X weeks]
+IMPACTO ESPERADO
+• [Métrica]: Estado atual → Estado esperado
+• [Métrica]: Estado atual → Estado esperado
+• [Time to value]: No ar em [X semanas]
 
-WHO ELSE USES IT
-[2-3 recognizable company names in their industry]
-"Relevant customer quote." — Name, Title, Company
+QUEM MAIS USA
+[2-3 nomes de empresas reconhecíveis no setor deles]
+"Citação relevante de cliente." — Nome, Cargo, Empresa
 
-NEXT STEPS
-• [What we're doing next]
-• [What we need from the team]
-• [Decision timeline]
+PRÓXIMOS PASSOS
+• [O que faremos a seguir]
+• [O que precisamos do time]
+• [Prazo da decisão]
 
-Questions? Talk to [Champion name] or [Your name at email].
+Dúvidas? Fale com [Nome do champion] ou [Seu nome, em e-mail].
 ```
 
-### Why This Works
+### Por que funciona
 
-- Written in the champion's voice, not yours
-- Answers the questions their boss will ask
-- Includes peer proof from companies they respect
-- Clear ask and timeline to drive internal momentum
+- Escrito na voz do champion, não na sua
+- Responde às perguntas que o chefe dele vai fazer
+- Inclui prova de pares de empresas que eles respeitam
+- Pedido e prazo claros para gerar tração interna
 
 ---
 
-## Layout Guidance
+## Orientação de layout
 
-### Visual Hierarchy
+### Hierarquia visual
 
-1. **Headline** — Largest text, top of page, immediately communicates value
-2. **Section headers** — Bold, clear, act as scannable anchors
-3. **Body text** — Short sentences, bullet points preferred over paragraphs
-4. **Proof elements** — Metrics and quotes should visually stand out (larger font, color, or callout box)
-5. **CTA** — Prominent placement, bottom of page or bottom-right
+1. **Headline**: o maior texto, no topo da página, comunica valor imediatamente
+2. **Títulos de seção**: em negrito e claros, funcionam como âncoras escaneáveis
+3. **Corpo do texto**: frases curtas, bullets preferíveis a parágrafos
+4. **Elementos de prova**: métricas e citações devem se destacar visualmente (fonte maior, cor ou caixa de destaque)
+5. **CTA**: posição proeminente, no fim da página ou no canto inferior direito
 
-### Whitespace
+### Espaço em branco
 
-- Margins: at least 0.75" on all sides
-- Space between sections: enough to visually separate (don't cram)
-- If it feels crowded, cut content. Never shrink font below 9pt.
+- Margens: pelo menos 0,75" (cerca de 2 cm) em todos os lados
+- Espaço entre seções: suficiente para separar visualmente (não aperte)
+- Se estiver apertado, corte conteúdo. Nunca reduza a fonte abaixo de 9pt.
 
-### Font Sizing
+### Tamanho da fonte
 
-| Element | Suggested Size |
-|---------|---------------|
+| Elemento | Tamanho sugerido |
+|----------|------------------|
 | Headline | 18-24pt |
-| Section headers | 12-14pt bold |
-| Body text | 10-11pt |
-| Fine print / footer | 8-9pt |
+| Títulos de seção | 12-14pt em negrito |
+| Corpo do texto | 10-11pt |
+| Letras miúdas / rodapé | 8-9pt |
 
-### Color
+### Cor
 
-- Use brand colors for headers and accents
-- Keep body text dark (black or near-black) on white
-- Limit accent colors to 1-2 for visual consistency
-- Use color to draw attention to metrics and CTAs
+- Use as cores da marca nos títulos e destaques
+- Mantenha o corpo do texto escuro (preto ou quase preto) sobre branco
+- Limite as cores de destaque a 1 ou 2 para manter a consistência visual
+- Use cor para chamar atenção para métricas e CTAs
 
-### File Format
+### Formato do arquivo
 
-- **PDF** for email attachments and leave-behinds
-- **Google Slides / PowerPoint** for editable versions reps can customize
-- Always include both — reps will customize, prospects want clean PDFs
+- **PDF** para anexos de e-mail e leave-behinds
+- **Google Slides / PowerPoint** para versões editáveis que os vendedores podem personalizar
+- Sempre inclua os dois: os vendedores vão personalizar, os prospects querem PDFs limpos

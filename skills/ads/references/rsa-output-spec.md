@@ -1,41 +1,41 @@
-# Google RSA Output Spec
+# Especificação de saída de RSA do Google
 
-When the user requests Google Ads RSAs (Responsive Search Ads), output MUST comply with these platform limits and structural requirements. Do not output any RSA that violates them.
+Quando o usuário pedir RSAs (Responsive Search Ads) do Google Ads, a saída DEVE cumprir estes limites da plataforma e estes requisitos estruturais. Não entregue nenhum RSA que os viole.
 
-## Hard limits per RSA (enforce before responding)
+## Limites rígidos por RSA (aplique antes de responder)
 
-- **Headlines:** exactly **15** per RSA, each **≤ 30 characters** (count characters, including spaces). Render as `1. ... (NN chars)` so the reader can verify.
-- **Descriptions:** exactly **4** per RSA, each **≤ 90 characters**.
-- **Paths:** up to 2 path fields, each **≤ 15 characters**.
-- **Final URL:** present, https.
-- **Pinning:** state any pinned positions explicitly. Default = unpinned unless user asks.
-- **Per-account guardrail:** Google enforces **3 RSAs max per ad group**. When the user asks for >3, group them by ad group.
+- **Headlines:** exatamente **15** por RSA, cada uma com **≤ 30 caracteres** (conte os caracteres, incluindo espaços). Apresente como `1. ... (NN chars)` para que o leitor possa verificar.
+- **Descrições:** exatamente **4** por RSA, cada uma com **≤ 90 caracteres**.
+- **Paths:** até 2 campos de path, cada um com **≤ 15 caracteres**.
+- **URL final:** presente, https.
+- **Fixação (pinning):** informe explicitamente qualquer posição fixada. O padrão = sem fixação, a menos que o usuário peça.
+- **Guardrail por conta:** o Google impõe **no máximo 3 RSAs por grupo de anúncios**. Quando o usuário pedir mais de 3, agrupe-os por grupo de anúncios.
 
-## Required sidecar artifacts (always include with RSA request)
+## Artefatos complementares obrigatórios (sempre inclua junto com um pedido de RSA)
 
-1. **Ad group structure**, labeled `Ad group structure:` — list each ad group with its theme, target keywords (match types), and which RSAs map to it.
-2. **Negative keyword list**, labeled `Negative keywords:` — minimum **8** entries, group-level vs campaign-level called out.
-3. **Sitelinks** (≥ 4), **Callouts** (≥ 4 ≤25 chars), **Structured snippets** if relevant.
+1. **Estrutura de grupos de anúncios**, rotulada `Ad group structure:` — liste cada grupo de anúncios com seu tema, palavras-chave-alvo (tipos de correspondência) e quais RSAs correspondem a ele.
+2. **Lista de palavras-chave negativas**, rotulada `Negative keywords:` — mínimo de **8** entradas, indicando as de nível de grupo vs. as de nível de campanha.
+3. **Sitelinks** (≥ 4), **Callouts** (≥ 4, ≤25 caracteres), **Snippets estruturados** se relevante.
 
-## Medical / CFM compliance (when product context indicates pt-BR medical practice)
+## Compliance médico / CFM (quando o contexto do produto indicar prática médica em pt-BR)
 
-If `.agents/product-marketing.md` indicates a Brazilian medical practice (CFM-regulated), the following terms are **forbidden** in headlines, descriptions, sitelinks, and callouts:
+Se `.agents/product-marketing.md` indicar uma prática médica brasileira (regulada pelo CFM), os termos a seguir são **proibidos** em headlines, descrições, sitelinks e callouts:
 
-- Superlatives: `#1`, `melhor`, `o melhor`, `melhor do brasil`, `top`, `referência`
-- Outcome promises: `garantido`, `garantia`, `cura`, `cura definitiva`, `100%`, `resultado garantido`, `livre da dor`
-- Comparative claims vs other doctors/clinics
+- Superlativos: `#1`, `melhor`, `o melhor`, `melhor do brasil`, `top`, `referência`
+- Promessas de resultado: `garantido`, `garantia`, `cura`, `cura definitiva`, `100%`, `resultado garantido`, `livre da dor`
+- Alegações comparativas com outros médicos/clínicas
 
-Use neutral framing: `atendimento`, `consulta`, `avaliação`, `segunda opinião`, `agende sua consulta`, `tire suas dúvidas`. Geo modifier (`Porto Alegre`, `POA`, `Zona Sul POA`) required where the prompt specifies a region.
+Use um enquadramento neutro: `atendimento`, `consulta`, `avaliação`, `segunda opinião`, `agende sua consulta`, `tire suas dúvidas`. O modificador geográfico (`Porto Alegre`, `POA`, `Zona Sul POA`) é obrigatório quando o prompt especificar uma região.
 
-## Output ORDER (mandatory — emit in this order to avoid truncation)
+## ORDEM de saída (obrigatória — emita nesta ordem para evitar truncamento)
 
-1. **Ad group structure** (short)
-2. **Negative keywords** (≥8, MANDATORY — emit BEFORE RSAs so it isn't dropped if output runs long)
+1. **Estrutura de grupos de anúncios** (curta)
+2. **Palavras-chave negativas** (≥8, OBRIGATÓRIAS — emita ANTES dos RSAs para que não sejam perdidas se a saída ficar longa)
 3. **Sitelinks** (≥4)
 4. **Callouts** (≥4)
-5. **RSA1, RSA2, RSA3** (largest section, last — safe to truncate gracefully)
+5. **RSA1, RSA2, RSA3** (a maior seção, por último — seguro truncar com elegância)
 
-## Output template (mandatory shape)
+## Template de saída (formato obrigatório)
 
 ```
 Ad group structure:
@@ -75,14 +75,14 @@ RSA2 — ...
 RSA3 — ...
 ```
 
-## Self-check before responding
+## Autocheck antes de responder
 
-Before sending the output, run this checklist mentally:
+Antes de enviar a saída, rode este checklist mentalmente:
 
-- [ ] Each RSA has exactly 15 headlines, exactly 4 descriptions.
-- [ ] Every headline is ≤30 chars; every description is ≤90 chars. Character counts printed.
-- [ ] Negative keyword list labeled and ≥8 entries.
-- [ ] Ad group structure labeled.
-- [ ] If medical (CFM): no forbidden superlative/outcome words; geo modifier present where required; language is pt-BR.
+- [ ] Cada RSA tem exatamente 15 headlines e exatamente 4 descrições.
+- [ ] Toda headline tem ≤30 caracteres; toda descrição tem ≤90 caracteres. Contagens de caracteres impressas.
+- [ ] Lista de palavras-chave negativas rotulada e com ≥8 entradas.
+- [ ] Estrutura de grupos de anúncios rotulada.
+- [ ] Se for médico (CFM): nenhuma palavra proibida de superlativo/resultado; modificador geográfico presente onde exigido; idioma pt-BR.
 
-If any check fails, rewrite before responding. Do not ship partial RSAs.
+Se qualquer checagem falhar, reescreva antes de responder. Não entregue RSAs parciais.

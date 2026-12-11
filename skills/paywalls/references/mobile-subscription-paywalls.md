@@ -1,69 +1,69 @@
-# Mobile Subscription App Paywalls
+# Paywalls de Apps Mobile de Assinatura
 
-Consumer iOS and Android subscription apps (fitness, learning, focus, faith, scanners) run on different paywall mechanics from SaaS upgrade screens. Billing goes through the app stores, the paywall usually sits inside onboarding, and most revenue comes from a yearly plan sold on day one. Use this reference for those apps; the rest of the skill still applies to the copy, design, and testing.
+Apps de assinatura de consumo para iOS e Android (fitness, aprendizado, foco, fé, scanners) funcionam com uma mecânica de paywall diferente das telas de upgrade de SaaS. A cobrança passa pelas lojas de aplicativos, o paywall geralmente fica dentro do onboarding e a maior parte da receita vem de um plano anual vendido logo no primeiro dia. Use esta referência para esses apps; o restante da skill continua valendo para a copy, o design e os testes.
 
-## Contents
+## Conteúdo
 
-- Placement: after the first personalized result
+- Posicionamento: depois do primeiro resultado personalizado
 - Hard paywall vs. freemium
-- Plan presentation
+- Apresentação dos planos
 - Trials
-- One abandon offer
-- Store fees and web checkout
-- Unit economics per download
-- App Store review checklist
+- Uma oferta de abandono
+- Taxas das lojas e checkout web
+- Unit economics por download
+- Checklist de revisão da App Store
 
-## Placement: after the first personalized result
+## Posicionamento: depois do primeiro resultado personalizado
 
-The common pattern is **onboarding → personalized result → paywall**. Onboarding asks a few questions about the user's goal, the app shows something built for them (a plan, a score, a first analysis), and the paywall follows while that result is on screen. The result is the value moment the paywall leans on; a paywall on first launch, before anything personal has happened, asks for money with nothing to point at.
+O padrão comum é **onboarding → resultado personalizado → paywall**. O onboarding faz algumas perguntas sobre o objetivo do usuário, o app mostra algo construído para ele (um plano, uma pontuação, uma primeira análise) e o paywall vem enquanto esse resultado está na tela. O resultado é o momento de valor em que o paywall se apoia; um paywall na primeira abertura, antes de qualquer coisa pessoal ter acontecido, pede dinheiro sem ter nada para apontar.
 
 ## Hard paywall vs. freemium
 
-A hard paywall (no core use without a trial or purchase) and freemium (a capped free tier) are both legitimate. RevenueCat's State of Subscription Apps 2026 found hard-paywall apps converting roughly five times as many users to paid in the first 35 days as freemium apps, while one-year retention of yearly subscribers was about the same for both (27% vs. 28%). Freemium still fits when the free tier drives sharing or word of mouth. If you keep a free tier, cap it daily so the limit is felt in the habit, not after a month.
+Um hard paywall (nenhum uso do núcleo sem trial ou compra) e o freemium (um plano gratuito limitado) são ambos legítimos. O State of Subscription Apps 2026, da RevenueCat, constatou que apps com hard paywall converteram cerca de cinco vezes mais usuários em pagantes nos primeiros 35 dias do que apps freemium, enquanto a retenção de um ano dos assinantes anuais foi praticamente a mesma nos dois (27% vs. 28%). O freemium ainda se encaixa quando o plano gratuito impulsiona o compartilhamento ou o boca a boca. Se mantiver um plano gratuito, limite-o por dia, para que o limite seja sentido no hábito e não só depois de um mês.
 
-## Plan presentation
+## Apresentação dos planos
 
-1. **Lead with the yearly plan**, with the per-week or per-month equivalent as supporting text ("$0.58/week, billed $29.99 yearly"). The billed amount and period must stay clear; the breakdown is framing, not a replacement.
-2. **Offer at most one shorter option** (weekly or monthly) as the comparison.
-3. **Localize prices by storefront** rather than converting one price.
-4. **Test price, plan mix, trial length, and design** remotely so changes don't need an app release. Paywall platforms such as Superwall, RevenueCat Paywalls, and Adapty do this; pick on fit with your stack.
+1. **Comece pelo plano anual**, com o equivalente por semana ou por mês como texto de apoio ("$0.58/week, billed $29.99 yearly"). O valor cobrado e o período precisam continuar claros; a divisão é enquadramento, não substituição.
+2. **Ofereça no máximo uma opção mais curta** (semanal ou mensal) como comparação.
+3. **Localize os preços por loja (storefront)** em vez de converter um único preço.
+4. **Teste preço, mix de planos, duração do trial e design** remotamente, para que as mudanças não exijam um novo release do app. Plataformas de paywall como Superwall, RevenueCat Paywalls e Adapty fazem isso; escolha conforme o encaixe com a sua stack.
 
 ## Trials
 
-- **Offer a free trial on the yearly plan** and schedule a reminder before it ends. Surprise renewals drive refunds, one-star reviews, and chargebacks.
-- **Trial length is a test, not a default.** RevenueCat's 2026 data shows longer trials (17+ days) converting at a higher median rate than trials of four days or less, at the cost of waiting longer for revenue. Short trials suit apps where value lands in a day or two; longer trials suit habits that take a week to form.
+- **Ofereça um teste grátis no plano anual** e agende um lembrete antes do fim. Renovações-surpresa geram reembolsos, avaliações de uma estrela e chargebacks.
+- **A duração do trial é um teste, não um padrão.** Os dados de 2026 da RevenueCat mostram que trials mais longos (17+ dias) convertem com uma taxa mediana maior do que trials de quatro dias ou menos, ao custo de esperar mais pela receita. Trials curtos servem a apps em que o valor chega em um ou dois dias; trials mais longos servem a hábitos que levam uma semana para se formar.
 
-## One abandon offer
+## Uma oferta de abandono
 
-When someone closes the paywall without starting a trial, one discounted yearly offer is a standard move. Show it **once**, not on every close, and keep it consistent with the rules in the main skill (respect the no, no fake countdowns).
+Quando alguém fecha o paywall sem iniciar um trial, uma oferta anual com desconto é uma jogada padrão. Mostre-a **uma vez**, não a cada fechamento, e mantenha-a coerente com as regras da skill principal (respeite o não, sem contagens regressivas falsas).
 
-## Store fees and web checkout
+## Taxas das lojas e checkout web
 
-Fees change and differ by country, so treat these as a snapshot (October 2026) and check current terms before modeling:
+As taxas mudam e variam por país; portanto, trate isto como um retrato do momento (outubro de 2026) e confira os termos atuais antes de modelar:
 
-- **Apple:** subscriptions pay 15% for members of the App Store Small Business Program (under $1M in annual proceeds). Otherwise 30% in a subscriber's first year and 15% after.
-- **Google Play (US, UK, EEA, from June 30, 2026):** a 10% service fee on subscriptions plus a 5% billing fee when Google Play's billing is used, so 15% in practice. The 10% service fee also applies when users pay through an alternative biller or a web link; only the billing fee drops away. Other markets follow on later dates.
-- **US iOS link-outs to web checkout** are allowed, and Apple's commission on them is still being set in court. Model the web path at a range of possible rates rather than at zero.
+- **Apple:** as assinaturas pagam 15% para membros do App Store Small Business Program (menos de US$ 1 milhão em proceeds anuais). Nos demais casos, 30% no primeiro ano de um assinante e 15% depois.
+- **Google Play (EUA, Reino Unido, EEE, a partir de 30 de junho de 2026):** uma taxa de serviço de 10% sobre as assinaturas mais uma taxa de cobrança de 5% quando se usa o billing do Google Play, ou seja, 15% na prática. A taxa de serviço de 10% também se aplica quando os usuários pagam por um cobrador alternativo ou por um link web; só a taxa de cobrança deixa de existir. Outros mercados seguem em datas posteriores.
+- **Link-outs de iOS para checkout web nos EUA** são permitidos, e a comissão da Apple sobre eles ainda está sendo definida na justiça. Modele o caminho web com uma faixa de taxas possíveis, em vez de zero.
 
-**Web-to-app funnel:** ad → web onboarding quiz → web paywall → download link. It moves payment off the store and lets you test onboarding without app releases, but it adds a step between the ad and the app. Check each storefront's link-out rules before building it.
+**Funil web-to-app:** anúncio → quiz de onboarding na web → paywall na web → link de download. Ele tira o pagamento da loja e permite testar o onboarding sem releases do app, mas acrescenta uma etapa entre o anúncio e o app. Confira as regras de link-out de cada loja antes de construí-lo.
 
-## Unit economics per download
+## Unit economics por download
 
 ```
-revenue per download = trial start rate × trial-to-paid rate × yearly price × (1 − store fee)
+receita por download = taxa de início de trial × taxa de trial-para-pago × preço anual × (1 − taxa da loja)
 ```
 
-One founder's working estimate is 30% of downloads starting a trial and 30% of trials paying about $30 a year, which comes to about $2.70 per download before fees. Treat that as a starting assumption to replace with your own numbers within a few weeks of launch, not a benchmark. Revenue per download is what tells you how much you can pay per install on ads or creators.
+A estimativa de trabalho de um fundador é que 30% dos downloads iniciam um trial e 30% dos trials pagam cerca de US$ 30 por ano, o que dá cerca de US$ 2,70 por download antes das taxas. Trate isso como uma premissa inicial a ser substituída pelos seus próprios números em poucas semanas após o lançamento, não como um benchmark. A receita por download é o que diz quanto você pode pagar por instalação em anúncios ou criadores.
 
-## App Store review checklist
+## Checklist de revisão da App Store
 
-- [ ] Price, billing period, trial length, and "auto-renews until cancelled" shown on the paywall
-- [ ] Links to Terms of Use (EULA) and Privacy Policy
-- [ ] Restore Purchases
-- [ ] A visible close button, no dark patterns
-- [ ] Trial-ending reminder scheduled
-- [ ] `paywall_viewed`, `trial_started`, and `subscription_started` events fire with the paywall variant ID
+- [ ] Preço, período de cobrança, duração do trial e "renova automaticamente até o cancelamento" exibidos no paywall
+- [ ] Links para os Termos de Uso (EULA) e a Política de Privacidade
+- [ ] Restaurar compras (Restore Purchases)
+- [ ] Um botão de fechar visível, sem dark patterns
+- [ ] Lembrete de fim de trial agendado
+- [ ] Os eventos `paywall_viewed`, `trial_started` e `subscription_started` disparam com o ID da variante do paywall
 
 ---
 
-*Patterns adapted from Blake Anderson's ai-app-playbook (MIT, October 2026); conversion and trial-length data from RevenueCat's State of Subscription Apps 2026; fees from Google's Android Developers Blog (June 2026), Apple's Small Business Program terms, and coverage of the Epic v. Apple link-out proceedings.*
+*Padrões adaptados do ai-app-playbook de Blake Anderson (MIT, outubro de 2026); dados de conversão e de duração do trial do State of Subscription Apps 2026 da RevenueCat; taxas do Android Developers Blog do Google (junho de 2026), dos termos do Small Business Program da Apple e da cobertura dos processos de link-out do caso Epic v. Apple.*

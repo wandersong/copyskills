@@ -1,154 +1,154 @@
-# On-Page and Content Quality Audit
+# Auditoria on-page e de qualidade de conteúdo
 
-The on-page and content checks for the SEO Audit skill. Run them after crawlability and technical foundations are sound.
+As checagens on-page e de conteúdo da skill de auditoria de SEO. Execute-as depois que a rastreabilidade e os fundamentos técnicos estiverem em ordem.
 
-## Contents
-- [On-Page SEO Audit](#on-page-seo-audit)
-  - [Title Tags](#title-tags)
-  - [Meta Descriptions](#meta-descriptions)
-  - [Heading Structure](#heading-structure)
-  - [Content Optimization](#content-optimization)
-  - [Image Optimization](#image-optimization)
-  - [Internal Linking](#internal-linking)
-  - [Keyword Targeting](#keyword-targeting)
-- [Content Quality Assessment](#content-quality-assessment)
-  - [E-E-A-T Signals](#e-e-a-t-signals)
-  - [Content Depth](#content-depth)
-  - [User Engagement Signals](#user-engagement-signals)
+## Sumário
+- [Auditoria de SEO on-page](#on-page-seo-audit)
+  - [Title tags](#title-tags)
+  - [Meta descriptions](#meta-descriptions)
+  - [Estrutura de headings](#heading-structure)
+  - [Otimização de conteúdo](#content-optimization)
+  - [Otimização de imagens](#image-optimization)
+  - [Links internos](#internal-linking)
+  - [Direcionamento de palavras-chave](#keyword-targeting)
+- [Avaliação da qualidade do conteúdo](#content-quality-assessment)
+  - [Sinais de E-E-A-T](#e-e-a-t-signals)
+  - [Profundidade do conteúdo](#content-depth)
+  - [Sinais de engajamento do usuário](#user-engagement-signals)
 
 ---
 
-## On-Page SEO Audit
+## Auditoria de SEO on-page
 
-### Title Tags
+### Title tags
 
-**Check for:** unique titles, primary query near the front, about 50–60 characters, a reason to click, alignment with the H1, and a pattern that fits the page type.
+**Verifique:** títulos únicos, a consulta principal perto do início, cerca de 50 a 60 caracteres, um motivo para clicar, alinhamento com o H1 e um padrão que se encaixe no tipo de página.
 
-**Common issues:** duplicates, truncation, keyword stuffing, missing titles, and titles Google rewrites in results. Patterns by page type, the rewrite triggers, and a bulk-audit format are in [title-tags.md](title-tags.md).
+**Problemas comuns:** duplicatas, truncamento, keyword stuffing, títulos ausentes e títulos que o Google reescreve nos resultados. Os padrões por tipo de página, os gatilhos de reescrita e um formato de auditoria em massa estão em [title-tags.md](title-tags.md).
 
-### Meta Descriptions
+### Meta descriptions
 
-**Check for:**
-- Unique descriptions per page
-- 150-160 characters
-- Includes primary keyword
-- Clear value proposition
+**Verifique:**
+- Descrições únicas por página
+- 150 a 160 caracteres
+- Inclui a palavra-chave principal
+- Proposta de valor clara
 - Call to action
 
-**Common issues:**
-- Duplicate descriptions
-- Auto-generated garbage
-- Too long/short
-- No compelling reason to click
+**Problemas comuns:**
+- Descrições duplicadas
+- Lixo gerado automaticamente
+- Longas ou curtas demais
+- Nenhum motivo convincente para clicar
 
-### Heading Structure
+### Estrutura de headings
 
-**Check for:**
-- One H1 per page
-- H1 contains primary keyword
-- Logical hierarchy (H1 → H2 → H3)
-- Headings describe content
-- Not just for styling
+**Verifique:**
+- Um H1 por página
+- O H1 contém a palavra-chave principal
+- Hierarquia lógica (H1 → H2 → H3)
+- Os headings descrevem o conteúdo
+- Não usados apenas para estilo
 
-**Common issues:**
-- Multiple H1s
-- Skip levels (H1 → H3)
-- Headings used for styling only
-- No H1 on page
+**Problemas comuns:**
+- Vários H1
+- Níveis pulados (H1 → H3)
+- Headings usados só para estilização
+- Nenhum H1 na página
 
-### Content Optimization
+### Otimização de conteúdo
 
-**Primary Page Content**
-- Keyword in first 100 words
-- Related keywords naturally used
-- Sufficient depth/length for topic
-- Answers search intent
-- Better than competitors
+**Conteúdo principal da página**
+- Palavra-chave nas primeiras 100 palavras
+- Palavras-chave relacionadas usadas de forma natural
+- Profundidade/extensão suficiente para o tema
+- Responde à intenção de busca
+- Melhor que os concorrentes
 
-**Thin Content Issues**
-- Pages with little unique content
-- Tag/category pages with no value
+**Problemas de thin content**
+- Páginas com pouco conteúdo exclusivo
+- Páginas de tag/categoria sem valor
 - Doorway pages
-- Duplicate or near-duplicate content
+- Conteúdo duplicado ou quase duplicado
 
-### Image Optimization
+### Otimização de imagens
 
-**Check for:**
-- Descriptive file names
-- Alt text on all images
-- Alt text describes image
-- Compressed file sizes
-- Modern formats (WebP)
-- Lazy loading implemented
-- Responsive images
+**Verifique:**
+- Nomes de arquivo descritivos
+- Texto alternativo (alt) em todas as imagens
+- O alt descreve a imagem
+- Tamanhos de arquivo compactados
+- Formatos modernos (WebP)
+- Lazy loading implementado
+- Imagens responsivas
 
-### Internal Linking
+### Links internos
 
-**Check for:**
-- Important pages well-linked
-- Descriptive anchor text
-- Logical link relationships
-- No broken internal links
-- Reasonable link count per page
+**Verifique:**
+- Páginas importantes bem linkadas
+- Texto âncora descritivo
+- Relações lógicas entre os links
+- Nenhum link interno quebrado
+- Quantidade razoável de links por página
 
-**Common issues:**
-- Orphan pages (no internal links)
-- Over-optimized anchor text
-- Important pages buried
-- Excessive footer/sidebar links
+**Problemas comuns:**
+- Páginas órfãs (sem links internos)
+- Texto âncora superotimizado
+- Páginas importantes enterradas
+- Excesso de links no rodapé/sidebar
 
-### Keyword Targeting
+### Direcionamento de palavras-chave
 
-**Per Page**
-- Clear primary keyword target
-- Title, H1, URL aligned
-- Content satisfies search intent
-- Not competing with other pages (cannibalization)
+**Por página**
+- Alvo claro de palavra-chave principal
+- Title, H1 e URL alinhados
+- O conteúdo satisfaz a intenção de busca
+- Não compete com outras páginas (canibalização)
 
-**Site-Wide**
-- Keyword mapping document
-- No major gaps in coverage
-- No keyword cannibalization
-- Logical topical clusters
+**No site inteiro**
+- Documento de mapeamento de palavras-chave
+- Sem grandes lacunas de cobertura
+- Sem canibalização de palavras-chave
+- Clusters temáticos lógicos
 
 ---
 
-## Content Quality Assessment
+## Avaliação da qualidade do conteúdo
 
-### E-E-A-T Signals
+### Sinais de E-E-A-T
 
-**Experience**
-- First-hand experience demonstrated
-- Original insights/data
-- Real examples and case studies
+**Experiência (Experience)**
+- Experiência de primeira mão demonstrada
+- Insights/dados originais
+- Exemplos reais e cases
 
 **Expertise**
-- Author credentials visible
-- Accurate, detailed information
-- Properly sourced claims
+- Credenciais do autor visíveis
+- Informação precisa e detalhada
+- Afirmações com fontes adequadas
 
-**Authoritativeness**
-- Recognized in the space
-- Cited by others
-- Industry credentials
+**Autoridade (Authoritativeness)**
+- Reconhecimento no setor
+- Citado por outros
+- Credenciais do setor
 
-**Trustworthiness**
-- Accurate information
-- Transparent about business
-- Contact information available
-- Privacy policy, terms
-- Secure site (HTTPS)
+**Confiabilidade (Trustworthiness)**
+- Informação precisa
+- Transparência sobre o negócio
+- Informações de contato disponíveis
+- Política de privacidade, termos
+- Site seguro (HTTPS)
 
-### Content Depth
+### Profundidade do conteúdo
 
-- Comprehensive coverage of topic
-- Answers follow-up questions
-- Better than top-ranking competitors
-- Facts and examples current; flag date-only freshness bumps. Change the visible update date and `dateModified` only for substantive content edits, preserve the original `datePublished`, and keep equivalent visible and structured dates consistent. A year swap, typo fix, rebuild, or redeploy alone does not qualify. See [Google's people-first](https://developers.google.com/search/docs/fundamentals/creating-helpful-content#avoid-creating-search-engine-first-content) and [byline-date guidance](https://developers.google.com/search/docs/appearance/publication-dates).
+- Cobertura abrangente do tema
+- Responde às perguntas de acompanhamento
+- Melhor que os concorrentes mais bem ranqueados
+- Fatos e exemplos atuais; sinalize atualizações de frescor feitas só na data. Altere a data de atualização visível e o `dateModified` apenas em edições substantivas de conteúdo, preserve o `datePublished` original e mantenha consistentes as datas visíveis e as estruturadas equivalentes. A simples troca do ano, a correção de um erro de digitação, uma reconstrução ou um novo deploy não se qualificam. Veja a [orientação people-first](https://developers.google.com/search/docs/fundamentals/creating-helpful-content#avoid-creating-search-engine-first-content) e a [orientação sobre datas em bylines](https://developers.google.com/search/docs/appearance/publication-dates) do Google.
 
-### User Engagement Signals
+### Sinais de engajamento do usuário
 
-- Time on page
-- Bounce rate in context
-- Pages per session
-- Return visits
+- Tempo na página
+- Taxa de rejeição (bounce rate) em contexto
+- Páginas por sessão
+- Visitas de retorno

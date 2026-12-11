@@ -1,122 +1,122 @@
-# Sourcing, Enrichment, and Verification
+# Sourcing, enriquecimento e verificação
 
-How to get contacts legitimately, fill in missing data without paying twice or trusting bad data, and verify every address before it reaches a sequence.
+Como obter contatos de forma legítima, preencher dados faltantes sem pagar duas vezes nem confiar em dados ruins e verificar cada endereço antes que ele chegue a uma cadência.
 
-## Sourcing without scraping LinkedIn
+## Sourcing sem fazer scraping do LinkedIn
 
-LinkedIn is where the people are, and scraping it is where the lawsuits are (see [compliance.md](compliance.md)). The workable pattern:
+O LinkedIn é onde as pessoas estão, e fazer scraping dele é onde estão os processos judiciais (veja [compliance.md](compliance.md)). O padrão que funciona:
 
-1. **Define the audience in Sales Navigator** (or LinkedIn search): titles, seniority, company size, industry, geography, recent job changes, growth. This is research, which is fine.
-2. **Pull the contacts from a licensed database** using the same filters: Apollo, ZoomInfo, Clay's providers, Prospeo, and similar. They're licensed to provide the data and carry the provenance.
-3. **Use LinkedIn by hand** for Tier 1 accounts: confirm the person still holds the role, read their recent posts, decide whether to connect.
+1. **Defina o público no Sales Navigator** (ou na busca do LinkedIn): cargos, senioridade, porte da empresa, setor, geografia, mudanças recentes de cargo, crescimento. Isso é pesquisa, e tudo bem.
+2. **Puxe os contatos de uma base licenciada** com os mesmos filtros: Apollo, ZoomInfo, provedores do Clay, Prospeo e similares. Eles têm licença para fornecer os dados e carregam a procedência.
+3. **Use o LinkedIn à mão** para as contas Tier 1: confirme que a pessoa ainda ocupa o cargo, leia os posts recentes, decida se vale conectar.
 
-Other sources that don't involve LinkedIn:
+Outras fontes que não envolvem o LinkedIn:
 
-| Source | Good for | Notes |
+| Fonte | Boa para | Observações |
 |--------|----------|-------|
-| Job boards via TheirStack or PredictLeads | Companies hiring in your function | Also reveals their tools |
-| Directories and marketplaces | Niche lists: app store developers, agency directories, partner listings, software review categories | Check each site's terms; prefer official APIs or exports |
-| Competitor customer pages | Logos and case studies | Public, but use them as accounts, not as a pitch ("I see you use X") |
-| Google Places API | Local and SMB lists | The compliant programmatic route; see compliance.md |
-| GitHub | Developer tools | See the SaaS branch reference |
-| Podcast guests, conference speakers | Leaders who talk publicly | Ready-made research material too |
-| AI list builders (Exa Websets, Parallel FindAll) | Niche lists from a plain-English description ("Series A fintechs that added a pricing page this year") | Precise but incomplete. In one 2026 evaluation the best tool found about a fifth of possible matches, at high precision. Use them for depth, not coverage |
-| Apify actors | Structured data from sites without an API | Pick actors for public sites whose terms allow it; never for LinkedIn |
-| Lookalikes | "More companies like our best customers" | Exa `find-similar`, Ocean.io, or seed-based search in your database |
+| Sites de vagas via TheirStack ou PredictLeads | Empresas contratando na sua função | Revela também as ferramentas delas |
+| Diretórios e marketplaces | Listas de nicho: desenvolvedores de lojas de apps, diretórios de agências, listas de parceiros, categorias de sites de avaliação de software | Confira os termos de cada site; prefira APIs oficiais ou exportações |
+| Páginas de clientes de concorrentes | Logos e cases | Públicas, mas use-as como contas, não como argumento ("vejo que vocês usam X") |
+| Google Places API | Listas locais e de SMB | O caminho programático em conformidade; veja compliance.md |
+| GitHub | Ferramentas para desenvolvedores | Veja a referência da ramificação SaaS |
+| Convidados de podcasts, palestrantes de conferências | Líderes que falam em público | Material de pesquisa pronto também |
+| Construtores de lista com IA (Exa Websets, Parallel FindAll) | Listas de nicho a partir de uma descrição em linguagem comum ("fintechs Série A que adicionaram uma página de preços este ano") | Precisas, mas incompletas. Em uma avaliação de 2026, a melhor ferramenta achou cerca de um quinto das correspondências possíveis, com alta precisão. Use-as por profundidade, não por cobertura |
+| Actors do Apify | Dados estruturados de sites sem API | Escolha actors para sites públicos cujos termos permitam; nunca para o LinkedIn |
+| Lookalikes | "Mais empresas como nossos melhores clientes" | `find-similar` do Exa, Ocean.io ou busca por sementes na sua base |
 
-## Enrichment: run providers in order
+## Enriquecimento: rode os provedores em ordem
 
-No single provider finds everyone, and the ones that find the most also return more wrong data. The standard approach is a **waterfall**: query providers one at a time and stop at the first confident result.
+Nenhum provedor sozinho encontra todo mundo, e os que mais encontram também devolvem mais dados errados. A abordagem padrão é uma **cascata (waterfall)**: consulte os provedores um de cada vez e pare no primeiro resultado confiante.
 
-1. **Order providers by accuracy for your ICP, then by coverage.** Independent comparisons disagree wildly. Different 2025–26 benchmarks put the same tools anywhere from 25% to 87% find rates, and the highest finders sometimes had four times the false-positive rate. Run your own bake-off (below).
-2. **Stop at the first result that passes verification.** Paying three providers for the same contact is the most common waste.
-3. **Set a cost cap per contact** and log which provider filled each field.
-4. **Mobile numbers are for Tier 1 only.** They're the most expensive field, and many are personal phones (see the phone rules in compliance.md). For EU and UK numbers, providers with human-verified European data tend to do better.
-5. **Keep the enrichment result in your data, not just the sending tool**, so you can re-verify later and answer data subject requests.
+1. **Ordene os provedores pela precisão para o seu ICP e depois pela cobertura.** Comparações independentes discordam muito. Diferentes benchmarks de 2025–26 colocaram as mesmas ferramentas em qualquer ponto entre 25% e 87% de taxa de acerto, e os que mais encontravam às vezes tinham quatro vezes a taxa de falsos positivos. Faça o seu próprio bake-off (abaixo).
+2. **Pare no primeiro resultado que passar na verificação.** Pagar três provedores pelo mesmo contato é o desperdício mais comum.
+3. **Defina um teto de custo por contato** e registre qual provedor preencheu cada campo.
+4. **Números de celular são só para Tier 1.** São o campo mais caro e muitos são telefones pessoais (veja as regras de telefone em compliance.md). Para números da UE e do Reino Unido, provedores com dados europeus verificados por humanos tendem a se sair melhor.
+5. **Guarde o resultado do enriquecimento nos seus dados, não só na ferramenta de envio**, para poder reverificar depois e responder a solicitações de titulares de dados.
 
-For acceptance rules per field, cache keys, and how to treat errors versus genuine no-matches, see [enrichment-playbook.md](enrichment-playbook.md). Clay is the common way to orchestrate a waterfall across many providers. FullEnrich and similar aggregators do it as a single API call. Building it yourself means calling each provider's API in sequence.
+Para regras de aceitação por campo, chaves de cache e como tratar erros versus ausências genuínas de correspondência, veja [enrichment-playbook.md](enrichment-playbook.md). O Clay é a forma comum de orquestrar uma cascata entre muitos provedores. FullEnrich e agregadores semelhantes fazem isso em uma única chamada de API. Construir você mesmo significa chamar a API de cada provedor em sequência.
 
-### Provider bake-off
+### Bake-off de provedores
 
-Before committing to a provider or an order, test on your own ICP:
-1. Take 200 contacts you already know are correct (customers, recent conversations).
-2. Strip the emails and phones, then run each candidate provider.
-3. Score each: **found**, **correct**, **wrong** (a confident answer that was false), **cost per correct contact**.
-4. Order the waterfall by fewest wrong answers first, then by cost per correct contact.
+Antes de se comprometer com um provedor ou com uma ordem, teste no seu próprio ICP:
+1. Pegue 200 contatos que você já sabe que estão corretos (clientes, conversas recentes).
+2. Remova os e-mails e telefones e rode cada provedor candidato.
+3. Pontue cada um: **encontrado**, **correto**, **errado** (uma resposta confiante que era falsa), **custo por contato correto**.
+4. Ordene a cascata primeiro pelo menor número de respostas erradas e depois pelo custo por contato correto.
 
-Repeat each quarter, because providers' data quality shifts.
+Repita a cada trimestre, porque a qualidade dos dados dos provedores muda.
 
-## Verification
+## Verificação
 
-Verify every address before it reaches a sequence. This is the single cheapest protection for sender reputation.
+Verifique cada endereço antes que ele chegue a uma cadência. É a proteção mais barata da reputação do remetente.
 
-**When to verify**
-- When you enrich the contact.
-- Right before upload, on every list. Re-validate within 7 days of sending if the list sat. B2B data decays steadily (vendor estimates run around 2% a month and 20–30% a year).
-- Re-verify CRM contacts every quarter, and anything older than 30–60 days before using it.
+**Quando verificar**
+- Quando você enriquece o contato.
+- Logo antes do upload, em toda lista. Revalide até 7 dias antes do envio se a lista ficou parada. Dados B2B decaem de forma constante (estimativas de fornecedores giram em torno de 2% ao mês e 20–30% ao ano).
+- Reverifique os contatos do CRM a cada trimestre, e qualquer coisa com mais de 30–60 dias antes de usá-la.
 
-Cut competitors, wrong personas, do-not-contact entries, and duplicates **before** you validate, so you don't pay credits for leads you'll drop (see [list-sizing-and-refill.md](list-sizing-and-refill.md)).
+Corte concorrentes, personas erradas, entradas da lista de não contatar e duplicados **antes** de validar, para não pagar créditos por leads que você vai descartar (veja [list-sizing-and-refill.md](list-sizing-and-refill.md)).
 
-**What to do with each result**
+**O que fazer com cada resultado**
 
-| Result | Action |
+| Resultado | Ação |
 |--------|--------|
-| Valid | Send |
-| Invalid, disposable, or spam trap | Suppress permanently |
-| Role address (info@, hello@, sales@) | Skip by default in personal sequences. Include only on an explicit yes for a specific campaign. Local businesses that publish one as their main contact are the usual exception |
-| **Catch-all (accept-all)** | Deeper pass, then the default policy below |
-| Unknown | Retry once later; don't send if it's still unknown |
+| Válido | Envie |
+| Inválido, descartável ou spam trap | Suprima em definitivo |
+| Endereço de função (info@, hello@, sales@) | Pule por padrão em cadências pessoais. Inclua apenas com um sim explícito para uma campanha específica. Negócios locais que publicam um como contato principal são a exceção usual |
+| **Catch-all (accept-all)** | Checagem mais profunda, depois a política padrão abaixo |
+| Desconhecido | Tente de novo uma vez mais tarde; não envie se continuar desconhecido |
 
-**Catch-all domains** accept mail for any address, so basic verification can't tell whether the person exists. They make up a large share of B2B domains (vendor estimates run 15–28%), and far more for founder and agency audiences, which are heavy on Google Workspace. In one 54-address list of that kind, 36 came back accept-all on the standard pass. The catch-all decision can change list size more than anything else.
+**Domínios catch-all** aceitam e-mail para qualquer endereço, então a verificação básica não consegue dizer se a pessoa existe. Eles formam uma parcela grande dos domínios B2B (estimativas de fornecedores giram em 15–28%), e muito mais em públicos de fundadores e agências, que usam muito Google Workspace. Em uma lista de 54 endereços desse tipo, 36 voltaram accept-all na checagem padrão. A decisão sobre catch-all pode alterar o tamanho da lista mais que qualquer outra.
 
-**Default catch-all policy** (use it unless the user opts into something riskier):
-1. **Keep the safest-bet results only**: valid, plus accept-all addresses that a deeper pass resolves to valid.
-2. **Run the deeper pass on the accept-all results only**, not the whole list. A deeper pass uses a verifier that goes beyond the SMTP check (BounceBan, Scrubby, Truelist's Enhanced strategy, and others combine extra signals). Some verifiers only mark catch-alls "risky." In the 54-address list above, the deeper pass resolved 26 of the 36 to valid, 7 to invalid, and left 3 still accept-all. Without it, two thirds of the list would have been dropped or sent blind.
-3. **Drop what is still accept-all** after the deeper pass. Send it only if the user opts in, and then only for Tier 1 accounts, from separate, lower-volume inboxes, with bounces watched closely.
+**Política padrão para catch-all** (use-a a menos que o usuário opte por algo mais arriscado):
+1. **Mantenha só os resultados mais seguros**: válidos, mais os endereços accept-all que uma checagem mais profunda resolve como válidos.
+2. **Rode a checagem profunda apenas nos resultados accept-all**, não na lista toda. A checagem profunda usa um verificador que vai além do teste SMTP (BounceBan, Scrubby, a estratégia Enhanced do Truelist e outros combinam sinais adicionais). Alguns verificadores só marcam catch-alls como "arriscados". Na lista de 54 endereços acima, a checagem profunda resolveu 26 dos 36 como válidos, 7 como inválidos e deixou 3 ainda accept-all. Sem ela, dois terços da lista teriam sido descartados ou enviados às cegas.
+3. **Descarte o que continuar accept-all** depois da checagem profunda. Envie só se o usuário optar, e então apenas para contas Tier 1, de caixas de entrada separadas e de menor volume, acompanhando os bounces de perto.
 
-With this policy, one set of campaigns across three brands had 11 bounces on about 3,700 sends (0.29%).
+Com essa política, um conjunto de campanhas em três marcas teve 11 bounces em cerca de 3.700 envios (0,29%).
 
-**Estimating validation credits.** The deeper pass costs more than a standard check (3 credits per address in one setup; check your verifier's pricing). Estimate before you run it:
+**Estimando créditos de validação.** A checagem profunda custa mais que uma checagem padrão (3 créditos por endereço em uma configuração; confira o preço do seu verificador). Estime antes de rodar:
 
 ```text
 credits = list size × 1 (standard pass) + accept-all count × deeper-pass cost
 credits per sendable lead = credits ÷ (valid + resolved-valid)
 ```
 
-For the 54-address list, at 1 credit per standard check: 54 + 36 × 3 = 162 credits, of which 108 went to the deeper pass and bought 26 sendable leads, about 4 credits each. The share of accept-all results drives the cost, so estimate it from a small sample of the audience before validating a whole list. If the deeper pass costs more per resolved lead than sourcing a new one, source more instead.
+Para a lista de 54 endereços, a 1 crédito por checagem padrão: 54 + 36 × 3 = 162 créditos, dos quais 108 foram para a checagem profunda e compraram 26 leads enviáveis, cerca de 4 créditos cada. A parcela de resultados accept-all é que determina o custo, então estime-a com uma pequena amostra do público antes de validar uma lista inteira. Se a checagem profunda custar mais por lead resolvido do que levantar um novo, levante mais.
 
-**Hard limits:** keep bounces under 2% per campaign (under 1% is best in class) and pause automatically above that. See the cold-email skill's deliverability reference.
+**Limites rígidos:** mantenha os bounces abaixo de 2% por campanha (abaixo de 1% é o melhor da categoria) e pause automaticamente acima disso. Veja a referência de entregabilidade da skill cold-email.
 
-### After upload: the stuck-verification trap
+### Depois do upload: a armadilha da verificação travada
 
-A validated list can still stall in the sending tool. Uploading 70 validated leads to a sending tool with its own verification switched on put them into a pending state that never cleared, and nothing was sent.
+Uma lista validada ainda pode travar na ferramenta de envio. Subir 70 leads validados para uma ferramenta de envio com a verificação própria ligada colocou todos em um estado pendente que nunca saiu, e nada foi enviado.
 
-- **Upload with the sending tool's own verification off** when the list has already been validated.
-- **Check a sample in the sending tool after upload**: open a handful of leads and confirm their status is active (not pending or verifying) and that they are scheduled in the campaign.
-- If leads are stuck pending, remove and re-upload them with the tool's verification off rather than waiting.
+- **Faça o upload com a verificação da própria ferramenta de envio desligada** quando a lista já foi validada.
+- **Confira uma amostra na ferramenta de envio depois do upload**: abra alguns leads e confirme que o status é ativo (não pendente nem em verificação) e que estão agendados na campanha.
+- Se os leads ficarem travados em pendente, remova-os e suba de novo com a verificação da ferramenta desligada, em vez de esperar.
 
-## Suppression list
+## Lista de supressão
 
-Keep one suppression list, synced to every tool that sends (email tool, LinkedIn tool, dialer, CRM), and check it before every send:
-- Unsubscribes and opt-outs from any channel
-- Hard bounces and invalid addresses
-- Current customers and open deals (outbound to them is a sales-team problem)
-- Competitors and partners
-- People who replied "not interested," for the cooldown period you choose
-- Do-not-contact requests and data deletion requests
+Mantenha uma lista de supressão, sincronizada com todas as ferramentas que enviam (e-mail, LinkedIn, discador, CRM), e consulte-a antes de cada envio:
+- Descadastros e opt-outs de qualquer canal
+- Hard bounces e endereços inválidos
+- Clientes atuais e negócios em aberto (outbound para eles é um problema do time de vendas)
+- Concorrentes e parceiros
+- Pessoas que responderam "sem interesse", pelo período de espera que você escolher
+- Pedidos de não contatar e pedidos de exclusão de dados
 
-Key it on email, LinkedIn URL, and phone number so a person removed in one channel is removed in all of them.
+Use como chave o e-mail, a URL do LinkedIn e o número de telefone, para que uma pessoa removida em um canal seja removida em todos.
 
-**Do-not-contact list.** Competitors, agencies, and anyone who said no go on a do-not-contact list that is checked before every upload, not only before sends. Export unsubscribes from the sending tool into it on a schedule (at least before each upload), so an opt-out in one campaign or brand reaches the next list.
+**Lista de não contatar.** Concorrentes, agências e qualquer pessoa que disse não entram em uma lista de não contatar consultada antes de cada upload, não só antes dos envios. Exporte os descadastros da ferramenta de envio para ela em uma agenda (pelo menos antes de cada upload), para que um opt-out em uma campanha ou marca chegue à lista seguinte.
 
-**Dedupe before every upload**, in this order:
-1. The sending workspace (everyone already in any campaign there)
-2. The blocklist and do-not-contact list
-3. Prior campaigns, including finished ones
-4. Any sister brand sharing the workspace or the same audience
+**Deduplique antes de cada upload**, nesta ordem:
+1. O workspace de envio (todos que já estão em qualquer campanha lá)
+2. A blocklist e a lista de não contatar
+3. Campanhas anteriores, inclusive as encerradas
+4. Qualquer marca irmã que divida o workspace ou o mesmo público
 
-Then keep **one contact per company per campaign**, so two people at one company don't get the same sequence on the same days.
+Depois mantenha **um contato por empresa por campanha**, para que duas pessoas da mesma empresa não recebam a mesma cadência nos mesmos dias.
 
-## Provenance
+## Procedência
 
-Every contact carries: the source (provider or URL), the collection date, the lawful basis for EU/UK contacts, and the last verification date and result. This answers "where did you get my email?" and makes data deletion requests possible.
+Todo contato carrega: a fonte (provedor ou URL), a data de coleta, a base legal para contatos da UE/Reino Unido e a data e o resultado da última verificação. Isso responde a "onde você conseguiu meu e-mail?" e viabiliza pedidos de exclusão de dados.

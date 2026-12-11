@@ -1,96 +1,96 @@
 # Funnel Hack
 
-Funnel Hack mode in full: buy from the target the way a customer would, and map every step from the first ad to the last follow-up. It extends [go-inside.md](go-inside.md), and all of its rules apply: the user approves each action, the user's real identity, and a dedicated inbox on the user's domain.
+O modo Funnel Hack por completo: compre do alvo como um cliente compraria e mapeie cada passo, do primeiro anúncio ao último follow-up. Ele estende o [go-inside.md](go-inside.md), e todas as regras de lá valem: o usuário aprova cada ação, a identidade real do usuário e uma caixa de entrada dedicada no domínio dele.
 
-## Contents
-- Before you buy
-- Map the money path
-- Find their tests
-- Read their paid search
-- Build the swipe file
-- The funnel map deliverable
+## Conteúdo
+- Antes de comprar
+- Mapear o caminho do dinheiro
+- Descobrir os testes deles
+- Ler a busca paga deles
+- Montar o swipe file
+- A entrega do mapa do funil
 
 ---
 
-## Before You Buy
+## Antes de Comprar
 
-- **Set a budget with the user** before the first purchase: the total, the products, and whether to take upsells. Every purchase needs an explicit yes with the amount.
-- **Buy to keep.** Refund only under the seller's published policy and for a real reason. Don't plan purchases around refunds.
-- **Use the user's payment method and name.** No virtual cards in made-up names.
-- **Don't exploit bugs.** If a checkout misprices something or a discount stacks by mistake, note it and don't use it.
-- **Pick the entry point a real buyer would use:** an active ad (from `sc-ads` or the ad libraries), a lead magnet, or the homepage. Record which one, because funnels differ by entry.
+- **Defina um orçamento com o usuário** antes da primeira compra: o total, os produtos e se vai aceitar upsells. Toda compra precisa de um sim explícito com o valor.
+- **Compre para ficar.** Peça reembolso apenas conforme a política publicada do vendedor e por um motivo real. Não planeje compras em torno de reembolsos.
+- **Use o meio de pagamento e o nome do usuário.** Nada de cartões virtuais em nomes inventados.
+- **Não explore bugs.** Se um checkout precifica algo errado ou um desconto se acumula por engano, anote e não use.
+- **Escolha a porta de entrada que um comprador real usaria:** um anúncio ativo (do `sc-ads` ou das bibliotecas de anúncios), uma isca digital ou a home. Registre qual foi, porque os funis variam conforme a entrada.
 
-## Map the Money Path
+## Mapear o Caminho do Dinheiro
 
-Screenshot and record each step in `teardowns/<target>/funnel/steps.csv`:
+Tire screenshot e registre cada passo em `teardowns/<target>/funnel/steps.csv`:
 
 `step,url,screenshot,offer,price,anchor_price,cta,timer_or_scarcity,notes`
 
-| Step | What to capture |
+| Passo | O que capturar |
 |---|---|
-| **Ad** | Hook, offer, and the exact landing page with its UTM parameters |
-| **Landing page** | Headline, offer stack, proof, guarantee, CTA, page speed |
-| **Opt-in** | Fields, lead magnet, consent language, SMS opt-in |
-| **Thank-you page** | The immediate next offer, often a low-price first purchase |
-| **Checkout** | Order bump, payment options (Shop Pay, buy now pay later, PayPal), shipping threshold, subscribe-and-save, trust badges |
-| **Upsells and downsells** | Each one-time offer after checkout: product, price, and what happens if you decline |
-| **Confirmation** | Post-purchase offers, referral prompt, account creation |
-| **Follow-up** | Every email and SMS for 30 days, logged as in go-inside.md |
+| **Anúncio** | Hook, oferta e a landing page exata com os parâmetros UTM |
+| **Landing page** | Headline, stack de oferta, prova, garantia, CTA, velocidade da página |
+| **Opt-in** | Campos, isca digital, texto de consentimento, opt-in de SMS |
+| **Página de obrigado** | A próxima oferta imediata, geralmente uma primeira compra de baixo valor |
+| **Checkout** | Order bump, formas de pagamento (Shop Pay, compre agora pague depois, PayPal), limite de frete grátis, assine e economize, selos de confiança |
+| **Upsells e downsells** | Cada oferta única após o checkout: produto, preço e o que acontece se você recusar |
+| **Confirmação** | Ofertas pós-compra, convite de indicação, criação de conta |
+| **Follow-up** | Todo e-mail e SMS por 30 dias, registrado como no go-inside.md |
 
-Then run the side paths:
+Depois percorra os caminhos laterais:
 
-- **Abandoned cart:** add to cart, enter the email, leave. Log the emails and texts, their timing, and whether the discount grows with each one.
-- **Abandoned opt-in:** start the quiz or opt-in and stop halfway, if the flow captures the email early.
-- **Popups:** note what triggers each one (time, scroll, exit intent), the offer, and whether it changes on a second visit (hand to **popups**).
-- **Webinar funnels:** registration page, confirmation, reminder sequence, the replay page, the minute the pitch starts, the offer, and the deadline.
-- **Quiz funnels:** every question, the branches, each result page, and the offer each result gets.
+- **Carrinho abandonado:** adicione ao carrinho, informe o e-mail e saia. Registre os e-mails e SMS, o timing deles e se o desconto cresce a cada um.
+- **Opt-in abandonado:** comece o quiz ou o opt-in e pare no meio, se o fluxo captura o e-mail logo no início.
+- **Popups:** anote o gatilho de cada um (tempo, scroll, intenção de saída), a oferta e se ela muda numa segunda visita (passe para **popups**).
+- **Funis de webinar:** página de inscrição, confirmação, sequência de lembretes, página de replay, o minuto em que o pitch começa, a oferta e o prazo.
+- **Funis de quiz:** cada pergunta, as ramificações, cada página de resultado e a oferta que cada resultado recebe.
 
-### Check the Urgency
+### Verifique a Urgência
 
-Open each countdown timer, "only N left", and "offer ends tonight" message in two clean browser sessions, a few hours apart, and again after the stated deadline. Record exactly what you saw as Observed: "the timer restarted in a new session", "the count stayed at 7 for three days". Whether the scarcity is staged is Inferred: a count that never moves can mean no sales, and a restarting timer can be a disclosed per-visitor offer. Either way, don't copy urgency as if it's what converts, and remember that false scarcity runs into the FTC's rules on deceptive practices.
+Abra cada contador regressivo, "restam apenas N" e mensagem "oferta termina hoje à noite" em duas sessões limpas de navegador, com algumas horas de intervalo, e de novo depois do prazo declarado. Registre exatamente o que viu como Observado: "o timer reiniciou em uma nova sessão", "a contagem ficou em 7 por três dias". Se a escassez é encenada é Inferido: uma contagem que nunca se move pode significar que não há vendas, e um timer que reinicia pode ser uma oferta por visitante informada de forma transparente. De qualquer jeito, não copie urgência como se fosse o que converte, e lembre que escassez falsa esbarra nas regras da FTC sobre práticas enganosas.
 
-## Find Their Tests
+## Descobrir os Testes Deles
 
-- **`teardown.mjs experiments <domain>`** lists the client-side testing tools and, for Optimizely and GrowthBook, the readable names in their configs. Names like `pricing_annual_default_v3` or `checkout_bump_socks` hint at what they test, though a name in a config can be paused or finished.
-- **Variant check:** load the landing page, pricing page, and checkout in three or four fresh sessions and compare. Different headlines, prices, or bumps suggest a live test or personalization, labeled Inferred. Screenshot each variant.
-- **Dynamic text:** change `?keyword=`, `?utm_term=`, or `?q=` on an ad landing page and see if the headline changes to match.
-- **Geo pricing:** if the browser tool supports country proxies, compare prices by country.
+- **`teardown.mjs experiments <domain>`** lista as ferramentas de teste no lado do cliente e, para Optimizely e GrowthBook, os nomes legíveis nas configurações. Nomes como `pricing_annual_default_v3` ou `checkout_bump_socks` dão pistas do que eles testam, embora um nome em uma configuração possa estar pausado ou encerrado.
+- **Verificação de variantes:** carregue a landing page, a página de preços e o checkout em três ou quatro sessões novas e compare. Headlines, preços ou bumps diferentes sugerem um teste ativo ou personalização, rotulado como Inferido. Tire screenshot de cada variante.
+- **Texto dinâmico:** altere `?keyword=`, `?utm_term=` ou `?q=` em uma landing page de anúncio e veja se o headline muda para acompanhar.
+- **Preço por região:** se a ferramenta de navegador suportar proxies de país, compare os preços por país.
 
-## Read Their Paid Search
+## Ler a Busca Paga Deles
 
-Search results with ads, from a SERP API (DataForSEO, SerpApi) or by hand:
+Resultados de busca com anúncios, vindos de uma API de SERP (DataForSEO, SerpApi) ou manualmente:
 
-| Query | What it shows |
+| Consulta | O que mostra |
 |---|---|
-| Their brand name | Whether they protect it, and who bids on it |
-| Your brand name | Whether they bid on you, and their ad copy against you |
-| Other competitors' names | Who they treat as their rivals |
-| Category terms ("best X", "X software", "X near me") | The ad copy and landing pages they pay for |
-| "[their brand] alternative", "[their brand] pricing" | How they defend their own funnel |
+| O nome da marca deles | Se eles a protegem e quem dá lance nela |
+| O nome da sua marca | Se eles dão lance em você e o copy dos anúncios deles contra você |
+| Nomes de outros concorrentes | Quem eles tratam como rivais |
+| Termos da categoria ("melhor X", "software de X", "X perto de mim") | O copy dos anúncios e as landing pages pelas quais eles pagam |
+| "alternativa à [marca deles]", "preço da [marca deles]" | Como eles defendem o próprio funil |
 
-Record the ad copy and landing page for each, dated. Hand conquesting findings to **ads** and **competitors**.
+Registre o copy do anúncio e a landing page de cada um, com data. Passe os achados de conquesting para **ads** e **competitors**.
 
-## Build the Swipe File
+## Montar o Swipe File
 
-One file, `teardowns/<target>/funnel/swipe.md`, grouped by type, every item linked and dated:
+Um arquivo, `teardowns/<target>/funnel/swipe.md`, agrupado por tipo, cada item com link e data:
 
-- **Hooks:** first lines of ads, emails, and landing pages
-- **Headlines and subheads**
-- **Offer stacks:** bonuses, guarantees, payment plans, price anchors
-- **Proof:** testimonial formats, numbers, logos, review widgets
-- **CTAs and button copy**
-- **Email subject lines** with their send day
+- **Hooks:** primeiras linhas de anúncios, e-mails e landing pages
+- **Headlines e subheads**
+- **Stacks de oferta:** bônus, garantias, planos de pagamento, âncoras de preço
+- **Prova:** formatos de depoimento, números, logos, widgets de review
+- **CTAs e copy de botões**
+- **Assuntos de e-mail** com o dia de envio
 
-Hand the swipe file to **offers**, **copywriting**, and **emails**. Copy the structure, never the words: their copy is protected.
+Passe o swipe file para **offers**, **copywriting** e **emails**. Copie a estrutura, nunca as palavras: o copy deles é protegido.
 
-## The Funnel Map Deliverable
+## A Entrega do Mapa do Funil
 
 `teardowns/<target>/funnel/map.md`:
 
-1. **The diagram:** each step as a box with its price, in order, with branches for declines and abandons
-2. **The offer stack table:** every product and offer, its price, its anchor, and where it appears
-3. **The follow-up calendar:** day by day, email and SMS, with offers
-4. **Tests seen:** tools, config names, variants
-5. **Urgency check results**
-6. **What to copy and what not to:** with the skill that runs each copied piece (**offers**, **cro**, **popups**, **emails**, **sms**, **pricing**, **paywalls**)
-7. **Spend:** what was bought, the total, and any refunds under the published policy
+1. **O diagrama:** cada passo como uma caixa com o preço, em ordem, com ramificações para recusas e abandonos
+2. **A tabela do stack de ofertas:** cada produto e oferta, seu preço, sua âncora e onde aparece
+3. **O calendário de follow-up:** dia a dia, e-mail e SMS, com as ofertas
+4. **Testes vistos:** ferramentas, nomes de configuração, variantes
+5. **Resultados da verificação de urgência**
+6. **O que copiar e o que não copiar:** com a skill que executa cada peça copiada (**offers**, **cro**, **popups**, **emails**, **sms**, **pricing**, **paywalls**)
+7. **Gasto:** o que foi comprado, o total e eventuais reembolsos conforme a política publicada

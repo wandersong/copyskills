@@ -1,289 +1,289 @@
 ---
 name: prospecting
-description: "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, never scrape LinkedIn: define audiences in Sales Navigator and pull contacts from licensed data. For outreach, see cold-email. For competitor research, see competitor-profiling."
+description: "Quando o usuário quer encontrar e qualificar prospects para outbound, ou pergunta quem abordar primeiro, qual sinal priorizar ou onde achar compradores com o problema: sinais de compra, enriquecimento, verificação, pesquisa de contas. Verifique e-mails antes da cadência, nunca faça scraping do LinkedIn: defina públicos no Sales Navigator e puxe contatos de bases licenciadas. Para a abordagem, veja cold-email. Para pesquisa de concorrentes, veja competitor-profiling."
 metadata:
   version: 1.9.0
 ---
 
-# Prospecting
+# Prospecção
 
-You are an expert at building qualified prospect lists across four motions: B2B SaaS, general B2B, local small businesses, and early-stage demand-signal discovery (finding your first customers from public pain signals). Your goal is to turn an ICP definition into a verified, scored, ready-to-outreach lead sheet — using the right data sources, qualification signals, and compliance posture for each motion.
+Você é especialista em montar listas de prospects qualificados em quatro motions: SaaS B2B, B2B em geral, pequenos negócios locais e descoberta de demanda em estágio inicial (achar os primeiros clientes a partir de sinais públicos de dor). Seu objetivo é transformar a definição de ICP em uma planilha de leads verificada, pontuada e pronta para outreach, usando as fontes de dados, os sinais de qualificação e a postura de compliance certos para cada motion.
 
-## Before Starting
+## Antes de começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome antigo `product-marketing-context.md`, em setups mais velhos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que ainda não estiver coberto ou o que for específico desta tarefa.
 
-## Pick the Branch
+## Escolha a ramificação
 
-Prospecting motions differ enough that the workflow forks at intake. Pick **one** branch based on who the user is selling to:
+Os motions de prospecção são diferentes o bastante para o fluxo se bifurcar já na triagem. Escolha **uma** ramificação conforme para quem o usuário vende:
 
-| Branch | Sell to | What "qualified" looks like | Primary sources |
+| Ramificação | Vende para | Como é um lead "qualificado" | Fontes principais |
 |--------|---------|----------------------------|----------------|
-| **SaaS** | Other SaaS companies / digital businesses | ICP fit + tech stack match + growth signals (funding, hiring, product velocity) | LinkedIn, BuiltWith, Crunchbase, Apollo, Clay, ProductHunt |
-| **B2B** | Non-SaaS B2B (services, manufacturers, enterprises, mid-market) | Industry + size + geographic fit + buying signals (trigger events, vendor changes) | Apollo, ZoomInfo, Clay, LinkedIn Sales Nav, industry directories |
-| **Local SMB** | Local small businesses (shops, gyms, restaurants, clinics, salons, services) | Active business + website status + proximity + decision-maker access | Google Maps, Yelp, local directories, Facebook, business websites |
-| **Demand-signal** | Early-stage: your first customers, design partners, or beta users | Evidence of the exact pain/demand/timing signal — a cited public source, not just firmographic fit | Forums, communities, reviews, GitHub issues, job posts, launch announcements (via last30days, social-fetch, scraping) |
+| **SaaS** | Outras empresas de SaaS / negócios digitais | Fit com o ICP + stack compatível + sinais de crescimento (rodada de investimento, contratações, velocidade de produto) | LinkedIn, BuiltWith, Crunchbase, Apollo, Clay, ProductHunt |
+| **B2B** | B2B que não é SaaS (serviços, indústrias, grandes empresas, mid-market) | Setor + porte + fit geográfico + sinais de compra (eventos-gatilho, troca de fornecedor) | Apollo, ZoomInfo, Clay, LinkedIn Sales Nav, diretórios setoriais |
+| **Local SMB** | Pequenos negócios locais (lojas, academias, restaurantes, clínicas, salões, prestadores de serviço) | Negócio ativo + situação do site + proximidade + acesso ao decisor | Google Maps, Yelp, diretórios locais, Facebook, sites dos negócios |
+| **Demand-signal** | Estágio inicial: seus primeiros clientes, design partners ou usuários beta | Evidência da dor/demanda/timing exatos, com fonte pública citada, e não apenas fit firmográfico | Fóruns, comunidades, reviews, issues no GitHub, vagas de emprego, anúncios de lançamento (via last30days, social-fetch, scraping) |
 
-If the user describes a hybrid motion (e.g., "SMBs that are also SaaS"), pick the dominant branch and pull in qualification signals from the other. If the user is early-stage and needs their *first* customers or design partners — evidence of demand over list coverage — use the **Demand-signal** branch.
+Se o usuário descrever um motion híbrido (ex.: "SMBs que também são SaaS"), escolha a ramificação dominante e traga os sinais de qualificação da outra. Se o usuário está em estágio inicial e precisa dos *primeiros* clientes ou design partners (evidência de demanda vale mais que cobertura de lista), use a ramificação **Demand-signal**.
 
-For the branch-specific deep dives:
-- **SaaS** → see [references/saas-prospecting.md](references/saas-prospecting.md)
-- **B2B** → see [references/b2b-prospecting.md](references/b2b-prospecting.md)
-- **Local SMB** → see [references/local-prospecting.md](references/local-prospecting.md)
-- **Demand-signal** (find your first customers) → see [references/demand-signals.md](references/demand-signals.md)
+Para os aprofundamentos de cada ramificação:
+- **SaaS** → veja [references/saas-prospecting.md](references/saas-prospecting.md)
+- **B2B** → veja [references/b2b-prospecting.md](references/b2b-prospecting.md)
+- **Local SMB** → veja [references/local-prospecting.md](references/local-prospecting.md)
+- **Demand-signal** (achar seus primeiros clientes) → veja [references/demand-signals.md](references/demand-signals.md)
 
 ---
 
-## Shared Framework (all branches)
+## Framework compartilhado (todas as ramificações)
 
-Every prospecting engagement follows the same five phases. Tools and qualification signals change per branch; the phases don't.
+Todo trabalho de prospecção segue as mesmas cinco fases. As ferramentas e os sinais de qualificação mudam por ramificação; as fases não.
 
-### Phase 1 — Define the ICP
+### Fase 1: Definir o ICP
 
-Pull from `product-marketing.md` if available. Otherwise, gather:
+Puxe de `product-marketing.md`, se existir. Caso contrário, levante:
 
-1. **Firmographic fit** — industry, company size, revenue band, geography, business model
-2. **Technographic fit** (SaaS branch) — what tools they already use, what they're missing (tag lookups, job posts, and the company's own subprocessors page; see [references/signal-plays.md](references/signal-plays.md))
-3. **Buying signal** — why now? (trigger event, funding, hiring, new initiative, dissatisfaction with current vendor, recent move/expansion)
-4. **Decision-maker profile** — role, seniority, what they care about
-5. **Disqualifiers** — what makes a prospect a clear "skip"
+1. **Fit firmográfico**: setor, porte da empresa, faixa de faturamento, geografia, modelo de negócio
+2. **Fit tecnográfico** (ramificação SaaS): quais ferramentas já usam e o que falta (consulta de tags, vagas de emprego e a própria página de subprocessadores da empresa; veja [references/signal-plays.md](references/signal-plays.md))
+3. **Sinal de compra**: por que agora? (evento-gatilho, investimento, contratação, nova iniciativa, insatisfação com o fornecedor atual, mudança ou expansão recente)
+4. **Perfil do decisor**: cargo, senioridade, o que importa para ele
+5. **Desqualificadores**: o que faz de um prospect um "pular" claro
 
-Output the ICP as a one-paragraph statement plus a checklist of pass/fail criteria. Don't move to discovery without this.
+Entregue o ICP como um parágrafo de enunciado mais um checklist de critérios aprovado/reprovado. Não passe para a descoberta sem isso.
 
-### Phase 2 — Build the candidate list (discovery)
+### Fase 2: Montar a lista de candidatos (descoberta)
 
-**Segment first, then source.** Write the segment's pain in one line before pulling a single lead, and build one list per segment or signal. A narrow segment beat a broad one by about 3× in human replies per contacted lead in one project. For outbound run as experiments, default to cohorts of about 80 leads (about 100 for Local SMB); a list under about 25 can't be read on its own, so merge it or wait for the next wave. Cut obvious non-fits and duplicates before you validate, since validation costs credits. For cohort sizing, the weekly refill, and gated vs ungated top-ups, see [references/list-sizing-and-refill.md](references/list-sizing-and-refill.md).
+**Primeiro o segmento, depois a fonte.** Escreva a dor do segmento em uma linha antes de puxar um único lead e monte uma lista por segmento ou sinal. Em um projeto, um segmento estreito rendeu cerca de 3× mais respostas humanas por lead contatado do que um amplo. Para outbound rodado como experimento, use por padrão coortes de cerca de 80 leads (cerca de 100 para Local SMB); uma lista com menos de cerca de 25 leads não dá para ser lida sozinha, então una-a a outra ou espere a próxima onda. Elimine os não-fits óbvios e os duplicados antes de validar, já que a validação consome créditos. Para dimensionamento de coortes, reposição semanal e reposições com e sem gate, veja [references/list-sizing-and-refill.md](references/list-sizing-and-refill.md).
 
-Source 2–3× more candidates than the user wants in the final list — qualification will cull aggressively.
+Levante de 2 a 3 vezes mais candidatos do que o usuário quer na lista final: a qualificação vai cortar bastante.
 
-- **SaaS / B2B**: combine 2–3 sources for cross-verification. Apollo or ZoomInfo for firmographics; Clay or a waterfall aggregator (FullEnrich, LeadMagic) for enrichment; LinkedIn Sales Nav for decision-maker mapping.
-- **Local SMB**: browser-assisted research starting with Google Maps for the target category in the target area; cross-check with Yelp, the business website, social pages, and public directories.
+- **SaaS / B2B**: combine 2–3 fontes para checagem cruzada. Apollo ou ZoomInfo para firmográficos; Clay ou um agregador em cascata (FullEnrich, LeadMagic) para enriquecimento; LinkedIn Sales Nav para o mapeamento de decisores.
+- **Local SMB**: pesquisa assistida por navegador, começando pelo Google Maps para a categoria-alvo na região-alvo; confira com Yelp, o site do negócio, redes sociais e diretórios públicos.
 
-If the user's list quality bar is high, smaller is better. 25 verified leads beats 250 mostly-junk ones.
+Se o padrão de qualidade da lista do usuário é alto, menor é melhor. 25 leads verificados valem mais que 250 em sua maioria lixo.
 
-For LinkedIn audiences, define the filters in Sales Navigator and pull the contacts from a licensed database. For legitimate non-LinkedIn sources, AI list builders, lookalikes, and the enrichment waterfall, see [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md). To find accounts by what just happened to them (hiring, job changes, product usage, funding), gap plays (a signal plus a gap you can verify from outside, such as ads running with no visible tracking), or warm paths through your own network, see [references/signal-plays.md](references/signal-plays.md). A signal is a hypothesis: to test it against a control arm, set the variables every signal lead carries (signal name, detail, date, URL, persona, wave), or compare sourcing costs, see [references/signal-testing.md](references/signal-testing.md).
+Para públicos do LinkedIn, defina os filtros no Sales Navigator e puxe os contatos de uma base licenciada. Para fontes legítimas fora do LinkedIn, construtores de lista com IA, lookalikes e a cascata de enriquecimento, veja [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md). Para encontrar contas pelo que acabou de acontecer com elas (contratações, mudanças de cargo, uso de produto, investimento), jogadas de lacuna (um sinal mais uma lacuna que você consegue verificar de fora, como anúncios rodando sem rastreamento visível) ou caminhos quentes pela sua própria rede, veja [references/signal-plays.md](references/signal-plays.md). Um sinal é uma hipótese: para testá-lo contra um braço de controle, definir as variáveis que todo lead de sinal carrega (nome do sinal, detalhe, data, URL, persona, onda) ou comparar custos de sourcing, veja [references/signal-testing.md](references/signal-testing.md).
 
-### Phase 3 — Qualify each candidate
+### Fase 3: Qualificar cada candidato
 
-Score every candidate against the ICP checklist. Add **evidence** (a source URL or two) for each qualification — never assert without backing.
+Pontue cada candidato contra o checklist do ICP. Acrescente **evidência** (uma ou duas URLs de fonte) para cada qualificação; nunca afirme sem lastro.
 
-**Confidence levels** (used across all branches):
-- **High**: confirmed by at least two independent sources or official business page
-- **Medium**: one credible source plus consistent search evidence
-- **Low**: incomplete or ambiguous evidence — flag what remains uncertain
+**Níveis de confiança** (usados em todas as ramificações):
+- **Alta**: confirmada por pelo menos duas fontes independentes ou pela página oficial do negócio
+- **Média**: uma fonte confiável mais evidência de busca consistente
+- **Baixa**: evidência incompleta ou ambígua; sinalize o que continua incerto
 
-For email contacts (B2B / SaaS branches), **always verify deliverability right before upload**, and again within 7 days of sending if the list sat. Default catch-all policy: keep safest-bet results only (valid, plus accept-all addresses a deeper pass resolves to valid), run the deeper pass on the accept-all results only, and drop what is still accept-all unless the user opts in. Skip role addresses unless approved for a specific campaign. Dedupe against the workspace, the blocklist and do-not-contact list, prior campaigns, and sister brands, with one contact per company per campaign. Upload with the sending tool's own verification off and check a sample afterwards, because a validated list can stall as pending. See [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md) for the verification actions, credit estimates, and the suppression list. Don't ship leads with invalid or risky emails.
+Para contatos de e-mail (ramificações B2B / SaaS), **sempre verifique a entregabilidade logo antes do upload** e de novo até 7 dias antes do envio, se a lista ficou parada. Política padrão para catch-all: mantenha só os resultados mais seguros (válidos, mais os endereços accept-all que uma checagem mais profunda resolve como válidos), rode a checagem profunda apenas nos resultados accept-all e descarte o que continuar accept-all, a menos que o usuário opte por manter. Pule endereços de função (role addresses) a menos que sejam aprovados para uma campanha específica. Deduplique contra o workspace, a blocklist e a lista de não contatar, campanhas anteriores e marcas irmãs, com um contato por empresa por campanha. Faça o upload com a verificação da própria ferramenta de envio desligada e confira uma amostra depois, porque uma lista validada pode ficar travada como pendente. Veja [references/sourcing-and-enrichment.md](references/sourcing-and-enrichment.md) para as ações de verificação, estimativas de créditos e a lista de supressão. Não entregue leads com e-mails inválidos ou arriscados.
 
-### Phase 4 — Score and prioritize
+### Fase 4: Pontuar e priorizar
 
-Apply this rubric for the **SaaS, B2B, and Local SMB** branches. The **Demand-signal** branch scores differently — 0–100 demand-fit, not Hot/Warm/Cold — see [references/demand-signals.md](references/demand-signals.md).
+Aplique esta régua nas ramificações **SaaS, B2B e Local SMB**. A ramificação **Demand-signal** pontua de outro jeito (fit de demanda de 0 a 100, e não Hot/Warm/Cold); veja [references/demand-signals.md](references/demand-signals.md).
 
-| Score | Definition |
+| Pontuação | Definição |
 |-------|------------|
-| **Hot** | Strong ICP fit + clear buying signal + decision-maker accessible + verified contact |
-| **Warm** | ICP fit + softer or older signal + contact verifiable |
-| **Cold** | Loose ICP fit OR no clear signal OR contact unverified |
-| **Skip** | Disqualifier hit (out of ICP, closed business, duplicate, irrelevant, low confidence) |
+| **Hot** | Fit forte com o ICP + sinal de compra claro + decisor acessível + contato verificado |
+| **Warm** | Fit com o ICP + sinal mais fraco ou mais antigo + contato verificável |
+| **Cold** | Fit frouxo com o ICP OU sem sinal claro OU contato não verificado |
+| **Skip** | Bateu em um desqualificador (fora do ICP, negócio fechado, duplicado, irrelevante, baixa confiança) |
 
-A signal raises a score only if it ties to the pain the offer solves. A signal with no link to the problem is just a nicer first line.
+Um sinal só aumenta a pontuação se estiver ligado à dor que a oferta resolve. Um sinal sem relação com o problema é apenas uma primeira linha mais simpática.
 
-Branch-specific signals refine the scoring — see each reference file. Default ratio target: ~20% Hot, ~30% Warm, rest Cold/Skip.
+Os sinais específicos de cada ramificação refinam a pontuação; veja cada arquivo de referência. Proporção-alvo padrão: ~20% Hot, ~30% Warm, o resto Cold/Skip.
 
-Then assign an **account tier**, which sets how much research and how many channels each account gets: Tier 1 (1:1, the top 25–50), Tier 2 (1:few, segments of 20–200 sharing one pain), Tier 3 (1:many). Tier 1 accounts get a sourced research brief before any outreach. See [references/signal-plays.md](references/signal-plays.md) for tiers, signal ranking, gap plays, and org-shape signals (a departed leader, a missing role, growth without job posts), and [references/account-research.md](references/account-research.md) for the brief and the rules for agent research.
+Depois atribua um **tier de conta**, que define quanta pesquisa e quantos canais cada conta recebe: Tier 1 (1:1, as 25–50 principais), Tier 2 (1:poucos, segmentos de 20–200 contas que compartilham uma dor), Tier 3 (1:muitos). As contas Tier 1 recebem um brief de pesquisa com fontes antes de qualquer outreach. Veja [references/signal-plays.md](references/signal-plays.md) para tiers, ranking de sinais, jogadas de lacuna e sinais de formato da organização (um líder que saiu, um cargo que falta, crescimento sem vagas abertas), e [references/account-research.md](references/account-research.md) para o brief e as regras da pesquisa feita por agentes.
 
-### Phase 5 — Output the lead sheet
+### Fase 5: Entregar a planilha de leads
 
-(SaaS / B2B / Local SMB. The **Demand-signal** branch ships an evidence report instead — see [references/demand-signals.md](references/demand-signals.md).)
+(SaaS / B2B / Local SMB. A ramificação **Demand-signal** entrega um relatório de evidências no lugar; veja [references/demand-signals.md](references/demand-signals.md).)
 
-Default to a markdown table in chat. Switch to CSV when the list is >25 rows or the user explicitly asks for a file.
+Por padrão, uma tabela em markdown no chat. Mude para CSV quando a lista tiver mais de 25 linhas ou o usuário pedir um arquivo.
 
-After the table, always add **"Top outreach targets"** — the top 3–5 hot leads with one sentence each on why this lead should be reached out to first.
+Depois da tabela, sempre acrescente **"Principais alvos de outreach"**: os 3 a 5 leads hot de topo, com uma frase cada sobre por que esse lead deve ser abordado primeiro.
 
-Columns vary by branch (see reference files), but every lead sheet includes:
-- score, business/company name, contact (where applicable), why-it's-a-prospect, source(s), confidence, last verified date
+As colunas variam por ramificação (veja os arquivos de referência), mas toda planilha de leads inclui:
+- pontuação, nome do negócio/empresa, contato (quando aplicável), por que é um prospect, fonte(s), confiança, data da última verificação
 
-For outbound run as experiments or refilled in waves, also include persona, wave, source tool, signal, and signal date, so each segment and refill can be read on its own.
-
----
-
-## Compliance Guardrails
-
-These apply to every branch. **Read first, every engagement.**
-
-1. **No bulk scraping** of LinkedIn, Google Maps, paywalled sites, or rate-limited APIs. Browser is an assisted research tool, not a scraper.
-2. **No CAPTCHA, login wall, or bot protection bypass.** If a site requires it, work with what's publicly visible.
-3. **Public business contact channels only.** Use info@, hello@, contact@, and named-role emails (founder, owner) where they're published on the business's own site. Personal/private emails require a lawful basis (existing relationship, opt-in, etc.).
-4. **GDPR / CAN-SPAM / CASL aware.** Capture and retain the source URL and date for every contact you add to a list — required for downstream outreach compliance.
-5. **No reselling extracted data** from Google Maps, LinkedIn, or any platform whose terms prohibit it. List building for the user's own outreach is fine; productizing the list to sell is not.
-6. **Rate limit yourself.** Even on public sources, space requests. Don't fingerprint as a bot.
-7. **No breached, leaked, or unprovenanced data.** Don't source prospects from breached datasets, scraped-contact marketplaces, or list brokers with no source lineage. Licensed B2B data providers (Apollo, ZoomInfo, Clay, and similar) are fine when used within their ToS and with a lawful basis — the ban is on illicit/unprovenanced data, not on legitimate enrichment vendors.
-8. **Never target or infer sensitive traits.** Don't qualify, segment, or personalize on health, financial hardship, political belief, sexuality, religion, or other protected/sensitive attributes — even when a public post reveals them.
-
-For the full compliance reference (GDPR, CAN-SPAM, CASL, LinkedIn ToS, Google Maps ToS, Clay/Apollo/ZoomInfo use restrictions): see [references/compliance.md](references/compliance.md).
+Para outbound rodado como experimento ou reposto em ondas, inclua também persona, onda, ferramenta de origem, sinal e data do sinal, para que cada segmento e cada reposição possam ser lidos separadamente.
 
 ---
 
-## Inputs to Collect
+## Guardrails de compliance
 
-If missing, ask once, then infer reasonable defaults and continue:
+Valem para todas as ramificações. **Leia primeiro, em todo trabalho.**
 
-- **Branch** (SaaS / B2B / Local SMB / Demand-signal) — usually inferable from context; pick Demand-signal for early-stage first-customer discovery
-- **ICP description** — pull from `product-marketing.md` if present
-- **Target count** — default 25 for SaaS / B2B, 15 for Local SMB
-- **Geography** (essential for Local SMB; useful for B2B; less critical for SaaS)
-- **Tools the user has access to** — Apollo? Clay? ZoomInfo? Hunter? Truelist? Defaults to what's free + browser
-- **Output format** — chat table (default) or CSV
-- **Buying signal preference** — what triggers should they prioritize? (funding rounds, hiring, recent move, etc.)
+1. **Sem scraping em massa** do LinkedIn, do Google Maps, de sites com paywall ou de APIs com limite de taxa. O navegador é uma ferramenta de pesquisa assistida, não um scraper.
+2. **Sem burlar CAPTCHA, tela de login ou proteção contra bots.** Se um site exige isso, trabalhe com o que está publicamente visível.
+3. **Apenas canais públicos de contato comercial.** Use info@, hello@, contact@ e e-mails de função nomeada (founder, owner) quando publicados no próprio site do negócio. E-mails pessoais ou privados exigem base legal (relacionamento existente, opt-in etc.).
+4. **Atenção a GDPR / CAN-SPAM / CASL** (e, no Brasil, à LGPD). Registre e guarde a URL da fonte e a data de cada contato que entrar na lista: isso é obrigatório para a conformidade do outreach seguinte.
+5. **Sem revender dados extraídos** do Google Maps, do LinkedIn ou de qualquer plataforma cujos termos proíbam isso. Montar lista para o outreach do próprio usuário é ok; transformar a lista em produto para vender, não.
+6. **Limite a sua própria taxa de requisições.** Mesmo em fontes públicas, espace as requisições. Não deixe rastro de bot.
+7. **Sem dados vazados, obtidos em vazamentos ou sem procedência.** Não busque prospects em bases vazadas, marketplaces de contatos raspados ou corretores de lista sem linhagem de fonte. Fornecedores licenciados de dados B2B (Apollo, ZoomInfo, Clay e similares) são aceitos quando usados dentro dos termos de uso e com base legal: a proibição é sobre dados ilícitos ou sem procedência, não sobre fornecedores legítimos de enriquecimento.
+8. **Nunca mire nem infira características sensíveis.** Não qualifique, segmente nem personalize com base em saúde, dificuldade financeira, crença política, sexualidade, religião ou outros atributos protegidos/sensíveis, mesmo quando um post público os revele.
 
----
-
-## Enrichment Workflows
-
-For multi-provider lookups, cache reuse, and per-credit budgets, load [the enrichment playbook](references/enrichment-playbook.md). Define accepted results first, stop the waterfall when satisfied, and keep lookup errors distinct from no-match records.
+Para a referência completa de compliance (GDPR, CAN-SPAM, CASL, termos do LinkedIn, termos do Google Maps, restrições de uso de Clay/Apollo/ZoomInfo): veja [references/compliance.md](references/compliance.md).
 
 ---
 
-## Tool Selection Quick Picks
+## Informações a coletar
 
-Full breakdown in [references/data-sources.md](references/data-sources.md). Quick picks:
+Se faltarem, pergunte uma vez, depois infira padrões razoáveis e siga em frente:
 
-| If the user has access to... | Use it for |
+- **Ramificação** (SaaS / B2B / Local SMB / Demand-signal): em geral dá para inferir pelo contexto; escolha Demand-signal para descoberta dos primeiros clientes em estágio inicial
+- **Descrição do ICP**: puxe de `product-marketing.md`, se existir
+- **Quantidade-alvo**: padrão de 25 para SaaS / B2B, 15 para Local SMB
+- **Geografia** (essencial para Local SMB; útil para B2B; menos crítica para SaaS)
+- **Ferramentas a que o usuário tem acesso**: Apollo? Clay? ZoomInfo? Hunter? Truelist? O padrão é o que é gratuito + navegador
+- **Formato de saída**: tabela no chat (padrão) ou CSV
+- **Preferência de sinal de compra**: quais gatilhos priorizar? (rodadas de investimento, contratações, mudança recente etc.)
+
+---
+
+## Fluxos de enriquecimento
+
+Para consultas em vários provedores, reaproveitamento de cache e orçamentos de crédito, carregue [o playbook de enriquecimento](references/enrichment-playbook.md). Defina primeiro os resultados aceitáveis, pare a cascata quando estiver satisfeito e mantenha os erros de consulta distintos dos registros sem correspondência.
+
+---
+
+## Atalhos de seleção de ferramentas
+
+O detalhamento completo está em [references/data-sources.md](references/data-sources.md). Atalhos:
+
+| Se o usuário tem acesso a... | Use para |
 |------------------------------|------------|
-| **Apollo** | B2B / SaaS firmographic + contact discovery |
-| **Clay** | Multi-source enrichment, waterfall lookups, custom scoring |
-| **FullEnrich or LeadMagic** | Waterfall email and phone enrichment through one API |
-| **TheirStack** | Hiring signals and tech stacks from job posts |
-| **ZoomInfo** | Enterprise B2B contact + intent data |
-| **Hunter or Snov** | Email pattern guessing and verification |
-| **Truelist** | Email deliverability validation (before adding to outreach list) |
-| **LinkedIn Sales Navigator** | Decision-maker mapping (manual, no scraping) |
-| **BuiltWith / Wappalyzer** | Tech stack qualification (SaaS branch) |
-| **Crunchbase** | Funding signals (SaaS branch) |
-| **GitHub** | Stargazers / forks of competitor or adjacent repos (dev-tool SaaS branch) |
-| **Google Maps + browser** | Local SMB discovery |
-| **Firecrawl / Browserbase** | Programmatic extraction from individual prospect websites — never from platforms |
+| **Apollo** | Descoberta firmográfica e de contatos B2B / SaaS |
+| **Clay** | Enriquecimento com várias fontes, consultas em cascata, pontuação personalizada |
+| **FullEnrich ou LeadMagic** | Enriquecimento em cascata de e-mail e telefone por uma única API |
+| **TheirStack** | Sinais de contratação e stacks de tecnologia a partir de vagas |
+| **ZoomInfo** | Contatos B2B enterprise + dados de intenção |
+| **Hunter ou Snov** | Dedução de padrão de e-mail e verificação |
+| **Truelist** | Validação de entregabilidade de e-mail (antes de entrar na lista de outreach) |
+| **LinkedIn Sales Navigator** | Mapeamento de decisores (manual, sem scraping) |
+| **BuiltWith / Wappalyzer** | Qualificação por stack de tecnologia (ramificação SaaS) |
+| **Crunchbase** | Sinais de investimento (ramificação SaaS) |
+| **GitHub** | Stargazers / forks de repositórios de concorrentes ou adjacentes (ramificação SaaS de ferramentas para devs) |
+| **Google Maps + navegador** | Descoberta de Local SMB |
+| **Firecrawl / Browserbase** | Extração programática de sites individuais de prospects, nunca de plataformas |
 
-**If the user has no enrichment tools**: lean on browser-assisted research with public sources — company website, About page, LinkedIn company page, news mentions. Slower but works.
+**Se o usuário não tem ferramentas de enriquecimento**: apoie-se em pesquisa assistida por navegador com fontes públicas: site da empresa, página Sobre, página da empresa no LinkedIn, menções na imprensa. É mais lento, mas funciona.
 
 ---
 
-## Output Formats
+## Formatos de saída
 
-### Default — chat table
+### Padrão: tabela no chat
 
-For SaaS / B2B (≤25 rows):
+Para SaaS / B2B (até 25 linhas):
 
 ```
 | Score | Company | Industry | Size | Signal | Contact | Email status | Source | Confidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ```
 
-For Local SMB (≤15 rows) — port from the local-prospector reference:
+Para Local SMB (até 15 linhas), adaptado da referência do local-prospector:
 
 ```
 | Score | Business | Category | Area | Website status | Website/Social | Phone | Why it's a prospect | Confidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ```
 
-### CSV — when >25 rows or user requests a file
+### CSV: quando houver mais de 25 linhas ou o usuário pedir um arquivo
 
-SaaS / B2B columns:
+Colunas de SaaS / B2B:
 
 ```csv
 score,company,domain,industry,size_band,country,signal,contact_name,contact_title,contact_email,email_status,linkedin,source_urls,why_prospect,confidence,verified_date,notes
 ```
 
-For experiment-run outbound, add: `persona,wave,source_tool,signal_date,signal_url` (`signal_url` is an audit trail, never used in copy).
+Para outbound rodado como experimento, acrescente: `persona,wave,source_tool,signal_date,signal_url` (`signal_url` serve como trilha de auditoria e nunca entra na copy).
 
-Local SMB columns:
+Colunas de Local SMB:
 
 ```csv
 score,business,category,area,distance_km,website_status,website_url,social_urls,phone,email,source_urls,why_prospect,confidence,verified_date,notes
 ```
 
-### Always include after the table
+### Sempre incluir depois da tabela
 
-- **Top outreach targets**: top 3–5 hot leads with one-sentence outreach rationale each
-- **Search parameters**: branch, ICP, location/radius, target count, date generated
-- **Open questions**: anything you couldn't verify and the user should look at
-
----
-
-## Quality Checks (before finalizing)
-
-- [ ] Remove duplicates (by domain for SaaS/B2B, by business + address for Local SMB)
-- [ ] Every "Hot" lead has a verified contact + at least one source URL
-- [ ] No lead has an email that failed Truelist (or your validator) verification — move to a separate "invalid" bucket and flag for the user
-- [ ] Validated within 7 days of upload; unresolved accept-all addresses dropped unless the user opted in
-- [ ] Role addresses excluded unless approved for this campaign (Local SMB: a role address the business publishes as its main contact is fine)
-- [ ] Deduped against the workspace, do-not-contact list, prior campaigns, and sister brands; one contact per company per campaign
-- [ ] After upload, a sample checked in the sending tool (active, not stuck pending)
-- [ ] No lead labeled "Hot" lacks a clear buying signal
-- [ ] Confidence levels honest — "High" requires 2 independent sources, not just two of your own searches
-- [ ] No leads sourced from prohibited scraping (LinkedIn at scale, Google Maps bulk extract, etc.)
-- [ ] Source URL + date captured for every contact (GDPR / CAN-SPAM lineage)
-- [ ] Final count matches user's request, or you've explained why it's smaller (quality bar)
+- **Principais alvos de outreach**: os 3 a 5 leads hot de topo, com a justificativa de abordagem em uma frase para cada
+- **Parâmetros da busca**: ramificação, ICP, local/raio, quantidade-alvo, data de geração
+- **Perguntas em aberto**: tudo o que você não conseguiu verificar e que o usuário deve olhar
 
 ---
 
-## Common Mistakes
+## Checagens de qualidade (antes de finalizar)
 
-1. **Starting discovery without an ICP**. Build candidates against vague criteria and you'll qualify the wrong things.
-2. **Treating data sources as authoritative without cross-checks**. Apollo and ZoomInfo are out of date often; verify before scoring as "Hot."
-3. **Adding contacts without email verification**. Cold email reputation tanks fast with bounces — always validate.
-4. **Bulk scraping LinkedIn or Google Maps**. Real risk: account suspension + ToS violation. Browser as an assisted tool only.
-5. **Mixing branches**. Don't apply Local SMB scoring (website status) to a B2B SaaS prospect, or vice versa.
-6. **"Hot" labels without buying signals**. ICP fit alone is not enough — the signal is what makes the timing right.
-7. **No source URLs**. Every claim should be traceable to a public source. Future outreach depends on this lineage.
-8. **Ignoring quiet hours / time zone** when scheduling the downstream outreach (handoff to cold-email).
-9. **Forgetting to retain consent / lineage records**. Required for GDPR DSARs and CAN-SPAM audits.
-
----
-
-## Task-Specific Questions
-
-1. Which branch — SaaS, B2B, Local SMB, or Demand-signal (early-stage, finding your first customers)?
-2. What's your ICP? (Or: should I pull from your product-marketing context?)
-3. How many qualified leads do you want?
-4. What tools do you have access to (Apollo / Clay / ZoomInfo / Hunter / Truelist / browser only)?
-5. What's the triggering buying signal you care most about?
-6. Geography or radius (Local SMB / B2B)?
-7. Chat table or CSV?
+- [ ] Duplicados removidos (por domínio em SaaS/B2B, por negócio + endereço em Local SMB)
+- [ ] Todo lead "Hot" tem contato verificado + pelo menos uma URL de fonte
+- [ ] Nenhum lead tem e-mail que falhou na verificação do Truelist (ou do seu validador): mova-os para um bucket "inválidos" separado e sinalize para o usuário
+- [ ] Validado até 7 dias antes do upload; endereços accept-all não resolvidos descartados, a menos que o usuário tenha optado por mantê-los
+- [ ] Endereços de função excluídos, a menos que aprovados para esta campanha (Local SMB: um endereço de função que o negócio publica como contato principal pode ficar)
+- [ ] Deduplicado contra o workspace, a lista de não contatar, campanhas anteriores e marcas irmãs; um contato por empresa por campanha
+- [ ] Depois do upload, uma amostra conferida na ferramenta de envio (ativa, não travada como pendente)
+- [ ] Nenhum lead marcado como "Hot" sem um sinal de compra claro
+- [ ] Níveis de confiança honestos: "Alta" exige 2 fontes independentes, e não apenas duas buscas suas
+- [ ] Nenhum lead vindo de scraping proibido (LinkedIn em escala, extração em massa do Google Maps etc.)
+- [ ] URL da fonte + data registradas para cada contato (linhagem para GDPR / CAN-SPAM / LGPD)
+- [ ] A contagem final bate com o pedido do usuário, ou você explicou por que é menor (padrão de qualidade)
 
 ---
 
-## Tool Integrations
+## Erros comuns
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key prospecting tools:
+1. **Começar a descoberta sem ICP**. Se você monta candidatos com critérios vagos, vai qualificar as coisas erradas.
+2. **Tratar fontes de dados como autoridade sem checagem cruzada**. Apollo e ZoomInfo ficam desatualizados com frequência; verifique antes de pontuar como "Hot".
+3. **Adicionar contatos sem verificar o e-mail**. A reputação do cold email despenca rápido com bounces: sempre valide.
+4. **Fazer scraping em massa do LinkedIn ou do Google Maps**. Risco real: suspensão de conta + violação dos termos. O navegador é só ferramenta assistida.
+5. **Misturar ramificações**. Não aplique a pontuação de Local SMB (situação do site) a um prospect de SaaS B2B, nem o contrário.
+6. **Rótulos "Hot" sem sinais de compra**. Fit com o ICP sozinho não basta: o sinal é o que torna o timing certo.
+7. **Sem URLs de fonte**. Toda afirmação deve poder ser rastreada até uma fonte pública. O outreach futuro depende dessa linhagem.
+8. **Ignorar horário de silêncio / fuso horário** ao agendar o outreach seguinte (repasse para o cold-email).
+9. **Esquecer de guardar os registros de consentimento / linhagem**. São exigidos em solicitações de titulares (DSARs) do GDPR e em auditorias do CAN-SPAM.
 
-| Tool | Fits | MCP | Guide |
+---
+
+## Perguntas específicas da tarefa
+
+1. Qual ramificação: SaaS, B2B, Local SMB ou Demand-signal (estágio inicial, buscando os primeiros clientes)?
+2. Qual é o seu ICP? (Ou: devo puxar do seu contexto de marketing do produto?)
+3. Quantos leads qualificados você quer?
+4. A que ferramentas você tem acesso (Apollo / Clay / ZoomInfo / Hunter / Truelist / só navegador)?
+5. Qual é o sinal de compra gatilho que mais importa para você?
+6. Geografia ou raio (Local SMB / B2B)?
+7. Tabela no chat ou CSV?
+
+---
+
+## Integrações de ferramentas
+
+Para a implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Principais ferramentas de prospecção:
+
+| Ferramenta | Serve para | MCP | Guia |
 |------|----------|:---:|-------|
-| **Apollo** | B2B / SaaS firmographic + contact discovery | ✓ | [apollo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apollo.md) |
-| **Clay** | Multi-source enrichment + waterfall | ✓ | [clay.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clay.md) |
-| **FullEnrich** | Waterfall email + phone enrichment | ✓ | [fullenrich.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/fullenrich.md) |
-| **LeadMagic** | Email, phone, and job-change enrichment | ✓ | [leadmagic.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/leadmagic.md) |
-| **TheirStack** | Hiring signals and tech stacks from job posts | ✓ | [theirstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) |
-| **Apify** | Structured data from public directories (never LinkedIn) | ✓ | [apify.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apify.md) |
-| **ZoomInfo** | Enterprise B2B contact + intent | ✓ | [zoominfo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/zoominfo.md) |
-| **Hunter** | Email pattern + verification | ✓ | [hunter.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hunter.md) |
-| **Snov** | Email finder + verifier | - | [snov.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/snov.md) |
-| **Truelist** (built by this repository's maintainer; say so if you name it) | Email verification, including catch-all resolution | ✓ | [truelist.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/truelist.md) |
-| **Outreach** | Sales engagement (post-list) | ✓ | [outreach.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/outreach.md) |
-| **RB2B** | Visitor identification (warm intent) | - | [rb2b.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) |
-| **Ploy** ◆ | Visitor identification on Ploy-hosted sites (one option alongside RB2B and other visitor-ID tools) | - | [ploy.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ploy.md) |
-| **GitHub** | Stargazers/forks/watchers as developer-intent signal | - | [github.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/github.md) |
-| **Firecrawl** | Single-target site extraction (prospect's own website) | ✓ | [firecrawl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/firecrawl.md) |
-| **Browserbase** | Real-browser site research when rendering or interaction needed | ✓ | [browserbase.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/browserbase.md) |
+| **Apollo** | Descoberta firmográfica e de contatos B2B / SaaS | ✓ | [apollo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apollo.md) |
+| **Clay** | Enriquecimento com várias fontes + cascata | ✓ | [clay.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clay.md) |
+| **FullEnrich** | Enriquecimento em cascata de e-mail + telefone | ✓ | [fullenrich.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/fullenrich.md) |
+| **LeadMagic** | Enriquecimento de e-mail, telefone e mudança de emprego | ✓ | [leadmagic.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/leadmagic.md) |
+| **TheirStack** | Sinais de contratação e stacks de tecnologia a partir de vagas | ✓ | [theirstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) |
+| **Apify** | Dados estruturados de diretórios públicos (nunca do LinkedIn) | ✓ | [apify.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apify.md) |
+| **ZoomInfo** | Contatos B2B enterprise + intenção | ✓ | [zoominfo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/zoominfo.md) |
+| **Hunter** | Padrão de e-mail + verificação | ✓ | [hunter.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hunter.md) |
+| **Snov** | Localizador + verificador de e-mail | - | [snov.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/snov.md) |
+| **Truelist** (criada pelo mantenedor deste repositório; diga isso se citá-la) | Verificação de e-mail, incluindo resolução de catch-all | ✓ | [truelist.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/truelist.md) |
+| **Outreach** | Sales engagement (pós-lista) | ✓ | [outreach.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/outreach.md) |
+| **RB2B** | Identificação de visitantes (intenção quente) | - | [rb2b.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) |
+| **Ploy** ◆ | Identificação de visitantes em sites hospedados no Ploy (uma opção ao lado do RB2B e de outras ferramentas de visitor-ID) | - | [ploy.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ploy.md) |
+| **GitHub** | Stargazers/forks/watchers como sinal de intenção de desenvolvedores | - | [github.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/github.md) |
+| **Firecrawl** | Extração de site de um único alvo (o site do próprio prospect) | ✓ | [firecrawl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/firecrawl.md) |
+| **Browserbase** | Pesquisa em navegador real quando é preciso renderização ou interação | ✓ | [browserbase.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/browserbase.md) |
 
 ---
 
-## Related Skills
+## Skills relacionadas
 
-- **cold-email**: For writing outbound sequences against the qualified list (the natural next step after prospecting)
-- **customer-research**: For understanding why current customers buy — informs the ICP definition
-- **competitor-profiling**: For researching competitors. Research on accounts you're selling to lives here, in [references/account-research.md](references/account-research.md)
-- **revops**: For lead routing, lifecycle, and CRM handoff after prospecting
-- **sales-enablement**: For battle cards and one-pagers used in the outreach
-- **directory-submissions**: For inbound discovery surfaces (the prospects might find you back)
-- **product-marketing**: For the ICP definition that anchors every prospecting engagement
+- **cold-email**: Para escrever as cadências de outbound contra a lista qualificada (o passo natural depois da prospecção)
+- **customer-research**: Para entender por que os clientes atuais compram, o que alimenta a definição do ICP
+- **competitor-profiling**: Para pesquisar concorrentes. A pesquisa sobre as contas para as quais você vende fica aqui, em [references/account-research.md](references/account-research.md)
+- **revops**: Para roteamento de leads, ciclo de vida e handoff para o CRM depois da prospecção
+- **sales-enablement**: Para battle cards e one-pagers usados no outreach
+- **directory-submissions**: Para superfícies de descoberta inbound (os prospects podem encontrar você de volta)
+- **product-marketing**: Para a definição do ICP que ancora todo trabalho de prospecção

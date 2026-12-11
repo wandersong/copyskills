@@ -1,62 +1,62 @@
-# Running Outbound as Experiments
+# Rodando o Outbound como Experimentos
 
-A pile of campaigns that each had a different list, angle, and offer tells you nothing, because you can't compare any two of them. This reference sets up campaigns so their results can be compared and pooled: one source per campaign, fixed copy slots, one naming scheme, and one ledger.
+Um monte de campanhas, cada uma com lista, ângulo e oferta diferentes, não ensina nada, porque você não consegue comparar nenhum par delas. Esta referência monta as campanhas de modo que seus resultados possam ser comparados e somados: uma fonte por campanha, slots de texto fixos, um esquema de nomenclatura e um ledger.
 
-Contents: [one source per campaign](#one-campaign-per-source-or-signal) · [the four step-1 slots](#the-four-step-1-slots) · [naming](#naming) · [the ledger](#the-ledger) · [metric definitions](#metric-definitions) · [what counts as success](#what-counts-as-success) · [adding a new project](#adding-a-new-project)
+Conteúdo: [uma fonte por campanha](#uma-campanha-por-fonte-ou-sinal) · [os quatro slots da etapa 1](#os-quatro-slots-da-etapa-1) · [nomenclatura](#nomenclatura) · [o ledger](#o-ledger) · [definições de métricas](#definições-de-métricas) · [o que conta como sucesso](#o-que-conta-como-sucesso) · [adicionando um novo projeto](#adicionando-um-novo-projeto)
 
-The structure here comes from running outbound across three projects at once. Writing copy for each segment is covered in the main skill; this file is about campaign structure and measurement. How to read the results is in [readout-and-sample-size.md](readout-and-sample-size.md).
+A estrutura aqui vem de rodar outbound em três projetos ao mesmo tempo. Escrever o texto de cada segmento está coberto na skill principal; este arquivo trata da estrutura das campanhas e da medição. Como ler os resultados está em [readout-and-sample-size.md](readout-and-sample-size.md).
 
-## One campaign per source or signal
+## Uma campanha por fonte ou sinal
 
-Every campaign holds leads from exactly one source or signal: one directory, one job-post search, one funding list, one product-usage trigger. Then a difference between campaigns points to the source, not to a mix you can't untangle.
+Toda campanha contém leads de exatamente uma fonte ou sinal: um diretório, uma busca de vagas, uma lista de captações, um gatilho de uso do produto. Assim, uma diferença entre campanhas aponta para a fonte, e não para uma mistura impossível de desembaraçar.
 
-- **A list that mixes signals gets split** into one campaign per signal before upload, even when that leaves small campaigns. A blended list produces a blended result.
-- **Keep the persona constant inside a campaign** too. If one source yields both founders and ops leads, that is two campaigns.
-- **Segment sharpness shows up here.** In one project, human replies per contacted lead were 5.9% (11 of 186) for a narrow segment with a specific pain, 2.1% (9 of 422) for a broad agency list, and 1.25% (5 of 400) for a legacy enterprise list. One project, small counts, but you only see a split like that when sources are kept apart.
+- **Uma lista que mistura sinais é dividida** em uma campanha por sinal antes do upload, mesmo que isso deixe campanhas pequenas. Uma lista misturada produz um resultado misturado.
+- **Mantenha a persona constante dentro de uma campanha** também. Se uma fonte rende tanto fundadores quanto líderes de ops, são duas campanhas.
+- **A precisão do segmento aparece aqui.** Em um projeto, as respostas humanas por lead contatado foram 5,9% (11 de 186) em um segmento estreito com uma dor específica, 2,1% (9 de 422) em uma lista ampla de agências e 1,25% (5 de 400) em uma lista de grandes empresas legadas. Um projeto, contagens pequenas, mas só dá para ver uma divisão assim quando as fontes são mantidas separadas.
 
-Where the sources and signals come from is the **prospecting** skill's job (see its signal plays and sourcing references).
+De onde vêm as fontes e os sinais é trabalho da skill **prospecting** (veja as referências de plays de sinais e de sourcing).
 
-## The four step-1 slots
+## Os quatro slots da etapa 1
 
-Step 1 of every campaign carries the same four variants, and each slot means the same thing everywhere:
+A etapa 1 de toda campanha leva as mesmas quatro variantes, e cada slot significa a mesma coisa em todo lugar:
 
-| Slot | Opener and body | Offer | Ask | What it tests |
+| Slot | Abertura e corpo | Oferta | Pedido | O que testa |
 |------|-----------------|-------|-----|---------------|
-| **V1** (control) | The segment's problem | The default offer | Interest CTA ("Worth a look?") | Baseline |
-| **V2** | The signal that put them on the list | A soft done-for-you offer: a sample they can say yes to without a call | "Want me to send it?" | Whether giving work first beats asking |
-| **V3** | One true proof point from a similar customer | The call | A short call with two proposed times | Whether asking for the call directly books more |
-| **V4** | Two lines | All of them | A 1/2/3 numbered reply menu | Whether a near-zero-effort reply moves more people |
+| **V1** (controle) | O problema do segmento | A oferta padrão | CTA de interesse ("Vale dar uma olhada?") | Linha de base |
+| **V2** | O sinal que colocou a pessoa na lista | Uma oferta leve done-for-you: um exemplo ao qual se pode dizer sim sem uma call | "Quer que eu envie?" | Se entregar trabalho primeiro supera pedir |
+| **V3** | Uma prova verdadeira de um cliente parecido | A call | Uma call curta com dois horários propostos | Se pedir a call diretamente agenda mais |
+| **V4** | Duas linhas | Todas | Um menu de resposta numerado 1/2/3 | Se uma resposta de esforço quase zero move mais gente |
 
-Templates for each ask are in the main skill's "Which ask goes where" section.
+Os templates de cada pedido estão na seção "Qual pedido vai onde" da skill principal.
 
-Because the slots mean the same thing in every campaign, a slot's results pool across campaigns and across brands. That pooling is the only way small campaigns ever add up to a readable sample.
+Como os slots significam a mesma coisa em toda campanha, os resultados de um slot se somam entre campanhas e entre marcas. Essa soma é a única forma de campanhas pequenas chegarem a uma amostra legível.
 
-**Rules**
-- **Keep steps 2 onward identical across the four slots** within a campaign, so a difference traces back to step 1. Follow-ups still carry many of the replies; credit a reply to the step-1 slot the lead received.
-- **Turn off the sending tool's auto-optimize or winner selection** on step 1. It picks a "winner" from a handful of replies, which is noise at this volume, and it starves the other slots of the sample they need.
-- **Split leads evenly** across the four slots at random. Don't hand-assign the best-looking leads to the slot you like.
-- **Every proof point in V3 must be true** and approved. If you don't have one for a segment, leave V3 out of that campaign rather than invent one.
+**Regras**
+- **Mantenha as etapas 2 em diante idênticas entre os quatro slots** dentro de uma campanha, para que uma diferença seja rastreável até a etapa 1. Os follow-ups ainda trazem muitas das respostas; credite uma resposta ao slot da etapa 1 que o lead recebeu.
+- **Desligue o auto-optimize ou a seleção de vencedor da ferramenta de envio** na etapa 1. Ela escolhe um "vencedor" a partir de um punhado de respostas, o que é ruído nesse volume, e priva os outros slots da amostra de que precisam.
+- **Divida os leads igualmente** entre os quatro slots, ao acaso. Não atribua à mão os leads de melhor aparência ao slot de que você gosta.
+- **Toda prova no V3 deve ser verdadeira** e aprovada. Se você não tem uma para um segmento, deixe o V3 de fora daquela campanha em vez de inventar uma.
 
-## Naming
+## Nomenclatura
 
-- **Campaigns:** `{PROJECT}-SRC-{nn} {signal}`, for example `ACME-SRC-07 hiring-revops`.
-- **Variants:** `{campaign}-V{n}`, for example `ACME-SRC-07-V3`.
-- **Replaced copy takes a letter, never a new number.** If you rewrite the V2 copy, the new version is `V2b`. The slot keeps its meaning (signal opener plus soft offer), and `V2` and `V2b` can be read apart or together.
+- **Campanhas:** `{PROJECT}-SRC-{nn} {signal}`, por exemplo `ACME-SRC-07 hiring-revops`.
+- **Variantes:** `{campaign}-V{n}`, por exemplo `ACME-SRC-07-V3`.
+- **Texto substituído ganha uma letra, nunca um número novo.** Se você reescrever o texto do V2, a nova versão é `V2b`. O slot mantém o significado (abertura por sinal mais oferta leve), e `V2` e `V2b` podem ser lidos separados ou juntos.
 
-A name that carries the source and slot lets anyone, including an agent, pool results without opening each campaign.
+Um nome que carrega a fonte e o slot permite que qualquer pessoa, inclusive um agente, some os resultados sem abrir cada campanha.
 
-## The ledger
+## O ledger
 
-Keep one shared ledger for every project, one row per campaign per variant. A spreadsheet is enough.
+Mantenha um único ledger compartilhado para todos os projetos, uma linha por campanha por variante. Uma planilha basta.
 
-| Column | Example |
+| Coluna | Exemplo |
 |--------|---------|
 | Campaign | ACME-SRC-07 hiring-revops |
 | Variant | V3 |
-| Source / signal | Job posts for a RevOps hire, last 30 days |
-| Persona | Head of Sales, 50–200 employees |
-| Angle | New RevOps hire means the stack gets rebuilt |
-| Offer | 15-minute call |
+| Source / signal | Vagas para contratação de RevOps, últimos 30 dias |
+| Persona | Head de Vendas, 50 a 200 funcionários |
+| Angle | Uma nova contratação de RevOps significa que o stack será refeito |
+| Offer | Call de 15 minutos |
 | Leads | 20 |
 | Contacted | 20 |
 | Sent | 68 |
@@ -67,41 +67,41 @@ Keep one shared ledger for every project, one row per campaign per variant. A sp
 | First send / last send | 2026-11-02 / 2026-11-27 |
 | Status | running · inconclusive · keep · extend · kill |
 
-The statuses and the rules for moving between them are in [readout-and-sample-size.md](readout-and-sample-size.md). The CRM still holds each contact's reply type and outcome (see [reply-handling.md](reply-handling.md)); the ledger is the roll-up you decide from.
+Os status e as regras para passar de um a outro estão em [readout-and-sample-size.md](readout-and-sample-size.md). O CRM continua guardando o tipo de resposta e o desfecho de cada contato (veja [reply-handling.md](reply-handling.md)); o ledger é o consolidado a partir do qual você decide.
 
-## Metric definitions
+## Definições de métricas
 
-Define these before the first send, and use the same definitions in every project, or the pooled numbers mean nothing:
+Defina estas antes do primeiro envio e use as mesmas definições em todo projeto, ou os números somados não significam nada:
 
-| Metric | Definition |
+| Métrica | Definição |
 |--------|------------|
-| **Leads** | Loaded into the campaign |
-| **Contacted** | Received step 1 |
-| **Sent** | All emails sent, every step |
-| **Replies** | Unique humans who replied. Auto-replies and out-of-office excluded |
-| **Positive** | Replied interested, asked about price or details, accepted the offer, or asked for a call. Nothing else counts: "no," "remove me," "wrong person," and "not now" are not positives |
-| **Calls** | Calls booked |
+| **Leads** | Carregados na campanha |
+| **Contacted** | Receberam a etapa 1 |
+| **Sent** | Todos os e-mails enviados, em todas as etapas |
+| **Replies** | Humanos únicos que responderam. Respostas automáticas e fora do escritório excluídas |
+| **Positive** | Respondeu com interesse, perguntou sobre preço ou detalhes, aceitou a oferta ou pediu uma call. Mais nada conta: "não", "me remova", "pessoa errada" e "agora não" não são positivas |
+| **Calls** | Calls agendadas |
 | **Bounces** | Hard bounces |
 
-Report every rate with its count next to it ("1 positive of 80 contacted," not "1.25%").
+Informe toda taxa com a contagem ao lado ("1 positiva em 80 contatados", não "1,25%").
 
-## What counts as success
+## O que conta como sucesso
 
-- **The goal metric is booked calls.**
-- **The leading indicator is positives**, because calls are too rare to steer by week to week.
-- **Raw reply rate is not a success metric.** Most replies are "no," and an opt-out line that asks for a reply ("reply 'no' and I won't follow up") invites them. In one quarter, about 15 of 22 human replies were no, unsubscribe, or wrong person. A campaign can raise its reply rate by annoying more people.
+- **A métrica-objetivo são as calls agendadas.**
+- **O indicador antecedente são as positivas**, porque as calls são raras demais para guiar semana a semana.
+- **A taxa bruta de resposta não é uma métrica de sucesso.** A maioria das respostas é "não", e uma linha de descadastro que pede resposta ("responda 'não' e eu não volto a escrever") convida a elas. Em um trimestre, cerca de 15 de 22 respostas humanas foram não, descadastro ou pessoa errada. Uma campanha consegue aumentar a taxa de resposta irritando mais gente.
 
-## Adding a new project
+## Adicionando um novo projeto
 
-Before a new brand or product sends anything:
+Antes de uma nova marca ou produto enviar qualquer coisa:
 
-- [ ] Workspace and access set up in the sending tool, with the owner named
-- [ ] Sending domains and mailboxes for **this brand only** (see [sending-ops.md](sending-ops.md) for brand separation)
-- [ ] Footer address taken from the brand's own published privacy policy or terms
-- [ ] Signer chosen: the brand's owner, not whoever runs the outreach
-- [ ] ICP and exclusions written down (customers, open deals, competitors, suppression list)
-- [ ] The four offers written: default, soft done-for-you, proof point plus call, numbered menu
-- [ ] Source matrix: which sources or signals become which campaigns (from the **prospecting** skill)
-- [ ] Validation route chosen for every list before upload
-- [ ] Ledger created, with the metric definitions above
-- [ ] First wave sized to the healthy inboxes available (see the capacity math in [sending-ops.md](sending-ops.md)), at about 80 leads per campaign
+- [ ] Workspace e acessos configurados na ferramenta de envio, com o responsável nomeado
+- [ ] Domínios e caixas de envio **só desta marca** (veja [sending-ops.md](sending-ops.md) para a separação de marcas)
+- [ ] Endereço do rodapé tirado da política de privacidade ou dos termos publicados pela própria marca
+- [ ] Assinante escolhido: o dono da marca, não quem opera o outreach
+- [ ] ICP e exclusões registrados (clientes, negócios abertos, concorrentes, lista de supressão)
+- [ ] As quatro ofertas escritas: padrão, done-for-you leve, prova + call, menu numerado
+- [ ] Matriz de fontes: quais fontes ou sinais viram quais campanhas (da skill **prospecting**)
+- [ ] Rota de validação escolhida para toda lista antes do upload
+- [ ] Ledger criado, com as definições de métricas acima
+- [ ] Primeira onda dimensionada para as caixas saudáveis disponíveis (veja a conta de capacidade em [sending-ops.md](sending-ops.md)), com cerca de 80 leads por campanha

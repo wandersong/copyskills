@@ -1,248 +1,248 @@
-# Page CRO Experiment Ideas
+# Ideias de Experimentos de CRO de Página
 
-Comprehensive list of A/B tests and experiments organized by page type.
+Lista abrangente de testes A/B e experimentos organizados por tipo de página.
 
-## Contents
-- Homepage Experiments (Hero Section, Trust & Social Proof, Features & Content, Navigation & UX)
-- Pricing Page Experiments (Price Presentation, Pricing UX, Objection Handling, Trust Signals)
-- Demo Request Page Experiments (Form Optimization, Page Content, CTA & Routing)
-- Resource/Blog Page Experiments (Content CTAs, Resource Section)
-- Landing Page Experiments (Message Match, Conversion Focus, Page Length)
-- Feature Page Experiments (Feature Presentation, Conversion Path)
-- Cross-Page Experiments (Site-Wide Tests, Navigation Tests)
+## Conteúdo
+- Experimentos de Home (Seção Hero, Confiança e Prova Social, Funcionalidades e Conteúdo, Navegação e UX)
+- Experimentos de Página de Preços (Apresentação de Preço, UX de Preços, Tratamento de Objeções, Sinais de Confiança)
+- Experimentos de Página de Pedido de Demo (Otimização do Formulário, Conteúdo da Página, CTA e Roteamento)
+- Experimentos de Página de Recursos/Blog (CTAs de Conteúdo, Seção de Recursos)
+- Experimentos de Landing Page (Message Match, Foco na Conversão, Extensão da Página)
+- Experimentos de Página de Funcionalidade (Apresentação da Funcionalidade, Caminho de Conversão)
+- Experimentos Entre Páginas (Testes no Site Inteiro, Testes de Navegação)
 
-## Homepage Experiments
+## Experimentos de Home
 
-### Hero Section
+### Seção Hero
 
-| Test | Hypothesis |
-|------|------------|
-| Headline variations | Specific vs. abstract messaging |
-| Subheadline clarity | Add/refine to support headline |
-| CTA above fold | Include or exclude prominent CTA |
-| Hero visual format | Screenshot vs. GIF vs. illustration vs. video |
-| CTA button color | Test contrast and visibility |
-| CTA button text | "Start Free Trial" vs. "Get Started" vs. "See Demo" |
-| Interactive demo | Engage visitors immediately with product |
+| Teste | Hipótese |
+|-------|----------|
+| Variações de headline | Mensagem específica vs. abstrata |
+| Clareza do subtítulo | Adicionar/refinar para sustentar o headline |
+| CTA acima da dobra | Incluir ou excluir um CTA em destaque |
+| Formato do visual do hero | Screenshot vs. GIF vs. ilustração vs. vídeo |
+| Cor do botão de CTA | Testar contraste e visibilidade |
+| Texto do botão de CTA | "Começar teste grátis" vs. "Começar agora" vs. "Ver demo" |
+| Demo interativa | Engajar os visitantes de imediato com o produto |
 
-### Trust & Social Proof
+### Confiança e Prova Social
 
-| Test | Hypothesis |
-|------|------------|
-| Logo placement | Hero section vs. below fold |
-| Case study in hero | Show results immediately |
-| Trust badges | Add security, compliance, awards |
-| Social proof in headline | "Join 10,000+ teams" messaging |
-| Testimonial placement | Above fold vs. dedicated section |
-| Video testimonials | More engaging than text quotes |
+| Teste | Hipótese |
+|-------|----------|
+| Posição dos logos | Na seção hero vs. abaixo da dobra |
+| Case no hero | Mostrar resultados de imediato |
+| Selos de confiança | Adicionar segurança, conformidade, prêmios |
+| Prova social no headline | Mensagem "Junte-se a mais de 10.000 times" |
+| Posição dos depoimentos | Acima da dobra vs. seção dedicada |
+| Depoimentos em vídeo | Mais envolventes que citações em texto |
 
-### Features & Content
+### Funcionalidades e Conteúdo
 
-| Test | Hypothesis |
-|------|------------|
-| Feature presentation | Icons + descriptions vs. detailed sections |
-| Section ordering | Move high-value features up |
-| Secondary CTAs | Add/remove throughout page |
-| Benefit vs. feature focus | Lead with outcomes |
-| Comparison section | Show vs. competitors or status quo |
+| Teste | Hipótese |
+|-------|----------|
+| Apresentação das funcionalidades | Ícones + descrições vs. seções detalhadas |
+| Ordem das seções | Subir as funcionalidades de maior valor |
+| CTAs secundários | Adicionar/remover ao longo da página |
+| Foco em benefício vs. funcionalidade | Abrir com os resultados |
+| Seção de comparação | Mostrar vs. concorrentes ou vs. o status quo |
 
-### Navigation & UX
+### Navegação e UX
 
-| Test | Hypothesis |
-|------|------------|
-| Sticky navigation | Persistent nav with CTA |
-| Nav menu order | High-priority items at edges |
-| Nav CTA button | Add prominent button in nav |
-| Support widget | Live chat vs. AI chatbot |
-| Footer optimization | Clearer secondary conversions |
-| Exit intent popup | Capture abandoning visitors |
-
----
-
-## Pricing Page Experiments
-
-### Price Presentation
-
-| Test | Hypothesis |
-|------|------------|
-| Annual vs. monthly display | Highlight savings or simplify |
-| Price points | $99 vs. $100 vs. $97 psychology |
-| "Most Popular" badge | Highlight target plan |
-| Number of tiers | 3 vs. 4 vs. 2 visible options |
-| Price anchoring | Order plans to anchor expectations |
-| Custom enterprise tier | Show vs. "Contact Sales" |
-
-### Pricing UX
-
-| Test | Hypothesis |
-|------|------------|
-| Pricing calculator | For usage-based pricing clarity |
-| Guided pricing flow | Multistep wizard vs. comparison table |
-| Feature comparison format | Table vs. expandable sections |
-| Monthly/annual toggle | With savings highlighted |
-| Plan recommendation quiz | Help visitors choose |
-| Checkout flow length | Steps required after plan selection |
-
-### Objection Handling
-
-| Test | Hypothesis |
-|------|------------|
-| FAQ section | Address pricing objections |
-| ROI calculator | Demonstrate value vs. cost |
-| Money-back guarantee | Prominent placement |
-| Per-user breakdowns | Clarity for team plans |
-| Feature inclusion clarity | What's in each tier |
-| Competitor comparison | Side-by-side value comparison |
-
-### Trust Signals
-
-| Test | Hypothesis |
-|------|------------|
-| Value testimonials | Quotes about ROI specifically |
-| Customer logos | Near pricing section |
-| Review scores | G2/Capterra ratings |
-| Case study snippet | Specific pricing/value results |
+| Teste | Hipótese |
+|-------|----------|
+| Navegação fixa (sticky) | Menu persistente com CTA |
+| Ordem do menu | Itens de alta prioridade nas pontas |
+| Botão de CTA no menu | Adicionar um botão em destaque na navegação |
+| Widget de suporte | Chat ao vivo vs. chatbot de IA |
+| Otimização do rodapé | Conversões secundárias mais claras |
+| Popup de intenção de saída | Captar os visitantes que estão saindo |
 
 ---
 
-## Demo Request Page Experiments
+## Experimentos de Página de Preços
 
-### Form Optimization
+### Apresentação de Preço
 
-| Test | Hypothesis |
-|------|------------|
-| Field count | Fewer fields, higher completion |
-| Multi-step vs. single | Progress bar encouragement |
-| Form placement | Above fold vs. after content |
-| Phone field | Include vs. exclude |
-| Field enrichment | Hide fields you can auto-fill |
-| Form labels | Inside field vs. above |
+| Teste | Hipótese |
+|-------|----------|
+| Exibição anual vs. mensal | Destacar a economia ou simplificar |
+| Faixas de preço | Psicologia de US$ 99 vs. US$ 100 vs. US$ 97 |
+| Selo "Mais Popular" | Destacar o plano-alvo |
+| Número de níveis | 3 vs. 4 vs. 2 opções visíveis |
+| Ancoragem de preço | Ordenar os planos para ancorar as expectativas |
+| Nível enterprise personalizado | Mostrar vs. "Fale com Vendas" |
 
-### Page Content
+### UX de Preços
 
-| Test | Hypothesis |
-|------|------------|
-| Benefits above form | Reinforce value before ask |
-| Demo preview | Video/GIF showing demo experience |
-| "What You'll Learn" | Set expectations clearly |
-| Testimonials near form | Reduce friction at decision point |
-| FAQ below form | Address common objections |
-| Video vs. text | Format for explaining value |
+| Teste | Hipótese |
+|-------|----------|
+| Calculadora de preço | Para dar clareza em preços baseados em uso |
+| Fluxo guiado de preços | Assistente em várias etapas vs. tabela comparativa |
+| Formato da comparação de funcionalidades | Tabela vs. seções expansíveis |
+| Alternador mensal/anual | Com a economia destacada |
+| Quiz de recomendação de plano | Ajudar os visitantes a escolher |
+| Extensão do fluxo de checkout | Passos exigidos depois da escolha do plano |
 
-### CTA & Routing
+### Tratamento de Objeções
 
-| Test | Hypothesis |
-|------|------------|
-| CTA text | "Book Your Demo" vs. "Schedule 15-Min Call" |
-| On-demand option | Instant demo alongside live option |
-| Personalized messaging | Based on visitor data/source |
-| Navigation removal | Reduce page distractions |
-| Calendar integration | Inline booking vs. external link |
-| Qualification routing | Self-serve for some, sales for others |
+| Teste | Hipótese |
+|-------|----------|
+| Seção de FAQ | Endereçar objeções de preço |
+| Calculadora de ROI | Demonstrar valor vs. custo |
+| Garantia de devolução do dinheiro | Posicionamento em destaque |
+| Detalhamento por usuário | Clareza para planos de time |
+| Clareza do que cada plano inclui | O que há em cada nível |
+| Comparação com concorrentes | Comparação lado a lado de valor |
 
----
+### Sinais de Confiança
 
-## Resource/Blog Page Experiments
-
-### Content CTAs
-
-| Test | Hypothesis |
-|------|------------|
-| Floating CTAs | Sticky CTA on blog posts |
-| CTA placement | Inline vs. end-of-post only |
-| Reading time display | Estimated reading time |
-| Related resources | End-of-article recommendations |
-| Gated vs. free | Content access strategy |
-| Content upgrades | Specific to article topic |
-
-### Resource Section
-
-| Test | Hypothesis |
-|------|------------|
-| Navigation/filtering | Easier to find relevant content |
-| Search functionality | Find specific resources |
-| Featured resources | Highlight best content |
-| Layout format | Grid vs. list view |
-| Topic bundles | Grouped resources by theme |
-| Download tracking | Gate some, track engagement |
+| Teste | Hipótese |
+|-------|----------|
+| Depoimentos de valor | Citações especificamente sobre ROI |
+| Logos de clientes | Perto da seção de preços |
+| Notas de avaliação | Notas do G2/Capterra |
+| Trecho de case | Resultados específicos de preço/valor |
 
 ---
 
-## Landing Page Experiments
+## Experimentos de Página de Pedido de Demo
+
+### Otimização do Formulário
+
+| Teste | Hipótese |
+|-------|----------|
+| Número de campos | Menos campos, maior conclusão |
+| Várias etapas vs. única | Incentivo da barra de progresso |
+| Posição do formulário | Acima da dobra vs. depois do conteúdo |
+| Campo de telefone | Incluir vs. excluir |
+| Enriquecimento de campos | Ocultar campos que dá para preencher automaticamente |
+| Rótulos do formulário | Dentro do campo vs. acima |
+
+### Conteúdo da Página
+
+| Teste | Hipótese |
+|-------|----------|
+| Benefícios acima do formulário | Reforçar o valor antes do pedido |
+| Prévia da demo | Vídeo/GIF mostrando a experiência da demo |
+| "O que você vai aprender" | Definir as expectativas com clareza |
+| Depoimentos perto do formulário | Reduzir o atrito no ponto de decisão |
+| FAQ abaixo do formulário | Endereçar objeções comuns |
+| Vídeo vs. texto | Formato para explicar o valor |
+
+### CTA e Roteamento
+
+| Teste | Hipótese |
+|-------|----------|
+| Texto do CTA | "Agende sua demo" vs. "Marque uma conversa de 15 min" |
+| Opção sob demanda | Demo instantânea ao lado da opção ao vivo |
+| Mensagem personalizada | Com base nos dados/na fonte do visitante |
+| Remoção da navegação | Reduzir as distrações da página |
+| Integração com calendário | Agendamento embutido vs. link externo |
+| Roteamento por qualificação | Self-serve para alguns, vendas para outros |
+
+---
+
+## Experimentos de Página de Recursos/Blog
+
+### CTAs de Conteúdo
+
+| Teste | Hipótese |
+|-------|----------|
+| CTAs flutuantes | CTA fixo nos posts do blog |
+| Posição do CTA | Inline vs. apenas no fim do post |
+| Exibição do tempo de leitura | Tempo de leitura estimado |
+| Recursos relacionados | Recomendações ao fim do artigo |
+| Restrito vs. gratuito | Estratégia de acesso ao conteúdo |
+| Content upgrades | Específicos ao tema do artigo |
+
+### Seção de Recursos
+
+| Teste | Hipótese |
+|-------|----------|
+| Navegação/filtros | Mais fácil achar o conteúdo relevante |
+| Busca | Encontrar recursos específicos |
+| Recursos em destaque | Destacar o melhor conteúdo |
+| Formato do layout | Grade vs. lista |
+| Pacotes por tema | Recursos agrupados por assunto |
+| Rastreamento de downloads | Restringir alguns, acompanhar o engajamento |
+
+---
+
+## Experimentos de Landing Page
 
 ### Message Match
 
-| Test | Hypothesis |
-|------|------------|
-| Headline matching | Match ad copy exactly |
-| Visual matching | Match ad creative |
-| Offer alignment | Same offer as ad promised |
-| Audience-specific pages | Different pages per segment |
+| Teste | Hipótese |
+|-------|----------|
+| Headline combinando | Igual ao texto do anúncio |
+| Visual combinando | Igual ao criativo do anúncio |
+| Alinhamento da oferta | A mesma oferta que o anúncio prometeu |
+| Páginas por público | Páginas diferentes por segmento |
 
-### Conversion Focus
+### Foco na Conversão
 
-| Test | Hypothesis |
-|------|------------|
-| Navigation removal | Single-focus page |
-| CTA repetition | Multiple CTAs throughout |
-| Form vs. button | Direct capture vs. click-through |
-| Urgency/scarcity | If genuine, test messaging |
-| Social proof density | Amount and placement |
-| Video inclusion | Explain offer with video |
+| Teste | Hipótese |
+|-------|----------|
+| Remoção da navegação | Página de foco único |
+| Repetição do CTA | Vários CTAs ao longo da página |
+| Formulário vs. botão | Captura direta vs. clique para avançar |
+| Urgência/escassez | Se for genuína, testar a mensagem |
+| Densidade de prova social | Quantidade e posicionamento |
+| Inclusão de vídeo | Explicar a oferta em vídeo |
 
-### Page Length
+### Extensão da Página
 
-| Test | Hypothesis |
-|------|------------|
-| Short vs. long | Quick conversion vs. complete argument |
-| Above-fold only | Minimal scroll required |
-| Section ordering | Most important content first |
-| Footer removal | Eliminate navigation |
-
----
-
-## Feature Page Experiments
-
-### Feature Presentation
-
-| Test | Hypothesis |
-|------|------------|
-| Demo/screenshot | Show feature in action |
-| Use case examples | How customers use it |
-| Before/after | Impact visualization |
-| Video walkthrough | Feature tour |
-| Interactive demo | Try feature without signup |
-
-### Conversion Path
-
-| Test | Hypothesis |
-|------|------------|
-| Trial CTA | Feature-specific trial offer |
-| Related features | Cross-link to other features |
-| Comparison | vs. competitors' version |
-| Pricing mention | Connect to relevant plan |
-| Case study link | Feature-specific success story |
+| Teste | Hipótese |
+|-------|----------|
+| Curta vs. longa | Conversão rápida vs. argumento completo |
+| Somente acima da dobra | Rolagem mínima necessária |
+| Ordem das seções | Conteúdo mais importante primeiro |
+| Remoção do rodapé | Eliminar a navegação |
 
 ---
 
-## Cross-Page Experiments
+## Experimentos de Página de Funcionalidade
 
-### Site-Wide Tests
+### Apresentação da Funcionalidade
 
-| Test | Hypothesis |
-|------|------------|
-| Chat widget | Impact on conversions |
-| Cookie consent UX | Minimize friction |
-| Page load speed | Performance vs. features |
-| Mobile experience | Responsive optimization |
-| Accessibility | Impact on conversion |
-| Personalization | Dynamic content by segment |
+| Teste | Hipótese |
+|-------|----------|
+| Demo/screenshot | Mostrar a funcionalidade em ação |
+| Exemplos de casos de uso | Como os clientes a usam |
+| Antes/depois | Visualização do impacto |
+| Vídeo passo a passo | Tour da funcionalidade |
+| Demo interativa | Experimentar a funcionalidade sem cadastro |
 
-### Navigation Tests
+### Caminho de Conversão
 
-| Test | Hypothesis |
-|------|------------|
-| Menu structure | Information architecture |
-| Search placement | Help visitors find content |
-| CTA in nav | Always-visible conversion path |
-| Breadcrumbs | Navigation clarity |
+| Teste | Hipótese |
+|-------|----------|
+| CTA de teste | Oferta de teste específica da funcionalidade |
+| Funcionalidades relacionadas | Links cruzados para outras funcionalidades |
+| Comparação | vs. a versão dos concorrentes |
+| Menção a preço | Conectar ao plano relevante |
+| Link para case | História de sucesso específica da funcionalidade |
+
+---
+
+## Experimentos Entre Páginas
+
+### Testes no Site Inteiro
+
+| Teste | Hipótese |
+|-------|----------|
+| Widget de chat | Impacto nas conversões |
+| UX do consentimento de cookies | Minimizar o atrito |
+| Velocidade de carregamento | Performance vs. funcionalidades |
+| Experiência mobile | Otimização responsiva |
+| Acessibilidade | Impacto na conversão |
+| Personalização | Conteúdo dinâmico por segmento |
+
+### Testes de Navegação
+
+| Teste | Hipótese |
+|-------|----------|
+| Estrutura do menu | Arquitetura da informação |
+| Posição da busca | Ajudar os visitantes a encontrar conteúdo |
+| CTA no menu | Caminho de conversão sempre visível |
+| Breadcrumbs | Clareza de navegação |

@@ -1,91 +1,91 @@
-# LinkedIn Outreach
+# Outreach no LinkedIn
 
-LinkedIn is the second channel in most B2B outbound and the first for some audiences: people who ignore cold email often accept a relevant connection request. It also has the tightest limits and the highest account risk of any channel. This reference covers the profile, the limits, the sequence, the copy, and the automation decision.
+O LinkedIn é o segundo canal na maior parte do outbound B2B e o primeiro para alguns públicos: pessoas que ignoram cold email muitas vezes aceitam um convite de conexão relevante. Também tem os limites mais apertados e o maior risco para a conta entre todos os canais. Esta referência cobre o perfil, os limites, a sequência, o texto e a decisão sobre automação.
 
-Figures below come mostly from LinkedIn automation vendors' and agencies' own datasets (2025–26). Use them as ranges.
+Os números abaixo vêm principalmente dos próprios conjuntos de dados de fornecedores de automação de LinkedIn e de agências (2025-26). Use-os como faixas.
 
-## Fix the profile first
+## Ajuste o perfil primeiro
 
-Every prospect who gets a request or a message looks at the sender's profile. Before outreach:
-- **Headline** says who you help and how.
-- **About** opens with the problem you solve, then proof.
-- **Featured** holds one case study, teardown, or resource a prospect would actually click.
-- **Recent activity** shows posts or thoughtful comments from the last few weeks. Accounts that post regularly see noticeably higher acceptance rates.
-- A real photo and a banner that reinforces what you do.
+Todo prospect que recebe um convite ou uma mensagem olha o perfil do remetente. Antes do outreach:
+- O **título (headline)** diz quem você ajuda e como.
+- O **Sobre** abre com o problema que você resolve, depois a prova.
+- Os **Destaques** trazem um case, teardown ou recurso em que um prospect realmente clicaria.
+- A **atividade recente** mostra posts ou comentários ponderados das últimas semanas. Contas que postam com regularidade têm taxas de aceitação visivelmente maiores.
+- Uma foto real e um banner que reforce o que você faz.
 
-## Limits
+## Limites
 
-| Action | Safe range |
+| Ação | Faixa segura |
 |--------|-----------|
-| Connection requests | About 100 a week per account; 15–25 a day. New or low-activity accounts start at 20–30 a week |
-| Messages to connections | Roughly 50–100 a day, spread out |
-| Profile views | A few hundred a day at most |
-| InMail | Limited by your Sales Navigator or Premium credits |
+| Convites de conexão | Cerca de 100 por semana por conta; 15 a 25 por dia. Contas novas ou de pouca atividade começam com 20 a 30 por semana |
+| Mensagens para conexões | Aproximadamente 50 a 100 por dia, espalhadas |
+| Visualizações de perfil | No máximo algumas centenas por dia |
+| InMail | Limitado pelos seus créditos do Sales Navigator ou do Premium |
 
-Volume isn't the only thing LinkedIn looks at. In 2026 it also flags unusual behavior: activity from data-center IP addresses, identical timing between actions, and low acceptance rates. A 15% acceptance rate tells LinkedIn your requests are unwanted. Keep acceptance above about 25–30% by sending fewer, better-targeted requests.
+O volume não é a única coisa que o LinkedIn observa. Em 2026, ele também sinaliza comportamento incomum: atividade de endereços IP de data center, tempo idêntico entre ações e baixas taxas de aceitação. Uma taxa de aceitação de 15% diz ao LinkedIn que os seus convites são indesejados. Mantenha a aceitação acima de cerca de 25 a 30% enviando menos convites, mais bem direcionados.
 
-Withdraw requests that are still pending after 2–3 weeks; a large pending pile counts against you.
+Retire os convites que continuarem pendentes após 2 a 3 semanas; uma pilha grande de pendentes pesa contra você.
 
-## The sequence
+## A sequência
 
-Warm up the account's visibility before asking for anything:
+Aqueça a visibilidade da conta antes de pedir qualquer coisa:
 
-1. **Day 1:** view their profile, follow them, and react to or comment on a recent post (a real comment, not "Great post!").
-2. **Day 2–3:** connection request. A note is optional (see below).
-3. **After acceptance:** a short first message tied to why you connected. No pitch.
-4. **3–5 days later:** a message with value: an insight, a resource, a relevant example.
-5. **5–7 days later:** a light ask, or a voice note.
+1. **Dia 1:** veja o perfil da pessoa, siga-a e reaja ou comente em um post recente (um comentário de verdade, não "Ótimo post!").
+2. **Dia 2 a 3:** convite de conexão. A nota é opcional (veja abaixo).
+3. **Após a aceitação:** uma primeira mensagem curta ligada ao motivo de você ter se conectado. Sem pitch.
+4. **3 a 5 dias depois:** uma mensagem com valor: um insight, um recurso, um exemplo relevante.
+5. **5 a 7 dias depois:** um pedido leve, ou uma mensagem de voz.
 
-Stop at three messages without a reply. Vendor data shows replies falling sharply beyond that.
+Pare em três mensagens sem resposta. Os dados dos fornecedores mostram as respostas caindo bruscamente depois disso.
 
-Run LinkedIn alongside email, not instead of it, and stop both the moment either gets a reply. See [multichannel-cadence.md](multichannel-cadence.md).
+Rode o LinkedIn junto com o e-mail, não no lugar dele, e pare os dois no instante em que qualquer um receber uma resposta. Veja [multichannel-cadence.md](multichannel-cadence.md).
 
-## Copy
+## Texto
 
-**Connection request**
-- Notes cut acceptance slightly but raise replies once accepted (one 2025 agency study: about 25% vs 28% acceptance, 8% vs 5% reply). Use a note when you have a specific, credible reason; skip it when you don't.
-- Under ~200 characters. The reason you're connecting, nothing else.
-- AI-written notes underperform human ones by a measurable margin in vendor data. Write these yourself, or edit hard.
+**Convite de conexão**
+- Notas reduzem um pouco a aceitação, mas aumentam as respostas depois de aceitas (um estudo de agência de 2025: cerca de 25% vs. 28% de aceitação, 8% vs. 5% de resposta). Use uma nota quando tiver um motivo específico e crível; dispense-a quando não tiver.
+- Menos de ~200 caracteres. O motivo da conexão, nada mais.
+- Notas escritas por IA têm desempenho inferior às humanas por uma margem mensurável nos dados dos fornecedores. Escreva você mesmo ou edite bastante.
 
-> Saw your post on moving pricing tests off the homepage. We've run a few of those for SaaS teams; would be good to connect.
+> Vi o seu post sobre tirar testes de preço da home. Já rodamos alguns desses para times de SaaS; seria bom nos conectarmos.
 
-**First message after acceptance**
-- 150–200 characters performs best in vendor datasets.
-- Reference the reason you connected. Ask something easy to answer.
+**Primeira mensagem após a aceitação**
+- De 150 a 200 caracteres tem o melhor desempenho nos conjuntos de dados dos fornecedores.
+- Referencie o motivo da conexão. Faça uma pergunta fácil de responder.
 
-> Thanks for connecting. Curious how you're deciding what to test first on the new pricing page. Is that sitting with you or with product?
+> Obrigado por conectar. Fiquei curioso sobre como vocês estão decidindo o que testar primeiro na nova página de preços. Isso fica com você ou com o produto?
 
-**Voice notes** (mobile app only) stand out in a text inbox. Keep them under 45 seconds, say their name and the specific reason, and never read a script. Public data on voice notes is thin, so test them.
+**Mensagens de voz** (somente no app de celular) se destacam em uma caixa de entrada de texto. Mantenha-as abaixo de 45 segundos, diga o nome da pessoa e o motivo específico e nunca leia um script. Os dados públicos sobre mensagens de voz são escassos, então teste.
 
-**InMail** suits senior people you can't reach any other way. It gets the same rules as cold email: short, specific, one ask.
+**InMail** serve para pessoas seniores que você não alcança de outro jeito. Valem as mesmas regras do cold email: curto, específico, um pedido.
 
-Everything in the main cold-email skill about voice and AI tells applies here, even more strongly: LinkedIn messages sit next to the sender's face and name.
+Tudo o que a skill principal de cold-email diz sobre voz e cacoetes de IA vale aqui, e com ainda mais força: as mensagens de LinkedIn ficam ao lado do rosto e do nome do remetente.
 
-## The automation decision
+## A decisão sobre automação
 
-**Every third-party LinkedIn automation tool violates LinkedIn's User Agreement.** That includes cloud tools, browser extensions, and APIs that operate your account through its session. LinkedIn has escalated from restricting individual users to acting against vendors: it removed company pages for Apollo and Seamless in 2025 and HeyReach in March 2026, and sued scraping vendors.
+**Toda ferramenta de automação de LinkedIn de terceiros viola o Contrato do Usuário do LinkedIn.** Isso inclui ferramentas em nuvem, extensões de navegador e APIs que operam a sua conta por meio da sessão dela. O LinkedIn passou de restringir usuários individuais a agir contra fornecedores: removeu as páginas de empresa da Apollo e da Seamless em 2025 e da HeyReach em março de 2026, e processou fornecedores de scraping.
 
-Make the decision deliberately:
+Tome a decisão de forma deliberada:
 
-| Option | Risk | When it fits |
+| Opção | Risco | Quando se encaixa |
 |--------|------|--------------|
-| **Manual** (Sales Navigator, phone, a daily routine) | None beyond normal limits | Tier 1 accounts; founders; anyone whose personal profile is a business asset |
-| **Assisted** (tools that queue tasks for a human to do, CRM reminders) | Low | Most teams |
-| **Automated** (HeyReach, Expandi, La Growth Machine, Dripify, Waalaxy, Unipile-based tools) | Account restriction, and the vendor itself can disappear | High-volume Tier 3 programs, on profiles the business can afford to lose |
+| **Manual** (Sales Navigator, celular, uma rotina diária) | Nenhum além dos limites normais | Contas Tier 1; fundadores; qualquer pessoa cujo perfil pessoal seja um ativo do negócio |
+| **Assistida** (ferramentas que enfileiram tarefas para um humano executar, lembretes no CRM) | Baixo | A maioria dos times |
+| **Automatizada** (HeyReach, Expandi, La Growth Machine, Dripify, Waalaxy, ferramentas baseadas em Unipile) | Restrição da conta, e o próprio fornecedor pode desaparecer | Programas Tier 3 de alto volume, em perfis que o negócio pode se dar ao luxo de perder |
 
-If you automate:
-- Use only real profiles owned by the people they represent. Never rent or buy accounts.
-- Stay well under the limits above, with randomized timing.
-- Prefer tools with dedicated residential IPs per account.
-- Keep a plan for losing the tool overnight: export your data regularly.
+Se você automatizar:
+- Use apenas perfis reais, de propriedade das pessoas que representam. Nunca alugue nem compre contas.
+- Fique bem abaixo dos limites acima, com tempos aleatorizados.
+- Prefira ferramentas com IPs residenciais dedicados por conta.
+- Tenha um plano para o caso de perder a ferramenta da noite para o dia: exporte os seus dados regularmente.
 
-For agents: HeyReach and Unipile expose APIs (and HeyReach an MCP), which makes them the most scriptable options. The terms-of-service risk is the same as any other automation.
+Para agentes: a HeyReach e a Unipile expõem APIs (e a HeyReach, um MCP), o que as torna as opções mais fáceis de automatizar por script. O risco quanto aos termos de serviço é o mesmo de qualquer outra automação.
 
-## Measure
+## Meça
 
-| Metric | Typical range (vendor data, 2025–26) |
+| Métrica | Faixa típica (dados de fornecedores, 2025-26) |
 |--------|--------------------------------------|
-| Acceptance rate | 25–30% average; 30%+ for active, followed profiles |
-| Reply rate to messages | 7–10% |
+| Taxa de aceitação | 25 a 30% em média; 30%+ para perfis ativos e seguidos |
+| Taxa de resposta às mensagens | 7 a 10% |
 
-Track positive replies and meetings, the same as email. A high acceptance rate with no replies means the targeting is fine and the messages aren't.
+Acompanhe respostas positivas e reuniões, como no e-mail. Uma taxa de aceitação alta sem respostas significa que a segmentação está boa e as mensagens não.

@@ -1,102 +1,102 @@
-# Positioning and Consensus in AI Answers
+# Posicionamento e consenso nas respostas de IA
 
-LLMs don't just retrieve pages. They hold an association between your brand and a category, a segment, and a set of strengths and weaknesses, built from everything written about you. This reference covers how to shape that association, and why it moves slowly.
+Os LLMs não apenas recuperam páginas. Eles guardam uma associação entre a sua marca e uma categoria, um segmento e um conjunto de pontos fortes e fracos, construída a partir de tudo o que foi escrito sobre você. Esta referência cobre como moldar essa associação e por que ela se move devagar.
 
-Most of this comes from practitioner experience rather than controlled studies, mainly Harpreet Singh on Edward Sturm's podcast (E1182, "AEO Companies Are Selling You 2016 SEO," Sep 2026). Claims are labeled as anecdote or opinion where that's all they are.
+Boa parte disto vem da experiência de profissionais, não de estudos controlados, principalmente de Harpreet Singh no podcast de Edward Sturm (E1182, "AEO Companies Are Selling You 2016 SEO", set/2026). As afirmações são rotuladas como anedota ou opinião quando é só isso que são.
 
-## Contents
-- Old SEO, New Name
-- Positioning Moves Slowly
-- Make Every Profile Say the Same Thing
-- Work Backwards from the Fan-Out
-- Segment and Industry Pages
-- Managing the "Cons" Others Write
-- Head Terms Where Incumbents Are Already Chosen
-- What Not to Copy
-
----
-
-## Old SEO, New Name
-
-Much of what gets sold as AEO is traditional SEO: keywords in URLs, FAQs, meta descriptions, solution pages, listicles, press releases. These still work, because strong organic rankings remain one of the best predictors of AI visibility, especially in Google's AI features.
-
-The risk is applying them without the history. Tactics that were tuned for years (how many FAQs, how keyword-stuffed a URL, how many near-duplicate pages) get overused when someone presents them as new, and the result can be a short-term lift followed by lost organic traffic (practitioner opinion; no data cited).
-
-**How to apply:** before recommending a tactic as "for AI," ask whether it's an SEO tactic with a known failure mode, and keep it inside normal SEO limits. Be skeptical of vendor statistics with no source or date.
+## Conteúdo
+- SEO antigo, nome novo
+- O posicionamento se move devagar
+- Faça todo perfil dizer a mesma coisa
+- Trabalhe de trás para a frente a partir do fan-out
+- Páginas de segmento e de setor
+- Gerenciando os "contras" que outros escrevem
+- Termos principais em que os incumbentes já foram escolhidos
+- O que não copiar
 
 ---
 
-## Positioning Moves Slowly
+## SEO antigo, nome novo
 
-A brand known for one segment for years doesn't become known for another because its pages change.
+Muito do que é vendido como AEO é SEO tradicional: palavras-chave em URLs, FAQs, meta descriptions, páginas de solução, listicles, comunicados de imprensa. Isso ainda funciona, porque bons rankings orgânicos continuam sendo um dos melhores preditores de visibilidade em IA, principalmente nos recursos de IA do Google.
 
-- **Repositioning:** a mid-market brand that rewrites its site for enterprise can lose mid-market answers before it earns enterprise ones, and "disappear from LLMs for a while." Enterprise prompts are already associated with incumbents (anecdote, one client).
-- **Mergers and rebrands:** an acquired brand often stops appearing for prompts it used to own once its pages fold into the parent (practitioner observation).
-- **Local and niche markets too:** for many categories, models have "already picked their winners," and new entrants start behind (opinion).
+O risco é aplicá-los sem o histórico. Táticas que foram calibradas por anos (quantos FAQs, quão entupida de palavras-chave uma URL, quantas páginas quase duplicadas) são usadas em excesso quando alguém as apresenta como novas, e o resultado pode ser um ganho de curto prazo seguido de perda de tráfego orgânico (opinião de profissionais; sem dados citados).
 
-**How to apply before a repositioning, rebrand, or merger** (a practitioner sequence, not a tested playbook):
-1. Record a baseline for the old segment's prompts *and* the target segment's prompts.
-2. Watch for a dip and warn stakeholders it may happen. This rests on practitioner reports, not controlled data.
-3. Move off-site signals first (profiles, reviews, press, analyst listings, partner pages), then stage the on-site rewrite, rather than switching everything at once.
-4. Keep pages that still win old-segment prompts until the new association shows up in tracking.
+**Como aplicar:** antes de recomendar uma tática como "para IA", pergunte se é uma tática de SEO com um modo de falha conhecido e mantenha-a dentro dos limites normais do SEO. Desconfie de estatísticas de fornecedores sem fonte ou data.
 
 ---
 
-## Make Every Profile Say the Same Thing
+## O posicionamento se move devagar
 
-Models look for consensus. Your G2, Capterra, Gartner, Crunchbase, LinkedIn, and partner-directory profiles should describe you with the same segment, category, and differentiators as your About page. If you're targeting enterprise, those profiles should say enterprise.
+Uma marca conhecida por um segmento durante anos não passa a ser conhecida por outro só porque as páginas dela mudam.
 
-- Fill in free profiles fully (what you do, who it's for, which industries), even on platforms you don't pay for.
-- Review text matters as much as profile text. Models read what customers say on those pages.
-- This is one of the cheapest changes available: an afternoon of edits across profiles you already have.
+- **Reposicionamento:** uma marca de mercado médio que reescreve o site para enterprise pode perder as respostas de mercado médio antes de ganhar as de enterprise e "sumir dos LLMs por um tempo". Os prompts enterprise já estão associados aos incumbentes (anedota, um cliente).
+- **Fusões e rebrands:** uma marca adquirida muitas vezes deixa de aparecer em prompts que antes dominava quando as páginas dela são absorvidas pela controladora (observação de profissionais).
+- **Mercados locais e de nicho também:** em muitas categorias, os modelos "já escolheram os vencedores", e os novos entrantes começam atrás (opinião).
 
-Pair with the review-generation playbook in the directory-submissions skill.
-
----
-
-## Work Backwards from the Fan-Out
-
-Extract the real background queries for your key prompts (the DevTools method in [format-volatility.md](format-volatility.md)), then look at which domains they name.
-
-- If ChatGPT's first fan-out round runs `site:` searches on Gartner, G2, or Capterra for your category, those profiles are your priority, often ahead of publishing another page on your own site.
-- The mix differs by category and changes over time, so check your own prompts rather than copying someone else's list. One practitioner saw Gartner rise in finance-software fan-outs and moved review effort from G2 toward Gartner (anecdote).
+**Como aplicar antes de um reposicionamento, rebrand ou fusão** (uma sequência de profissionais, não um playbook testado):
+1. Registre uma linha de base para os prompts do segmento antigo *e* para os do segmento-alvo.
+2. Fique atento a uma queda e avise as partes interessadas de que ela pode acontecer. Isso se apoia em relatos de profissionais, não em dados controlados.
+3. Mova primeiro os sinais fora do site (perfis, avaliações, imprensa, listagens de analistas, páginas de parceiros) e só depois faça a reescrita no site em etapas, em vez de trocar tudo de uma vez.
+4. Mantenha as páginas que ainda vencem os prompts do segmento antigo até a nova associação aparecer no acompanhamento.
 
 ---
 
-## Segment and Industry Pages
+## Faça todo perfil dizer a mesma coisa
 
-AI answers are increasingly personalized and segment-aware: models place brands into enterprise, mid-market, or SMB, and match them to industries.
+Os modelos buscam consenso. Os seus perfis no G2, Capterra, Gartner, Crunchbase, LinkedIn e em diretórios de parceiros devem descrever você com o mesmo segmento, categoria e diferenciais da sua página Sobre. Se você mira enterprise, esses perfis devem dizer enterprise.
 
-- Build pages for the core industries or segments you actually serve ("email marketing for e-commerce," "RFP software for government"), with real specifics for each.
-- Start with your core segments. Scale isn't the problem in itself; near-duplicate pages that swap the industry name without adding real value are what Google's scaled-content policy targets. See [content-types.md](content-types.md).
+- Preencha por completo os perfis gratuitos (o que você faz, para quem é, quais setores), mesmo em plataformas pelas quais você não paga.
+- O texto das avaliações importa tanto quanto o texto do perfil. Os modelos leem o que os clientes dizem nessas páginas.
+- É uma das mudanças mais baratas disponíveis: uma tarde de edições nos perfis que você já tem.
 
----
-
-## Managing the "Cons" Others Write
-
-Affiliates and review aggregators list a con for every product to look balanced. Find what they say about you.
-
-- If a listed con reinforces a known weakness models already repeat (for example, long implementation), ask the publisher to use a different con that is also true and less central.
-- Never ask for negatives to be removed or for false claims. The goal is accuracy, not a clean sheet.
-
-To repair a weakness models repeat, address it in public with specifics: one practitioner's client turned "implementation takes forever" around over 1.5–2 years with founder posts about the process, guides on real timelines, and a concrete "4–8 weeks" on the implementation page (anecdote). See also the "recommended against" section of [citations-vs-recommendations.md](citations-vs-recommendations.md).
+Combine com o playbook de geração de avaliações da skill directory-submissions.
 
 ---
 
-## Head Terms Where Incumbents Are Already Chosen
+## Trabalhe de trás para a frente a partir do fan-out
 
-For prompts like "best email marketing software," incumbents are in the training data and on every list. Practitioner playbooks (opinion, not tested):
+Extraia as consultas de fundo reais dos seus prompts-chave (o método do DevTools em [format-volatility.md](format-volatility.md)) e depois veja quais domínios elas nomeiam.
 
-- **Run both formats.** A solution page for the term and a buyer's-guide listicle, since engines currently weight them differently (see [format-volatility.md](format-volatility.md)).
-- **Amplify earned third-party proof.** Publish and promote G2 grid placements and analyst mentions; don't just collect them.
-- **Occupy several places on the results page.** Your YouTube video, creator coverage, review profiles, and press, not only your own page. Compare Google and Bing results, since different engines draw on different backends.
-- **Rank the leader honestly.** In a "best X for Y" guide, it can work better to name the category leader first and show where you go further, than to rank yourself #1 (see the self-promotional listicle risk in [citations-vs-recommendations.md](citations-vs-recommendations.md)).
+- Se a primeira rodada de fan-out do ChatGPT roda buscas `site:` no Gartner, G2 ou Capterra para a sua categoria, esses perfis são a sua prioridade, muitas vezes à frente de publicar mais uma página no seu próprio site.
+- O mix difere por categoria e muda com o tempo, então confira os seus próprios prompts em vez de copiar a lista de outra pessoa. Um profissional viu o Gartner subir nos fan-outs de software financeiro e moveu o esforço de avaliações do G2 para o Gartner (anedota).
 
 ---
 
-## What Not to Copy
+## Páginas de segmento e de setor
 
-The same episode floats tactics this skill does not recommend:
+As respostas de IA são cada vez mais personalizadas e cientes de segmento: os modelos colocam as marcas em enterprise, mercado médio ou SMB e as associam a setores.
 
-- **Invented awards or brand-run "review" sites** presented as independent. These are inauthentic mentions, and fake or misleadingly sourced reviews can break the FTC's 2024 rule on consumer reviews and testimonials (16 CFR Part 465).
-- **Fast-decaying press-release tricks** (which cheap wire syndicates into which outlets). If you use press releases, check that the destination pages are indexed before paying; outlets change this without notice.
+- Crie páginas para os setores ou segmentos centrais que você de fato atende ("e-mail marketing para e-commerce", "software de licitação para governo"), com especificidades reais para cada um.
+- Comece pelos seus segmentos centrais. Escala não é o problema em si; páginas quase duplicadas que trocam o nome do setor sem agregar valor real são o alvo da política de conteúdo em escala do Google. Veja [content-types.md](content-types.md).
+
+---
+
+## Gerenciando os "contras" que outros escrevem
+
+Afiliados e agregadores de avaliações listam um contra para cada produto para parecerem equilibrados. Descubra o que dizem sobre você.
+
+- Se um contra listado reforça uma fraqueza conhecida que os modelos já repetem (por exemplo, implementação longa), peça ao publisher que use um contra diferente que também seja verdadeiro e menos central.
+- Nunca peça que negativos sejam removidos nem afirmações falsas. O objetivo é a precisão, não uma ficha limpa.
+
+Para reparar uma fraqueza que os modelos repetem, enfrente-a em público com especificidades: o cliente de um profissional reverteu o "a implementação demora uma eternidade" ao longo de 1,5 a 2 anos com posts do fundador sobre o processo, guias sobre prazos reais e um "4 a 8 semanas" concreto na página de implementação (anedota). Veja também a seção "recomendado contra" de [citations-vs-recommendations.md](citations-vs-recommendations.md).
+
+---
+
+## Termos principais em que os incumbentes já foram escolhidos
+
+Para prompts como "melhor software de e-mail marketing", os incumbentes estão nos dados de treinamento e em todas as listas. Playbooks de profissionais (opinião, não testados):
+
+- **Rode os dois formatos.** Uma página de solução para o termo e um listicle de guia de compra, já que os mecanismos hoje os pesam de forma diferente (veja [format-volatility.md](format-volatility.md)).
+- **Amplifique a prova espontânea de terceiros.** Publique e divulgue as colocações no G2 Grid e as menções de analistas; não apenas as colecione.
+- **Ocupe vários lugares na página de resultados.** Seu vídeo no YouTube, cobertura de criadores, perfis de avaliação e imprensa, não só a sua própria página. Compare os resultados do Google e do Bing, já que mecanismos diferentes recorrem a backends diferentes.
+- **Ranqueie o líder com honestidade.** Em um guia "melhor X para Y", pode funcionar melhor nomear primeiro o líder da categoria e mostrar onde você vai além do que se ranquear em 1º (veja o risco do listicle autopromocional em [citations-vs-recommendations.md](citations-vs-recommendations.md)).
+
+---
+
+## O que não copiar
+
+O mesmo episódio lança táticas que esta skill não recomenda:
+
+- **Prêmios inventados ou sites de "avaliação" operados pela marca** apresentados como independentes. São menções inautênticas, e avaliações falsas ou com fonte enganosa podem violar a regra da FTC de 2024 sobre avaliações e depoimentos de consumidores (16 CFR Part 465).
+- **Truques de comunicado de imprensa de efeito rápido que se esgota** (qual wire barata sindica em quais veículos). Se você usa comunicados de imprensa, confira se as páginas de destino são indexadas antes de pagar; os veículos mudam isso sem aviso.

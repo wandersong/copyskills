@@ -1,275 +1,275 @@
-# Platform Setup Checklists
+# Checklists de configuração de plataformas
 
-Complete setup checklists for major ad platforms.
+Checklists completos de configuração para as principais plataformas de anúncios.
 
-## Contents
-- Google Ads Setup (Account Foundation, Conversion Tracking, Analytics Integration, Audience Setup, Campaign Readiness, Ad Extensions, Brand Protection)
-- Meta Ads Setup (Business Manager Foundation, Pixel & Tracking, Domain, Audience Setup, Catalog, Creative Assets, Compliance)
-- LinkedIn Ads Setup (Campaign Manager Foundation, Insight Tag & Tracking, Audience Setup, Lead Gen Forms, Document Ads, Creative Assets, Budget Considerations)
-- Twitter/X Ads Setup (Account Foundation, Tracking, Audience Setup, Creative)
-- TikTok Ads Setup (Account Foundation, Pixel & Tracking, Audience Setup, Creative)
-- Universal Pre-Launch Checklist
+## Conteúdo
+- Configuração do Google Ads (base da conta, rastreamento de conversão, integração com analytics, configuração de públicos, prontidão da campanha, extensões de anúncio, proteção de marca)
+- Configuração do Meta Ads (base do Business Manager, pixel e rastreamento, domínio, configuração de públicos, catálogo, ativos criativos, compliance)
+- Configuração do LinkedIn Ads (base do Campaign Manager, Insight Tag e rastreamento, configuração de públicos, Lead Gen Forms, anúncios de documento, ativos criativos, considerações de orçamento)
+- Configuração do Twitter/X Ads (base da conta, rastreamento, configuração de públicos, criativo)
+- Configuração do TikTok Ads (base da conta, pixel e rastreamento, configuração de públicos, criativo)
+- Checklist universal pré-lançamento
 
-## Google Ads Setup
+## Configuração do Google Ads
 
-### Account Foundation
+### Base da conta
 
-- [ ] Google Ads account created and verified
-- [ ] Billing information added
-- [ ] Time zone and currency set correctly
-- [ ] Account access granted to team members
+- [ ] Conta do Google Ads criada e verificada
+- [ ] Informações de cobrança adicionadas
+- [ ] Fuso horário e moeda definidos corretamente
+- [ ] Acesso à conta concedido aos membros do time
 
-### Conversion Tracking
+### Rastreamento de conversão
 
-- [ ] Google tag installed on all pages
-- [ ] Conversion actions created (purchase, lead, signup)
-- [ ] Conversion values assigned (if applicable)
-- [ ] Enhanced conversions enabled
-- [ ] Test conversions firing correctly
-- [ ] Import conversions from GA4 (optional)
+- [ ] Tag do Google instalada em todas as páginas
+- [ ] Ações de conversão criadas (compra, lead, cadastro)
+- [ ] Valores de conversão atribuídos (se aplicável)
+- [ ] Conversões otimizadas (enhanced conversions) ativadas
+- [ ] Conversões de teste disparando corretamente
+- [ ] Importar conversões do GA4 (opcional)
 
-### Analytics Integration
+### Integração com analytics
 
-- [ ] Google Analytics 4 linked
-- [ ] Auto-tagging enabled
-- [ ] GA4 audiences available in Google Ads
-- [ ] Cross-domain tracking set up (if multiple domains)
+- [ ] Google Analytics 4 vinculado
+- [ ] Marcação automática (auto-tagging) ativada
+- [ ] Públicos do GA4 disponíveis no Google Ads
+- [ ] Rastreamento entre domínios configurado (se houver vários domínios)
 
-### Audience Setup
+### Configuração de públicos
 
-- [ ] Remarketing tag verified
-- [ ] Website visitor audiences created:
-  - All visitors (180 days)
-  - Key page visitors (pricing, demo, features)
-  - Converters (for exclusion)
-- [ ] Customer match lists uploaded
-- [ ] Similar audiences enabled
+- [ ] Tag de remarketing verificada
+- [ ] Públicos de visitantes do site criados:
+  - Todos os visitantes (180 dias)
+  - Visitantes de páginas-chave (preços, demo, funcionalidades)
+  - Quem converteu (para exclusão)
+- [ ] Listas de customer match enviadas
+- [ ] Públicos semelhantes ativados
 
-### Campaign Readiness
+### Prontidão da campanha
 
-- [ ] Negative keyword lists created:
-  - Universal negatives (free, jobs, careers, reviews, complaints)
-  - Competitor negatives (if needed)
-  - Irrelevant industry terms
-- [ ] Location targeting set (include/exclude)
-- [ ] Language targeting set
-- [ ] Ad schedule configured (if B2B, business hours)
-- [ ] Device bid adjustments considered
+- [ ] Listas de palavras-chave negativas criadas:
+  - Negativas universais (grátis, vagas, carreiras, reviews, reclamações)
+  - Negativas de concorrentes (se necessário)
+  - Termos de setores irrelevantes
+- [ ] Segmentação por local definida (incluir/excluir)
+- [ ] Segmentação por idioma definida
+- [ ] Agenda de anúncios configurada (se B2B, horário comercial)
+- [ ] Ajustes de lance por dispositivo avaliados
 
-### Ad Extensions
+### Extensões de anúncio
 
-- [ ] Sitelinks (4-6 relevant pages)
-- [ ] Callouts (key benefits, offers)
-- [ ] Structured snippets (features, types, services)
-- [ ] Call extension (if phone leads valuable)
-- [ ] Lead form extension (if using)
-- [ ] Price extensions (if applicable)
-- [ ] Image extensions (where available)
+- [ ] Sitelinks (4–6 páginas relevantes)
+- [ ] Callouts (principais benefícios, ofertas)
+- [ ] Snippets estruturados (funcionalidades, tipos, serviços)
+- [ ] Extensão de chamada (se leads por telefone forem valiosos)
+- [ ] Extensão de formulário de lead (se for usar)
+- [ ] Extensões de preço (se aplicável)
+- [ ] Extensões de imagem (onde disponíveis)
 
-### Brand Protection
+### Proteção de marca
 
-- [ ] Brand campaign running (protect branded terms)
-- [ ] Competitor campaigns considered
-- [ ] Brand terms in negative lists for non-brand campaigns
+- [ ] Campanha de marca rodando (proteger os termos de marca)
+- [ ] Campanhas de concorrentes avaliadas
+- [ ] Termos de marca nas listas de negativas das campanhas de não marca
 
 ---
 
-## Meta Ads Setup
+## Configuração do Meta Ads
 
-### Business Manager Foundation
+### Base do Business Manager
 
-- [ ] Business Manager created
-- [ ] Business verified (if running certain ad types)
-- [ ] Ad account created within Business Manager
-- [ ] Payment method added
-- [ ] Team access configured with proper roles
+- [ ] Business Manager criado
+- [ ] Empresa verificada (se for rodar certos tipos de anúncio)
+- [ ] Conta de anúncios criada dentro do Business Manager
+- [ ] Forma de pagamento adicionada
+- [ ] Acesso do time configurado com os papéis adequados
 
-### Pixel & Tracking
+### Pixel e rastreamento
 
-- [ ] Meta Pixel installed on all pages
-- [ ] Standard events configured:
-  - PageView (automatic)
-  - ViewContent (product/feature pages)
-  - Lead (form submissions)
-  - Purchase (conversions)
-  - AddToCart (if e-commerce)
-  - InitiateCheckout (if e-commerce)
-- [ ] Conversions API (CAPI) set up for server-side tracking
-- [ ] Event Match Quality score > 6
-- [ ] Test events in Events Manager
+- [ ] Pixel do Meta instalado em todas as páginas
+- [ ] Eventos padrão configurados:
+  - PageView (automático)
+  - ViewContent (páginas de produto/funcionalidade)
+  - Lead (envio de formulários)
+  - Purchase (conversões)
+  - AddToCart (se e-commerce)
+  - InitiateCheckout (se e-commerce)
+- [ ] Conversions API (CAPI) configurada para rastreamento server-side
+- [ ] Pontuação de Event Match Quality > 6
+- [ ] Eventos testados no Events Manager
 
-### Domain
+### Domínio
 
-- [ ] Domain verified in Business Manager (controls who can edit link previews; Meta said in 2023 it would no longer be required for event configuration, and still recommends it)
-- [ ] No event prioritization to set up: Meta announced in 2023 that the 8-event limit and prioritization would no longer be needed. Confirm in Events Manager, which has changed since (see **conversion-tracking**)
+- [ ] Domínio verificado no Business Manager (controla quem pode editar as prévias de link; o Meta disse em 2023 que isso deixaria de ser obrigatório para a configuração de eventos, e ainda o recomenda)
+- [ ] Sem priorização de eventos a configurar: o Meta anunciou em 2023 que o limite de 8 eventos e a priorização deixariam de ser necessários. Confirme no Events Manager, que mudou desde então (veja **conversion-tracking**)
 
-### Audience Setup
+### Configuração de públicos
 
-- [ ] Custom audiences created:
-  - Website visitors (all, 30/60/90/180 days)
-  - Key page visitors
-  - Video viewers (25%, 50%, 75%, 95%)
-  - Page/Instagram engagers
-  - Customer list uploaded
-- [ ] Lookalike audiences created (1%, 1-3%)
-- [ ] Saved audiences for common targeting
+- [ ] Públicos personalizados criados:
+  - Visitantes do site (todos, 30/60/90/180 dias)
+  - Visitantes de páginas-chave
+  - Quem viu vídeos (25%, 50%, 75%, 95%)
+  - Quem engajou com a página/Instagram
+  - Lista de clientes enviada
+- [ ] Públicos lookalike criados (1%, 1–3%)
+- [ ] Públicos salvos para segmentações comuns
 
-### Catalog (E-commerce)
+### Catálogo (e-commerce)
 
-- [ ] Product catalog connected
-- [ ] Product feed updating correctly
-- [ ] Catalog sales campaigns enabled
-- [ ] Dynamic product ads configured
+- [ ] Catálogo de produtos conectado
+- [ ] Feed de produtos atualizando corretamente
+- [ ] Campanhas de vendas do catálogo ativadas
+- [ ] Anúncios dinâmicos de produtos configurados
 
-### Creative Assets
+### Ativos criativos
 
-- [ ] Images in correct sizes:
+- [ ] Imagens nos tamanhos corretos:
   - Feed: 1080x1080 (1:1)
   - Stories/Reels: 1080x1920 (9:16)
-  - Landscape: 1200x628 (1.91:1)
-- [ ] Videos in correct formats
-- [ ] Ad copy variations ready
-- [ ] UTM parameters in all destination URLs
+  - Paisagem: 1200x628 (1,91:1)
+- [ ] Vídeos nos formatos corretos
+- [ ] Variações de copy do anúncio prontas
+- [ ] Parâmetros UTM em todas as URLs de destino
 
 ### Compliance
 
-- [ ] Special Ad Categories declared (if housing, credit, employment, politics)
-- [ ] Landing page complies with Meta policies
-- [ ] No prohibited content in ads
+- [ ] Categorias Especiais de Anúncios declaradas (se moradia, crédito, emprego, política)
+- [ ] A landing page cumpre as políticas do Meta
+- [ ] Nenhum conteúdo proibido nos anúncios
 
 ---
 
-## LinkedIn Ads Setup
+## Configuração do LinkedIn Ads
 
-### Campaign Manager Foundation
+### Base do Campaign Manager
 
-- [ ] Campaign Manager account created
-- [ ] Company Page connected
-- [ ] Billing information added
-- [ ] Team access configured
+- [ ] Conta do Campaign Manager criada
+- [ ] Página da empresa conectada
+- [ ] Informações de cobrança adicionadas
+- [ ] Acesso do time configurado
 
-### Insight Tag & Tracking
+### Insight Tag e rastreamento
 
-- [ ] LinkedIn Insight Tag installed on all pages
-- [ ] Tag verified and firing
-- [ ] Conversion tracking configured:
-  - URL-based conversions
-  - Event-specific conversions
-- [ ] Conversion values set (if applicable)
+- [ ] LinkedIn Insight Tag instalada em todas as páginas
+- [ ] Tag verificada e disparando
+- [ ] Rastreamento de conversão configurado:
+  - Conversões por URL
+  - Conversões por evento específico
+- [ ] Valores de conversão definidos (se aplicável)
 
-### Audience Setup
+### Configuração de públicos
 
-- [ ] Matched Audiences created:
-  - Website retargeting audiences
-  - Company list uploaded (for ABM)
-  - Contact list uploaded
-- [ ] Lookalike audiences created
-- [ ] Saved audiences for common targeting
+- [ ] Matched Audiences criados:
+  - Públicos de retargeting do site
+  - Lista de empresas enviada (para ABM)
+  - Lista de contatos enviada
+- [ ] Públicos lookalike criados
+- [ ] Públicos salvos para segmentações comuns
 
-### Lead Gen Forms (if using)
+### Lead Gen Forms (se for usar)
 
-- [ ] Lead gen form templates created
-- [ ] Form fields selected (minimize for conversion)
-- [ ] Privacy policy URL added
-- [ ] Thank you message configured
-- [ ] CRM integration set up (or CSV export process)
+- [ ] Templates de lead gen form criados
+- [ ] Campos do formulário selecionados (minimize para converter)
+- [ ] URL da política de privacidade adicionada
+- [ ] Mensagem de agradecimento configurada
+- [ ] Integração com o CRM configurada (ou processo de exportação em CSV)
 
-### Document Ads (if using)
+### Anúncios de documento (se for usar)
 
-- [ ] Documents uploaded (PDF, PowerPoint)
-- [ ] Gating configured (full gate or preview)
-- [ ] Lead gen form connected
+- [ ] Documentos enviados (PDF, PowerPoint)
+- [ ] Gating configurado (bloqueio total ou prévia)
+- [ ] Lead gen form conectado
 
-### Creative Assets
+### Ativos criativos
 
-- [ ] Single image ads: 1200x627 (1.91:1) or 1080x1080 (1:1)
-- [ ] Carousel images ready
-- [ ] Video specs met (if using)
-- [ ] Ad copy within character limits:
-  - Intro text: 600 max, 150 recommended
-  - Headline: 200 max, 70 recommended
+- [ ] Anúncios de imagem única: 1200x627 (1,91:1) ou 1080x1080 (1:1)
+- [ ] Imagens de carrossel prontas
+- [ ] Especificações de vídeo atendidas (se for usar)
+- [ ] Copy do anúncio dentro dos limites de caracteres:
+  - Texto de introdução: máximo de 600, 150 recomendados
+  - Headline: máximo de 200, 70 recomendados
 
-### Budget Considerations
+### Considerações de orçamento
 
-- [ ] Budget realistic for LinkedIn CPCs ($8-15+ typical)
-- [ ] Audience size validated (50K+ recommended)
-- [ ] Daily vs. lifetime budget decided
-- [ ] Bid strategy selected
-
----
-
-## Twitter/X Ads Setup
-
-### Account Foundation
-
-- [ ] Ads account created
-- [ ] Payment method added
-- [ ] Account verified (if required)
-
-### Tracking
-
-- [ ] Twitter Pixel installed
-- [ ] Conversion events created
-- [ ] Website tag verified
-
-### Audience Setup
-
-- [ ] Tailored audiences created:
-  - Website visitors
-  - Customer lists
-- [ ] Follower lookalikes identified
-- [ ] Interest and keyword targets researched
-
-### Creative
-
-- [ ] Tweet copy within 280 characters
-- [ ] Images: 1200x675 (1.91:1) or 1200x1200 (1:1)
-- [ ] Video specs met (if using)
-- [ ] Cards configured (website, app, etc.)
+- [ ] Orçamento realista para os CPCs do LinkedIn (US$ 8–15+ é típico)
+- [ ] Tamanho do público validado (50 mil+ recomendado)
+- [ ] Orçamento diário vs. vitalício decidido
+- [ ] Estratégia de lances selecionada
 
 ---
 
-## TikTok Ads Setup
+## Configuração do Twitter/X Ads
 
-### Account Foundation
+### Base da conta
 
-- [ ] TikTok Ads Manager account created
-- [ ] Business verification completed
-- [ ] Payment method added
+- [ ] Conta de anúncios criada
+- [ ] Forma de pagamento adicionada
+- [ ] Conta verificada (se exigido)
 
-### Pixel & Tracking
+### Rastreamento
 
-- [ ] TikTok Pixel installed
-- [ ] Events configured (ViewContent, Purchase, etc.)
-- [ ] Events API set up (recommended)
+- [ ] Pixel do Twitter instalado
+- [ ] Eventos de conversão criados
+- [ ] Tag do site verificada
 
-### Audience Setup
+### Configuração de públicos
 
-- [ ] Custom audiences created
-- [ ] Lookalike audiences created
-- [ ] Interest categories identified
+- [ ] Públicos sob medida (tailored audiences) criados:
+  - Visitantes do site
+  - Listas de clientes
+- [ ] Lookalikes de seguidores identificados
+- [ ] Alvos de interesse e palavras-chave pesquisados
 
-### Creative
+### Criativo
 
-- [ ] Vertical video (9:16) ready
-- [ ] Native-feeling content (not too polished)
-- [ ] First 3 seconds are compelling hooks
-- [ ] Captions added (most watch without sound)
-- [ ] Music/sounds selected (licensed if needed)
+- [ ] Texto do tweet dentro de 280 caracteres
+- [ ] Imagens: 1200x675 (1,91:1) ou 1200x1200 (1:1)
+- [ ] Especificações de vídeo atendidas (se for usar)
+- [ ] Cards configurados (site, app etc.)
 
 ---
 
-## Universal Pre-Launch Checklist
+## Configuração do TikTok Ads
 
-Before launching any campaign:
+### Base da conta
 
-- [ ] Conversion tracking tested with real conversion
-- [ ] Landing page loads fast (<3 sec)
-- [ ] Landing page mobile-friendly
-- [ ] UTM parameters working
-- [ ] Budget set correctly (daily vs. lifetime)
-- [ ] Start/end dates correct
-- [ ] Targeting matches intended audience
-- [ ] Ad creative approved
-- [ ] Team notified of launch
-- [ ] Reporting dashboard ready
+- [ ] Conta do TikTok Ads Manager criada
+- [ ] Verificação da empresa concluída
+- [ ] Forma de pagamento adicionada
+
+### Pixel e rastreamento
+
+- [ ] Pixel do TikTok instalado
+- [ ] Eventos configurados (ViewContent, Purchase etc.)
+- [ ] Events API configurada (recomendado)
+
+### Configuração de públicos
+
+- [ ] Públicos personalizados criados
+- [ ] Públicos lookalike criados
+- [ ] Categorias de interesse identificadas
+
+### Criativo
+
+- [ ] Vídeo vertical (9:16) pronto
+- [ ] Conteúdo com cara de nativo (não polido demais)
+- [ ] Os 3 primeiros segundos são ganchos convincentes
+- [ ] Legendas adicionadas (a maioria assiste sem som)
+- [ ] Música/sons selecionados (licenciados, se necessário)
+
+---
+
+## Checklist universal pré-lançamento
+
+Antes de lançar qualquer campanha:
+
+- [ ] Rastreamento de conversão testado com uma conversão real
+- [ ] Landing page carrega rápido (<3 s)
+- [ ] Landing page adaptada a celular
+- [ ] Parâmetros UTM funcionando
+- [ ] Orçamento definido corretamente (diário vs. vitalício)
+- [ ] Datas de início/fim corretas
+- [ ] A segmentação bate com o público pretendido
+- [ ] Criativo do anúncio aprovado
+- [ ] Time avisado do lançamento
+- [ ] Painel de relatórios pronto

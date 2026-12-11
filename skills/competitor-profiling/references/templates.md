@@ -1,167 +1,167 @@
-# Profile Templates
+# Templates de Perfil
 
-Ready-to-use templates for competitor profile sections and the summary document.
+Templates prontos para uso das seções do perfil de concorrente e do documento de resumo.
 
-## Contents
-- Quick Scan Template
-- Summary Comparison Table
-- Positioning Map
-- Competitive SWOT
-- Profile Update Changelog
+## Conteúdo
+- Template de Varredura Rápida
+- Tabela Comparativa de Resumo
+- Mapa de Posicionamento
+- SWOT Competitivo
+- Changelog de Atualização do Perfil
 
 ---
 
-## Quick Scan Template
+## Template de Varredura Rápida
 
-Abbreviated profile for when speed matters more than depth.
+Perfil abreviado para quando a velocidade importa mais que a profundidade.
 
 ```markdown
-# [Competitor Name] — Quick Profile
+# [Nome do Concorrente] — Perfil Rápido
 
-**URL**: [website]
-**Generated**: [date]
+**URL**: [site]
+**Gerado em**: [data]
 
-## At a Glance
+## Visão Geral
 
-| Metric | Value |
+| Métrica | Valor |
 |--------|-------|
-| Tagline | [from homepage] |
-| Target audience | [inferred from copy] |
-| Pricing starts at | [lowest paid tier] |
-| Free tier/trial | [yes/no + details] |
-| Domain rank | [from DataForSEO] |
-| Est. organic traffic | [monthly] |
-| Organic keywords (top 10) | [count] |
-| Referring domains | [count] |
+| Tagline | [da homepage] |
+| Público-alvo | [inferido do copy] |
+| Preços a partir de | [plano pago mais barato] |
+| Plano gratuito/trial | [sim/não + detalhes] |
+| Domain rank | [do DataForSEO] |
+| Tráfego orgânico est. | [mensal] |
+| Palavras-chave orgânicas (top 10) | [quantidade] |
+| Domínios de referência | [quantidade] |
 
-## Positioning
+## Posicionamento
 
-**Headline**: "[exact homepage headline]"
-**Subheadline**: "[exact subheadline]"
-**Positioning angle**: [1-2 sentence summary of how they position]
+**Headline**: "[headline exata da homepage]"
+**Subheadline**: "[subheadline exata]"
+**Ângulo de posicionamento**: [resumo em 1 a 2 frases de como eles se posicionam]
 
-## Pricing Summary
+## Resumo de Preços
 
-| Tier | Price | Notable Inclusions |
+| Plano | Preço | Inclusões notáveis |
 |------|-------|-------------------|
-| [tier] | [price] | [key items] |
-| [tier] | [price] | [key items] |
+| [plano] | [preço] | [itens-chave] |
+| [plano] | [preço] | [itens-chave] |
 
-## Key Takeaway
+## Conclusão-Chave
 
-[2-3 sentences: what makes this competitor notable, where they're strong, where they're weak]
+[2 a 3 frases: o que torna este concorrente notável, onde ele é forte, onde é fraco]
 ```
 
 ---
 
-## Summary Comparison Table
+## Tabela Comparativa de Resumo
 
-Use after profiling all competitors to create a side-by-side view.
+Use depois de perfilar todos os concorrentes, para criar uma visão lado a lado.
 
 ```markdown
-# Competitive Landscape Summary
+# Resumo do Cenário Competitivo
 
-**Generated**: [date]
-**Your product**: [name]
-**Competitors profiled**: [count]
+**Gerado em**: [data]
+**Seu produto**: [nome]
+**Concorrentes perfilados**: [quantidade]
 
-## Side-by-Side Comparison
+## Comparação Lado a Lado
 
-| Dimension | [Your Product] | [Competitor 1] | [Competitor 2] | [Competitor 3] |
+| Dimensão | [Seu Produto] | [Concorrente 1] | [Concorrente 2] | [Concorrente 3] |
 |-----------|---------------|----------------|----------------|----------------|
-| **Tagline** | [yours] | [theirs] | [theirs] | [theirs] |
-| **Target audience** | [yours] | [theirs] | [theirs] | [theirs] |
-| **Positioning** | [angle] | [angle] | [angle] | [angle] |
-| **Starting price** | $[X]/mo | $[X]/mo | $[X]/mo | $[X]/mo |
-| **Free tier** | [yes/no] | [yes/no] | [yes/no] | [yes/no] |
-| **Domain rank** | [score] | [score] | [score] | [score] |
-| **Est. organic traffic** | [number] | [number] | [number] | [number] |
-| **Referring domains** | [count] | [count] | [count] | [count] |
-| **G2 rating** | [score] | [score] | [score] | [score] |
-| **Key strength** | [one-liner] | [one-liner] | [one-liner] | [one-liner] |
-| **Key weakness** | [one-liner] | [one-liner] | [one-liner] | [one-liner] |
+| **Tagline** | [a sua] | [a deles] | [a deles] | [a deles] |
+| **Público-alvo** | [o seu] | [o deles] | [o deles] | [o deles] |
+| **Posicionamento** | [ângulo] | [ângulo] | [ângulo] | [ângulo] |
+| **Preço inicial** | $[X]/mês | $[X]/mês | $[X]/mês | $[X]/mês |
+| **Plano gratuito** | [sim/não] | [sim/não] | [sim/não] | [sim/não] |
+| **Domain rank** | [nota] | [nota] | [nota] | [nota] |
+| **Tráfego orgânico est.** | [número] | [número] | [número] | [número] |
+| **Domínios de referência** | [quantidade] | [quantidade] | [quantidade] | [quantidade] |
+| **Nota no G2** | [nota] | [nota] | [nota] | [nota] |
+| **Principal força** | [em uma frase] | [em uma frase] | [em uma frase] | [em uma frase] |
+| **Principal fraqueza** | [em uma frase] | [em uma frase] | [em uma frase] | [em uma frase] |
 ```
 
 ---
 
-## Positioning Map
+## Mapa de Posicionamento
 
-Visual representation of where competitors sit along two key dimensions. Choose the two axes most relevant to your market.
+Representação visual de onde os concorrentes se situam em duas dimensões-chave. Escolha os dois eixos mais relevantes para o seu mercado.
 
-### Common Axis Pairs
+### Pares de Eixos Comuns
 
-| Market Type | X-Axis | Y-Axis |
+| Tipo de mercado | Eixo X | Eixo Y |
 |-------------|--------|--------|
-| SaaS tools | Simple → Complex | Cheap → Expensive |
-| Developer tools | Low-code → Code-first | Individual → Team |
-| B2B platforms | SMB-focused → Enterprise-focused | Point solution → Platform |
-| Content tools | Template-driven → Custom | Self-serve → Managed |
+| Ferramentas SaaS | Simples → Complexo | Barato → Caro |
+| Ferramentas para desenvolvedores | Low-code → Code-first | Individual → Time |
+| Plataformas B2B | Foco em PMEs → Foco em enterprise | Solução pontual → Plataforma |
+| Ferramentas de conteúdo | Baseado em templates → Personalizado | Self-serve → Gerenciado |
 
-### Format
+### Formato
 
 ```markdown
-## Positioning Map
+## Mapa de Posicionamento
 
-**Axes**: [X-axis label] vs. [Y-axis label]
+**Eixos**: [rótulo do eixo X] vs. [rótulo do eixo Y]
 
-                    [Y-axis high label]
+                    [Rótulo alto do eixo Y]
                            │
                            │
-          [Competitor A]   │    [Competitor B]
+          [Concorrente A]  │    [Concorrente B]
                            │
     ───────────────────────┼───────────────────────
-    [X-axis low]           │           [X-axis high]
+    [Eixo X baixo]         │           [Eixo X alto]
                            │
-          [Your Product]   │    [Competitor C]
+          [Seu Produto]    │    [Concorrente C]
                            │
-                    [Y-axis low label]
+                    [Rótulo baixo do eixo Y]
 
-### Interpretation
-- [1-2 sentences about what the map reveals]
-- [where the whitespace / opportunity is]
+### Interpretação
+- [1 a 2 frases sobre o que o mapa revela]
+- [onde está o espaço vazio / a oportunidade]
 ```
 
 ---
 
-## Competitive SWOT
+## SWOT Competitivo
 
-Per-competitor SWOT relative to your product.
+SWOT por concorrente, em relação ao seu produto.
 
 ```markdown
-## SWOT: [Competitor] vs. [Your Product]
+## SWOT: [Concorrente] vs. [Seu Produto]
 
-### Strengths (theirs vs. ours)
-- [Where they genuinely outperform us — be honest]
+### Forças (deles vs. nossas)
+- [Onde eles realmente superam a gente — seja honesto]
 
-### Weaknesses (theirs vs. ours)
-- [Where they fall short compared to us — with evidence]
+### Fraquezas (deles vs. nossas)
+- [Onde eles ficam atrás de nós — com evidência]
 
-### Opportunities (for us)
-- [Gaps in their offering we can exploit]
-- [Segments they're ignoring]
-- [Messaging angles they're missing]
+### Oportunidades (para nós)
+- [Lacunas na oferta deles que podemos explorar]
+- [Segmentos que eles estão ignorando]
+- [Ângulos de mensagem que eles estão deixando passar]
 
-### Threats (from them)
-- [Areas where they're improving fast]
-- [Features they're building that overlap with us]
-- [Market moves that could shift perception]
+### Ameaças (vindas deles)
+- [Áreas em que eles estão melhorando rápido]
+- [Features que estão construindo e que se sobrepõem às nossas]
+- [Movimentos de mercado que podem mudar a percepção]
 ```
 
 ---
 
-## Profile Update Changelog
+## Changelog de Atualização do Perfil
 
-Append to the bottom of any profile when updating it.
+Acrescente ao final de qualquer perfil ao atualizá-lo.
 
 ```markdown
 ---
 
 ## Change Log
 
-| Date | What Changed | Source |
+| Data | O que mudou | Fonte |
 |------|-------------|--------|
-| [date] | Pricing increased from $X to $Y | Pricing page re-scrape |
-| [date] | Launched [feature] | Changelog scrape |
-| [date] | Domain rank changed from X to Y | DataForSEO re-pull |
-| [date] | Added [integration] | Integrations page re-scrape |
+| [data] | Preço subiu de $X para $Y | Nova raspagem da página de preços |
+| [data] | Lançou [feature] | Raspagem do changelog |
+| [data] | Domain rank passou de X para Y | Nova coleta no DataForSEO |
+| [data] | Adicionou [integração] | Nova raspagem da página de integrações |
 ```

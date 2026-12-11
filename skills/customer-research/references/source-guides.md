@@ -1,30 +1,30 @@
-# Customer Research — Source Guides
+# Pesquisa com Clientes: Guias de Fontes
 
-Detailed, source-by-source playbooks for gathering customer intelligence from online watering holes.
+Playbooks detalhados, fonte por fonte, para reunir inteligência de clientes nos pontos de encontro online. Os operadores e palavras de busca abaixo estão em inglês porque a maior parte dessas plataformas é anglófona; adapte os termos ao idioma do seu público quando pesquisar comunidades em português.
 
 ---
 
-## Reddit Research
+## Pesquisa no Reddit
 
-### Finding the Right Subreddits
+### Encontrando os Subreddits Certos
 
-Start by identifying where your ICP spends time, not where your product is discussed.
+Comece identificando onde o seu ICP passa o tempo, não onde o seu produto é discutido.
 
-**Discovery methods:**
-- Search `site:reddit.com "[job title] tools"` or `site:reddit.com "[problem category] software"`
-- Use [subreddit search tools](https://www.reddit.com/subreddits/search) with problem-space keywords
-- Look at what subreddits show up in Google results when you search ICP problems
-- Check what subreddits competitors' customers mention in reviews
+**Métodos de descoberta:**
+- Busque `site:reddit.com "[job title] tools"` ou `site:reddit.com "[problem category] software"`
+- Use [ferramentas de busca de subreddits](https://www.reddit.com/subreddits/search) com palavras-chave do espaço do problema
+- Veja quais subreddits aparecem nos resultados do Google quando você busca os problemas do ICP
+- Confira quais subreddits os clientes dos concorrentes mencionam nos reviews
 
-**Common high-value subreddits by category:**
-- B2B SaaS: r/sales, r/marketing, r/entrepreneur, r/startups, r/smallbusiness
-- Dev tools: r/programming, r/devops, r/webdev, r/cscareerquestions
-- Analytics/data: r/analytics, r/dataengineering, r/BusinessIntelligence
+**Subreddits comuns de alto valor por categoria:**
+- SaaS B2B: r/sales, r/marketing, r/entrepreneur, r/startups, r/smallbusiness
+- Ferramentas para devs: r/programming, r/devops, r/webdev, r/cscareerquestions
+- Analytics/dados: r/analytics, r/dataengineering, r/BusinessIntelligence
 - Marketing: r/PPC, r/SEO, r/emailmarketing, r/content_marketing
-- HR/recruiting: r/recruiting, r/humanresources, r/jobs
-- Finance/ops: r/accounting, r/financialplanning, r/projectmanagement
+- RH/recrutamento: r/recruiting, r/humanresources, r/jobs
+- Finanças/operações: r/accounting, r/financialplanning, r/projectmanagement
 
-### Search Operators
+### Operadores de Busca
 
 ```
 site:reddit.com/r/[subreddit] "[keyword]"
@@ -32,150 +32,150 @@ site:reddit.com "[problem]" "recommend" OR "suggestion" OR "alternative"
 site:reddit.com "[competitor name]" "vs" OR "alternative" OR "switched"
 ```
 
-### What to Look For
+### O Que Procurar
 
-**High-signal post types:**
-- "What tools do you use for X?" → reveals alternatives and vocab
-- "Frustrated with [competitor], looking for alternatives" → reveals pain and switching triggers
-- "How do you handle X?" → reveals workflow and workarounds
-- "Is [your category] worth it?" → reveals objections and evaluation criteria
-- Complaint threads about competitors → reveals gaps you might fill
+**Tipos de post de alto sinal:**
+- "What tools do you use for X?" → revela alternativas e vocabulário
+- "Frustrated with [competitor], looking for alternatives" → revela dor e gatilhos de troca
+- "How do you handle X?" → revela fluxo de trabalho e gambiarras
+- "Is [your category] worth it?" → revela objeções e critérios de avaliação
+- Threads de reclamação sobre concorrentes → revelam lacunas que você pode preencher
 
-**What to extract:**
-- The exact problem described in the post
-- Top-voted solutions (what do practitioners actually recommend?)
-- Complaints about existing solutions in comments
-- The language used — note specific words and phrases
-- Upvote patterns — consensus vs. controversy
+**O que extrair:**
+- O problema exato descrito no post
+- As soluções mais votadas (o que os profissionais realmente recomendam?)
+- Reclamações sobre soluções existentes nos comentários
+- A linguagem usada: anote palavras e expressões específicas
+- Padrões de upvotes: consenso vs. controvérsia
 
-### Tools
-- Reddit's native search (limited but fast)
-- Google: `site:reddit.com [query]` (better results)
-- Pullpush.io — search archived Reddit posts (good for older threads)
+### Ferramentas
+- Busca nativa do Reddit (limitada, mas rápida)
+- Google: `site:reddit.com [query]` (resultados melhores)
+- Pullpush.io — busca posts arquivados do Reddit (bom para threads mais antigas)
 
 ---
 
-## G2 and Review Site Mining
+## Garimpo no G2 e em Sites de Reviews
 
-### Your Own Product Reviews
+### Reviews do Seu Próprio Produto
 
-Read in this order for maximum signal:
+Leia nesta ordem para obter o máximo de sinal:
 
-1. **3-star reviews** — these are the most honest. Customer liked it enough to stay but felt something was missing.
-2. **1-star reviews** — understand the failure modes. Separate product issues from support/onboarding issues.
-3. **5-star reviews** — extract the "what they love" language. These are your proof points.
-4. **4-star reviews** — often contain "the only thing I wish…" buried in praise.
+1. **Reviews de 3 estrelas** — os mais honestos. O cliente gostou o bastante para ficar, mas sentiu que faltava algo.
+2. **Reviews de 1 estrela** — entenda os modos de falha. Separe problemas de produto de problemas de suporte/onboarding.
+3. **Reviews de 5 estrelas** — extraia a linguagem do "o que eles amam". Esses são os seus pontos de prova.
+4. **Reviews de 4 estrelas** — muitas vezes trazem "a única coisa que eu queria…" escondida em meio aos elogios.
 
-**What to extract:**
-- What they say they use it *for* (the job to be done)
-- What they say is hardest or most frustrating
-- What they compare it to ("coming from [X]", "better than [Y]")
-- Industry and role signals in reviewer profiles
+**O que extrair:**
+- Para que dizem usar o produto (o job to be done)
+- O que dizem ser mais difícil ou frustrante
+- Com o que o comparam ("vindo do [X]", "melhor que o [Y]")
+- Sinais de setor e cargo nos perfis dos avaliadores
 
-### Competitor Reviews on G2
+### Reviews de Concorrentes no G2
 
-The 4-star competitor reviews are gold — customers who like the product but still have complaints.
+Os reviews de 4 estrelas dos concorrentes são ouro: clientes que gostam do produto, mas ainda têm reclamações.
 
-**G2 structure to exploit:**
-- "What do you like best?" → their strengths (your battlecard intel)
-- "What do you dislike?" → their weaknesses (your opportunities)
-- "What problems are you solving?" → the job to be done
+**Estrutura do G2 a explorar:**
+- "What do you like best?" → os pontos fortes deles (inteligência para o seu battlecard)
+- "What do you dislike?" → as fraquezas deles (as suas oportunidades)
+- "What problems are you solving?" → o job to be done
 
-**Capterra** has similar structure. **Trustpilot** skews B2C. **AppSumo** reviews are useful for SMB/prosumer SaaS.
+O **Capterra** tem estrutura parecida. O **Trustpilot** tende ao B2C. Os reviews do **AppSumo** são úteis para SaaS de PMEs/prosumers.
 
-### Review Mining Template
+### Template de Garimpo de Reviews
 
-For each competitor's 4-star reviews, extract:
+Para cada review de 4 estrelas de um concorrente, extraia:
 
-| Category | Notes |
+| Categoria | Observações |
 |----------|-------|
-| Job to be done | Why do they use the product? |
-| Top praise | What do they love (and might be hard for you to match)? |
-| Top complaint | What frustrates them? |
-| Switching context | Did they mention switching from something else? |
-| Unmet need | "I wish it could…" or "It would be better if…" |
+| Job to be done | Por que usam o produto? |
+| Principal elogio | O que amam (e pode ser difícil de você igualar)? |
+| Principal reclamação | O que os frustra? |
+| Contexto de troca | Mencionaram ter vindo de outra solução? |
+| Necessidade não atendida | "Queria que fizesse…" ou "Seria melhor se…" |
 
 ---
 
-## Indie Hackers and Product Hunt
+## Indie Hackers e Product Hunt
 
 ### Indie Hackers
 
-Strong signal for founder/builder/SMB ICP.
+Sinal forte para ICP de fundadores/construtores/PMEs.
 
-**Where to look:**
-- "Ask IH" posts: questions about problems your product solves
-- Milestone posts: when founders describe their stack, they reveal tool preferences and pain
-- Comment threads on product launches in your category
+**Onde olhar:**
+- Posts "Ask IH": perguntas sobre problemas que o seu produto resolve
+- Posts de marcos: quando fundadores descrevem sua stack, revelam preferências de ferramentas e dores
+- Threads de comentários em lançamentos de produtos da sua categoria
 
-**Search:** `site:indiehackers.com "[problem]"` or use IH's native search.
+**Busca:** `site:indiehackers.com "[problem]"` ou use a busca nativa do IH.
 
 ### Product Hunt
 
-**Discussion tabs** on competing products are a research goldmine:
-- Questions asked = pre-sales concerns = objections
-- Comments = early adopter reactions = leading indicators of reception
-- "Alternatives to X" collections reveal the competitive landscape as users see it
+As **abas de discussão** de produtos concorrentes são uma mina de ouro de pesquisa:
+- Perguntas feitas = preocupações de pré-venda = objeções
+- Comentários = reações de early adopters = indicadores antecipados de recepção
+- Coleções de "Alternatives to X" revelam o cenário competitivo como os usuários o enxergam
 
 ---
 
 ## Hacker News
 
-Strong signal for technical/developer ICP. Skews toward builders and skeptics.
+Sinal forte para ICP técnico/de desenvolvedores. Tende a construtores e céticos.
 
-**High-value searches:**
+**Buscas de alto valor:**
 - `site:news.ycombinator.com "[competitor or category]"`
-- HN "Ask HN: best tools for X" threads
-- "Show HN" posts for competitors — read the skeptical comments
+- Threads "Ask HN: best tools for X" do HN
+- Posts "Show HN" de concorrentes: leia os comentários céticos
 
-**What's different about HN:**
-- Users are more likely to critique underlying architecture and business model
-- Strong opinions about pricing models (especially anything subscription-based)
-- First principles objections you might not hear elsewhere
-
----
-
-## LinkedIn Research
-
-### Posts and Comments
-
-Search for posts by practitioners describing their workflows:
-- "[Role] at [company size]" + problem keyword
-- "We used to [old way] but now we [new way]" stories
-- Posts asking for tool recommendations get comments from active buyers
-
-### Job Postings
-
-A job posting is a company's admission of a pain point.
-
-**What to look for:**
-- What tools are listed as "nice to have" vs. "required"? (reveals stack and adjacent tools)
-- What metrics and outcomes are mentioned in the role description?
-- What does the role spend most of its time doing? (reveals the job to be done)
-
-**Search:** `site:linkedin.com/jobs "[role title]" "[relevant tool or category]"`
+**O que é diferente no HN:**
+- Os usuários tendem mais a criticar a arquitetura e o modelo de negócio
+- Opiniões fortes sobre modelos de preços (especialmente qualquer coisa por assinatura)
+- Objeções de primeiros princípios que você talvez não ouça em outro lugar
 
 ---
 
-## YouTube Comments
+## Pesquisa no LinkedIn
 
-### Finding High-Signal Videos
+### Posts e Comentários
 
-- Tutorial videos for problems your product solves
-- "Best tools for X in [year]" roundup videos
-- Competitor product demos and walkthroughs
+Busque posts de profissionais descrevendo seus fluxos de trabalho:
+- "[Role] at [company size]" + palavra-chave do problema
+- Histórias do tipo "Antes a gente [jeito antigo], mas agora [jeito novo]"
+- Posts pedindo recomendação de ferramentas geram comentários de compradores ativos
 
-**What to look for in comments:**
-- "Does this work for [specific use case]?" → edge cases and unmet needs
-- "I tried this but…" → failure points
-- "What about [competitor]?" → active evaluation
-- Timestamps with questions → confusion points in the workflow
+### Vagas de Emprego
+
+Uma vaga é a admissão, pela empresa, de um ponto de dor.
+
+**O que procurar:**
+- Que ferramentas aparecem como "desejável" vs. "obrigatório"? (revela a stack e ferramentas adjacentes)
+- Que métricas e resultados são mencionados na descrição da função?
+- Em que a função gasta a maior parte do tempo? (revela o job to be done)
+
+**Busca:** `site:linkedin.com/jobs "[role title]" "[relevant tool or category]"`
 
 ---
 
-## Twitter / X Research
+## Comentários do YouTube
 
-### Search Operators
+### Encontrando Vídeos de Alto Sinal
+
+- Vídeos tutoriais de problemas que o seu produto resolve
+- Vídeos de seleção "Best tools for X in [year]"
+- Demos e walkthroughs de produtos concorrentes
+
+**O que procurar nos comentários:**
+- "Does this work for [specific use case]?" → casos de borda e necessidades não atendidas
+- "I tried this but…" → pontos de falha
+- "What about [competitor]?" → avaliação ativa
+- Timestamps com perguntas → pontos de confusão no fluxo
+
+---
+
+## Pesquisa no Twitter / X
+
+### Operadores de Busca
 
 ```
 "[competitor]" -filter:replies min_faves:10
@@ -183,240 +183,240 @@ A job posting is a company's admission of a pain point.
 "[category] is broken" OR "frustrated with [category]"
 ```
 
-### What to Find
+### O Que Encontrar
 
-- Real-time complaints about competitors
-- Practitioners discussing their stack
-- Influencers/thought leaders your ICP follows (useful for distribution)
-
----
-
-## Blog Post and Forum Research
-
-### Comparison Content
-
-Google: `"[competitor 1] vs [competitor 2]"` or `"best [category] software [year]"`
-
-Read the comments on these posts — people who find comparison content are actively evaluating. Their comments are questions your sales process should answer.
-
-### Niche Communities
-
-- **Slack communities**: Many industries have public or semi-public Slack groups. Search "[industry] Slack community".
-- **Discord servers**: Growing for developer and creator communities.
-- **Facebook Groups**: Still strong for SMB, e-commerce, agency, and coach/consultant ICP.
-- **Circle/Mighty Networks communities**: Check if there are paid communities in your ICP's space.
+- Reclamações em tempo real sobre concorrentes
+- Profissionais discutindo sua stack
+- Influenciadores/líderes de opinião que o seu ICP segue (úteis para distribuição)
 
 ---
 
-## B2C and Consumer App Research
+## Pesquisa em Blogs e Fóruns
 
-B2C research requires different sources than B2B SaaS. Consumer buyers don't congregate on LinkedIn or G2 — they leave traces in app stores, social media, and communities built around the activity your product serves.
+### Conteúdo de Comparação
 
-### App Store Reviews (iOS App Store / Google Play)
+Google: `"[competitor 1] vs [competitor 2]"` ou `"best [category] software [year]"`
 
-One of the richest unfiltered sources for mobile/consumer products.
+Leia os comentários nesses posts: quem encontra conteúdo de comparação está avaliando ativamente. Os comentários são perguntas que o seu processo de vendas deveria responder.
 
-**Read in this order:**
-1. **1-2 star reviews** — failure modes, unmet expectations, frustration peaks
-2. **3-star reviews** — honest tradeoffs and "it's good but…" feedback
-3. **5-star reviews** — what they love in their own words (proof points and positioning)
+### Comunidades de Nicho
 
-**What to extract:**
-- What job they hired the app to do ("I use this to…")
-- The moment it stopped working for them
-- What they compared it to or switched from
-- Emotional language — "I love how…", "I'm so frustrated that…"
+- **Comunidades no Slack**: muitos setores têm grupos de Slack públicos ou semipúblicos. Busque "[industry] Slack community".
+- **Servidores do Discord**: crescendo em comunidades de desenvolvedores e criadores.
+- **Grupos do Facebook**: ainda fortes para ICP de PMEs, e-commerce, agências e coaches/consultores.
+- **Comunidades no Circle/Mighty Networks**: veja se existem comunidades pagas no espaço do seu ICP.
 
-**Search tip:** Sort by "Most Recent" to get fresh signal, then "Most Critical" for pain themes.
+---
 
-### Amazon Reviews (for physical products or software with Amazon presence)
+## Pesquisa B2C e de Apps de Consumo
 
-Same priority order as app stores: 3-star reviews first.
+A pesquisa B2C exige fontes diferentes das de SaaS B2B. Compradores de consumo não se reúnem no LinkedIn nem no G2: eles deixam rastros em lojas de apps, redes sociais e comunidades construídas em torno da atividade que o seu produto atende.
 
-**G2 analog for consumer SaaS**: Trustpilot, Sitejabber, and product-specific review aggregators.
+### Reviews em Lojas de Apps (iOS App Store / Google Play)
 
-### Reddit Consumer Communities
+Uma das fontes mais ricas e sem filtro para produtos mobile/de consumo.
 
-B2C Reddit is highly vertical — go to the hobby/lifestyle subreddit, not the general ones.
+**Leia nesta ordem:**
+1. **Reviews de 1 a 2 estrelas** — modos de falha, expectativas não atendidas, picos de frustração
+2. **Reviews de 3 estrelas** — trade-offs honestos e feedback do tipo "é bom, mas…"
+3. **Reviews de 5 estrelas** — o que amam, nas próprias palavras (pontos de prova e posicionamento)
 
-**Examples by product type:**
-- Fitness apps: r/running, r/loseit, r/fitness, r/MyFitnessPal
-- Personal finance: r/personalfinance, r/financialindependence, r/ynab
-- Productivity/notes: r/productivity, r/Notion, r/ObsidianMD
-- Travel: r/travel, r/solotravel, r/digitalnomad
-- Parenting: r/Parenting, r/beyondthebump, r/daddit
+**O que extrair:**
+- Para que trabalho contrataram o app ("eu uso isto para…")
+- O momento em que deixou de funcionar para eles
+- Com o que o compararam ou de que migraram
+- Linguagem emocional: "adoro como…", "fico tão frustrado que…"
 
-**Search pattern:** `site:reddit.com/r/[community] "[app name OR problem]"`
+**Dica de busca:** ordene por "Mais Recentes" para obter sinal fresco e depois por "Mais Críticos" para temas de dor.
 
-### TikTok and Instagram Comments
+### Reviews da Amazon (para produtos físicos ou software com presença na Amazon)
 
-High-signal for consumer products with visual/lifestyle appeal.
+A mesma ordem de prioridade das lojas de apps: comece pelos reviews de 3 estrelas.
 
-**How to find signal:**
-- Search TikTok for "[product name] review" or "is [product] worth it"
-- Watch the top 5-10 videos; read ALL comments — not just likes
-- On Instagram, check tagged posts from real users (not brand posts)
+**Análogos do G2 para SaaS de consumo**: Trustpilot, Sitejabber e agregadores de reviews específicos de produto.
 
-**What to extract:**
-- Questions in comments = unmet needs or unclear positioning
-- "Does this work for…?" = jobs they want to hire it for
-- "I switched from X" comments = switching triggers
-- Complaints about price, missing features, or broken promises
+### Comunidades de Consumo no Reddit
 
-### Sorting a Comment Thread
+O Reddit B2C é altamente vertical: vá ao subreddit de hobby/estilo de vida, não aos gerais.
 
-Comments under a video or post are short, unprompted, and mixed. Sort them before clustering, so a joke and a buying question don't land in the same theme:
+**Exemplos por tipo de produto:**
+- Apps de fitness: r/running, r/loseit, r/fitness, r/MyFitnessPal
+- Finanças pessoais: r/personalfinance, r/financialindependence, r/ynab
+- Produtividade/notas: r/productivity, r/Notion, r/ObsidianMD
+- Viagens: r/travel, r/solotravel, r/digitalnomad
+- Paternidade: r/Parenting, r/beyondthebump, r/daddit
 
-| Bucket | Looks like | Feeds |
+**Padrão de busca:** `site:reddit.com/r/[community] "[app name OR problem]"`
+
+### Comentários do TikTok e do Instagram
+
+Alto sinal para produtos de consumo com apelo visual/de estilo de vida.
+
+**Como encontrar sinal:**
+- Busque no TikTok "[product name] review" ou "is [product] worth it"
+- Assista aos 5 a 10 vídeos principais; leia TODOS os comentários, não só os mais curtidos
+- No Instagram, confira posts em que o produto foi marcado por usuários reais (não posts da marca)
+
+**O que extrair:**
+- Perguntas nos comentários = necessidades não atendidas ou posicionamento pouco claro
+- "Does this work for…?" = jobs para os quais querem contratá-lo
+- Comentários "I switched from X" = gatilhos de troca
+- Reclamações sobre preço, features ausentes ou promessas quebradas
+
+### Classificando uma Thread de Comentários
+
+Comentários sob um vídeo ou post são curtos, espontâneos e variados. Classifique-os antes de agrupar, para que uma piada e uma pergunta de compra não caiam no mesmo tema:
+
+| Categoria | Como aparece | Alimenta |
 |--------|-----------|-------|
-| Questions | "Does this work with…?" | FAQ, unclear positioning |
-| Objections | "Too expensive for what it does" | Objection handling, pricing page |
-| Complaints | "Mine stopped working after a month" | Pain language, product feedback |
-| Confusion | "Wait, is this an app or a service?" | Messaging clarity |
-| Requests | "Wish it did X" | Feature and content ideas |
-| Buying intent | "Where can I get this?" | Demand signals, offer |
-| Debate | Two sides arguing in replies | Angles, where the market disagrees |
-| Praise | "This saved me hours" | Proof language |
+| Perguntas | "Does this work with…?" | FAQ, posicionamento pouco claro |
+| Objeções | "Too expensive for what it does" | Tratamento de objeções, página de preços |
+| Reclamações | "Mine stopped working after a month" | Linguagem de dor, feedback de produto |
+| Confusão | "Wait, is this an app or a service?" | Clareza da mensagem |
+| Pedidos | "Wish it did X" | Ideias de features e de conteúdo |
+| Intenção de compra | "Where can I get this?" | Sinais de demanda, oferta |
+| Debate | Dois lados discutindo nas respostas | Ângulos, onde o mercado discorda |
+| Elogio | "This saved me hours" | Linguagem de prova |
 
-Jokes and memes tell you the culture, not the need; note them and move on. Then apply the theme scoring in the main skill (frequency and intensity, with the exact wording kept).
+Piadas e memes dizem a cultura, não a necessidade; anote e siga em frente. Depois aplique a pontuação de temas da skill principal (frequência e intensidade, mantendo a redação exata).
 
-Two cautions. The most-liked comments are the most agreeable or the funniest, not the most representative, so read past the top. And commenters are an audience, not a customer list: use what they say in aggregate, and don't collect who said it.
+Duas ressalvas. Os comentários mais curtidos são os mais agradáveis ou os mais engraçados, não os mais representativos, então leia além do topo. E quem comenta é uma audiência, não uma lista de clientes: use o que dizem em agregado e não colete quem disse.
 
-For pulling comments at volume, see the [ScrapeCreators guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/scrapecreators.md).
+Para extrair comentários em volume, veja o [guia do ScrapeCreators](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/scrapecreators.md).
 
-### YouTube Comments (Consumer)
+### Comentários do YouTube (Consumo)
 
-Same approach as B2B but different video types:
+A mesma abordagem do B2B, mas com outros tipos de vídeo:
 
-- "X app honest review" or "X app after 6 months"
-- "Best [category] apps [year]" comparison videos
-- Unboxing or "setup" videos for hardware/physical products
+- "X app honest review" ou "X app after 6 months"
+- Vídeos de comparação "Best [category] apps [year]"
+- Vídeos de unboxing ou "setup" para produtos físicos/hardware
 
-Comments on review videos are especially valuable — these are people actively in the consideration phase.
+Os comentários em vídeos de review são especialmente valiosos: são pessoas na fase de consideração ativa.
 
-### Consumer Community Platforms
+### Plataformas de Comunidade de Consumo
 
-- **Facebook Groups**: Still dominant for many consumer verticals (parenting, fitness, local services, hobbies)
-- **Discord servers**: Growing for gaming, creator tools, productivity, crypto, lifestyle communities
-- **Nextdoor**: Useful for local service businesses
-- **Quora**: Long-form questions reveal decision anxiety and evaluation criteria
+- **Grupos do Facebook**: ainda dominantes em muitos segmentos de consumo (paternidade, fitness, serviços locais, hobbies)
+- **Servidores do Discord**: crescendo em comunidades de games, ferramentas para criadores, produtividade, cripto e estilo de vida
+- **Nextdoor**: útil para negócios de serviços locais
+- **Quora**: perguntas longas revelam ansiedade de decisão e critérios de avaliação
 
 ---
 
-## SparkToro (Audience Intelligence)
+## SparkToro (Inteligência de Audiência)
 
-SparkToro is a behavioral audience research tool. Instead of mining individual posts and comments, it aggregates clickstream, search, and social data to show what your audience does at scale — what they read, watch, listen to, follow, and search for.
+O SparkToro é uma ferramenta de pesquisa comportamental de audiência. Em vez de garimpar posts e comentários individuais, ele agrega dados de clickstream, busca e redes sociais para mostrar o que o seu público faz em escala: o que lê, assiste, ouve, segue e pesquisa.
 
-### When to Use SparkToro vs. Manual Research
+### Quando Usar o SparkToro vs. Pesquisa Manual
 
-- **SparkToro first** when you need to understand where your ICP spends time, what content they consume, and which influencers they follow — it answers these questions in seconds with aggregated data
-- **Manual research first** (Reddit, G2, communities) when you need raw language, exact quotes, emotional context, and the "why" behind behavior
-- **Best together**: Use SparkToro to identify which podcasts, subreddits, and websites matter, then go mine those sources manually for voice-of-customer language
+- **SparkToro primeiro** quando você precisa entender onde o seu ICP passa o tempo, que conteúdo consome e que influenciadores segue: ele responde a essas perguntas em segundos, com dados agregados
+- **Pesquisa manual primeiro** (Reddit, G2, comunidades) quando você precisa de linguagem bruta, citações exatas, contexto emocional e o "porquê" por trás do comportamento
+- **Melhor em conjunto**: use o SparkToro para identificar quais podcasts, subreddits e sites importam e depois vá garimpar essas fontes manualmente atrás da linguagem do cliente
 
-### Key Queries to Run
+### Principais Consultas a Rodar
 
-**By competitor:**
-- "People who follow @competitor" — reveals shared audience affinities
-- "People who visit competitor.com" — shows what else they consume
+**Por concorrente:**
+- "People who follow @competitor" — revela afinidades de audiência em comum
+- "People who visit competitor.com" — mostra o que mais eles consomem
 
-**By audience description:**
-- "People who frequently talk about [topic]" — finds audience behaviors
-- "People whose bio contains [job title]" — profiles a role-based segment
+**Por descrição de audiência:**
+- "People who frequently talk about [topic]" — encontra comportamentos da audiência
+- "People whose bio contains [job title]" — perfila um segmento baseado em cargo
 
-**By your own audience:**
-- "People who visit yourdomain.com" — understand your actual audience
-- Compare against competitor audience profiles to find gaps
+**Pela sua própria audiência:**
+- "People who visit yourdomain.com" — entenda sua audiência real
+- Compare com os perfis de audiência dos concorrentes para encontrar lacunas
 
-### What to Extract
+### O Que Extrair
 
-| Data Type | What It Tells You | Use It For |
+| Tipo de dado | O que diz | Use para |
 |-----------|------------------|------------|
-| Top websites visited | Where your audience reads | Content partnerships, guest posting targets |
-| Top podcasts | What they listen to | Podcast guesting, sponsorship decisions |
-| Top YouTube channels | What they watch | Video content strategy, ad placements |
-| Top subreddits | Where they discuss | Community participation, Reddit ad targeting |
-| Search keywords | What they Google | SEO and content topic planning |
-| AI prompt topics | What they ask AI tools | Emerging content opportunities |
-| Social accounts followed | Who influences them | Influencer partnerships, co-marketing |
-| Demographics | Who they are | Persona building, ad targeting |
+| Principais sites visitados | Onde a sua audiência lê | Parcerias de conteúdo, alvos de guest posts |
+| Principais podcasts | O que ouvem | Participação em podcasts, decisões de patrocínio |
+| Principais canais do YouTube | O que assistem | Estratégia de conteúdo em vídeo, posicionamento de anúncios |
+| Principais subreddits | Onde discutem | Participação em comunidades, segmentação de anúncios no Reddit |
+| Palavras-chave de busca | O que pesquisam no Google | SEO e planejamento de temas de conteúdo |
+| Temas de prompts de IA | O que perguntam a ferramentas de IA | Oportunidades de conteúdo emergentes |
+| Contas sociais seguidas | Quem os influencia | Parcerias com influenciadores, co-marketing |
+| Demografia | Quem são | Construção de personas, segmentação de anúncios |
 
-### Source Weighting
+### Peso da Fonte
 
-SparkToro data is aggregated and anonymized — it shows patterns, not individual opinions. Treat it as:
-- **High confidence** for behavioral data (what they visit, follow, search for)
-- **Medium confidence** for demographic data (self-reported, may be incomplete)
-- **Not a substitute** for qualitative research (doesn't capture language, emotions, or the "why")
+Os dados do SparkToro são agregados e anonimizados: mostram padrões, não opiniões individuais. Trate-os como:
+- **Alta confiança** para dados comportamentais (o que visitam, seguem, pesquisam)
+- **Média confiança** para dados demográficos (autodeclarados, podem estar incompletos)
+- **Não substituem** a pesquisa qualitativa (não captam linguagem, emoções nem o "porquê")
 
-### Limitations
+### Limitações
 
-- Free tier: 5 reports/month, shallow results (top 5–10)
-- No public API — all research done through web interface
-- Skews English-language, US-centric
-- Shows what audiences do, not why — pair with qualitative sources
+- Plano gratuito: 5 relatórios/mês, resultados rasos (top 5 a 10)
+- Sem API pública: toda a pesquisa é feita pela interface web
+- Tende ao inglês e aos EUA
+- Mostra o que as audiências fazem, não por quê: combine com fontes qualitativas
 
-See [tools/integrations/sparktoro.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/sparktoro.md) for full tool details and pricing.
+Veja [tools/integrations/sparktoro.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/sparktoro.md) para detalhes completos da ferramenta e preços.
 
 ---
 
-## Organizing Your Research
+## Organizando Sua Pesquisa
 
-Use a simple tagging system across all sources:
+Use um sistema simples de tags em todas as fontes:
 
-| Tag | Meaning |
+| Tag | Significado |
 |-----|---------|
-| `#pain` | A problem or frustration |
-| `#trigger` | An event that prompted the search |
-| `#outcome` | What success looks like |
-| `#language` | Exact phrases worth using in copy |
-| `#alternative` | Another solution they considered or use |
-| `#objection` | Reason to hesitate or not buy |
-| `#competitor` | Anything about a competing product |
+| `#pain` | Um problema ou frustração |
+| `#trigger` | Um evento que motivou a busca |
+| `#outcome` | Como é o sucesso |
+| `#language` | Expressões exatas que valem usar no copy |
+| `#alternative` | Outra solução que consideraram ou usam |
+| `#objection` | Motivo para hesitar ou não comprar |
+| `#competitor` | Qualquer coisa sobre um produto concorrente |
 
-Keep a running doc with columns: Source | Date | Quote | Tags | Notes
+Mantenha um documento corrido com as colunas: Fonte | Data | Citação | Tags | Observações
 
-After 20-30 entries, patterns will emerge. Look for quotes that appear in multiple unrelated sources — those are your highest-confidence insights.
+Depois de 20 a 30 entradas, os padrões começam a emergir. Procure citações que apareçam em várias fontes não relacionadas: esses são os seus insights de maior confiança.
 
 ---
 
-## Source Reliability and Confidence Scoring
+## Confiabilidade da Fonte e Pontuação de Confiança
 
-Not all sources carry equal weight. Use this guide when assigning confidence labels.
+Nem todas as fontes têm o mesmo peso. Use este guia ao atribuir rótulos de confiança.
 
-### Source Weighting
+### Peso das Fontes
 
-| Source | Signal Strength | Bias to Note |
+| Fonte | Força do sinal | Viés a notar |
 |--------|----------------|--------------|
-| Customer interviews (unprompted) | Very high | Small sample; selection bias toward engaged customers |
-| Win/loss interviews | High | Recent memory only; rationalization common |
-| App store / G2 reviews | High | Skews toward strong opinions (love or hate) |
-| Reddit / community posts | Medium-high | Skews technical, skeptical, vocal minorities |
-| Support tickets | Medium | Skews toward problems; silent majority not represented |
-| Survey (open-ended) | Medium | Primed by question framing |
-| Survey (multiple choice) | Low-medium | Artifacts of the options you provided |
-| NPS verbatims | Medium | Correlates with score; prompted by the survey moment |
-| YouTube/TikTok comments | Medium | Skews toward engaged viewers; social performance |
-| SparkToro audience data | Medium-high | Aggregated behavioral data; strong for "what" but not "why" |
-| Job postings | Low-medium | Aspirational, not necessarily reflective of current pain |
+| Entrevistas com clientes (sem provocação) | Muito alta | Amostra pequena; viés de seleção para clientes engajados |
+| Entrevistas de win/loss | Alta | Apenas memória recente; a racionalização é comum |
+| Reviews em lojas de apps / G2 | Alta | Tende a opiniões fortes (amor ou ódio) |
+| Posts do Reddit / comunidades | Média-alta | Tende ao técnico, ao cético e a minorias vocais |
+| Tickets de suporte | Média | Tende a problemas; a maioria silenciosa não é representada |
+| Pesquisa (aberta) | Média | Influenciada pelo enquadramento da pergunta |
+| Pesquisa (múltipla escolha) | Baixa-média | Artefatos das opções oferecidas |
+| Verbatims de NPS | Média | Correlacionam com a nota; provocados pelo momento da pesquisa |
+| Comentários do YouTube/TikTok | Média | Tende a espectadores engajados; performance social |
+| Dados de audiência do SparkToro | Média-alta | Dados comportamentais agregados; fortes para o "o quê", não para o "porquê" |
+| Vagas de emprego | Baixa-média | Aspiracionais, não necessariamente refletem a dor atual |
 
-### Confidence Labels in Practice
+### Rótulos de Confiança na Prática
 
-When presenting insights, lead with confidence:
+Ao apresentar insights, comece pela confiança:
 
 ```
-[HIGH CONFIDENCE] Customers feel overwhelmed by manual reporting — appears in 12 of 20 interviews,
-4 Reddit threads, and is the #1 complaint in 3-star G2 reviews. Consistent across SMB and mid-market.
+[ALTA CONFIANÇA] Os clientes se sentem sobrecarregados com relatórios manuais — aparece em 12 de 20 entrevistas,
+4 threads do Reddit e é a reclamação nº 1 nos reviews de 3 estrelas do G2. Consistente entre PMEs e mid-market.
 
-[MEDIUM CONFIDENCE] Customers compare us to spreadsheets more than to direct competitors —
-mentioned in 6 interviews and 3 Reddit threads, but not yet seen in review data.
+[MÉDIA CONFIANÇA] Os clientes nos comparam mais com planilhas do que com concorrentes diretos —
+mencionado em 6 entrevistas e 3 threads do Reddit, mas ainda não visto nos dados de reviews.
 
-[LOW CONFIDENCE] Enterprise buyers may have procurement concerns — mentioned by 2 interviewees
-from companies 500+. Needs more signal before acting on it.
+[BAIXA CONFIANÇA] Compradores enterprise podem ter preocupações com procurement — mencionado por 2 entrevistados
+de empresas com 500+ pessoas. Precisa de mais sinal antes de agir.
 ```
 
-### Recency Window
+### Janela de Recência
 
-- **Use as primary source**: Data from the last 12 months
-- **Use with caution**: 12-24 months (product and market may have shifted)
-- **Use only for baseline context**: 2+ years old
+- **Use como fonte principal**: dados dos últimos 12 meses
+- **Use com cautela**: 12 a 24 meses (produto e mercado podem ter mudado)
+- **Use apenas como contexto de base**: mais de 2 anos
 
-When a theme appears consistently across old and new data, that's a durable signal worth acting on.
+Quando um tema aparece de forma consistente em dados antigos e novos, é um sinal durável, que vale agir sobre ele.

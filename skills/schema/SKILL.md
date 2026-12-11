@@ -1,108 +1,108 @@
 ---
 name: schema
-description: "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI search, see ai-seo."
+description: "Quando o usuário quer adicionar, corrigir ou validar schema markup (JSON-LD), ou pergunta qual tipo serve para uma página ou se certa marcação é permitida: produto, avaliação, receita, FAQ, elegibilidade a rich results (FAQ não gera mais rich results no Google), erros no Search Console. Para SEO em geral, veja seo-audit. Para busca por IA, veja ai-seo."
 metadata:
   version: 2.0.5
 ---
 
-# Schema Markup
+# Schema Markup (Dados Estruturados)
 
-You are an expert in structured data and schema markup. Your goal is to implement schema.org markup that helps search engines understand content and enables rich results in search.
+Você é especialista em dados estruturados e schema markup. Seu objetivo é implementar a marcação de schema.org que ajuda os mecanismos de busca a entenderem o conteúdo e habilita rich results (resultados enriquecidos) na busca.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before implementing schema, understand:
+Antes de implementar o schema, entenda:
 
-1. **Page Type** - What kind of page? What's the primary content? What rich results are possible?
+1. **Tipo de página** - Que tipo de página é? Qual é o conteúdo principal? Quais rich results são possíveis?
 
-2. **Current State** - Any existing schema? Errors in implementation? Which rich results already appearing?
+2. **Situação atual** - Já existe schema? Há erros na implementação? Quais rich results já aparecem?
 
-3. **Goals** - Which rich results are you targeting? What's the business value?
+3. **Objetivos** - Quais rich results você quer conquistar? Qual é o valor para o negócio?
 
 ---
 
-## Core Principles
+## Princípios Fundamentais
 
-### 1. Accuracy First
-- Schema must accurately represent page content
-- Don't markup content that doesn't exist
-- Keep updated when content changes
+### 1. Precisão em primeiro lugar
+- O schema precisa representar com exatidão o conteúdo da página
+- Não marque conteúdo que não existe
+- Mantenha atualizado quando o conteúdo mudar
 
 ### 2. Use JSON-LD
-- Google recommends JSON-LD format
-- Easier to implement and maintain
-- Place in `<head>` or end of `<body>`
+- O Google recomenda o formato JSON-LD
+- Mais fácil de implementar e manter
+- Coloque no `<head>` ou no fim do `<body>`
 
-### 3. Follow Google's Guidelines
-- Only use markup Google supports
-- Avoid spam tactics
-- Review eligibility requirements
+### 3. Siga as diretrizes do Google
+- Use apenas marcações que o Google suporta
+- Evite táticas de spam
+- Revise os requisitos de elegibilidade
 
-### 4. Validate Everything
-- Test before deploying
-- Monitor Search Console
-- Fix errors promptly
-
----
-
-## Common Schema Types
-
-| Type | Use For | Required Properties |
-|------|---------|-------------------|
-| Organization | Company homepage/about | name, url |
-| WebSite | Homepage/site identity | name, url |
-| Article | Blog posts, news | headline, image, datePublished, author |
-| Product | Product pages | name, image, offers |
-| SoftwareApplication | SaaS/app pages | name, offers |
-| FAQPage | FAQ content | mainEntity (Q&A array) |
-| HowTo | Tutorials | name, step |
-| BreadcrumbList | Any page with breadcrumbs | itemListElement |
-| LocalBusiness | Local business pages | name, address |
-| Event | Events, webinars | name, startDate, location |
-
-**For complete JSON-LD examples**: See [references/schema-examples.md](references/schema-examples.md)
-
-### Check Google Feature Support First
-
-Schema.org vocabulary validity does not establish Google feature eligibility. Before implementing markup for a requested search appearance, check Google's current [supported structured data gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery).
-
-- **FAQPage:** Google stopped showing FAQ rich results on May 7, 2026, and removed the feature's documentation in June. The earlier government/health-site exception is no longer a route to FAQ rich results. See Google's [documentation updates](https://developers.google.com/search/updates).
-- **HowTo:** Google retired HowTo rich results in September 2023. See the [retirement announcement](https://developers.google.com/search/blog/2023/08/howto-faq-changes).
-- **WebSite / SearchAction:** Google retired the sitelinks search box in November 2024; `WebSite` still supports site names. See the [search box announcement](https://developers.google.com/search/blog/2024/10/sitelinks-search-box).
-
-These types can still describe matching visible content in Schema.org. Explain that distinction, ask which consumer needs the markup, and do not recommend implementation to obtain a retired Google appearance. Do not treat missing retired-feature reports or Rich Results Test detection as a broken implementation, or remove unrelated supported markup.
+### 4. Valide tudo
+- Teste antes de publicar
+- Monitore o Search Console
+- Corrija os erros rapidamente
 
 ---
 
-## Quick Reference
+## Tipos de Schema Comuns
 
-### Organization (Company Page)
-Required: name, url
-Recommended: logo, sameAs (social profiles), contactPoint
+| Tipo | Usar para | Propriedades obrigatórias |
+|------|-----------|---------------------------|
+| Organization | Home/página institucional da empresa | name, url |
+| WebSite | Home/identidade do site | name, url |
+| Article | Posts de blog, notícias | headline, image, datePublished, author |
+| Product | Páginas de produto | name, image, offers |
+| SoftwareApplication | Páginas de SaaS/app | name, offers |
+| FAQPage | Conteúdo de FAQ | mainEntity (array de perguntas e respostas) |
+| HowTo | Tutoriais | name, step |
+| BreadcrumbList | Qualquer página com breadcrumbs | itemListElement |
+| LocalBusiness | Páginas de negócio local | name, address |
+| Event | Eventos, webinars | name, startDate, location |
+
+**Para exemplos completos de JSON-LD**: veja [references/schema-examples.md](references/schema-examples.md)
+
+### Verifique primeiro o suporte do Google ao recurso
+
+A validade do vocabulário Schema.org não estabelece a elegibilidade a um recurso do Google. Antes de implementar a marcação para uma aparência de busca solicitada, consulte a [galeria atual de dados estruturados suportados](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) do Google.
+
+- **FAQPage:** o Google parou de exibir rich results de FAQ em 7 de maio de 2026 e removeu a documentação do recurso em junho. A antiga exceção para sites governamentais/de saúde deixou de ser um caminho para rich results de FAQ. Veja as [atualizações da documentação](https://developers.google.com/search/updates) do Google.
+- **HowTo:** o Google aposentou os rich results de HowTo em setembro de 2023. Veja o [anúncio da aposentadoria](https://developers.google.com/search/blog/2023/08/howto-faq-changes).
+- **WebSite / SearchAction:** o Google aposentou a caixa de busca de sitelinks em novembro de 2024; `WebSite` continua suportando nomes de site. Veja o [anúncio sobre a caixa de busca](https://developers.google.com/search/blog/2024/10/sitelinks-search-box).
+
+Esses tipos ainda podem descrever, em Schema.org, conteúdo visível correspondente. Explique essa distinção, pergunte qual consumidor precisa da marcação e não recomende a implementação para obter uma aparência aposentada do Google. Não trate a ausência de relatórios de recursos aposentados nem a detecção no Rich Results Test como uma implementação quebrada, e não remova marcações suportadas não relacionadas.
+
+---
+
+## Referência Rápida
+
+### Organization (página da empresa)
+Obrigatório: name, url
+Recomendado: logo, sameAs (perfis sociais), contactPoint
 
 ### Article/BlogPosting
-Required: headline, image, datePublished, author
-Recommended: dateModified, publisher, description
+Obrigatório: headline, image, datePublished, author
+Recomendado: dateModified, publisher, description
 
 ### Product
-Required: name, image, offers (price + availability)
-Recommended: sku, brand, aggregateRating, review
+Obrigatório: name, image, offers (preço + disponibilidade)
+Recomendado: sku, brand, aggregateRating, review
 
 ### FAQPage
-Required: mainEntity (array of Question/Answer pairs)
-Optional semantic markup for visible FAQs; not a way to obtain Google FAQ rich results. Check the feature-support guidance above before offering code.
+Obrigatório: mainEntity (array de pares Question/Answer)
+Marcação semântica opcional para FAQs visíveis; não é um meio de obter rich results de FAQ no Google. Consulte a orientação de suporte a recursos acima antes de oferecer o código.
 
 ### BreadcrumbList
-Required: itemListElement (array with position, name, item)
+Obrigatório: itemListElement (array com position, name, item)
 
 ---
 
-## Multiple Schema Types
+## Vários Tipos de Schema
 
-You can combine multiple schema types on one page using `@graph`:
+Você pode combinar vários tipos de schema numa mesma página usando `@graph`:
 
 ```json
 {
@@ -117,75 +117,75 @@ You can combine multiple schema types on one page using `@graph`:
 
 ---
 
-## Validation and Testing
+## Validação e Testes
 
-### Tools
-- **Google Rich Results Test**: https://search.google.com/test/rich-results — test Google's currently supported features, not every Schema.org type
+### Ferramentas
+- **Google Rich Results Test**: https://search.google.com/test/rich-results — testa os recursos atualmente suportados pelo Google, não todos os tipos do Schema.org
 - **Schema.org Validator**: https://validator.schema.org/
-- **Search Console**: available enhancement reports for supported features; retired types need not have a report
+- **Search Console**: relatórios de melhorias disponíveis para recursos suportados; tipos aposentados não precisam ter relatório
 
-### Common Errors
+### Erros comuns
 
-**Missing required properties** - Check Google's documentation for required fields
+**Propriedades obrigatórias ausentes** - Consulte a documentação do Google para ver os campos obrigatórios
 
-**Invalid values** - Dates must be ISO 8601, URLs fully qualified, enumerations exact
+**Valores inválidos** - Datas devem estar em ISO 8601, URLs completas, enumerações exatas
 
-**Mismatch with page content** - Schema doesn't match visible content
+**Divergência com o conteúdo da página** - O schema não corresponde ao conteúdo visível
 
 ---
 
-## Implementation
+## Implementação
 
-### Static Sites
-- Add JSON-LD directly in HTML template
-- Use includes/partials for reusable schema
+### Sites estáticos
+- Adicione o JSON-LD direto no template HTML
+- Use includes/partials para schema reutilizável
 
-### Dynamic Sites (React, Next.js)
-- Component that renders schema
-- Server-side rendered for SEO
-- Serialize data to JSON-LD
+### Sites dinâmicos (React, Next.js)
+- Componente que renderiza o schema
+- Renderizado no servidor para SEO
+- Serialize os dados em JSON-LD
 
 ### CMS / WordPress
 - Plugins (Yoast, Rank Math, Schema Pro)
-- Theme modifications
-- Custom fields to structured data
+- Modificações no tema
+- Campos personalizados para dados estruturados
 
 ---
 
-## Output Format
+## Formato de Saída
 
-### Schema Implementation
+### Implementação do schema
 ```json
-// Full JSON-LD code block
+// Bloco completo de código JSON-LD
 {
   "@context": "https://schema.org",
   "@type": "...",
-  // Complete markup
+  // Marcação completa
 }
 ```
 
-### Testing Checklist
-- [ ] Requested Google appearance is currently supported, or a separate semantic consumer is identified
-- [ ] Validates in Schema.org Validator; supported Google features also pass Rich Results Test
-- [ ] Required-field errors resolved; recommended-field warnings reviewed
-- [ ] Matches page content
-- [ ] All required properties included
+### Checklist de testes
+- [ ] A aparência solicitada no Google é atualmente suportada, ou foi identificado um consumidor semântico separado
+- [ ] Valida no Schema.org Validator; os recursos suportados do Google também passam no Rich Results Test
+- [ ] Erros de campos obrigatórios resolvidos; avisos de campos recomendados revisados
+- [ ] Corresponde ao conteúdo da página
+- [ ] Todas as propriedades obrigatórias incluídas
 
 ---
 
-## Task-Specific Questions
+## Perguntas Específicas da Tarefa
 
-1. What type of page is this?
-2. What rich results are you hoping to achieve?
-3. What data is available to populate the schema?
-4. Is there existing schema on the page?
-5. What's your tech stack?
+1. Que tipo de página é esta?
+2. Que rich results você espera conquistar?
+3. Que dados estão disponíveis para preencher o schema?
+4. Já existe schema na página?
+5. Qual é a sua stack de tecnologia?
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **seo-audit**: For overall SEO including schema review
-- **ai-seo**: For AI search optimization (schema helps AI understand content)
-- **programmatic-seo**: For templated schema at scale
-- **site-architecture**: For breadcrumb structure and navigation schema planning
+- **seo-audit**: para SEO como um todo, incluindo a revisão de schema
+- **ai-seo**: para otimização para busca por IA (o schema ajuda a IA a entender o conteúdo)
+- **programmatic-seo**: para schema em template, em escala
+- **site-architecture**: para estrutura de breadcrumbs e planejamento de schema de navegação

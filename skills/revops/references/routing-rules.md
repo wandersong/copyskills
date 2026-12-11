@@ -1,203 +1,203 @@
-# Lead Routing Rules
+# Regras de roteamento de leads
 
-Decision trees, platform-specific configurations, territory routing, ABM routing, and speed-to-lead benchmarks.
+Árvores de decisão, configurações específicas por plataforma, roteamento por território, roteamento ABM e benchmarks de speed-to-lead.
 
-## Routing Decision Tree
+## Árvore de decisão de roteamento
 
-Use this template to map your routing logic:
+Use este template para mapear sua lógica de roteamento:
 
 ```
-New Lead Arrives
+Novo lead chega
 │
-├─ Is this a named/target account?
-│  ├─ YES → Route to assigned account owner
-│  └─ NO ↓
+├─ É uma conta nomeada/alvo?
+│  ├─ SIM → Rotear para o responsável pela conta
+│  └─ NÃO ↓
 │
-├─ Is ACV likely > $50K? (based on company size + industry)
-│  ├─ YES → Route to enterprise AE team
-│  └─ NO ↓
+├─ O ACV provável é > US$ 50 mil? (com base em porte da empresa + setor)
+│  ├─ SIM → Rotear para o time de AEs enterprise
+│  └─ NÃO ↓
 │
-├─ Is this a PLG signup with team usage?
-│  ├─ YES → Route to PLG sales specialist
-│  └─ NO ↓
+├─ É um signup PLG com uso em equipe?
+│  ├─ SIM → Rotear para o especialista de vendas PLG
+│  └─ NÃO ↓
 │
-├─ Does lead match a territory?
-│  ├─ YES → Route to territory owner
-│  └─ NO ↓
+├─ O lead corresponde a um território?
+│  ├─ SIM → Rotear para o responsável pelo território
+│  └─ NÃO ↓
 │
-└─ Default: Round-robin across available reps
-   └─ If no rep available: Assign to team queue with 1-hour SLA
+└─ Padrão: round-robin entre os vendedores disponíveis
+   └─ Se nenhum vendedor estiver disponível: atribuir à fila do time com SLA de 1 hora
 ```
 
-Customize this tree for your business. The key principle: **route to the most specific match first, fall back to general.**
+Personalize essa árvore para o seu negócio. O princípio-chave: **roteie primeiro para a correspondência mais específica e recorra à geral depois.**
 
 ---
 
-## Round-Robin Configuration
+## Configuração de round-robin
 
-### Basic Round-Robin Rules
+### Regras básicas de round-robin
 
-1. Distribute leads evenly across eligible reps
-2. Skip reps who are on PTO, at capacity, or have a full pipeline
-3. Weight by quota attainment (reps below quota get slight priority)
-4. Reset distribution count weekly or monthly
-5. Log every assignment for auditing
+1. Distribua os leads igualmente entre os vendedores elegíveis
+2. Pule vendedores de férias, no limite de capacidade ou com pipeline cheio
+3. Pondere pelo atingimento de cota (vendedores abaixo da cota têm leve prioridade)
+4. Zere a contagem de distribuição semanal ou mensalmente
+5. Registre cada atribuição para auditoria
 
-### HubSpot Round-Robin Setup
+### Configuração de round-robin no HubSpot
 
-**Using HubSpot's rotation tool:**
-- Navigate to Automation → Workflows
-- Trigger: Contact property "Lifecycle Stage" equals "MQL"
-- Action: Rotate contact owner among selected users
-- Options: Even distribution, skip unavailable owners
-- Add delay + task creation after assignment
+**Usando a ferramenta de rotação do HubSpot:**
+- Vá em Automation → Workflows
+- Gatilho: a propriedade do contato "Lifecycle Stage" é igual a "MQL"
+- Ação: rotacionar o responsável pelo contato entre os usuários selecionados
+- Opções: distribuição uniforme, pular responsáveis indisponíveis
+- Adicione um delay + criação de tarefa depois da atribuição
 
-**Custom rotation with workflows:**
-1. Create a custom property "Rotation Counter" (number)
-2. Workflow trigger: New MQL created
-3. Branch by rotation counter value (0, 1, 2... for each rep)
-4. Set contact owner to corresponding rep
-5. Increment counter (reset at max)
-6. Create follow-up task with SLA deadline
+**Rotação customizada com workflows:**
+1. Crie uma propriedade customizada "Rotation Counter" (número)
+2. Gatilho do workflow: novo MQL criado
+3. Ramifique pelo valor do contador de rotação (0, 1, 2... para cada vendedor)
+4. Defina o responsável pelo contato como o vendedor correspondente
+5. Incremente o contador (zere no máximo)
+6. Crie uma tarefa de follow-up com prazo de SLA
 
-### Salesforce Round-Robin Setup
+### Configuração de round-robin no Salesforce
 
-**Using Lead Assignment Rules:**
+**Usando Lead Assignment Rules:**
 1. Setup → Feature Settings → Marketing → Lead Assignment Rules
-2. Create rule entries in priority order (most specific first)
-3. For round-robin: Use assignment rule + custom logic
+2. Crie as entradas de regra em ordem de prioridade (mais específica primeiro)
+3. Para round-robin: use a regra de atribuição + lógica customizada
 
-**Using Flow for advanced routing:**
-1. Create a Record-Triggered Flow on Lead creation
-2. Get Records: Query a custom "Rep Queue" object for next available rep
-3. Decision element: Check rep availability, capacity, territory
-4. Update Records: Assign lead owner
-5. Create Task: Follow-up task with SLA
-6. Update "Rep Queue" to track last assignment
+**Usando Flow para roteamento avançado:**
+1. Crie um Record-Triggered Flow na criação do Lead
+2. Get Records: consulte um objeto customizado "Rep Queue" para achar o próximo vendedor disponível
+3. Elemento Decision: verifique disponibilidade, capacidade e território do vendedor
+4. Update Records: atribua o responsável pelo lead
+5. Create Task: tarefa de follow-up com SLA
+6. Atualize o "Rep Queue" para registrar a última atribuição
 
 ---
 
-## Territory Routing
+## Roteamento por território
 
-### By Geography
+### Por geografia
 
-| Territory | Regions | Assigned Team |
-|-----------|---------|---------------|
-| West | CA, WA, OR, NV, AZ, UT, CO, HI | Team West |
-| Central | TX, IL, MN, MO, OH, MI, WI, IN | Team Central |
-| East | NY, MA, PA, NJ, CT, VA, FL, GA | Team East |
-| International | All non-US | International team |
+| Território | Regiões | Time atribuído |
+|------------|---------|----------------|
+| Oeste | CA, WA, OR, NV, AZ, UT, CO, HI | Time Oeste |
+| Centro | TX, IL, MN, MO, OH, MI, WI, IN | Time Centro |
+| Leste | NY, MA, PA, NJ, CT, VA, FL, GA | Time Leste |
+| Internacional | Tudo fora dos EUA | Time internacional |
 
-### By Company Size
+### Por porte da empresa
 
-| Segment | Company Size | Team |
-|---------|-------------|------|
-| SMB | 1-50 employees | Inside sales |
-| Mid-market | 51-500 employees | Mid-market AEs |
-| Enterprise | 501-5000 employees | Enterprise AEs |
-| Strategic | 5000+ employees | Strategic account team |
+| Segmento | Porte da empresa | Time |
+|----------|------------------|------|
+| SMB | 1-50 funcionários | Inside sales |
+| Mid-market | 51-500 funcionários | AEs mid-market |
+| Enterprise | 501-5000 funcionários | AEs enterprise |
+| Estratégico | 5000+ funcionários | Time de contas estratégicas |
 
-### By Industry
+### Por setor
 
-| Vertical | Industries | Specialist |
-|----------|-----------|------------|
-| Tech | SaaS, IT services, hardware | Tech vertical rep |
-| Financial | Banking, insurance, fintech | Financial vertical rep |
-| Healthcare | Hospitals, pharma, healthtech | Healthcare vertical rep |
-| General | All others | General pool (round-robin) |
+| Vertical | Setores | Especialista |
+|----------|---------|--------------|
+| Tecnologia | SaaS, serviços de TI, hardware | Vendedor da vertical de tecnologia |
+| Financeiro | Bancos, seguros, fintech | Vendedor da vertical financeira |
+| Saúde | Hospitais, farmacêuticas, healthtech | Vendedor da vertical de saúde |
+| Geral | Todos os outros | Pool geral (round-robin) |
 
-### Hybrid Territory Model
+### Modelo híbrido de território
 
-Combine multiple dimensions for precision:
+Combine várias dimensões para mais precisão:
 
 ```
-Lead arrives
-├─ Company size > 1000?
-│  ├─ YES → Enterprise team
-│  │  └─ Sub-route by geography
-│  └─ NO ↓
-├─ Industry = Healthcare or Financial?
-│  ├─ YES → Vertical specialist
-│  └─ NO ↓
-└─ Round-robin across general pool
-   └─ Weighted by geography preference
+Lead chega
+├─ Porte da empresa > 1000?
+│  ├─ SIM → Time enterprise
+│  │  └─ Sub-rotear por geografia
+│  └─ NÃO ↓
+├─ Setor = Saúde ou Financeiro?
+│  ├─ SIM → Especialista da vertical
+│  └─ NÃO ↓
+└─ Round-robin no pool geral
+   └─ Ponderado pela preferência de geografia
 ```
 
 ---
 
-## Named Account / ABM Routing
+## Roteamento de conta nomeada / ABM
 
-### Setup
+### Configuração
 
-1. **Define target account list** (typically 50-500 accounts)
-2. **Assign account owners** in CRM (1 rep per account)
-3. **Match logic:** Any lead from a target account domain routes to account owner
-4. **Matching rules:**
-   - Email domain match (primary)
-   - Company name fuzzy match (secondary, requires manual review)
-   - IP-to-company resolution (tertiary, for anonymous visitors)
+1. **Defina a lista de contas-alvo** (normalmente 50 a 500 contas)
+2. **Atribua responsáveis pelas contas** no CRM (1 vendedor por conta)
+3. **Lógica de correspondência:** qualquer lead do domínio de uma conta-alvo é roteado ao responsável pela conta
+4. **Regras de correspondência:**
+   - Correspondência de domínio de e-mail (primária)
+   - Correspondência aproximada (fuzzy) do nome da empresa (secundária, exige revisão manual)
+   - Resolução de IP para empresa (terciária, para visitantes anônimos)
 
-### ABM Routing Rules
+### Regras de roteamento ABM
 
-| Tier | Account Type | Routing | Response SLA |
-|------|-------------|---------|--------------|
-| Tier 1 | Top 20 strategic accounts | Named owner, instant alert | 1 hour |
-| Tier 2 | Top 100 target accounts | Named owner, standard alert | 4 hours |
-| Tier 3 | Target industry / size match | Territory or round-robin | Same business day |
+| Tier | Tipo de conta | Roteamento | SLA de resposta |
+|------|---------------|------------|-----------------|
+| Tier 1 | Top 20 contas estratégicas | Responsável nomeado, alerta instantâneo | 1 hora |
+| Tier 2 | Top 100 contas-alvo | Responsável nomeado, alerta padrão | 4 horas |
+| Tier 3 | Correspondência de setor / porte alvo | Território ou round-robin | No mesmo dia útil |
 
-### Multi-Contact Handling
+### Tratamento de vários contatos
 
-When multiple contacts from the same account engage:
-- Route all contacts to the **same account owner**
-- Notify the owner of new contacts entering
-- Track account-level engagement score (sum of all contacts)
-- Trigger "buying committee" alert when 3+ contacts from one account engage
+Quando vários contatos da mesma conta engajam:
+- Roteie todos os contatos para o **mesmo responsável pela conta**
+- Avise o responsável quando novos contatos entrarem
+- Acompanhe o score de engajamento no nível da conta (soma de todos os contatos)
+- Dispare um alerta de "comitê de compra" quando 3+ contatos de uma conta engajarem
 
 ---
 
-## Speed-to-Lead Data
+## Dados de speed-to-lead
 
-### Response Time Impact on Conversion
+### Impacto do tempo de resposta na conversão
 
-| Response Time | Relative Qualification Rate | Notes |
-|---------------|---------------------------|-------|
-| Under 5 minutes | **21x** more likely to qualify | Gold standard |
-| 5-10 minutes | 10x more likely | Still strong |
-| 10-30 minutes | 4x more likely | Acceptable for most |
-| 30 min - 1 hour | 2x more likely | Below best practice |
-| 1-24 hours | Baseline | Industry average |
-| 24+ hours | 60% lower than baseline | Lead is effectively cold |
+| Tempo de resposta | Taxa relativa de qualificação | Observações |
+|-------------------|-------------------------------|-------------|
+| Menos de 5 minutos | **21x** mais chance de qualificar | Padrão-ouro |
+| 5-10 minutos | 10x mais chance | Ainda forte |
+| 10-30 minutos | 4x mais chance | Aceitável para a maioria |
+| 30 min - 1 hora | 2x mais chance | Abaixo da boa prática |
+| 1-24 horas | Linha de base | Média do setor |
+| 24+ horas | 60% abaixo da linha de base | O lead está efetivamente frio |
 
-Source: Lead Connect, InsideSales.com
+Fonte: Lead Connect, InsideSales.com
 
-### Implementing Speed-to-Lead
+### Implementando o speed-to-lead
 
-1. **Instant notification** — Push notification + email to rep on MQL creation
-2. **Auto-task with timer** — Create task with 5-minute SLA countdown
-3. **Escalation chain:**
-   - 5 min: Original rep alerted
-   - 15 min: Backup rep alerted
-   - 30 min: Manager alerted
-   - 1 hour: Lead reassigned to next available rep
-4. **Measure and report** — Track actual response times weekly; recognize fast responders
+1. **Notificação instantânea**: push + e-mail ao vendedor na criação do MQL
+2. **Tarefa automática com timer**: crie uma tarefa com contagem regressiva de SLA de 5 minutos
+3. **Cadeia de escalonamento:**
+   - 5 min: o vendedor original é alertado
+   - 15 min: o vendedor reserva é alertado
+   - 30 min: o gerente é alertado
+   - 1 hora: o lead é reatribuído ao próximo vendedor disponível
+4. **Meça e reporte**: acompanhe os tempos de resposta reais semanalmente; reconheça quem responde rápido
 
-### Speed-to-Lead Automation
+### Automação de speed-to-lead
 
-**Trigger:** New MQL created
-**Actions:**
-1. Assign to rep via routing rules (instant)
-2. Send push notification + email to rep
-3. Create task: "Contact [Lead Name] — 5 min SLA"
-4. Start SLA timer
-5. If no activity logged in 15 min → alert backup rep
-6. If no activity in 30 min → alert manager
-7. If no activity in 60 min → reassign via round-robin
+**Gatilho:** novo MQL criado
+**Ações:**
+1. Atribuir a um vendedor pelas regras de roteamento (instantâneo)
+2. Enviar push + e-mail ao vendedor
+3. Criar tarefa: "Contact [Nome do lead] — 5 min SLA"
+4. Iniciar o timer de SLA
+5. Se nenhuma atividade for registrada em 15 min, alertar o vendedor reserva
+6. Se nenhuma atividade em 30 min, alertar o gerente
+7. Se nenhuma atividade em 60 min, reatribuir via round-robin
 
-### Measuring Speed-to-Lead
+### Medindo o speed-to-lead
 
-Track these metrics weekly:
-- **Average time to first contact** (from MQL creation to first call/email)
-- **Median time to first contact** (less skewed by outliers)
-- **% of leads contacted within SLA** (target: 90%+)
-- **Contact rate by time of day** (identify coverage gaps)
-- **Conversion rate by response time** (prove the ROI of speed)
+Acompanhe estas métricas semanalmente:
+- **Tempo médio até o primeiro contato** (da criação do MQL à primeira ligação/e-mail)
+- **Tempo mediano até o primeiro contato** (menos distorcido por outliers)
+- **% de leads contatados dentro do SLA** (meta: 90%+)
+- **Taxa de contato por horário do dia** (identifique lacunas de cobertura)
+- **Taxa de conversão por tempo de resposta** (prove o ROI da velocidade)

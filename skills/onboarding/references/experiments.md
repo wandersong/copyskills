@@ -1,258 +1,258 @@
-# Onboarding Experiment Ideas
+# Ideias de Experimentos de Onboarding
 
-Comprehensive list of A/B tests and experiments for user onboarding and activation.
+Lista abrangente de testes A/B e experimentos para onboarding e ativação de usuários.
 
-## Contents
-- Flow Simplification Experiments (reduce friction, step sequencing, progress & motivation)
-- Guided Experience Experiments (product tours, CTA optimization, UI guidance)
-- Personalization Experiments (user segmentation, dynamic content)
-- Quick Wins & Engagement Experiments (time-to-value, motivation mechanics, support & help)
-- Email & Multi-Channel Experiments (onboarding emails, email content, feedback loops)
-- Re-engagement Experiments (stalled user recovery, return experience)
-- Technical & UX Experiments (performance, mobile onboarding, accessibility)
-- Metrics to Track
+## Conteúdo
+- Experimentos de Simplificação do Fluxo (reduzir atrito, sequenciamento de passos, progresso e motivação)
+- Experimentos de Experiência Guiada (tours de produto, otimização de CTAs, orientação na UI)
+- Experimentos de Personalização (segmentação de usuários, conteúdo dinâmico)
+- Experimentos de Ganhos Rápidos e Engajamento (time-to-value, mecânicas de motivação, suporte e ajuda)
+- Experimentos de E-mail e Multicanal (e-mails de onboarding, conteúdo dos e-mails, ciclos de feedback)
+- Experimentos de Reengajamento (recuperação de usuários estagnados, experiência de retorno)
+- Experimentos Técnicos e de UX (performance, onboarding mobile, acessibilidade)
+- Métricas a Acompanhar
 
-## Flow Simplification Experiments
+## Experimentos de Simplificação do Fluxo
 
-### Reduce Friction
+### Reduzir atrito
 
-| Test | Hypothesis |
-|------|------------|
-| Email verification timing | During vs. after onboarding |
-| Empty states vs. dummy data | Pre-populated examples |
-| Pre-filled templates | Accelerate setup with templates |
-| OAuth options | Faster account linking |
-| Required step count | Fewer required steps |
-| Optional vs. required fields | Minimize requirements |
-| Skip options | Allow bypassing non-critical steps |
+| Teste | Hipótese |
+|-------|----------|
+| Momento da verificação de e-mail | Durante vs. depois do onboarding |
+| Empty states vs. dados fictícios | Exemplos pré-preenchidos |
+| Templates pré-preenchidos | Acelerar a configuração com templates |
+| Opções de OAuth | Vinculação de conta mais rápida |
+| Número de passos obrigatórios | Menos passos obrigatórios |
+| Campos opcionais vs. obrigatórios | Minimizar as exigências |
+| Opções de pular | Permitir ignorar passos não críticos |
 
-### Step Sequencing
+### Sequenciamento de passos
 
-| Test | Hypothesis |
-|------|------------|
-| Step ordering | Test different sequences |
-| Value-first ordering | Highest-value features first |
-| Friction placement | Move hard steps later |
-| Required vs. optional balance | Ratio of required steps |
-| Single vs. branching paths | One path vs. personalized |
-| Quick start vs. full setup | Minimal path to value |
+| Teste | Hipótese |
+|-------|----------|
+| Ordem dos passos | Testar sequências diferentes |
+| Ordem com valor primeiro | Funcionalidades de maior valor primeiro |
+| Posicionamento do atrito | Mover os passos difíceis para mais tarde |
+| Equilíbrio obrigatório vs. opcional | Proporção de passos obrigatórios |
+| Caminho único vs. ramificado | Um caminho vs. personalizado |
+| Início rápido vs. configuração completa | Caminho mínimo até o valor |
 
-### Progress & Motivation
+### Progresso e motivação
 
-| Test | Hypothesis |
-|------|------------|
-| Progress bars | Show completion percentage |
-| Checklist length | 3-5 items vs. 5-7 items |
-| Gamification | Badges, rewards, achievements |
-| Completion messaging | "X% complete" visibility |
-| Starting point | Compare a perceived head start with the same remaining work vs. starting at 0% |
-| Celebration moments | Acknowledge completions |
-
----
-
-## Guided Experience Experiments
-
-### Product Tours
-
-| Test | Hypothesis |
-|------|------------|
-| Interactive tours | Tools like Navattic, Storylane |
-| Tooltip vs. modal guidance | Subtle vs. attention-grabbing |
-| Video tutorials | For complex workflows |
-| Self-paced vs. guided | User control vs. structured |
-| Tour length | Shorter vs. comprehensive |
-| Tour triggering | Automatic vs. user-initiated |
-
-### CTA Optimization
-
-| Test | Hypothesis |
-|------|------------|
-| CTA text variations | Action-oriented copy testing |
-| CTA placement | Position within screens |
-| In-app tooltips | Feature discovery prompts |
-| Sticky CTAs | Persist during onboarding |
-| CTA contrast | Visual prominence |
-| Secondary CTAs | "Learn more" vs. primary only |
-
-### UI Guidance
-
-| Test | Hypothesis |
-|------|------------|
-| Hotspot highlights | Draw attention to key features |
-| Coachmarks | Contextual tips |
-| Feature announcements | New feature discovery |
-| Contextual help | Help where users need it |
-| Search vs. guided | Self-service vs. directed |
+| Teste | Hipótese |
+|-------|----------|
+| Barras de progresso | Mostrar a porcentagem de conclusão |
+| Tamanho do checklist | 3-5 itens vs. 5-7 itens |
+| Gamificação | Selos, recompensas, conquistas |
+| Mensagem de conclusão | Visibilidade de "X% concluído" |
+| Ponto de partida | Comparar um empurrão inicial percebido, com o mesmo trabalho restante, vs. começar em 0% |
+| Momentos de celebração | Reconhecer as conclusões |
 
 ---
 
-## Personalization Experiments
+## Experimentos de Experiência Guiada
 
-### User Segmentation
+### Tours de produto
 
-| Test | Hypothesis |
-|------|------------|
-| Role-based onboarding | Different paths by role |
-| Goal-based paths | Customize by stated goal |
-| Role-specific dashboards | Relevant default views |
-| Use-case question | Personalize based on answer |
-| Industry-specific paths | Vertical customization |
-| Experience-based | Beginner vs. expert paths |
+| Teste | Hipótese |
+|-------|----------|
+| Tours interativos | Ferramentas como Navattic, Storylane |
+| Orientação por tooltip vs. modal | Sutil vs. que chama a atenção |
+| Vídeos tutoriais | Para fluxos de trabalho complexos |
+| No ritmo do usuário vs. guiado | Controle do usuário vs. estruturado |
+| Duração do tour | Mais curto vs. abrangente |
+| Disparo do tour | Automático vs. iniciado pelo usuário |
 
-### Dynamic Content
+### Otimização de CTAs
 
-| Test | Hypothesis |
-|------|------------|
-| Personalized welcome | Name, company, role |
-| Industry examples | Relevant use cases |
-| Dynamic recommendations | Based on user answers |
-| Template suggestions | Pre-filled for segment |
-| Feature highlighting | Relevant to stated goals |
-| Benchmark data | Industry-specific metrics |
+| Teste | Hipótese |
+|-------|----------|
+| Variações de texto do CTA | Teste de copy orientada à ação |
+| Posicionamento do CTA | Posição dentro das telas |
+| Tooltips in-app | Avisos de descoberta de funcionalidades |
+| CTAs fixos | Persistir durante o onboarding |
+| Contraste do CTA | Destaque visual |
+| CTAs secundários | "Saiba mais" vs. apenas o principal |
+
+### Orientação na UI
+
+| Teste | Hipótese |
+|-------|----------|
+| Destaques em hotspot | Chamar a atenção para as funcionalidades-chave |
+| Coachmarks | Dicas contextuais |
+| Anúncios de funcionalidades | Descoberta de novas funcionalidades |
+| Ajuda contextual | Ajuda onde os usuários precisam |
+| Busca vs. guiado | Autoatendimento vs. direcionado |
 
 ---
 
-## Quick Wins & Engagement Experiments
+## Experimentos de Personalização
+
+### Segmentação de usuários
+
+| Teste | Hipótese |
+|-------|----------|
+| Onboarding por cargo | Caminhos diferentes por cargo |
+| Caminhos por objetivo | Personalizar conforme o objetivo declarado |
+| Dashboards por cargo | Visões padrão relevantes |
+| Pergunta de caso de uso | Personalizar com base na resposta |
+| Caminhos por setor | Personalização vertical |
+| Por experiência | Caminhos para iniciantes vs. especialistas |
+
+### Conteúdo dinâmico
+
+| Teste | Hipótese |
+|-------|----------|
+| Boas-vindas personalizadas | Nome, empresa, cargo |
+| Exemplos do setor | Casos de uso relevantes |
+| Recomendações dinâmicas | Com base nas respostas do usuário |
+| Sugestões de templates | Pré-preenchidos por segmento |
+| Destaque de funcionalidades | Relevantes para os objetivos declarados |
+| Dados de benchmark | Métricas específicas do setor |
+
+---
+
+## Experimentos de Ganhos Rápidos e Engajamento
 
 ### Time-to-Value
 
-| Test | Hypothesis |
-|------|------------|
-| First quick win | "Complete your first X" |
-| Success messages | After key actions |
-| Progress celebrations | Milestone moments |
-| Next step suggestions | After each completion |
-| Value demonstration | Show what they achieved |
-| Outcome preview | What success looks like |
+| Teste | Hipótese |
+|-------|----------|
+| Primeiro ganho rápido | "Conclua o seu primeiro X" |
+| Mensagens de sucesso | Depois das ações-chave |
+| Celebrações de progresso | Momentos de marco |
+| Sugestões do próximo passo | Depois de cada conclusão |
+| Demonstração de valor | Mostrar o que a pessoa conquistou |
+| Prévia do resultado | Como é o sucesso |
 
-### Motivation Mechanics
+### Mecânicas de motivação
 
-| Test | Hypothesis |
-|------|------------|
-| Achievement badges | Gamification elements |
-| Streaks | Consecutive day engagement |
-| Leaderboards | Social comparison (if appropriate) |
-| Rewards | Incentives for completion |
-| Unlock mechanics | Features revealed progressively |
+| Teste | Hipótese |
+|-------|----------|
+| Selos de conquista | Elementos de gamificação |
+| Sequências (streaks) | Engajamento em dias consecutivos |
+| Rankings | Comparação social (se apropriado) |
+| Recompensas | Incentivos pela conclusão |
+| Mecânicas de desbloqueio | Funcionalidades reveladas progressivamente |
 
-### Support & Help
+### Suporte e ajuda
 
-| Test | Hypothesis |
-|------|------------|
-| Free onboarding calls | For complex products |
-| Contextual help | Throughout onboarding |
-| Chat support | Availability during onboarding |
-| Proactive outreach | For stuck users |
-| Self-service resources | Help docs, videos |
-| Community access | Peer support early |
-
----
-
-## Email & Multi-Channel Experiments
-
-### Onboarding Emails
-
-| Test | Hypothesis |
-|------|------------|
-| Founder welcome email | Personal vs. generic |
-| Behavior-based triggers | Action/inaction based |
-| Email timing | Immediate vs. delayed |
-| Email frequency | More vs. fewer touches |
-| Quick tips format | Short actionable content |
-| Video in email | More engaging format |
-
-### Email Content
-
-| Test | Hypothesis |
-|------|------------|
-| Subject lines | Open rate optimization |
-| Personalization depth | Name vs. behavior-based |
-| CTA prominence | Single clear action |
-| Social proof inclusion | Testimonials in email |
-| Urgency messaging | Trial reminders |
-| Plain text vs. designed | Format testing |
-
-### Feedback Loops
-
-| Test | Hypothesis |
-|------|------------|
-| NPS during onboarding | When to ask |
-| Blocking question | "What's stopping you?" |
-| NPS follow-up | Actions based on score |
-| In-app feedback | Thumbs up/down on features |
-| Survey timing | When to request feedback |
-| Feedback incentives | Reward for completing |
+| Teste | Hipótese |
+|-------|----------|
+| Calls de onboarding gratuitas | Para produtos complexos |
+| Ajuda contextual | Ao longo do onboarding |
+| Suporte por chat | Disponibilidade durante o onboarding |
+| Contato proativo | Para usuários travados |
+| Recursos de autoatendimento | Documentação, vídeos |
+| Acesso à comunidade | Apoio entre pares logo no início |
 
 ---
 
-## Re-engagement Experiments
+## Experimentos de E-mail e Multicanal
 
-### Stalled User Recovery
+### E-mails de onboarding
 
-| Test | Hypothesis |
-|------|------------|
-| Re-engagement email timing | When to send |
-| Personal outreach | Human vs. automated |
-| Simplified path | Reduced steps for returners |
-| Incentive offers | Discount or extended trial |
-| Problem identification | Ask what's blocking |
-| Demo offer | Live walkthrough |
+| Teste | Hipótese |
+|-------|----------|
+| E-mail de boas-vindas do fundador | Pessoal vs. genérico |
+| Gatilhos comportamentais | Com base em ação/inação |
+| Momento do e-mail | Imediato vs. com atraso |
+| Frequência dos e-mails | Mais vs. menos toques |
+| Formato de dicas rápidas | Conteúdo curto e acionável |
+| Vídeo no e-mail | Formato mais envolvente |
 
-### Return Experience
+### Conteúdo dos e-mails
 
-| Test | Hypothesis |
-|------|------------|
-| Welcome back message | Acknowledge return |
-| Progress resume | Pick up where left off |
-| Changed state | What happened while away |
-| Re-onboarding | Fresh start option |
-| Urgency messaging | Trial time remaining |
+| Teste | Hipótese |
+|-------|----------|
+| Assuntos | Otimização da taxa de abertura |
+| Profundidade da personalização | Nome vs. baseada em comportamento |
+| Destaque do CTA | Uma única ação clara |
+| Inclusão de prova social | Depoimentos no e-mail |
+| Mensagem de urgência | Lembretes do trial |
+| Texto simples vs. com design | Teste de formato |
+
+### Ciclos de feedback
+
+| Teste | Hipótese |
+|-------|----------|
+| NPS durante o onboarding | Quando perguntar |
+| Pergunta de bloqueio | "O que está impedindo você?" |
+| Follow-up do NPS | Ações com base na nota |
+| Feedback in-app | Joinha para cima/para baixo nas funcionalidades |
+| Momento da pesquisa | Quando pedir feedback |
+| Incentivos ao feedback | Recompensa por responder |
 
 ---
 
-## Technical & UX Experiments
+## Experimentos de Reengajamento
+
+### Recuperação de usuários estagnados
+
+| Teste | Hipótese |
+|-------|----------|
+| Momento do e-mail de reengajamento | Quando enviar |
+| Contato pessoal | Humano vs. automatizado |
+| Caminho simplificado | Menos passos para quem volta |
+| Ofertas de incentivo | Desconto ou trial estendido |
+| Identificação do problema | Perguntar o que está bloqueando |
+| Oferta de demo | Apresentação ao vivo |
+
+### Experiência de retorno
+
+| Teste | Hipótese |
+|-------|----------|
+| Mensagem de boas-vindas de volta | Reconhecer o retorno |
+| Retomar o progresso | Continuar de onde parou |
+| Estado alterado | O que aconteceu enquanto a pessoa esteve fora |
+| Re-onboarding | Opção de recomeçar |
+| Mensagem de urgência | Tempo restante do trial |
+
+---
+
+## Experimentos Técnicos e de UX
 
 ### Performance
 
-| Test | Hypothesis |
-|------|------------|
-| Load time optimization | Faster = higher completion |
-| Progressive loading | Perceived performance |
-| Offline capability | Mobile experience |
-| Error handling | Graceful failure recovery |
+| Teste | Hipótese |
+|-------|----------|
+| Otimização do tempo de carregamento | Mais rápido = maior conclusão |
+| Carregamento progressivo | Performance percebida |
+| Capacidade offline | Experiência mobile |
+| Tratamento de erros | Recuperação elegante de falhas |
 
-### Mobile Onboarding
+### Onboarding mobile
 
-| Test | Hypothesis |
-|------|------------|
-| Touch targets | Size and spacing |
-| Swipe navigation | Mobile-native patterns |
-| Screen count | Fewer screens needed |
-| Input optimization | Mobile-friendly forms |
-| Permission timing | When to ask |
+| Teste | Hipótese |
+|-------|----------|
+| Alvos de toque | Tamanho e espaçamento |
+| Navegação por deslize | Padrões nativos do mobile |
+| Número de telas | Menos telas necessárias |
+| Otimização de entradas | Formulários amigáveis ao mobile |
+| Momento das permissões | Quando pedir |
 
-### Accessibility
+### Acessibilidade
 
-| Test | Hypothesis |
-|------|------------|
-| Screen reader support | Accessibility impact |
-| Keyboard navigation | Non-mouse users |
-| Color contrast | Visibility |
-| Font sizing | Readability |
+| Teste | Hipótese |
+|-------|----------|
+| Suporte a leitores de tela | Impacto da acessibilidade |
+| Navegação por teclado | Usuários que não usam mouse |
+| Contraste de cores | Visibilidade |
+| Tamanho da fonte | Legibilidade |
 
 ---
 
-## Metrics to Track
+## Métricas a Acompanhar
 
-For all experiments, measure:
+Para todos os experimentos, meça:
 
-| Metric | Description |
-|--------|-------------|
-| Activation rate | % reaching activation event |
-| Time to activation | Hours/days to first value |
-| Step completion rate | % completing each step |
-| Drop-off points | Where users abandon |
-| Return rate | Users who come back |
-| Day 1/7/30 retention | Engagement over time |
-| Feature adoption | Which features get used |
-| Support requests | Volume during onboarding |
+| Métrica | Descrição |
+|---------|-----------|
+| Taxa de ativação | % que chega ao evento de ativação |
+| Tempo até a ativação | Horas/dias até o primeiro valor |
+| Taxa de conclusão por passo | % que conclui cada passo |
+| Pontos de abandono | Onde os usuários desistem |
+| Taxa de retorno | Usuários que voltam |
+| Retenção no dia 1/7/30 | Engajamento ao longo do tempo |
+| Adoção de funcionalidades | Quais funcionalidades são usadas |
+| Pedidos de suporte | Volume durante o onboarding |

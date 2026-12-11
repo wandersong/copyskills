@@ -1,84 +1,84 @@
-# Agencies and B2B Services: Teardown Pack
+# Agências e Serviços B2B: Pacote de Teardown
 
-Load this pack for marketing, design, and development agencies, IT services and managed service providers (MSPs), staffing firms, and consulting firms that sell to businesses. Services firms grow through reputation, referrals, and partner ecosystems, so the evidence is in case studies, partner directories, and the founders' public voice more than in ads.
+Carregue este pacote para agências de marketing, design e desenvolvimento, empresas de serviços de TI e provedores de serviços gerenciados (MSPs), empresas de recrutamento e consultorias que vendem para empresas. Empresas de serviços crescem por reputação, indicações e ecossistemas de parceiros, então a evidência está em cases, diretórios de parceiros e na voz pública dos fundadores, mais do que em anúncios.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Work", "Case studies", "Services", "Industries", and "Book a call" pages, with no pricing or "starting at" pricing
-- Partner badges in the footer (HubSpot, Shopify, Webflow, Salesforce, Google, Microsoft, AWS partner tiers)
-- Scheduling tools on the main CTA (Calendly, SavvyCal, Chili Piper, HubSpot meetings), visible in the button links
-- Productized services pages with fixed scopes and prices ("Website in 30 days", "$X per month")
-- For MSPs: service area pages, support portals, and remote monitoring tools named
-- `teardown.mjs detect <domain>` flags services language (our work, case studies, clients, partner badges)
+- Páginas "Trabalhos", "Cases", "Serviços", "Setores" e "Agende uma conversa", sem preços ou com preços "a partir de"
+- Selos de parceiros no rodapé (níveis de parceria da HubSpot, Shopify, Webflow, Salesforce, Google, Microsoft, AWS)
+- Ferramentas de agendamento no CTA principal (Calendly, SavvyCal, Chili Piper, HubSpot meetings), visíveis nos links dos botões
+- Páginas de serviços produtizados com escopo e preço fixos ("Site em 30 dias", "US$ X por mês")
+- Para MSPs: páginas de área de atendimento, portais de suporte e ferramentas de monitoramento remoto citadas
+- `teardown.mjs detect <domain>` sinaliza linguagem de serviços (nosso trabalho, cases, clientes, selos de parceiros)
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Referrals and repeat clients carry most firms.** Visible growth often comes from a few big clients, a partner ecosystem, or a founder's audience.
-- **Partner ecosystems are distribution.** Platform partner directories send leads, and higher tiers get more placement.
-- **Founder-led content builds the pipeline.** Agencies that grow fast often have a founder posting, speaking, or running a newsletter.
-- **Productizing changes the funnel.** Fixed-scope, fixed-price offers can be sold with a page and checkout, not only sales calls.
-- **Niching down drives pricing.** A move from "we do everything" to one industry or one platform often lines up with growth.
+- **Indicações e clientes recorrentes sustentam a maioria das empresas.** O crescimento visível costuma vir de alguns grandes clientes, de um ecossistema de parceiros ou da audiência de um fundador.
+- **Ecossistemas de parceiros são distribuição.** Os diretórios de parceiros das plataformas enviam leads, e os níveis mais altos ganham mais destaque.
+- **Conteúdo liderado pelo fundador constrói o pipeline.** Agências que crescem rápido costumam ter um fundador que posta, palestra ou mantém uma newsletter.
+- **Produtizar muda o funil.** Ofertas de escopo e preço fixos podem ser vendidas com uma página e um checkout, não só com chamadas de vendas.
+- **Fechar o nicho define o preço.** A passagem de "fazemos de tudo" para um único setor ou uma única plataforma muitas vezes coincide com o crescimento.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Partner tier history | Platform partner directories (HubSpot, Shopify, Webflow, Salesforce AppExchange consultants) and Wayback captures | Tier upgrades over time. Each upgrade is a move in moves.csv |
-| ★ Positioning shifts | `teardown.mjs hero <domain>` | Moves from generalist to a niche, dated |
-| Case study cadence and mix | Wayback of the work page; `teardown.mjs sitemap-growth` | Which industries and client sizes they win over time |
-| Client logos over time | Wayback captures of the homepage | Upmarket moves and big wins |
-| Productized offers | Services and pricing pages; `teardown.mjs history <url>` | Fixed-price packages and price changes |
-| Review platforms | Clutch, G2 services categories, and partner directory reviews | Review velocity and the themes clients mention. Clutch rankings weigh review count and recency, so a burst of reviews is often a deliberate campaign and a move |
-| ★ Freelance marketplace profiles | Agency profiles on Upwork, Contra, and similar platforms | Job counts, earnings badges, and rates over time; some agencies run their first pipeline through these |
-| White-label and referral partnerships | "Partners" pages, other agencies' partner lists, platform co-marketing posts | Work sent to them by other agencies or software vendors, which never shows as marketing |
-| Founder content | The founder's X, YouTube, podcast, and newsletter | Audience-led pipeline and the topics that bring clients |
-| Awards and rankings | Partner awards, industry rankings, Inc. 5000 lists | Reported revenue growth for listed firms, labeled reported |
-| Outbound signals | Cold emails the user has received from them; sending tools from `teardown.mjs dns` | Whether outbound is part of their engine |
-| Hiring | Careers page and job boards | Which services they're scaling, and new offices |
-| Referral and affiliate programs | Partner or referral pages | Rewards for client and partner referrals |
-| Speaking and events | Conference speaker lists, their own webinars | Thought leadership as a lead source |
+| ★ Histórico de nível de parceria | Diretórios de parceiros das plataformas (HubSpot, Shopify, Webflow, consultores do Salesforce AppExchange) e capturas do Wayback | Upgrades de nível ao longo do tempo. Cada upgrade é um movimento no moves.csv |
+| ★ Mudanças de posicionamento | `teardown.mjs hero <domain>` | Passagens de generalista para um nicho, datadas |
+| Cadência e mix de cases | Wayback da página de trabalhos; `teardown.mjs sitemap-growth` | Quais setores e portes de cliente eles conquistam ao longo do tempo |
+| Logos de clientes ao longo do tempo | Capturas do Wayback da home | Subidas de mercado e grandes conquistas |
+| Ofertas produtizadas | Páginas de serviços e preços; `teardown.mjs history <url>` | Pacotes de preço fixo e mudanças de preço |
+| Plataformas de reviews | Clutch, categorias de serviços do G2 e reviews em diretórios de parceiros | Velocidade de reviews e os temas que os clientes citam. Os rankings da Clutch pesam quantidade e recência das reviews, então uma rajada de reviews costuma ser uma campanha deliberada e um movimento |
+| ★ Perfis em marketplaces de freelancers | Perfis de agências no Upwork, Contra e plataformas semelhantes | Número de jobs, selos de ganhos e valores-hora ao longo do tempo; algumas agências montam o primeiro pipeline por esses canais |
+| Parcerias white-label e de indicação | Páginas de "Parceiros", listas de parceiros de outras agências, posts de co-marketing de plataformas | Trabalho enviado a elas por outras agências ou fornecedores de software, que nunca aparece como marketing |
+| Conteúdo do fundador | X, YouTube, podcast e newsletter do fundador | Pipeline liderado por audiência e os temas que trazem clientes |
+| Prêmios e rankings | Prêmios de parceiros, rankings do setor, listas Inc. 5000 | Crescimento de receita declarado das empresas listadas, rotulado como relatado |
+| Sinais de outbound | Cold e-mails que o usuário recebeu delas; ferramentas de envio do `teardown.mjs dns` | Se o outbound faz parte do motor delas |
+| Contratação | Página de carreiras e portais de vagas | Quais serviços estão escalando e novos escritórios |
+| Programas de indicação e afiliados | Páginas de parceiros ou de indicação | Recompensas por indicações de clientes e parceiros |
+| Palestras e eventos | Listas de palestrantes de conferências, os webinars próprios | Liderança de pensamento como fonte de leads |
 
-## Going Inside
+## Entrando por Dentro
 
-- Book a discovery call only under the user's real identity, and only if the user is open to them knowing it's a competitor or a real buyer. Never pose as a prospect with a fake project.
-- Record the booking form questions, the time to first response, the proposal or pre-call materials, and follow-up.
-- Download lead magnets and subscribe to their newsletter under the user's real identity to log their nurture sequence.
+- Agende uma conversa de descoberta apenas sob a identidade real do usuário, e só se o usuário aceitar que saibam que é um concorrente ou um comprador real. Nunca se passe por um prospect com um projeto falso.
+- Registre as perguntas do formulário de agendamento, o tempo até a primeira resposta, a proposta ou os materiais pré-call e o follow-up.
+- Baixe iscas digitais e assine a newsletter deles sob a identidade real do usuário para registrar a sequência de nutrição.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Client confidentiality:** case studies need client permission. Don't copy a competitor's case study format with your own client's details unless you have consent.
-- **Partner program rules:** platform partner programs control how badges and tiers can be shown.
-- **Testimonial rules:** the FTC's Endorsement Guides and its rule on fake reviews and testimonials apply to services firms too.
-- **Staffing and recruiting:** job ads must follow anti-discrimination law (in the US, enforced by the EEOC), and several states require salary ranges in job posts. Candidate data falls under privacy laws such as GDPR and CCPA.
+- **Confidencialidade de clientes:** cases precisam da permissão do cliente. Não copie o formato de case de um concorrente com os detalhes de um cliente seu sem consentimento.
+- **Regras dos programas de parceiros:** os programas de parceiros das plataformas controlam como selos e níveis podem ser exibidos.
+- **Regras de depoimentos:** o Endorsement Guides da FTC e a regra dela sobre reviews e depoimentos falsos também se aplicam a empresas de serviços.
+- **Recrutamento e seleção:** anúncios de vagas devem seguir a lei antidiscriminação (nos EUA, aplicada pela EEOC), e vários estados exigem faixas salariais nas vagas. Dados de candidatos estão sujeitos a leis de privacidade como GDPR e CCPA.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Niche positioning for one industry or platform | **product-marketing**, **copywriting** |
-| Productized, fixed-price offers with a clear scope | **offers**, **pricing** |
-| Founder-led content on one channel | **social**, **content-strategy** |
-| Partner directory listings and tier upgrades | **co-marketing**, **directory-submissions** |
-| A case study program by industry | **sales-enablement** |
-| A client and partner referral program | **referrals** |
-| Targeted outbound to a defined account list | **prospecting**, **cold-email** |
+| Posicionamento de nicho para um setor ou plataforma | **product-marketing**, **copywriting** |
+| Ofertas produtizadas, de preço fixo e escopo claro | **offers**, **pricing** |
+| Conteúdo liderado pelo fundador em um canal | **social**, **content-strategy** |
+| Listagens em diretórios de parceiros e upgrades de nível | **co-marketing**, **directory-submissions** |
+| Um programa de cases por setor | **sales-enablement** |
+| Um programa de indicação de clientes e parceiros | **referrals** |
+| Outbound direcionado a uma lista definida de contas | **prospecting**, **cold-email** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Pipeline by source:** referrals, partners, content, outbound
-- **Win rate** and sales cycle length
-- **Average contract value** and retainer share of revenue
-- **Client retention** and revenue concentration in the top clients
-- **Utilization:** billable hours as a share of available hours
-- **Revenue per employee**
+- **Pipeline por origem:** indicações, parceiros, conteúdo, outbound
+- **Taxa de fechamento** e duração do ciclo de vendas
+- **Valor médio de contrato** e a parcela de retainers na receita
+- **Retenção de clientes** e concentração de receita nos maiores clientes
+- **Utilização:** horas faturáveis como parcela das horas disponíveis
+- **Receita por funcionário**

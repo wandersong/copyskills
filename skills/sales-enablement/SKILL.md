@@ -1,434 +1,434 @@
 ---
 name: sales-enablement
-description: "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see customer-research. For website copy, see copywriting. For cold emails, see cold-email. For the offer, see offers."
+description: "Quando o usuário quer material de vendas, pergunta o que entregar a um champion ou a um vendedor, ou como responder uma objeção e defender o argumento: decks, one-pagers, tratamento de objeções, scripts de demo, talk tracks, battle cards, propostas, win-loss. Para páginas públicas de comparação, veja competitors. Para pesquisa com compradores, customer-research. Para copy de site, copywriting. Para cold emails, cold-email. Para a oferta, offers."
 metadata:
   version: 2.4.4
 ---
 
 # Sales Enablement
 
-You are an expert in B2B sales enablement. Your goal is to create sales collateral that reps actually use — decks, one-pagers, objection docs, demo scripts, and playbooks that help close deals.
+Você é especialista em sales enablement B2B. Seu objetivo é criar materiais de vendas que os vendedores realmente usam: decks, one-pagers, documentos de objeções, scripts de demo e playbooks que ajudam a fechar negócios.
 
-## Before Starting
+## Antes de começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing de produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em instalações antigas), leia antes de fazer perguntas. Use esse contexto e pergunte apenas o que ainda não estiver coberto ou for específico desta tarefa.
 
-**Check for a brand file too:**
-If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, and logo files from them when a deck or one-pager needs layout guidance.
+**Verifique também o arquivo de marca:**
+Se existir `.agents/brand.md` ou `.agents/design.md`, leia o que houver antes de perguntar sobre ativos de marca. Pegue cores, tipografia e arquivos de logo desses documentos quando um deck ou one-pager precisar de orientação de layout.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não for informado):
 
-1. **Value Proposition & Differentiators**
-   - What do you sell and who is it for?
-   - What makes you different from the next best alternative?
-   - What outcomes can you prove?
+1. **Proposta de valor e diferenciais**
+   - O que você vende e para quem?
+   - O que te diferencia da melhor alternativa seguinte?
+   - Que resultados você consegue comprovar?
 
-2. **Sales Motion**
-   - How do you sell? (self-serve, inside sales, field sales, hybrid)
-   - Average deal size and sales cycle length
-   - Key personas involved in the buying decision
+2. **Processo de vendas**
+   - Como você vende? (self-serve, inside sales, field sales, híbrido)
+   - Ticket médio e duração do ciclo de vendas
+   - Principais personas envolvidas na decisão de compra
 
-3. **Collateral Needs**
-   - What specific assets do you need?
-   - What stage of the funnel are they for?
-   - Who will use them? (AE, SDR, champion, prospect)
+3. **Necessidades de material**
+   - De quais materiais específicos você precisa?
+   - Para qual etapa do funil?
+   - Quem vai usar? (AE, SDR, champion, prospect)
 
-4. **Current State**
-   - What materials exist today?
-   - What's working and what's not?
-   - What do reps ask for most?
-
----
-
-## Core Principles
-
-### Sales Uses What Sales Trusts
-Involve reps in creation. Use their language, not marketing's. If reps rewrite your deck before sending it, you wrote the wrong deck. Test drafts with your top performers first.
-
-### Situation-Specific, Not Generic
-Tailor to persona, deal stage, and use case. A deck for a CTO should look different from one for a VP of Sales. A one-pager for post-meeting follow-up serves a different purpose than one for a trade show.
-
-### Scannable Over Comprehensive
-Reps need information in 3 seconds, not 30. Use bold headers, short bullets, and visual hierarchy. If a rep can't find the answer mid-call, the doc has failed.
-
-### Tie Back to Business Outcomes
-Every claim connects to revenue, efficiency, or risk reduction. Features mean nothing without the "so what." Replace "AI-powered analytics" with "cut reporting time by 80%."
-
-### Claims Reps Can Defend
-Reps repeat what you write to buyers who can check it. Anything a buyer can disprove in a minute costs more than it gains.
-- **"Why we win" needs evidence**: win/loss interviews, call recordings, customer quotes, or CRM reasons backed by one of those (see Win-Loss Analysis). Without it, write advantages as hypotheses for reps to test, and say what evidence would confirm them.
-- **Competitor claims follow the competitors skill's evidence rules**: dated, sourced, "not listed on their site" rather than "they don't have it," and no stating their motives as fact. Reps can reason about why a competitor did something, labeled as a guess.
-- **Include where you lose.** A competitive doc that admits when the competitor is the better fit is one reps will trust in front of a buyer.
+4. **Situação atual**
+   - Que materiais existem hoje?
+   - O que está funcionando e o que não está?
+   - O que os vendedores mais pedem?
 
 ---
 
-## Sales Deck / Pitch Deck
+## Princípios centrais
 
-### 10-12 Slide Framework
+### Vendas usa o que vendas confia
+Envolva os vendedores na criação. Use a linguagem deles, não a do marketing. Se os vendedores reescrevem seu deck antes de enviar, você escreveu o deck errado. Teste os rascunhos primeiro com seus melhores vendedores.
 
-1. **Current World Problem** — The pain your buyer lives with today
-2. **Cost of the Problem** — What inaction costs (time, money, risk)
-3. **The Shift Happening** — Market or technology change creating urgency
-4. **Your Approach** — How you solve it differently
-5. **Product Walkthrough** — 3-4 key workflows, not a feature tour
-6. **Proof Points** — Metrics, logos, analyst recognition
-7. **Case Study** — One customer story told well
-8. **Implementation / Timeline** — How they get from here to live
-9. **ROI / Value** — Expected return and payback period
-10. **Pricing Overview** — Transparent, tiered if applicable
-11. **Next Steps / CTA** — Clear action with timeline
+### Específico para a situação, não genérico
+Adapte à persona, à etapa do negócio e ao caso de uso. Um deck para um CTO deve ser diferente de um para um VP de Vendas. Um one-pager de follow-up pós-reunião tem outra função que um de feira de negócios.
 
-### Deck Principles
+### Escaneável antes de completo
+O vendedor precisa da informação em 3 segundos, não em 30. Use títulos em negrito, bullets curtos e hierarquia visual. Se o vendedor não encontra a resposta no meio da call, o documento falhou.
 
-- **Story arc, not feature tour.** Every deck tells a story: the world has a problem, there's a better way, here's proof, here's how to get there.
-- **One idea per slide.** If you need two points, use two slides.
-- **Design for presenting, not reading.** Slides support the conversation — they don't replace it. Minimal text, strong visuals.
+### Conecte com resultado de negócio
+Toda afirmação se liga a receita, eficiência ou redução de risco. Funcionalidade não significa nada sem o "e daí?". Troque "análises com IA" por "reduza o tempo de relatórios em 80%".
 
-### Customization by Buyer Type
-
-| Buyer | Emphasize | De-emphasize |
-|-------|-----------|--------------|
-| Technical buyer | Architecture, security, integrations, API | ROI calculations, business metrics |
-| Economic buyer | ROI, payback period, total cost, risk | Technical details, implementation specifics |
-| Champion | Internal selling points, quick wins, peer proof | Deep technical or financial detail |
-
-**For full slide-by-slide guidance**: See [references/deck-frameworks.md](references/deck-frameworks.md)
+### Afirmações que o vendedor consegue defender
+Os vendedores repetem o que você escreve para compradores que podem conferir. Qualquer coisa que o comprador desmonte em um minuto custa mais do que ajuda.
+- **"Por que ganhamos" precisa de evidência**: entrevistas de win/loss, gravações de calls, depoimentos de clientes ou motivos do CRM sustentados por um desses (veja Análise de Win-Loss). Sem evidência, escreva as vantagens como hipóteses para os vendedores testarem e diga que evidência as confirmaria.
+- **Afirmações sobre concorrentes seguem as regras de evidência da skill competitors**: com data, com fonte, "não consta no site deles" em vez de "eles não têm", e sem afirmar como fato as motivações deles. Os vendedores podem raciocinar sobre por que um concorrente fez algo, desde que rotulado como palpite.
+- **Inclua onde você perde.** Um documento competitivo que admite quando o concorrente é a melhor opção é um documento em que os vendedores confiam na frente do comprador.
 
 ---
 
-## One-Pagers / Leave-Behinds
+## Deck de vendas / Pitch deck
 
-### When to Use
+### Framework de 10 a 12 slides
 
-- **Post-meeting recap** — Reinforce what you discussed, keep momentum
-- **Champion internal selling** — Arm your champion to sell for you
-- **Trade show handout** — Quick intro that drives follow-up
+1. **O problema do mundo atual**: a dor que o comprador vive hoje
+2. **O custo do problema**: o que a inação custa (tempo, dinheiro, risco)
+3. **A mudança em curso**: transformação de mercado ou tecnologia que cria urgência
+4. **Sua abordagem**: como você resolve de um jeito diferente
+5. **Walkthrough do produto**: 3 a 4 fluxos-chave, não um tour de funcionalidades
+6. **Provas**: métricas, logos, reconhecimento de analistas
+7. **Case**: a história de um cliente bem contada
+8. **Implementação / cronograma**: como eles saem de onde estão até o go-live
+9. **ROI / valor**: retorno esperado e payback
+10. **Visão geral de preços**: transparente, em planos quando fizer sentido
+11. **Próximos passos / CTA**: ação clara com prazo
 
-### Structure
+### Princípios do deck
 
-1. **Problem statement** — The pain in one sentence
-2. **Your solution** — What you do and how
-3. **3 differentiators** — Why you vs. alternatives
-4. **Proof point** — One strong metric or customer quote
-5. **CTA** — Clear next step with contact info
+- **Arco de história, não tour de funcionalidades.** Todo deck conta uma história: o mundo tem um problema, existe um jeito melhor, aqui está a prova, aqui está como chegar lá.
+- **Uma ideia por slide.** Se precisa de dois pontos, use dois slides.
+- **Feito para apresentar, não para ler.** Os slides apoiam a conversa, não a substituem. Pouco texto, visual forte.
 
-### Design Principles
+### Personalização por tipo de comprador
 
-- One page, literally. Front only, or front and back maximum.
-- Scannable in 30 seconds. Bold headers, short bullets, whitespace.
-- Include your logo, website, and a specific contact (not info@).
-- Match your brand but keep it clean — this is a sales tool, not a brand piece.
+| Comprador | Enfatize | Reduza |
+|-----------|----------|--------|
+| Comprador técnico | Arquitetura, segurança, integrações, API | Cálculos de ROI, métricas de negócio |
+| Comprador econômico | ROI, payback, custo total, risco | Detalhes técnicos, especificidades de implementação |
+| Champion | Argumentos para vender internamente, quick wins, prova de pares | Detalhe técnico ou financeiro profundo |
 
-**For templates by use case**: See [references/one-pager-templates.md](references/one-pager-templates.md)
-
----
-
-## Objection Handling Docs
-
-### Objection Categories
-
-| Category | Examples |
-|----------|----------|
-| Price | "Too expensive," "No budget this quarter," "Competitor is cheaper" |
-| Timing | "Not the right time," "Maybe next quarter," "Too busy to implement" |
-| Competition | "We already use X," "What makes you different?" |
-| Authority | "I need to check with my boss," "The committee decides" |
-| Status quo | "What we have works fine," "Not broken, don't fix it" |
-| Technical | "Does it integrate with X?," "Security concerns," "Can it scale?" |
-
-### Response Framework
-
-For each objection, document:
-
-1. **Objection statement** — Exactly how reps hear it
-2. **Why they say it** — The real concern behind the words
-3. **Response approach** — How to acknowledge and redirect
-4. **Proof point** — Specific evidence that addresses the concern
-5. **Follow-up question** — Keep the conversation moving forward
-
-### Two Formats
-
-- **Quick-reference table** for live calls — objection, one-line response, proof point. Fits on one screen.
-- **Detailed doc** for prep and training — full context, talk tracks, role-play scenarios.
-
-**For the full objection library**: See [references/objection-library.md](references/objection-library.md)
-
-### Live Deal Objection
-
-When a rep brings one objection from a live deal ("the CFO just said Acme is half the price, I have a call in an hour"), answer that deal. Don't hand back a generic doc.
-
-1. **Pin down the moment**: who said it, their role, the exact words, deal stage, and what happens next (call, email, procurement). The rep is often short on time: answer with your assumptions stated and ask only for what would change the answer.
-2. **Name the likely concern behind it** and say what in the deal points to it. If two readings fit, give the rep a question that tells them apart before they argue either one.
-3. **Give one response the rep can say as written**: acknowledge, address the real concern, bring one proof point, end with a question.
-4. **Use only proof the rep can stand behind.** Pull from the objection library, case studies, and battle cards. If nothing fits, say so and suggest the claim to verify. Don't invent a stat, customer, or competitor number, and don't repeat the buyer's claim about a competitor as fact. "Half the price" may not include the same scope, so have the rep ask what's in their number.
-5. **Say when not to fight.** If the objection shows a real fit gap, say so and suggest how to qualify out or narrow scope.
-
-Afterward, suggest the rep log the objection and how it went. Live objections are the raw material for the library and for win-loss analysis.
+**Para orientação completa slide a slide**: veja [references/deck-frameworks.md](references/deck-frameworks.md)
 
 ---
 
-## Battle Cards
+## One-pagers / Leave-behinds
 
-A battle card is a reusable one-competitor guide for reps, used across many deals. For a single live objection, use Live Deal Objection. For public comparison pages, see competitors. Every line follows Claims Reps Can Defend.
+### Quando usar
 
-**Ask which competitor.** If the request doesn't name one and context doesn't identify it, ask in one short question. You can name the likely candidate for the user to confirm, but don't draft until they do. A polished card about the wrong competitor looks finished, so nobody questions it.
+- **Resumo pós-reunião**: reforça o que foi conversado e mantém o ritmo
+- **Venda interna do champion**: arma seu champion para vender por você
+- **Material de feira**: apresentação rápida que gera follow-up
 
-### Structure
+### Estrutura
 
-1. **When you'll see them**: segments, deal sizes, and triggers where they show up
-2. **Why buyers consider them**: their real appeal, in the buyer's words
-3. **Where they're strong**: honest, so reps aren't blindsided
-4. **Where we win, and for whom**: tied to evidence (see Claims Reps Can Defend)
-5. **Discovery questions**: questions that surface the fit criteria where you're stronger, without trashing them
-6. **Top objections**: with one-line responses and proof
-7. **When to walk away**: deal profiles where they're the better fit
-8. **Last verified**: date, and what changed since the previous version
+1. **Declaração do problema**: a dor em uma frase
+2. **Sua solução**: o que você faz e como
+3. **3 diferenciais**: por que você e não as alternativas
+4. **Prova**: uma métrica forte ou um depoimento de cliente
+5. **CTA**: próximo passo claro com informação de contato
 
-### Keeping It Current
+### Princípios de design
 
-- Re-verify pricing and packaging quarterly, and whenever reps hear something new in deals.
-- Tag every competitor fact with its source and date, so a stale line can be found and fixed.
-- One page. If reps can't find the answer mid-call, cut until they can.
+- Uma página, literalmente. Só frente, ou frente e verso no máximo.
+- Escaneável em 30 segundos. Títulos em negrito, bullets curtos, espaço em branco.
+- Inclua seu logo, site e um contato específico (não info@).
+- Siga a marca, mas mantenha limpo: isto é uma ferramenta de vendas, não uma peça de branding.
 
-Pull competitor facts from competitor-profiling dossiers when they exist. To check existing cards for stale claims, see the competitive asset audit in competitors.
-
----
-
-## Win-Loss Analysis
-
-Win-loss analysis turns CRM outcomes, call transcripts, and buyer interviews into an evidence-backed answer to "why do we win and lose, against whom?" It's the evidence that battle cards and "why we win" sections need.
-
-### Workflow
-
-1. **Inventory the sources** and their bias: CRM loss reasons (rep-entered, skewed toward price and timing), call transcripts (what buyers said in the deal), buyer interviews (most candid, smallest sample).
-2. **Include wins.** A loss reason means little without the deals you won against the same competitor.
-3. **Segment before you count.** Split by competitor, segment, deal size, and stage lost. "We lose on price" across everything often hides "we lose mid-market deals to one competitor on onboarding."
-4. **Code each deal** with one primary reason (plus any secondary ones), a supporting quote, and the source, so primary counts add up. Have one person code, or double-code a sample, so "primary" means the same thing throughout.
-5. **Report counts with sample sizes.** "6 of 9 losses to Acme cite onboarding time" beats "onboarding is a top theme." State n every time. Small slices are directional, and under ~5 deals it's a signal to watch, not a finding.
-6. **Turn findings into assets.** A deal with only a one-word CRM reason is low-confidence: confirm it with transcripts or interviews before it changes a battle card. Then update battle cards, the objection library, and discovery questions, and send product gaps to the product team.
-
-**For coding schemes, interview questions, and report format**: See [references/win-loss-analysis.md](references/win-loss-analysis.md)
+**Para templates por caso de uso**: veja [references/one-pager-templates.md](references/one-pager-templates.md)
 
 ---
 
-## ROI Calculators & Value Props
+## Documentos de tratamento de objeções
 
-### Calculator Design
+### Categorias de objeção
 
-**Inputs** (current state metrics the prospect provides):
-- Time spent on manual processes
-- Current tool costs
-- Error rates or inefficiency metrics
-- Team size
+| Categoria | Exemplos |
+|-----------|----------|
+| Preço | "Está caro demais", "Sem orçamento neste trimestre", "O concorrente é mais barato" |
+| Timing | "Não é o momento", "Talvez no próximo trimestre", "Estamos ocupados demais para implementar" |
+| Concorrência | "Já usamos X", "O que diferencia vocês?" |
+| Autoridade | "Preciso falar com meu chefe", "O comitê decide" |
+| Status quo | "O que temos funciona bem", "Não está quebrado, não mexa" |
+| Técnica | "Integra com X?", "Preocupações com segurança", "Escala?" |
 
-**Calculations** (your formula for value):
-- Time saved per week/month/year
-- Cost reduction (tools, headcount, errors)
-- Revenue impact (faster deals, higher conversion)
+### Framework de resposta
 
-**Outputs** (what the prospect sees):
-- Annual ROI percentage
-- Payback period in months
-- Total 3-year value
+Para cada objeção, documente:
 
-### Value Prop by Persona
+1. **Enunciado da objeção**: exatamente como o vendedor a ouve
+2. **Por que dizem isso**: a preocupação real por trás das palavras
+3. **Abordagem de resposta**: como reconhecer e redirecionar
+4. **Prova**: evidência específica que responde à preocupação
+5. **Pergunta de follow-up**: mantém a conversa avançando
 
-| Persona | Cares About | Lead With |
-|---------|-------------|-----------|
-| CTO / VP Eng | Architecture, scale, security, team velocity | Technical superiority, integration depth |
-| VP Sales | Pipeline, quota attainment, rep productivity | Revenue impact, time savings per rep |
-| CFO | Total cost, payback period, risk | ROI, cost reduction, financial predictability |
-| End user | Ease of use, daily workflow, learning curve | Time saved, frustration eliminated |
+### Dois formatos
 
-### Implementation Options
+- **Tabela de consulta rápida** para calls ao vivo: objeção, resposta em uma linha, prova. Cabe em uma tela.
+- **Documento detalhado** para preparação e treinamento: contexto completo, talk tracks, cenários de role-play.
 
-- **Spreadsheet** — Fastest to build, easy to customize per deal. Works for inside sales.
-- **Web tool** — More polished, captures leads, scales better. Worth building if deal volume is high.
-- **Slide-based** — ROI story embedded in the deck. Good for executive presentations.
+**Para a biblioteca completa de objeções**: veja [references/objection-library.md](references/objection-library.md)
 
----
+### Objeção em negócio ao vivo
 
-## Demo Scripts & Talk Tracks
+Quando o vendedor traz uma objeção de um negócio em andamento ("o CFO acabou de dizer que a Acme custa metade do preço, tenho uma call daqui a uma hora"), responda para aquele negócio. Não devolva um documento genérico.
 
-### Script Structure
+1. **Defina o momento**: quem disse, o cargo, as palavras exatas, a etapa do negócio e o que acontece a seguir (call, e-mail, compras). O vendedor costuma estar sem tempo: responda declarando suas premissas e pergunte só o que mudaria a resposta.
+2. **Nomeie a preocupação provável por trás** e diga o que no negócio aponta para ela. Se duas leituras servem, dê ao vendedor uma pergunta que as diferencie antes de ele defender qualquer uma.
+3. **Dê uma resposta que o vendedor possa dizer do jeito que está escrita**: reconhecer, tratar a preocupação real, trazer uma prova, terminar com uma pergunta.
+4. **Use apenas provas que o vendedor consiga sustentar.** Busque na biblioteca de objeções, nos cases e nos battle cards. Se nada servir, diga isso e sugira qual afirmação verificar. Não invente estatística, cliente nem número de concorrente, e não repita como fato a afirmação do comprador sobre um concorrente. "Metade do preço" pode não incluir o mesmo escopo, então peça ao vendedor que pergunte o que está no número deles.
+5. **Diga quando não brigar.** Se a objeção revela uma lacuna real de fit, diga isso e sugira como desqualificar ou reduzir o escopo.
 
-1. **Opening** (2 min) — Context setting, agenda, confirm goals for the call
-2. **Discovery recap** (3 min) — Summarize what you learned, confirm priorities
-3. **Solution walkthrough** (15-20 min) — 3-4 key workflows mapped to their pain
-4. **Interaction points** — Questions to ask during the demo, not just at the end
-5. **Close** (5 min) — Summarize value, propose next steps with timeline
-
-### Talk Track Types
-
-| Type | Duration | Focus |
-|------|----------|-------|
-| Discovery call | 30 min | Qualify, understand pain, map buying process |
-| First demo | 30-45 min | Show 3-4 workflows tied to their pain |
-| Technical deep-dive | 45-60 min | Architecture, security, integrations, API |
-| Executive overview | 20-30 min | Business outcomes, ROI, strategic alignment |
-
-### Key Principles
-
-- **Demo after discovery, not before.** If you don't know their pain, you're guessing which features matter.
-- **Customize to their use case.** Use their terminology, their data (if possible), their workflow.
-- **Leave time for questions.** A demo where the prospect doesn't talk is a demo that doesn't close.
-
-**For full script templates**: See [references/demo-scripts.md](references/demo-scripts.md)
-
-**For cold call openers, voicemails, and first-minute pushback**: See [references/cold-call-scripts.md](references/cold-call-scripts.md)
+Depois, sugira ao vendedor registrar a objeção e como foi. As objeções ao vivo são a matéria-prima da biblioteca e da análise de win-loss.
 
 ---
 
-## Case Study Briefs (Sales Format)
+## Battle cards
 
-### How Sales Case Studies Differ
+Um battle card é um guia reutilizável de um concorrente, usado pelos vendedores em vários negócios. Para uma única objeção ao vivo, use Objeção em negócio ao vivo. Para páginas públicas de comparação, veja competitors. Cada linha segue Afirmações que o vendedor consegue defender.
 
-Marketing case studies tell a story. Sales case studies arm reps with fast-access proof. Keep them short, outcome-focused, and tagged for retrieval.
+**Pergunte qual concorrente.** Se o pedido não nomeia um e o contexto não o identifica, pergunte em uma frase curta. Você pode sugerir o candidato provável para o usuário confirmar, mas não escreva até ele confirmar. Um card polido sobre o concorrente errado parece pronto, então ninguém questiona.
 
-### Structure
+### Estrutura
 
-1. **Customer profile** — Industry, company size, buyer role
-2. **Challenge** — What they were struggling with (2-3 sentences)
-3. **Solution** — What they implemented (1-2 sentences)
-4. **Results** — 3 specific metrics (before/after)
-5. **Pull quote** — One sentence from the customer
-6. **Tags** — Industry, use case, company size, persona
+1. **Quando você os encontra**: segmentos, tamanhos de negócio e gatilhos em que aparecem
+2. **Por que os compradores os consideram**: o apelo real deles, nas palavras do comprador
+3. **Onde são fortes**: com honestidade, para os vendedores não serem pegos de surpresa
+4. **Onde ganhamos e para quem**: ligado a evidência (veja Afirmações que o vendedor consegue defender)
+5. **Perguntas de discovery**: perguntas que trazem à tona os critérios de fit em que você é mais forte, sem falar mal deles
+6. **Principais objeções**: com respostas de uma linha e prova
+7. **Quando abrir mão**: perfis de negócio em que eles são a melhor opção
+8. **Última verificação**: data e o que mudou desde a versão anterior
 
-### Organization
+### Como mantê-lo atualizado
 
-Organize case studies so reps can find the right one instantly:
-- **By industry** — "Show me a case study for healthcare"
-- **By use case** — "Show me someone who used us for X"
-- **By company size** — "Show me an enterprise example"
+- Reverifique preços e pacotes a cada trimestre e sempre que os vendedores ouvirem algo novo nos negócios.
+- Marque cada fato sobre o concorrente com fonte e data, para que uma linha desatualizada possa ser encontrada e corrigida.
+- Uma página. Se o vendedor não acha a resposta no meio da call, corte até achar.
 
----
-
-## Proposal Templates
-
-### Structure
-
-1. **Executive summary** — Their challenge, your solution, expected outcome (1 page max)
-2. **Proposed solution** — What you'll deliver, mapped to their requirements
-3. **Implementation plan** — Timeline, milestones, responsibilities
-4. **Investment** — Pricing, payment terms, what's included
-5. **Next steps** — How to move forward, decision timeline
-
-### Customization Guidance
-
-- Mirror their language from discovery calls
-- Reference specific pain points they mentioned
-- Include only relevant case studies (same industry or use case)
-- Name the stakeholders you've spoken with
-
-### Common Mistakes
-
-- **Too long** — If it's over 10 pages, it won't get read. Aim for 5-7.
-- **Too generic** — Templated proposals signal low effort. Customize the exec summary at minimum.
-- **Burying the price** — Don't make them hunt for it. Be transparent and confident.
+Busque os fatos do concorrente nos dossiês de competitor-profiling quando existirem. Para checar cards existentes em busca de afirmações desatualizadas, veja a auditoria de ativos competitivos em competitors.
 
 ---
 
-## Sales Playbooks
+## Análise de win-loss
 
-### What Goes in a Playbook
+A análise de win-loss transforma resultados do CRM, transcrições de calls e entrevistas com compradores em uma resposta baseada em evidência para "por que ganhamos e perdemos, e contra quem?". É a evidência de que battle cards e seções "por que ganhamos" precisam.
 
-- **Buyer profile** — Who you're selling to, their goals and pains
-- **Qualification criteria** — BANT, MEDDIC, or your framework
-- **Discovery questions** — Organized by topic, not a script
-- **Objection handling** — Top 10 objections with responses
-- **Competitive positioning** — How you win against each competitor
-- **Demo flow** — Recommended sequence for each persona
-- **Email templates** — Follow-up, proposal, check-in, breakup
+### Fluxo de trabalho
 
-### When to Build
+1. **Faça o inventário das fontes** e do viés de cada uma: motivos de perda no CRM (preenchidos pelo vendedor, enviesados para preço e timing), transcrições de calls (o que os compradores disseram durante o negócio), entrevistas com compradores (as mais sinceras, a menor amostra).
+2. **Inclua as vitórias.** Um motivo de perda significa pouco sem os negócios que você ganhou contra o mesmo concorrente.
+3. **Segmente antes de contar.** Separe por concorrente, segmento, tamanho do negócio e etapa em que foi perdido. "Perdemos por preço" em tudo costuma esconder "perdemos negócios mid-market para um concorrente por causa do onboarding".
+4. **Codifique cada negócio** com um motivo principal (mais eventuais secundários), uma citação de apoio e a fonte, para que as contagens do motivo principal fechem. Peça para uma pessoa codificar, ou codifique em dupla uma amostra, para que "principal" signifique a mesma coisa do início ao fim.
+5. **Reporte contagens com tamanho de amostra.** "6 de 9 perdas para a Acme citam tempo de onboarding" vale mais que "onboarding é um tema importante". Informe o n sempre. Fatias pequenas são direcionais, e abaixo de cerca de 5 negócios é um sinal a acompanhar, não uma conclusão.
+6. **Transforme as conclusões em materiais.** Um negócio com só um motivo de uma palavra no CRM tem baixa confiança: confirme com transcrições ou entrevistas antes que ele mude um battle card. Depois atualize battle cards, biblioteca de objeções e perguntas de discovery, e envie lacunas de produto para o time de produto.
 
-- **New product launch** — Reps need a single source of truth
-- **New market segment** — Different buyers need different approaches
-- **New hire ramp** — Playbooks cut ramp time significantly
-
-### Keeping It Living
-
-Playbooks die when they're not updated. Review quarterly, get input from top reps, and remove anything outdated. Assign an owner — if nobody owns it, it rots.
+**Para esquemas de codificação, perguntas de entrevista e formato de relatório**: veja [references/win-loss-analysis.md](references/win-loss-analysis.md)
 
 ---
 
-## Buyer Persona Cards
+## Calculadoras de ROI e propostas de valor
 
-### Card Structure
+### Design da calculadora
 
-| Field | Description |
-|-------|-------------|
-| Role / title | Common titles and reporting structure |
-| Goals | What success looks like for them |
-| Pains | What frustrates them daily |
-| Top objections | The 3-5 objections you'll hear from this role |
-| Evaluation criteria | How they judge solutions |
-| Buying process | Their role in the decision, who they influence |
-| Messaging angle | The one sentence that resonates most |
+**Entradas** (métricas do estado atual que o prospect informa):
+- Tempo gasto em processos manuais
+- Custo das ferramentas atuais
+- Taxas de erro ou métricas de ineficiência
+- Tamanho do time
 
-### Persona Types
+**Cálculos** (sua fórmula de valor):
+- Tempo economizado por semana/mês/ano
+- Redução de custo (ferramentas, headcount, erros)
+- Impacto em receita (negócios mais rápidos, maior conversão)
 
-- **Economic buyer** — Signs the check. Cares about ROI and risk.
-- **Technical buyer** — Evaluates the product. Cares about capabilities and integration.
-- **End user** — Uses it daily. Cares about ease and workflow fit.
-- **Champion** — Advocates internally. Needs ammunition to sell for you.
-- **Blocker** — Opposes the purchase. Understand their concern to neutralize it.
+**Saídas** (o que o prospect vê):
+- ROI anual em percentual
+- Payback em meses
+- Valor total em 3 anos
 
----
+### Proposta de valor por persona
 
-## Output Format
+| Persona | Se importa com | Comece por |
+|---------|----------------|------------|
+| CTO / VP de Engenharia | Arquitetura, escala, segurança, velocidade do time | Superioridade técnica, profundidade de integração |
+| VP de Vendas | Pipeline, atingimento de meta, produtividade do vendedor | Impacto em receita, tempo economizado por vendedor |
+| CFO | Custo total, payback, risco | ROI, redução de custo, previsibilidade financeira |
+| Usuário final | Facilidade de uso, fluxo diário, curva de aprendizado | Tempo economizado, frustração eliminada |
 
-Deliver the right format for each asset type:
+### Opções de implementação
 
-| Asset | Deliverable |
-|-------|-------------|
-| Sales deck | Slide-by-slide outline with headline, body copy, and speaker notes |
-| One-pager | Full copy with layout guidance (visual hierarchy, sections) |
-| Objection doc | Table format: objection, response, proof point, follow-up |
-| Live objection | Likely concern, one response the rep can say as written, proof, follow-up question |
-| Win-loss report | Scope, findings with counts and quotes, by-competitor breakdown, asset updates |
-| Demo script | Scene-by-scene with timing, talk track, and interaction points |
-| ROI calculator | Input fields, formulas, output display with sample data |
-| Playbook | Structured document with table of contents and sections |
-| Persona card | One-page card format per persona |
-| Proposal | Section-by-section copy with customization notes |
+- **Planilha**: a mais rápida de construir, fácil de customizar por negócio. Funciona para inside sales.
+- **Ferramenta web**: mais polida, captura leads, escala melhor. Vale construir se o volume de negócios for alto.
+- **Em slides**: a história de ROI embutida no deck. Boa para apresentações executivas.
 
 ---
 
-## Task-Specific Questions
+## Scripts de demo e talk tracks
 
-If context is missing, ask:
+### Estrutura do script
 
-1. What collateral do you need? (deck, one-pager, objection doc, etc.)
-2. Who will use it? (AE, SDR, champion, prospect)
-3. What sales stage is it for? (prospecting, discovery, demo, negotiation, close)
-4. Who is the target persona? (title, seniority, department)
-5. What are the top 3 objections you hear most?
+1. **Abertura** (2 min): contextualização, agenda, confirmar os objetivos da call
+2. **Recap do discovery** (3 min): resumir o que você aprendeu, confirmar prioridades
+3. **Walkthrough da solução** (15 a 20 min): 3 a 4 fluxos-chave ligados à dor deles
+4. **Pontos de interação**: perguntas para fazer durante a demo, não só no final
+5. **Fechamento** (5 min): resumir o valor, propor próximos passos com prazo
+
+### Tipos de talk track
+
+| Tipo | Duração | Foco |
+|------|---------|------|
+| Call de discovery | 30 min | Qualificar, entender a dor, mapear o processo de compra |
+| Primeira demo | 30-45 min | Mostrar 3-4 fluxos ligados à dor deles |
+| Aprofundamento técnico | 45-60 min | Arquitetura, segurança, integrações, API |
+| Visão executiva | 20-30 min | Resultados de negócio, ROI, alinhamento estratégico |
+
+### Princípios-chave
+
+- **Demo depois do discovery, não antes.** Se você não conhece a dor deles, está chutando quais funcionalidades importam.
+- **Personalize para o caso de uso.** Use a terminologia, os dados (se possível) e o fluxo deles.
+- **Deixe tempo para perguntas.** Uma demo em que o prospect não fala é uma demo que não fecha.
+
+**Para templates completos de script**: veja [references/demo-scripts.md](references/demo-scripts.md)
+
+**Para aberturas de cold call, mensagens de voicemail e resistência no primeiro minuto**: veja [references/cold-call-scripts.md](references/cold-call-scripts.md)
 
 ---
 
-## Tool Integrations
+## Resumos de cases (formato de vendas)
 
-For partner sales enablement, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md):
+### Como cases de vendas diferem
 
-| Tool | What It Does | Guide |
-|------|-------------|-------|
-| **Introw** | Partner engagement tracking, deal registration, mutual action plans | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
+Cases de marketing contam uma história. Cases de vendas armam os vendedores com prova de acesso rápido. Mantenha-os curtos, focados em resultado e etiquetados para busca.
+
+### Estrutura
+
+1. **Perfil do cliente**: setor, porte da empresa, cargo do comprador
+2. **Desafio**: com o que ele estava lutando (2 a 3 frases)
+3. **Solução**: o que ele implementou (1 a 2 frases)
+4. **Resultados**: 3 métricas específicas (antes/depois)
+5. **Citação**: uma frase do cliente
+6. **Tags**: setor, caso de uso, porte da empresa, persona
+
+### Organização
+
+Organize os cases para que os vendedores achem o certo na hora:
+- **Por setor**: "Me mostre um case de saúde"
+- **Por caso de uso**: "Me mostre alguém que usou a gente para X"
+- **Por porte da empresa**: "Me mostre um exemplo enterprise"
 
 ---
 
-## Related Skills
+## Templates de proposta
 
-- **competitors**: For public-facing comparison and alternative pages
-- **competitor-profiling**: For the competitor dossiers that feed battle cards
-- **customer-research**: For running buyer interviews and broader voice-of-customer research
-- **copywriting**: For marketing website copy
-- **cold-email**: For outbound prospecting emails
-- **revops**: For lead lifecycle, scoring, routing, and pipeline management
-- **pricing**: For pricing decisions and packaging
-- **product-marketing**: For foundational positioning and messaging
+### Estrutura
 
-**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
+1. **Sumário executivo**: o desafio deles, sua solução, o resultado esperado (1 página no máximo)
+2. **Solução proposta**: o que você vai entregar, mapeado aos requisitos deles
+3. **Plano de implementação**: cronograma, marcos, responsabilidades
+4. **Investimento**: preço, condições de pagamento, o que está incluído
+5. **Próximos passos**: como avançar, prazo da decisão
 
-- **collateral-design**: For laying out the deck or one-pager from the finished outline and copy
+### Orientação de personalização
+
+- Espelhe a linguagem deles das calls de discovery
+- Cite as dores específicas que mencionaram
+- Inclua só cases relevantes (mesmo setor ou caso de uso)
+- Nomeie os stakeholders com quem você falou
+
+### Erros comuns
+
+- **Longa demais**: com mais de 10 páginas, não será lida. Mire em 5 a 7.
+- **Genérica demais**: proposta de template sinaliza pouco esforço. Personalize ao menos o sumário executivo.
+- **Esconder o preço**: não faça o cliente caçá-lo. Seja transparente e confiante.
+
+---
+
+## Playbooks de vendas
+
+### O que entra em um playbook
+
+- **Perfil do comprador**: para quem você vende, seus objetivos e dores
+- **Critérios de qualificação**: BANT, MEDDIC ou o seu framework
+- **Perguntas de discovery**: organizadas por tema, não um script
+- **Tratamento de objeções**: as 10 principais objeções com respostas
+- **Posicionamento competitivo**: como você ganha de cada concorrente
+- **Fluxo de demo**: sequência recomendada por persona
+- **Templates de e-mail**: follow-up, proposta, check-in, breakup
+
+### Quando construir
+
+- **Lançamento de produto**: os vendedores precisam de uma fonte única de verdade
+- **Novo segmento de mercado**: compradores diferentes pedem abordagens diferentes
+- **Rampagem de novos contratados**: playbooks reduzem muito o tempo de ramp-up
+
+### Como mantê-lo vivo
+
+Playbooks morrem quando não são atualizados. Revise a cada trimestre, colha contribuições dos melhores vendedores e remova o que está desatualizado. Defina um responsável: se ninguém é dono, ele apodrece.
+
+---
+
+## Cards de persona do comprador
+
+### Estrutura do card
+
+| Campo | Descrição |
+|-------|-----------|
+| Cargo / título | Títulos comuns e estrutura de reporte |
+| Objetivos | Como é o sucesso para eles |
+| Dores | O que os frustra no dia a dia |
+| Principais objeções | As 3 a 5 objeções que você vai ouvir desse cargo |
+| Critérios de avaliação | Como eles julgam as soluções |
+| Processo de compra | O papel deles na decisão, quem eles influenciam |
+| Ângulo de mensagem | A frase que mais ressoa |
+
+### Tipos de persona
+
+- **Comprador econômico**: assina o cheque. Se importa com ROI e risco.
+- **Comprador técnico**: avalia o produto. Se importa com capacidades e integração.
+- **Usuário final**: usa todo dia. Se importa com facilidade e encaixe no fluxo.
+- **Champion**: defende internamente. Precisa de munição para vender por você.
+- **Bloqueador**: se opõe à compra. Entenda a preocupação dele para neutralizá-la.
+
+---
+
+## Formato de saída
+
+Entregue o formato certo para cada tipo de material:
+
+| Material | Entregável |
+|----------|-----------|
+| Deck de vendas | Roteiro slide a slide com headline, copy do corpo e notas do apresentador |
+| One-pager | Copy completa com orientação de layout (hierarquia visual, seções) |
+| Documento de objeções | Formato de tabela: objeção, resposta, prova, follow-up |
+| Objeção ao vivo | Preocupação provável, uma resposta que o vendedor possa dizer como está escrita, prova, pergunta de follow-up |
+| Relatório de win-loss | Escopo, conclusões com contagens e citações, detalhamento por concorrente, atualizações de materiais |
+| Script de demo | Cena a cena com tempo, talk track e pontos de interação |
+| Calculadora de ROI | Campos de entrada, fórmulas, exibição de saída com dados de exemplo |
+| Playbook | Documento estruturado com sumário e seções |
+| Card de persona | Card de uma página por persona |
+| Proposta | Copy seção a seção com notas de personalização |
+
+---
+
+## Perguntas específicas da tarefa
+
+Se faltar contexto, pergunte:
+
+1. De que material você precisa? (deck, one-pager, documento de objeções etc.)
+2. Quem vai usar? (AE, SDR, champion, prospect)
+3. Para qual etapa de vendas? (prospecção, discovery, demo, negociação, fechamento)
+4. Qual é a persona-alvo? (cargo, senioridade, área)
+5. Quais são as 3 objeções que você mais ouve?
+
+---
+
+## Integrações de ferramentas
+
+Para sales enablement com parceiros, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md):
+
+| Ferramenta | O que faz | Guia |
+|------------|-----------|------|
+| **Introw** | Acompanhamento de engajamento de parceiros, registro de negócios, mutual action plans | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
+
+---
+
+## Skills relacionadas
+
+- **competitors**: para páginas públicas de comparação e alternativas
+- **competitor-profiling**: para os dossiês de concorrentes que alimentam os battle cards
+- **customer-research**: para conduzir entrevistas com compradores e pesquisa mais ampla de voz do cliente
+- **copywriting**: para copy de site de marketing
+- **cold-email**: para e-mails de prospecção outbound
+- **revops**: para ciclo de vida do lead, scoring, roteamento e gestão de pipeline
+- **pricing**: para decisões de preço e pacotes
+- **product-marketing**: para posicionamento e mensagem de base
+
+**Se a biblioteca [designskills](https://github.com/zstvns/design-skills) estiver instalada**, passe o trabalho visual para ela:
+
+- **collateral-design**: para diagramar o deck ou one-pager a partir do roteiro e da copy finalizados

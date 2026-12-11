@@ -1,384 +1,384 @@
-# Client Types — Variations by Business Model
+# Tipos de Cliente — Variações por modelo de negócio
 
-The 13-section plan structure stays consistent across client types. What changes is the **content emphasis** within each section. This doc names the dominant patterns by client archetype.
+A estrutura do plano em 13 seções é a mesma para todos os tipos de cliente. O que muda é a **ênfase do conteúdo** dentro de cada seção. Este documento nomeia os padrões dominantes por arquétipo de cliente.
 
-## Contents
-- [Archetype 1: B2B SaaS](#archetype-1--b2b-saas)
-- [Archetype 2: D2C Consumer App (Subscription)](#archetype-2--d2c-consumer-app-subscription)
-- [Archetype 3: Hybrid Hardware + Software](#archetype-3--hybrid-hardware--software)
-- [Archetype 4: Marketplace](#archetype-4--marketplace)
-- [Archetype 5: Developer Tool / Open Source](#archetype-5--developer-tool--open-source)
-- [Archetype 6: Deep-Tech / Scientific / Clinical](#archetype-6--deep-tech--scientific--clinical)
-- [Archetype 7: Commerce / DTC (non-subscription)](#archetype-7--commerce--dtc-non-subscription)
-- [How to use this doc when drafting a plan](#how-to-use-this-doc-when-drafting-a-plan)
-- [When the client doesn't fit cleanly](#when-the-client-doesnt-fit-cleanly)
+## Conteúdo
+- [Arquétipo 1: SaaS B2B](#arquétipo-1--saas-b2b)
+- [Arquétipo 2: App de consumo D2C (assinatura)](#arquétipo-2--app-de-consumo-d2c-assinatura)
+- [Arquétipo 3: Híbrido hardware + software](#arquétipo-3--híbrido-hardware--software)
+- [Arquétipo 4: Marketplace](#arquétipo-4--marketplace)
+- [Arquétipo 5: Ferramenta para desenvolvedores / Open source](#arquétipo-5--ferramenta-para-desenvolvedores--open-source)
+- [Arquétipo 6: Deep tech / Científico / Clínico](#arquétipo-6--deep-tech--científico--clínico)
+- [Arquétipo 7: Comércio / DTC (sem assinatura)](#arquétipo-7--comércio--dtc-sem-assinatura)
+- [Como usar este documento ao redigir um plano](#como-usar-este-documento-ao-redigir-um-plano)
+- [Quando o cliente não se encaixa direito](#quando-o-cliente-não-se-encaixa-direito)
 
-## Archetype 1 — B2B SaaS
+## Arquétipo 1 — SaaS B2B
 
-### Core characteristics
-- Subscription revenue
-- Often higher ACV ($1K–$100K+ per year)
-- Sales-assisted or self-serve depending on tier
-- Buyer often different from user (champion vs. end-user)
+### Características centrais
+- Receita por assinatura
+- Frequentemente ACV mais alto (US$ 1 mil a mais de US$ 100 mil por ano)
+- Assistido por vendas ou self-serve, conforme o tier
+- O comprador costuma ser diferente do usuário (champion vs. usuário final)
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition heavy:**
-- SEO is the dominant top-of-funnel motion (people search for solutions)
-- Content marketing (blog, knowledge base, comparison pages) drives MQLs
-- LinkedIn for both organic founder presence and paid
-- Outbound (cold email + LinkedIn) often complements inbound
-- Events (conferences, webinars) for high-ACV products
+**Aquisição pesada:**
+- SEO é o movimento dominante de topo de funil (as pessoas buscam soluções)
+- Marketing de conteúdo (blog, base de conhecimento, páginas de comparação) gera MQLs
+- LinkedIn tanto para presença orgânica do fundador quanto para mídia paga
+- Outbound (cold email + LinkedIn) frequentemente complementa o inbound
+- Eventos (conferências, webinars) para produtos de ACV alto
 
-**Activation:**
-- Signup → trial → first key action (PLG products)
-- Trial → demo → POC (sales-led products)
-- Empty states matter — guide users to first value action
+**Ativação:**
+- Cadastro → trial → primeira ação-chave (produtos PLG)
+- Trial → demo → POC (produtos liderados por vendas)
+- Empty states importam — guie os usuários até a ação de primeiro valor
 
-**Retention:**
-- Product engagement metrics (DAU, feature adoption)
-- Customer success motion (CSM team for higher ACV)
-- Lifecycle emails focused on feature discovery, value moments
+**Retenção:**
+- Métricas de engajamento no produto (DAU, adoção de funcionalidades)
+- Movimento de customer success (time de CSM para ACV mais alto)
+- E-mails de lifecycle focados em descoberta de funcionalidades e momentos de valor
 
 **Referral:**
-- Customer advocacy programs
-- Partner / integration co-marketing
-- G2 / Capterra reviews
-- Champion-to-buyer expansion
+- Programas de advocacy de clientes
+- Co-marketing com parceiros / integrações
+- Avaliações no G2 / Capterra
+- Expansão do champion para o comprador
 
-**Revenue:**
-- Expansion / NRR is often the biggest growth lever
-- Tier upgrades, seat expansion, usage-based add-ons
+**Receita:**
+- Expansão / NRR costuma ser a maior alavanca de crescimento
+- Upgrades de tier, expansão de assentos, add-ons baseados em uso
 
-### Skills emphasis
+### Ênfase em skills
 - `cold-email`, `programmatic-seo`, `competitors`, `seo-audit`, `ai-seo`
-- `ads` weighted toward LinkedIn + Google
-- `emails` for trial nurture + lifecycle
-- `pricing` for tier optimization
+- `ads` com peso em LinkedIn + Google
+- `emails` para nutrição de trial + lifecycle
+- `pricing` para otimização de tiers
 
-### Tier-1 budget priority
-- SEO + content > everything else
-- Founder-led LinkedIn channel
-- Customer.io / Mailchimp for nurture
-- HARO + investor backchannel for PR
+### Prioridade de orçamento no Tier 1
+- SEO + conteúdo > todo o resto
+- Canal de LinkedIn liderado pelo fundador
+- Customer.io / Mailchimp para nutrição
+- HARO + canal de bastidores com investidores para PR
 
 ---
 
-## Archetype 2 — D2C Consumer App (Subscription)
+## Arquétipo 2 — App de consumo D2C (assinatura)
 
-### Core characteristics
-- Lower ACV ($5–$30/mo typically)
-- High volume, lower margin per user
-- App Store / Play Store as the primary acquisition surface
-- Lifecycle email + push for retention
-- Often paid-acquisition-driven once budget unlocks
+### Características centrais
+- ACV mais baixo (tipicamente US$ 5–30/mês)
+- Alto volume, margem menor por usuário
+- App Store / Play Store como principal superfície de aquisição
+- E-mail de lifecycle + push para retenção
+- Frequentemente movido por mídia paga assim que o orçamento é liberado
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition:**
-- App Store Optimization (ASO) is the highest-leverage non-site asset
-- Paid social (Meta, TikTok) often dominant once budget exists
-- Apple Search Ads for high-intent App Store traffic
-- Influencer + content creators
-- PR + endorsements
+**Aquisição:**
+- App Store Optimization (ASO) é o ativo de maior alavancagem fora do site
+- Social pago (Meta, TikTok) frequentemente domina assim que há orçamento
+- Apple Search Ads para tráfego de alta intenção na App Store
+- Influenciadores + criadores de conteúdo
+- PR + endossos
 
-**Activation:**
-- Onboarding is the dominant activation surface
-- Time-to-value must be minutes, not hours
-- Paywall structure + trial length critical
+**Ativação:**
+- O onboarding é a superfície de ativação dominante
+- O time-to-value precisa ser de minutos, não de horas
+- Estrutura do paywall + duração do trial são críticas
 
-**Retention:**
-- Lifecycle email + push
-- In-app reminders (carefully — overuse = churn)
-- Subscription preference center
-- Win-back campaigns
+**Retenção:**
+- E-mail de lifecycle + push
+- Lembretes in-app (com cuidado — abuso = churn)
+- Central de preferências de assinatura
+- Campanhas de win-back
 
 **Referral:**
-- Built-in sharing (share-a-month flow)
-- Two-sided referrals
-- Influencer / creator ambassadors
+- Compartilhamento nativo (fluxo de presentear um mês)
+- Referrals de dois lados
+- Embaixadores influenciadores / criadores
 
-**Revenue:**
-- Annual plan default is the biggest single move (compresses MRR but improves LTV)
-- Tier optimization (Free → Premium → Premium+)
-- In-app upsells
+**Receita:**
+- Plano anual como padrão é o maior movimento isolado (comprime o MRR, mas melhora o LTV)
+- Otimização de tiers (Free → Premium → Premium+)
+- Upsells in-app
 
-### Skills emphasis
+### Ênfase em skills
 - `onboarding`, `paywalls`, `emails`
-- `ads`, `ad-creative` (heavy creative iteration)
+- `ads`, `ad-creative` (iteração pesada de criativos)
 - `referrals`
-- `pricing` for annual default + tier consolidation
+- `pricing` para plano anual como padrão + consolidação de tiers
 
-### Tier-1 budget priority
-- ASO first (highest organic leverage)
-- Onboarding rebuild
-- Lifecycle email shipping
-- Founder-led social if founder is on-camera
+### Prioridade de orçamento no Tier 1
+- Primeiro o ASO (maior alavancagem orgânica)
+- Reconstrução do onboarding
+- Publicação do e-mail de lifecycle
+- Social liderado pelo fundador, se o fundador aparece em vídeo
 
 ---
 
-## Archetype 3 — Hybrid Hardware + Software
+## Arquétipo 3 — Híbrido hardware + software
 
-### Core characteristics
-- Physical product + software companion (e.g., Quietude's eye mask + app)
-- Hardware as a distribution wedge (lower price, easier first purchase)
-- Software as the LTV (recurring revenue)
-- Blended CAC across both surfaces
+### Características centrais
+- Produto físico + software companheiro (ex.: a máscara de dormir + app da Quietude)
+- O hardware como cunha de distribuição (preço menor, primeira compra mais fácil)
+- O software como LTV (receita recorrente)
+- CAC combinado entre as duas superfícies
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition:**
-- Shopify storefront SEO (hardware product pages target consumer search)
-- Amazon listing (high-discovery, takes margin)
-- PR amplification (hardware is photogenic — high-profile influencer endorsements move volume)
-- Paid social for hardware (Meta + Instagram, eye-catching creative)
+**Aquisição:**
+- SEO da loja Shopify (páginas de produto de hardware miram a busca do consumidor)
+- Listagem na Amazon (alta descoberta, mas leva margem)
+- Amplificação de PR (hardware é fotogênico — endossos de influenciadores de alto perfil movem volume)
+- Social pago para hardware (Meta + Instagram, criativo chamativo)
 
-**Activation:**
-- Two activations to track: hardware unboxing experience + software signup
-- Hardware → software activation flow is the bridge
-- Concierge setup for high-value hardware buyers
+**Ativação:**
+- Duas ativações a acompanhar: a experiência de unboxing do hardware + o cadastro no software
+- O fluxo de ativação hardware → software é a ponte
+- Configuração concierge para compradores de hardware de alto valor
 
-**Retention:**
-- Hardware post-purchase lifecycle (different from app onboarding)
-- Software companion drives stickiness
-- Community / practitioner network around hardware
+**Retenção:**
+- Lifecycle pós-compra do hardware (diferente do onboarding do app)
+- O software companheiro gera aderência
+- Comunidade / rede de praticantes em torno do hardware
 
 **Referral:**
-- Hardware gifting flows (high WOM for physical products)
-- Eye-catching hardware drives organic social sharing
-- Reviews on Shopify + Amazon
+- Fluxos de presente de hardware (alto WOM para produtos físicos)
+- Hardware chamativo gera compartilhamento orgânico nas redes
+- Avaliações na Shopify + Amazon
 
-**Revenue:**
-- Blended LTV math is critical (hardware margin + software recurring)
-- Bundle strategy (hardware buy → free Premium for X months)
-- Annual plan default for software
+**Receita:**
+- A conta do LTV combinado é crítica (margem do hardware + recorrência do software)
+- Estratégia de bundle (compra do hardware → Premium grátis por X meses)
+- Plano anual como padrão para o software
 
-### Skills emphasis
-- `seo-audit` for Shopify product pages
-- `emails` for both hardware post-purchase and software lifecycle
-- `referrals` with gifting layer
-- `pricing` for blended-bundle math
-- `ads` with creative-heavy Meta presence
+### Ênfase em skills
+- `seo-audit` para páginas de produto da Shopify
+- `emails` tanto para pós-compra do hardware quanto para lifecycle do software
+- `referrals` com camada de presente
+- `pricing` para a conta do bundle combinado
+- `ads` com presença pesada em criativos no Meta
 
-### Tier-1 budget priority
-- Shopify product page optimization
-- Hardware post-purchase lifecycle ship
-- Bundle strategy formalization
-- Hardware → app activation audit
+### Prioridade de orçamento no Tier 1
+- Otimização das páginas de produto da Shopify
+- Publicação do lifecycle pós-compra do hardware
+- Formalização da estratégia de bundle
+- Auditoria da ativação hardware → app
 
 ---
 
-## Archetype 4 — Marketplace
+## Arquétipo 4 — Marketplace
 
-### Core characteristics
-- Two-sided product (supply + demand)
-- Network effects matter
-- Liquidity is the critical early metric
-- Take-rate × GMV is the revenue model
+### Características centrais
+- Produto de dois lados (oferta + demanda)
+- Efeitos de rede importam
+- Liquidez é a métrica inicial crítica
+- Take rate × GMV é o modelo de receita
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition:**
-- Two funnels — supply and demand
-- Supply often acquired through outbound / partnership / cold email
-- Demand often acquired through SEO / paid / content
-- City-by-city programmatic SEO common
+**Aquisição:**
+- Dois funis — oferta e demanda
+- A oferta costuma ser adquirida por outbound / parcerias / cold email
+- A demanda costuma ser adquirida por SEO / mídia paga / conteúdo
+- SEO programático cidade a cidade é comum
 
-**Activation:**
-- Supply activation: first listing posted, first response sent
-- Demand activation: first purchase / first match / first transaction
-- Both sides need their own onboarding
+**Ativação:**
+- Ativação da oferta: primeiro anúncio publicado, primeira resposta enviada
+- Ativação da demanda: primeira compra / primeiro match / primeira transação
+- Os dois lados precisam do seu próprio onboarding
 
-**Retention:**
-- Repeat transaction frequency
-- Supply utilization (% of listings active)
-- Demand habit (DAU / MAU)
+**Retenção:**
+- Frequência de transações repetidas
+- Utilização da oferta (% de anúncios ativos)
+- Hábito da demanda (DAU / MAU)
 
 **Referral:**
-- Supply → supply (refer other providers)
-- Demand → demand (refer other buyers)
-- Cross-side referrals are weaker
+- Oferta → oferta (indicar outros fornecedores)
+- Demanda → demanda (indicar outros compradores)
+- Referrals entre lados são mais fracos
 
-**Revenue:**
-- Take-rate optimization
-- Premium tier (better matching, lower fees)
-- Lead-gen vs. transaction-fee monetization
+**Receita:**
+- Otimização do take rate
+- Tier premium (melhor matching, taxas menores)
+- Monetização por geração de leads vs. por taxa de transação
 
-### Skills emphasis
-- `programmatic-seo` for city pages, vertical pages
-- `cold-email` for supply-side recruitment
-- `referrals` for both sides
-- `pricing` for take-rate decisions
+### Ênfase em skills
+- `programmatic-seo` para páginas de cidade e verticais
+- `cold-email` para recrutamento do lado da oferta
+- `referrals` para os dois lados
+- `pricing` para decisões de take rate
 
-### Tier-1 budget priority
-- Programmatic SEO build for one side
-- Cold outbound to seed supply (or demand, whichever is bottleneck)
-- Lifecycle email for both sides
+### Prioridade de orçamento no Tier 1
+- Construção de SEO programático para um dos lados
+- Outbound frio para semear a oferta (ou a demanda, o que for o gargalo)
+- E-mail de lifecycle para os dois lados
 
 ---
 
-## Archetype 5 — Developer Tool / Open Source
+## Arquétipo 5 — Ferramenta para desenvolvedores / Open source
 
-### Core characteristics
-- Technical buyer (developer or eng leader)
-- High bar for content quality (developers are skeptical)
-- DevRel matters more than traditional marketing
-- Open source layer often funnel into commercial product
+### Características centrais
+- Comprador técnico (desenvolvedor ou líder de engenharia)
+- Barra alta de qualidade de conteúdo (desenvolvedores são céticos)
+- DevRel importa mais do que o marketing tradicional
+- A camada open source frequentemente alimenta o funil do produto comercial
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition:**
-- Technical content + docs SEO
-- DevRel (conferences, talks, community)
-- GitHub presence + npm/pip/etc. discovery
-- Hacker News + Reddit + dev Twitter
+**Aquisição:**
+- Conteúdo técnico + SEO de documentação
+- DevRel (conferências, palestras, comunidade)
+- Presença no GitHub + descoberta em npm/pip/etc.
+- Hacker News + Reddit + Twitter de devs
 
-**Activation:**
-- First build / first integration is the activation event
-- Time-to-Hello-World matters
-- Documentation = onboarding for dev tools
+**Ativação:**
+- O primeiro build / a primeira integração é o evento de ativação
+- O time-to-Hello-World importa
+- Documentação = onboarding em ferramentas para devs
 
-**Retention:**
-- Depth of integration (using more of the product)
-- Team adoption (one user → entire org)
-- Active project count
+**Retenção:**
+- Profundidade da integração (uso de mais partes do produto)
+- Adoção pelo time (um usuário → a organização inteira)
+- Número de projetos ativos
 
 **Referral:**
-- Star count on GitHub (semi-organic)
-- Recommendation in technical forums
-- Conference talks mentioning the tool
+- Contagem de estrelas no GitHub (semiorgânica)
+- Recomendação em fóruns técnicos
+- Palestras em conferências mencionando a ferramenta
 
-**Revenue:**
-- Free → paid conversion when usage exceeds limits
-- Team plans, enterprise tiers
-- Support / SLA upsells
+**Receita:**
+- Conversão de gratuito → pago quando o uso passa dos limites
+- Planos de time, tiers enterprise
+- Upsells de suporte / SLA
 
-### Skills emphasis
-- `programmatic-seo` for docs
-- Less emphasis on traditional `ads`
-- Heavy `content-strategy` + technical content
-- `cold-email` to engineering leads at target companies
+### Ênfase em skills
+- `programmatic-seo` para docs
+- Menos ênfase no `ads` tradicional
+- `content-strategy` pesado + conteúdo técnico
+- `cold-email` para líderes de engenharia de empresas-alvo
 
-### Tier-1 budget priority
-- Docs + technical content production
-- DevRel (founder doing talks)
-- GitHub presence
-- HN / Reddit / dev community
+### Prioridade de orçamento no Tier 1
+- Produção de docs + conteúdo técnico
+- DevRel (fundador dando palestras)
+- Presença no GitHub
+- HN / Reddit / comunidade de devs
 
 ---
 
-## Archetype 6 — Deep-Tech / Scientific / Clinical
+## Arquétipo 6 — Deep tech / Científico / Clínico
 
-### Core characteristics
-- Long sales cycles
-- Heavy credibility burden (must prove the science)
-- Highly informed buyers (academics, clinicians, researchers)
-- Often regulatory considerations
+### Características centrais
+- Ciclos de venda longos
+- Grande ônus de credibilidade (é preciso provar a ciência)
+- Compradores altamente informados (acadêmicos, clínicos, pesquisadores)
+- Frequentemente com considerações regulatórias
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition:**
-- Academic publishing + peer-reviewed studies
-- Conference speaking (academic + industry)
-- Investor / advisor introductions
-- PR via credibility hooks
+**Aquisição:**
+- Publicação acadêmica + estudos revisados por pares
+- Palestras em conferências (acadêmicas + do setor)
+- Apresentações por investidores / advisors
+- PR por meio de ganchos de credibilidade
 
-**Activation:**
-- Pilot programs / proof-of-concepts
-- Concierge setup with high-touch onboarding
-- Educational webinars / training
+**Ativação:**
+- Programas-piloto / provas de conceito
+- Configuração concierge com onboarding de alto contato
+- Webinars educacionais / treinamentos
 
-**Retention:**
-- Customer success heavily
-- Co-publication with customers
-- Community of practice
+**Retenção:**
+- Customer success pesado
+- Coautoria de publicações com clientes
+- Comunidade de prática
 
 **Referral:**
-- Academic / clinical references
-- Conference panel features
-- Case studies with named institutions
+- Referências acadêmicas / clínicas
+- Destaque em painéis de conferências
+- Estudos de caso com instituições nomeadas
 
-**Revenue:**
-- Pilot → paid expansion
-- Institutional contracts (multi-seat / multi-year)
-- Compliance / certification upsells
+**Receita:**
+- Expansão do piloto → pago
+- Contratos institucionais (multiassento / multianuais)
+- Upsells de compliance / certificação
 
-### Skills emphasis
-- Light traditional marketing
-- Heavy `product-marketing`, `sales-enablement`, `pricing`
-- `cold-email` to specific researchers / practitioners
-- PR + investor marketing
+### Ênfase em skills
+- Marketing tradicional leve
+- `product-marketing`, `sales-enablement`, `pricing` pesados
+- `cold-email` para pesquisadores / praticantes específicos
+- PR + marketing para investidores
 
-### Tier-1 budget priority
-- Academic outreach + conference speaking
-- Investor backchannel for institutional warm intros
-- Pilot deployment with key customers
-- Case study + scientific publication
+### Prioridade de orçamento no Tier 1
+- Divulgação acadêmica + palestras em conferências
+- Canal de bastidores com investidores para apresentações institucionais quentes
+- Implantação de pilotos com clientes-chave
+- Estudo de caso + publicação científica
 
 ---
 
-## Archetype 7 — Commerce / DTC (non-subscription)
+## Arquétipo 7 — Comércio / DTC (sem assinatura)
 
-### Core characteristics
-- Physical or digital products sold transactionally
-- Average Order Value matters
-- Repeat purchase rate is the key retention metric
+### Características centrais
+- Produtos físicos ou digitais vendidos de forma transacional
+- O ticket médio (AOV) importa
+- A taxa de recompra é a principal métrica de retenção
 
-### AARRR emphasis
+### Ênfase no AARRR
 
-**Acquisition:**
-- Paid social (Meta, TikTok) often dominant
-- Shopify SEO for product pages
-- Amazon listings
-- Influencer + creator partnerships
+**Aquisição:**
+- Social pago (Meta, TikTok) frequentemente domina
+- SEO da Shopify para páginas de produto
+- Listagens na Amazon
+- Parcerias com influenciadores + criadores
 
-**Activation:**
-- First purchase is the activation event
-- Cart abandonment recovery
-- Trust signals on checkout (reviews, returns, shipping)
+**Ativação:**
+- A primeira compra é o evento de ativação
+- Recuperação de carrinho abandonado
+- Sinais de confiança no checkout (avaliações, devoluções, frete)
 
-**Retention:**
-- Post-purchase lifecycle
-- Loyalty programs
-- Email + SMS for repeat purchase
+**Retenção:**
+- Lifecycle pós-compra
+- Programas de fidelidade
+- E-mail + SMS para recompra
 
 **Referral:**
-- Gifting flows
-- Refer-a-friend programs
-- Reviews + UGC
+- Fluxos de presente
+- Programas de indique-um-amigo
+- Avaliações + UGC
 
-**Revenue:**
-- AOV optimization (bundles, upsells)
-- Customer LTV optimization (repeat purchase frequency)
-- Subscription option for repeat purchases
+**Receita:**
+- Otimização do AOV (bundles, upsells)
+- Otimização do LTV do cliente (frequência de recompra)
+- Opção de assinatura para compras recorrentes
 
-### Skills emphasis
-- `ads` + `ad-creative` (heavy weight)
-- `emails` for post-purchase + abandoned cart
-- `referrals` with gifting
-- `pricing` for bundles + subscription option
+### Ênfase em skills
+- `ads` + `ad-creative` (peso alto)
+- `emails` para pós-compra + carrinho abandonado
+- `referrals` com presente
+- `pricing` para bundles + opção de assinatura
 
-### Tier-1 budget priority
-- Shopify storefront optimization
-- Email lifecycle ship
-- Influencer / UGC seeding
-- Paid social testing (if minimal budget exists)
+### Prioridade de orçamento no Tier 1
+- Otimização da loja Shopify
+- Publicação do lifecycle por e-mail
+- Seeding com influenciadores / UGC
+- Testes de social pago (se existir orçamento mínimo)
 
 ---
 
-## How to use this doc when drafting a plan
+## Como usar este documento ao redigir um plano
 
-When you start drafting Sections 4–8 (AARRR), identify the client's archetype (or hybrid if applicable) and lean into the patterns above.
+Ao começar a redigir as Seções 4–8 (AARRR), identifique o arquétipo do cliente (ou o híbrido, se for o caso) e apoie-se nos padrões acima.
 
-**Hybrid cases are common.** Quietude is "Hybrid hardware + software" with significant overlap to "Deep-tech / scientific / clinical" (because of the peer-reviewed study + clinical positioning). The plan blends emphases from both archetypes.
+**Casos híbridos são comuns.** A Quietude é "Híbrido hardware + software" com sobreposição significativa com "Deep tech / científico / clínico" (por causa do estudo revisado por pares + posicionamento clínico). O plano mistura as ênfases dos dois arquétipos.
 
-When in doubt, lead with the archetype that best fits the *primary monetization model*. Quietude's primary monetization is software subscription (with hardware as the wedge), so the D2C consumer app + hardware-hybrid patterns dominate, with deep-tech credibility moves layered in.
+Na dúvida, comece pelo arquétipo que melhor se encaixa no *principal modelo de monetização*. A monetização principal da Quietude é a assinatura de software (com o hardware como cunha), então dominam os padrões de app de consumo D2C + híbrido de hardware, com movimentos de credibilidade de deep tech sobrepostos.
 
-## When the client doesn't fit cleanly
+## Quando o cliente não se encaixa direito
 
-Some clients defy archetype:
-- **Content / media businesses** — neither SaaS nor commerce; ad revenue or subscription model
-- **Social networks** — own category, network effects dominate
-- **Real estate / events** — physical + service model
+Alguns clientes desafiam os arquétipos:
+- **Negócios de conteúdo / mídia** — nem SaaS nem comércio; modelo de receita por anúncios ou assinatura
+- **Redes sociais** — categoria própria, dominada por efeitos de rede
+- **Imóveis / eventos** — modelo físico + serviço
 
-For these, identify the closest archetype and adjust. Don't force-fit — name the deviation in the plan's Strategic Frame.
+Para esses, identifique o arquétipo mais próximo e ajuste. Não force o encaixe — nomeie o desvio no Quadro Estratégico do plano.

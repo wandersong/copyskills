@@ -1,79 +1,79 @@
-# Multichannel Cadence
+# Cadência Multicanal
 
-Most buyers need to see a name a few times, in more than one place, before they respond. A cadence coordinates email, LinkedIn, phone, and the occasional video or package so each touch builds on the last and nobody gets hit on four channels in one afternoon.
+A maioria dos compradores precisa ver um nome algumas vezes, em mais de um lugar, antes de responder. Uma cadência coordena e-mail, LinkedIn, telefone e, de vez em quando, um vídeo ou um pacote, para que cada toque construa sobre o anterior e ninguém seja atingido em quatro canais numa mesma tarde.
 
-## Which channels for which tier
+## Quais canais para qual tier
 
-| Tier | Channels |
+| Tier | Canais |
 |------|----------|
-| Tier 1 (1:1) | Email, LinkedIn, phone, personalized video; direct mail after engagement |
-| Tier 2 (1:few) | Email and LinkedIn; phone for the best-fit accounts |
-| Tier 3 (1:many) | Email; LinkedIn only if it can be done without automation risk |
+| Tier 1 (1:1) | E-mail, LinkedIn, telefone, vídeo personalizado; mala direta após engajamento |
+| Tier 2 (1:poucos) | E-mail e LinkedIn; telefone para as contas de melhor encaixe |
+| Tier 3 (1:muitos) | E-mail; LinkedIn apenas se puder ser feito sem risco de automação |
 
-Tiers are defined in the prospecting skill's signal plays reference.
+Os tiers são definidos na referência de plays de sinais da skill prospecting.
 
-## A 21-day Tier 1 cadence
+## Uma cadência Tier 1 de 21 dias
 
-| Day | Touch |
+| Dia | Toque |
 |-----|-------|
-| 1 | View their LinkedIn profile and engage with a recent post. Send email 1 (short, no link) |
-| 3 | LinkedIn connection request |
-| 4 | Email 2, as a reply in the same thread |
-| 6 | Call 1. If no answer, leave a short voicemail and send an email recapping it |
-| 8 | LinkedIn message if connected; otherwise a short personalized video by email |
-| 11 | Email 3: new angle or a case study |
-| 13 | Call 2 |
-| 15 | LinkedIn voice note or a comment on a new post |
-| 18 | Email 4: breakup or referral ask |
-| 21 | Call 3. Then move the contact to nurture and ad retargeting |
+| 1 | Veja o perfil da pessoa no LinkedIn e interaja com um post recente. Envie o e-mail 1 (curto, sem link) |
+| 3 | Convite de conexão no LinkedIn |
+| 4 | E-mail 2, como resposta na mesma thread |
+| 6 | Ligação 1. Se não atender, deixe um recado curto na caixa postal e envie um e-mail resumindo |
+| 8 | Mensagem no LinkedIn se já estiverem conectados; senão, um vídeo curto personalizado por e-mail |
+| 11 | E-mail 3: novo ângulo ou um case |
+| 13 | Ligação 2 |
+| 15 | Mensagem de voz no LinkedIn ou um comentário em um post novo |
+| 18 | E-mail 4: despedida ou pedido de indicação |
+| 21 | Ligação 3. Depois, mova o contato para nutrição e retargeting por anúncios |
 
-Shorten it for Tier 2 (email and LinkedIn over about 14 days). Tier 3 is the email sequence alone; see [follow-up-sequences.md](follow-up-sequences.md).
+Encurte-a para o Tier 2 (e-mail e LinkedIn ao longo de cerca de 14 dias). O Tier 3 é só a sequência de e-mails; veja [follow-up-sequences.md](follow-up-sequences.md).
 
-## Rules that hold any cadence together
+## Regras que sustentam qualquer cadência
 
-1. **A reply on any channel stops every channel.** Someone who answered on LinkedIn mustn't get email 3 the next morning. This needs one shared record of who has replied, checked before each touch.
-2. **An opt-out on one channel is an opt-out on all of them.** Key the suppression list on email, LinkedIn URL, and phone together. See the prospecting skill's sourcing and enrichment reference.
-3. **One sender per account at a time.** Two reps, or a rep and an agent, sequencing the same company looks disorganized and doubles the annoyance.
-4. **Each touch references the last** when it helps ("Following up on the voicemail I left Tuesday"), but must also make sense on its own.
-5. **Keep it to 4–7 emails and at most 3 LinkedIn messages.** More touches don't rescue the wrong offer.
-6. **Space touches across days.** Never two channels on the same day except a voicemail and its recap email.
+1. **Uma resposta em qualquer canal para todos os canais.** Quem respondeu no LinkedIn não pode receber o e-mail 3 na manhã seguinte. Isso exige um registro compartilhado de quem já respondeu, consultado antes de cada toque.
+2. **Um descadastro em um canal é um descadastro em todos.** Monte a lista de supressão com base no e-mail, na URL do LinkedIn e no telefone juntos. Veja a referência de sourcing e enriquecimento da skill prospecting.
+3. **Um remetente por conta por vez.** Dois vendedores, ou um vendedor e um agente, sequenciando a mesma empresa parece desorganização e dobra o incômodo.
+4. **Cada toque referencia o anterior** quando ajuda ("Dando sequência ao recado que deixei na terça"), mas também precisa fazer sentido sozinho.
+5. **Fique em 4 a 7 e-mails e no máximo 3 mensagens de LinkedIn.** Mais toques não salvam a oferta errada.
+6. **Espaçe os toques ao longo dos dias.** Nunca dois canais no mesmo dia, exceto um recado de voz e o e-mail de resumo dele.
 
-Most sequencing tools only coordinate their own channels. When email, LinkedIn, and calls run in different tools, connect them with a shared state (the CRM or a simple table keyed on the contact) and webhooks that pause every sequence when any reply arrives.
+A maioria das ferramentas de sequência só coordena os próprios canais. Quando e-mail, LinkedIn e ligações rodam em ferramentas diferentes, conecte-as com um estado compartilhado (o CRM ou uma tabela simples indexada pelo contato) e webhooks que pausem todas as sequências quando qualquer resposta chegar.
 
-## Calls
+## Ligações
 
-Calls are the slowest channel and the fastest to a conversation. Vendor and agency datasets from 2025 put the dial-to-conversation rate around 10% and roughly one meeting per several hundred dials. Mobile numbers connect far better than office lines.
+Ligações são o canal mais lento e o mais rápido para chegar a uma conversa. Conjuntos de dados de fornecedores e agências de 2025 colocam a taxa de discagem-para-conversa em cerca de 10% e aproximadamente uma reunião a cada várias centenas de discagens. Números de celular conectam muito melhor que linhas de escritório.
 
-- **Best times:** mid-week, mid-to-late afternoon in the prospect's time zone. Test your own.
-- **Attempts:** 3 calls per contact across the cadence, on different days and times.
-- **Openers:** say who you are and why you're calling, then ask permission to continue. Avoid "Did I catch you at a bad time?", which call-analysis data ranks among the worst openers.
-- **Voicemail:** 20–30 seconds, your name, one specific reason, and "I'll send you a note too." Then send it.
-- **Rules:** scrub against Do Not Call lists, and never use AI voice on US mobile numbers without consent. See the prospecting skill's compliance reference.
+- **Melhores horários:** meio da semana, de meio a fim da tarde no fuso do prospect. Teste os seus.
+- **Tentativas:** 3 ligações por contato ao longo da cadência, em dias e horários diferentes.
+- **Aberturas:** diga quem você é e por que está ligando, e depois peça permissão para continuar. Evite "Peguei você em um mau momento?", que os dados de análise de ligações colocam entre as piores aberturas.
+- **Caixa postal:** 20 a 30 segundos, seu nome, um motivo específico e "vou mandar uma mensagem também". Depois mande.
+- **Regras:** confira as listas Do Not Call e nunca use voz de IA em celulares dos EUA sem consentimento. Veja a referência de compliance da skill prospecting.
 
-Scripts for openers, voicemails, and common pushback are in the sales-enablement skill's cold call scripts reference.
+Os scripts de aberturas, recados de voz e objeções comuns estão na referência de scripts de cold call da skill sales-enablement.
 
-## Video
+## Vídeo
 
-A short video recorded for one person stands out in a text inbox, and it's the natural format for value-first plays (see [outbound-plays.md](outbound-plays.md)).
-- **60–120 seconds** for a pure outreach video; **2–4 minutes** for a teardown or audit.
-- Show their thing (their site, their product, their dashboard) on screen in the first few seconds.
-- Send a thumbnail or GIF that shows their page, linked to the video. Don't attach the file.
-- For Tier 1 only, or after a reply. Video doesn't scale like text, and that's the point.
+Um vídeo curto gravado para uma pessoa se destaca em uma caixa de entrada de texto e é o formato natural para os plays que entregam valor primeiro (veja [outbound-plays.md](outbound-plays.md)).
+- **60 a 120 segundos** para um vídeo puro de outreach; **2 a 4 minutos** para um teardown ou auditoria.
+- Mostre a coisa deles (o site, o produto, o painel) na tela nos primeiros segundos.
+- Envie uma miniatura ou GIF que mostre a página deles, com link para o vídeo. Não anexe o arquivo.
+- Somente para o Tier 1, ou depois de uma resposta. Vídeo não escala como texto, e esse é justamente o ponto.
 
-Tools: Loom, Tella, Sendspark, Vidyard.
+Ferramentas: Loom, Tella, Sendspark, Vidyard.
 
-## Direct mail and gifts
+## Mala direta e brindes
 
-Useful for Tier 1 accounts that have engaged but stalled. Something relevant to the conversation (a book you referenced, a printed teardown) beats a generic gift. Sendoso and Reachdesk handle sending and address confirmation. Check company gift policies, which often cap or ban gifts in regulated industries and government.
+Útil para contas Tier 1 que se engajaram, mas travaram. Algo relevante para a conversa (um livro que você citou, um teardown impresso) vence um brinde genérico. Sendoso e Reachdesk cuidam do envio e da confirmação de endereço. Confira as políticas de brindes das empresas, que muitas vezes limitam ou proíbem brindes em setores regulados e no governo.
 
-## Ads to target accounts
+## Anúncios para contas-alvo
 
-Upload your target account and contact lists to LinkedIn Matched Audiences (or other ad platforms) and run light awareness ads during the cadence. When the email arrives, the name is already familiar. See the ads skill's ABM playbook.
+Suba as suas listas de contas e contatos-alvo para o LinkedIn Matched Audiences (ou outras plataformas de anúncios) e rode anúncios leves de awareness durante a cadência. Quando o e-mail chega, o nome já é familiar. Veja o playbook de ABM da skill ads.
 
-## SMS and WhatsApp
+## SMS e WhatsApp
 
-Not for cold outreach. US SMS to mobile numbers needs consent and 10DLC registration; WhatsApp business messaging needs an opt-in. Use them only after a prospect has engaged and agreed, for scheduling and reminders.
+Não servem para cold outreach. SMS para celulares dos EUA exige consentimento e registro 10DLC; mensagens do WhatsApp Business exigem opt-in. Use-os apenas depois que o prospect se engajar e concordar, para agendamento e lembretes.
 
-## Measure by channel
+## Meça por canal
 
-Track, per channel and per step: touches sent, replies, positive replies, meetings. Attribute the meeting to the touch that produced the reply, and keep the full sequence on the record so you can see which combinations work. A channel that never produces a positive reply after a few hundred touches is costing more than it returns.
+Acompanhe, por canal e por etapa: toques enviados, respostas, respostas positivas, reuniões. Atribua a reunião ao toque que produziu a resposta e mantenha a sequência completa no registro para ver quais combinações funcionam. Um canal que nunca produz uma resposta positiva depois de algumas centenas de toques custa mais do que devolve.

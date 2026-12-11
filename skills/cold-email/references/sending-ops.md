@@ -1,93 +1,93 @@
-# Sending Operations
+# Operações de Envio
 
-[deliverability.md](deliverability.md) covers domains, warmup, and the mailbox providers' rules. This reference covers the operational side that starves campaigns once they're running: inbox capacity against lead counts, daily new-lead flow, leads that silently never send, refilling a running campaign, and the daily check that catches all of it.
+O [deliverability.md](deliverability.md) cobre domínios, warmup e as regras dos provedores de e-mail. Esta referência cobre o lado operacional que estrangula as campanhas depois que elas estão rodando: capacidade das caixas versus quantidade de leads, fluxo diário de novos leads, leads que silenciosamente nunca são enviados, reposição de uma campanha em andamento e a checagem diária que pega tudo isso.
 
-Contents: [inbox admission](#inbox-admission) · [daily caps](#daily-caps) · [capacity math](#capacity-math) · [leads loaded but never sent](#leads-loaded-but-never-sent) · [refills](#refills) · [brand separation](#brand-separation) · [daily plumbing check](#daily-plumbing-check) · [stop-loss](#stop-loss)
+Conteúdo: [admissão de caixas](#admissão-de-caixas) · [limites diários](#limites-diários) · [conta de capacidade](#conta-de-capacidade) · [leads carregados que nunca são enviados](#leads-carregados-que-nunca-são-enviados) · [reposições](#reposições) · [separação de marcas](#separação-de-marcas) · [checagem diária de encanamento](#checagem-diária-de-encanamento) · [stop-loss](#stop-loss)
 
-Across three projects, lead flow and sending plumbing, not copy, were the binding constraint:
-- One project contacted no new leads on 5 of 11 send days in two weeks.
-- A campaign sat "active" but couldn't send, because its inboxes had been moved to another workspace.
-- 70 validated leads uploaded to one campaign never got emailed. They were stuck in the sending tool's own pending-verification state, and the campaign reported "no leads ready." Re-adding them with the tool's verification off fixed it: contacted leads went from 18 to 30 the same afternoon. The list was fine; the tool's verification job was the stall.
+Em três projetos, o fluxo de leads e o encanamento de envio, e não o texto, foram a restrição determinante:
+- Um projeto não contatou nenhum lead novo em 5 de 11 dias de envio em duas semanas.
+- Uma campanha ficou "ativa", mas não conseguia enviar, porque suas caixas haviam sido movidas para outro workspace.
+- 70 leads validados enviados a uma campanha nunca receberam e-mail. Estavam presos no próprio estado de verificação pendente da ferramenta de envio, e a campanha informava "nenhum lead pronto". Readicioná-los com a verificação da ferramenta desligada resolveu: os leads contatados foram de 18 para 30 na mesma tarde. A lista estava boa; o job de verificação da ferramenta era o que travava.
 
-The numbers below are the defaults those projects settled on. They sit at the cautious end of the ranges in [deliverability.md](deliverability.md), which suits small programs where one burned inbox is a large share of capacity.
+Os números abaixo são os padrões a que esses projetos chegaram. Ficam no extremo cauteloso das faixas de [deliverability.md](deliverability.md), o que serve a programas pequenos, em que uma caixa queimada é uma grande fatia da capacidade.
 
-## Inbox admission
+## Admissão de caixas
 
-An inbox joins a campaign only when all of these are true:
-- Warmup score 98 or higher, and warmup reported healthy
-- Status active and connected, in the same workspace as the campaign
-- At least 3 weeks of warmup, or 4 for a brand-new domain
+Uma caixa só entra em uma campanha quando todas estas condições são verdadeiras:
+- Pontuação de warmup 98 ou mais, e warmup informado como saudável
+- Status ativo e conectada, no mesmo workspace da campanha
+- Pelo menos 3 semanas de warmup, ou 4 para um domínio novinho
 
-An inbox that fails any of them stays in warmup.
+Uma caixa que falha em qualquer uma delas fica no warmup.
 
-## Daily caps
+## Limites diários
 
-- **Cold sends per inbox per day:** start at 5 to 10 and cap at 20, even if the tool's limit allows 30. Keep warmup running alongside.
-- **Inbox set ceiling:** the sum of daily limits of every campaign sharing a set of inboxes stays at or under **inboxes × 10**, unless someone approves a ramp.
-- **New leads per day:** set it explicitly on every campaign. Once follow-ups start, about half the campaign's daily limit. Left to the tool's default, follow-ups can crowd out new leads and new-lead flow stops without any error.
+- **Cold sends por caixa por dia:** comece com 5 a 10 e limite em 20, mesmo que o limite da ferramenta permita 30. Mantenha o warmup rodando em paralelo.
+- **Teto do conjunto de caixas:** a soma dos limites diários de todas as campanhas que compartilham um conjunto de caixas fica em no máximo **caixas × 10**, a menos que alguém aprove uma rampa.
+- **Novos leads por dia:** defina explicitamente em toda campanha. Quando os follow-ups começam, cerca de metade do limite diário da campanha. Deixado no padrão da ferramenta, os follow-ups podem expulsar os leads novos, e o fluxo de leads novos para sem nenhum erro.
 
-## Capacity math
+## Conta de capacidade
 
-Work out three numbers before loading a cohort:
+Calcule três números antes de carregar uma coorte:
 
-- **Daily send budget** = inboxes × sends per inbox
-- **Total sends** = leads × steps in the sequence (a little less in practice, since replies and bounces stop leads)
-- **Runway** = uncontacted leads ÷ new leads per day, in send days
+- **Orçamento diário de envio** = caixas × envios por caixa
+- **Total de envios** = leads × etapas da sequência (um pouco menos na prática, já que respostas e bounces param os leads)
+- **Pista (runway)** = leads ainda não contatados ÷ novos leads por dia, em dias de envio
 
-**Worked example.** 3 healthy inboxes at 10 a day is a budget of 30 sends a day. One 80-lead cohort on a 4-step sequence needs up to 320 sends. With new leads capped at 15 a day, the cohort is fully contacted in about 5 to 6 send days; follow-ups from day 3 onward fill the other 15 slots. After that the inboxes only carry follow-ups, so the next cohort has to be validated and ready by about day 4, or new-lead flow drops to zero. If the follow-ups of the first cohort already fill the budget, the fix is more inboxes, not a higher cap.
+**Exemplo trabalhado.** 3 caixas saudáveis a 10 por dia dão um orçamento de 30 envios por dia. Uma coorte de 80 leads em uma sequência de 4 etapas precisa de até 320 envios. Com os leads novos limitados a 15 por dia, a coorte fica totalmente contatada em cerca de 5 a 6 dias de envio; os follow-ups do dia 3 em diante preenchem as outras 15 vagas. Depois disso as caixas só carregam follow-ups, então a próxima coorte precisa estar validada e pronta por volta do dia 4, ou o fluxo de leads novos cai a zero. Se os follow-ups da primeira coorte já preenchem o orçamento, a solução é mais caixas, não um limite maior.
 
-**Every campaign needs a refill plan on day one**, not after it runs dry: where the next cohort comes from, who validates it, and the day it must be loaded.
+**Toda campanha precisa de um plano de reposição desde o primeiro dia**, não depois que a pista acabar: de onde vem a próxima coorte, quem a valida e o dia em que ela precisa estar carregada.
 
-## Leads loaded but never sent
+## Leads carregados que nunca são enviados
 
-When a campaign shows leads but contacted isn't rising, check in this order:
+Quando uma campanha mostra leads, mas os contatados não sobem, confira nesta ordem:
 
-1. **Lead verification status.** If leads sit in the tool's pending-verification state, the tool's own verification job has stalled. You already validated the list, so re-add those leads with the tool's verification turned off.
-2. **The campaign's sending status or error code.** "Active" in the list view doesn't mean sending. Look for "no leads ready," schedule outside sending hours, or a daily limit already used up by follow-ups.
-3. **Inbox attachment.** Confirm the campaign's inboxes are still attached, connected, and in the same workspace.
-4. **New-lead cap.** Confirm it is set above zero and not left to a default that follow-ups consume.
+1. **Status de verificação dos leads.** Se os leads estão no estado de verificação pendente da ferramenta, o job de verificação da própria ferramenta travou. Você já validou a lista, então readicione esses leads com a verificação da ferramenta desligada.
+2. **O status de envio ou código de erro da campanha.** "Ativa" na visão de lista não significa que está enviando. Procure "nenhum lead pronto", agenda fora do horário de envio ou um limite diário já consumido pelos follow-ups.
+3. **Vínculo das caixas.** Confirme que as caixas da campanha continuam vinculadas, conectadas e no mesmo workspace.
+4. **Limite de leads novos.** Confirme que está acima de zero e não deixado em um padrão que os follow-ups consomem.
 
-**Upload with the sending tool's verification off**, since you validate before upload (see [deliverability.md](deliverability.md) and the **prospecting** skill), then check the verification status on a sample of leads right after every upload.
+**Faça o upload com a verificação da ferramenta de envio desligada**, já que você valida antes do upload (veja [deliverability.md](deliverability.md) e a skill **prospecting**), e depois confira o status de verificação em uma amostra de leads logo após cada upload.
 
-## Refills
+## Reposições
 
-Some sending tools only accept new leads on a campaign that is a draft or paused. Refilling a running campaign then means pause, add, resume, and resuming is often a human step. Put that step on someone's calendar, or the campaign stays paused.
+Algumas ferramentas de envio só aceitam leads novos em uma campanha em rascunho ou pausada. Repor uma campanha em andamento significa então pausar, adicionar, retomar, e retomar muitas vezes é uma etapa humana. Coloque essa etapa na agenda de alguém, ou a campanha fica pausada.
 
-Prefer loading a refill as a new cohort campaign, so the readout isn't blurred (see [readout-and-sample-size.md](readout-and-sample-size.md)).
+Prefira carregar uma reposição como uma nova campanha de coorte, para não embaçar a leitura (veja [readout-and-sample-size.md](readout-and-sample-size.md)).
 
-| Path | How | Use it for |
+| Via | Como | Use para |
 |------|-----|------------|
-| **Gated** | Pull leads, validate, then add | The default. Every lead passes your validator |
-| **Ungated auto top-up** | The tool or data provider adds leads automatically when the campaign runs low | A volume backup only. These leads skip your validator, so watch bounces, and pause the top-up first if bounces climb |
+| **Com portão (gated)** | Puxe os leads, valide e depois adicione | O padrão. Todo lead passa pelo seu validador |
+| **Reabastecimento automático sem portão** | A ferramenta ou o provedor de dados adiciona leads automaticamente quando a campanha está baixa | Apenas como reserva de volume. Esses leads pulam o seu validador, então observe os bounces e pause primeiro o reabastecimento se os bounces subirem |
 
-## Brand separation
+## Separação de marcas
 
-When several brands share a workspace or a founder:
-- **One brand's inboxes only carry that brand's campaigns.**
-- **Dedupe across brands** before upload, so one business never gets pitched by two of your brands.
-- **No cross-brand mentions** in subjects, variables, bodies, or signatures. Check merge variables especially; a shared template is the usual leak.
-- **Footer address** comes from that brand's own published privacy policy or terms, never a personal or home address.
-- **Signer** is that brand's owner, not the person running the outreach.
+Quando várias marcas compartilham um workspace ou um fundador:
+- **As caixas de uma marca só carregam as campanhas dessa marca.**
+- **Deduplique entre marcas** antes do upload, para que um mesmo negócio nunca receba pitch de duas das suas marcas.
+- **Sem menções cruzadas entre marcas** em assuntos, variáveis, corpos ou assinaturas. Confira principalmente as variáveis de mesclagem; um template compartilhado é o vazamento habitual.
+- **O endereço do rodapé** vem da política de privacidade ou dos termos publicados pela própria marca, nunca de um endereço pessoal ou residencial.
+- **O assinante** é o dono daquela marca, não a pessoa que opera o outreach.
 
-## Daily plumbing check
+## Checagem diária de encanamento
 
-Run it on every active campaign, every send day. An agent can run it and flag; a person fixes what needs access.
+Rode em toda campanha ativa, todo dia de envio. Um agente pode rodá-la e sinalizar; uma pessoa corrige o que precisar de acesso.
 
-| Check | Healthy | Flag when |
+| Verificação | Saudável | Sinalize quando |
 |-------|---------|-----------|
-| Sending status | Sending | Active but not sending, or an error code |
-| New leads contacted today | Above zero | Zero on a send day with uncontacted leads left |
-| Uncontacted leads and runway | More days of runway than the refill takes to prepare | Under 3 send days with no refill loaded |
-| Leads stuck pending verification | None | Any |
-| Inboxes | All connected and active | Any disconnected, paused, or moved to another workspace |
-| Warmup score | 98+ | Under 98 (pull from new campaigns); under 90 (stop-loss) |
-| Bounce rate | Under 2% | 2% or more |
+| Status de envio | Enviando | Ativa, mas sem enviar, ou com um código de erro |
+| Leads novos contatados hoje | Acima de zero | Zero em um dia de envio com leads não contatados restantes |
+| Leads não contatados e pista | Mais dias de pista do que a reposição leva para ficar pronta | Menos de 3 dias de envio sem reposição carregada |
+| Leads presos em verificação pendente | Nenhum | Qualquer um |
+| Caixas | Todas conectadas e ativas | Qualquer uma desconectada, pausada ou movida para outro workspace |
+| Pontuação de warmup | 98+ | Abaixo de 98 (tire de campanhas novas); abaixo de 90 (stop-loss) |
+| Taxa de bounce | Abaixo de 2% | 2% ou mais |
 
 ## Stop-loss
 
-Pause the campaign and tell the owner on any of:
-- **Bounce rate over 2%**
-- **Any spam complaint.** At small volume one complaint is already over the 0.1% line: one in 300 sends is 0.33%.
-- **Warmup score under 90** on any inbox in the campaign
+Pause a campanha e avise o responsável em qualquer um destes casos:
+- **Taxa de bounce acima de 2%**
+- **Qualquer reclamação de spam.** Em volume pequeno, uma reclamação já passa da linha de 0,1%: uma em 300 envios é 0,33%.
+- **Pontuação de warmup abaixo de 90** em qualquer caixa da campanha
 
-The full stop-loss table, including placement and blocklists, is in [deliverability.md](deliverability.md#stop-loss-rules).
+A tabela completa de stop-loss, incluindo posicionamento e blocklists, está em [deliverability.md](deliverability.md#regras-de-stop-loss).

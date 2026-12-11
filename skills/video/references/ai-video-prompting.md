@@ -1,20 +1,20 @@
-# AI Video Prompting Guide
+# Guia de Prompts para Vídeo com IA
 
-How to write effective prompts for AI video generation models (Veo, Runway, Kling, Pika).
+Como escrever prompts eficazes para modelos de geração de vídeo por IA (Veo, Runway, Kling, Pika).
 
 ---
 
-## Prompt Structure
+## Estrutura do Prompt
 
-A strong video prompt follows this formula:
+Um bom prompt de vídeo segue esta fórmula:
 
 ```
-[Subject] + [Action] + [Camera movement] + [Visual style] + [Lighting/mood] + [Technical specs]
+[Sujeito] + [Ação] + [Movimento de câmera] + [Estilo visual] + [Iluminação/clima] + [Especificações técnicas]
 ```
 
-### Example Prompts by Use Case
+### Exemplos de Prompts por Caso de Uso
 
-**Product hero shot:**
+**Plano de destaque do produto (hero shot):**
 ```
 A sleek laptop on a minimal white desk, screen glowing with a dashboard UI,
 camera slowly orbits 180 degrees around the desk,
@@ -22,21 +22,21 @@ soft volumetric lighting from the left, shallow depth of field,
 cinematic commercial aesthetic, 4K
 ```
 
-**Lifestyle B-roll:**
+**B-roll de estilo de vida:**
 ```
 A woman in a modern co-working space smiling while looking at her phone,
 natural window light, candid documentary feel,
 camera handheld with subtle movement, warm color grading
 ```
 
-**Abstract/brand:**
+**Abstrato/de marca:**
 ```
 Flowing liquid gold particles forming the shape of a network graph,
 dark background, particles catch light as they move,
 slow-motion macro photography style, dramatic rim lighting
 ```
 
-**SaaS explainer scene:**
+**Cena de explicativo de SaaS:**
 ```
 An overhead shot of a team around a conference table pointing at charts,
 camera slowly pushes in, bright modern office,
@@ -45,47 +45,47 @@ clean corporate style, even lighting, 1080p
 
 ---
 
-## Camera Movement Vocabulary
+## Vocabulário de Movimento de Câmera
 
-Use these terms — video models understand them:
+Use estes termos, que os modelos de vídeo entendem:
 
-| Term | Effect |
+| Termo | Efeito |
 |------|--------|
-| **Static** | Locked camera, no movement |
-| **Pan left/right** | Camera rotates horizontally |
-| **Tilt up/down** | Camera rotates vertically |
-| **Dolly in/out** | Camera moves toward/away from subject |
-| **Orbit** | Camera circles around subject |
-| **Tracking shot** | Camera follows moving subject |
-| **Crane/aerial** | Camera rises or descends |
-| **Handheld** | Subtle shake, documentary feel |
-| **Zoom** | Lens zoom (different from dolly) |
-| **Slow push** | Gradual dolly in — builds tension/focus |
+| **Static** (estático) | Câmera travada, sem movimento |
+| **Pan left/right** | A câmera gira na horizontal |
+| **Tilt up/down** | A câmera gira na vertical |
+| **Dolly in/out** | A câmera se aproxima/afasta do sujeito |
+| **Orbit** | A câmera circula o sujeito |
+| **Tracking shot** | A câmera acompanha um sujeito em movimento |
+| **Crane/aerial** | A câmera sobe ou desce |
+| **Handheld** | Leve tremor, ar documental |
+| **Zoom** | Zoom da lente (diferente do dolly) |
+| **Slow push** | Dolly in gradual: cria tensão/foco |
 
 ---
 
-## Style Keywords
+## Palavras-Chave de Estilo
 
-### Cinematic
+### Cinematográfico
 - "cinematic color grading"
 - "anamorphic lens flare"
 - "shallow depth of field"
 - "film grain"
 - "35mm film"
 
-### Commercial/Corporate
+### Comercial/Corporativo
 - "clean commercial lighting"
 - "bright and airy"
 - "professional corporate aesthetic"
 - "even, diffused lighting"
 
-### Documentary
+### Documental
 - "handheld documentary style"
 - "natural lighting"
 - "candid, unposed"
 - "observational camera"
 
-### Social/Trendy
+### Social/Tendência
 - "vertical 9:16"
 - "fast-paced cuts"
 - "bold text overlays"
@@ -93,82 +93,82 @@ Use these terms — video models understand them:
 
 ---
 
-## Model-Specific Tips
+## Dicas Específicas por Modelo
 
-Version-specific limits change often; the video skill's model comparison carries the checked figures.
+Os limites específicos de cada versão mudam com frequência; a comparação de modelos da skill de vídeo traz os números conferidos.
 
 ### Veo (Google)
 
-- Generates sound with the video; describe the audio you want in the prompt
-- Clips are 4, 6, or 8 seconds, so write one shot per prompt
-- Works with detailed, descriptive prompts
-- State the aspect ratio (9:16 or 16:9)
-- Accepts a first frame, a first and last frame, or reference images
+- Gera som junto com o vídeo; descreva no prompt o áudio que você quer
+- Os clipes têm 4, 6 ou 8 segundos, então escreva um plano por prompt
+- Funciona bem com prompts detalhados e descritivos
+- Informe a proporção de tela (9:16 ou 16:9)
+- Aceita um primeiro frame, um primeiro e último frame, ou imagens de referência
 
 ### Runway
 
-- Specify camera movement precisely
-- Image-to-video works from a reference frame; provide one
-- Use the video-to-video model to restyle or edit existing footage
-- Keep prompts short and specific
+- Especifique o movimento de câmera com precisão
+- O image-to-video parte de um frame de referência; forneça um
+- Use o modelo video-to-video para reestilizar ou editar filmagem existente
+- Mantenha os prompts curtos e específicos
 
 ### Kling
 
-- Longer single clips than most (up to 30 seconds on Kling 4.0, per Runway's listing)
-- Suits a longer continuous take
-- Audio is generated with the clip
-- Simpler scenes with fewer subjects hold together better over a long clip
+- Clipes únicos mais longos que a maioria (até 30 segundos no Kling 4.0, segundo a listagem da Runway)
+- Serve para um plano contínuo mais longo
+- O áudio é gerado junto com o clipe
+- Cenas mais simples, com menos sujeitos, se sustentam melhor num clipe longo
 
 ### Pika
 
-- An app for quick iterations and experimentation
-- Adds motion to still images
-- Suits short clips
-- Less control over camera movement
+- Um app para iterações rápidas e experimentação
+- Adiciona movimento a imagens estáticas
+- Serve para clipes curtos
+- Menos controle sobre o movimento de câmera
 
 ---
 
-## Common Prompt Mistakes
+## Erros Comuns de Prompt
 
-| Mistake | Why It Fails | Fix |
+| Erro | Por que falha | Correção |
 |---------|-------------|-----|
-| "A person using our app" | Too vague, no visual detail | Describe the person, setting, lighting, camera |
-| Including text/logos | AI can't render readable text | Add text in post via Hyperframes/CapCut |
-| "Make it viral" | Not a visual instruction | Describe the visual style you want |
-| Extremely long prompts (200+ words) | Models lose focus | Keep to 50-100 words, be specific |
-| No camera direction | Random/static camera | Always specify movement or "static" |
-| "Realistic" alone | Not specific enough | "Photorealistic, natural lighting, shot on RED camera" |
+| "Uma pessoa usando nosso app" | Vago demais, sem detalhe visual | Descreva a pessoa, o cenário, a iluminação, a câmera |
+| Incluir texto/logos | A IA não renderiza texto legível | Adicione o texto na pós-produção via Hyperframes/CapCut |
+| "Faça viralizar" | Não é uma instrução visual | Descreva o estilo visual que você quer |
+| Prompts extremamente longos (200+ palavras) | Os modelos perdem o foco | Mantenha em 50-100 palavras, seja específico |
+| Sem direção de câmera | Câmera aleatória/estática | Sempre especifique o movimento ou "static" |
+| "Realistic" sozinho | Não é específico o bastante | "Photorealistic, natural lighting, shot on RED camera" |
 
 ---
 
-## Prompting Workflow
+## Fluxo de Prompts
 
-1. **Reference first** — find a real video that looks like what you want
-2. **Describe it** — break down: subject, action, camera, style, mood
-3. **Generate 3-4 variations** — same concept, different angles or styles
-4. **Iterate on the best** — refine the prompt based on results
-5. **Composite** — combine AI footage with programmatic text/overlays
+1. **Comece pela referência**: encontre um vídeo real parecido com o que você quer
+2. **Descreva-o**: decomponha em sujeito, ação, câmera, estilo, clima
+3. **Gere 3-4 variações**: mesmo conceito, ângulos ou estilos diferentes
+4. **Itere sobre a melhor**: refine o prompt com base nos resultados
+5. **Componha**: combine a filmagem de IA com texto/sobreposições programáticos
 
 ---
 
-## Aspect Ratios
+## Proporções de Tela
 
-Always specify in your prompt or generation settings:
+Sempre especifique no prompt ou nas configurações de geração:
 
-| Platform | Ratio | Resolution |
+| Plataforma | Proporção | Resolução |
 |----------|-------|-----------|
-| YouTube | 16:9 | 1920x1080 or 3840x2160 |
+| YouTube | 16:9 | 1920x1080 ou 3840x2160 |
 | TikTok/Reels/Shorts | 9:16 | 1080x1920 |
-| Instagram Feed | 1:1 or 4:5 | 1080x1080 or 1080x1350 |
-| Website hero | 16:9 | 1920x1080 |
-| LinkedIn | 16:9 or 1:1 | 1920x1080 |
+| Feed do Instagram | 1:1 ou 4:5 | 1080x1080 ou 1080x1350 |
+| Hero de site | 16:9 | 1920x1080 |
+| LinkedIn | 16:9 ou 1:1 | 1920x1080 |
 
 ---
 
-## Cost Optimization
+## Otimização de Custos
 
-- **Iterate at low resolution** — upscale only the final version
-- **Use Kling for drafts** — cheapest per second, switch to Veo/Runway for finals
-- **Image-to-video** — providing a reference frame saves generation credits and gives better results
-- **Batch similar prompts** — models often offer volume discounts
-- **Cache and reuse** — B-roll clips can be reused across multiple videos
+- **Itere em baixa resolução**: faça upscale só da versão final
+- **Use o Kling para rascunhos**: o mais barato por segundo; troque para Veo/Runway nas versões finais
+- **Image-to-video**: fornecer um frame de referência economiza créditos de geração e dá resultados melhores
+- **Agrupe prompts parecidos**: os modelos costumam oferecer descontos por volume
+- **Armazene e reutilize**: clipes de B-roll podem ser reaproveitados em vários vídeos

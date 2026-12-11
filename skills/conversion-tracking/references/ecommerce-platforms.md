@@ -1,71 +1,71 @@
-# Ecommerce platforms: Shopify, WooCommerce, and the rest
+# Plataformas de ecommerce: Shopify, WooCommerce e as demais
 
-Load this when the conversion is a purchase and the store runs on a platform. It covers what actually works on each platform right now, what recently stopped working (with dates, because "my tracking died" increasingly has a calendar explanation), and the mechanics that apply to every store regardless of platform.
+Carregue este arquivo quando a conversão for uma compra e a loja rodar em uma plataforma. Ele cobre o que de fato funciona em cada plataforma hoje, o que parou de funcionar recentemente (com datas, porque "meu rastreamento morreu" cada vez mais tem uma explicação de calendário) e a mecânica que vale para toda loja, seja qual for a plataforma.
 
-## The mechanics every store shares
+## A mecânica que toda loja compartilha
 
-The order record is the source of truth. Everything below follows from using it properly.
+O registro do pedido é a fonte da verdade. Tudo abaixo decorre de usá-lo direito.
 
-- **Deduplication is mandatory, not optional.** Nearly every ecommerce setup ends up with two senders for the same purchase (a browser pixel and a server event, or a platform's native channel and an app someone installed). Both fire, both count, revenue doubles. Every pair of senders must share an event ID per purchase (Meta deduplicates on `event_id` + event name; GA4 on `transaction_id`), or one of the senders must be removed. When auditing overcounting, inventory the senders before touching any tag.
-- **Value correctness is where trust dies quietly.** Decide once whether reported value includes tax and shipping, apply it identically on every sender, and check the currency. Multi-currency stores can report the shopper's presentment currency to one platform and the store currency to another, which makes ROAS wrong in both directions at once.
-- **Item IDs must match the merchant feed.** Dynamic remarketing and Shopping campaigns join purchase item data against the product feed. IDs that do not match (variant ID sent where the feed carries the parent product ID, or vice versa) break the join silently; campaigns keep running on less data and nothing errors.
-- **Platforms optimise on the funnel, not just the purchase.** View item, add to cart, and begin checkout feed bidding and retargeting. A purchase-only setup works but underfeeds the algorithms.
-- **Refunds are an asymmetry, not a setting.** Google Ads supports conversion adjustments (restate for partial refunds, retract for full ones; gclid and gbraid only, within 54 days of the conversion and within 7 days for bidding to use them, and a retracted conversion can never be adjusted again). GA4 has a standard `refund` event. Meta documents no refund mechanism. Almost nobody wires any of this up, so "are refunds adjusted anywhere?" is a legitimate audit question whose usual answer is no. Consequences in `discrepancies.md`.
+- **A deduplicação é obrigatória, não opcional.** Quase toda configuração de ecommerce acaba com dois emissores para a mesma compra (um pixel de navegador e um evento de servidor, ou o canal nativo da plataforma e um app que alguém instalou). Os dois disparam, os dois contam, a receita dobra. Todo par de emissores deve compartilhar um ID de evento por compra (a Meta deduplica por `event_id` + nome do evento; o GA4, por `transaction_id`), ou um dos emissores precisa ser removido. Ao auditar contagem excessiva, faça o inventário dos emissores antes de mexer em qualquer tag.
+- **A correção do valor é onde a confiança morre em silêncio.** Decida uma única vez se o valor reportado inclui impostos e frete, aplique isso de forma idêntica em todo emissor e confira a moeda. Lojas multimoeda podem reportar a moeda de apresentação do comprador a uma plataforma e a moeda da loja a outra, o que torna o ROAS errado nas duas direções ao mesmo tempo.
+- **Os IDs dos itens precisam bater com o feed do merchant.** O remarketing dinâmico e as campanhas de Shopping cruzam os dados dos itens da compra com o feed de produtos. IDs que não correspondem (ID de variante enviado onde o feed traz o ID do produto-pai, ou vice-versa) quebram o cruzamento em silêncio; as campanhas seguem rodando com menos dados e nada dá erro.
+- **As plataformas otimizam pelo funil, não só pela compra.** Visualização de item, adicionar ao carrinho e início do checkout alimentam os lances e o retargeting. Uma configuração só com compra funciona, mas subalimenta os algoritmos.
+- **Reembolsos são uma assimetria, não uma configuração.** O Google Ads suporta ajustes de conversão (restate para reembolsos parciais, retract para totais; apenas gclid e gbraid, em até 54 dias da conversão e em até 7 dias para os lances os usarem, e uma conversão retratada nunca mais pode ser ajustada). O GA4 tem um evento `refund` padrão. A Meta não documenta nenhum mecanismo de reembolso. Quase ninguém liga nada disso, então "os reembolsos são ajustados em algum lugar?" é uma pergunta de auditoria legítima cuja resposta usual é não. As consequências estão em `discrepancies.md`.
 
 ## Shopify
 
-### The deprecation calendar (check this first in any audit)
+### O calendário de descontinuações (confira isto primeiro em qualquer auditoria)
 
-Shopify removed the places people pasted tracking code for a decade, on these dates, verified against Shopify's own developer documentation:
+A Shopify removeu, nestas datas, os lugares onde as pessoas colaram código de rastreamento durante uma década, conforme verificado na própria documentação para desenvolvedores da Shopify:
 
-| Date | What stopped |
+| Data | O que parou |
 |---|---|
-| 1 Feb 2025 | Apps can no longer create script tags scoped to the order status page |
-| 28 Aug 2025 | Script tags and Additional Scripts stop on Thank you and Order status pages, **Plus stores** |
-| **26 Aug 2026** | The same stop for **all remaining stores**, applied by auto-upgrade whether or not the merchant migrated |
-| 1 Oct 2026 | Apps can no longer create or update storefront script tags (existing ones keep running until 1 Mar 2027) |
-| 1 Mar 2027 | Storefront script tags stop on the storefront proper (the next wave) |
+| 1 fev. 2025 | Apps não podem mais criar script tags com escopo na página de status do pedido |
+| 28 ago. 2025 | Script tags e Additional Scripts param nas páginas Thank you e Order status, **lojas Plus** |
+| **26 ago. 2026** | A mesma parada para **todas as lojas restantes**, aplicada por atualização automática tenha o lojista migrado ou não |
+| 1 out. 2026 | Apps não podem mais criar ou atualizar script tags da vitrine (os existentes continuam rodando até 1 mar. 2027) |
+| 1 mar. 2027 | Script tags da vitrine param na própria vitrine (a próxima onda) |
 
-The failure is silent. Checkout works, the thank-you page renders, only the tags are gone. **Any Shopify store whose conversion tracking "just stopped" in late August 2026 should be checked for this before anything else.** The one-minute check is whether the missing tag lived in checkout's Additional Scripts or came from an app that customised the order pages. Most tracking guides on the internet still teach the dead method, so a user following a recent-looking tutorial can build an already-broken setup today.
+A falha é silenciosa. O checkout funciona, a página de agradecimento renderiza, só as tags sumiram. **Qualquer loja Shopify cujo rastreamento de conversão "simplesmente parou" no fim de agosto de 2026 deve ser checada quanto a isso antes de qualquer outra coisa.** A checagem de um minuto é ver se a tag que sumiu morava nos Additional Scripts do checkout ou vinha de um app que personalizava as páginas do pedido. A maioria dos guias de rastreamento na internet ainda ensina o método morto, então um usuário seguindo um tutorial de aparência recente pode construir hoje uma configuração que já nasce quebrada.
 
-### What works now
+### O que funciona agora
 
-- **The native channels, first.** The Google & YouTube channel installs the Google tag, configures purchase conversion tracking, and sends Enhanced Conversions with hashed checkout data. Purchases ("Checkout completed" only) are also imported server to server through Google's Data Manager, deduplicated against the tag, and the import switches on automatically with the app. The Facebook & Instagram channel at the "Enhanced" or "Maximum" data-sharing setting sends purchases server-side via CAPI. For a store whose destinations are Google Ads and Meta, this is complete, free, and maintained by Shopify, and the honest recommendation is to lead with it. See `server-side.md` for the other options and when a third-party tool earns its fee (other destinations, funnel depth, parameter control, agency multi-store needs).
-- **Web pixels, for everything else.** Custom pixels are added in the admin under Settings, then Customer events, and subscribe to standard events (`page_viewed`, `product_viewed`, `product_added_to_cart`, `checkout_started`, `checkout_completed`). Apps ship app pixels through the same API. This is the only supported way to run your own tracking code through checkout and the order pages.
-- **Know the sandbox before debugging it.** Pixels run sandboxed (custom pixels in a lax sandbox, app pixels strict), with controlled access to browser APIs. Scripts that assume full page access can behave differently inside a pixel than they did in a theme. When a tag misbehaves in a pixel, check the platform's pixel-specific install docs before assuming the tag is wrong.
-- **Checkout events are trustworthy.** `checkout_completed` fires on the platform's own order flow, so the fire-on-confirmed-success rule is satisfied by construction. The lead-gen problem of inferring success does not exist here.
+- **Os canais nativos, primeiro.** O canal Google & YouTube instala a Google tag, configura o rastreamento de conversão de compra e envia Enhanced Conversions com dados do checkout em hash. As compras ("Checkout completed" apenas) também são importadas de servidor para servidor pelo Data Manager do Google, deduplicadas contra a tag, e a importação liga automaticamente com o app. O canal Facebook & Instagram na configuração de compartilhamento de dados "Enhanced" ou "Maximum" envia as compras no lado do servidor via CAPI. Para uma loja cujos destinos são Google Ads e Meta, isso é completo, gratuito e mantido pela Shopify, e a recomendação honesta é começar por ele. Veja `server-side.md` para as outras opções e para quando uma ferramenta de terceiros merece a mensalidade (outros destinos, profundidade de funil, controle de parâmetros, necessidades de agência com várias lojas).
+- **Web pixels, para todo o resto.** Os custom pixels são adicionados no admin em Settings, depois Customer events, e assinam eventos padrão (`page_viewed`, `product_viewed`, `product_added_to_cart`, `checkout_started`, `checkout_completed`). Os apps distribuem app pixels pela mesma API. Esta é a única forma suportada de rodar o seu próprio código de rastreamento no checkout e nas páginas do pedido.
+- **Conheça o sandbox antes de depurá-lo.** Os pixels rodam em sandbox (custom pixels em um sandbox permissivo, app pixels em um estrito), com acesso controlado às APIs do navegador. Scripts que presumem acesso total à página podem se comportar de forma diferente dentro de um pixel do que se comportavam em um tema. Quando uma tag se comporta mal em um pixel, consulte a documentação de instalação específica de pixels da plataforma antes de presumir que a tag está errada.
+- **Os eventos de checkout são confiáveis.** O `checkout_completed` dispara no próprio fluxo de pedido da plataforma, então a regra de disparar no sucesso confirmado é satisfeita por construção. O problema de geração de leads de inferir o sucesso não existe aqui.
 
-### Auditing a Shopify store
+### Auditando uma loja Shopify
 
-1. Date the breakage against the calendar above.
-2. Inventory the senders: native channels connected, app pixels installed, custom pixels defined, any legacy theme code. Overcounting on Shopify is almost always two of these firing for the same purchase without dedup.
-3. Check value settings per sender (tax and shipping in or out, presentment versus store currency).
-4. Verify with a real low-value test order if policy allows, or the platform's test surfaces, and refund it afterwards (noting the refund will not reach Meta).
+1. Date a quebra contra o calendário acima.
+2. Faça o inventário dos emissores: canais nativos conectados, app pixels instalados, custom pixels definidos, qualquer código legado de tema. A contagem excessiva na Shopify quase sempre é dois destes disparando para a mesma compra sem deduplicação.
+3. Confira as configurações de valor por emissor (impostos e frete dentro ou fora, moeda de apresentação versus moeda da loja).
+4. Verifique com um pedido de teste real de baixo valor, se a política permitir, ou com as superfícies de teste da plataforma, e reembolse-o depois (observando que o reembolso não chegará à Meta).
 
 ## WooCommerce
 
-### Two checkouts, two behaviours
+### Dois checkouts, dois comportamentos
 
-WooCommerce currently ships two checkout architectures, and tracking advice must fork on which one the store runs. The classic shortcode checkout renders through PHP templates and fires the hooks and jQuery events a decade of plugins depend on. The Blocks checkout (default for new installs since WooCommerce 8.3) renders through React and does not fire many of them, which quietly breaks older tracking plugins and homemade jQuery listeners. A store that redesigned its checkout and lost tracking usually crossed this line.
+O WooCommerce hoje distribui duas arquiteturas de checkout, e o conselho de rastreamento precisa se bifurcar conforme a que a loja usa. O checkout clássico por shortcode renderiza por templates PHP e dispara os hooks e eventos jQuery dos quais uma década de plugins depende. O checkout Blocks (padrão para novas instalações desde o WooCommerce 8.3) renderiza por React e não dispara muitos deles, o que quebra em silêncio plugins de rastreamento mais antigos e listeners jQuery caseiros. Uma loja que redesenhou o checkout e perdeu o rastreamento geralmente cruzou essa linha.
 
-Version changes matter here too. WooCommerce 10.9 (23 June 2026) moved Store API draft order creation closer to place-order time. WooCommerce's notes don't say it broke anything, but an integration that expected an order to exist early in checkout could miss it (inferred). When a WooCommerce site's tracking stopped, ask what updated that week; the answer is often in the changelog.
+Mudanças de versão também importam aqui. O WooCommerce 10.9 (23 de junho de 2026) aproximou da hora de finalizar o pedido a criação de pedidos-rascunho da Store API. As notas do WooCommerce não dizem que isso quebrou algo, mas uma integração que esperava que um pedido existisse cedo no checkout poderia deixá-lo passar (inferido). Quando o rastreamento de um site WooCommerce parar, pergunte o que foi atualizado naquela semana; a resposta muitas vezes está no changelog.
 
-### What works now
+### O que funciona agora
 
-- **Hook the order, not the page.** The server-side order hooks (`woocommerce_payment_complete`, and `woocommerce_thankyou` as the page-side companion) fire regardless of which checkout renders. Anything keyed on them survives both architectures and every front-end redesign. This is the purest form of reading the order record.
-- **Guard the thank-you page.** The thank-you URL gets refreshed, bookmarked, and revisited. The production-grade pattern is to record a tracked flag in order meta the first time tracking fires for an order and check it before firing again, so every order counts exactly once. Any thank-you-page-based tag without such a guard overcounts.
-- **The plugin route.** Official platform plugins exist for Google and Meta, and independent plugins (Conversion Bridge is a current multi-integration example spanning WooCommerce, Easy Digital Downloads, and dozens of form and membership plugins) handle detection and sending across the WordPress ecosystem. Server-side coverage differs per plugin and shifts between versions, so verify what a given plugin actually sends server-side in its current documentation rather than assuming. The same order-hook and dedup rules apply to whatever the plugin ships.
-- **Caching is a real failure mode.** Aggressive page caching can serve stale checkout and thank-you markup that breaks dynamic tracking. When tracking works logged in and fails logged out, suspect the cache.
-- **Easy Digital Downloads** follows the same shape with its own hooks (`edd_update_payment_status` for the order lifecycle, `edd_refund_order` for refunds).
+- **Acople-se ao pedido, não à página.** Os hooks de pedido do lado do servidor (`woocommerce_payment_complete` e, como companheiro do lado da página, `woocommerce_thankyou`) disparam independentemente de qual checkout renderiza. Tudo que depende deles sobrevive às duas arquiteturas e a qualquer redesenho do front-end. Esta é a forma mais pura de ler o registro do pedido.
+- **Proteja a página de agradecimento.** A URL de agradecimento é atualizada, salva nos favoritos e revisitada. O padrão de nível de produção é gravar um sinalizador de rastreado na meta do pedido na primeira vez que o rastreamento dispara para ele e checá-lo antes de disparar de novo, para que cada pedido conte exatamente uma vez. Qualquer tag baseada na página de agradecimento sem essa proteção conta em excesso.
+- **O caminho dos plugins.** Existem plugins oficiais da plataforma para Google e Meta, e plugins independentes (o Conversion Bridge é um exemplo atual de múltiplas integrações, abrangendo WooCommerce, Easy Digital Downloads e dezenas de plugins de formulário e de associação) cuidam da detecção e do envio em todo o ecossistema WordPress. A cobertura server-side difere por plugin e muda entre versões, então verifique na documentação atual o que um dado plugin realmente envia no lado do servidor em vez de presumir. As mesmas regras de hook de pedido e deduplicação valem para o que quer que o plugin entregue.
+- **O cache é um modo de falha real.** Um cache de página agressivo pode servir marcação obsoleta de checkout e de agradecimento que quebra o rastreamento dinâmico. Quando o rastreamento funciona logado e falha deslogado, suspeite do cache.
+- O **Easy Digital Downloads** segue a mesma forma, com os próprios hooks (`edd_update_payment_status` para o ciclo de vida do pedido, `edd_refund_order` para reembolsos).
 
-### Auditing a WooCommerce store
+### Auditando uma loja WooCommerce
 
-1. Which checkout, classic or Blocks? Everything downstream depends on it.
-2. What updated recently (WooCommerce core, the tracking plugin, the theme)?
-3. Where does the purchase event originate, a page template, a plugin, or an order hook? Page-origin tracking gets the double-fire and cache checks; hook-origin tracking mostly needs the dedup and value checks.
-4. Same sender inventory and value checks as Shopify.
+1. Qual checkout, clássico ou Blocks? Tudo o que vem depois depende disso.
+2. O que foi atualizado recentemente (núcleo do WooCommerce, o plugin de rastreamento, o tema)?
+3. De onde se origina o evento de compra: um template de página, um plugin ou um hook de pedido? O rastreamento originado na página recebe as checagens de disparo duplo e de cache; o originado em hook precisa sobretudo das checagens de deduplicação e de valor.
+4. O mesmo inventário de emissores e as mesmas checagens de valor da Shopify.
 
-## Other platforms, briefly
+## Outras plataformas, em resumo
 
-- **BigCommerce, Squarespace Commerce, Wix Stores** and similar hosted carts vary in how much script access and which native integrations they offer, and their details shift often enough that this file does not attempt to freeze them. Apply the shared mechanics above (identify the order-confirmed moment the platform exposes, inventory senders, dedup, value correctness), check the platform's current documentation for its supported tracking surface, and treat any paste-a-pixel-ID field as browser-side with all the usual losses.
-- **Custom-built stores** are the cleanest case, not the hardest. The backend already knows the order; send conversions from the order-confirmation webhook or handler via the platform APIs or a server-side container (`server-side.md`), attach the click IDs captured at landing, and dedup against any browser pixel that also fires. The fire-on-confirmed-success rule is trivially satisfiable and there is no platform in the way.
+- **BigCommerce, Squarespace Commerce, Wix Stores** e carrinhos hospedados semelhantes variam quanto ao acesso a scripts e às integrações nativas que oferecem, e seus detalhes mudam com frequência suficiente para que este arquivo não tente congelá-los. Aplique a mecânica compartilhada acima (identifique o momento de pedido confirmado que a plataforma expõe, faça o inventário dos emissores, deduplicação, correção do valor), confira a documentação atual da plataforma para ver sua superfície de rastreamento suportada e trate qualquer campo de colar o ID de um pixel como lado do navegador, com todas as perdas de sempre.
+- **Lojas feitas sob medida** são o caso mais limpo, não o mais difícil. O back-end já conhece o pedido; envie as conversões a partir do webhook ou handler de confirmação do pedido, pelas APIs das plataformas ou por um contêiner server-side (`server-side.md`), anexe os click IDs capturados na chegada e deduplique contra qualquer pixel de navegador que também dispare. A regra de disparar no sucesso confirmado é trivialmente satisfeita e não há plataforma no caminho.

@@ -1,71 +1,71 @@
-# Team Voices
+# Vozes do Time
 
-Stage 4 in full: what the company's founders, leaders, and staff say in public about how they grow. Interviews and talks are often the strongest evidence a teardown gets, because people say outright what worked, when, and why. Their job posts say what they plan to do next.
+A etapa 4 por completo: o que fundadores, líderes e funcionários da empresa dizem em público sobre como crescem. Entrevistas e palestras costumam ser a evidência mais forte que um teardown consegue, porque as pessoas dizem abertamente o que funcionou, quando e por quê. As vagas deles dizem o que planejam fazer a seguir.
 
-## Contents
-- Finding the people
-- Finding what they said
-- Getting the words
-- Extracting claims
-- Job posts as strategy documents
+## Conteúdo
+- Encontrar as pessoas
+- Encontrar o que disseram
+- Obter as palavras
+- Extrair afirmações
+- Vagas como documentos de estratégia
 
 ---
 
-## Finding the People
+## Encontrar as Pessoas
 
-Start with leaders whose work shapes growth: founders, CEO, heads of growth, marketing, product, sales, partnerships, community, and devrel. Sources:
+Comece pelos líderes cujo trabalho molda o crescimento: fundadores, CEO, heads de growth, marketing, produto, vendas, parcerias, comunidade e devrel. Fontes:
 
-- The team, about, and press pages, and author bylines on the blog
-- X and Bluesky bios that name the company, and who the founders' accounts follow and reply to most
-- Podcast guest pages and conference speaker lists
-- Funding announcements and press releases, which name leaders and early hires
-- LinkedIn company pages, read by hand (this repo doesn't scrape LinkedIn)
+- As páginas de time, sobre e imprensa e as assinaturas de autores no blog
+- Bios do X e do Bluesky que citam a empresa e quem as contas dos fundadores mais seguem e respondem
+- Páginas de convidados de podcasts e listas de palestrantes de conferências
+- Anúncios de investimento e press releases, que citam líderes e primeiros contratados
+- Páginas de empresa no LinkedIn, lidas manualmente (este repositório não faz scraping do LinkedIn)
 
-Keep it to people speaking publicly in a work capacity. Don't profile private lives, and don't contact anyone.
+Limite-se a pessoas que falam publicamente no exercício da função. Não trace perfis de vida privada e não contate ninguém.
 
-## Finding What They Said
+## Encontrar o que Disseram
 
-| Source | How to find it |
+| Fonte | Como encontrar |
 |---|---|
-| Podcasts | Search "[name] podcast" and "[company] founder interview"; Apple Podcasts and Spotify search; podcast search APIs (Listen Notes, Podscan) if the user has a key |
-| YouTube talks and interviews | Search "[name]" and "[company] [conference]", sorted by views |
-| Conference talks | Event sites, slides on Speaker Deck or SlideShare |
-| X threads | The person's top posts, and searches for "how we grew", "lessons", "ARR", "users" from their handle |
-| Blog posts and newsletters | Their own blog and guest posts, investor blogs, growth newsletters that interviewed them |
-| Founder AMAs | Reddit, Hacker News, Indie Hackers, Product Hunt maker comments |
+| Podcasts | Busque "[nome] podcast" e "[empresa] founder interview"; busca do Apple Podcasts e do Spotify; APIs de busca de podcasts (Listen Notes, Podscan) se o usuário tiver uma chave |
+| Palestras e entrevistas no YouTube | Busque "[nome]" e "[empresa] [conferência]", ordenado por visualizações |
+| Palestras em conferências | Sites dos eventos, slides no Speaker Deck ou SlideShare |
+| Threads no X | Os melhores posts da pessoa e buscas por "how we grew", "lessons", "ARR", "users" a partir do perfil dela |
+| Posts de blog e newsletters | O próprio blog e guest posts, blogs de investidores, newsletters de growth que a entrevistaram |
+| AMAs de fundadores | Reddit, Hacker News, Indie Hackers, comentários de makers no Product Hunt |
 
-## Getting the Words
+## Obter as Palavras
 
-- **YouTube, TikTok, X videos:** transcripts via [ScrapeCreators](../../../tools/integrations/scrapecreators.md) (`/v1/youtube/video/transcript`, `/v1/tiktok/video/transcript`, `/v1/twitter/tweet/transcript`), or YouTube's own captions.
-- **Podcasts:** many feeds publish transcripts (a `podcast:transcript` tag in the RSS feed), and many shows post episodes to YouTube too. Otherwise, download the audio and transcribe it locally.
-- Save each transcript to `teardowns/<target>/voices/<date>-<person>-<show>.txt` with the source link.
+- **YouTube, TikTok, vídeos do X:** transcrições via [ScrapeCreators](../../../tools/integrations/scrapecreators.md) (`/v1/youtube/video/transcript`, `/v1/tiktok/video/transcript`, `/v1/twitter/tweet/transcript`), ou as legendas do próprio YouTube.
+- **Podcasts:** muitos feeds publicam transcrições (uma tag `podcast:transcript` no feed RSS) e muitos programas também postam os episódios no YouTube. Caso contrário, baixe o áudio e transcreva localmente.
+- Salve cada transcrição em `teardowns/<target>/voices/<date>-<person>-<show>.txt` com o link da fonte.
 
-## Extracting Claims
+## Extrair Afirmações
 
-Read every transcript and pull out claims about growth into `voices.csv`:
+Leia cada transcrição e extraia as afirmações sobre crescimento para `voices.csv`:
 
 `said_on,person,role,source,claim,topic,dated_to,quote,link`
 
-- **Topics:** channel, tactic, number, mistake, hire, pricing, positioning, ICP, what's next.
-- **dated_to** is when the thing they describe happened ("our first 1,000 users came from Reddit in early 2024"), which is often different from when they said it.
-- **Quote** the exact words, short. Label every claim "reported": it's what they say, not what was measured.
-- Each claim with a `dated_to` also becomes a row in `moves.csv` (evidence: Inferred, source: reported).
+- **Tópicos:** canal, tática, número, erro, contratação, preço, posicionamento, ICP, o que vem a seguir.
+- **dated_to** é quando aconteceu aquilo que descrevem ("nossos primeiros 1.000 usuários vieram do Reddit no início de 2024"), o que muitas vezes difere de quando disseram.
+- **Cite** as palavras exatas, de forma curta. Rotule toda afirmação como "relatada": é o que eles dizem, não o que foi medido.
+- Toda afirmação com `dated_to` também vira uma linha em `moves.csv` (evidência: Inferido, fonte: relatada).
 
-Then look for:
-- **Claims that match the data** (they say templates drove SEO, and the template family grew before the inflection): strong evidence.
-- **Claims the data doesn't back**: note them. Founders remember the story, not always the order.
-- **Things they say didn't work**: these go straight to plays to skip.
-- **Repeated phrases** across interviews: that's the positioning they've rehearsed.
+Depois procure:
+- **Afirmações que batem com os dados** (dizem que templates impulsionaram o SEO, e a família de templates cresceu antes da inflexão): evidência forte.
+- **Afirmações que os dados não sustentam**: anote. Fundadores lembram da história, nem sempre da ordem.
+- **Coisas que dizem que não funcionaram**: vão direto para os plays a descartar.
+- **Frases repetidas** entre entrevistas: é o posicionamento que eles ensaiaram.
 
-## Job Posts as Strategy Documents
+## Vagas como Documentos de Estratégia
 
-Read the full text of current and past job posts, not just titles. Start with `teardown.mjs jobs <domain> --out teardowns/<target>/jobs.csv`, which finds a public Greenhouse, Lever, or Ashby board and summarizes it: roles by function, marketing channels being hired for, tools named, languages required, and "first marketing hire" wording. Past posts are on Wayback (`web.archive.org/web/*/target.com/careers*`) and on job boards. Saving `jobs.csv` each month lets Watch mode spot new roles by id.
+Leia o texto completo das vagas atuais e passadas, não só os títulos. Comece com `teardown.mjs jobs <domain> --out teardowns/<target>/jobs.csv`, que encontra um quadro público do Greenhouse, Lever ou Ashby e o resume: cargos por função, canais de marketing contratados, ferramentas citadas, idiomas exigidos e expressões como "primeira contratação de marketing". Vagas passadas estão no Wayback (`web.archive.org/web/*/target.com/careers*`) e em portais de vagas. Salvar o `jobs.csv` todo mês permite que o modo Watch identifique novos cargos pelo id.
 
-What to pull from each post:
-- **The mandate:** "own our PLG motion", "scale programmatic SEO to 10,000 pages", "launch our partner program", "build our first outbound team". This is the plan, written down.
-- **Numbers:** team size, targets, budgets ("manage $2M/year in paid").
-- **Tools named:** the stack the team uses.
-- **Reports to:** where the function sits.
-- **First seen:** the date the post first appeared, which dates the push.
+O que extrair de cada vaga:
+- **O mandato:** "ser dono do nosso movimento PLG", "escalar SEO programático para 10.000 páginas", "lançar nosso programa de parceiros", "montar nosso primeiro time de outbound". Esse é o plano, por escrito.
+- **Números:** tamanho do time, metas, orçamentos ("gerenciar US$ 2 mi/ano em mídia paga").
+- **Ferramentas citadas:** o stack que o time usa.
+- **Reporta a:** onde a função se encaixa.
+- **Primeira aparição:** a data em que a vaga apareceu pela primeira vez, que data a investida.
 
-Add each mandate to `moves.csv` as `kind: hire` with the posting date. [TheirStack](../../../tools/integrations/theirstack.md) searches job posts by company if the user has it.
+Adicione cada mandato ao `moves.csv` como `kind: hire` com a data da publicação. A [TheirStack](../../../tools/integrations/theirstack.md) busca vagas por empresa, se o usuário a tiver.

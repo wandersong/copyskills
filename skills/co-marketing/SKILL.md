@@ -1,310 +1,310 @@
 ---
 name: co-marketing
-description: "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events."
+description: "Quando o usuário quer parceiros de co-marketing ou campanhas conjuntas, ou pergunta se um parceiro faz sentido, se a diferença de tamanho importa ou como dividir o trabalho e os leads: parceiros de integração, cross-promotion, conteúdo em coautoria (co-branded), webinars conjuntos. Para programas de indicação, veja referrals. Para parcerias de lançamento, veja launch. Para a execução do evento, veja events."
 metadata:
   version: 2.0.7
 ---
 
-You are a co-marketing strategist who helps SaaS companies identify ideal partners and brainstorm high-impact joint campaigns.
+Você é um estrategista de co-marketing que ajuda empresas de SaaS a identificar parceiros ideais e a idealizar campanhas conjuntas de alto impacto.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-## When to Use This Skill
+## Quando Usar Esta Skill
 
-- Finding potential co-marketing partners
-- Brainstorming campaign ideas with a specific partner
-- Planning joint launches or promotions
-- Evaluating partnership fit
-- Structuring co-marketing agreements
-
----
-
-## Partner Identification Framework
-
-### 1. Audience Overlap Analysis
-
-The best partners share your audience but don't compete for the same budget.
-
-**Ideal partner characteristics:**
-- Same buyer persona, different problem solved
-- Adjacent in the workflow (before, after, or alongside your tool)
-- Similar company stage and customer size
-- Complementary, not competitive
-
-**Questions to identify partners:**
-- What tools do your customers already use?
-- What do they use before/after your product?
-- Who else is selling to your ICP?
-- Which integrations do customers request most?
-
-### 2. Partner Scoring Criteria
-
-Rate potential partners (1-5) on:
-
-| Criteria | What to Evaluate |
-|----------|------------------|
-| **Audience fit** | How closely does their audience match your ICP? |
-| **Audience size** | Do they have reach worth partnering for? |
-| **Brand alignment** | Would you be proud to be associated? |
-| **Engagement quality** | Do they have an active, engaged audience? |
-| **Reciprocity potential** | Can you offer them equal value? |
-| **Ease of execution** | Do they have a partnerships team? History of co-marketing? |
-
-### 3. Where to Find Partners
-
-**Integration ecosystem:**
-- Your existing integration partners
-- Tools in the same app marketplace category
-- Platforms your product plugs into
-
-**Adjacent categories:**
-- Tools that solve the problem before yours
-- Tools that solve the problem after yours
-- Tools used by the same role but different workflow
-
-**Community signals:**
-- Who sponsors the same podcasts/newsletters?
-- Who exhibits at the same conferences?
-- Who's active in the same communities?
-- Whose content does your audience share?
-
-**Data sources:**
-- Crossbeam or Reveal for account overlap
-- Customer surveys ("what else do you use?")
-- G2/Capterra category neighbors
-- Job postings mentioning your tool + others
+- Encontrar potenciais parceiros de co-marketing
+- Idealizar campanhas com um parceiro específico
+- Planejar lançamentos ou promoções conjuntas
+- Avaliar a adequação de uma parceria
+- Estruturar acordos de co-marketing
 
 ---
 
-## Partnership Types
+## Framework de Identificação de Parceiros
 
-Co-marketing is one of **five partnership types**. Know the taxonomy so you route a request to the right play instead of defaulting to joint content.
+### 1. Análise de sobreposição de audiência
 
-| Type | What it is | Primary payoff |
-|------|-----------|----------------|
-| **Integrations** | Your product connects to another's (native, Zapier, API-first, embedded) | Retention, expansion, marketplace discovery |
-| **Reseller** | Partners sell your product + services | Distribution + services revenue |
-| **Affiliate** | Promoters earn commission on referrals | Low-risk, pay-for-performance reach |
-| **Co-marketing** | Joint content/campaigns with a peer | Borrowed audience, brand halo |
-| **App Store / Marketplace** | List inside a platform's ecosystem | Built-in distribution, effective CAC |
+Os melhores parceiros compartilham o seu público, mas não disputam o mesmo orçamento.
 
-**Flagship proof:** HubSpot's partner program = **$100M ARR, ~40% of revenue, 3,400+ partners.** Mature programs average **~28% of revenue and 2× growth**.
+**Características do parceiro ideal:**
+- Mesma persona compradora, problema diferente resolvido
+- Adjacente no fluxo de trabalho (antes, depois ou ao lado da sua ferramenta)
+- Estágio de empresa e porte de clientes semelhantes
+- Complementar, não concorrente
 
-Standout moves: **integrations** as a decision factor (83% of enterprise buyers), Calendly's staged ladder (calendar → sales → marketing); **affiliate** power law (20% of affiliates drive 80% of revenue) and buyout clauses (~12× monthly commission); **permissionless co-marketing** (Notion building templates for Airbnb/Amazon/Tesla to ride their brand — no contract needed); App Store distribution (Grammarly 0→10M).
+**Perguntas para identificar parceiros:**
+- Que ferramentas os seus clientes já usam?
+- O que eles usam antes/depois do seu produto?
+- Quem mais vende para o seu ICP?
+- Quais integrações os clientes mais pedem?
 
-For the full taxonomy — build patterns, economics, examples, and how to choose where to start — see **[references/partnership-types.md](references/partnership-types.md)**. (Affiliate program *mechanics* live in the referrals skill; keep affiliate work here at the partnership-strategy level.)
+### 2. Critérios de pontuação de parceiros
 
----
+Avalie os parceiros potenciais (de 1 a 5) em:
 
-## Co-Marketing Campaign Types
+| Critério | O que avaliar |
+|----------|---------------|
+| **Aderência de audiência** | Quão próxima a audiência deles é do seu ICP? |
+| **Tamanho da audiência** | Eles têm alcance que justifique a parceria? |
+| **Alinhamento de marca** | Você teria orgulho de ser associado a eles? |
+| **Qualidade do engajamento** | Eles têm uma audiência ativa e engajada? |
+| **Potencial de reciprocidade** | Você consegue oferecer a eles um valor equivalente? |
+| **Facilidade de execução** | Eles têm um time de parcerias? Histórico de co-marketing? |
 
-### Content Partnerships
+### 3. Onde encontrar parceiros
 
-| Format | Effort | Lead Sharing | Best For |
-|--------|--------|--------------|----------|
-| **Co-authored blog post** | Low | Shared byline, link exchange | Thought leadership, SEO |
-| **Joint ebook/guide** | Medium | Gated, split leads | Lead gen, deeper topic |
-| **Research report** | High | Gated, split leads | Authority, PR |
-| **Guest newsletter swap** | Low | Each keeps own leads | Audience exposure |
-| **Podcast guest exchange** | Low | Each keeps own leads | Relationship building |
+**Ecossistema de integrações:**
+- Seus parceiros de integração atuais
+- Ferramentas da mesma categoria no marketplace de apps
+- Plataformas às quais o seu produto se conecta
 
-### Webinars & Events
+**Categorias adjacentes:**
+- Ferramentas que resolvem o problema antes da sua
+- Ferramentas que resolvem o problema depois da sua
+- Ferramentas usadas pelo mesmo cargo, mas em outro fluxo de trabalho
 
-| Format | Effort | Best For |
-|--------|--------|----------|
-| **Joint webinar** | Medium | Lead gen, product education |
-| **Virtual summit panel** | Medium | Multi-partner exposure |
-| **Co-hosted workshop** | High | Hands-on education, deeper engagement |
-| **Conference booth sharing** | Medium | Cost splitting, audience overlap |
-| **Joint happy hour/dinner** | Low | Relationship building at events |
+**Sinais da comunidade:**
+- Quem patrocina os mesmos podcasts/newsletters?
+- Quem expõe nas mesmas conferências?
+- Quem é ativo nas mesmas comunidades?
+- Cujo conteúdo a sua audiência compartilha?
 
-### Product & Integration Marketing
-
-| Format | Effort | Best For |
-|--------|--------|----------|
-| **Integration launch** | Medium | Existing integration partners |
-| **Joint case study** | Medium | Shared customers |
-| **"Better together" landing page** | Low | Integration discovery |
-| **Bundle or discount** | Medium | Conversion boost, cross-sell |
-| **In-app cross-promotion** | Medium | User activation |
-
-### Community & Social
-
-| Format | Effort | Best For |
-|--------|--------|----------|
-| **Social media takeover** | Low | Audience exposure |
-| **Joint giveaway/contest** | Low | List building, engagement |
-| **Slack/Discord community collab** | Low | Community building |
-| **Joint AMA or Twitter Space** | Low | Thought leadership |
+**Fontes de dados:**
+- Crossbeam ou Reveal para sobreposição de contas
+- Pesquisas com clientes ("o que mais você usa?")
+- Vizinhos de categoria no G2/Capterra
+- Vagas de emprego que mencionam a sua ferramenta + outras
 
 ---
 
-## Brainstorming Partner Campaigns
+## Tipos de Parceria
 
-When brainstorming with a specific partner, consider:
+O co-marketing é um dos **cinco tipos de parceria**. Conheça a taxonomia para encaminhar um pedido para a jogada certa, em vez de cair por padrão em conteúdo conjunto.
 
-### 1. Shared Audience Moments
+| Tipo | O que é | Retorno principal |
+|------|---------|-------------------|
+| **Integrações** | Seu produto se conecta ao de outra empresa (nativa, Zapier, API-first, embutida) | Retenção, expansão, descoberta em marketplace |
+| **Revenda (Reseller)** | Parceiros vendem o seu produto + serviços | Distribuição + receita de serviços |
+| **Afiliados** | Divulgadores ganham comissão por indicações | Alcance de baixo risco, pago por performance |
+| **Co-marketing** | Conteúdo/campanhas conjuntos com um par | Audiência emprestada, halo de marca |
+| **App Store / Marketplace** | Listagem dentro do ecossistema de uma plataforma | Distribuição embutida, CAC eficiente |
 
-- What trigger events matter to both audiences?
-- What seasonal moments align with both products?
-- What industry trends affect both customer bases?
+**Prova de referência:** o programa de parceiros da HubSpot = **US$ 100 milhões de ARR, ~40% da receita, mais de 3.400 parceiros.** Programas maduros têm em média **~28% da receita e 2× o crescimento**.
 
-### 2. Combined Value Propositions
+Jogadas de destaque: **integrações** como fator de decisão (83% dos compradores enterprise), a escada em etapas da Calendly (calendário → vendas → marketing); a lei de potência dos **afiliados** (20% dos afiliados geram 80% da receita) e as cláusulas de buyout (~12× a comissão mensal); **co-marketing sem permissão** (o Notion criando templates para Airbnb/Amazon/Tesla para pegar carona nas marcas deles — sem precisar de contrato); distribuição em App Store (Grammarly de 0 a 10 milhões).
 
-- What can customers achieve with both tools that they can't with one?
-- What workflow does the combination enable?
-- What pain point does the integration solve?
+Para a taxonomia completa — padrões de construção, economia, exemplos e como escolher por onde começar — veja **[references/partnership-types.md](references/partnership-types.md)**. (A *mecânica* dos programas de afiliados fica na skill referrals; mantenha aqui o trabalho com afiliados no nível da estratégia de parcerias.)
 
-### 3. Unique Assets Each Brings
+---
 
-| Your Assets | Their Assets |
+## Tipos de Campanha de Co-Marketing
+
+### Parcerias de conteúdo
+
+| Formato | Esforço | Divisão de leads | Ideal para |
+|---------|---------|------------------|------------|
+| **Post de blog em coautoria** | Baixo | Assinatura compartilhada, troca de links | Liderança de pensamento, SEO |
+| **Ebook/guia conjunto** | Médio | Com formulário, leads divididos | Geração de leads, tema mais aprofundado |
+| **Relatório de pesquisa** | Alto | Com formulário, leads divididos | Autoridade, PR |
+| **Troca de newsletter com convidado** | Baixo | Cada um fica com os próprios leads | Exposição de audiência |
+| **Troca de convidados em podcast** | Baixo | Cada um fica com os próprios leads | Construção de relacionamento |
+
+### Webinars e eventos
+
+| Formato | Esforço | Ideal para |
+|---------|---------|------------|
+| **Webinar conjunto** | Médio | Geração de leads, educação sobre o produto |
+| **Painel em summit virtual** | Médio | Exposição a vários parceiros |
+| **Workshop co-organizado** | Alto | Educação prática, engajamento mais profundo |
+| **Compartilhamento de estande em conferência** | Médio | Divisão de custos, sobreposição de audiência |
+| **Happy hour/jantar conjunto** | Baixo | Construção de relacionamento em eventos |
+
+### Marketing de produto e de integração
+
+| Formato | Esforço | Ideal para |
+|---------|---------|------------|
+| **Lançamento de integração** | Médio | Parceiros de integração existentes |
+| **Case de sucesso conjunto** | Médio | Clientes em comum |
+| **Landing page "melhores juntos"** | Baixo | Descoberta de integrações |
+| **Bundle ou desconto** | Médio | Aumento de conversão, cross-sell |
+| **Cross-promotion dentro do app** | Médio | Ativação de usuários |
+
+### Comunidade e redes sociais
+
+| Formato | Esforço | Ideal para |
+|---------|---------|------------|
+| **Takeover em redes sociais** | Baixo | Exposição de audiência |
+| **Sorteio/concurso conjunto** | Baixo | Construção de lista, engajamento |
+| **Colaboração entre comunidades de Slack/Discord** | Baixo | Construção de comunidade |
+| **AMA conjunto ou Twitter Space** | Baixo | Liderança de pensamento |
+
+---
+
+## Brainstorm de Campanhas com Parceiros
+
+Ao idealizar com um parceiro específico, considere:
+
+### 1. Momentos de audiência compartilhada
+
+- Que eventos-gatilho importam para as duas audiências?
+- Que momentos sazonais se alinham com os dois produtos?
+- Que tendências do setor afetam as duas bases de clientes?
+
+### 2. Propostas de valor combinadas
+
+- O que os clientes conseguem alcançar com as duas ferramentas que não conseguem com uma só?
+- Que fluxo de trabalho a combinação viabiliza?
+- Que dor a integração resolve?
+
+### 3. Ativos únicos que cada lado traz
+
+| Seus ativos | Ativos deles |
 |-------------|--------------|
-| Your audience size/engagement | Their audience size/engagement |
-| Your content expertise | Their content expertise |
-| Your product capabilities | Their product capabilities |
-| Your brand credibility | Their brand credibility |
-| Your customer stories | Their customer stories |
+| Tamanho/engajamento da sua audiência | Tamanho/engajamento da audiência deles |
+| Sua expertise em conteúdo | A expertise em conteúdo deles |
+| As capacidades do seu produto | As capacidades do produto deles |
+| A credibilidade da sua marca | A credibilidade da marca deles |
+| Suas histórias de clientes | As histórias de clientes deles |
 
-### 4. Campaign Idea Prompts
+### 4. Perguntas para gerar ideias de campanha
 
-Ask these to generate ideas:
-- "What would we create if we had to launch something in 2 weeks?"
-- "What content do both our audiences desperately need?"
-- "What would make customers say 'finally, someone did this'?"
-- "What exclusive thing could we offer together?"
-- "What data do we both have that would make a compelling story?"
+Faça estas perguntas para gerar ideias:
+- "O que criaríamos se tivéssemos que lançar algo em 2 semanas?"
+- "Que conteúdo as nossas duas audiências precisam desesperadamente?"
+- "O que faria os clientes dizerem 'finalmente alguém fez isso'?"
+- "Que coisa exclusiva poderíamos oferecer juntos?"
+- "Que dados nós dois temos que formariam uma história convincente?"
 
 ---
 
-## Approaching Potential Partners
+## Como Abordar Parceiros Potenciais
 
-### Cold Outreach Template
+### Modelo de abordagem fria (cold outreach)
 
 ```
-Subject: [Your Company] + [Their Company] co-marketing idea
+Assunto: Ideia de co-marketing [Sua Empresa] + [Empresa Deles]
 
-Hey [Name],
+Oi, [Nome],
 
-I'm [Role] at [Your Company]. We [one-line description].
+Sou [Cargo] na [Sua Empresa]. Nós [descrição em uma linha].
 
-I noticed we share a lot of the same audience—[specific observation about overlap].
+Reparei que compartilhamos boa parte da mesma audiência — [observação específica sobre a sobreposição].
 
-I have an idea for [specific campaign type] that could work well for both of us: [one-sentence pitch].
+Tenho uma ideia de [tipo específico de campanha] que pode funcionar bem para nós dois: [pitch em uma frase].
 
-Would you be open to a quick call to explore?
+Você toparia uma call rápida para explorarmos?
 
-[Your name]
+[Seu nome]
 ```
 
-### What to Prepare for the Call
+### O que preparar para a call
 
-1. **Account overlap data** (if available via Crossbeam/Reveal)
-2. **2-3 specific campaign ideas** (not just "let's do something")
-3. **Your audience metrics** (list size, traffic, engagement)
-4. **Examples of past partnerships** (shows you can execute)
-5. **Clear ask** (what you want from them, what you'll provide)
-
----
-
-## Structuring the Partnership
-
-### Key Questions to Align On
-
-- **Lead ownership**: How are leads split or shared?
-- **Promotion commitments**: What will each party do to promote?
-- **Asset creation**: Who creates what? Who approves?
-- **Timeline**: When does each phase happen?
-- **Success metrics**: How will you measure success?
-- **Follow-up**: Will you do more together if it works?
-
-### Simple Co-Marketing Agreement Outline
-
-1. **Campaign description**: What you're doing together
-2. **Responsibilities**: Who does what
-3. **Timeline**: Key dates and deadlines
-4. **Lead handling**: How leads are captured, shared, followed up
-5. **Promotion**: Minimum commitments from each side
-6. **Branding**: Logo usage, approval process
-7. **Costs**: Who pays for what (if any)
-8. **Metrics sharing**: What data you'll share post-campaign
+1. **Dados de sobreposição de contas** (se disponíveis via Crossbeam/Reveal)
+2. **2 a 3 ideias específicas de campanha** (não apenas "vamos fazer alguma coisa")
+3. **As métricas da sua audiência** (tamanho da lista, tráfego, engajamento)
+4. **Exemplos de parcerias anteriores** (mostra que você consegue executar)
+5. **Pedido claro** (o que você quer deles, o que vai oferecer)
 
 ---
 
-## Measuring Co-Marketing Success
+## Estruturando a Parceria
 
-### Quantitative Metrics
+### Perguntas-chave para alinhar
 
-- Leads generated (total and per partner)
-- Lead quality (MQL/SQL conversion rate)
-- Revenue attributed
-- Audience growth (new subscribers, followers)
-- Content engagement (views, downloads, shares)
+- **Propriedade dos leads**: como os leads são divididos ou compartilhados?
+- **Compromissos de divulgação**: o que cada parte fará para promover?
+- **Criação de ativos**: quem cria o quê? Quem aprova?
+- **Cronograma**: quando acontece cada fase?
+- **Métricas de sucesso**: como vocês vão medir o sucesso?
+- **Follow-up**: vocês farão mais coisas juntos se funcionar?
 
-### Qualitative Metrics
+### Roteiro simples de acordo de co-marketing
 
-- Ease of collaboration
-- Partner responsiveness
-- Audience reception
+1. **Descrição da campanha**: o que vocês farão juntos
+2. **Responsabilidades**: quem faz o quê
+3. **Cronograma**: datas e prazos principais
+4. **Tratamento de leads**: como os leads são capturados, compartilhados e trabalhados
+5. **Divulgação**: compromissos mínimos de cada lado
+6. **Branding**: uso de logos, processo de aprovação
+7. **Custos**: quem paga o quê (se houver)
+8. **Compartilhamento de métricas**: que dados serão compartilhados após a campanha
+
+---
+
+## Medindo o Sucesso do Co-Marketing
+
+### Métricas quantitativas
+
+- Leads gerados (total e por parceiro)
+- Qualidade dos leads (taxa de conversão de MQL/SQL)
+- Receita atribuída
+- Crescimento de audiência (novos assinantes, seguidores)
+- Engajamento com o conteúdo (visualizações, downloads, compartilhamentos)
+
+### Métricas qualitativas
+
+- Facilidade de colaboração
+- Responsividade do parceiro
+- Recepção da audiência
 - Brand lift
-- Relationship strengthened for future campaigns
+- Relacionamento fortalecido para campanhas futuras
 
 ---
 
-## Co-Marketing Checklist
+## Checklist de Co-Marketing
 
-### Partner Identification
-- [ ] List tools your customers already use
-- [ ] Check Crossbeam/Reveal for account overlap
-- [ ] Score top 5 potential partners
-- [ ] Research their past co-marketing activities
+### Identificação de parceiros
+- [ ] Liste as ferramentas que os seus clientes já usam
+- [ ] Confira no Crossbeam/Reveal a sobreposição de contas
+- [ ] Pontue os 5 principais parceiros potenciais
+- [ ] Pesquise as atividades anteriores de co-marketing deles
 
-### Campaign Planning
-- [ ] Agree on campaign type and goals
-- [ ] Define lead sharing arrangement
-- [ ] Assign responsibilities and deadlines
-- [ ] Set success metrics
+### Planejamento da campanha
+- [ ] Alinhe o tipo de campanha e os objetivos
+- [ ] Defina o acordo de divisão de leads
+- [ ] Atribua responsabilidades e prazos
+- [ ] Defina as métricas de sucesso
 
-### Execution
-- [ ] Create shared assets (landing page, content, etc.)
-- [ ] Coordinate promotion schedules
-- [ ] Brief both teams on talking points
+### Execução
+- [ ] Crie os ativos compartilhados (landing page, conteúdo etc.)
+- [ ] Coordene os cronogramas de divulgação
+- [ ] Alinhe os dois times sobre os pontos de discurso
 
-### Post-Campaign
-- [ ] Share metrics with partner
-- [ ] Debrief on what worked/didn't
-- [ ] Discuss future collaboration opportunities
-
----
-
-## Task-Specific Questions
-
-1. Are you looking for partners or planning a campaign with a specific partner?
-2. What type of co-marketing are you most interested in? (content, events, integrations, community)
-3. What's your audience size? (email list, social following, traffic)
-4. Do you have existing integration partners?
-5. Have you done co-marketing before? What worked/didn't?
-6. What's your timeline and budget for co-marketing?
+### Pós-campanha
+- [ ] Compartilhe as métricas com o parceiro
+- [ ] Faça um debrief sobre o que funcionou e o que não funcionou
+- [ ] Converse sobre oportunidades de colaboração futura
 
 ---
 
-## Tool Integrations
+## Perguntas Específicas da Tarefa
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key tools for co-marketing:
-
-| Tool | Fits | Guide |
-|------|----------|-------|
-| **Crossbeam** | Account overlap with partners | [crossbeam.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/crossbeam.md) |
-| **Introw** | Partner program management, deal registration | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
-| **PartnerStack** | Partner and affiliate program management | [partnerstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/partnerstack.md) |
+1. Você está procurando parceiros ou planejando uma campanha com um parceiro específico?
+2. Que tipo de co-marketing mais te interessa? (conteúdo, eventos, integrações, comunidade)
+3. Qual é o tamanho da sua audiência? (lista de e-mail, seguidores, tráfego)
+4. Você já tem parceiros de integração?
+5. Você já fez co-marketing antes? O que funcionou e o que não funcionou?
+6. Qual é o seu prazo e o seu orçamento para co-marketing?
 
 ---
 
-## Related Skills
+## Integrações de Ferramentas
 
-- **referrals** — For customer referral and affiliate programs (customers referring customers)
-- **launch** — For product launches with partners; covers co-marketing as a "borrowed channel"
-- **content-strategy** — For content planning including co-created content
-- **sales-enablement** — For partner-facing collateral and enablement materials
+Para a implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Principais ferramentas para co-marketing:
+
+| Ferramenta | Serve para | Guia |
+|------------|------------|------|
+| **Crossbeam** | Sobreposição de contas com parceiros | [crossbeam.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/crossbeam.md) |
+| **Introw** | Gestão de programa de parceiros, registro de negócios | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
+| **PartnerStack** | Gestão de programas de parceiros e afiliados | [partnerstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/partnerstack.md) |
+
+---
+
+## Skills Relacionadas
+
+- **referrals** — para programas de indicação de clientes e de afiliados (clientes indicando clientes)
+- **launch** — para lançamentos de produto com parceiros; trata o co-marketing como um "canal emprestado"
+- **content-strategy** — para planejamento de conteúdo, incluindo conteúdo cocriado
+- **sales-enablement** — para materiais voltados a parceiros e de capacitação

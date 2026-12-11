@@ -1,175 +1,175 @@
-# Market Sizing
+# Dimensionamento de Mercado
 
-Adapted from a contribution by @imMamdouhaboammar (PR #418).
+Adaptado de uma contribuição de @imMamdouhaboammar (PR #418).
 
-Use this reference when the market-quality gate raises the question "is this market big enough to plan around?" or when the user asks directly how big a market is. The goal is a defensible range that supports a decision (enter, narrow, validate, or avoid). A precise-looking number with no visible math does more harm than an honest range.
+Use esta referência quando o portão de qualidade de mercado levantar a pergunta "esse mercado é grande o suficiente para planejar em cima dele?" ou quando o usuário perguntar diretamente qual é o tamanho de um mercado. O objetivo é uma faixa defensável que sustente uma decisão (entrar, estreitar, validar ou evitar). Um número com aparência precisa e sem conta visível faz mais mal do que uma faixa honesta.
 
-## Contents
-- [Define the market first](#define-the-market-first)
-- [TAM, SAM, SOM in plain terms](#tam-sam-som-in-plain-terms)
-- [The four sizing methods](#the-four-sizing-methods)
-- [Evidence and confidence](#evidence-and-confidence)
-- [Market attractiveness scorecard](#market-attractiveness-scorecard)
-- [Where this feeds the plan](#where-this-feeds-the-plan)
-- [Common mistakes](#common-mistakes)
+## Conteúdo
+- [Defina o mercado primeiro](#defina-o-mercado-primeiro)
+- [TAM, SAM e SOM em linguagem simples](#tam-sam-e-som-em-linguagem-simples)
+- [Os quatro métodos de dimensionamento](#os-quatro-métodos-de-dimensionamento)
+- [Evidência e confiança](#evidência-e-confiança)
+- [Scorecard de atratividade de mercado](#scorecard-de-atratividade-de-mercado)
+- [Onde isso alimenta o plano](#onde-isso-alimenta-o-plano)
+- [Erros comuns](#erros-comuns)
 
-## Define the market first
+## Defina o mercado primeiro
 
-Sizing a vague category ("healthcare," "SaaS") produces a meaningless number. Before estimating anything, write a one-sentence market definition covering geography, buyer, use case, and price model.
+Dimensionar uma categoria vaga ("saúde", "SaaS") produz um número sem sentido. Antes de estimar qualquer coisa, escreva uma definição de mercado de uma frase cobrindo geografia, comprador, caso de uso e modelo de preço.
 
-> AI note-taking tools for sales teams at English-speaking B2B SaaS companies with 20-500 employees, sold per seat.
+> Ferramentas de anotação com IA para times de vendas de empresas de SaaS B2B de língua inglesa com 20–500 funcionários, vendidas por assento.
 
-State what is out of scope too (adjacent segments, other geographies, enterprise).
+Diga também o que está fora do escopo (segmentos adjacentes, outras geografias, enterprise).
 
-## TAM, SAM, SOM in plain terms
+## TAM, SAM e SOM em linguagem simples
 
-| Layer | Plain meaning | Narrowed by |
+| Camada | Significado simples | Estreitada por |
 |---|---|---|
-| **TAM** (total addressable market) | Annual spend if every possible buyer of this category bought | Category definition only |
-| **SAM** (serviceable addressable market) | The slice you could actually serve with your product as it exists | Geography, segment, use case, language, price band, integrations |
-| **SOM** (serviceable obtainable market) | What you can realistically win in the next 1-3 years | Channels, budget, sales capacity, conversion rates, competition |
+| **TAM** (total addressable market, mercado total endereçável) | Gasto anual se todo comprador possível dessa categoria comprasse | Apenas a definição da categoria |
+| **SAM** (serviceable addressable market, mercado endereçável atendível) | A fatia que você poderia de fato atender com o produto como ele existe hoje | Geografia, segmento, caso de uso, idioma, faixa de preço, integrações |
+| **SOM** (serviceable obtainable market, mercado obtível atendível) | O que você consegue conquistar de forma realista nos próximos 1–3 anos | Canais, orçamento, capacidade de vendas, taxas de conversão, concorrência |
 
-SOM is the number that matters for a marketing plan. TAM mostly matters for fundraising narratives, and a large TAM proves nothing about demand. Size TAM only when someone needs it.
+O SOM é o número que importa para um plano de marketing. O TAM importa principalmente para narrativas de captação, e um TAM grande não prova nada sobre demanda. Dimensione o TAM apenas quando alguém precisar dele.
 
-## The four sizing methods
+## Os quatro métodos de dimensionamento
 
-The mini-examples below use one made-up product (an AI note-taker for sales teams) with illustrative numbers, to show the math. They aren't real market data.
+Os miniexemplos abaixo usam um único produto inventado (um anotador de reuniões com IA para times de vendas) com números ilustrativos, para mostrar a conta. Não são dados reais de mercado.
 
 
-No single method is reliable alone. Run at least two, then compare.
+Nenhum método sozinho é confiável. Rode pelo menos dois e compare.
 
 ### 1. Bottom-up
 
-`reachable buyers × expected annual spend × realistic capture rate`
+`compradores alcançáveis × gasto anual esperado × taxa realista de captura`
 
-Best for local services, B2B niches, agencies, and marketplaces where buyers can be counted.
+Melhor para serviços locais, nichos B2B, agências e marketplaces em que os compradores podem ser contados.
 
-**Mini-example** (sales note-taker, SAM):
-- ~18,000 B2B SaaS companies in range (LinkedIn company filter, Crunchbase export)
-- Average 8 sales seats each, $25/seat/month = $2,400/year per account
-- SAM ≈ 18,000 × $2,400 = **~$43M/year**
-- SOM at 1-2% capture by end of Year 1 = **$0.4M-$0.9M ARR**
+**Miniexemplo** (anotador para vendas, SAM):
+- ~18.000 empresas de SaaS B2B na faixa (filtro de empresas do LinkedIn, exportação do Crunchbase)
+- Média de 8 assentos de vendas cada, US$ 25/assento/mês = US$ 2.400/ano por conta
+- SAM ≈ 18.000 × US$ 2.400 = **~US$ 43 milhões/ano**
+- SOM com 1–2% de captura até o fim do Ano 1 = **US$ 0,4 milhão–0,9 milhão de ARR**
 
-Weak points: the seat count and capture rate are assumptions. Label them as such.
+Pontos fracos: o número de assentos e a taxa de captura são premissas. Rotule-os como tal.
 
-### 2. Search-led
+### 2. Guiado por busca
 
-Estimate demand from high-intent keyword clusters, then apply click and conversion assumptions.
+Estime a demanda a partir de clusters de palavras-chave de alta intenção e depois aplique premissas de clique e conversão.
 
-**Mini-example:**
-- High-intent cluster ("AI meeting notes for sales," "Gong alternative," "sales call summary tool"): ~9,000 searches/month across 40 terms
-- Achievable click share at page-one rankings: 10-20% → 900-1,800 visits/month
-- Visit-to-trial 4%, trial-to-paid 20% → 7-14 new accounts/month
-- At $2,400/year per account: **~$0.2M-$0.4M new ARR/year** from search alone
+**Miniexemplo:**
+- Cluster de alta intenção ("AI meeting notes for sales", "Gong alternative", "sales call summary tool"): ~9.000 buscas/mês em 40 termos
+- Participação de cliques alcançável com ranqueamento na primeira página: 10–20% → 900–1.800 visitas/mês
+- Visita-para-trial 4%, trial-para-pago 20% → 7–14 novas contas/mês
+- A US$ 2.400/ano por conta: **~US$ 0,2 milhão–0,4 milhão de novo ARR/ano** só com busca
 
-Search volume is an intent proxy. It measures people actively looking, which undercounts latent demand and categories buyers don't search for by name. CPC levels and competitor ad density show how much others will pay for that intent.
+O volume de busca é um proxy de intenção. Ele mede pessoas procurando ativamente, o que subestima a demanda latente e categorias que os compradores não buscam pelo nome. Os níveis de CPC e a densidade de anúncios dos concorrentes mostram quanto os outros pagarão por essa intenção.
 
-### 3. Competitor-led
+### 3. Guiado por concorrentes
 
-Infer market size and maturity from what competitors visibly earn.
+Infira o tamanho e a maturidade do mercado a partir do que os concorrentes visivelmente faturam.
 
-**Mini-example:**
-- 6 direct competitors; 2 report ARR publicly or via press (~$15M and ~$8M), the other 4 estimated from headcount (~40-80 staff each at ~$150K revenue per employee → ~$6M-$12M each)
-- Combined visible revenue: **~$47M-$71M**
-- Cross-check: review counts on G2 and Capterra, pricing pages, hiring pace, ad activity
+**Miniexemplo:**
+- 6 concorrentes diretos; 2 divulgam o ARR publicamente ou pela imprensa (~US$ 15 milhões e ~US$ 8 milhões), os outros 4 estimados pelo headcount (~40–80 funcionários cada, a ~US$ 150 mil de receita por funcionário → ~US$ 6 milhões–12 milhões cada)
+- Receita visível combinada: **~US$ 47 milhões–71 milhões**
+- Conferência cruzada: contagem de avaliações no G2 e no Capterra, páginas de preço, ritmo de contratação, atividade de anúncios
 
-If the combined revenue of competitors is larger than your SAM estimate, your SAM is probably too narrow (or competitors serve segments you excluded). In this example, $47M-$71M exceeds the $43M bottom-up SAM, which suggests competitors also sell to enterprise or non-sales teams. If combined revenue is tiny, the category may be early or the demand may be weaker than it looks.
+Se a receita combinada dos concorrentes for maior do que a sua estimativa de SAM, o seu SAM provavelmente está estreito demais (ou os concorrentes atendem segmentos que você excluiu). Neste exemplo, US$ 47 milhões–71 milhões excedem o SAM bottom-up de US$ 43 milhões, o que sugere que os concorrentes também vendem para enterprise ou para times que não são de vendas. Se a receita combinada for minúscula, a categoria pode estar em fase inicial ou a demanda pode ser mais fraca do que parece.
 
-### 4. Channel-led
+### 4. Guiado por canais
 
-Size the market you can reach through specific channels with the current budget. This is often the most useful number for an early-stage plan because it bakes in execution limits.
+Dimensione o mercado que você consegue alcançar por canais específicos com o orçamento atual. Muitas vezes é o número mais útil para um plano em estágio inicial, porque embute os limites de execução.
 
-**Mini-example** (Seed stage, $10K/month paid budget):
-- LinkedIn: target audience of ~60,000 sales leaders in segment; $10K/month at ~$80 CPL → ~125 leads/month → 10% to paid → ~12 accounts/month
-- Outbound: 1 SDR, 1,000 accounts/month, 1.5% meeting rate, 25% close → ~4 accounts/month
-- Combined: ~16 accounts/month ≈ **~$0.45M new ARR/year**, capped by budget and headcount
+**Miniexemplo** (estágio seed, US$ 10 mil/mês de orçamento de mídia paga):
+- LinkedIn: público-alvo de ~60.000 líderes de vendas no segmento; US$ 10 mil/mês a ~US$ 80 de CPL → ~125 leads/mês → 10% para pago → ~12 contas/mês
+- Outbound: 1 SDR, 1.000 contas/mês, 1,5% de taxa de reunião, 25% de fechamento → ~4 contas/mês
+- Combinado: ~16 contas/mês ≈ **~US$ 0,45 milhão de novo ARR/ano**, limitado por orçamento e headcount
 
-### Triangulate and cross-check
+### Triangule e confira
 
-Put each method's result side by side for the same layer (usually SOM or SAM):
+Coloque o resultado de cada método lado a lado para a mesma camada (geralmente SOM ou SAM):
 
-| Method | SOM estimate (Year 1) | Key assumption | Confidence |
+| Método | Estimativa de SOM (Ano 1) | Premissa-chave | Confiança |
 |---|---|---|---|
-| Bottom-up | $0.4M-$0.9M | 1-2% capture | Medium |
-| Search-led | $0.2M-$0.4M (search channel only) | 10-20% click share | Medium |
-| Channel-led | ~$0.45M | $80 CPL holds at scale | Low |
+| Bottom-up | US$ 0,4 milhão–0,9 milhão | 1–2% de captura | Média |
+| Guiado por busca | US$ 0,2 milhão–0,4 milhão (apenas o canal de busca) | 10–20% de participação de cliques | Média |
+| Guiado por canais | ~US$ 0,45 milhão | O CPL de US$ 80 se mantém em escala | Baixa |
 
-How to read the comparison:
-- **Compare like with like.** The search-led figure covers one channel, so it's a floor for SOM rather than a competing estimate. Here, bottom-up and channel-led agree around $0.4M-$0.5M, and search alone gets about halfway there, which is consistent.
-- **Estimates overlap** → the overlap is your working range.
-- **Estimates differ by more than ~3×** → one assumption is broken. Find it before presenting any number.
-- **Bottom-up far exceeds channel-led** → demand exists but the plan can't reach it yet. That points to a budget or channel constraint, which belongs in Section 10 (funding-stage unlocks).
-- **Channel-led far exceeds bottom-up** → the reachable-buyer count is probably too low, or the channel assumptions are optimistic.
+Como ler a comparação:
+- **Compare coisas comparáveis.** O número guiado por busca cobre um único canal, então é um piso para o SOM, não uma estimativa concorrente. Aqui, o bottom-up e o guiado por canais concordam em torno de US$ 0,4 milhão–0,5 milhão, e a busca sozinha chega a cerca de metade disso, o que é consistente.
+- **As estimativas se sobrepõem** → a sobreposição é a sua faixa de trabalho.
+- **As estimativas diferem em mais de ~3×** → uma premissa está quebrada. Encontre-a antes de apresentar qualquer número.
+- **O bottom-up supera de longe o guiado por canais** → a demanda existe, mas o plano ainda não consegue alcançá-la. Isso aponta para uma restrição de orçamento ou de canal, que pertence à Seção 10 (capacidades liberadas por estágio de funding).
+- **O guiado por canais supera de longe o bottom-up** → a contagem de compradores alcançáveis provavelmente está baixa demais, ou as premissas de canal estão otimistas.
 
-Top-down analyst reports can serve as a sanity check on TAM. Don't use them as the primary method for a local or niche market, because global category figures rarely translate.
+Relatórios top-down de analistas podem servir como teste de sanidade do TAM. Não os use como método principal para um mercado local ou de nicho, porque números globais de categoria raramente se traduzem.
 
-## Evidence and confidence
+## Evidência e confiança
 
-Label every estimate and every major input.
+Rotule cada estimativa e cada insumo importante.
 
-| Label | Use when |
+| Rótulo | Use quando |
 |---|---|
-| **High** | Two or more independent evidence types agree, or first-party data (CRM, conversion data, paid search terms) supports it |
-| **Medium** | Credible but incomplete evidence, e.g. competitors are active but their revenue is estimated |
-| **Low** | Plausible inference with thin support, e.g. a global trend with unknown local adoption |
-| **Unknown** | Missing or contradictory data. Turn it into a validation task |
+| **Alta** | Dois ou mais tipos independentes de evidência concordam, ou dados próprios (CRM, dados de conversão, termos de busca paga) sustentam |
+| **Média** | Evidência crível, mas incompleta, ex.: os concorrentes estão ativos, mas a receita deles é estimada |
+| **Baixa** | Inferência plausível com sustentação fraca, ex.: uma tendência global com adoção local desconhecida |
+| **Desconhecida** | Dados ausentes ou contraditórios. Transforme em uma tarefa de validação |
 
-Rank evidence by how close it sits to real buyer behavior:
-1. First-party commercial data (sales notes, CRM, conversion rates, churn reasons)
-2. Observed market behavior (competitor ads, pricing pages, review volume, job posts)
-3. Search and demand proxies (keyword volume, CPC, autocomplete)
-4. Third-party reports (analyst, government, platform data)
-5. Expert opinion (founder interviews, practitioner posts)
-6. Weak proxies (uncited market-size claims, trend articles, AI summaries)
+Classifique a evidência pela proximidade ao comportamento real do comprador:
+1. Dados comerciais próprios (anotações de vendas, CRM, taxas de conversão, motivos de churn)
+2. Comportamento de mercado observado (anúncios de concorrentes, páginas de preço, volume de avaliações, vagas abertas)
+3. Proxies de busca e demanda (volume de palavras-chave, CPC, autocomplete)
+4. Relatórios de terceiros (analistas, governo, dados de plataforma)
+5. Opinião de especialistas (entrevistas com fundadores, posts de praticantes)
+6. Proxies fracos (afirmações de tamanho de mercado sem citação, artigos de tendência, resumos de IA)
 
-### The presentation rule
+### A regra de apresentação
 
-Never present a single precise market number without sources. Always show:
-- A **range**, not a point estimate
-- The **assumptions** behind it, listed separately from observed facts
-- The **method(s)** used and whether they agree
-- A **confidence label**
-- The **one assumption** that would most change the answer, and how to test it
+Nunca apresente um único número de mercado preciso sem fontes. Mostre sempre:
+- Uma **faixa**, não uma estimativa pontual
+- As **premissas** por trás dela, listadas separadamente dos fatos observados
+- O(s) **método(s)** usado(s) e se eles concordam
+- Um **rótulo de confiança**
+- A **única premissa** que mais mudaria a resposta, e como testá-la
 
-Bad: "The market is $4.27B."
-Good: "SAM is roughly $35M-$50M/year (medium confidence), based on bottom-up seat math and competitor revenue. The biggest swing factor is average seats per account; 10 customer calls would tighten it."
+Ruim: "O mercado é de US$ 4,27 bilhões."
+Bom: "O SAM é de aproximadamente US$ 35 milhões–50 milhões/ano (confiança média), com base na conta de assentos bottom-up e na receita dos concorrentes. O maior fator de oscilação é a média de assentos por conta; 10 ligações com clientes ajudariam a apertar a faixa."
 
-## Market attractiveness scorecard
+## Scorecard de atratividade de mercado
 
-Size alone doesn't make a market worth entering. Score each factor 1-5 and total out of 50.
+O tamanho sozinho não faz um mercado valer a entrada. Pontue cada fator de 1 a 5 e some o total sobre 50.
 
-| Factor | 1 | 3 | 5 |
+| Fator | 1 | 3 | 5 |
 |---|---|---|---|
-| Demand clarity | Pain is unclear | Pain exists, intent is mixed | Clear repeated buying or search behavior |
-| Budget availability | No clear payer | Payer exists, value uncertain | Clear budget owner and spend precedent |
-| Competitive weakness | Strong incumbents everywhere | Some gaps | Obvious gaps buyers care about |
-| Reachability | Hard to target | Reachable with work | Easy to reach through known channels |
-| Channel feasibility | Channels expensive or unclear | Some testable channels | Clear low-risk validation path |
-| Urgency | Nice-to-have | Periodic need | Triggered, painful, time-sensitive |
-| Proof availability | Hard to prove results | Some proof can be built | Strong proof is easy to show |
-| Execution risk | Heavy regulatory or operational risk | Manageable constraints | Low risk |
-| Speed to signal | Months to learn | 2-6 weeks | 7-14 days |
-| Strategic fit | Weak fit with team and assets | Partial fit | Strong fit |
+| Clareza da demanda | A dor não é clara | A dor existe, a intenção é mista | Comportamento claro e repetido de compra ou busca |
+| Disponibilidade de orçamento | Nenhum pagador claro | O pagador existe, o valor é incerto | Dono de orçamento claro e precedente de gasto |
+| Fraqueza competitiva | Líderes fortes por toda parte | Algumas lacunas | Lacunas óbvias com as quais os compradores se importam |
+| Alcançabilidade | Difícil de segmentar | Alcançável com trabalho | Fácil de alcançar por canais conhecidos |
+| Viabilidade de canal | Canais caros ou pouco claros | Alguns canais testáveis | Caminho de validação claro e de baixo risco |
+| Urgência | Algo "bom de ter" | Necessidade periódica | Disparada por um gatilho, dolorosa, sensível ao tempo |
+| Disponibilidade de prova | Difícil provar resultados | Alguma prova pode ser construída | Prova forte é fácil de mostrar |
+| Risco de execução | Risco regulatório ou operacional pesado | Restrições gerenciáveis | Risco baixo |
+| Velocidade até o sinal | Meses para aprender | 2–6 semanas | 7–14 dias |
+| Encaixe estratégico | Encaixe fraco com o time e os ativos | Encaixe parcial | Encaixe forte |
 
-| Total | Read | Plan implication |
+| Total | Leitura | Implicação para o plano |
 |---|---|---|
-| 40-50 | Enter now | Plan around the full SOM range |
-| 30-39 | Enter narrowly | Pick one segment or wedge; size SOM for that wedge only |
-| 20-29 | Validate first | Make the first 90 days a validation sprint with kill criteria |
-| Below 20 | Avoid for now | Flag in Section 13 open decisions unless the team has a unique advantage |
+| 40–50 | Entrar agora | Planeje em torno de toda a faixa de SOM |
+| 30–39 | Entrar de forma estreita | Escolha um segmento ou cunha; dimensione o SOM só para essa cunha |
+| 20–29 | Validar primeiro | Faça dos primeiros 90 dias um sprint de validação com critérios de encerramento |
+| Abaixo de 20 | Evitar por enquanto | Sinalize nas decisões em aberto da Seção 13, a menos que o time tenha uma vantagem única |
 
-Use the scorecard alongside the problem size × frequency gate. A large SOM in the weak quadrant (small, infrequent problem) still constrains CAC and channel mix.
+Use o scorecard junto com o portão de tamanho do problema × frequência. Um SOM grande no quadrante fraco (problema pequeno e pouco frequente) ainda restringe o CAC e o mix de canais.
 
-## Where this feeds the plan
+## Onde isso alimenta o plano
 
-- **Section 2 (Strategic frame)**: market definition, quadrant, attractiveness score
-- **Section 8 (Revenue)** and **Section 10 (12-month outlook)**: SOM range as the ceiling for revenue targets
-- **Section 13 (Open decisions)**: low-confidence or unknown inputs, each with a validation task
+- **Seção 2 (Quadro estratégico)**: definição de mercado, quadrante, nota de atratividade
+- **Seção 8 (Receita)** e **Seção 10 (Visão de 12 meses)**: faixa de SOM como teto das metas de receita
+- **Seção 13 (Decisões em aberto)**: insumos de baixa confiança ou desconhecidos, cada um com uma tarefa de validação
 
-## Common mistakes
+## Erros comuns
 
-- Treating TAM as proof of demand
-- Using a global report for a local-market decision
-- Reading search volume as market size
-- Presenting one method's output without a cross-check
-- Ignoring substitutes and the status quo (spreadsheets, agencies, doing nothing), which compete for the same budget
+- Tratar o TAM como prova de demanda
+- Usar um relatório global para uma decisão de mercado local
+- Ler volume de busca como tamanho de mercado
+- Apresentar o resultado de um método sem conferência cruzada
+- Ignorar substitutos e o status quo (planilhas, agências, não fazer nada), que competem pelo mesmo orçamento

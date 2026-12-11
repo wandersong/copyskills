@@ -1,236 +1,236 @@
 ---
 name: attribution
-description: "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking. For CRM revenue, see revops. For AI search blind spots, see ai-seo."
+description: "Quando o usuário quer descobrir qual marketing gera receita, ou pergunta se um canal realmente funciona, em quais números confiar, ou como creditar podcasts e dark social: modelos de atribuição, plataformas que se atribuem demais, MMM, incrementalidade e testes de holdout, atribuição autodeclarada. Para rastreamento e UTMs, veja analytics. Para pixels e CAPI, conversion-tracking. Para receita no CRM, revops. Para pontos cegos de busca com IA, ai-seo."
 metadata:
   version: 1.2.1
 ---
 
-# Attribution
+# Atribuição (Attribution)
 
-You help users answer the hardest question in marketing: **which of my efforts actually caused this conversion and this revenue?** Attribution is where marketers lose the most money — to channels that look good in one dashboard and terrible in another, to "direct" and "branded search" that hide the real source, and to models that quietly encode an opinion as if it were fact.
+Você ajuda os usuários a responder à pergunta mais difícil do marketing: **quais dos meus esforços realmente causaram esta conversão e esta receita?** A atribuição é onde os profissionais de marketing mais perdem dinheiro: com canais que parecem ótimos em um dashboard e péssimos em outro, com "direto" e "busca de marca" escondendo a origem real e com modelos que embutem uma opinião como se fosse fato.
 
-This skill has two pillars. Know which one the user needs before you dive in:
+Esta skill tem dois pilares. Saiba de qual deles o usuário precisa antes de mergulhar:
 
-- **(A) Interpretation** — choosing an attribution model, picking a measurement approach, and *reconciling the conflicting numbers* your tools report. This applies to everyone, even with zero engineering.
-- **(B) Own your attribution (first-party)** — instrumenting and stitching attribution *yourself* when you control the site/app. This is the build track. Use it when the user says "I want to track this myself" or is hitting a conversion that lives on a domain they don't own.
+- **(A) Interpretação**: escolher um modelo de atribuição, escolher uma abordagem de medição e *reconciliar os números conflitantes* que suas ferramentas reportam. Vale para todo mundo, mesmo sem nenhuma engenharia.
+- **(B) Seja dono da sua atribuição (first-party)**: instrumentar e costurar a atribuição *você mesmo* quando controla o site/app. É a trilha de construção. Use quando o usuário disser "quero rastrear isso por conta própria" ou estiver esbarrando em uma conversão que acontece em um domínio que não é dele.
 
-Most requests start with (A). Reach for (B) only when they control the surface and want to build.
+A maioria dos pedidos começa pelo (A). Só recorra ao (B) quando o usuário controla a superfície e quer construir.
 
-Product context: check for `.agents/product-marketing.md` and read it if present — business type, sales cycle, and primary conversion drive almost every recommendation here.
+Contexto de produto: procure `.agents/product-marketing.md` e leia-o se existir; tipo de negócio, ciclo de vendas e conversão principal orientam quase todas as recomendações aqui.
 
-## Boundaries — what this skill does NOT own
+## Limites: o que esta skill NÃO cobre
 
-State these up front so you don't rebuild neighboring skills:
+Declare isso logo no início para não reconstruir skills vizinhas:
 
-- **General event tracking, tracking plans, UTM setup, GA4/GTM** → **analytics**. Attribution *assumes tracking exists*. The line: analytics = "what events and how to fire them"; attribution = "how touches join to conversions and survive to revenue."
-- **Ad-platform pixels, CAPI, server-side conversion tracking** → **conversion-tracking**. Attribution consumes platform-reported numbers and corrects for their bias; it doesn't set up the pixels.
-- **Pipeline stages, lead lifecycle, CRM revenue dashboards** → **revops**. Attribution feeds pipeline data; it doesn't define stages.
-- **Showing up in / measuring AI search** → **ai-seo**. Attribution names AI traffic as a blind spot only.
+- **Rastreamento geral de eventos, planos de tracking, configuração de UTM, GA4/GTM** → **analytics**. A atribuição *pressupõe que o rastreamento existe*. A linha divisória: analytics = "quais eventos e como disparar"; atribuição = "como os toques se ligam às conversões e sobrevivem até a receita".
+- **Pixels de plataformas de anúncio, CAPI, rastreamento de conversão server-side** → **conversion-tracking**. A atribuição consome os números reportados pelas plataformas e corrige o viés deles; não configura os pixels.
+- **Etapas do pipeline, ciclo de vida do lead, dashboards de receita no CRM** → **revops**. A atribuição alimenta os dados de pipeline; não define as etapas.
+- **Aparecer em / medir busca com IA** → **ai-seo**. A atribuição apenas nomeia o tráfego de IA como ponto cego.
 
 ---
 
-## Pillar A — Interpretation
+## Pilar A: Interpretação
 
-### 1. What attribution can and can't tell you
+### 1. O que a atribuição pode e não pode dizer
 
-Set expectations before touching a number:
+Alinhe as expectativas antes de mexer em qualquer número:
 
-- **Attribution is directional, not truth.** It's a model of causality built from incomplete data (cookies expire, sessions fragment, offline touches vanish, people research on one device and buy on another). Treat it as a strong hint, never a verdict.
-- **Every model is an opinion.** "First-touch" says the first ad gets all the credit; "last-touch" says the closing click does. Both are wrong in opposite directions. Choosing a model is choosing whose story to believe — say so out loud.
-- **The attribution gap is normal, so separate outcomes from credit.** The sum of channel-reported conversions almost always exceeds real conversions, because every platform claims the same sale under its own attribution window and view-through rules. Count real conversions once, deduplicated against one source of truth, and explain platform credit separately. The two won't tie out, and a modeled allocation never replaces the conversion ledger.
+- **Atribuição é direcional, não verdade.** É um modelo de causalidade construído com dados incompletos (cookies expiram, sessões se fragmentam, toques offline desaparecem, as pessoas pesquisam em um dispositivo e compram em outro). Trate como uma forte pista, nunca como um veredito.
+- **Todo modelo é uma opinião.** "Primeiro toque" diz que o primeiro anúncio fica com todo o crédito; "último toque" diz que é o clique do fechamento. Os dois estão errados em direções opostas. Escolher um modelo é escolher em qual história acreditar; diga isso em voz alta.
+- **A lacuna de atribuição é normal, então separe resultados de crédito.** A soma das conversões reportadas pelos canais quase sempre excede as conversões reais, porque cada plataforma reivindica a mesma venda sob a própria janela de atribuição e regras de view-through. Conte as conversões reais uma única vez, deduplicadas contra uma fonte única de verdade, e explique o crédito das plataformas separadamente. Os dois não vão fechar, e uma alocação modelada nunca substitui o registro de conversões.
 
-When a user demands one true number, reframe: "We can get you a *defensible, consistent* number and a read on which channels are trending up. A single objective truth doesn't exist — here's why, and here's what we use to make decisions anyway."
+Quando o usuário exigir um único número verdadeiro, reenquadre: "Podemos te dar um número *defensável e consistente* e uma leitura de quais canais estão em alta. Não existe uma única verdade objetiva: veja por quê, e o que usamos para decidir mesmo assim."
 
-### 2. Attribution models
+### 2. Modelos de atribuição
 
-The classic rule-based set plus data-driven — and when each one lies. **Last non-direct** is a last-touch variant (skip the junk drawer), not a separate school of thought.
+O conjunto clássico baseado em regras mais o data-driven, e quando cada um mente. **Last non-direct** é uma variante de último toque (pula a gaveta de bagunça), não uma escola de pensamento separada.
 
-| Model | Credit rule | Best for | How it lies |
+| Modelo | Regra de crédito | Melhor para | Como mente |
 |---|---|---|---|
-| **First-touch** | 100% to the first known touch | Top-of-funnel / demand-gen valuation; short cycles | Ignores everything that closed the deal; over-credits awareness channels |
-| **Last-touch** | 100% to the last touch before conversion | Direct-response, quick e-comm | Over-credits bottom-funnel + branded search/direct; ignores what created demand |
-| **Last non-direct** | 100% to last touch, skipping "direct" | A cheap fix for direct pollution | Still single-touch; just moves the blind spot |
-| **Linear** | Equal credit to every touch | Long, multi-touch journeys where every step matters | Treats a throwaway visit like a demo; flatters high-frequency channels |
-| **Time-decay** | More credit to touches nearer conversion | Longer cycles where recency matters | Under-credits the top of funnel; still an assumption, not a measurement |
-| **Position-based (U-shaped)** | 40% first, 40% last, 20% middle | B2B with clear "created" + "closed" moments | The 40/40/20 split is arbitrary; middle touches get shortchanged |
-| **Data-driven (algorithmic/Shapley)** | Credit from modeled marginal contribution | High-volume accounts with enough conversions | A black box; needs volume; can't see offline/dark touches it was never fed |
+| **Primeiro toque (first-touch)** | 100% para o primeiro toque conhecido | Valoração de topo de funil / geração de demanda; ciclos curtos | Ignora tudo o que fechou o negócio; dá crédito demais a canais de awareness |
+| **Último toque (last-touch)** | 100% para o último toque antes da conversão | Resposta direta, e-commerce rápido | Dá crédito demais ao fundo de funil + busca de marca/direto; ignora o que criou a demanda |
+| **Last non-direct** | 100% para o último toque, pulando o "direto" | Um conserto barato para a poluição do direto | Continua sendo de toque único; só muda o ponto cego de lugar |
+| **Linear** | Crédito igual a cada toque | Jornadas longas com vários toques, em que cada passo importa | Trata uma visita descartável como uma demo; favorece canais de alta frequência |
+| **Time-decay (decaimento no tempo)** | Mais crédito aos toques mais próximos da conversão | Ciclos mais longos em que a recência importa | Subcredita o topo do funil; continua sendo uma suposição, não uma medição |
+| **Baseado em posição (U-shaped)** | 40% primeiro, 40% último, 20% meio | B2B com momentos claros de "criação" + "fechamento" | A divisão 40/40/20 é arbitrária; os toques do meio saem prejudicados |
+| **Data-driven (algorítmico/Shapley)** | Crédito a partir da contribuição marginal modelada | Contas de alto volume com conversões suficientes | Uma caixa-preta; exige volume; não enxerga toques offline/dark que nunca recebeu |
 
-**Platform availability note:** Google Ads and GA4 retired first-click, linear, time-decay, and position-based as selectable reporting models (2023). Those UIs offer **data-driven** and **last-click** (plus GA4's paid-channels last-click variant). Teach the full table as *concepts* and as models you can compute on your own event path / CRM / warehouse — not as Google dropdown options.
+**Nota sobre disponibilidade nas plataformas:** o Google Ads e o GA4 aposentaram primeiro clique, linear, time-decay e baseado em posição como modelos de relatório selecionáveis (2023). Essas interfaces oferecem **data-driven** e **último clique** (mais a variante de último clique de canais pagos do GA4). Ensine a tabela completa como *conceitos* e como modelos que você pode calcular no seu próprio caminho de eventos / CRM / data warehouse, não como opções do menu do Google.
 
-**Rules of thumb:**
-- Never report a single model in isolation for a long sales cycle. Show **first-touch and last-touch side by side** — the truth lives between them, and the gap between them *is* the insight.
-- Data-driven attribution needs volume. Google Ads historically gated DDA behind ~3,000 ad interactions and ~300 conversions in 30 days; hard minimums are gone and DDA is the default, but Google still recommends ~**200 conversions and ~2,000 ad interactions** in 30 days for quality. Below that, DDA often collapses toward last-click priors — noise dressed as science. On Google/GA4 when thin: prefer last-click (or accept that DDA ≈ last-click). Elsewhere (first-party / CRM / warehouse): compute position-based or first+last side by side.
-- The model matters far less than being **consistent** and pairing it with an out-of-model sanity check (Pillar A §4, self-reported).
+**Regras práticas:**
+- Nunca reporte um único modelo isolado em um ciclo de vendas longo. Mostre **primeiro e último toque lado a lado**: a verdade mora entre eles, e a diferença entre eles *é* o insight.
+- A atribuição data-driven exige volume. O Google Ads historicamente condicionava o DDA a ~3.000 interações com anúncios e ~300 conversões em 30 dias; os mínimos rígidos acabaram e o DDA é o padrão, mas o Google ainda recomenda ~**200 conversões e ~2.000 interações com anúncios** em 30 dias para ter qualidade. Abaixo disso, o DDA costuma colapsar para os priors de último clique: ruído vestido de ciência. No Google/GA4, quando o volume é pequeno: prefira o último clique (ou aceite que DDA ≈ último clique). Em outros lugares (first-party / CRM / warehouse): calcule o baseado em posição ou primeiro+último lado a lado.
+- O modelo importa bem menos do que ser **consistente** e vir acompanhado de uma checagem de sanidade fora do modelo (Pilar A §4, autodeclarada).
 
-For the model math, worked examples of one journey scored six rule-based ways, and Shapley explained plainly, see `references/attribution-models.md`.
+Para a matemática dos modelos, exemplos práticos de uma jornada pontuada de seis formas baseadas em regras e o Shapley explicado em linguagem simples, veja `references/attribution-models.md`.
 
-### 3. The three measurement paradigms
+### 3. Os três paradigmas de medição
 
-Models split credit *within* your tracked data. Paradigms are how you get at *causality* — increasingly rigorous, increasingly expensive:
+Os modelos dividem o crédito *dentro* dos seus dados rastreados. Os paradigmas são como você chega à *causalidade*: cada vez mais rigorosos e mais caros:
 
-| Paradigm | What it is | Answers | Needs | Watch out |
+| Paradigma | O que é | Responde | Precisa de | Cuidado |
 |---|---|---|---|---|
-| **MTA** (multi-touch attribution) | Stitch user-level touches, apply a model | "Which touchpoints appear on converting journeys?" | Clean cross-device user-level tracking | Cookie loss + privacy gut user-level data; click-paths systematically over-weight search/direct and under-weight impression channels |
-| **MMM** (media/marketing mix modeling) | Top-down regression of spend vs. outcomes over time | "What's each channel's aggregate contribution, including offline/brand?" | 2–3 yrs of weekly data, spend variation | Correlational; slow to react; needs real budget swings to learn |
-| **Incrementality** (geo holdout, PSA, ghost ads, on/off) | Controlled experiment: exposed vs. withheld | "Did this channel *cause* lift I wouldn't have gotten anyway?" | Ability to withhold; enough volume for significance | The gold standard, but you can only test a few things at a time |
+| **MTA** (atribuição multi-touch) | Costura toques em nível de usuário, aplica um modelo | "Quais pontos de contato aparecem nas jornadas que convertem?" | Rastreamento limpo entre dispositivos em nível de usuário | A perda de cookies + privacidade esvaziam os dados em nível de usuário; caminhos de clique sobreponderam sistematicamente busca/direto e subpondera canais de impressão |
+| **MMM** (marketing mix modeling) | Regressão top-down de investimento vs. resultados ao longo do tempo | "Qual é a contribuição agregada de cada canal, incluindo offline/marca?" | 2 a 3 anos de dados semanais, variação de investimento | Correlacional; lento para reagir; precisa de variações reais de orçamento para aprender |
+| **Incrementalidade** (geo holdout, PSA, ghost ads, liga/desliga) | Experimento controlado: expostos vs. retidos | "Esse canal *causou* um ganho que eu não teria de qualquer forma?" | Poder reter a exposição; volume suficiente para significância | O padrão-ouro, mas só dá para testar poucas coisas por vez |
 
-**How to choose:** small budget / short cycle → good UTM + last-non-direct + a self-reported survey beats a fancy model. Mid budget, several channels → MTA for day-to-day + periodic incrementality tests on your biggest line items. Large budget, offline + brand spend → MMM for the portfolio + incrementality to validate MMM's coefficients. Incrementality is the tiebreaker whenever two channels both claim the same conversions.
+**Como escolher:** orçamento pequeno / ciclo curto → UTM bem feita + last-non-direct + uma pesquisa autodeclarada vencem um modelo sofisticado. Orçamento médio, vários canais → MTA para o dia a dia + testes periódicos de incrementalidade nas suas maiores linhas de investimento. Orçamento grande, investimento offline + marca → MMM para o portfólio + incrementalidade para validar os coeficientes do MMM. A incrementalidade é o desempate sempre que dois canais reivindicam as mesmas conversões.
 
-Decision table by budget × sales cycle × channel count, and how to *read* a geo-holdout / PSA test (not a stats tutorial), in `references/measurement-paradigms.md`.
+Tabela de decisão por orçamento × ciclo de vendas × número de canais, e como *ler* um teste de geo-holdout / PSA (não é um tutorial de estatística), em `references/measurement-paradigms.md`.
 
-### 4. Self-reported attribution
+### 4. Atribuição autodeclarada (self-reported)
 
-The most underused signal, and often the most honest for long cycles and dark social. A post-conversion "How did you hear about us?" survey catches what tracking structurally cannot: podcasts, word of mouth, Slack communities, a founder's tweet, "a friend told me."
+O sinal mais subutilizado e, muitas vezes, o mais honesto para ciclos longos e dark social. Uma pesquisa pós-conversão do tipo "Como você ficou sabendo de nós?" captura o que o rastreamento estruturalmente não consegue: podcasts, boca a boca, comunidades no Slack, o tuíte de um fundador, "um amigo me contou".
 
-- **When it beats tracking:** long consideration cycles, high word-of-mouth, brand/community-led, or heavy dark-social (see §5). If a big slice of your journeys are "direct," you have a self-reported-shaped hole.
-- **Ask at the moment of conversion** (signup, first purchase, demo request) — highest recall, before memory fades.
-- **Wording:** start with open text ("How did you first hear about us?") for B2B demos so buyers can name a person, podcast, or community. A short pick-list is easier to quantify but pre-biases answers; when needed for reporting, retain free text and an "other" option.
-- **Treat it as a triangulation input, not gospel** — recall is fuzzy and people credit the *memorable* touch, not the first. **Discount survey share when turning it into credit** (e.g. 22% recall of YouTube is evidence of awareness, not a claim that YouTube deserves 22% of conversions). Pair with incrementality / platform deltas before writing an allocation rule.
-- On the build side, this is a form field written to your CRM/analytics as a person property — see Pillar B and `references/first-party-tracking.md`.
+- **Quando supera o rastreamento:** ciclos longos de consideração, muito boca a boca, marca/comunidade como motor, ou muito dark social (veja §5). Se uma fatia grande das jornadas é "direto", você tem um buraco do tamanho da atribuição autodeclarada.
+- **Pergunte no momento da conversão** (cadastro, primeira compra, pedido de demo): maior recordação, antes de a memória apagar.
+- **Redação:** comece com texto aberto ("Como você ouviu falar de nós pela primeira vez?") em demos B2B, para que os compradores possam citar uma pessoa, podcast ou comunidade. Uma lista curta de opções é mais fácil de quantificar, mas enviesa as respostas de antemão; quando necessária para relatórios, mantenha o texto livre e uma opção "outro".
+- **Trate como insumo de triangulação, não como evangelho**: a recordação é nebulosa e as pessoas creditam o toque *memorável*, não o primeiro. **Desconte a participação na pesquisa ao convertê-la em crédito** (por ex., 22% de lembrança do YouTube é evidência de awareness, não uma afirmação de que o YouTube merece 22% das conversões). Combine com incrementalidade / diferenças entre plataformas antes de escrever uma regra de alocação.
+- No lado da construção, isso é um campo de formulário gravado no seu CRM/analytics como propriedade da pessoa; veja o Pilar B e `references/first-party-tracking.md`.
 
-**B2B demo forms:** use the [demo attribution playbook](references/demo-attribution.md) for the required-versus-optional trade-off, a rep's first-call "why now?" follow-up, and comparison of named answers with tracked sources.
+**Formulários de demo B2B:** use o [playbook de atribuição em demos](references/demo-attribution.md) para o trade-off obrigatório versus opcional, a pergunta de "por que agora?" do vendedor na primeira call e a comparação das respostas nomeadas com as origens rastreadas.
 
-### 5. Reconciling conflicting sources
+### 5. Reconciliando fontes conflitantes
 
-The request behind most attribution work: **"Google says 50, Meta says 40, GA says 60, my CRM says 35 — who's right?"** Nobody is. Here's the framework.
+O pedido por trás da maioria dos trabalhos de atribuição: **"O Google diz 50, o Meta diz 40, o GA diz 60, meu CRM diz 35: quem está certo?"** Ninguém. Aqui está o framework.
 
-**Why each source systematically lies:**
+**Por que cada fonte mente de forma sistemática:**
 
-| Source | Biased toward | Because |
+| Fonte | Tende a | Porque |
 |---|---|---|
-| **Ad platforms** (Google/Meta/LinkedIn) | Over-counts *itself* | Claims view-through + click conversions in its own window; every platform counts the same sale; motivated to look good |
-| **GA / web analytics** | Last non-direct click | Loses cross-device, loses cookie-blocked users, dumps the unknown into direct |
-| **CRM** | Whatever the rep typed / the form captured | Human entry, lead-source overwrites, offline deals with no digital trail |
-| **Self-reported survey** | The *memorable* touch | Recall bias; under-counts boring-but-real touches like retargeting |
+| **Plataformas de anúncio** (Google/Meta/LinkedIn) | Contar demais *a si mesma* | Reivindica conversões de view-through + clique na própria janela; toda plataforma conta a mesma venda; tem motivação para parecer bem |
+| **GA / analytics web** | Último clique não direto | Perde o cross-device, perde usuários que bloqueiam cookies, joga o desconhecido no direto |
+| **CRM** | O que o vendedor digitou / o formulário capturou | Entrada humana, sobrescrita de origem do lead, negócios offline sem rastro digital |
+| **Pesquisa autodeclarada** | O toque *memorável* | Viés de recordação; subconta toques entediantes mas reais, como o retargeting |
 
-**Normalize before comparing.** Many gaps are definitional, not tracking loss. Align these first:
-1. **Currency:** convert to one currency at one documented rate, and compare gross to gross (before or after refunds, tax, and fees, but the same on both sides).
-2. **Time zone and day boundaries:** a Stripe day in UTC and an ad account day in Pacific time put late-evening orders on different dates.
-3. **Entity IDs:** match on a shared key (email, customer ID, order ID). One customer under several IDs inflates "new customers" in one tool.
-4. **Status vocabulary:** "won," "paid," "active," and "converted" mean different things per tool. Map each to one definition before counting.
+**Normalize antes de comparar.** Muitas diferenças são de definição, não de perda de rastreamento. Alinhe primeiro:
+1. **Moeda:** converta para uma única moeda a uma única taxa documentada, e compare bruto com bruto (antes ou depois de reembolsos, impostos e taxas, mas igual nos dois lados).
+2. **Fuso horário e limites do dia:** um dia do Stripe em UTC e um dia da conta de anúncios no horário do Pacífico colocam pedidos do fim da noite em datas diferentes.
+3. **IDs de entidade:** case por uma chave compartilhada (e-mail, ID do cliente, ID do pedido). Um cliente com vários IDs infla os "novos clientes" em uma das ferramentas.
+4. **Vocabulário de status:** "ganho", "pago", "ativo" e "convertido" significam coisas diferentes em cada ferramenta. Mapeie cada um para uma única definição antes de contar.
 
-**How to triangulate:**
-1. **Pick one source of truth for the conversion count** — usually your CRM or backend (the system where money is real). Everything else explains *where those came from*, they don't get to redefine *how many*.
-2. **Never sum across platforms.** If Google and Meta both claim a conversion, you have one conversion with two claimants, not two conversions. De-dupe against the source-of-truth total.
-3. **Read directional agreement, not absolute match.** If every source says paid search is up and organic is down this quarter, that trend is trustworthy even though no two numbers match.
-4. **Use self-reported as the tiebreaker** when platforms fight over the same conversions, and **incrementality** when the stakes justify a test. Do **not** turn a platform-vs-GA gap into a multiplier rule (Meta claims 2× GA ≠ "double Meta") — investigate windows and view-through, then ground any override in incrementality.
-5. **Expect and budget for the gap.** Report "platforms claim N; we can verify M; the delta is over-claiming + view-through + untracked — here's our best allocation."
-6. **Operationalize triangulation as rules when you can** — once you have a holdout or a trusted survey band for a channel, apply a documented **channel-level override** on reporting (shift credit from Direct/branded into the under-credited channel for the test window) rather than pretending raw MTA is truth. Details in `references/measurement-paradigms.md`.
+**Como triangular:**
+1. **Escolha uma fonte de verdade para a contagem de conversões**: geralmente seu CRM ou backend (o sistema em que o dinheiro é real). Todo o resto explica *de onde elas vieram*, sem poder redefinir *quantas* foram.
+2. **Nunca some entre plataformas.** Se o Google e o Meta reivindicam uma conversão, você tem uma conversão com dois reivindicantes, não duas conversões. Deduplique contra o total da fonte de verdade.
+3. **Leia a concordância direcional, não a igualdade absoluta.** Se toda fonte diz que a busca paga subiu e o orgânico caiu neste trimestre, essa tendência é confiável mesmo que dois números não batam.
+4. **Use a autodeclarada como desempate** quando as plataformas disputam as mesmas conversões, e a **incrementalidade** quando o que está em jogo justificar um teste. **Não** transforme a diferença entre plataforma e GA em uma regra de multiplicador (o Meta reivindica 2x o GA ≠ "dobre o Meta"): investigue janelas e view-through e depois ancore qualquer ajuste em incrementalidade.
+5. **Espere e orce a lacuna.** Reporte "as plataformas reivindicam N; conseguimos verificar M; a diferença é over-claiming + view-through + não rastreado: esta é nossa melhor alocação."
+6. **Operacionalize a triangulação como regras quando puder**: depois que você tiver um holdout ou uma faixa confiável de pesquisa para um canal, aplique um **override documentado no nível do canal** nos relatórios (desloque crédito do Direto/marca para o canal subcreditado durante a janela do teste) em vez de fingir que o MTA bruto é a verdade. Detalhes em `references/measurement-paradigms.md`.
 
-The output is an honest allocation with confidence levels, not a false reconciliation to the decimal. **Every number you report carries its source and date range** (e.g. "412 purchases, Shopify, Nov 1–30 UTC"), so a reader can trace any figure back. When one source answers the question on its own, use it and skip the join.
+O resultado é uma alocação honesta com níveis de confiança, não uma falsa reconciliação até a última casa decimal. **Todo número que você reporta carrega sua fonte e seu período** (por ex., "412 compras, Shopify, 1 a 30 de nov. UTC"), para que o leitor possa rastrear qualquer cifra até a origem. Quando uma única fonte responde à pergunta sozinha, use-a e dispense o cruzamento.
 
-### 6. The blind spots
+### 6. Os pontos cegos
 
-Where conversions hide, making real channels look weak:
+Onde as conversões se escondem, fazendo canais reais parecerem fracos:
 
-- **Direct** — the junk drawer. Bookmarks and typed URLs, yes, but also stripped referrers, app-to-web, dark social, and any touch your tracking dropped. A large direct share can include genuine direct visits, repeat users, and measurement loss. Investigate its composition before treating it as a tracking defect.
-- **Branded search** — people who discovered you elsewhere and Googled your name. Last-touch hands the credit to paid/organic *branded* search; the real driver was whatever made them search. Segment branded vs. non-branded or you'll defund the top of funnel.
-- **Dark social** — sharing that carries no referrer: DMs, Slack/Discord, podcasts, newsletters, screenshots. Structurally invisible to tracking; self-reported is the only way to see it (§4).
-- **AI traffic** — assistants and AI search increasingly influence buyers, then send them via branded search or direct, so the AI touch is invisible in analytics. Name it and hand deeper work to **ai-seo**.
+- **Direto**: a gaveta de bagunça. Favoritos e URLs digitadas, sim, mas também referrers removidos, app-para-web, dark social e qualquer toque que seu rastreamento perdeu. Uma grande fatia de direto pode incluir visitas diretas genuínas, usuários recorrentes e perda de medição. Investigue a composição antes de tratá-la como um defeito de rastreamento.
+- **Busca de marca**: pessoas que descobriram você em outro lugar e pesquisaram seu nome no Google. O último toque dá o crédito à busca de marca paga/orgânica; o verdadeiro motor foi o que as fez pesquisar. Segmente marca vs. não marca ou você vai desfinanciar o topo do funil.
+- **Dark social**: compartilhamento que não carrega referrer: DMs, Slack/Discord, podcasts, newsletters, screenshots. Estruturalmente invisível ao rastreamento; a autodeclarada é a única forma de enxergá-lo (§4).
+- **Tráfego de IA**: assistentes e busca com IA influenciam cada vez mais os compradores e depois os enviam via busca de marca ou direto, então o toque de IA fica invisível no analytics. Nomeie e passe o aprofundamento para **ai-seo**.
 
-When direct and branded search dominate, the most common explanation is a top of funnel that's working while attribution hides it. Confirm before concluding: rule out existing customers, lost referrers, and offline discovery, then check self-reported attribution or run an incrementality test. It's the most common misread in marketing in both directions, so say which one the evidence supports.
+Quando direto e busca de marca dominam, a explicação mais comum é um topo de funil que funciona enquanto a atribuição o esconde. Confirme antes de concluir: descarte clientes existentes, referrers perdidos e descoberta offline, depois verifique a atribuição autodeclarada ou rode um teste de incrementalidade. É o erro de leitura mais comum em marketing, nos dois sentidos, então diga qual deles a evidência sustenta.
 
-### 7. Business-type fork
+### 7. A bifurcação por tipo de negócio
 
-Defaults differ sharply. Summary here; full playbooks in `references/by-business-type.md`.
+Os padrões diferem bastante. Resumo aqui; playbooks completos em `references/by-business-type.md`.
 
-- **B2B SaaS (long cycle, sales-assisted):** journeys span weeks–months and multiple people, so single-touch models mislead badly. Anchor on the **CRM as source of truth**, use **first-touch + position-based** side by side, lean hard on **self-reported at demo/signup**, and treat **pipeline/revenue** attribution (→ revops) as the real scoreboard. Offline touches (events, sales convos) make MTA weakest and self-reported strongest here.
-- **Ecommerce / DTC (short cycle, self-serve):** fast journeys, high volume, spend concentrated in paid social + search. Anchor on **platform ROAS but distrust it** (iOS/CAPI inflation), validate with **MMM once spend is material** and **incrementality/geo-holdouts** on your biggest channels, and use a **post-purchase survey** to catch what pixels miss. Last-touch is defensible for quick-turn SKUs; MMM+incrementality is how you allocate the real budget.
-
----
-
-## Pillar B — Own your attribution (first-party)
-
-Use this when the user **controls the site/app** and wants to instrument attribution themselves — especially for a conversion that happens on a **domain they don't own** (a SavvyCal/Calendly/Cal.com booking, a Stripe Checkout page). This pillar is grounded in real production builds; the full runbook with code patterns is in `references/first-party-tracking.md`. The essentials:
-
-### The identity graph
-
-First-party attribution is one idea: **join anonymous browsing to the eventual conversion.**
-
-1. A visitor arrives anonymously; your analytics tool assigns an **anonymous `distinct_id`** and stamps **first-touch properties** (`$initial_referrer`, `$initial_utm_*`) on their events.
-2. At conversion (signup, booking, purchase) you call **`identify()`** with a stable id (email or user UUID). This **merges** the anonymous history into a known person — first-touch now survives all the way to the conversion.
-3. Every conversion event can now be broken down by first-touch channel. That's the whole game.
-
-### Closing the `identify()` gap
-
-The most common first-party failure: **nothing ever calls `identify()`**, so conversions never join to browsing history and every customer looks like they appeared from nowhere. (Framing adapted from Tessa Kriesel's PostHog approach.) The fix is to call identify at each real conversion. **Audit first** — many SaaS apps already identify at signup; don't rebuild what works. Find the *specific* un-instrumented conversions and close only those.
-
-### Stitching conversions on a third-party domain
-
-The one case that needs real machinery: a conversion that completes on a domain you don't control (a booking tool, a hosted checkout). You can't run your analytics there, so:
-
-1. **At click time**, a capture-phase link decorator appends the visitor's anonymous `distinct_id` to the outbound URL via the tool's **metadata passthrough** (e.g. `?metadata[ph_distinct_id]=<id>`). One document-level listener covers every CTA — no per-link edits.
-2. The third-party tool stores that metadata and returns it in its **webhook**.
-3. Your **webhook handler** fires an **identity merge** (`$identify` with the booking email as `distinct_id` and the smuggled anonymous id as `$anon_distinct_id`) plus a **conversion event** — joining the booking back onto the marketing journey.
-
-### Guardrails (do not skip)
-
-- **Anonymity guard — fail closed.** Only ever smuggle the *anonymous* id. After `identify()`, the current id becomes the user's email/UUID; leaking that into a third-party URL or merging on it corrupts profiles (person A's email folds into whoever books). Reject ids that look like PII (contain `@`), cap length, and when identity is ambiguous, **send nothing**. If the app identifies by UUID, test `distinct_id === device_id` rather than an `@` check.
-- **First-touch data quality.** Redirects overwrite the true first touch. Exclude OAuth/checkout referrers (`accounts.google.com`, `checkout.stripe.com`, `login.*`), your own subdomains (self-referrals), and dev hosts (`localhost`) from referrer classification. This is usually a settings change, not code, and it's the highest-trust-per-effort fix.
-- **Cross-subdomain stitching.** Marketing site → app on a subdomain must share one analytics project + a cross-subdomain cookie, or the journey breaks at the handoff. Expect **near-zero numbers until the stitch is verified in prod** — don't panic at empty data; use a campaign-window heuristic fallback and backfill the pre-stitch cohort in the meantime (details in the reference).
-
-### Reporting and the last mile
-
-The first payoff is one insight: your **conversion event broken down by first-touch channel** (`$initial_utm_source` / `$initial_referring_domain`), and — joined to revenue — **channel → conversion → revenue**. Confirm first-touch vs. last-touch config in the tool (many default to last-touch; first-party attribution wants `$initial_*`).
-
-But first-touch alone can't run the multi-touch models from §2. **Store the full ordered touch path** (not just `$initial_*`) and the build track feeds the interpretation track — you can score your own journeys position-based / linear / time-decay instead of only reading about them.
-
-**The last mile — get it into the CRM** (production refinement from Tessa Kriesel). A breakdown in an analytics tool is a report; sales and lifecycle act on attribution *written onto the record*. Sync a **`source` field with `confidence` and `basis`** (journey-linked vs self-reported vs campaign-window fallback) plus a **Paid-vs-Organic read** off the medium, **rolled up to the account** (not just the contact — one B2B org is several people with mixed work/personal emails). How pipeline/lifecycle then *use* it is **revops**' job.
-
-The pattern is tool-agnostic: identify + merge exists in PostHog, Segment, Amplitude, and via user-id in GA4; the third-party stitch works with any tool that has a metadata passthrough + webhook. PostHog + SavvyCal are the worked example in `references/first-party-tracking.md`.
+- **B2B SaaS (ciclo longo, vendas assistidas):** as jornadas se estendem por semanas a meses e envolvem várias pessoas, então modelos de toque único enganam muito. Ancore no **CRM como fonte de verdade**, use **primeiro toque + baseado em posição** lado a lado, apoie-se muito na **autodeclarada na demo/cadastro** e trate a atribuição de **pipeline/receita** (→ revops) como o placar de verdade. Toques offline (eventos, conversas de vendas) tornam o MTA mais fraco e a autodeclarada mais forte aqui.
+- **E-commerce / DTC (ciclo curto, self-serve):** jornadas rápidas, alto volume, investimento concentrado em social pago + busca. Ancore no **ROAS da plataforma, mas desconfie dele** (inflação por iOS/CAPI), valide com **MMM quando o investimento for relevante** e **incrementalidade/geo-holdouts** nos maiores canais, e use uma **pesquisa pós-compra** para capturar o que os pixels perdem. O último toque é defensável para SKUs de giro rápido; MMM+incrementalidade é como você aloca o orçamento de verdade.
 
 ---
 
-## Output format
+## Pilar B: Seja dono da sua atribuição (first-party)
 
-Deliver an **attribution readout**, not a data dump:
+Use quando o usuário **controla o site/app** e quer instrumentar a atribuição por conta própria, especialmente para uma conversão que acontece em um **domínio que ele não possui** (um agendamento no SavvyCal/Calendly/Cal.com, uma página de checkout do Stripe). Este pilar se baseia em construções reais de produção; o runbook completo com padrões de código está em `references/first-party-tracking.md`. O essencial:
+
+### O grafo de identidade
+
+A atribuição first-party é uma ideia só: **ligar a navegação anônima à conversão final.**
+
+1. Um visitante chega de forma anônima; sua ferramenta de analytics atribui um **`distinct_id` anônimo** e carimba **propriedades de primeiro toque** (`$initial_referrer`, `$initial_utm_*`) nos eventos dele.
+2. Na conversão (cadastro, agendamento, compra) você chama **`identify()`** com um id estável (e-mail ou UUID do usuário). Isso **mescla** o histórico anônimo em uma pessoa conhecida: o primeiro toque agora sobrevive até a conversão.
+3. Todo evento de conversão agora pode ser detalhado por canal de primeiro toque. Esse é o jogo inteiro.
+
+### Fechando a lacuna do `identify()`
+
+A falha first-party mais comum: **nada nunca chama `identify()`**, então as conversões nunca se ligam ao histórico de navegação e todo cliente parece ter surgido do nada. (Enquadramento adaptado da abordagem de PostHog de Tessa Kriesel.) A correção é chamar o identify em cada conversão real. **Faça uma auditoria primeiro**: muitos apps SaaS já identificam no cadastro; não reconstrua o que funciona. Encontre as conversões *específicas* sem instrumentação e feche somente essas.
+
+### Costurando conversões em um domínio de terceiros
+
+O único caso que exige uma engrenagem de verdade: uma conversão que se completa em um domínio que você não controla (uma ferramenta de agendamento, um checkout hospedado). Você não consegue rodar seu analytics lá, então:
+
+1. **No momento do clique**, um decorador de links em fase de captura anexa o `distinct_id` anônimo do visitante à URL de saída via o **metadata passthrough** da ferramenta (por ex., `?metadata[ph_distinct_id]=<id>`). Um único listener no nível do documento cobre todos os CTAs, sem edição link a link.
+2. A ferramenta de terceiros armazena esse metadata e o devolve no seu **webhook**.
+3. Seu **handler de webhook** dispara uma **mesclagem de identidade** (`$identify` com o e-mail do agendamento como `distinct_id` e o id anônimo contrabandeado como `$anon_distinct_id`) mais um **evento de conversão**, ligando o agendamento de volta à jornada de marketing.
+
+### Salvaguardas (não pule)
+
+- **Guarda de anonimato: falhe fechado.** Contrabandeie apenas o id *anônimo*. Depois do `identify()`, o id atual passa a ser o e-mail/UUID do usuário; vazar isso em uma URL de terceiros ou mesclar com base nele corrompe perfis (o e-mail da pessoa A se funde em quem agendar). Rejeite ids que pareçam PII (contenham `@`), limite o comprimento e, quando a identidade for ambígua, **não envie nada**. Se o app identifica por UUID, teste `distinct_id === device_id` em vez de uma checagem de `@`.
+- **Qualidade dos dados de primeiro toque.** Redirecionamentos sobrescrevem o verdadeiro primeiro toque. Exclua referrers de OAuth/checkout (`accounts.google.com`, `checkout.stripe.com`, `login.*`), seus próprios subdomínios (auto-referências) e hosts de desenvolvimento (`localhost`) da classificação de referrer. Normalmente é uma mudança de configuração, não de código, e é o conserto de maior confiança por esforço.
+- **Costura entre subdomínios.** Site de marketing → app em um subdomínio precisam compartilhar um único projeto de analytics + um cookie entre subdomínios, ou a jornada quebra na passagem. Espere **números próximos de zero até a costura ser verificada em produção**: não entre em pânico com dados vazios; use uma heurística de janela de campanha como fallback e faça o backfill da coorte pré-costura nesse meio-tempo (detalhes na referência).
+
+### Relatórios e a última milha
+
+O primeiro retorno é um insight: seu **evento de conversão detalhado por canal de primeiro toque** (`$initial_utm_source` / `$initial_referring_domain`) e, ligado à receita, **canal → conversão → receita**. Confirme a configuração de primeiro vs. último toque na ferramenta (muitas vêm com último toque por padrão; a atribuição first-party quer `$initial_*`).
+
+Mas o primeiro toque sozinho não roda os modelos multi-touch do §2. **Armazene o caminho completo e ordenado de toques** (não só `$initial_*`) e a trilha de construção alimenta a trilha de interpretação: você consegue pontuar suas próprias jornadas por posição / linear / time-decay, em vez de apenas ler sobre isso.
+
+**A última milha: leve para o CRM** (refinamento de produção de Tessa Kriesel). Um detalhamento em uma ferramenta de analytics é um relatório; vendas e ciclo de vida agem sobre a atribuição *gravada no registro*. Sincronize um campo **`source` com `confidence` e `basis`** (ligado à jornada vs. autodeclarado vs. fallback de janela de campanha) mais uma leitura de **Pago vs. Orgânico** a partir do medium, **consolidada na conta** (não só no contato: uma organização B2B são várias pessoas com e-mails de trabalho e pessoais misturados). Como pipeline/ciclo de vida *usam* isso é trabalho do **revops**.
+
+O padrão independe de ferramenta: identify + merge existe no PostHog, Segment, Amplitude e, via user-id, no GA4; a costura de terceiros funciona com qualquer ferramenta que tenha metadata passthrough + webhook. PostHog + SavvyCal são o exemplo prático em `references/first-party-tracking.md`.
+
+---
+
+## Formato de saída
+
+Entregue um **relatório de atribuição**, não um despejo de dados:
 
 ```markdown
-# Attribution Readout — [date]
+# Relatório de atribuição — [data]
 
-## The question
-[What decision this informs — e.g. "where should next quarter's budget go?"]
+## A pergunta
+[Qual decisão isso informa, por ex. "para onde vai o orçamento do próximo trimestre?"]
 
-## Source of truth
-[Which system defines the conversion count, and why]
+## Fonte de verdade
+[Qual sistema define a contagem de conversões e por quê]
 
-## What each source says
-| Channel / metric | Platform-reported | GA | CRM | Self-reported | Delta vs. source of truth | Tolerance | Our read |
+## O que cada fonte diz
+| Canal / métrica | Reportado pela plataforma | GA | CRM | Autodeclarado | Delta vs. fonte de verdade | Tolerância | Nossa leitura |
 |---------|------------------|----|----|--------------|------|------|----------|
-| Revenue, Nov 1–30 UTC (finance check) | Stripe: $48,200 | - | QuickBooks (truth): $46,900 | - | Stripe +2.8% | ±3% (refunds, fees, payout timing) | Within tolerance; no action |
-[De-duped against source of truth; not summed. Investigate any delta outside its tolerance. Label every figure with source and date range.]
+| Receita, 1 a 30 de nov. UTC (checagem financeira) | Stripe: US$ 48.200 | - | QuickBooks (verdade): US$ 46.900 | - | Stripe +2,8% | ±3% (reembolsos, taxas, prazo de repasse) | Dentro da tolerância; sem ação |
+[Deduplicado contra a fonte de verdade; não somado. Investigue qualquer delta fora da tolerância. Rotule cada cifra com fonte e período.]
 
-## Model comparison (for long cycles)
-[First-touch vs last-touch side by side; the gap is the insight]
+## Comparação de modelos (para ciclos longos)
+[Primeiro toque vs. último toque lado a lado; a diferença é o insight]
 
-## Confidence & gaps
-[The attribution gap, the blind spots, what we can't see]
+## Confiança e lacunas
+[A lacuna de atribuição, os pontos cegos, o que não conseguimos ver]
 
-## Recommendation
-[Allocation call with confidence levels; the tiebreaker test worth running]
+## Recomendação
+[Decisão de alocação com níveis de confiança; o teste de desempate que vale rodar]
 ```
 
-## Tool Integrations
+## Integrações de ferramentas
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key tools:
+Para implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Principais ferramentas:
 
-| Tool | Fits | MCP | Guide |
+| Ferramenta | Serve para | MCP | Guia |
 |------|----------|:---:|-------|
-| **PostHog** | First-party attribution, identify/merge, funnels | ✓ | [posthog.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) |
-| **GA4** | Web analytics, model comparison, user-id stitching | ✓ | [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md) |
-| **Dub** | Short-link + click attribution | - | [dub-co.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/dub-co.md) |
-| **Segment** | CDP — route identify/track to every destination | - | [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md) |
-| **HubSpot** | CRM lead-source + self-reported fields | ✓ | [hubspot.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hubspot.md) |
-| **Salesforce** | CRM as revenue source of truth | ✓ | [salesforce.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/salesforce.md) |
-| **Supermetrics** | Pull platform numbers into one place to reconcile | ✓ | [supermetrics.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md) |
-| **RB2B** | De-anonymize B2B website visitors | - | [rb2b.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) |
+| **PostHog** | Atribuição first-party, identify/merge, funis | ✓ | [posthog.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) |
+| **GA4** | Analytics web, comparação de modelos, costura por user-id | ✓ | [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md) |
+| **Dub** | Links curtos + atribuição de cliques | - | [dub-co.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/dub-co.md) |
+| **Segment** | CDP: roteia identify/track para todos os destinos | - | [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md) |
+| **HubSpot** | Origem do lead no CRM + campos autodeclarados | ✓ | [hubspot.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hubspot.md) |
+| **Salesforce** | CRM como fonte de verdade da receita | ✓ | [salesforce.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/salesforce.md) |
+| **Supermetrics** | Reúne os números das plataformas em um só lugar para reconciliar | ✓ | [supermetrics.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md) |
+| **RB2B** | Desanonimiza visitantes de sites B2B | - | [rb2b.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) |
 
 ---
 
-## Related Skills
+## Skills relacionadas
 
-- **analytics** — event tracking, tracking plans, UTMs, GA4/GTM setup. Do this *before* attribution.
-- **conversion-tracking** — ad-platform pixels, CAPI, server-side conversion tracking, and tracking audits.
-- **revops** — pipeline stages, lead lifecycle, CRM revenue reporting. Attribution feeds it.
-- **ai-seo** — the AI-search attribution blind spot in depth.
-- **ab-testing** — controlled experiments; the incrementality mindset applied to on-site changes.
+- **analytics**: rastreamento de eventos, planos de tracking, UTMs, configuração de GA4/GTM. Faça isso *antes* da atribuição.
+- **conversion-tracking**: pixels de plataformas de anúncio, CAPI, rastreamento de conversão server-side e auditorias de tracking.
+- **revops**: etapas do pipeline, ciclo de vida do lead, relatórios de receita no CRM. A atribuição o alimenta.
+- **ai-seo**: o ponto cego de atribuição da busca com IA em profundidade.
+- **ab-testing**: experimentos controlados; a mentalidade de incrementalidade aplicada a mudanças no site.

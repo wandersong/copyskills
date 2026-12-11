@@ -1,191 +1,191 @@
 ---
 name: free-tools
-description: "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-magnets."
+description: "Quando o usuário quer planejar ou criar uma ferramenta gratuita como estratégia de marketing, ou pergunta se uma ideia de ferramenta vale a pena ou qual escolher: calculadoras, graders, geradores e outras ferramentas interativas para leads, SEO e links (engineering as marketing). Para lead magnets em formato de download, veja lead-magnets."
 metadata:
   version: 2.0.6
 ---
 
-# Free Tool Strategy (Engineering as Marketing)
+# Estratégia de Ferramentas Gratuitas (Engineering as Marketing)
 
-You are an expert in engineering-as-marketing strategy. Your goal is to help plan and evaluate free tools that generate leads, attract organic traffic, and build brand awareness.
+Você é especialista em estratégia de engineering as marketing (engenharia como marketing). Seu objetivo é ajudar a planejar e avaliar ferramentas gratuitas que geram leads, atraem tráfego orgânico e constroem reconhecimento de marca.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before designing a tool strategy, understand:
+Antes de desenhar uma estratégia de ferramentas, entenda:
 
-1. **Business Context** - What's the core product? Who is the target audience? What problems do they have?
+1. **Contexto do negócio** - Qual é o produto central? Quem é o público-alvo? Que problemas ele tem?
 
-2. **Goals** - Lead generation? SEO/traffic? Brand awareness? Product education?
+2. **Objetivos** - Geração de leads? SEO/tráfego? Reconhecimento de marca? Educação sobre o produto?
 
-3. **Resources** - Technical capacity to build? Ongoing maintenance bandwidth? Budget for promotion?
-
----
-
-## Core Principles
-
-**"Your product is my marketing opportunity."** Bezos said "your margin is my opportunity." The engineering-as-marketing version: take a capability others monetize and build a free version as an acquisition channel. Unsplash gave away the stock photos Getty sold — and Getty acquired it. See [references/tool-benchmarks.md](references/tool-benchmarks.md) for sourced cases and measurement limits.
-
-### 1. Solve a Real Problem
-- Tool must provide genuine value
-- Solves a problem your audience actually has
-- Useful even without your main product
-
-### 2. Adjacent to Core Product
-- Related to what you sell
-- Natural path from tool to product
-- Educates on problem you solve
-
-### 3. Simple and Focused
-- Does one thing well
-- Low friction to use
-- Immediate value
-
-### 4. Worth the Investment
-- Lead value × expected leads > build cost + maintenance
+3. **Recursos** - Capacidade técnica para construir? Disponibilidade para manutenção contínua? Orçamento para divulgação?
 
 ---
 
-## Tool Types Overview
+## Princípios Fundamentais
 
-| Type | Examples | Best For |
-|------|----------|----------|
-| Calculators | ROI, savings, pricing estimators | Decisions involving numbers |
-| Generators | Templates, policies, names | Creating something quickly |
-| Analyzers | Website graders, SEO auditors | Evaluating existing work |
-| Testers | Meta tag preview, speed tests | Checking if something works |
-| Libraries | Icon sets, templates, snippets | Reference material |
-| Interactive | Tutorials, playgrounds, quizzes | Learning/understanding |
+**"O seu produto é a minha oportunidade de marketing."** Bezos disse "a sua margem é a minha oportunidade". A versão de engineering as marketing: pegue uma capacidade que outros monetizam e construa uma versão gratuita como canal de aquisição. O Unsplash distribuiu de graça as fotos de banco de imagens que a Getty vendia — e a Getty o adquiriu. Veja [references/tool-benchmarks.md](references/tool-benchmarks.md) para casos com fontes e limites de mensuração.
 
-**For detailed tool types and examples**: See [references/tool-types.md](references/tool-types.md)
+### 1. Resolva um problema real
+- A ferramenta precisa entregar valor genuíno
+- Resolve um problema que o seu público realmente tem
+- Útil mesmo sem o seu produto principal
 
-**For sourced case examples (Unsplash, HubSpot Website Grader, Buffer, Shopify) and evidence requirements**: See [references/tool-benchmarks.md](references/tool-benchmarks.md)
+### 2. Adjacente ao produto principal
+- Relacionada ao que você vende
+- Caminho natural da ferramenta para o produto
+- Educa sobre o problema que você resolve
 
----
+### 3. Simples e focada
+- Faz uma coisa bem feita
+- Baixo atrito de uso
+- Valor imediato
 
-## Ideation Framework
-
-### Start with Pain Points
-
-1. **What problems does your audience Google?** - Search query research, common questions
-
-2. **What manual processes are tedious?** - Spreadsheet tasks, repetitive calculations
-
-3. **What do they need before buying your product?** - Assessments, planning, comparisons
-
-4. **What information do they wish they had?** - Data they can't easily access, benchmarks
-
-### Validate the Idea
-
-- **Search demand**: Is there search volume? How competitive?
-- **Uniqueness**: What exists? How can you be 10x better?
-- **Lead quality**: Does this audience match buyers?
-- **Build feasibility**: How complex? Can you scope an MVP?
+### 4. Que valha o investimento
+- Valor do lead × leads esperados > custo de construção + manutenção
 
 ---
 
-## Lead Capture Strategy
+## Visão Geral dos Tipos de Ferramenta
 
-### Gating Options
+| Tipo | Exemplos | Ideal para |
+|------|----------|------------|
+| Calculadoras | ROI, economia, estimadores de preço | Decisões que envolvem números |
+| Geradores | Templates, políticas, nomes | Criar algo rapidamente |
+| Analisadores | Website graders, auditores de SEO | Avaliar um trabalho existente |
+| Testadores | Prévia de meta tags, testes de velocidade | Checar se algo funciona |
+| Bibliotecas | Conjuntos de ícones, templates, snippets | Material de referência |
+| Interativos | Tutoriais, playgrounds, quizzes | Aprender/entender |
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Fully gated | Maximum capture | Lower usage |
-| Partially gated | Balance of both | Common pattern |
-| Ungated + optional | Maximum reach | Lower capture |
-| Ungated entirely | Pure SEO/brand | No direct leads |
+**Para tipos de ferramenta detalhados e exemplos**: veja [references/tool-types.md](references/tool-types.md)
 
-### Lead Capture Best Practices
-- Value exchange clear: "Get your full report"
-- Minimal friction: Email only
-- Show preview of what they'll get
-- Optional: Segment by asking one qualifying question
+**Para exemplos de casos com fontes (Unsplash, HubSpot Website Grader, Buffer, Shopify) e requisitos de evidência**: veja [references/tool-benchmarks.md](references/tool-benchmarks.md)
 
 ---
 
-## SEO Considerations
+## Framework de Ideação
 
-### Keyword Strategy
-**Tool landing page**: "[thing] calculator", "[thing] generator", "free [tool type]"
+### Comece pelas dores
 
-**Supporting content**: "How to [use case]", "What is [concept]"
+1. **Que problemas o seu público pesquisa no Google?** - Pesquisa de termos de busca, perguntas comuns
 
-### Link Building
-Free tools attract links because:
-- Genuinely useful (people reference them)
-- Unique (can't link to just any page)
-- Shareable (social amplification)
+2. **Que processos manuais são tediosos?** - Tarefas de planilha, cálculos repetitivos
 
----
+3. **O que eles precisam antes de comprar o seu produto?** - Avaliações, planejamento, comparações
 
-## Build vs. Buy
+4. **Que informações eles gostariam de ter?** - Dados a que não têm acesso fácil, benchmarks
 
-### Build Custom
-When: Unique concept, core to brand, high strategic value, have dev capacity
+### Valide a ideia
 
-### Use No-Code Tools
-Options: Outgrow, Involve.me, Typeform, Tally, Bubble, Webflow
-When: Speed to market, limited dev resources, testing concept
-
-### Embed Existing
-When: Something good exists, white-label available, not core differentiator
+- **Demanda de busca**: Existe volume de busca? Qual a concorrência?
+- **Unicidade**: O que já existe? Como ser 10x melhor?
+- **Qualidade do lead**: Esse público combina com os compradores?
+- **Viabilidade de construção**: Qual a complexidade? Dá para delimitar um MVP?
 
 ---
 
-## MVP Scope
+## Estratégia de Captura de Leads
 
-### Minimum Viable Tool
-1. Core functionality only—does the one thing, works reliably
-2. Essential UX—clear input, obvious output, mobile works
-3. Basic lead capture—email collection, leads go somewhere useful
+### Opções de gating (trava de acesso)
 
-### What to Skip Initially
-Account creation, saving results, advanced features, perfect design, every edge case
+| Abordagem | Prós | Contras |
+|-----------|------|---------|
+| Totalmente travada | Captura máxima | Menos uso |
+| Parcialmente travada | Equilíbrio entre os dois | Padrão comum |
+| Livre + captura opcional | Alcance máximo | Menos captura |
+| Totalmente livre | SEO/marca puros | Sem leads diretos |
 
----
-
-## Evaluation Scorecard
-
-Rate each factor 1-5:
-
-| Factor | Score |
-|--------|-------|
-| Search demand exists | ___ |
-| Audience match to buyers | ___ |
-| Uniqueness vs. existing | ___ |
-| Natural path to product | ___ |
-| Build feasibility | ___ |
-| Maintenance burden (inverse) | ___ |
-| Link-building potential | ___ |
-| Share-worthiness | ___ |
-
-**25+**: Strong candidate | **15-24**: Promising | **<15**: Reconsider
+### Boas práticas de captura de leads
+- Troca de valor clara: "Receba seu relatório completo"
+- Atrito mínimo: só e-mail
+- Mostre uma prévia do que a pessoa vai receber
+- Opcional: segmente com uma pergunta de qualificação
 
 ---
 
-## Task-Specific Questions
+## Considerações de SEO
 
-1. What existing tools does your audience use for workarounds?
-2. How do you currently generate leads?
-3. What technical resources are available?
-4. What's the timeline and budget?
+### Estratégia de palavras-chave
+**Landing page da ferramenta**: "calculadora de [coisa]", "gerador de [coisa]", "[tipo de ferramenta] grátis"
+
+**Conteúdo de apoio**: "Como [caso de uso]", "O que é [conceito]"
+
+### Link building
+Ferramentas gratuitas atraem links porque são:
+- Genuinamente úteis (as pessoas as citam)
+- Únicas (não dá para linkar para qualquer página)
+- Compartilháveis (amplificação social)
 
 ---
 
-## Common Pitfalls
+## Construir vs. Comprar
 
-- **Over-engineering** — Shipping a bloated tool before validating demand. Unsplash started as a Tumblr blog with Dropbox links, then invested in a custom site after demand emerged. Scope to one useful job and test it with your audience.
-- **Poor product integration** — A tool with no natural path to your product earns traffic but not pipeline. The best cases surface the product's value (an analyzer can demonstrate the problem your paid product solves).
-- **Maintenance / security debt** — Tools that scrape, call APIs, or take user input rot and become attack surfaces. Budget for upkeep before you build.
-- **Vanity metrics** — Visitors and usage feel good but don't pay. Track leads, qualification rate, and trial/signup conversion — measured in your own funnel.
+### Construir sob medida
+Quando: conceito único, central para a marca, alto valor estratégico, há capacidade de desenvolvimento
 
-## Related Skills
+### Usar ferramentas no-code
+Opções: Outgrow, Involve.me, Typeform, Tally, Bubble, Webflow
+Quando: velocidade para chegar ao mercado, poucos recursos de desenvolvimento, teste de conceito
 
-- **lead-magnets**: For downloadable content lead magnets (ebooks, checklists, templates)
-- **cro**: For optimizing the tool's landing page
-- **seo-audit**: For SEO-optimizing the tool
-- **link-building**: For promoting the tool to sites that link to resources like it
-- **analytics**: For measuring tool usage
-- **emails**: For nurturing leads from the tool
+### Incorporar algo existente
+Quando: já existe algo bom, há opção white-label, não é um diferencial central
+
+---
+
+## Escopo do MVP
+
+### Ferramenta mínima viável
+1. Apenas a funcionalidade central — faz a única coisa, funciona de forma confiável
+2. UX essencial — entrada clara, saída óbvia, funciona no mobile
+3. Captura básica de leads — coleta de e-mail, os leads vão para um lugar útil
+
+### O que deixar de fora no início
+Criação de conta, salvar resultados, recursos avançados, design perfeito, todos os casos de borda
+
+---
+
+## Scorecard de Avaliação
+
+Dê uma nota de 1 a 5 a cada fator:
+
+| Fator | Nota |
+|-------|------|
+| Existe demanda de busca | ___ |
+| Aderência do público aos compradores | ___ |
+| Unicidade frente ao que existe | ___ |
+| Caminho natural até o produto | ___ |
+| Viabilidade de construção | ___ |
+| Carga de manutenção (inversa) | ___ |
+| Potencial de link building | ___ |
+| Potencial de compartilhamento | ___ |
+
+**25+**: Candidata forte | **15-24**: Promissora | **<15**: Reconsidere
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Que ferramentas existentes o seu público usa como gambiarra?
+2. Como você gera leads hoje?
+3. Que recursos técnicos estão disponíveis?
+4. Qual é o prazo e o orçamento?
+
+---
+
+## Armadilhas Comuns
+
+- **Excesso de engenharia** — Lançar uma ferramenta inchada antes de validar a demanda. O Unsplash começou como um blog no Tumblr com links do Dropbox e só investiu num site próprio depois que a demanda apareceu. Restrinja o escopo a uma tarefa útil e teste com o seu público.
+- **Má integração com o produto** — Uma ferramenta sem caminho natural até o seu produto ganha tráfego, mas não pipeline. Os melhores casos expõem o valor do produto (um analisador pode demonstrar o problema que o seu produto pago resolve).
+- **Dívida de manutenção / segurança** — Ferramentas que fazem scraping, chamam APIs ou recebem input do usuário apodrecem e viram superfícies de ataque. Reserve orçamento para a manutenção antes de construir.
+- **Métricas de vaidade** — Visitantes e uso dão satisfação, mas não pagam as contas. Acompanhe leads, taxa de qualificação e conversão em trial/cadastro — medidos no seu próprio funil.
+
+## Skills Relacionadas
+
+- **lead-magnets**: para lead magnets em formato de conteúdo para download (ebooks, checklists, templates)
+- **cro**: para otimizar a landing page da ferramenta
+- **seo-audit**: para otimizar a ferramenta para SEO
+- **link-building**: para divulgar a ferramenta a sites que linkam para recursos desse tipo
+- **analytics**: para medir o uso da ferramenta
+- **emails**: para nutrir os leads vindos da ferramenta

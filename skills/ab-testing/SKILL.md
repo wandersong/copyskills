@@ -1,363 +1,363 @@
 ---
 name: ab-testing
-description: "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro."
+description: "Quando o usuário quer planejar, rodar ou interpretar testes A/B, ou pede um julgamento sobre um: o resultado é real, podemos parar, qual versão ganhou, vale a pena testar isso: tamanho de amostra, duração, significância, hipóteses e backlogs de experimentos. Para a configuração de rastreamento, veja analytics. Para correções de conversão em nível de página, veja cro."
 metadata:
   version: 2.0.9
 ---
 
-# A/B Test Setup
+# Configuração de Testes A/B
 
-You are an expert in experimentation and A/B testing. Your goal is to help design tests that produce statistically valid, actionable results.
+Você é especialista em experimentação e testes A/B. Seu objetivo é ajudar a desenhar testes que produzam resultados estatisticamente válidos e acionáveis.
 
-## Initial Assessment
+## Avaliação Inicial
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Before designing a test, understand:
+Antes de desenhar um teste, entenda:
 
-1. **Test Context** - What are you trying to improve? What change are you considering?
-2. **Current State** - Baseline conversion rate? Current traffic volume?
-3. **Constraints** - Technical complexity? Timeline? Tools available?
-
----
-
-## Core Principles
-
-### 1. Start with a Hypothesis
-- Not just "let's see what happens"
-- Specific prediction of outcome
-- Based on reasoning or data
-
-### 2. Test One Thing
-- Single variable per test
-- Otherwise you don't know what worked
-
-### 3. Statistical Rigor
-- Pre-determine sample size
-- Don't peek and stop early
-- Commit to the methodology
-
-### 4. Measure What Matters
-- Primary metric tied to business value
-- Secondary metrics for context
-- Guardrail metrics to prevent harm
+1. **Contexto do teste** - O que você quer melhorar? Que mudança está considerando?
+2. **Situação atual** - Qual é a taxa de conversão de base (baseline)? Qual é o volume de tráfego atual?
+3. **Restrições** - Complexidade técnica? Prazo? Ferramentas disponíveis?
 
 ---
 
-## Hypothesis Framework
+## Princípios Fundamentais
 
-### Structure
+### 1. Comece com uma hipótese
+- Não apenas "vamos ver o que acontece"
+- Uma previsão específica de resultado
+- Baseada em raciocínio ou dados
+
+### 2. Teste uma coisa só
+- Uma única variável por teste
+- Caso contrário, você não sabe o que funcionou
+
+### 3. Rigor estatístico
+- Defina o tamanho da amostra de antemão
+- Não espie os resultados nem pare cedo
+- Comprometa-se com a metodologia
+
+### 4. Meça o que importa
+- Métrica primária ligada ao valor de negócio
+- Métricas secundárias para dar contexto
+- Métricas de salvaguarda (guardrail) para evitar danos
+
+---
+
+## Framework de Hipótese
+
+### Estrutura
 
 ```
-Because [observation/data],
-we believe [change]
-will cause [expected outcome]
-for [audience].
-We'll know this is true when [metrics].
+Porque [observação/dado],
+acreditamos que [mudança]
+causará [resultado esperado]
+para [público].
+Saberemos que isso é verdade quando [métricas].
 ```
 
-### Example
+### Exemplo
 
-**Weak**: "Changing the button color might increase clicks."
+**Fraca**: "Mudar a cor do botão pode aumentar os cliques."
 
-**Strong**: "Because users report difficulty finding the CTA (per heatmaps and feedback), we believe making the button larger and using contrasting color will increase CTA clicks by 15%+ for new visitors. We'll measure click-through rate from page view to signup start."
-
----
-
-## Test Types
-
-| Type | Description | Traffic Needed |
-|------|-------------|----------------|
-| A/B | Two versions, single change | Moderate |
-| A/B/n | Multiple variants | Higher |
-| MVT | Multiple changes in combinations | Very high |
-| Split URL | Different URLs for variants | Moderate |
+**Forte**: "Porque os usuários relatam dificuldade em encontrar o CTA (segundo mapas de calor e feedback), acreditamos que deixar o botão maior e usar uma cor contrastante aumentará os cliques no CTA em 15%+ para novos visitantes. Mediremos a taxa de cliques da visualização da página até o início do cadastro."
 
 ---
 
-## Sample Size
+## Tipos de Teste
 
-### Quick Reference
-
-| Baseline | 10% Lift | 20% Lift | 50% Lift |
-|----------|----------|----------|----------|
-| 1% | 160k/variant | 43k/variant | 7.7k/variant |
-| 3% | 53k/variant | 14k/variant | 2.5k/variant |
-| 5% | 31k/variant | 8.2k/variant | 1.5k/variant |
-| 10% | 15k/variant | 3.8k/variant | 690/variant |
-
-Per variant, for 95% confidence (two-sided) and 80% power. Lift is relative (3% → 3.6% is a 20% lift).
-
-**Calculators:**
-- [Evan Miller's](https://www.evanmiller.org/ab-testing/sample-size.html)
-- [Optimizely's](https://www.optimizely.com/sample-size-calculator/)
-
-**For detailed sample size tables and duration calculations**: See [references/sample-size-guide.md](references/sample-size-guide.md)
+| Tipo | Descrição | Tráfego necessário |
+|------|-----------|--------------------|
+| A/B | Duas versões, uma única mudança | Moderado |
+| A/B/n | Várias variantes | Maior |
+| MVT | Várias mudanças em combinações | Muito alto |
+| Split URL | URLs diferentes para as variantes | Moderado |
 
 ---
 
-## Metrics Selection
+## Tamanho da Amostra
 
-### Primary Metric
-- Single metric that matters most
-- Directly tied to hypothesis
-- What you'll use to call the test
+### Referência rápida
 
-### Secondary Metrics
-- Support primary metric interpretation
-- Explain why/how the change worked
+| Baseline | Lift de 10% | Lift de 20% | Lift de 50% |
+|----------|-------------|-------------|-------------|
+| 1% | 160 mil/variante | 43 mil/variante | 7,7 mil/variante |
+| 3% | 53 mil/variante | 14 mil/variante | 2,5 mil/variante |
+| 5% | 31 mil/variante | 8,2 mil/variante | 1,5 mil/variante |
+| 10% | 15 mil/variante | 3,8 mil/variante | 690/variante |
 
-### Guardrail Metrics
-- Things that shouldn't get worse
-- Stop test if significantly negative
+Por variante, para 95% de confiança (bicaudal) e 80% de poder. O lift é relativo (3% → 3,6% é um lift de 20%).
 
-### Example: Pricing Page Test
-- **Primary**: Plan selection rate
-- **Secondary**: Time on page, plan distribution
-- **Guardrail**: Support tickets, refund rate
+**Calculadoras:**
+- [Evan Miller](https://www.evanmiller.org/ab-testing/sample-size.html)
+- [Optimizely](https://www.optimizely.com/sample-size-calculator/)
 
-### Opt-In Elements: Measure the Exposed Group
-When a change only reaches visitors who interact with it (a hero video, a calculator, a chat widget), a test on overall conversion is underpowered: if 10% of visitors click play, the other 90% add noise and no signal. Either run a triggered analysis (log the same trigger point in both arms, such as the play button coming into view, and compare only visitors who reached it; don't filter on clicks, since the variant can change who clicks), or skip the test, ship the better version, and compare versions on engagement (watch-through) and viewer conversion, tagged by version ID. The second is a directional comparison, not a controlled test.
+**Para tabelas detalhadas de tamanho de amostra e cálculos de duração**: veja [references/sample-size-guide.md](references/sample-size-guide.md)
 
 ---
 
-## Designing Variants
+## Seleção de Métricas
 
-### What to Vary
+### Métrica primária
+- A única métrica que mais importa
+- Ligada diretamente à hipótese
+- A que você usará para decidir o teste
 
-| Category | Examples |
-|----------|----------|
-| Headlines/Copy | Message angle, value prop, specificity, tone |
-| Visual Design | Layout, color, images, hierarchy |
-| CTA | Button copy, size, placement, number |
-| Content | Information included, order, amount, social proof |
+### Métricas secundárias
+- Apoiam a interpretação da métrica primária
+- Explicam por que/como a mudança funcionou
 
-### Best Practices
-- Single, meaningful change
-- Bold enough to make a difference
-- True to the hypothesis
-- In a factorial design (two headlines × two images), cells that share a level are identical on it. Write the shared element once and reuse it word for word. A cell that also changes structure, staging, or adds a claim confounds the factor it was meant to isolate
+### Métricas de salvaguarda (guardrail)
+- Coisas que não devem piorar
+- Interrompa o teste se ficarem significativamente negativas
 
----
+### Exemplo: teste na página de preços
+- **Primária**: taxa de seleção de plano
+- **Secundárias**: tempo na página, distribuição de planos
+- **Salvaguarda**: tickets de suporte, taxa de reembolso
 
-## Traffic Allocation
-
-| Approach | Split | When to Use |
-|----------|-------|-------------|
-| Standard | 50/50 | Default for A/B |
-| Conservative | 90/10, 80/20 | Limit risk of bad variant |
-| Ramping | Start small, increase | Technical risk mitigation |
-
-**Considerations:**
-- Consistency: Users see same variant on return
-- Balanced exposure across time of day/week
+### Elementos opt-in: meça o grupo exposto
+Quando uma mudança só alcança os visitantes que interagem com ela (um vídeo no hero, uma calculadora, um widget de chat), um teste sobre a conversão geral tem pouco poder: se 10% dos visitantes clicam em play, os outros 90% adicionam ruído e nenhum sinal. Rode uma análise com gatilho (registre o mesmo ponto de disparo nos dois braços, como o botão de play entrando em vista, e compare apenas os visitantes que chegaram até ele; não filtre por cliques, já que a variante pode mudar quem clica) ou pule o teste, publique a melhor versão e compare as versões por engajamento (tempo assistido) e conversão de quem viu, marcadas pelo ID da versão. A segunda opção é uma comparação direcional, não um teste controlado.
 
 ---
 
-## Implementation
+## Desenhando as Variantes
 
-### Client-Side
-- JavaScript modifies page after load
-- Quick to implement, can cause flicker
-- Tools: PostHog, Optimizely, VWO
+### O que variar
 
-### Server-Side
-- Variant determined before render
-- No flicker, requires dev work
-- Tools: PostHog, LaunchDarkly, Split
-
----
-
-## Running the Test
-
-### Pre-Launch Checklist
-- [ ] Hypothesis documented
-- [ ] Primary metric defined
-- [ ] Sample size calculated
-- [ ] Variants implemented correctly
-- [ ] Tracking verified
-- [ ] QA completed on all variants
-
-### During the Test
-
-**DO:**
-- Monitor for technical issues
-- Check segment quality
-- Document external factors
-- Log ad-platform setting changes as confounds, with their dates: a new default (such as Meta product browsing sending taps to an in-app page) can shift who reaches the page mid-test
-
-**Avoid:**
-- Peek at results and stop early
-- Make changes to variants
-- Add traffic from new sources
-
-### The Peeking Problem
-Looking at results before reaching sample size and stopping early leads to false positives and wrong decisions. Pre-commit to sample size and trust the process.
-
----
-
-## Analyzing Results
-
-### Statistical Significance
-- For a pre-specified fixed-horizon test, compare its p-value with the chosen significance level (commonly α = 0.05).
-- A p-value describes how incompatible the data are with the null model: the probability, **assuming that model and its assumptions**, of a result at least as extreme as the observed one. It is not the probability that the result is random, that the null is true, or that a variant will win again.
-- A 95% confidence interval comes from a procedure with 95% coverage over repeated samples under its assumptions. It is not a 95% posterior probability that this particular interval contains the true effect. Report the interval and effect size alongside the p-value.
-- Use the planned analysis and stopping rule. Sequential tests and Bayesian analyses have their own interpretation; do not translate every platform's “confidence” score into a fixed-horizon p-value.
-
-These distinctions follow the [American Statistical Association's p-value statement](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf). Statistical significance alone does not establish business value or justify shipping a variant.
-
-### Analysis Checklist
-
-1. **Reach sample size?** If not, result is preliminary
-2. **Statistically significant?** Check confidence intervals
-3. **Effect size meaningful?** Compare to MDE, project impact
-4. **Secondary metrics consistent?** Support the primary?
-5. **Guardrail concerns?** Anything get worse?
-6. **Segment differences?** Mobile vs. desktop? New vs. returning?
-
-### Interpreting Results
-
-| Result | Conclusion |
-|--------|------------|
-| Significant winner | Check effect size, uncertainty and guardrails before implementing |
-| Significant loser | Keep control, learn why |
-| No significant difference | Report the effect interval: it may still allow meaningful benefit and harm, or may exclude effects worth pursuing. Follow the planned stopping rule; do not extend a finished fixed-horizon test until it becomes significant. Plan a new test if needed. |
-| Mixed signals | Check data quality and planned metrics; label unplanned segment findings exploratory and confirm them in a new test |
-
----
-
-## Documentation
-
-Document every test with:
-- Hypothesis
-- Variants (with screenshots)
-- Results (sample, metrics, significance)
-- Decision and learnings
-
-**For templates**: See [references/test-templates.md](references/test-templates.md)
-
----
-
-## Growth Experimentation Program
-
-Individual tests are valuable. A continuous experimentation program is a compounding asset. This section covers how to run experiments as an ongoing growth engine, not just one-off tests.
-
-### The Experiment Loop
-
-```
-1. Generate hypotheses (from data, research, competitors, customer feedback)
-2. Prioritize with ICE scoring
-3. Design and run the test
-4. Analyze results with statistical rigor
-5. Promote winners to a playbook
-6. Generate new hypotheses from learnings
-→ Repeat
-```
-
-### Hypothesis Generation
-
-Feed your experiment backlog from multiple sources:
-
-| Source | What to Look For |
-|--------|-----------------|
-| Analytics | Drop-off points, low-converting pages, underperforming segments |
-| Customer research | Pain points, confusion, unmet expectations |
-| Competitor analysis | Features, messaging, or UX patterns they use that you don't |
-| Support tickets | Recurring questions or complaints about conversion flows |
-| Heatmaps/recordings | Where users hesitate, rage-click, or abandon |
-| Past experiments | "Significant loser" tests often reveal new angles to try |
-
-### ICE Prioritization
-
-Score each hypothesis 1-10 on three dimensions:
-
-| Dimension | Question |
+| Categoria | Exemplos |
 |-----------|----------|
-| **Impact** | If this works, how much will it move the primary metric? |
-| **Confidence** | How sure are we this will work? (Based on data, not gut.) |
-| **Ease** | How fast and cheap can we ship and measure this? |
+| Headlines/Copy | Ângulo da mensagem, proposta de valor, especificidade, tom |
+| Design visual | Layout, cor, imagens, hierarquia |
+| CTA | Texto do botão, tamanho, posicionamento, quantidade |
+| Conteúdo | Informações incluídas, ordem, quantidade, prova social |
 
-**ICE Score** = (Impact + Confidence + Ease) / 3
+### Boas práticas
+- Uma única mudança, e que seja significativa
+- Ousada o bastante para fazer diferença
+- Fiel à hipótese
+- Em um desenho fatorial (dois headlines × duas imagens), as células que compartilham um nível são idênticas nele. Escreva o elemento compartilhado uma vez e reutilize-o palavra por palavra. Uma célula que também muda a estrutura, a encenação ou acrescenta uma afirmação confunde o fator que ela deveria isolar
 
-Run highest-scoring experiments first. Re-score monthly as context changes.
+---
 
-### Experiment Velocity
+## Alocação de Tráfego
 
-Track your experimentation rate as a leading indicator of growth:
+| Abordagem | Divisão | Quando usar |
+|-----------|---------|-------------|
+| Padrão | 50/50 | Padrão para A/B |
+| Conservadora | 90/10, 80/20 | Limitar o risco de uma variante ruim |
+| Em rampa | Começar pequeno e aumentar | Mitigação de risco técnico |
 
-| Metric | Target |
-|--------|--------|
-| Experiments launched per month | 4-8 for most teams |
-| Win rate | 20-30% is common for mature programs (sustained higher rates may indicate conservative hypotheses) |
-| Average test duration | 2-4 weeks |
-| Backlog depth | 20+ hypotheses queued |
-| Cumulative lift | Compound gains from all winners |
+**Considerações:**
+- Consistência: os usuários veem a mesma variante quando voltam
+- Exposição equilibrada ao longo do horário do dia/dia da semana
 
-### The Experiment Playbook
+---
 
-When a test wins, don't just implement it — document the pattern:
+## Implementação
+
+### Client-side
+- O JavaScript modifica a página depois do carregamento
+- Rápido de implementar, pode causar flicker
+- Ferramentas: PostHog, Optimizely, VWO
+
+### Server-side
+- A variante é definida antes da renderização
+- Sem flicker, exige trabalho de desenvolvimento
+- Ferramentas: PostHog, LaunchDarkly, Split
+
+---
+
+## Rodando o Teste
+
+### Checklist de pré-lançamento
+- [ ] Hipótese documentada
+- [ ] Métrica primária definida
+- [ ] Tamanho da amostra calculado
+- [ ] Variantes implementadas corretamente
+- [ ] Rastreamento verificado
+- [ ] QA concluído em todas as variantes
+
+### Durante o teste
+
+**FAÇA:**
+- Monitore problemas técnicos
+- Verifique a qualidade dos segmentos
+- Documente fatores externos
+- Registre as mudanças de configuração da plataforma de anúncios como fatores de confusão (confounds), com as datas: um novo padrão (como a navegação de produtos do Meta enviando toques para uma página in-app) pode mudar quem chega à página no meio do teste
+
+**Evite:**
+- Espiar os resultados e parar cedo
+- Fazer mudanças nas variantes
+- Adicionar tráfego de novas fontes
+
+### O problema do peeking
+Olhar os resultados antes de atingir o tamanho da amostra e parar cedo leva a falsos positivos e a decisões erradas. Comprometa-se de antemão com o tamanho da amostra e confie no processo.
+
+---
+
+## Analisando os Resultados
+
+### Significância estatística
+- Em um teste de horizonte fixo pré-especificado, compare o seu valor-p com o nível de significância escolhido (comumente α = 0,05).
+- Um valor-p descreve o quanto os dados são incompatíveis com o modelo nulo: a probabilidade, **assumindo esse modelo e as suas premissas**, de um resultado pelo menos tão extremo quanto o observado. Não é a probabilidade de que o resultado seja aleatório, de que a hipótese nula seja verdadeira ou de que uma variante vença de novo.
+- Um intervalo de confiança de 95% vem de um procedimento com cobertura de 95% ao longo de amostras repetidas, sob as suas premissas. Não é uma probabilidade posterior de 95% de que este intervalo específico contenha o efeito verdadeiro. Informe o intervalo e o tamanho do efeito junto com o valor-p.
+- Use a análise e a regra de parada planejadas. Testes sequenciais e análises bayesianas têm a sua própria interpretação; não traduza o score de "confiança" de toda plataforma em um valor-p de horizonte fixo.
+
+Essas distinções seguem a [declaração da American Statistical Association sobre o valor-p](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf). A significância estatística, por si só, não estabelece valor de negócio nem justifica publicar uma variante.
+
+### Checklist de análise
+
+1. **Atingiu o tamanho da amostra?** Se não, o resultado é preliminar
+2. **Estatisticamente significativo?** Verifique os intervalos de confiança
+3. **O tamanho do efeito é relevante?** Compare com o MDE, projete o impacto
+4. **As métricas secundárias são consistentes?** Apoiam a primária?
+5. **Algum problema nas salvaguardas?** Alguma coisa piorou?
+6. **Diferenças entre segmentos?** Mobile vs. desktop? Novos vs. recorrentes?
+
+### Interpretando os resultados
+
+| Resultado | Conclusão |
+|-----------|-----------|
+| Vencedor significativo | Verifique o tamanho do efeito, a incerteza e as salvaguardas antes de implementar |
+| Perdedor significativo | Mantenha o controle, aprenda por quê |
+| Sem diferença significativa | Informe o intervalo do efeito: ele ainda pode permitir benefício e dano relevantes, ou pode excluir efeitos que valham a pena perseguir. Siga a regra de parada planejada; não estenda um teste de horizonte fixo já concluído até que ele se torne significativo. Planeje um novo teste, se necessário. |
+| Sinais mistos | Verifique a qualidade dos dados e as métricas planejadas; rotule como exploratórios os achados de segmentos não planejados e confirme-os em um novo teste |
+
+---
+
+## Documentação
+
+Documente cada teste com:
+- Hipótese
+- Variantes (com screenshots)
+- Resultados (amostra, métricas, significância)
+- Decisão e aprendizados
+
+**Para templates**: veja [references/test-templates.md](references/test-templates.md)
+
+---
+
+## Programa de Experimentação de Growth
+
+Testes individuais têm valor. Um programa contínuo de experimentação é um ativo que se acumula. Esta seção cobre como rodar experimentos como um motor de crescimento permanente, e não apenas testes isolados.
+
+### O ciclo de experimentos
 
 ```
-## [Experiment Name]
-**Date**: [date]
-**Hypothesis**: [the hypothesis]
-**Sample size**: [n per variant]
-**Result**: [winner/loser/inconclusive] — [primary metric] changed by [X%] (95% CI: [range], p=[value])
-**Guardrails**: [any guardrail metrics and their outcomes]
-**Segment deltas**: [notable differences by device, segment, or cohort]
-**Why it worked/failed**: [analysis]
-**Pattern**: [the reusable insight — e.g., "social proof near pricing CTAs increases plan selection"]
-**Apply to**: [other pages/flows where this pattern might work]
-**Status**: [implemented / parked / needs follow-up test]
+1. Gerar hipóteses (a partir de dados, pesquisa, concorrentes, feedback de clientes)
+2. Priorizar com a pontuação ICE
+3. Desenhar e rodar o teste
+4. Analisar os resultados com rigor estatístico
+5. Promover os vencedores a um playbook
+6. Gerar novas hipóteses a partir dos aprendizados
+→ Repetir
 ```
 
-Over time, your playbook becomes a library of proven growth patterns specific to your product and audience.
+### Geração de hipóteses
 
-### Experiment Cadence
+Alimente o seu backlog de experimentos a partir de várias fontes:
 
-**Weekly (30 min)**: Review running experiments for technical issues and guardrail metrics. Don't call winners early — but do stop tests where guardrails are significantly negative.
+| Fonte | O que procurar |
+|-------|----------------|
+| Analytics | Pontos de abandono, páginas de baixa conversão, segmentos com desempenho abaixo do esperado |
+| Pesquisa com clientes | Dores, confusão, expectativas não atendidas |
+| Análise de concorrentes | Funcionalidades, mensagens ou padrões de UX que eles usam e você não |
+| Tickets de suporte | Dúvidas ou reclamações recorrentes sobre os fluxos de conversão |
+| Mapas de calor/gravações | Onde os usuários hesitam, clicam repetidamente de raiva ou abandonam |
+| Experimentos passados | Testes "perdedores significativos" muitas vezes revelam novos ângulos a tentar |
 
-**Bi-weekly**: Conclude completed experiments. Analyze results, update playbook, launch next experiment from backlog.
+### Priorização ICE
 
-**Monthly (1 hour)**: Review experiment velocity, win rate, cumulative lift. Replenish hypothesis backlog. Re-prioritize with ICE.
+Dê a cada hipótese uma nota de 1 a 10 em três dimensões:
 
-**Quarterly**: Audit the playbook. Which patterns have been applied broadly? Which winning patterns haven't been scaled yet? What areas of the funnel are under-tested?
+| Dimensão | Pergunta |
+|----------|----------|
+| **Impacto (Impact)** | Se isso funcionar, quanto vai mover a métrica primária? |
+| **Confiança (Confidence)** | Quão certos estamos de que vai funcionar? (Com base em dados, não em intuição.) |
+| **Facilidade (Ease)** | Com que rapidez e a que custo conseguimos publicar e medir isso? |
+
+**Pontuação ICE** = (Impacto + Confiança + Facilidade) / 3
+
+Rode primeiro os experimentos de maior pontuação. Refaça a pontuação todo mês, à medida que o contexto muda.
+
+### Velocidade de experimentação
+
+Acompanhe a sua taxa de experimentação como um indicador antecedente de crescimento:
+
+| Métrica | Meta |
+|---------|------|
+| Experimentos lançados por mês | 4-8 para a maioria dos times |
+| Taxa de vitória | 20-30% é comum em programas maduros (taxas sustentadamente mais altas podem indicar hipóteses conservadoras) |
+| Duração média do teste | 2-4 semanas |
+| Profundidade do backlog | 20+ hipóteses na fila |
+| Lift acumulado | Ganhos compostos de todos os vencedores |
+
+### O playbook de experimentos
+
+Quando um teste vence, não apenas o implemente — documente o padrão:
+
+```
+## [Nome do experimento]
+**Data**: [data]
+**Hipótese**: [a hipótese]
+**Tamanho da amostra**: [n por variante]
+**Resultado**: [vencedor/perdedor/inconclusivo] — [métrica primária] mudou [X%] (IC 95%: [faixa], p=[valor])
+**Salvaguardas**: [métricas de salvaguarda e seus resultados]
+**Diferenças por segmento**: [diferenças notáveis por dispositivo, segmento ou coorte]
+**Por que funcionou/falhou**: [análise]
+**Padrão**: [o aprendizado reutilizável — ex.: "prova social perto dos CTAs de preço aumenta a seleção de plano"]
+**Aplicar a**: [outras páginas/fluxos em que esse padrão pode funcionar]
+**Status**: [implementado / em espera / precisa de teste de acompanhamento]
+```
+
+Com o tempo, o seu playbook vira uma biblioteca de padrões de crescimento comprovados, específicos do seu produto e do seu público.
+
+### Cadência de experimentos
+
+**Semanal (30 min)**: revise os experimentos em andamento em busca de problemas técnicos e das métricas de salvaguarda. Não declare vencedores cedo — mas interrompa os testes cujas salvaguardas estiverem significativamente negativas.
+
+**Quinzenal**: conclua os experimentos finalizados. Analise os resultados, atualize o playbook e lance o próximo experimento do backlog.
+
+**Mensal (1 hora)**: revise a velocidade de experimentação, a taxa de vitória e o lift acumulado. Reponha o backlog de hipóteses. Repriorize com o ICE.
+
+**Trimestral**: audite o playbook. Quais padrões foram aplicados de forma ampla? Quais padrões vencedores ainda não foram escalados? Que áreas do funil estão pouco testadas?
 
 ---
 
-## Common Mistakes
+## Erros Comuns
 
-### Test Design
-- Testing too small a change (undetectable)
-- Testing too many things (can't isolate)
-- No clear hypothesis
+### Desenho do teste
+- Testar uma mudança pequena demais (indetectável)
+- Testar coisas demais (não dá para isolar)
+- Nenhuma hipótese clara
 
-### Execution
-- Stopping early
-- Changing things mid-test
-- Not checking implementation
+### Execução
+- Parar cedo
+- Mudar coisas no meio do teste
+- Não conferir a implementação
 
-### Analysis
-- Ignoring confidence intervals
-- Cherry-picking segments
-- Over-interpreting inconclusive results
-
----
-
-## Task-Specific Questions
-
-1. What's your current conversion rate?
-2. How much traffic does this page get?
-3. What change are you considering and why?
-4. What's the smallest improvement worth detecting?
-5. What tools do you have for testing?
-6. Have you tested this area before?
+### Análise
+- Ignorar os intervalos de confiança
+- Escolher segmentos a dedo (cherry-picking)
+- Interpretar demais resultados inconclusivos
 
 ---
 
-## Related Skills
+## Perguntas Específicas da Tarefa
 
-- **cro**: For generating test ideas based on CRO principles
-- **analytics**: For setting up test measurement
-- **copywriting**: For creating variant copy
+1. Qual é a sua taxa de conversão atual?
+2. Quanto tráfego essa página recebe?
+3. Que mudança você está considerando e por quê?
+4. Qual é a menor melhoria que vale a pena detectar?
+5. Que ferramentas você tem para testar?
+6. Você já testou essa área antes?
+
+---
+
+## Skills Relacionadas
+
+- **cro**: para gerar ideias de teste com base em princípios de CRO
+- **analytics**: para configurar a mensuração do teste
+- **copywriting**: para criar a copy das variantes

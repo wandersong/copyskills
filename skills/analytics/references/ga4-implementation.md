@@ -1,46 +1,46 @@
-# GA4 Implementation Reference
+# Referência de Implementação do GA4
 
-Detailed implementation guide for Google Analytics 4.
+Guia de implementação detalhado do Google Analytics 4.
 
-## Contents
-- Configuration (data streams, enhanced measurement events, recommended events)
-- Custom Events (gtag.js implementation, Google Tag Manager)
-- Conversions Setup (creating conversions, conversion values)
-- Custom Dimensions and Metrics (when to use, setup steps, examples)
-- Audiences (creating audiences, audience examples)
-- Debugging (DebugView, real-time reports, common issues)
-- Data Quality (filters, cross-domain tracking, session settings)
-- Integration with Google Ads (linking, audience export)
+## Conteúdo
+- Configuração (fluxos de dados, eventos de medição aprimorada, eventos recomendados)
+- Eventos Personalizados (implementação com gtag.js, Google Tag Manager)
+- Configuração de Conversões (criando conversões, valores de conversão)
+- Dimensões e Métricas Personalizadas (quando usar, etapas de configuração, exemplos)
+- Públicos-Alvo (criando públicos, exemplos de públicos)
+- Debug (DebugView, relatórios em tempo real, problemas comuns)
+- Qualidade dos Dados (filtros, tracking entre domínios, configurações de sessão)
+- Integração com o Google Ads (vinculação, exportação de públicos)
 
-## Configuration
+## Configuração
 
-### Data Streams
+### Fluxos de Dados (Data Streams)
 
-- One stream per platform (web, iOS, Android)
-- Enable enhanced measurement for automatic tracking
-- Configure data retention (2 months default, 14 months max)
-- Enable Google Signals (for cross-device, if consented)
+- Um fluxo por plataforma (web, iOS, Android)
+- Ative a medição aprimorada para tracking automático
+- Configure a retenção de dados (2 meses por padrão, 14 meses no máximo)
+- Ative o Google Signals (para multidispositivo, se houver consentimento)
 
-### Enhanced Measurement Events (Automatic)
+### Eventos de Medição Aprimorada (Automáticos)
 
-| Event | Description | Configuration |
+| Evento | Descrição | Configuração |
 |-------|-------------|---------------|
-| page_view | Page loads | Automatic |
-| scroll | 90% scroll depth | Toggle on/off |
-| click | Outbound link click (`outbound: true`); cross-domain measurement domains are excluded | Toggle on/off |
-| view_search_results | Search results page with a configured search query parameter | Configure query parameters |
-| video_start, video_progress, video_complete | Embedded YouTube start, progress and completion | Toggle on/off; JS API support required |
-| file_download | PDF, docs, etc. | Configurable extensions |
+| page_view | Carregamentos de página | Automático |
+| scroll | 90% de profundidade de rolagem | Liga/desliga |
+| click | Clique em link de saída (`outbound: true`); domínios de medição entre domínios são excluídos | Liga/desliga |
+| view_search_results | Página de resultados de busca com um parâmetro de consulta de busca configurado | Configure os parâmetros de consulta |
+| video_start, video_progress, video_complete | Início, progresso e conclusão de vídeos incorporados do YouTube | Liga/desliga; exige suporte à JS API |
+| file_download | PDF, documentos etc. | Extensões configuráveis |
 
-Use these exact names in event filters and triggers. The option labels "outbound clicks", "site search" and "video engagement" are not automatic event names. For video, report starts, progress milestones and completions separately; adding all three counts double-counts a viewing journey. A custom event with one of the old labels needs its own implementation. Verify enabled options and observed parameters in DebugView before expecting data.
+Use estes nomes exatos em filtros e gatilhos de eventos. Os rótulos das opções "outbound clicks", "site search" e "video engagement" não são nomes de eventos automáticos. Para vídeo, reporte separadamente inícios, marcos de progresso e conclusões; somar os três conta em dobro uma jornada de visualização. Um evento personalizado com um dos rótulos antigos precisa da própria implementação. Verifique as opções ativadas e os parâmetros observados no DebugView antes de esperar dados.
 
-Contract: [Google enhanced measurement events](https://support.google.com/analytics/answer/9216061).
+Contrato: [eventos de medição aprimorada do Google](https://support.google.com/analytics/answer/9216061).
 
-### Recommended Events
+### Eventos Recomendados
 
-Use Google's predefined events when possible for enhanced reporting:
+Use os eventos predefinidos do Google sempre que possível, para relatórios aprimorados:
 
-**All properties:**
+**Todas as propriedades:**
 - login, sign_up
 - share
 - search
@@ -56,22 +56,22 @@ Use Google's predefined events when possible for enhanced reporting:
 - level_up, unlock_achievement
 - post_score, spend_virtual_currency
 
-Reference: https://support.google.com/analytics/answer/9267735
+Referência: https://support.google.com/analytics/answer/9267735
 
 ---
 
-## Custom Events
+## Eventos Personalizados
 
-### gtag.js Implementation
+### Implementação com gtag.js
 
 ```javascript
-// Recommended event (your plan's signup_completed maps to GA4's sign_up)
+// Evento recomendado (o signup_completed do seu plano é mapeado para o sign_up do GA4)
 gtag('event', 'sign_up', {
   'method': 'email',
   'plan': 'free'
 });
 
-// Event with value
+// Evento com valor
 gtag('event', 'purchase', {
   'transaction_id': 'T12345',
   'value': 99.99,
@@ -83,13 +83,13 @@ gtag('event', 'purchase', {
   }]
 });
 
-// User properties
+// Propriedades do usuário
 gtag('set', 'user_properties', {
   'user_type': 'premium',
   'plan_name': 'pro'
 });
 
-// User ID (for logged-in users)
+// User ID (para usuários logados)
 gtag('config', 'GA_MEASUREMENT_ID', {
   'user_id': 'USER_ID'
 });
@@ -98,20 +98,20 @@ gtag('config', 'GA_MEASUREMENT_ID', {
 ### Google Tag Manager (dataLayer)
 
 ```javascript
-// Internal event name; a GTM GA4 Event tag sends it to GA4 as sign_up
+// Nome de evento interno; uma tag GA4 Event do GTM o envia ao GA4 como sign_up
 dataLayer.push({
   'event': 'signup_completed',
   'method': 'email',
   'plan': 'free'
 });
 
-// Set user properties
+// Definir propriedades do usuário
 dataLayer.push({
   'user_id': '12345',
   'user_type': 'premium'
 });
 
-// E-commerce purchase
+// Compra no e-commerce
 dataLayer.push({
   'event': 'purchase',
   'ecommerce': {
@@ -127,7 +127,7 @@ dataLayer.push({
   }
 });
 
-// Clear ecommerce before sending (best practice)
+// Limpe o ecommerce antes de enviar (boa prática)
 dataLayer.push({ ecommerce: null });
 dataLayer.push({
   'event': 'view_item',
@@ -139,166 +139,166 @@ dataLayer.push({
 
 ---
 
-## Conversions Setup
+## Configuração de Conversões
 
-### Creating Conversions
+### Criando Conversões
 
-1. **Collect the event** - Ensure event is firing in GA4
-2. **Mark as conversion** - Admin > Events > Mark as conversion
-3. **Set counting method**:
-   - Once per session (leads, signups)
-   - Every event (purchases)
-4. **Import to Google Ads** - For conversion-optimized bidding
+1. **Colete o evento** - Garanta que o evento está disparando no GA4
+2. **Marque como conversão** - Admin > Events > Mark as conversion
+3. **Defina o método de contagem**:
+   - Uma vez por sessão (leads, cadastros)
+   - A cada evento (compras)
+4. **Importe para o Google Ads** - Para lances otimizados por conversão
 
-### Conversion Values
+### Valores de Conversão
 
 ```javascript
-// Event with conversion value
+// Evento com valor de conversão
 gtag('event', 'purchase', {
   'value': 99.99,
   'currency': 'USD'
 });
 ```
 
-Or set default value in GA4 Admin when marking conversion.
+Ou defina o valor padrão no Admin do GA4 ao marcar a conversão.
 
 ---
 
-## Custom Dimensions and Metrics
+## Dimensões e Métricas Personalizadas
 
-### When to Use
+### Quando Usar
 
-**Custom dimensions:**
-- Properties you want to segment/filter by
-- User attributes (plan type, industry)
-- Content attributes (author, category)
+**Dimensões personalizadas:**
+- Propriedades pelas quais você quer segmentar/filtrar
+- Atributos do usuário (tipo de plano, setor)
+- Atributos de conteúdo (autor, categoria)
 
-**Custom metrics:**
-- Numeric values to aggregate
-- Scores, counts, durations
+**Métricas personalizadas:**
+- Valores numéricos a agregar
+- Pontuações, contagens, durações
 
-### Setup Steps
+### Etapas de Configuração
 
 1. Admin > Data display > Custom definitions
-2. Create dimension or metric
-3. Choose scope:
-   - **Event**: Per event (content_type)
-   - **User**: Per user (account_type)
-   - **Item**: Per product (product_category)
-4. Enter parameter name (must match event parameter)
+2. Crie a dimensão ou métrica
+3. Escolha o escopo:
+   - **Evento**: por evento (content_type)
+   - **Usuário**: por usuário (account_type)
+   - **Item**: por produto (product_category)
+4. Informe o nome do parâmetro (deve corresponder ao parâmetro do evento)
 
-### Examples
+### Exemplos
 
-| Dimension | Scope | Parameter | Description |
+| Dimensão | Escopo | Parâmetro | Descrição |
 |-----------|-------|-----------|-------------|
-| User Type | User | user_type | Free, trial, paid |
-| Content Author | Event | author | Blog post author |
-| Product Category | Item | item_category | E-commerce category |
+| User Type | User | user_type | Gratuito, trial, pago |
+| Content Author | Event | author | Autor do post do blog |
+| Product Category | Item | item_category | Categoria do e-commerce |
 
 ---
 
-## Audiences
+## Públicos-Alvo (Audiences)
 
-### Creating Audiences
+### Criando Públicos
 
 Admin > Data display > Audiences
 
-**Use cases:**
-- Remarketing audiences (export to Ads)
-- Segment analysis
-- Trigger-based events
+**Casos de uso:**
+- Públicos de remarketing (exportar para o Ads)
+- Análise de segmentos
+- Eventos baseados em gatilho
 
-### Audience Examples
+### Exemplos de Públicos
 
-**High-intent visitors:**
-- Viewed pricing page
-- Did not convert
-- In last 7 days
+**Visitantes de alta intenção:**
+- Viram a página de preços
+- Não converteram
+- Nos últimos 7 dias
 
-**Engaged users:**
-- 3+ sessions
-- Or 5+ minutes total engagement
+**Usuários engajados:**
+- 3+ sessões
+- Ou 5+ minutos de engajamento total
 
-**Purchasers:**
-- Purchase event
-- For exclusion or lookalike
+**Compradores:**
+- Evento de compra
+- Para exclusão ou lookalike
 
 ---
 
-## Debugging
+## Debug
 
 ### DebugView
 
-Enable with:
-- URL parameter: `?debug_mode=true`
-- Chrome extension: GA Debugger
-- gtag: `'debug_mode': true` in config
+Ative com:
+- Parâmetro de URL: `?debug_mode=true`
+- Extensão do Chrome: GA Debugger
+- gtag: `'debug_mode': true` na configuração
 
-View at: Reports > Configure > DebugView
+Veja em: Reports > Configure > DebugView
 
-### Real-Time Reports
+### Relatórios em Tempo Real
 
-Check events within 30 minutes:
+Confira os eventos em até 30 minutos:
 Reports > Real-time
 
-### Common Issues
+### Problemas Comuns
 
-**Events not appearing:**
-- Check DebugView first
-- Verify gtag/GTM firing
-- Check filter exclusions
+**Eventos não aparecem:**
+- Confira primeiro o DebugView
+- Verifique se o gtag/GTM está disparando
+- Verifique as exclusões de filtros
 
-**Parameter values missing:**
-- Custom dimension not created
-- Parameter name mismatch
-- Data still processing (24-48 hrs)
+**Valores de parâmetro ausentes:**
+- Dimensão personalizada não criada
+- Nome do parâmetro não corresponde
+- Dados ainda em processamento (24-48 h)
 
-**Conversions not recording:**
-- Event not marked as conversion
-- Event name doesn't match
-- Counting method (once vs. every)
+**Conversões não registradas:**
+- Evento não marcado como conversão
+- O nome do evento não corresponde
+- Método de contagem (uma vez vs. a cada evento)
 
 ---
 
-## Data Quality
+## Qualidade dos Dados
 
-### Filters
+### Filtros
 
 Admin > Data streams > [Stream] > Configure tag settings > Define internal traffic
 
-**Exclude:**
-- Internal IP addresses
-- Developer traffic
-- Testing environments
+**Exclua:**
+- Endereços IP internos
+- Tráfego de desenvolvedores
+- Ambientes de teste
 
-### Cross-Domain Tracking
+### Tracking Entre Domínios (Cross-Domain)
 
-For multiple domains sharing analytics:
+Para vários domínios que compartilham o analytics:
 
 1. Admin > Data streams > [Stream] > Configure tag settings
-2. Configure your domains
-3. List all domains that should share sessions
+2. Configure seus domínios
+3. Liste todos os domínios que devem compartilhar sessões
 
-### Session Settings
+### Configurações de Sessão
 
 Admin > Data streams > [Stream] > Configure tag settings
 
-- Session timeout (default 30 min)
-- Engaged session duration (10 sec default)
+- Tempo limite da sessão (padrão: 30 min)
+- Duração da sessão engajada (padrão: 10 s)
 
 ---
 
-## Integration with Google Ads
+## Integração com o Google Ads
 
-### Linking
+### Vinculação
 
 1. Admin > Product links > Google Ads links
-2. Enable auto-tagging in Google Ads
-3. Import conversions in Google Ads
+2. Ative o auto-tagging no Google Ads
+3. Importe as conversões no Google Ads
 
-### Audience Export
+### Exportação de Públicos
 
-Audiences created in GA4 can be used in Google Ads for:
-- Remarketing campaigns
+Os públicos criados no GA4 podem ser usados no Google Ads para:
+- Campanhas de remarketing
 - Customer match
-- Similar audiences
+- Públicos semelhantes

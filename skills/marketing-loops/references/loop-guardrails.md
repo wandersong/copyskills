@@ -1,73 +1,73 @@
-# Loop Guardrails & Compliance
+# Guardrails e Compliance de Loops
 
-Loops act on a schedule, often on customer data, sometimes with money or a public voice. This reference consolidates the safety rules that keep autonomous loops from doing harm. Apply it to every loop that sends, spends, publishes, or touches personal data.
+Os loops agem em uma agenda, muitas vezes sobre dados de clientes, às vezes com dinheiro ou com uma voz pública. Esta referência reúne as regras de segurança que impedem loops autônomos de causar dano. Aplique-a a todo loop que envia, gasta, publica ou toca em dados pessoais.
 
-## The two-tier action model
+## O modelo de ação em dois níveis
 
-Classify every action a loop can take:
+Classifique toda ação que um loop pode executar:
 
-**Tier 1 — Autonomous-safe** (a loop may do these unattended):
-read data, analyze, diff, score, **draft**, and **stage** work for review.
+**Nível 1: seguro para autonomia** (um loop pode fazer isto sem supervisão):
+ler dados, analisar, comparar (diff), pontuar, **redigir** e **preparar** (stage) trabalho para revisão.
 
-**Tier 2 — Gated** (require a human checkpoint by default):
-**spend** money, **shift budget**, **send** messages, **publish** anything public, **delete/suppress** records, **change** live account settings.
+**Nível 2: com aprovação** (exigem um checkpoint humano por padrão):
+**gastar** dinheiro, **remanejar orçamento**, **enviar** mensagens, **publicar** qualquer coisa pública, **excluir/suprimir** registros, **alterar** configurações de contas em produção.
 
-A Tier-2 action may run without a per-action human check only if the user has **explicitly authorized** it *and* it's bounded by caps + an allowlist (below). Absent that, the loop stages a draft and a human approves.
+Uma ação de Nível 2 só pode rodar sem checagem humana por ação se o usuário a tiver **autorizado explicitamente** *e* ela estiver limitada por tetos + uma allowlist (abaixo). Sem isso, o loop prepara um rascunho e um humano aprova.
 
-## Spend guardrails (ad-fatigue, paid-search, retargeting, expansion)
+## Guardrails de gasto (ad-fatigue, busca paga, retargeting, expansão)
 
-- **Hard caps**: a daily/weekly spend ceiling the loop can never exceed; halt and alert if approached.
-- **Per-run change limit**: cap how much budget can move in one run (e.g., ≤20%), so a bad read can't reallocate everything.
-- **Allowlist**: only specified accounts/campaigns are eligible for autonomous changes; everything else is staged.
-- **Directional guardrails**: judge paid changes on revenue/ROAS, not just CTR/CPA — never optimize a proxy metric into a revenue loss.
+- **Tetos rígidos**: um teto diário/semanal de gasto que o loop nunca pode exceder; pare e alerte ao se aproximar dele.
+- **Limite de mudança por execução**: limite quanto orçamento pode se mover em uma execução (por exemplo, ≤20%), para que uma leitura ruim não realoque tudo.
+- **Allowlist**: só contas/campanhas especificadas são elegíveis para mudanças autônomas; todo o resto fica preparado para aprovação.
+- **Guardrails direcionais**: julgue mudanças pagas por receita/ROAS, não apenas por CTR/CPA. Nunca otimize uma métrica proxy até chegar a um prejuízo de receita.
 
-## Publish & send guardrails (email, social, PR, community, reviews)
+## Guardrails de publicação e envio (e-mail, social, PR, comunidade, reviews)
 
-- **Default to a staging queue** + human approval for anything public or outbound. Auto-*drafting* is fine; auto-*publishing* is not, unless explicitly authorized.
-- **Volume caps**: per-run and per-recipient limits so a loop can't blast a list or over-post a channel.
-- **Suppression first**: always check suppression/unsubscribe/do-not-contact lists before sending.
-- **No auto-posting where detection/ToS bites**: owned social, press pitches, and community replies are staged for a human (bot detection + brand risk).
+- **Use uma fila de preparação (staging) por padrão** + aprovação humana para qualquer coisa pública ou de saída. *Redigir* automaticamente é aceitável; *publicar* automaticamente não é, a menos que explicitamente autorizado.
+- **Tetos de volume**: limites por execução e por destinatário, para que um loop não dispare para uma lista inteira nem poste demais em um canal.
+- **Supressão primeiro**: sempre confira as listas de supressão/descadastro/não-contatar antes de enviar.
+- **Sem postagem automática onde a detecção/os Termos de Uso pesam**: redes sociais próprias, pitches para a imprensa e respostas em comunidades ficam preparados para um humano (detecção de bots + risco de marca).
 
 ## Compliance
 
-Match each rule to the loops it governs:
+Associe cada regra aos loops que ela governa:
 
-- **CAN-SPAM / CASL (email/SMS loops — lifecycle, re-engagement, churn, trial, dunning, referral)**: honor unsubscribes immediately and permanently; include a working unsubscribe + physical address; identify the sender; don't email/text without a lawful basis or consent; scrub against suppression every send.
-- **GDPR / CCPA (any loop touching personal data)**: process on a lawful basis; get consent for EU marketing; honor deletion and opt-out requests; minimize data pulled and retained; don't repurpose data beyond its collected purpose.
-- **FTC (review-and-UGC-harvest, referral, social)**: disclose material connections and incentives (#ad, "I was compensated"); only use testimonials with permission; no fabricated or cherry-picked-to-mislead claims.
-- **Platform ToS (social-listening, community-engagement, review-site-management, scraping-based loops)**: respect rate limits and automation rules; follow review-platform response policies; don't scrape or auto-act where prohibited.
+- **CAN-SPAM / CASL (loops de e-mail/SMS: ciclo de vida, reengajamento, churn, trial, dunning, indicação)**: respeite os descadastros imediata e permanentemente; inclua um descadastro funcional + endereço físico; identifique o remetente; não envie e-mail/SMS sem base legal ou consentimento; confira a supressão a cada envio.
+- **GDPR / CCPA (qualquer loop que toque em dados pessoais; no Brasil, a LGPD segue a mesma lógica)**: trate os dados com base legal; obtenha consentimento para marketing na UE; respeite pedidos de exclusão e de opt-out; minimize os dados coletados e retidos; não reutilize dados além da finalidade para a qual foram coletados.
+- **FTC (coleta de reviews e UGC, indicação, social)**: divulgue conexões materiais e incentivos (#ad, "fui remunerado"); só use depoimentos com permissão; nada de claims fabricados ou selecionados a dedo para enganar.
+- **Termos de Uso das plataformas (social listening, engajamento em comunidades, gestão de sites de review, loops baseados em scraping)**: respeite limites de taxa e regras de automação; siga as políticas de resposta das plataformas de review; não faça scraping nem aja automaticamente onde for proibido.
 
-When a loop can't confirm consent, permission, or ToS-compatibility, its stop condition is **don't act** — stage for a human instead.
+Quando um loop não consegue confirmar consentimento, permissão ou compatibilidade com os Termos de Uso, a condição de parada dele é **não agir**: prepare para um humano.
 
-## PII handling
+## Tratamento de PII
 
-- Don't log raw PII in loop **state** or **run logs** — use internal IDs or hashes.
-- Pull the minimum personal data needed to make the decision; don't hoard it in state.
-- Keep exports and drafts out of shared/synced locations unless intended.
+- Não registre PII bruta no **estado** nem nos **logs de execução** do loop: use IDs internos ou hashes.
+- Puxe o mínimo de dados pessoais necessário para tomar a decisão; não acumule no estado.
+- Mantenha exportações e rascunhos fora de locais compartilhados/sincronizados, a menos que seja intencional.
 
-## Always-escalate list
+## Lista de escalonamento obrigatório
 
-These never run fully autonomously — route to a human regardless of authorization:
+Estes nunca rodam de forma totalmente autônoma: encaminhe para um humano independentemente da autorização:
 
-- Negative or crisis brand mentions; responses to complaints or legal/medical/financial-sensitive issues.
-- Newsjacking angles (see the veto list in the catalog) — human approval before any pitch/post.
-- High-value or strategic accounts (enterprise, at-risk logos).
-- Anomalies in **revenue** or **ad spend** — flag immediately, don't self-correct.
-- Anything that would delete data or contact a large audience at once.
+- Menções negativas ou de crise à marca; respostas a reclamações ou a questões jurídicas/médicas/financeiras sensíveis.
+- Ângulos de newsjacking (veja a lista de vetos no catálogo): aprovação humana antes de qualquer pitch/post.
+- Contas de alto valor ou estratégicas (enterprise, logos em risco).
+- Anomalias em **receita** ou **gasto com anúncios**: sinalize imediatamente, não se autocorrija.
+- Qualquer coisa que exclua dados ou contate um grande público de uma só vez.
 
 ## Kill switch
 
-Every scheduled loop needs a manual off switch, and you should know how to stop **all** loops fast (disable the schedule / cron, or a global flag the loop bodies check). Document it where the loops are scheduled. A loop you can't stop quickly is a liability.
+Todo loop agendado precisa de um interruptor manual de desligamento, e você deve saber como parar **todos** os loops rapidamente (desativar a agenda / o cron, ou uma flag global que os corpos dos loops consultam). Documente isso no lugar onde os loops são agendados. Um loop que você não consegue parar rápido é um passivo.
 
-## Pre-launch guardrail checklist
+## Checklist de guardrails pré-lançamento
 
-Before scheduling any loop that sends, spends, publishes, or touches personal data:
+Antes de agendar qualquer loop que envia, gasta, publica ou toca em dados pessoais:
 
-- [ ] Every action is classified Tier 1 (auto) or Tier 2 (gated).
-- [ ] Tier-2 actions are staged for approval — or bounded by explicit authorization + caps + allowlist.
-- [ ] Spend loops have a hard cap and a per-run change limit.
-- [ ] Send loops check suppression/unsubscribe and have volume caps.
-- [ ] Applicable compliance rules (CAN-SPAM/GDPR/FTC/ToS) are satisfied, with "don't act" as the fallback.
-- [ ] No raw PII in state or logs.
-- [ ] The always-escalate cases route to a human.
-- [ ] There's a documented kill switch.
+- [ ] Toda ação está classificada como Nível 1 (automática) ou Nível 2 (com aprovação).
+- [ ] As ações de Nível 2 ficam preparadas para aprovação, ou limitadas por autorização explícita + tetos + allowlist.
+- [ ] Os loops de gasto têm um teto rígido e um limite de mudança por execução.
+- [ ] Os loops de envio conferem supressão/descadastro e têm tetos de volume.
+- [ ] As regras de compliance aplicáveis (CAN-SPAM/GDPR/FTC/Termos de Uso) são atendidas, com "não agir" como alternativa.
+- [ ] Nenhuma PII bruta no estado ou nos logs.
+- [ ] Os casos de escalonamento obrigatório vão para um humano.
+- [ ] Existe um kill switch documentado.

@@ -1,458 +1,458 @@
-# Static Ad Template Library
+# Biblioteca de Templates de Anúncios Estáticos
 
-Structural templates for static (image) ad creative. Each is a layout framework with slots for brand-specific copy — the structure is proven; the inputs make it yours.
+Templates estruturais para criativos de anúncio estáticos (imagem). Cada um é um framework de layout com slots para a copy específica da marca: a estrutura é comprovada; os insumos a tornam sua.
 
-Use these when generating static ad concepts at volume (Meta, Instagram, LinkedIn, display). Cycle through **all** templates rather than clustering on 2-3 favorites: template diversity is angle diversity, and the winner is usually not the one you'd have picked by hand.
+Use-os ao gerar conceitos de anúncios estáticos em volume (Meta, Instagram, LinkedIn, display). Percorra **todos** os templates em vez de se agrupar em 2 ou 3 favoritos: diversidade de templates é diversidade de ângulos, e o vencedor geralmente não é o que você teria escolhido à mão.
 
-## Unicorn Scaler vs. Supporting Cast (read tiers this way)
+## Unicórnio de Escala vs. Elenco de Apoio (leia os níveis assim)
 
-Each template carries a **tier (S–F)** and a **funnel role**, distilled from Dara Denney's ranking of 51 Meta creative formats. The organizing question behind the tiers isn't "does it work" but **"is this a *unicorn scaler* that punctures net-new cold audiences, or a *supporting-cast member* that converts people already in mid/low-funnel?"**
+Cada template traz um **nível (S–F)** e um **papel no funil**, destilados do ranking de 51 formatos criativos da Meta feito por Dara Denney. A pergunta que organiza os níveis não é "funciona?", mas **"é um *unicórnio de escala* que fura públicos frios inéditos, ou um *membro do elenco de apoio* que converte pessoas que já estão no meio/fundo do funil?"**
 
-- **Unicorn scalers** (S/A) reliably scale into cold, net-new audiences. Only a handful do this — reach for these first when you need fresh reach.
-- **Supporting cast** (B/C) mostly convert mid-funnel. This is not a demotion: a B-tier template can still be your best converter for warm traffic. **Don't kill a good supporting-cast format for failing to scale cold — that was never its job.** Build a portfolio.
-- **Decayed** (D–F) formats have fatigued, carry rights/compliance risk, or "do not convert" anymore. Flagged inline so you don't waste a batch on them.
+- **Unicórnios de escala** (S/A) escalam de forma confiável em públicos frios e inéditos. Poucos fazem isso: recorra a eles primeiro quando precisar de alcance novo.
+- **Elenco de apoio** (B/C) converte principalmente no meio do funil. Isso não é rebaixamento: um template de nível B ainda pode ser o seu melhor conversor para tráfego aquecido. **Não mate um bom formato de apoio por falhar em escalar no frio: esse nunca foi o trabalho dele.** Monte um portfólio.
+- Os formatos **decaídos** (D–F) saturaram, trazem risco de direitos/compliance ou "não convertem" mais. Estão sinalizados no texto para você não gastar um lote com eles.
 
-Read tiers as *priority-of-reach*, not *quality*. When cold-scaling is the goal, weight the batch toward S/A. When feeding mid-funnel and retargeting, the B-tier supporting cast is exactly right.
+Leia os níveis como *prioridade de alcance*, não como *qualidade*. Quando o objetivo é escala no frio, pese o lote para S/A. Ao alimentar o meio do funil e o retargeting, o elenco de apoio de nível B é exatamente o certo.
 
-The tiers here cover **statics only**. For the full S–F map across *all* Meta creative formats — including the video/UGC/partnership formats that dominate the top of the ranking (partnership ads, VSLs, yapper ads, authority ads) — see `references/meta-creative-formats.md`, the format map. This library is the static slice of that larger picture.
+Os níveis aqui cobrem **apenas estáticos**. Para o mapa S–F completo de *todos* os formatos criativos da Meta (incluindo os formatos de vídeo/UGC/parceria que dominam o topo do ranking: anúncios de parceria, VSLs, anúncios yapper, anúncios de autoridade), veja `references/meta-creative-formats.md`, o mapa de formatos. Esta biblioteca é a fatia estática desse quadro maior.
 
-## How to Use This Library
+## Como Usar Esta Biblioteca
 
-1. **Ground first.** Read the inputs corpus (winning ads, reviews, ad comments, brand voice) before generating anything. See "Grounded Inputs" in SKILL.md.
-2. **Cycle templates, weighted by tier.** For a batch of N concepts, spread across the full template set. When the goal is cold net-new reach, weight toward the S/A tiers (Founder Message, Origin Story, Grid Static); when feeding mid-funnel and retargeting, the B-tier supporting cast is exactly right. Skip the decayed D–F formats unless you have a specific reason.
-3. **Fill slots from source material.** Every variation pulls its copy from a real review, a winning ad pattern, or an ad comment — and cites which one.
-4. **Write the visual description.** Each concept includes enough visual direction that a designer or image-generation tool can produce it without guessing.
+1. **Embase primeiro.** Leia o corpus de insumos (anúncios vencedores, avaliações, comentários de anúncios, tom de voz da marca) antes de gerar qualquer coisa. Veja "Insumos Embasados" no SKILL.md.
+2. **Percorra os templates, ponderados por nível.** Para um lote de N conceitos, distribua por todo o conjunto de templates. Quando o objetivo é alcance inédito em público frio, pese para os níveis S/A (Founder Message, Origin Story, Grid Static); ao alimentar o meio do funil e o retargeting, o elenco de apoio de nível B é exatamente o certo. Pule os formatos decaídos D–F, a menos que tenha um motivo específico.
+3. **Preencha os slots a partir do material-fonte.** Toda variação tira a copy de uma avaliação real, de um padrão de anúncio vencedor ou de um comentário de anúncio, e cita qual.
+4. **Escreva a descrição visual.** Cada conceito inclui direção visual suficiente para que um designer ou uma ferramenta de geração de imagem o produza sem adivinhar.
 
-## Generation Rules
+## Regras de Geração
 
-- Every variation must include: **template name, headline copy, body copy, visual description, source grounding**
-- Source grounding = which review, winning ad, or comment this concept is based on
-- Never produce a variation without source grounding — no invented claims, stats, or testimonials
-- Pull copy directly from customer language whenever possible; don't paraphrase reviews into marketing-speak
-- Match the brand voice doc on tone, not generic direct-response voice
-- Real names, real stats, real quotes only — fabricated social proof is a compliance and trust violation
+- Toda variação deve incluir: **nome do template, copy da headline, copy do corpo, descrição visual, embasamento na fonte**
+- Embasamento na fonte = em qual avaliação, anúncio vencedor ou comentário este conceito se baseia
+- Nunca produza uma variação sem embasamento na fonte: sem afirmações, estatísticas ou depoimentos inventados
+- Tire a copy diretamente da linguagem do cliente sempre que possível; não parafraseie avaliações em marketês
+- Siga o documento de tom de voz da marca no tom, não a voz genérica de resposta direta
+- Apenas nomes, estatísticas e citações reais: prova social fabricada é uma violação de compliance e de confiança
 
 ---
 
-## The Templates
+## Os Templates
 
-Each template is tagged **Tier** (S–F priority-of-reach) and **Role** (cold-scaler vs. supporting cast). See the framing note above.
+Cada template é marcado com **Nível** (prioridade de alcance S–F) e **Papel** (escala em público frio vs. elenco de apoio). Veja a nota de enquadramento acima.
 
 ### 1. Headline Statement
 
-Bold one-line claim. Single product hero shot. Minimal background. The headline does all the work.
+Afirmação ousada de uma linha. Uma única imagem de produto como herói. Fundo mínimo. A headline faz todo o trabalho.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. OG print-era format; only cranks with *amazing* messaging, and pairs best with a Callout treatment (see below).
-- **Structure**: One dominant text line (60%+ of visual weight), product image, logo small
-- **Copy slot**: One claim specific enough to stop the scroll
-- **DTC example**: "The last greens powder you'll ever buy."
-- **SaaS example**: "Close your books in 3 days, not 3 weeks."
-- **Source it from**: Your strongest winning-ad hook or the most repeated benefit in reviews
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. Formato raiz da era impressa; só bomba com uma mensagem *excelente* e combina melhor com um tratamento Callout (veja abaixo).
+- **Estrutura**: uma linha de texto dominante (60%+ do peso visual), imagem do produto, logo pequeno
+- **Slot de copy**: uma afirmação específica o bastante para parar o scroll
+- **Exemplo DTC**: "O último pó de greens que você vai comprar."
+- **Exemplo SaaS**: "Feche os livros em 3 dias, não em 3 semanas."
+- **De onde tirar**: o gancho do seu anúncio vencedor mais forte ou o benefício mais repetido nas avaliações
 
-### 2. Us vs. Them
+### 2. Nós vs. Eles
 
-Side-by-side comparison. Competitor or "old way" on the left (grayed out), your product on the right (full color). 4-6 comparison rows.
+Comparação lado a lado. O concorrente ou o "jeito antigo" à esquerda (esmaecido), seu produto à direita (em cores plenas). 4-6 linhas de comparação.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. "Us vs. them" reliably sneaks into a brand's top 8; converts well for people already weighing you against an alternative, but rarely the format that opens cold net-new reach.
-- **Structure**: Two columns, check/cross marks per row, your side visually alive
-- **Copy slot**: Comparison rows — each row a real differentiator, not filler
-- **DTC example**: "Their multivitamin: 13 ingredients. Ours: 60."
-- **SaaS example**: "Spreadsheets: 6 hours a week. Us: 6 minutes."
-- **Source it from**: Reviews that mention switching, or comments comparing you to a competitor
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. O "nós vs. eles" entra de forma confiável no top 8 de uma marca; converte bem para quem já está pesando você contra uma alternativa, mas raramente é o formato que abre alcance inédito em público frio.
+- **Estrutura**: duas colunas, marcas de certo/errado por linha, o seu lado visualmente vivo
+- **Slot de copy**: linhas de comparação, cada uma um diferencial real, sem enchimento
+- **Exemplo DTC**: "O multivitamínico deles: 13 ingredientes. O nosso: 60."
+- **Exemplo SaaS**: "Planilhas: 6 horas por semana. Nós: 6 minutos."
+- **De onde tirar**: avaliações que mencionam troca, ou comentários comparando você a um concorrente
 
 ### 3. Stat Callout
 
-One dominant number takes up 60% of the visual. Supporting context below.
+Um único número dominante ocupa 60% do visual. Contexto de apoio embaixo.
 
-- **Tier**: C — **Role**: situational supporting cast. Statistics statics work for luxury/retail brands and awareness/traffic objectives, but under-deliver on direct-response D2C ROI. Use when the number *is* the differentiator, not as a default.
-- **Structure**: Giant stat, one line of context, product or logo anchor
-- **Copy slot**: A real, defensible number — measurement beats superlative
-- **DTC example**: "97% of users feel a difference in 14 days."
-- **SaaS example**: "11 hours saved per rep, per week."
-- **Source it from**: Case studies, product analytics, or survey data — never invent the number
+- **Nível**: C. **Papel**: elenco de apoio situacional. Estáticos de estatística funcionam para marcas de luxo/varejo e objetivos de awareness/tráfego, mas rendem abaixo no ROI de resposta direta de D2C. Use quando o número *é* o diferencial, não como padrão.
+- **Estrutura**: estatística gigante, uma linha de contexto, âncora de produto ou logo
+- **Slot de copy**: um número real e defensável: medição vence superlativo
+- **Exemplo DTC**: "97% dos usuários sentem diferença em 14 dias."
+- **Exemplo SaaS**: "11 horas economizadas por vendedor, por semana."
+- **De onde tirar**: estudos de caso, analytics do produto ou dados de pesquisa: nunca invente o número
 
 ### 4. Review Card
 
-A five-star testimonial styled as a screenshotted product review. Reviewer name, star rating, date.
+Um depoimento de cinco estrelas estilizado como print de uma avaliação de produto. Nome do avaliador, nota em estrelas, data.
 
-- **Tier**: E — **Role**: decayed. Testimonial statics mostly disappoint ("marketers are bad at them") *unless* the review is a genuine golden-nugget — a specific, surprising, verbatim line that couldn't be invented. Skip generic 5-star praise; reserve this for the one review that stops you cold.
-- **Structure**: Looks like a native review UI (G2, Trustpilot, Amazon, App Store — match where your buyers read reviews)
-- **Copy slot**: A real review, verbatim — the artifact's credibility is its realism
-- **DTC example**: A Trustpilot card: "I've tried 6 of these. This is the only one I reordered."
-- **SaaS example**: A G2-styled card: "Killed 4 tools and replaced them with this."
-- **Source it from**: `inputs/reviews/` verbatim — with permission where the platform requires it
+- **Nível**: E. **Papel**: decaído. Estáticos de depoimento costumam decepcionar ("profissionais de marketing são ruins nisso"), *a menos que* a avaliação seja uma pepita de ouro genuína: uma frase específica, surpreendente e literal que não poderia ser inventada. Pule o elogio genérico de 5 estrelas; reserve isto para a única avaliação que te faz parar.
+- **Estrutura**: parece uma interface de avaliação nativa (G2, Trustpilot, Amazon, App Store: combine com o lugar onde seus compradores leem avaliações)
+- **Slot de copy**: uma avaliação real, literal: a credibilidade do artefato é o seu realismo
+- **Exemplo DTC**: um card do Trustpilot: "Já testei 6 desses. Esse é o único que comprei de novo."
+- **Exemplo SaaS**: um card no estilo G2: "Matei 4 ferramentas e substituí por essa."
+- **De onde tirar**: `inputs/reviews/` literalmente, com permissão onde a plataforma exigir
 
 ### 5. Testimonial Stack
 
-Three customer quotes arranged vertically, photo + name + one-line quote each.
+Três citações de clientes dispostas na vertical, com foto + nome + citação de uma linha cada.
 
-- **Tier**: E — **Role**: decayed (same class as Review Card). A stack of testimonials is still a stack of testimonials — only worth the slot if all three quotes are golden-nugget specific and each covers a *different* objection. If they're interchangeable praise, cut it.
-- **Structure**: Three short rows; quotes must be scannable in 2 seconds each
-- **Copy slot**: Three quotes covering *different* objections or benefits — not the same praise three times
-- **DTC example**: Three customers on results, taste, and convenience
-- **SaaS example**: Three roles (IC, manager, exec) each praising their own outcome
-- **Source it from**: Reviews — pick for coverage, not just enthusiasm
+- **Nível**: E. **Papel**: decaído (mesma classe do Review Card). Uma pilha de depoimentos continua sendo uma pilha de depoimentos: só vale o espaço se as três citações forem pepitas de ouro específicas e cada uma cobrir uma objeção *diferente*. Se forem elogios intercambiáveis, corte.
+- **Estrutura**: três linhas curtas; as citações precisam ser escaneáveis em 2 segundos cada
+- **Slot de copy**: três citações cobrindo objeções ou benefícios *diferentes*, não o mesmo elogio três vezes
+- **Exemplo DTC**: três clientes falando de resultado, sabor e conveniência
+- **Exemplo SaaS**: três cargos (colaborador, gestor, executivo), cada um elogiando o próprio resultado
+- **De onde tirar**: avaliações: escolha por cobertura, não apenas por entusiasmo
 
-### 6. Before / After
+### 6. Antes / Depois
 
-Split image with arrow between. Transformation framing — product results, workflow, or visual proof.
+Imagem dividida com uma seta no meio. Enquadramento de transformação: resultados do produto, fluxo de trabalho ou prova visual.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. Before/afters (and their cousin, progression ads) convert well for people already problem-aware; they show the payoff but rarely open cold reach on their own.
-- **Structure**: Two panels, arrow or divider, minimal copy labeling each state
-- **Copy slot**: Label the states in the customer's words ("Sunday-night spreadsheet dread" → "Reports send themselves")
-- **DTC example**: Skin, energy, space — the classic visual transformation
-- **SaaS example**: Cluttered 6-tab workflow → one clean dashboard
-- **Compliance note**: Before/after claims are regulated in health, finance, and beauty — verify platform policy before using
-- **Source it from**: Transformation language in reviews ("I used to X, now I Y")
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. Antes/depois (e seu primo, os anúncios de progressão) convertem bem para quem já é consciente do problema; mostram o resultado, mas raramente abrem alcance frio sozinhos.
+- **Estrutura**: dois painéis, seta ou divisor, copy mínima rotulando cada estado
+- **Slot de copy**: rotule os estados nas palavras do cliente ("pavor de planilha no domingo à noite" → "Os relatórios se enviam sozinhos")
+- **Exemplo DTC**: pele, energia, espaço: a clássica transformação visual
+- **Exemplo SaaS**: fluxo bagunçado de 6 abas → um painel limpo
+- **Nota de compliance**: afirmações de antes/depois são reguladas em saúde, finanças e beleza: confira a política da plataforma antes de usar
+- **De onde tirar**: linguagem de transformação nas avaliações ("eu costumava X, agora eu Y")
 
-### 7. Problem / Solution
+### 7. Problema / Solução
 
-Pain point on top (text or image), product as the answer below.
+A dor em cima (texto ou imagem), o produto como resposta embaixo.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. Close kin to objection-handling, which "works fast" and lands in most brands' top 15. Strongest when the pain is phrased in the customer's exact words.
-- **Structure**: Two zones — tension above, relief below
-- **Copy slot**: The pain in the customer's exact words, then the product's one-line answer
-- **DTC example**: "Tired of 6 supplements every morning?" → one scoop visual
-- **SaaS example**: "Your CRM knows nothing about product usage." → integration screenshot
-- **Source it from**: The most common pain phrasing in `inputs/reviews/` — verbatim beats paraphrase
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. Parente próximo do tratamento de objeções, que "funciona rápido" e cai no top 15 da maioria das marcas. Mais forte quando a dor é formulada com as palavras exatas do cliente.
+- **Estrutura**: duas zonas: tensão em cima, alívio embaixo
+- **Slot de copy**: a dor nas palavras exatas do cliente, depois a resposta de uma linha do produto
+- **Exemplo DTC**: "Cansada de 6 suplementos toda manhã?" → visual de uma única dose
+- **Exemplo SaaS**: "Seu CRM não sabe nada sobre o uso do produto." → print da integração
+- **De onde tirar**: a formulação de dor mais comum em `inputs/reviews/`: o literal vence a paráfrase
 
 ### 8. Founder Message
 
-Handwritten-style or plain-text note from the founder. Conversational, personal tone.
+Bilhete em estilo manuscrito ou em texto simples do fundador. Tom conversacional e pessoal.
 
-- **Tier**: S — **Role**: unicorn cold-scaler. Founder content is the single most reliable *first* top performer at any production level — telling the story of *why* you built the brand auto-connects with same-problem cold audiences. The static "founder's letter" variant cranks hard during sales periods. Reach for this first.
-- **Structure**: Note-style layout, founder name/photo, no product glamour shot
-- **Copy slot**: "I built this because..." — one honest paragraph, no marketing polish
-- **DTC example**: "Hey, I made this because every 'healthy' snack was secretly candy."
-- **SaaS example**: "I ran RevOps for 6 years. This is the tool I kept wishing existed."
-- **Source it from**: The actual founding story — this template collapses if fabricated
+- **Nível**: S. **Papel**: unicórnio de escala em público frio. O conteúdo do fundador é o *primeiro* destaque de performance mais confiável em qualquer nível de produção: contar a história de *por que* você criou a marca conecta automaticamente com públicos frios que têm o mesmo problema. A variante estática "carta do fundador" bomba em períodos de vendas. Recorra a ela primeiro.
+- **Estrutura**: layout de bilhete, nome/foto do fundador, sem imagem glamourizada do produto
+- **Slot de copy**: "Eu criei isso porque..." um parágrafo honesto, sem verniz de marketing
+- **Exemplo DTC**: "Oi, eu fiz isso porque todo snack 'saudável' era doce disfarçado."
+- **Exemplo SaaS**: "Trabalhei 6 anos com RevOps. Essa é a ferramenta que eu vivia desejando que existisse."
+- **De onde tirar**: a história real da fundação: este template desmorona se for fabricado
 
-### 9. Feature Spotlight (Ingredient Spotlight)
+### 9. Feature Spotlight (Destaque de Ingrediente)
 
-Product hero in the center, 4-6 callout boxes around the edges highlighting key components.
+O produto como herói no centro, 4-6 caixas de callout nas bordas destacando os componentes-chave.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. This is a *callout* treatment — one of the most reliable static levers; pairs with Headline Statement. When the callouts teach rather than sell, it tips into educational-infographic territory (also B, below).
-- **Structure**: Center image, radiating callouts, each callout 3-6 words
-- **Copy slot**: The components buyers actually ask about — not your full feature list
-- **DTC example**: Product bottle with callouts per key ingredient and what it does
-- **SaaS example**: Dashboard screenshot with callouts on the 4 features reviews mention most
-- **Source it from**: Which features/ingredients appear most in reviews and comments
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. É um tratamento *callout*, uma das alavancas estáticas mais confiáveis; combina com o Headline Statement. Quando os callouts ensinam em vez de vender, resvala para o território do infográfico educativo (também B, abaixo).
+- **Estrutura**: imagem no centro, callouts radiais, cada callout com 3-6 palavras
+- **Slot de copy**: os componentes sobre os quais os compradores realmente perguntam, não a lista completa de funcionalidades
+- **Exemplo DTC**: frasco do produto com callouts por ingrediente-chave e o que ele faz
+- **Exemplo SaaS**: print do painel com callouts nas 4 funcionalidades que as avaliações mais mencionam
+- **De onde tirar**: quais funcionalidades/ingredientes mais aparecem em avaliações e comentários
 
 ### 10. Press Mention
 
-"As seen in" with publication logos and a pull quote.
+"Visto em" com logos de publicações e uma citação destacada.
 
-- **Tier**: F — **Role**: decayed, avoid. Press statics were champions years ago; they're now a rights/permissions nightmare — major outlets (Vogue et al.) actively pursue unlicensed logo use. The legal exposure outweighs the lift. If you have genuine, licensed coverage, a single quote inside another format is safer than a logo wall. Default: don't build these.
-- **Structure**: Logo row + one strong quote + product anchor
-- **Copy slot**: A real quote from real coverage
-- **DTC example**: "The category's first genuinely new idea in years." — [publication]
-- **SaaS example**: Analyst or industry-newsletter quote with the outlet's logo
-- **Compliance note**: Only use logos of outlets that actually covered you; check their logo-usage terms
-- **Source it from**: Actual press, podcasts, newsletters, or analyst mentions
+- **Nível**: F. **Papel**: decaído, evite. Estáticos de imprensa foram campeões anos atrás; hoje são um pesadelo de direitos/permissões: grandes veículos (Vogue e companhia) perseguem ativamente o uso não licenciado de logos. A exposição jurídica pesa mais que o ganho. Se você tem cobertura genuína e licenciada, uma única citação dentro de outro formato é mais segura do que um paredão de logos. Padrão: não construa estes.
+- **Estrutura**: linha de logos + uma citação forte + âncora de produto
+- **Slot de copy**: uma citação real de uma cobertura real
+- **Exemplo DTC**: "A primeira ideia genuinamente nova da categoria em anos." — [publicação]
+- **Exemplo SaaS**: citação de analista ou de newsletter do setor com o logo do veículo
+- **Nota de compliance**: use apenas logos de veículos que de fato cobriram você; confira os termos de uso de logo deles
+- **De onde tirar**: imprensa, podcasts, newsletters ou menções de analistas reais
 
 ### 11. Lifestyle Hero
 
-Product in use in a real environment. Minimal copy. Aspirational, not salesy.
+Produto em uso em um ambiente real. Copy mínima. Aspiracional, não vendedor.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. The organic-native look (mirror-selfie / flat-lay / "hot-girl IG story" energy for consumer brands) reads native and supports well, but doesn't reliably open cold reach by itself. For apparel specifically, see the Mood Board variant below.
-- **Structure**: One photograph does the work; a short line and logo at most
-- **Copy slot**: 5-8 words, identity-flavored ("Mornings, handled.")
-- **DTC example**: Product on a kitchen counter mid-routine
-- **SaaS example**: The tool on-screen in a real work moment (standup, close call, ship day)
-- **Source it from**: Winning ads' visual patterns; identity language in reviews
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. O visual nativo do orgânico (selfie no espelho / flat-lay / energia de "story de hot girl no IG" para marcas de consumo) parece nativo e dá bom suporte, mas não abre alcance frio de forma confiável sozinho. Para vestuário em particular, veja a variante Mood Board abaixo.
+- **Estrutura**: uma fotografia faz o trabalho; no máximo uma frase curta e o logo
+- **Slot de copy**: 5-8 palavras, com sabor de identidade ("Manhãs, resolvidas.")
+- **Exemplo DTC**: produto na bancada da cozinha em plena rotina
+- **Exemplo SaaS**: a ferramenta na tela num momento real de trabalho (daily, fechamento, dia de entrega)
+- **De onde tirar**: padrões visuais dos anúncios vencedores; linguagem de identidade nas avaliações
 
 ### 12. Numbered List
 
-"5 reasons [audience] are switching to [brand]." Icons next to each point.
+"5 motivos pelos quais [público] está trocando para [marca]." Ícones ao lado de cada ponto.
 
-- **Tier**: E — **Role**: decayed. Listicle statics worked a year or two ago and have gone flat lately. If you must, an *educational infographic* (below) is the healthier evolution of the same "teach in one frame" instinct. Don't lead a batch with this.
-- **Structure**: Numbered rows, icon + short line each, product anchor at bottom
-- **Copy slot**: Each reason a distinct angle — pain, outcome, proof, differentiator, price
-- **DTC example**: "5 reasons runners switched to [brand] this year"
-- **SaaS example**: "4 reasons finance teams are leaving [legacy tool]"
-- **Source it from**: Aggregate the most common switching reasons across reviews
+- **Nível**: E. **Papel**: decaído. Estáticos de listículo funcionaram um ou dois anos atrás e esfriaram ultimamente. Se precisar, um *infográfico educativo* (abaixo) é a evolução mais saudável do mesmo instinto de "ensinar em um quadro". Não abra um lote com isto.
+- **Estrutura**: linhas numeradas, ícone + frase curta em cada, âncora de produto na base
+- **Slot de copy**: cada motivo um ângulo distinto: dor, resultado, prova, diferencial, preço
+- **Exemplo DTC**: "5 motivos pelos quais corredores trocaram para [marca] este ano"
+- **Exemplo SaaS**: "4 motivos pelos quais times financeiros estão deixando [ferramenta legada]"
+- **De onde tirar**: agregue os motivos de troca mais comuns nas avaliações
 
 ### 13. FAQ Card
 
-A common objection as the question, answered directly.
+Uma objeção comum como a pergunta, respondida diretamente.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. This is objection-handling in static form — one of the fastest-working supporting formats, top-15 for most brands. The objection *as customers phrase it* is the whole hook.
-- **Structure**: Question prominent, answer concise, product anchor
-- **Copy slot**: The objection *as customers phrase it* — the recognition is the hook
-- **DTC example**: "But does it work for sensitive skin? Yes. We tested it on 200 people with eczema."
-- **SaaS example**: "Will this survive our security review? SOC 2 Type II, SSO, EU hosting."
-- **Source it from**: `inputs/comments/` — the objections people post publicly under your ads
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. É o tratamento de objeções em forma estática: um dos formatos de apoio que funcionam mais rápido, top 15 na maioria das marcas. A objeção *do jeito que os clientes a formulam* é o gancho inteiro.
+- **Estrutura**: pergunta em destaque, resposta concisa, âncora de produto
+- **Slot de copy**: a objeção *do jeito que os clientes a formulam*: o reconhecimento é o gancho
+- **Exemplo DTC**: "Mas funciona em pele sensível? Funciona. Testamos em 200 pessoas com eczema."
+- **Exemplo SaaS**: "Isso passa na nossa revisão de segurança? SOC 2 Tipo II, SSO, hospedagem na UE."
+- **De onde tirar**: `inputs/comments/`: as objeções que as pessoas postam publicamente sob seus anúncios
 
 ### 14. Competitor Callout
 
-Name a specific competitor (or the category default) and explain the difference. Bold but factual.
+Nomeie um concorrente específico (ou o padrão da categoria) e explique a diferença. Ousado, mas factual.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. A sharper "us vs. them" / callout hybrid; converts comparison-shoppers already in your consideration set. Great for warm/mid-funnel, not a cold-reach opener.
-- **Structure**: Their name vs. yours, one clear axis of difference
-- **Copy slot**: A difference you can defend with facts — comparative claims invite scrutiny
-- **DTC example**: "Like [competitor], minus the 14g of sugar."
-- **SaaS example**: "[Competitor] charges per seat. We don't."
-- **Compliance note**: Comparative advertising must be truthful and substantiatable; some platforms restrict naming competitors
-- **Source it from**: Competitor mentions in reviews and comments — customers name the alternative for you
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. Um híbrido mais afiado de "nós vs. eles" / callout; converte quem compara e já está no seu conjunto de consideração. Ótimo para o morno/meio de funil, não é um abridor de alcance frio.
+- **Estrutura**: o nome deles vs. o seu, um único eixo claro de diferença
+- **Slot de copy**: uma diferença que você consegue defender com fatos: afirmações comparativas atraem escrutínio
+- **Exemplo DTC**: "Como a [concorrente], menos 14 g de açúcar."
+- **Exemplo SaaS**: "A [concorrente] cobra por usuário. Nós não."
+- **Nota de compliance**: publicidade comparativa precisa ser verdadeira e comprovável; algumas plataformas restringem citar concorrentes
+- **De onde tirar**: menções a concorrentes em avaliações e comentários: os clientes nomeiam a alternativa por você
 
 ### 15. Origin Story
 
-Founder photo with the why-we-built-this narrative. Longer copy than other formats.
+Foto do fundador com a narrativa do por-que-criamos-isto. Copy mais longa que nos outros formatos.
 
-- **Tier**: S — **Role**: unicorn cold-scaler (same founder-content family as Founder Message). The specific origin moment auto-connects with same-problem cold audiences; this is the one long-copy static that reliably opens net-new reach. Pairs well with warm/retargeting too.
-- **Structure**: Portrait or team photo, 2-3 short paragraphs, product secondary
-- **Copy slot**: The specific moment or frustration that started it — specificity is the credibility
-- **DTC example**: "We spent 2 years and 47 batches getting this right. Here's why."
-- **SaaS example**: "We were the customer. The tool we needed didn't exist, so we built it."
-- **Source it from**: The real story — pairs with warm/retargeting audiences better than cold
+- **Nível**: S. **Papel**: unicórnio de escala em público frio (mesma família de conteúdo do fundador da Founder Message). O momento específico de origem conecta automaticamente com públicos frios que têm o mesmo problema; é o único estático de copy longa que abre alcance inédito de forma confiável. Combina bem também com públicos aquecidos/retargeting.
+- **Estrutura**: retrato ou foto da equipe, 2-3 parágrafos curtos, produto em segundo plano
+- **Slot de copy**: o momento ou a frustração específica que deu início a tudo: a especificidade é a credibilidade
+- **Exemplo DTC**: "Passamos 2 anos e 47 lotes para acertar isso. Eis o porquê."
+- **Exemplo SaaS**: "Éramos o cliente. A ferramenta de que precisávamos não existia, então a construímos."
+- **De onde tirar**: a história real: combina melhor com públicos aquecidos/retargeting do que com o frio
 
-### 16. Grid Static (Multi-SKU / Bundle)
+### 16. Grid Static (Multi-SKU / Kit)
 
-A tidy grid of your product line, a bundle, or a collection — one clean frame, multiple SKUs. Optional "shop the set" line.
+Uma grade organizada da sua linha de produtos, de um kit ou de uma coleção: um quadro limpo, vários SKUs. Linha opcional "compre o conjunto".
 
-- **Tier**: A — **Role**: cold-scaler. Easy to make and a proven low-hanging-fruit test — a top performer at a 9-figure brand. Scales because it shows range and lets a cold viewer self-select the SKU that fits them. First static to try when you have more than one product.
-- **Structure**: 4–9 product tiles on a neutral ground, consistent lighting/crop, small logo + optional bundle price
-- **Copy slot**: Minimal — a collection name or a "build your bundle" line; the products do the talking
-- **DTC example**: A 3×3 grid of every flavor with a "Try the whole lineup" bundle price
-- **SaaS example**: A grid of the plan's included tools/integrations — "one subscription, all of it"
-- **Source it from**: Which SKUs/bundles reviews and comments cluster around; lead with the requested combinations
+- **Nível**: A. **Papel**: escala em público frio. Fácil de fazer e um teste comprovado de fruta mais baixa: destaque de performance em uma marca de 9 dígitos. Escala porque mostra variedade e deixa o espectador frio escolher sozinho o SKU que serve para ele. O primeiro estático a testar quando você tem mais de um produto.
+- **Estrutura**: 4–9 blocos de produto sobre um fundo neutro, iluminação/corte consistentes, logo pequeno + preço opcional do kit
+- **Slot de copy**: mínima: o nome de uma coleção ou uma linha "monte seu kit"; os produtos falam por si
+- **Exemplo DTC**: uma grade 3×3 de todos os sabores com o preço do kit "Experimente a linha toda"
+- **Exemplo SaaS**: uma grade das ferramentas/integrações incluídas no plano: "uma assinatura, tudo incluso"
+- **De onde tirar**: em torno de quais SKUs/kits as avaliações e os comentários se agrupam; abra com as combinações pedidas
 
 ### 17. Callout
 
-Product hero with 3–5 short labels pointing at specific parts — the "what makes this different" annotated directly on the image.
+Produto como herói com 3–5 rótulos curtos apontando partes específicas: o "o que torna isto diferente" anotado diretamente na imagem.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. One of the most durable static levers; pairs with Headline Statement and underpins Feature Spotlight. Cheap to iterate, reads fast.
-- **Structure**: Center product, leader lines to 3–5 labels, each label 2–5 words
-- **Copy slot**: The attributes buyers actually ask about — not spec-sheet filler
-- **DTC example**: A shoe with callouts on the sole, the material, the weight
-- **SaaS example**: A dashboard screenshot with callouts on the three features reviews cite most
-- **Source it from**: The features/attributes that recur in reviews and ad comments
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. Uma das alavancas estáticas mais duráveis; combina com o Headline Statement e sustenta o Feature Spotlight. Barato de iterar, lê rápido.
+- **Estrutura**: produto no centro, linhas-guia até 3–5 rótulos, cada rótulo com 2–5 palavras
+- **Slot de copy**: os atributos sobre os quais os compradores realmente perguntam, não enchimento de ficha técnica
+- **Exemplo DTC**: um tênis com callouts na sola, no material, no peso
+- **Exemplo SaaS**: um print do painel com callouts nas três funcionalidades que as avaliações mais citam
+- **De onde tirar**: as funcionalidades/atributos que se repetem em avaliações e comentários de anúncios
 
-### 18. Mood Board (Apparel)
+### 18. Mood Board (Vestuário)
 
-A curated collage — product, texture, setting, palette — assembled like a Pinterest board. Identity over information.
+Uma colagem curada (produto, textura, cenário, paleta) montada como um board do Pinterest. Identidade acima de informação.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast, apparel/lifestyle. Great for fashion and home brands where the *vibe* is the product; sells the world the buyer is opting into.
-- **Structure**: 3–6 tiles mixing product shots, fabric/texture, and aspirational scene; cohesive palette
-- **Copy slot**: A short identity line at most ("Quiet luxury, everyday.")
-- **DTC example**: A capsule wardrobe laid out with the season's palette and a location shot
-- **SaaS example**: Rarely applicable — use Lifestyle Hero instead unless the brand sells an aesthetic
-- **Source it from**: Winning ads' visual language; identity/aesthetic words in reviews
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil, vestuário/lifestyle. Ótimo para marcas de moda e casa em que a *vibe* é o produto; vende o mundo em que o comprador está entrando.
+- **Estrutura**: 3–6 blocos misturando fotos de produto, tecido/textura e cena aspiracional; paleta coesa
+- **Slot de copy**: no máximo uma frase curta de identidade ("Luxo discreto, no dia a dia.")
+- **Exemplo DTC**: um guarda-roupa cápsula disposto com a paleta da estação e uma foto de local
+- **Exemplo SaaS**: raramente aplicável: use o Lifestyle Hero, a menos que a marca venda uma estética
+- **De onde tirar**: a linguagem visual dos anúncios vencedores; palavras de identidade/estética nas avaliações
 
 ### 19. Educational Infographic
 
-A single frame that *teaches* something true — a mechanism, a comparison, a "how it works" — styled to read as content, not an ad.
+Um único quadro que *ensina* algo verdadeiro (um mecanismo, uma comparação, um "como funciona") estilizado para parecer conteúdo, não anúncio.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast, and under-used. It masquerades as content, so it earns attention the hard-sell formats don't. The healthier evolution of the (now-decayed) Listicle.
-- **Structure**: A diagram, cycle, or labeled cross-section; minimal brand until the anchor
-- **Copy slot**: One genuine, checkable teaching point — never a fabricated stat or mechanism
-- **DTC example**: "How [ingredient] actually gets absorbed" as a simple three-step diagram
-- **SaaS example**: A "before vs. after your stack" workflow map showing where the tool slots in
-- **Compliance note**: Educational framing raises the bar on truth — every claim in the graphic must be substantiatable
-- **Source it from**: The mechanism questions in comments ("but how does it work?") and documented product facts
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil, e subutilizado. Disfarça-se de conteúdo, então conquista uma atenção que os formatos de venda agressiva não conquistam. A evolução mais saudável do Listicle (hoje decaído).
+- **Estrutura**: um diagrama, ciclo ou corte transversal rotulado; marca mínima até a âncora
+- **Slot de copy**: um ponto de ensino genuíno e verificável: nunca uma estatística ou um mecanismo fabricado
+- **Exemplo DTC**: "Como [ingrediente] é realmente absorvido" em um diagrama simples de três passos
+- **Exemplo SaaS**: um mapa de fluxo "antes vs. depois da sua stack" mostrando onde a ferramenta se encaixa
+- **Nota de compliance**: o enquadramento educativo eleva o nível de exigência de verdade: toda afirmação no gráfico precisa ser comprovável
+- **De onde tirar**: as perguntas de mecanismo nos comentários ("mas como funciona?") e fatos documentados do produto
 
 ### 20. Challenging Your Beliefs
 
-Leads with a contrarian statement that names a limiting belief the persona holds, then flips it. Confrontational hook, resolved below.
+Abre com uma afirmação contrária que nomeia uma crença limitante da persona e depois a vira do avesso. Gancho de confronto, resolvido embaixo.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast. Works when you genuinely know the persona's limiting beliefs; needs a specific, earned reframe (in video it wants B-roll — as a static it wants a crisp visual contrast).
-- **Structure**: Bold belief-statement up top, the flip below, product as the proof
-- **Copy slot**: The belief in the customer's words, then the fact that corrects it. State the fact; don't stage a "You don't need X. You need Y." reveal (an AI tell)
-- **DTC example**: "Most people quit protein powder by week three. Ours is a 90-calorie gummy you'll actually take."
-- **SaaS example**: "The average team has 40 dashboards and reads three. [Product] sends those three numbers to Slack every morning."
-- **Source it from**: Objections and misconceptions surfaced in comments and reviews
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil. Funciona quando você realmente conhece as crenças limitantes da persona; exige um reenquadramento específico e merecido (em vídeo pede B-roll; como estático pede um contraste visual nítido).
+- **Estrutura**: afirmação de crença ousada no alto, a virada embaixo, o produto como prova
+- **Slot de copy**: a crença nas palavras do cliente, depois o fato que a corrige. Declare o fato; não encene uma revelação do tipo "Você não precisa de X. Você precisa de Y." (um cacoete de IA)
+- **Exemplo DTC**: "A maioria das pessoas desiste do whey na terceira semana. O nosso é uma goma de 90 calorias que você vai tomar de verdade."
+- **Exemplo SaaS**: "O time médio tem 40 painéis e lê três. O [Produto] manda esses três números para o Slack toda manhã."
+- **De onde tirar**: objeções e equívocos que aparecem em comentários e avaliações
 
 ### 21. Tweet / Reddit Screenshot
 
-A single tweet or Reddit post styled as a native screenshot — real social proof as the creative, strongest when used as the *first frame*.
+Um único tweet ou post do Reddit estilizado como print nativo: prova social real como criativo, mais forte quando usado como *primeiro quadro*.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast; especially effective as a hook/first frame. Sweet spot around the $100k–250k monthly spend range where fresh angles matter.
-- **Structure**: A pixel-accurate tweet/Reddit card — avatar, handle, timestamp, engagement counts
-- **Copy slot**: A real post, verbatim — an unprompted mention or your own best-performing organic line
-- **DTC example**: A screenshotted Reddit comment: "been using [X] for 3 months, actually works"
-- **SaaS example**: A tweet from a real user describing the exact outcome
-- **Compliance note**: Use real posts with permission where required; never fabricate a social screenshot — a faked tweet is a trust and platform violation
-- **Source it from**: Real social mentions, your own organic posts, or `inputs/comments/`
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil; especialmente eficaz como gancho/primeiro quadro. Ponto ideal em torno da faixa de investimento mensal de US$ 100 mil–250 mil, onde ângulos novos importam.
+- **Estrutura**: um card de tweet/Reddit com precisão de pixel: avatar, handle, carimbo de hora, contagens de engajamento
+- **Slot de copy**: um post real, literal: uma menção espontânea ou a sua própria melhor linha orgânica
+- **Exemplo DTC**: um comentário do Reddit em print: "uso o [X] há 3 meses, funciona mesmo"
+- **Exemplo SaaS**: um tweet de um usuário real descrevendo o resultado exato
+- **Nota de compliance**: use posts reais com permissão onde exigido; nunca fabrique um print de rede social: um tweet falso é uma violação de confiança e da plataforma
+- **De onde tirar**: menções reais em redes sociais, seus próprios posts orgânicos ou `inputs/comments/`
 
 ### 22. Ugly / Handwriting / Post-it
 
-Deliberately low-polish — handwritten note, sticky note, or plain-text-on-a-photo. The anti-designed look reads native and urgent.
+Deliberadamente sem polimento: bilhete manuscrito, post-it ou texto simples sobre uma foto. O visual antidesign parece nativo e urgente.
 
-- **Tier**: B — **Role**: supporting cast, and a sales-period specialist. These crush during sales/promo windows precisely because they look thrown-together and time-sensitive. Rotate in for BFCM, launches, and flash sales; don't run them as an always-on default.
-- **Structure**: One scrappy element (post-it, marker note, screenshot) over product or plain ground
-- **Copy slot**: A blunt, human line — the offer or the reason, in plain words
-- **DTC example**: A post-it reading "40% off ends tonight. Don't forget." slapped on the product
-- **SaaS example**: A "note to self: cancel the other tool" scrawl before the switch
-- **Source it from**: The offer itself; the plain way a customer would remind a friend
+- **Nível**: B. **Papel**: elenco de apoio e especialista em períodos de vendas. Arrasam em janelas de vendas/promoções justamente porque parecem improvisados e sensíveis ao tempo. Entre em rotação para Black Friday, lançamentos e vendas relâmpago; não rode como padrão sempre ativo.
+- **Estrutura**: um elemento tosco (post-it, bilhete de pincel, print) sobre o produto ou um fundo liso
+- **Slot de copy**: uma frase direta e humana: a oferta ou o motivo, em palavras simples
+- **Exemplo DTC**: um post-it com "40% off termina hoje à noite. Não esquece." colado no produto
+- **Exemplo SaaS**: um rabisco "lembrete: cancelar a outra ferramenta" antes da troca
+- **De onde tirar**: a própria oferta; o jeito simples como um cliente lembraria um amigo
 
-### More templates from live ad libraries
+### Mais templates de bibliotecas de anúncios ativos
 
-Templates 23-32 come from a review of long-running statics in public ad libraries (November 2026), not from the Denney ranking. Their tiers are **provisional**: a starting guess from the format family each belongs to. Your own account's results override them. "Seen running" notes what was observed, which shows a brand kept paying for it, not that it was profitable.
+Os templates 23-32 vêm de uma análise de estáticos de longa duração em bibliotecas públicas de anúncios (novembro de 2026), não do ranking de Denney. Seus níveis são **provisórios**: um palpite inicial a partir da família de formato a que cada um pertence. Os resultados da sua própria conta prevalecem sobre eles. "Visto no ar" registra o que foi observado, o que mostra que uma marca continuou pagando por aquilo, não que era lucrativo.
 
-### 23. Apology Letter ("We're So Sorry")
+### 23. Apology Letter ("Sentimos Muito")
 
-A mock apology that turns out to be good news: "We want to apologize to everyone who bought..." then the reason (it sold out, a price drop, a new flavor), then the offer.
+Um falso pedido de desculpas que acaba sendo uma boa notícia: "Queremos pedir desculpas a todos que compraram..." depois o motivo (esgotou, queda de preço, sabor novo), depois a oferta.
 
-- **Tier**: B (provisional) — **Role**: supporting cast and a sales-period specialist, from the founder's-letter family. The apology headline stops the scroll because brands rarely say sorry in ads; the twist carries the offer.
-- **Structure**: Big "We're sorry" headline, 3-5 short lines of letter-style body, the offer in bold, product small or absent
-- **Copy slot**: A real reason to "apologize" (stock ran out, the old price was too high, customers were missing out) and a real offer. The apology must be playful, not a fake recall or safety notice
-- **DTC example**: "We're so sorry. We forgot to tell you each pouch has as much fiber as 12 cups of broccoli. Here's 40% off to make it right."
-- **SaaS example**: "Sorry to everyone who paid for the annual plan last month. We just cut the price. Your difference is credited."
-- **Seen running**: a tea brand's apology-plus-BOGO ad ran 56 days during a sale; a gummy brand's ran 50 days
-- **Source it from**: The offer, plus a true story behind it (a sellout, a price change, a feature customers missed)
+- **Nível**: B (provisório). **Papel**: elenco de apoio e especialista em períodos de vendas, da família da carta do fundador. A headline de desculpas para o scroll porque marcas raramente pedem desculpas em anúncios; a reviravolta carrega a oferta.
+- **Estrutura**: headline grande "Sentimos muito", 3-5 linhas curtas de corpo em estilo de carta, a oferta em negrito, produto pequeno ou ausente
+- **Slot de copy**: um motivo real para "pedir desculpas" (o estoque acabou, o preço antigo era alto demais, os clientes estavam perdendo algo) e uma oferta real. O pedido de desculpas deve ser bem-humorado, não um falso recall ou aviso de segurança
+- **Exemplo DTC**: "Sentimos muito. Esquecemos de contar que cada sachê tem tanta fibra quanto 12 xícaras de brócolis. Aqui vão 40% de desconto para compensar."
+- **Exemplo SaaS**: "Desculpa a todo mundo que pagou o plano anual no mês passado. Acabamos de baixar o preço. A diferença vira crédito para você."
+- **Visto no ar**: um anúncio de apologia + leve 2 pague 1 de uma marca de chá rodou 56 dias durante uma promoção; o de uma marca de gomas rodou 50 dias
+- **De onde tirar**: a oferta, mais uma história verdadeira por trás dela (um esgotamento, uma mudança de preço, uma funcionalidade que os clientes não viram)
 
 ### 24. Important Update
 
-An announcement card: "IMPORTANT UPDATE:" over plain text that states a real change (price, availability, a new market, a new plan).
+Um card de comunicado: "ATUALIZAÇÃO IMPORTANTE:" sobre um texto simples que informa uma mudança real (preço, disponibilidade, um novo mercado, um novo plano).
 
-- **Tier**: B (provisional) — **Role**: supporting cast; strongest when the update is genuine news to people already aware of the category. Reads like a notice, not an ad.
-- **Structure**: Solid background, "Important update" label, 3-4 short lines, one highlighted number or name, logo at the bottom
-- **Copy slot**: One real change with its specifics (the new price, the date, who qualifies)
-- **DTC example**: "Important update: [product] now ships to Canada. Starting at $24."
-- **SaaS example**: "Important update: SSO is now on every plan, including Starter."
-- **Compliance note**: Never style it as a message from a platform, regulator, or the buyer's bank or employer
-- **Source it from**: Real product, pricing, or availability changes, from the changelog or launch calendar
+- **Nível**: B (provisório). **Papel**: elenco de apoio; mais forte quando a atualização é uma novidade genuína para quem já conhece a categoria. Parece um aviso, não um anúncio.
+- **Estrutura**: fundo sólido, rótulo "Atualização importante", 3-4 linhas curtas, um número ou nome destacado, logo na base
+- **Slot de copy**: uma mudança real com seus detalhes (o novo preço, a data, quem se qualifica)
+- **Exemplo DTC**: "Atualização importante: o [produto] agora é enviado para o Canadá. A partir de US$ 24."
+- **Exemplo SaaS**: "Atualização importante: o SSO agora está em todos os planos, inclusive no Starter."
+- **Nota de compliance**: nunca o estilize como uma mensagem de uma plataforma, de um órgão regulador, do banco ou do empregador do comprador
+- **De onde tirar**: mudanças reais de produto, preço ou disponibilidade, do changelog ou do calendário de lançamentos
 
-### 25. Reassurance List ("Stop Thinking Something Is Wrong With You")
+### 25. Reassurance List ("Pare de Achar Que Tem Algo Errado Com Você")
 
-Tells the reader to stop blaming themselves, then lists the specific experiences that are normal, then the product as the way to handle them.
+Diz ao leitor para parar de se culpar, lista as experiências específicas que são normais e então apresenta o produto como a forma de lidar com elas.
 
-- **Tier**: B (provisional) — **Role**: supporting cast for problem-aware buyers who feel alone with the problem. Relief is the hook; the list proves you understand the experience.
-- **Structure**: Bold "Stop thinking..." headline, 3-4 bullets of specific experiences, one line naming the product
-- **Copy slot**: The experiences in the customer's exact words, each one specific enough to feel seen
-- **DTC example**: "Stop thinking you're bad with money. Missing a bill when you have 14 due dates a month isn't a character flaw..."
-- **SaaS example**: "Stop thinking you're bad at email. Losing threads at 200 messages a day isn't a skills problem..."
-- **Compliance note**: In health, don't diagnose, don't tell people to ignore symptoms, and keep Meta's rule against implying negative self-perception in mind
-- **Source it from**: Reviews and forum posts where customers describe what they thought was wrong with them
+- **Nível**: B (provisório). **Papel**: elenco de apoio para compradores conscientes do problema que se sentem sozinhos com ele. O alívio é o gancho; a lista prova que você entende a experiência.
+- **Estrutura**: headline ousada "Pare de achar que...", 3-4 tópicos de experiências específicas, uma linha nomeando o produto
+- **Slot de copy**: as experiências nas palavras exatas do cliente, cada uma específica o bastante para fazer a pessoa se sentir vista
+- **Exemplo DTC**: "Pare de achar que você é ruim com dinheiro. Esquecer uma conta quando você tem 14 vencimentos por mês não é defeito de caráter..."
+- **Exemplo SaaS**: "Pare de achar que você é ruim com e-mail. Perder threads com 200 mensagens por dia não é um problema de habilidade..."
+- **Nota de compliance**: em saúde, não faça diagnóstico, não diga às pessoas para ignorarem sintomas e tenha em mente a regra da Meta contra insinuar autopercepção negativa
+- **De onde tirar**: avaliações e posts de fóruns em que os clientes descrevem o que achavam que estava errado com eles
 
 ### 26. Simple Guarantee
 
-The guarantee is the headline: "If you don't love it in 60 days, we'll buy your bottle back."
+A garantia é a headline: "Se você não amar em 60 dias, compramos o seu frasco de volta."
 
-- **Tier**: B (provisional) — **Role**: mid-funnel supporting cast for skeptical, risk-averse buyers; one of the longest-running formats observed. The risk reversal does the persuading.
-- **Structure**: Guarantee as the headline, one line on why it's safe to try, product shot, a trust marker
-- **Copy slot**: The real guarantee terms in plain words: the timeframe, the condition, what they get back
-- **DTC example**: "Sleep better in 30 nights, or it's free. No awkward questions."
-- **SaaS example**: "Cut your close by 3 days in your first month, or we refund the year."
-- **Seen running**: a supplement brand's guarantee ad ran 481 days
-- **Compliance note**: State the conditions that apply; a guarantee in an ad is a promise the business must honor
-- **Source it from**: The actual refund or guarantee policy. Pair with **offers** to design one if you don't have it
+- **Nível**: B (provisório). **Papel**: elenco de apoio de meio de funil para compradores céticos e avessos a risco; um dos formatos de maior duração observados. A reversão de risco faz a persuasão.
+- **Estrutura**: a garantia como headline, uma linha sobre por que é seguro experimentar, imagem do produto, um selo de confiança
+- **Slot de copy**: os termos reais da garantia em palavras simples: o prazo, a condição, o que a pessoa recebe de volta
+- **Exemplo DTC**: "Durma melhor em 30 noites, ou sai de graça. Sem perguntas constrangedoras."
+- **Exemplo SaaS**: "Reduza seu fechamento em 3 dias no primeiro mês, ou devolvemos o ano."
+- **Visto no ar**: o anúncio de garantia de uma marca de suplementos rodou 481 dias
+- **Nota de compliance**: declare as condições que se aplicam; uma garantia em um anúncio é uma promessa que a empresa precisa cumprir
+- **De onde tirar**: a política real de reembolso ou garantia. Combine com **offers** para desenhar uma se você não tiver
 
 ### 27. With / Without
 
-Two side-by-side states of the same person or task: with the old way and with you. Unlike Before / After, nothing has to change over time.
+Dois estados lado a lado da mesma pessoa ou tarefa: com o jeito antigo e com você. Ao contrário do Antes / Depois, nada precisa mudar com o tempo.
 
-- **Tier**: B (provisional) — **Role**: mid-funnel supporting cast, in the Us vs. Them family. Easier to substantiate than a transformation because it compares two approaches, not one person's results.
-- **Structure**: Split frame, contrasting color per side, "With [old way]" vs. "With [you]", 2-3 outcome lines under each
-- **Copy slot**: The same outcome measured both ways (applications sent, hours spent, steps taken)
-- **DTC example**: "With a regular scale: one number. With [product]: muscle, fat, and water trends."
-- **SaaS example**: "With spreadsheets: 6 hours a week. With [product]: 10 minutes."
-- **Seen running**: a job-tools app reused this layout 26 times
-- **Compliance note**: If you name a competitor, follow the Competitor Callout rules
-- **Source it from**: Switching stories in reviews; your own measured benchmarks
+- **Nível**: B (provisório). **Papel**: elenco de apoio de meio de funil, na família Nós vs. Eles. Mais fácil de comprovar que uma transformação porque compara duas abordagens, e não os resultados de uma pessoa.
+- **Estrutura**: quadro dividido, cor contrastante por lado, "Com [jeito antigo]" vs. "Com [você]", 2-3 linhas de resultado sob cada um
+- **Slot de copy**: o mesmo resultado medido dos dois jeitos (candidaturas enviadas, horas gastas, passos dados)
+- **Exemplo DTC**: "Com uma balança comum: um número. Com o [produto]: tendências de músculo, gordura e água."
+- **Exemplo SaaS**: "Com planilhas: 6 horas por semana. Com o [produto]: 10 minutos."
+- **Visto no ar**: um app de ferramentas para vagas reutilizou este layout 26 vezes
+- **Nota de compliance**: se você citar um concorrente, siga as regras do Competitor Callout
+- **De onde tirar**: histórias de troca nas avaliações; seus próprios benchmarks medidos
 
 ### 28. Venn Diagram
 
-Two or three circles for the things the buyer wants, with the product in the overlap.
+Dois ou três círculos para as coisas que o comprador quer, com o produto na interseção.
 
-- **Tier**: C (provisional) — **Role**: situational supporting cast. Works when the product's case really is "the only one that does all of these"; falls flat when the circles are generic.
-- **Structure**: A one-line problem headline, 2-3 labeled circles, logo in the overlap, plain background
-- **Copy slot**: Benefits buyers usually have to trade off against each other
-- **DTC example**: "Tastes good" / "Actually healthy" / "Under $2 a serving", with the product in the middle
-- **SaaS example**: "Fast to set up" / "Powerful reporting" / "Priced per company, not per seat"
-- **Source it from**: Reviews that say "the only one that..."; the trade-offs buyers mention in comparison posts
+- **Nível**: C (provisório). **Papel**: elenco de apoio situacional. Funciona quando o argumento do produto realmente é "o único que faz tudo isso"; cai por terra quando os círculos são genéricos.
+- **Estrutura**: uma headline de problema de uma linha, 2-3 círculos rotulados, logo na interseção, fundo liso
+- **Slot de copy**: benefícios que os compradores normalmente precisam trocar uns pelos outros
+- **Exemplo DTC**: "Gostoso" / "Saudável de verdade" / "Menos de R$ 10 por porção", com o produto no meio
+- **Exemplo SaaS**: "Rápido de configurar" / "Relatórios poderosos" / "Preço por empresa, não por usuário"
+- **De onde tirar**: avaliações que dizem "o único que..."; os trade-offs que os compradores mencionam em posts de comparação
 
-### 29. Stages (Progression Comic)
+### 29. Stages (Quadrinho de Progressão)
 
-A 3-4 panel sequence showing how the buyer's situation progresses, ending with the product. The progression format as a static.
+Uma sequência de 3-4 painéis mostrando como a situação do comprador progride, terminando com o produto. O formato de progressão como estático.
 
-- **Tier**: B — **Role**: mid-funnel supporting cast (Progression is B-tier in the format map). Each panel advances the story, so it holds attention longer than a single frame.
-- **Structure**: "The 4 stages of [problem]" headline, numbered panels with one line each, a final panel or banner with the product
-- **Copy slot**: Stages the buyer recognizes from their own experience, in their words
-- **DTC example**: "The 4 stages of meal prep: plan it, shop for it, cook it, give up by Wednesday"
-- **SaaS example**: "The 4 stages of reporting: spreadsheets, more spreadsheets, a BI tool nobody opens, [product]"
-- **Compliance note**: Don't promise medical outcomes in panel copy; panels are claims too
-- **Source it from**: The order customers describe trying things in reviews ("first I tried X, then Y...")
+- **Nível**: B. **Papel**: elenco de apoio de meio de funil (a Progressão é de nível B no mapa de formatos). Cada painel avança a história, então segura a atenção por mais tempo do que um quadro único.
+- **Estrutura**: headline "Os 4 estágios de [problema]", painéis numerados com uma linha cada, um painel final ou banner com o produto
+- **Slot de copy**: estágios que o comprador reconhece da própria experiência, nas palavras dele
+- **Exemplo DTC**: "Os 4 estágios do meal prep: planejar, comprar, cozinhar, desistir na quarta"
+- **Exemplo SaaS**: "Os 4 estágios do reporting: planilhas, mais planilhas, uma ferramenta de BI que ninguém abre, [produto]"
+- **Nota de compliance**: não prometa resultados médicos na copy dos painéis; painéis também são afirmações
+- **De onde tirar**: a ordem em que os clientes descrevem ter testado coisas nas avaliações ("primeiro tentei X, depois Y...")
 
-### 30. Character Story ("This Is Mike")
+### 30. Character Story ("Esse É o Mike")
 
-A simple character (stick figure or plain illustration) with a three-line story: who they are, the problem, what they did. Ends with "Be like Mike."
+Um personagem simples (boneco de palitos ou ilustração simples) com uma história de três linhas: quem é, o problema, o que fez. Termina com "Seja como o Mike."
 
-- **Tier**: C (provisional) — **Role**: situational supporting cast; borrows a familiar meme structure. Best for audiences that respond to humor and for problems that are awkward to show on a real person.
-- **Structure**: "This is [name]." headline, short story in 3 lines, a simple drawing, "Be like [name]." closer
-- **Copy slot**: A persona the buyer recognizes, with a specific age, routine, and problem
-- **DTC example**: "This is Sam. Sam runs 3 times a week. Sam's knees hurt. Sam switched shoes. Be like Sam."
-- **SaaS example**: "This is Priya. Priya spent Fridays building reports. Priya automated them. Be like Priya."
-- **Source it from**: Your ICP's most common profile and their most common fix
+- **Nível**: C (provisório). **Papel**: elenco de apoio situacional; pega emprestada uma estrutura de meme conhecida. Melhor para públicos que respondem a humor e para problemas constrangedores de mostrar em uma pessoa real.
+- **Estrutura**: headline "Esse é o [nome].", história curta em 3 linhas, um desenho simples, fecho "Seja como o [nome]."
+- **Slot de copy**: uma persona que o comprador reconhece, com idade, rotina e problema específicos
+- **Exemplo DTC**: "Esse é o Sam. O Sam corre 3 vezes por semana. Os joelhos do Sam doem. O Sam trocou de tênis. Seja como o Sam."
+- **Exemplo SaaS**: "Essa é a Priya. A Priya passava as sextas montando relatórios. A Priya automatizou. Seja como a Priya."
+- **De onde tirar**: o perfil mais comum do seu ICP e a solução mais comum dele
 
 ### 31. Signs Checklist
 
-"7 signs your running shoes are worn out" or "Homeowners: notice these?" A self-diagnosis list the reader checks against themselves.
+"7 sinais de que seu tênis de corrida acabou" ou "Donos de casa: reparam nisso?" Uma lista de autodiagnóstico que o leitor confere em si mesmo.
 
-- **Tier**: C (provisional) — **Role**: situational supporting cast, a cousin of the decayed Numbered List. It holds up better because the reader checks themselves against the list rather than reading reasons to buy.
-- **Structure**: "[N] signs..." headline, 4-9 short items (checkboxes or bullets), a supporting image, product or CTA last
-- **Copy slot**: Signs in the buyer's words that are true for the problem, not a list built to make everyone qualify
-- **DTC example**: "5 signs your dog's food isn't agreeing with them"
-- **SaaS example**: "6 signs your CRM data is costing you deals"
-- **Compliance note**: In health, symptom lists can't imply a diagnosis or push people to self-treat; Meta restricts ads that assert personal health conditions ("Are you depressed?")
-- **Source it from**: Reviews and support tickets describing what people noticed before buying
+- **Nível**: C (provisório). **Papel**: elenco de apoio situacional, primo do Numbered List decaído. Se sustenta melhor porque o leitor se confere com a lista em vez de ler motivos para comprar.
+- **Estrutura**: headline "[N] sinais...", 4-9 itens curtos (checkboxes ou tópicos), uma imagem de apoio, produto ou CTA por último
+- **Slot de copy**: sinais nas palavras do comprador que sejam verdadeiros para o problema, não uma lista construída para fazer todo mundo se qualificar
+- **Exemplo DTC**: "5 sinais de que a ração do seu cachorro não está caindo bem"
+- **Exemplo SaaS**: "6 sinais de que os dados do seu CRM estão custando negócios"
+- **Nota de compliance**: em saúde, listas de sintomas não podem insinuar um diagnóstico nem empurrar as pessoas para a automedicação; a Meta restringe anúncios que afirmam condições de saúde pessoais ("Você está deprimido?")
+- **De onde tirar**: avaliações e tickets de suporte descrevendo o que as pessoas notaram antes de comprar
 
 ### 32. Exaggerated Visual
 
-A striking, exaggerated image (a screaming knee, a giant product, a surreal scene) with a short, direct headline and a body of proof.
+Uma imagem impactante e exagerada (um joelho gritando, um produto gigante, uma cena surreal) com uma headline curta e direta e um corpo de prova.
 
-- **Tier**: B (provisional) — **Role**: supporting cast with cold reach when the image is strange enough to stop the scroll. The image does the hook; the copy has to be plain so the ad doesn't feel like a trick.
-- **Structure**: One exaggerated image covering most of the frame, a 3-6 word headline, 1-2 proof lines, small product
-- **Copy slot**: The pain or result the image exaggerates, stated literally
-- **DTC example**: An illustrated sofa sinking into the floor: "Still sitting on your college couch?"
-- **SaaS example**: An inbox drawn as a collapsing tower: "500 unread by Tuesday?"
-- **Compliance note**: Bodies and body parts trigger Meta's personal-health rules: no shaming, and no before/after body images for weight loss
-- **Source it from**: The strongest pain metaphor customers use in reviews ("my knees scream," "my inbox is drowning me")
+- **Nível**: B (provisório). **Papel**: elenco de apoio com alcance frio quando a imagem é estranha o bastante para parar o scroll. A imagem faz o gancho; a copy precisa ser simples para que o anúncio não pareça um truque.
+- **Estrutura**: uma imagem exagerada cobrindo a maior parte do quadro, headline de 3-6 palavras, 1-2 linhas de prova, produto pequeno
+- **Slot de copy**: a dor ou o resultado que a imagem exagera, declarado literalmente
+- **Exemplo DTC**: um sofá ilustrado afundando no chão: "Ainda sentando no sofá da faculdade?"
+- **Exemplo SaaS**: uma caixa de entrada desenhada como uma torre desabando: "500 não lidos até terça?"
+- **Nota de compliance**: corpos e partes do corpo acionam as regras de saúde pessoal da Meta: sem humilhar e sem imagens de corpo de antes/depois para emagrecimento
+- **De onde tirar**: a metáfora de dor mais forte que os clientes usam nas avaliações ("meus joelhos gritam", "minha caixa de entrada está me afogando")
 
-## Visual Styles (apply to any template)
+## Estilos Visuais (aplique a qualquer template)
 
-A style changes how a template looks, not what it argues. Pair any template above with one of these to get a new-looking ad without a new angle; test the style and the template separately so you know which one moved results.
+Um estilo muda como o template parece, não o que ele defende. Combine qualquer template acima com um destes para obter um anúncio de aparência nova sem um ângulo novo; teste o estilo e o template separadamente para saber qual dos dois moveu os resultados.
 
-| Style | What it looks like | Pairs well with |
+| Estilo | Como parece | Combina bem com |
 |---|---|---|
-| **Dark mode text** | White text on black, phone-note feel, no imagery | Founder Message, Reassurance List |
-| **Retro computer screen** | Blue terminal or old monitor, monospace type | Reassurance List, Headline Statement |
-| **Billboard** | The message on a roadside billboard in a photo | Headline Statement, Us vs. Them (a two-panel billboard) |
-| **Notice board / flyer** | A taped-up poster or flyer on a wall | Signs Checklist, Headline Statement |
-| **Presentation slide** | The message on a conference screen with a speaker and audience | Challenging Your Beliefs, Headline Statement |
-| **Whiteboard** | Handwritten marker on a whiteboard | Us vs. Them, With / Without |
-| **Handwritten sign** | A real person holding a hand-lettered sign | Review Card, Origin Story |
-| **Mirror writing** | Text written on a bathroom mirror | Problem / Solution, Reassurance List |
-| **Magazine or news card** | A "News" label and editorial headline layout | Educational Infographic, Important Update |
-| **Newspaper** | A newspaper front page with the offer as the headline | Ugly / Post-it sales, Important Update |
-| **Vintage print ad** | 1950s-60s illustrated ad with period type | Exaggerated Visual, Headline Statement |
-| **Illustration** | Hand-drawn or children's-book style art | Character Story, Educational Infographic |
-| **Meme** | A known meme template with the two states labeled | With / Without, Before / After |
-| **Paint / retro app frame** | The design shown inside an old paint program or retro phone screen | Ugly / Post-it, Founder Message |
+| **Texto em modo escuro** | Texto branco sobre preto, sensação de bloco de notas do celular, sem imagens | Founder Message, Reassurance List |
+| **Tela de computador retrô** | Terminal azul ou monitor antigo, tipografia monoespaçada | Reassurance List, Headline Statement |
+| **Outdoor** | A mensagem em um outdoor de beira de estrada numa foto | Headline Statement, Nós vs. Eles (um outdoor de dois painéis) |
+| **Mural / flyer** | Um cartaz ou flyer colado numa parede | Signs Checklist, Headline Statement |
+| **Slide de apresentação** | A mensagem numa tela de conferência com um palestrante e plateia | Challenging Your Beliefs, Headline Statement |
+| **Quadro branco** | Pincel manuscrito num quadro branco | Nós vs. Eles, With / Without |
+| **Placa manuscrita** | Uma pessoa real segurando uma placa letrada à mão | Review Card, Origin Story |
+| **Escrita no espelho** | Texto escrito num espelho de banheiro | Problema / Solução, Reassurance List |
+| **Card de revista ou notícia** | Um rótulo "Notícias" e um layout de headline editorial | Educational Infographic, Important Update |
+| **Jornal** | A capa de um jornal com a oferta como manchete | Ugly / Post-it de vendas, Important Update |
+| **Anúncio impresso vintage** | Anúncio ilustrado dos anos 1950-60 com tipografia de época | Exaggerated Visual, Headline Statement |
+| **Ilustração** | Arte desenhada à mão ou em estilo de livro infantil | Character Story, Educational Infographic |
+| **Meme** | Um template de meme conhecido com os dois estados rotulados | With / Without, Antes / Depois |
+| **Moldura de app de pintura / retrô** | O design exibido dentro de um programa de pintura antigo ou numa tela de celular retrô | Ugly / Post-it, Founder Message |
 
-**Rules for styles that borrow a real look:**
-- **News and magazine styles** must not copy a real outlet's name, masthead, or logo, and must not make an ad look like independent reporting (the Press Mention rights problem, plus deceptive-format rules). A "News" label is fine only when the content is real news about you.
-- **Retro app frames** are a visual style. **Fake system dialogs are not**: an ad that looks like an operating-system alert, a notification, a "sensitive content" screen, or a working button shows features that don't exist, which Meta rejects. Keep the frame obviously decorative and the CTA in the ad's real button.
-- **Vintage and tabloid styles** invite tabloid claims ("doctors stunned," "amazingly, it worked"). Keep the claims to what you can substantiate; the style is the joke, not the claim.
+**Regras para estilos que tomam emprestado um visual real:**
+- **Estilos de notícia e revista** não devem copiar o nome, o cabeçalho ou o logo de um veículo real, nem fazer um anúncio parecer reportagem independente (o problema de direitos do Press Mention, mais as regras de formato enganoso). Um rótulo "Notícias" só é aceitável quando o conteúdo é uma notícia real sobre você.
+- **Molduras de app retrô** são um estilo visual. **Caixas de diálogo de sistema falsas não são**: um anúncio que parece um alerta de sistema operacional, uma notificação, uma tela de "conteúdo sensível" ou um botão funcional mostra recursos que não existem, o que a Meta rejeita. Mantenha a moldura obviamente decorativa e o CTA no botão real do anúncio.
+- **Estilos vintage e de tabloide** convidam a afirmações de tabloide ("médicos chocados", "surpreendentemente, funcionou"). Mantenha as afirmações no que você consegue comprovar; o estilo é a piada, não a afirmação.
 
 ---
 
-## Per-Concept Output Format
+## Formato de Saída por Conceito
 
-Each generated concept follows this structure:
+Cada conceito gerado segue esta estrutura:
 
 ```markdown
-## Concept [N]: [Template Name]
+## Concept [N]: [Nome do Template]
 
-**Headline**: [the headline copy]
-**Body**: [supporting copy, if the template uses it]
-**Visual**: [layout description specific enough to design or generate from]
-**Image prompt**: [prompt for the image tool, if generating — see generative-tools.md]
-**Grounded in**: [which review / winning ad / comment this traces to, quoted or named]
+**Headline**: [a copy da headline]
+**Body**: [copy de apoio, se o template a usar]
+**Visual**: [descrição de layout específica o bastante para desenhar ou gerar a partir dela]
+**Image prompt**: [prompt para a ferramenta de imagem, se for gerar — veja generative-tools.md]
+**Grounded in**: [qual avaliação / anúncio vencedor / comentário originou isto, citado ou nomeado]
 ```
 
-Record each concept's **tier** alongside its template so the reviewer sees the funnel role at a glance. For a batch, add an `INDEX.md` listing every concept with its template type, tier, and grounding source, so the reviewer can scan 50 concepts in two minutes.
+Registre o **nível** de cada conceito junto ao seu template para que o revisor veja o papel no funil de relance. Para um lote, acrescente um `INDEX.md` listando cada conceito com seu tipo de template, nível e fonte de embasamento, para que o revisor escaneie 50 conceitos em dois minutos.
 
-## Batch Distribution
+## Distribuição do Lote
 
-For a standard 50-concept batch: spread variations across the template set, but let tier and funnel goal shape the weighting rather than distributing evenly. For a cold-reach batch, over-index on the S/A tiers (Founder Message, Origin Story, Grid Static); for a warm/retargeting batch, lean on the B-tier supporting cast (Callout, FAQ Card, Before/After, Competitor Callout, Simple Guarantee, With / Without); for a sale, add Apology Letter, Important Update, and Ugly / Post-it. Treat the provisional tiers on templates 23-32 as guesses until your account has results. Skip the D–F decayed formats (Press Mention, Testimonial statics, Numbered List) unless you have a specific reason. If performance data shows certain templates consistently winning for this brand, shift to 60% proven templates / 40% full-cycle coverage — but never drop coverage to zero. Fatigue is why you're generating daily; the template that's tired next month is the one you're scaling today.
+Para um lote padrão de 50 conceitos: distribua as variações pelo conjunto de templates, mas deixe o nível e o objetivo de funil moldarem a ponderação em vez de distribuir por igual. Para um lote de alcance frio, priorize os níveis S/A (Founder Message, Origin Story, Grid Static); para um lote aquecido/retargeting, apoie-se no elenco de apoio de nível B (Callout, FAQ Card, Antes/Depois, Competitor Callout, Simple Guarantee, With / Without); para uma promoção, acrescente Apology Letter, Important Update e Ugly / Post-it. Trate os níveis provisórios dos templates 23-32 como palpites até a sua conta ter resultados. Pule os formatos decaídos D–F (Press Mention, estáticos de depoimento, Numbered List), a menos que tenha um motivo específico. Se os dados de performance mostrarem que certos templates vencem de forma consistente para esta marca, mude para 60% de templates comprovados / 40% de cobertura do ciclo completo, mas nunca reduza a cobertura a zero. A fadiga é o motivo de você gerar diariamente; o template que estará cansado no mês que vem é o que você está escalando hoje.

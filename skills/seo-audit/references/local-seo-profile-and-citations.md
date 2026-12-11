@@ -1,41 +1,41 @@
-# Profiles and Citations
+# Perfis e citações
 
-Use this for profile eligibility, field changes, and name/address/phone cleanup. Verify facts with the owner and the current [business representation guidelines](https://support.google.com/business/answer/3038177).
+Use para elegibilidade de perfil, alterações de campos e limpeza de nome/endereço/telefone (NAP). Verifique os fatos com o dono e com as [diretrizes atuais de representação de empresas](https://support.google.com/business/answer/3038177).
 
-## Model the Real Business
+## Modele o negócio real
 
-| Business | Profile approach | Common mistake |
+| Negócio | Abordagem do perfil | Erro comum |
 |---|---|---|
-| Staffed storefront receiving customers | Actual location, public address and customer-facing hours | Keyword-stuffed name or wrong entrance |
-| Service-area business visiting customers | Actual base with address hidden when customers are not served there | Profiles for every city or exposing a home address |
-| Hybrid | Real customer-facing location plus actual coverage | Claiming unstaffed locations |
-| Multiple locations | Verify each location and its staffing/eligibility separately | Assuming a location page or rented mailbox establishes eligibility |
-| Online only | Use organic/AI search strategy appropriate to the business | Creating a fictitious local presence |
+| Loja com equipe que recebe clientes | Localização real, endereço público e horários de atendimento ao cliente | Nome entupido de palavras-chave ou entrada errada |
+| Negócio de área de atendimento que visita clientes | Base real com o endereço oculto quando os clientes não são atendidos ali | Perfis para cada cidade ou exposição de um endereço residencial |
+| Híbrido | Local real de atendimento ao cliente mais a cobertura real | Reivindicar locais sem equipe |
+| Várias unidades | Verifique cada unidade e sua equipe/elegibilidade separadamente | Supor que uma página de unidade ou uma caixa postal alugada estabelece elegibilidade |
+| Somente online | Use uma estratégia de busca orgânica/IA adequada ao negócio | Criar uma presença local fictícia |
 
-Exceptions for practitioners, departments, co-located businesses, and special business types require their specific rules. Do not merge two legitimately distinct entities just because they share an address. An actual relocation needs an update to the existing business identity rather than an unexplained new duplicate.
+Exceções para profissionais, departamentos, negócios no mesmo endereço e tipos especiais de negócio exigem as regras específicas deles. Não una duas entidades legitimamente distintas só porque dividem um endereço. Uma mudança real de endereço exige atualizar a identidade existente do negócio, não criar uma nova duplicata sem explicação.
 
-## Field-Level Review
+## Revisão por campo
 
-- **Name:** match real-world branding. Put services and coverage in their proper fields rather than adding search keywords to the name.
-- **Categories:** use the most specific accurate primary category and only justified additional categories. Check the current category options for that market.
-- **Services:** describe services actually offered; distinguish availability, territory, and appointment requirements.
-- **Description:** write factual business/service information. Keep promotions and links out of this field.
-- **Hours and contact:** confirm regular/special hours, correct phone routing, and a location-specific working website/booking link.
-- **Photos:** propose real exterior/entrance, interior, team, or service imagery appropriate to the business. Confirm permission before publishing identifiable customers.
-- **Posts:** use them for relevant current updates, offers, or events where available; do not invent a posting-frequency ranking benefit.
-- **Q&A:** Google [discontinued its Q&A API on November 3, 2025](https://developers.google.com/my-business/content/qanda/change-log). Do not prescribe API seeding or a universal editable Q&A section. Verify current interface availability; answer common customer questions in website content and accurate profile fields when a profile feature is unavailable.
+- **Nome:** corresponda à marca no mundo real. Coloque serviços e cobertura nos campos apropriados em vez de acrescentar palavras-chave de busca ao nome.
+- **Categorias:** use a categoria principal correta mais específica e apenas categorias adicionais justificadas. Verifique as opções de categoria atuais para aquele mercado.
+- **Serviços:** descreva os serviços realmente oferecidos; distinga disponibilidade, território e exigências de agendamento.
+- **Descrição:** escreva informações factuais sobre o negócio/serviço. Deixe promoções e links fora desse campo.
+- **Horários e contato:** confirme os horários regulares/especiais, o roteamento correto do telefone e um site/link de agendamento funcional e específico da unidade.
+- **Fotos:** proponha imagens reais da fachada/entrada, do interior, da equipe ou do serviço, adequadas ao negócio. Confirme a permissão antes de publicar clientes identificáveis.
+- **Posts:** use-os para atualizações, ofertas ou eventos atuais e relevantes, quando disponíveis; não invente um benefício de ranqueamento pela frequência de postagem.
+- **Perguntas e respostas (Q&A):** o Google [descontinuou sua API de Q&A em 3 de novembro de 2025](https://developers.google.com/my-business/content/qanda/change-log). Não prescreva o preenchimento via API nem uma seção de Q&A editável universal. Verifique a disponibilidade atual na interface; responda às perguntas comuns dos clientes no conteúdo do site e nos campos corretos do perfil quando um recurso do perfil não estiver disponível.
 
-For service areas, confirm actual coverage using [Google's service-area guidance](https://support.google.com/business/answer/9157481). Listing another town does not create a new location or remove searcher distance as a ranking factor.
+Para áreas de atendimento, confirme a cobertura real usando a [orientação do Google sobre áreas de atendimento](https://support.google.com/business/answer/9157481). Listar outra cidade não cria uma nova unidade nem elimina a distância do pesquisador como fator de ranqueamento.
 
-## Citation Cleanup Table
+## Tabela de limpeza de citações
 
-Use one row per observed listing:
+Use uma linha por listagem observada:
 
-| Location/entity | Listing URL | Observed public facts | Verified source of truth | Correction / duplicate action | Access/status | Verification date |
+| Unidade/entidade | URL da listagem | Fatos públicos observados | Fonte de verdade verificada | Correção / ação sobre duplicata | Acesso/status | Data de verificação |
 |---|---|---|---|---|---|---|
 
-Compare meaning, not merely punctuation: an abbreviation need not be an identity conflict. A wrong phone, old address, mismatched business, or duplicate that diverts customers deserves priority. Preserve location distinctions and legitimate branch phone numbers.
+Compare o significado, não apenas a pontuação: uma abreviação não precisa ser um conflito de identidade. Um telefone errado, um endereço antigo, um negócio trocado ou uma duplicata que desvia clientes merecem prioridade. Preserve as distinções entre unidades e os telefones legítimos de cada filial.
 
-For a home-based service business, use supported hidden-address listings or skip platforms that require publishing private information. Maintain the private operating address separately from public citation data.
+Para um negócio de serviços sediado em casa, use listagens com endereço oculto compatíveis ou pule plataformas que exigem a publicação de informações privadas. Mantenha o endereço operacional privado separado dos dados públicos de citação.
 
-Select listings for customer relevance and accurate discovery. Bulk low-quality links, lifetime domain metrics, or a directory count alone do not demonstrate improved local outcomes. DIY corrections are a valid path; paid listing management is optional when its coverage, control, cost, and verification process fit the business.
+Selecione as listagens pela relevância para o cliente e pela descoberta correta. Links em massa de baixa qualidade, métricas de domínio vitalícias ou apenas a contagem de diretórios não demonstram melhores resultados locais. Correções feitas por conta própria são um caminho válido; a gestão paga de listagens é opcional quando sua cobertura, controle, custo e processo de verificação se encaixam no negócio.

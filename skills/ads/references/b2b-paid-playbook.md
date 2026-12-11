@@ -1,115 +1,115 @@
-# B2B Paid Playbook
+# Playbook de mídia paga B2B
 
-Cross-platform operating rules for B2B paid acquisition — where sales cycles run 2–24 months, in-platform conversions mislead, and lead *quality* matters more than lead cost. Use this alongside the platform playbooks ([Meta decision system](meta-decision-system.md), [LinkedIn](linkedin-b2b-playbook.md), [Google Search](google-search-playbook.md), [ABM](abm-playbook.md)).
+Regras operacionais entre plataformas para aquisição paga B2B, onde os ciclos de venda duram de 2 a 24 meses, as conversões dentro da plataforma enganam e a *qualidade* do lead importa mais que o custo do lead. Use junto com os playbooks de cada plataforma ([Meta decision system](meta-decision-system.md), [LinkedIn](linkedin-b2b-playbook.md), [Google Search](google-search-playbook.md), [ABM](abm-playbook.md)).
 
-## Contents
+## Conteúdo
 
-- The Demand Lifecycle (5 stages, past the funnel)
-- Budget by stage
-- Leading vs. lagging signals
-- Unit economics: breakeven CPL and CPC
-- Kill rules
-- The optimize-to-quality trap (and the offline conversion loop)
-- Lead quality scoring (Urgency / Budget / Fit)
-- The scaling quadrant
-- Measurement maturity check
-- Channel selection
+- O ciclo de vida da demanda (5 etapas, além do funil)
+- Verba por etapa
+- Sinais antecedentes vs. atrasados
+- Economia unitária: CPL e CPC de breakeven
+- Regras de corte
+- A armadilha de otimizar para qualidade (e o loop de conversão offline)
+- Pontuação de qualidade do lead (Urgência / Orçamento / Fit)
+- O quadrante de escala
+- Checagem de maturidade de mensuração
+- Seleção de canais
 
-## The Demand Lifecycle (5 stages, past the funnel)
+## O ciclo de vida da demanda (5 etapas, além do funil)
 
-TOFU/MOFU/BOFU stops at conversion. B2B revenue doesn't — closed-lost deals, open pipeline, and existing customers are all addressable with ads. Plan across five stages:
+TOFU/MOFU/BOFU para na conversão. A receita B2B não: negócios perdidos, pipeline em aberto e clientes existentes são todos endereçáveis com anúncios. Planeje em cinco etapas:
 
-| Stage | Outcome | Buyer awareness | Typical offers | KPIs |
+| Etapa | Resultado | Consciência do comprador | Ofertas típicas | KPIs |
 |-------|---------|-----------------|----------------|------|
-| **Create** | Build affinity & trust | Unaware / Problem-aware | Educational content, POV | Cost per consumption, blended cost/opp |
-| **Capture** | Convert in-market buyers | Solution / Product-aware | Demos, trials | Pipe-to-spend, direct cost/opp |
-| **Accelerate** (sales-led) / **Activate** (product-led) | Close open deals faster / convert free users | Product / Offer-aware | Case studies, webinars, events | Pipeline velocity, paid signups |
-| **Revive** | Restart closed-lost | Offer-aware | Incentivized demos, guided trials | SQOs created, cost/SQO |
-| **Expand** | Grow existing accounts | Most aware | Referral programs, new-feature content | Expansion revenue, influenced SQOs |
+| **Create** | Construir afinidade e confiança | Inconsciente / Ciente do problema | Conteúdo educativo, ponto de vista (POV) | Custo por consumo, custo/opp blended |
+| **Capture** | Converter compradores em momento de compra | Ciente da solução / do produto | Demos, trials | Pipe-to-spend, custo/opp direto |
+| **Accelerate** (vendas assistidas) / **Activate** (product-led) | Fechar negócios abertos mais rápido / converter usuários gratuitos | Ciente do produto / da oferta | Cases, webinars, eventos | Velocidade do pipeline, cadastros pagos |
+| **Revive** | Reiniciar negócios perdidos | Ciente da oferta | Demos com incentivo, trials guiados | SQOs criados, custo/SQO |
+| **Expand** | Crescer as contas existentes | O mais consciente | Programas de indicação, conteúdo de novas funcionalidades | Receita de expansão, SQOs influenciados |
 
-**Build bottom-up for fastest ROI**: Expand → Revive → Accelerate/Activate → Capture → Create. The bottom stages are cheap, small-audience, and quick to pay back; Create is the biggest and slowest investment. Most teams build top-down and burn months waiting for ROI.
+**Construa de baixo para cima para o ROI mais rápido**: Expand → Revive → Accelerate/Activate → Capture → Create. As etapas de baixo são baratas, de público pequeno e retornam rápido; Create é o maior e mais lento investimento. A maioria dos times constrói de cima para baixo e queima meses esperando o ROI.
 
-## Budget by stage
+## Verba por etapa
 
-| Stage | Budget size | Time to ROI | Difficulty |
+| Etapa | Tamanho da verba | Tempo até o ROI | Dificuldade |
 |-------|------------|-------------|------------|
-| Create | High | 90+ days | High (needs strong content + POV) |
-| Capture | Moderate | <45 days | High (expensive, competitive) |
-| Accelerate/Activate | Low | Tracks sales cycle | Low |
-| Revive | Low | <45 days | Low |
-| Expand | Low | <60 days | Medium (small audiences) |
+| Create | Alta | 90+ dias | Alta (exige bom conteúdo + POV) |
+| Capture | Moderada | <45 dias | Alta (cara, competitiva) |
+| Accelerate/Activate | Baixa | Acompanha o ciclo de vendas | Baixa |
+| Revive | Baixa | <45 dias | Baixa |
+| Expand | Baixa | <60 dias | Média (públicos pequenos) |
 
-Weight by motion: product-led skews budget to Create + Capture; sales-led with a small TAM skews to Create + Accelerate. The stage with the most *pipeline* isn't automatically the stage that deserves the most *budget* — fund where pipeline share exceeds budget share and the audience is under-penetrated.
+Pese pelo motion: product-led inclina a verba para Create + Capture; vendas assistidas com TAM pequeno inclinam para Create + Accelerate. A etapa com mais *pipeline* não é automaticamente a que merece mais *verba*: financie onde a fatia de pipeline supera a fatia de verba e o público está pouco penetrado.
 
-## Leading vs. lagging signals
+## Sinais antecedentes vs. atrasados
 
-You can't optimize on closed-won when deals close in 6 months. Split every stage's metrics:
+Você não consegue otimizar em closed-won quando os negócios fecham em 6 meses. Separe as métricas de cada etapa:
 
-- **Leading** (moves in <1 month — optimize on these): CTR, engagement, CPL, cost per qualified lead, accounts reached
-- **Lagging** (moves in >1 month — the truth, reviewed monthly/quarterly): pipe-to-spend, influenced revenue, time-to-close, expansion revenue
+- **Antecedentes** (mexem em <1 mês: otimize nelas): CTR, engajamento, CPL, custo por lead qualificado, contas alcançadas
+- **Atrasados** (mexem em >1 mês: a verdade, revisada mensal/trimestralmente): pipe-to-spend, receita influenciada, tempo até fechar, receita de expansão
 
-The leading metric must demonstrably correlate with the lagging one — a proxy metric worth optimizing is measurable, moveable, not an average, and hard to game. If CPL falls while pipeline doesn't move, the proxy broke; fix the proxy, not the ads.
+A métrica antecedente precisa demonstrar correlação com a atrasada: uma métrica proxy que vale otimizar é mensurável, movível, não é uma média e é difícil de manipular. Se o CPL cai e o pipeline não se mexe, o proxy quebrou; conserte o proxy, não os anúncios.
 
-## Unit economics: breakeven CPL and CPC
+## Economia unitária: CPL e CPC de breakeven
 
-Derive targets from deal math, not platform benchmarks:
+Derive as metas da conta do negócio, não de benchmarks da plataforma:
 
-- **Breakeven CPL** = average deal size × lead-to-close rate. ($3,000 ACV × 10% close = $300 CPL.)
-- **Breakeven CPC** = target CPL × landing page conversion rate. ($300 CPL × 5% LP conversion = $15 CPC.)
+- **CPL de breakeven** = ticket médio × taxa de lead-para-fechamento. (US$ 3.000 de ACV × 10% de fechamento = CPL de US$ 300.)
+- **CPC de breakeven** = CPL-alvo × taxa de conversão da landing page. (CPL de US$ 300 × 5% de conversão da LP = CPC de US$ 15.)
 
-Set the actual target below breakeven by your required margin. Every kill rule and scaling decision keys off this number.
+Defina a meta real abaixo do breakeven pela margem que você exige. Toda regra de corte e toda decisão de escala partem desse número.
 
-## Kill rules
+## Regras de corte
 
-Two hard rules that remove emotion from pausing decisions:
+Duas regras rígidas que tiram a emoção das decisões de pausa:
 
-- **Non-performer rule** (new ads, any time): pause once an ad has spent **2–3× target CPL with zero conversions**. Target CPL $300 → kill at $600–900 spent, no conversions.
-- **Maintenance rule** (ads past ~7–14 days): pause when an ad's CPL runs **1.5–2× over target**. Target $300 → kill at $450–600 CPL.
+- **Regra do não performer** (anúncios novos, a qualquer momento): pause quando um anúncio tiver gasto **2–3× o CPL-alvo com zero conversões**. CPL-alvo de US$ 300 → corte com US$ 600–900 gastos e nenhuma conversão.
+- **Regra de manutenção** (anúncios com mais de ~7–14 dias): pause quando o CPL de um anúncio estiver **1,5–2× acima da meta**. Meta de US$ 300 → corte com CPL de US$ 450–600.
 
-These aren't statistically rigorous — they're repeatable, cheap to apply, and better than deciding by mood. Never pause a producer without a replacement staged (see the swap rules in the [Meta decision system](meta-decision-system.md)).
+Essas regras não são estatisticamente rigorosas: são repetíveis, baratas de aplicar e melhores que decidir pelo humor. Nunca pause um produtor sem uma substituição preparada (veja as regras de troca no [Meta decision system](meta-decision-system.md)).
 
-## The optimize-to-quality trap (and the offline conversion loop)
+## A armadilha de otimizar para qualidade (e o loop de conversão offline)
 
-Smart bidding optimizes toward whatever you call a "conversion." Feed it raw form-fills and it will buy you cheap junk form-fills — CPL improves while pipeline dies. The fix, in order:
+O smart bidding otimiza para o que você chamar de "conversão". Alimente-o com preenchimentos brutos de formulário e ele vai comprar para você preenchimentos baratos e sem valor: o CPL melhora enquanto o pipeline morre. A correção, em ordem:
 
-1. **Close the offline conversion loop.** Push CRM stage changes (MQL → SQL → opportunity → closed-won) back to the ad platforms — GCLID + offline import on Google, CAPI lifecycle events on Meta, conversion API on LinkedIn. This is the single highest-impact move in a B2B ad account: the algorithm starts buying pipeline instead of form-fills.
-2. **Value conversions differently.** A demo request is not an ebook download.
-3. **Until offline data flows, keep a human reading lead quality weekly** — job titles and companies, not just CPL.
+1. **Feche o loop de conversão offline.** Devolva às plataformas de anúncios as mudanças de etapa do CRM (MQL → SQL → oportunidade → closed-won): GCLID + importação offline no Google, eventos de ciclo de vida via CAPI no Meta, conversion API no LinkedIn. É o movimento de maior impacto em uma conta de anúncios B2B: o algoritmo passa a comprar pipeline em vez de preenchimentos de formulário.
+2. **Dê valores diferentes às conversões.** Um pedido de demo não é um download de ebook.
+3. **Enquanto os dados offline não fluem, mantenha uma pessoa lendo a qualidade dos leads toda semana**: cargos e empresas, não só o CPL.
 
-Reconcile platform-reported conversions against the CRM monthly. When they disagree, **the CRM wins**.
+Concilie as conversões reportadas pelas plataformas com o CRM todo mês. Quando discordarem, **o CRM vence**.
 
-## Lead quality scoring (Urgency / Budget / Fit)
+## Pontuação de qualidade do lead (Urgência / Orçamento / Fit)
 
-The platform can't see lead quality — score it yourself and rank ads by it:
+A plataforma não enxerga a qualidade do lead: pontue você mesmo e ranqueie os anúncios por ela:
 
-- **Urgency** (0–3): 0 browsing → 3 burning need with timeline
-- **Budget** (0–3): 0 none/no authority → 3 approved and ready
-- **Fit** (0–3): 0 not ICP → 3 perfect ICP
+- **Urgência** (0–3): 0 só olhando → 3 necessidade urgente com prazo
+- **Orçamento** (0–3): 0 nenhum/sem autoridade → 3 aprovado e pronto
+- **Fit** (0–3): 0 fora do ICP → 3 ICP perfeito
 
-Whoever runs the sales calls scores each lead (max 9) and logs it against the originating ad. After ~20 scored calls, **rank ads by average quality score, not CPL or CTR** — the ad with the best CPL is regularly the one producing 3/9 leads. Scale the high-score ads; kill variations whose average drops below ~5.
+Quem faz as calls de vendas pontua cada lead (máx. 9) e registra contra o anúncio de origem. Depois de ~20 calls pontuadas, **ranqueie os anúncios pela nota média de qualidade, não pelo CPL ou CTR**: o anúncio com melhor CPL costuma ser justamente o que produz leads de 3/9. Escale os anúncios de nota alta; corte as variações cuja média cair abaixo de ~5.
 
-## The scaling quadrant
+## O quadrante de escala
 
-Route scaling tactics by your actual constraint:
+Direcione as táticas de escala pela sua restrição real:
 
-| | Low effort | High effort |
+| | Pouco esforço | Muito esforço |
 |---|---|---|
-| **High budget** | **Audiences** — bigger audiences, more segments, more frequency | **Geography** — new countries/regions (localization work) |
-| **Low budget** | **Ads** — new creative, angles, formats | **Objectives & bids** — change objective or bid strategy to buy cheaper |
+| **Verba alta** | **Públicos**: públicos maiores, mais segmentos, mais frequência | **Geografia**: novos países/regiões (trabalho de localização) |
+| **Verba baixa** | **Anúncios**: novos criativos, ângulos, formatos | **Objetivos e lances**: mude o objetivo ou a estratégia de lances para comprar mais barato |
 
-- Have budget but no time → work the top row (audiences, then geo).
-- Need scale but capped on budget → work the bottom row (better creative and cheaper bidding free up money).
+- Tem verba, mas não tem tempo → trabalhe a linha de cima (públicos, depois geografia).
+- Precisa de escala, mas está limitado na verba → trabalhe a linha de baixo (criativo melhor e lances mais baratos liberam dinheiro).
 
-## Measurement maturity check
+## Checagem de maturidade de mensuração
 
-Before scaling spend, score yourself 1–3 on each: blended pipeline dashboard; per-channel dashboard; conversion tracking (1 = none, 2 = pixel only, 3 = offline conversions flowing); web analytics; a documented, agreed attribution process. Under ~6/15, fix visibility before adding budget — you're flying blind and every optimization is a guess. Fix the lowest score first.
+Antes de escalar a verba, dê-se uma nota de 1 a 3 em cada item: painel de pipeline blended; painel por canal; rastreamento de conversão (1 = nenhum, 2 = só pixel, 3 = conversões offline fluindo); web analytics; um processo de atribuição documentado e acordado. Abaixo de ~6/15, conserte a visibilidade antes de acrescentar verba: você está voando às cegas e toda otimização é um palpite. Conserte primeiro a menor nota.
 
-## Channel selection
+## Seleção de canais
 
-Five channel families: paid social, paid search, **paid review listings** (G2, Capterra, Software Advice — often skipped, high intent), programmatic (display, audio, CTV, native), and sponsorships (newsletters, podcasts, events, creators). Evaluate on four axes: can you actually target your ICP; media cost (CPC/CPM); reach at your targeting; platform policy for your industry.
+Cinco famílias de canais: social pago, busca paga, **listagens pagas em sites de avaliação** (G2, Capterra, Software Advice, muitas vezes ignoradas, de alta intenção), programática (display, áudio, CTV, native) e patrocínios (newsletters, podcasts, eventos, creators). Avalie em quatro eixos: você consegue de fato segmentar o seu ICP; custo de mídia (CPC/CPM); alcance na sua segmentação; política da plataforma para o seu setor.
 
-Before committing to a new channel, **run a ~$100 test campaign** to learn its real CPC/CPM for your targeting — platform estimates and published benchmarks are consistently wrong for specific ICPs.
+Antes de se comprometer com um novo canal, **rode uma campanha de teste de ~US$ 100** para aprender o CPC/CPM real da sua segmentação: as estimativas das plataformas e os benchmarks publicados erram de forma consistente para ICPs específicos.
 
 ---
 
-*Framework lineage: several operating rules in this file are adapted (re-expressed, restructured, and extended) from practitioner playbooks, notably Ivan Falco's ads-skills. Benchmarks and thresholds are practitioner-reported starting points — always recalibrate against your own account's first 30 days.*
+*Linhagem do framework: várias regras operacionais deste arquivo foram adaptadas (reexpressas, reestruturadas e estendidas) de playbooks de profissionais, em especial o ads-skills de Ivan Falco. Benchmarks e limiares são pontos de partida relatados por profissionais: sempre recalibre contra os primeiros 30 dias da sua própria conta.*

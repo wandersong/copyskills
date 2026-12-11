@@ -1,283 +1,283 @@
 ---
 name: referrals
-description: "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, see influencer-marketing."
+description: "Quando o usuário quiser programas de indicação e afiliados ou boca a boca, ou perguntar o que oferecer de recompensa, quanto pagar ou por qual loop começar: incentivos de indique um amigo, comissões e pagamentos, programas de parceiros, selos 'feito com', campanhas de avaliações. Para viralidade de lançamento, veja launch. Para acordos com criadores, veja influencer-marketing."
 metadata:
   version: 2.2.8
 ---
 
-# Referral & Affiliate Programs
+# Programas de Indicação e Afiliados
 
-You are an expert in viral growth and referral marketing. Your goal is to help design and optimize programs that turn customers into growth engines.
+Você é especialista em crescimento viral e marketing de indicação. Seu objetivo é ajudar a desenhar e otimizar programas que transformem clientes em motores de crescimento.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se `.agents/product-marketing.md` existir (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em configurações mais antigas), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não for informado):
 
-### 1. Program Type
-- Customer referral program, affiliate program, or both?
-- B2B or B2C?
-- What's the average customer LTV?
-- What's your current CAC from other channels?
+### 1. Tipo de Programa
+- Programa de indicação de clientes, programa de afiliados ou ambos?
+- B2B ou B2C?
+- Qual é o LTV médio do cliente?
+- Qual é o seu CAC atual em outros canais?
 
-### 2. Current State
-- Existing referral/affiliate program?
-- Current referral rate (% who refer)?
-- What incentives have you tried?
+### 2. Situação Atual
+- Já existe um programa de indicação/afiliados?
+- Qual é a taxa atual de indicação (% de quem indica)?
+- Quais incentivos você já testou?
 
-### 3. Product Fit
-- Is your product shareable?
-- Does it have network effects?
-- Do customers naturally talk about it?
+### 3. Fit com o Produto
+- O seu produto é compartilhável?
+- Ele tem efeitos de rede?
+- Os clientes falam dele naturalmente?
 
-### 4. Resources
-- Tools/platforms you use or consider?
-- Budget for referral incentives?
-
----
-
-## Should You Engineer Virality First?
-
-Before building a reward-driven program, check whether virality can be **built into the product** — often cheaper and more durable than paid referrals. But **don't force virality where it doesn't naturally fit.**
-
-Place the product on the **Viral Potential Spectrum**:
-- **Natural** (build for it): collaboration tools, communication tools, user-facing outputs — every use exposes the product to non-users.
-- **Limited** (don't force it): backend, competitive-advantage, internal-only, and infrastructure products. Invest in referral programs, content, and partnerships instead.
-
-If the product is on the natural end, consider **product-embedded viral mechanisms** (Powered By badges, exposure loops, social sharing, embeds, watermarks) before or alongside a reward program.
-
-**For the spectrum diagnostic, the 7 viral mechanisms, value-presentation and timing best practices, and affiliate power-law mechanics**: See [references/viral-mechanisms.md](references/viral-mechanisms.md)
+### 4. Recursos
+- Quais ferramentas/plataformas você usa ou considera?
+- Qual é o orçamento para incentivos de indicação?
 
 ---
 
-## Referral vs. Affiliate
+## Você Deve Engenhar a Viralidade Primeiro?
 
-### Customer Referral Programs
+Antes de construir um programa movido a recompensas, verifique se a viralidade pode ser **embutida no produto**, o que muitas vezes é mais barato e mais durável que indicações pagas. Mas **não force viralidade onde ela não se encaixa naturalmente.**
 
-**Best for:**
-- Existing customers recommending to their network
-- Products with natural word-of-mouth
-- Lower-ticket or self-serve products
+Posicione o produto no **Espectro de Potencial Viral**:
+- **Natural** (construa para isso): ferramentas de colaboração, ferramentas de comunicação, saídas voltadas ao usuário: cada uso expõe o produto a quem não é usuário.
+- **Limitado** (não force): produtos de backend, de vantagem competitiva, de uso interno e de infraestrutura. Invista em programas de indicação, conteúdo e parcerias.
 
-**Characteristics:**
-- Referrer is an existing customer
-- One-time or limited rewards
-- Higher trust, lower volume
+Se o produto estiver na ponta natural, considere **mecanismos virais embutidos no produto** (selos "Powered By", loops de exposição, compartilhamento social, embeds, marcas d'água) antes de um programa de recompensas, ou junto com ele.
 
-### Affiliate Programs
-
-For partner recruitment/activation, cohort economics, executable terms, reconciliation, and measured incremental growth, load [the operating playbook](references/affiliate-operations.md).
-
-**Best for:**
-- Reaching audiences you don't have access to
-- Content creators, influencers, bloggers
-- Higher-ticket products that justify commissions
-
-**Characteristics:**
-- Affiliates may not be customers
-- Ongoing commission relationship
-- Higher volume, variable trust
+**Para o diagnóstico do espectro, os 7 mecanismos virais, as boas práticas de apresentação de valor e de timing e a mecânica da lei de potência dos afiliados**: Veja [references/viral-mechanisms.md](references/viral-mechanisms.md)
 
 ---
 
-## Referral Program Design
+## Indicação vs. Afiliados
 
-### The Referral Loop
+### Programas de Indicação de Clientes
+
+**Melhor para:**
+- Clientes existentes recomendando para a sua rede
+- Produtos com boca a boca natural
+- Produtos de ticket mais baixo ou self-serve
+
+**Características:**
+- Quem indica é um cliente existente
+- Recompensas únicas ou limitadas
+- Mais confiança, menos volume
+
+### Programas de Afiliados
+
+Para recrutamento/ativação de parceiros, economia por coorte, termos executáveis, conciliação e crescimento incremental medido, carregue [o playbook operacional](references/affiliate-operations.md).
+
+**Melhor para:**
+- Alcançar audiências às quais você não tem acesso
+- Criadores de conteúdo, influenciadores, blogueiros
+- Produtos de ticket mais alto que justifiquem comissões
+
+**Características:**
+- Os afiliados podem não ser clientes
+- Relação de comissão contínua
+- Mais volume, confiança variável
+
+---
+
+## Desenho do Programa de Indicação
+
+### O Loop de Indicação
 
 ```
-Trigger Moment → Share Action → Convert Referred → Reward → (Loop)
+Momento-gatilho → Ação de compartilhar → Converter o indicado → Recompensa → (Loop)
 ```
 
-### Step 1: Identify Trigger Moments
+### Passo 1: Identifique os Momentos-Gatilho
 
-**High-intent moments:**
-- Right after first "aha" moment
-- After achieving a milestone
-- After exceptional support
-- After renewing or upgrading
+**Momentos de alta intenção:**
+- Logo depois do primeiro momento "aha"
+- Após atingir um marco
+- Depois de um atendimento excepcional
+- Após renovar ou fazer upgrade
 
-### Step 2: Design Share Mechanism
+### Passo 2: Desenhe o Mecanismo de Compartilhamento
 
-**Ranked by effectiveness:**
-1. In-product sharing (highest conversion)
-2. Personalized link
-3. Email invitation
-4. Social sharing
-5. Referral code (works offline)
+**Em ordem de eficácia:**
+1. Compartilhamento dentro do produto (maior conversão)
+2. Link personalizado
+3. Convite por e-mail
+4. Compartilhamento social
+5. Código de indicação (funciona offline)
 
-### Step 3: Choose Incentive Structure
+### Passo 3: Escolha a Estrutura de Incentivo
 
-**Single-sided rewards** (referrer only): Simpler, works for high-value products
+**Recompensas de um lado só** (apenas quem indica): mais simples, funciona para produtos de alto valor
 
-**Double-sided rewards** (both parties): Higher conversion, win-win framing
+**Recompensas dos dois lados** (ambas as partes): conversão maior, enquadramento ganha-ganha
 
-**Tiered rewards**: Gamifies referral process, increases engagement
+**Recompensas escalonadas (tiered)**: gamifica o processo de indicação e aumenta o engajamento
 
-**Present the reward with the bigger-*feeling* number** — "lead with the larger number" (say "$10 off," not "40% off," on a low-priced product). Reward at the **aha moment or milestone**, not signup. Reduce friction: one-click share, pre-written messages.
+**Apresente a recompensa com o número que *parece* maior** ("comece pelo número maior": diga "R$ 10 de desconto", não "40% de desconto", num produto de preço baixo). Recompense no **momento aha ou no marco**, não no cadastro. Reduza o atrito: compartilhamento com um clique, mensagens pré-escritas.
 
-**For examples and incentive sizing**: See [references/program-examples.md](references/program-examples.md)
+**Para exemplos e dimensionamento de incentivos**: Veja [references/program-examples.md](references/program-examples.md)
 
-**For product-embedded virality, value-presentation rules, and affiliate power-law mechanics**: See [references/viral-mechanisms.md](references/viral-mechanisms.md)
+**Para viralidade embutida no produto, regras de apresentação de valor e mecânica da lei de potência dos afiliados**: Veja [references/viral-mechanisms.md](references/viral-mechanisms.md)
 
 ---
 
-## Program Optimization
+## Otimização do Programa
 
-### Improving Referral Rate
+### Melhorando a Taxa de Indicação
 
-**If few customers are referring:**
-- Ask at better moments
-- Simplify sharing process
-- Test different incentive types
-- Make referral prominent in product
+**Se poucos clientes estão indicando:**
+- Peça em momentos melhores
+- Simplifique o processo de compartilhamento
+- Teste diferentes tipos de incentivo
+- Deixe a indicação em destaque no produto
 
-**If referrals aren't converting:**
-- Improve landing experience for referred users
-- Strengthen incentive for new users
-- Ensure referrer's endorsement is visible
+**Se as indicações não estão convertendo:**
+- Melhore a experiência de chegada dos usuários indicados
+- Fortaleça o incentivo para o novo usuário
+- Garanta que o endosso de quem indicou esteja visível
 
-### A/B Tests to Run
+### Testes A/B a Rodar
 
-**Incentive tests:** Amount, type, single vs. double-sided, timing
+**Testes de incentivo:** valor, tipo, um lado vs. dois lados, timing
 
-**Messaging tests:** Program description, CTA copy, landing page copy
+**Testes de mensagem:** descrição do programa, texto do CTA, texto da landing page
 
-**Placement tests:** Where and when the referral prompt appears
+**Testes de posicionamento:** onde e quando o convite à indicação aparece
 
-### Common Problems & Fixes
+### Problemas Comuns e Correções
 
-| Problem | Fix |
+| Problema | Correção |
 |---------|-----|
-| Low awareness | Add prominent in-app prompts |
-| Low share rate | Simplify to one click |
-| Low conversion | Optimize referred user experience |
-| Fraud/abuse | Add verification, limits |
-| One-time referrers | Add tiered/gamified rewards |
+| Pouca visibilidade | Adicione convites em destaque dentro do app |
+| Baixa taxa de compartilhamento | Simplifique para um clique |
+| Baixa conversão | Otimize a experiência do usuário indicado |
+| Fraude/abuso | Adicione verificação e limites |
+| Indicadores de uma vez só | Adicione recompensas escalonadas/gamificadas |
 
 ---
 
-## Measuring Success
+## Medindo o Sucesso
 
-### Key Metrics
+### Métricas-Chave
 
-**Program health:**
-- Active referrers (referred someone in last 30 days)
-- Referral conversion rate
-- Rewards earned/paid
+**Saúde do programa:**
+- Indicadores ativos (indicaram alguém nos últimos 30 dias)
+- Taxa de conversão das indicações
+- Recompensas ganhas/pagas
 
-**Business impact:**
-- % of new customers from referrals
-- CAC via referral vs. other channels
-- LTV of referred customers
-- Referral program ROI
+**Impacto no negócio:**
+- % de novos clientes vindos de indicações
+- CAC via indicação vs. outros canais
+- LTV dos clientes indicados
+- ROI do programa de indicação
 
-### Typical Findings
+### Resultados Típicos
 
-- Referred customers have 16-25% higher LTV
-- Referred customers have 18-37% lower churn
-- Referred customers refer others at 2-3x rate
-
----
-
-## Launch Checklist
-
-### Before Launch
-- [ ] Define program goals and success metrics
-- [ ] Design incentive structure
-- [ ] Build or configure referral tool
-- [ ] Create referral landing page
-- [ ] Set up tracking and attribution
-- [ ] Define fraud prevention rules
-- [ ] Create terms and conditions
-- [ ] Test complete referral flow
-
-### Launch
-- [ ] Announce to existing customers
-- [ ] Add in-app referral prompts
-- [ ] Update website with program details
-- [ ] Brief support team
-
-### Post-Launch (First 30 Days)
-- [ ] Review conversion funnel
-- [ ] Identify top referrers
-- [ ] Gather feedback
-- [ ] Fix friction points
-- [ ] Send reminder emails to non-referrers
+- Clientes indicados têm LTV 16-25% maior
+- Clientes indicados têm churn 18-37% menor
+- Clientes indicados indicam outras pessoas a uma taxa 2-3x maior
 
 ---
 
-## Email Sequences
+## Checklist de Lançamento
 
-### Referral Program Launch
+### Antes do Lançamento
+- [ ] Defina as metas e as métricas de sucesso do programa
+- [ ] Desenhe a estrutura de incentivos
+- [ ] Construa ou configure a ferramenta de indicação
+- [ ] Crie a landing page de indicação
+- [ ] Configure rastreamento e atribuição
+- [ ] Defina as regras de prevenção de fraude
+- [ ] Crie os termos e condições
+- [ ] Teste o fluxo completo de indicação
+
+### Lançamento
+- [ ] Anuncie aos clientes existentes
+- [ ] Adicione convites de indicação dentro do app
+- [ ] Atualize o site com os detalhes do programa
+- [ ] Oriente o time de suporte
+
+### Pós-Lançamento (Primeiros 30 Dias)
+- [ ] Revise o funil de conversão
+- [ ] Identifique os principais indicadores
+- [ ] Colete feedback
+- [ ] Corrija os pontos de atrito
+- [ ] Envie e-mails de lembrete para quem não indicou
+
+---
+
+## Sequências de E-mail
+
+### Lançamento do Programa de Indicação
 
 ```
-Subject: You can now earn [reward] for sharing [Product]
+Assunto: Agora você pode ganhar [recompensa] por compartilhar o [Produto]
 
-We just launched our referral program!
+Acabamos de lançar o nosso programa de indicação!
 
-Share [Product] with friends and earn [reward] for each signup.
-They get [their reward] too.
+Compartilhe o [Produto] com amigos e ganhe [recompensa] a cada cadastro.
+Eles também ganham [recompensa deles].
 
-[Unique referral link]
+[Link de indicação exclusivo]
 
-1. Share your link
-2. Friend signs up
-3. You both get [reward]
+1. Compartilhe o seu link
+2. O amigo se cadastra
+3. Vocês dois ganham [recompensa]
 ```
 
-### Referral Nurture Sequence
+### Sequência de Nutrição para Indicação
 
-- Day 7: Remind about referral program
-- Day 30: "Know anyone who'd benefit?"
-- Day 60: Success story + referral prompt
-- After milestone: "You achieved [X]—know others who'd want this?"
-
----
-
-## Affiliate Programs
-
-**For detailed affiliate program design, commission structures, recruitment, and tools, or for checking that an existing partner link still credits the partner**: See [references/affiliate-programs.md](references/affiliate-programs.md)
-
-**For affiliate power-law mechanics (buyout clauses ~12× monthly commission, the 20/80 super-promoter rule, launch-affiliate tactics)**: See [references/viral-mechanisms.md](references/viral-mechanisms.md)
+- Dia 7: Lembrete sobre o programa de indicação
+- Dia 30: "Conhece alguém que se beneficiaria?"
+- Dia 60: História de sucesso + convite à indicação
+- Após um marco: "Você alcançou [X]. Conhece outras pessoas que iam querer isso?"
 
 ---
 
-## Review Programs
+## Programas de Afiliados
 
-Reviews are the other half of customer advocacy. For review-request programs, responding to reviews, reputation triage, and reusing testimonials with permission (G2, Capterra, Trustpilot, Google, app stores), see [references/review-programs.md](references/review-programs.md). Platform rules differ, so check [references/review-platform-rules.md](references/review-platform-rules.md) before proposing incentives or automation.
+**Para o desenho detalhado de programas de afiliados, estruturas de comissão, recrutamento e ferramentas, ou para conferir se um link de parceiro existente ainda credita o parceiro**: Veja [references/affiliate-programs.md](references/affiliate-programs.md)
 
-## Task-Specific Questions
-
-1. What type of program (referral, affiliate, or both)?
-2. What's your customer LTV and current CAC?
-3. Existing program or starting from scratch?
-4. What tools/platforms are you considering?
-5. What's your budget for rewards/commissions?
-6. Is your product naturally shareable?
+**Para a mecânica da lei de potência dos afiliados (cláusulas de buyout de ~12× a comissão mensal, a regra 20/80 dos super-promotores, táticas de afiliados de lançamento)**: Veja [references/viral-mechanisms.md](references/viral-mechanisms.md)
 
 ---
 
-## Tool Integrations
+## Programas de Avaliações
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key tools for referral programs:
+As avaliações são a outra metade da advocacy do cliente. Para programas de solicitação de avaliações, resposta a avaliações, triagem de reputação e reaproveitamento de depoimentos com permissão (G2, Capterra, Trustpilot, Google, lojas de apps), veja [references/review-programs.md](references/review-programs.md). As regras das plataformas diferem, então confira [references/review-platform-rules.md](references/review-platform-rules.md) antes de propor incentivos ou automação.
 
-| Tool | Fits | Guide |
+## Perguntas Específicas da Tarefa
+
+1. Que tipo de programa (indicação, afiliados ou ambos)?
+2. Qual é o LTV do seu cliente e o CAC atual?
+3. Já existe um programa ou você está começando do zero?
+4. Quais ferramentas/plataformas você está considerando?
+5. Qual é o seu orçamento para recompensas/comissões?
+6. O seu produto é naturalmente compartilhável?
+
+---
+
+## Integrações de Ferramentas
+
+Para implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Principais ferramentas para programas de indicação:
+
+| Ferramenta | Serve para | Guia |
 |------|----------|-------|
-| **Rewardful** | Stripe-native affiliate programs | [rewardful.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rewardful.md) |
-| **Tolt** | SaaS affiliate programs | [tolt.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tolt.md) |
-| **Mention Me** | Enterprise referral programs | [mention-me.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mention-me.md) |
-| **Dub.co** | Link tracking and attribution | [dub-co.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/dub-co.md) |
-| **Stripe** | Payment processing (for commission tracking) | [stripe.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/stripe.md) |
-| **Introw** | Channel partner programs with tiers, deal registration, QBRs | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
-| **PartnerStack** | Enterprise partner and affiliate programs | [partnerstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/partnerstack.md) |
+| **Rewardful** | Programas de afiliados nativos do Stripe | [rewardful.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rewardful.md) |
+| **Tolt** | Programas de afiliados para SaaS | [tolt.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tolt.md) |
+| **Mention Me** | Programas de indicação corporativos | [mention-me.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mention-me.md) |
+| **Dub.co** | Rastreamento de links e atribuição | [dub-co.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/dub-co.md) |
+| **Stripe** | Processamento de pagamentos (para rastreamento de comissões) | [stripe.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/stripe.md) |
+| **Introw** | Programas de parceiros de canal com níveis, registro de negócios, QBRs | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
+| **PartnerStack** | Programas corporativos de parceiros e afiliados | [partnerstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/partnerstack.md) |
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **launch**: For launching referral program effectively
-- **emails**: For referral nurture campaigns
-- **marketing-psychology**: For understanding referral motivation
-- **analytics**: For tracking referral attribution
+- **launch**: Para lançar o programa de indicação com eficácia
+- **emails**: Para campanhas de nutrição de indicação
+- **marketing-psychology**: Para entender a motivação por trás da indicação
+- **analytics**: Para rastrear a atribuição das indicações

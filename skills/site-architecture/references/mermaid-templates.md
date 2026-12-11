@@ -1,12 +1,12 @@
-# Mermaid Diagram Templates
+# Templates de Diagramas Mermaid
 
-Copy-paste-ready Mermaid diagrams for visual sitemaps. Customize node labels and connections for your site.
+Diagramas Mermaid prontos para copiar e colar, para sitemaps visuais. Personalize os rótulos dos nós e as conexões para o seu site.
 
 ---
 
-## Basic Hierarchy
+## Hierarquia Básica
 
-Simple top-down page hierarchy.
+Hierarquia simples de páginas, de cima para baixo.
 
 ```mermaid
 graph TD
@@ -25,9 +25,9 @@ graph TD
 
 ---
 
-## Hierarchy with Navigation Zones
+## Hierarquia com Zonas de Navegação
 
-Uses subgraphs to show which pages appear in which navigation area.
+Usa subgraphs para mostrar quais páginas aparecem em qual área de navegação.
 
 ```mermaid
 graph TD
@@ -66,9 +66,9 @@ graph TD
 
 ---
 
-## Hierarchy with URL Labels
+## Hierarquia com Rótulos de URL
 
-Each node shows the page name and URL path.
+Cada nó mostra o nome da página e o caminho da URL.
 
 ```mermaid
 graph TD
@@ -87,9 +87,9 @@ graph TD
 
 ---
 
-## Hub-and-Spoke Content Model
+## Modelo de Conteúdo Hub e Spoke
 
-Shows a hub page connected to spoke articles, with spokes linking to each other.
+Mostra uma página hub conectada a artigos spoke, com os spokes linkando entre si.
 
 ```mermaid
 graph TD
@@ -107,15 +107,15 @@ graph TD
     style HUB fill:#f9f,stroke:#333,stroke-width:2px
 ```
 
-Legend:
-- Solid lines = primary hub-spoke links
-- Dashed lines = cross-links between spokes
+Legenda:
+- Linhas contínuas = links principais entre hub e spoke
+- Linhas tracejadas = links cruzados entre os spokes
 
 ---
 
-## Internal Linking Flow
+## Fluxo de Links Internos
 
-Shows how different site sections link to each other.
+Mostra como as diferentes seções do site linkam entre si.
 
 ```mermaid
 graph LR
@@ -151,9 +151,9 @@ graph LR
 
 ---
 
-## Before/After Restructuring
+## Antes/Depois da Reestruturação
 
-Compare current and proposed site structures side by side.
+Compare lado a lado as estruturas atual e proposta do site.
 
 ```mermaid
 graph TD
@@ -183,9 +183,9 @@ graph TD
 
 ---
 
-## Color-Coding Conventions
+## Convenções de Cores
 
-Use styles to highlight page status, priority, or type.
+Use estilos para destacar o status, a prioridade ou o tipo da página.
 
 ```mermaid
 graph TD
@@ -208,9 +208,9 @@ graph TD
     style REMOVE fill:#f44336,color:#fff
 ```
 
-Color key:
-- **Green** (`#4CAF50`): Existing pages (no changes)
-- **Blue** (`#2196F3`): New pages to create
-- **Red** (`#f44336`): Pages to remove or redirect
-- **Yellow** (`#FFC107`): Pages to restructure or move
-- **Purple** (`#9C27B0`): High-priority / CTA pages
+Legenda de cores:
+- **Verde** (`#4CAF50`): páginas existentes (sem mudanças)
+- **Azul** (`#2196F3`): novas páginas a criar
+- **Vermelho** (`#f44336`): páginas a remover ou redirecionar
+- **Amarelo** (`#FFC107`): páginas a reestruturar ou mover
+- **Roxo** (`#9C27B0`): páginas de alta prioridade / de CTA

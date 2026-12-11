@@ -1,36 +1,36 @@
-# Offer Anatomy
+# Anatomia da oferta
 
-A complete offer has six components. Skip any one and conversion suffers — usually noticeably.
+Uma oferta completa tem seis componentes. Pule qualquer um e a conversão sofre, geralmente de forma perceptível.
 
-## The six components
+## Os seis componentes
 
-| # | Component | Question it answers | Where it fails |
+| # | Componente | Pergunta que responde | Onde falha |
 |---|-----------|---------------------|----------------|
-| 1 | **Core deliverable** | What do they get? | Too vague, or pitched as features instead of outcome |
-| 2 | **Bonus stack** | What else do they get that makes the core feel undervalued? | Either no bonuses, or inflated/fake bonuses |
-| 3 | **Guarantee** | What happens if it doesn't work? | None, wrong type, or over-promising |
-| 4 | **Scarcity / urgency** | Why now, not later? | None, fake, or destructively manipulative |
-| 5 | **Name** | What is this thing called? | Generic, internal-jargon, or no name at all |
-| 6 | **Price + payment structure** | What do they pay and how? | Single number with no payment flexibility |
+| 1 | **Entregável principal** | O que eles recebem? | Vago demais, ou apresentado como funcionalidades em vez de resultado |
+| 2 | **Pilha de bônus (bonus stack)** | O que mais eles recebem que faz o produto principal parecer subvalorizado? | Ou nenhum bônus, ou bônus inflados/falsos |
+| 3 | **Garantia** | O que acontece se não funcionar? | Nenhuma, do tipo errado ou com promessa exagerada |
+| 4 | **Escassez / urgência** | Por que agora, e não depois? | Nenhuma, falsa ou destrutivamente manipuladora |
+| 5 | **Nome** | Como se chama essa coisa? | Genérico, jargão interno ou nenhum nome |
+| 6 | **Preço + estrutura de pagamento** | O que eles pagam e como? | Um único número sem flexibilidade de pagamento |
 
 ---
 
-## 1. Core deliverable
+## 1. Entregável principal
 
-The thing they actually get.
+A coisa que eles de fato recebem.
 
-### Define it as an outcome, not a feature list
+### Defina como resultado, não como lista de funcionalidades
 
-- **Feature-pitched (weak):** "6 modules, 24 lessons, weekly calls, private community."
-- **Outcome-pitched (strong):** "A working customer-acquisition system that brings 5 qualified leads per week within 60 days — built with you, not handed to you."
+- **Apresentado como funcionalidade (fraco):** "6 módulos, 24 aulas, calls semanais, comunidade privada."
+- **Apresentado como resultado (forte):** "Um sistema funcional de aquisição de clientes que traz 5 leads qualificados por semana em 60 dias, construído com você, não entregue a você."
 
-The features still matter — buyers want to know what they're getting — but the *frame* is the outcome. Features support the outcome, they don't replace it.
+As funcionalidades continuam importando (os compradores querem saber o que estão levando), mas o *enquadramento* é o resultado. As funcionalidades sustentam o resultado, não o substituem.
 
-### Define the scope explicitly
+### Defina o escopo de forma explícita
 
-What's in. What's out. What's optional. Buyers buy clarity; ambiguity erodes perceived likelihood.
+O que está dentro. O que está fora. O que é opcional. Os compradores compram clareza; a ambiguidade corrói a probabilidade percebida.
 
-Example scope statement:
+Exemplo de declaração de escopo:
 ```
 Includes:
 - 90-day program with weekly live calls (recorded)
@@ -44,160 +44,160 @@ Doesn't include:
 - Tools and software (you provide; we recommend specific stacks)
 ```
 
-### Match the depth to the buyer's stage of awareness
+### Ajuste a profundidade ao estágio de consciência do comprador
 
-Sophisticated buyers want the methodology and scope. New-to-category buyers want the dream outcome and proof. Read your audience.
+Compradores sofisticados querem a metodologia e o escopo. Compradores novos na categoria querem o resultado dos sonhos e a prova. Leia seu público.
 
 ---
 
-## 2. Bonus stack
+## 2. Pilha de bônus
 
-What you add to make the core feel undervalued at the asking price.
+O que você adiciona para que o produto principal pareça subvalorizado pelo preço pedido.
 
-Bonuses do three jobs at once:
-1. **Raise perceived value** of the total offer
-2. **Lower perceived risk** — even if the core underdelivers, "I got X for free"
-3. **Close specific objections** — each bonus can target a different buying objection
+Os bônus têm três funções ao mesmo tempo:
+1. **Elevam o valor percebido** da oferta total
+2. **Reduzem o risco percebido**: mesmo que o produto principal entregue menos, "ganhei X de graça"
+3. **Fecham objeções específicas**: cada bônus pode atacar uma objeção de compra diferente
 
-### How to construct bonuses
+### Como construir bônus
 
-For each major objection your buyer has, add a bonus that closes it:
+Para cada objeção importante que seu comprador tem, adicione um bônus que a feche:
 
-| Objection | Targeted bonus |
+| Objeção | Bônus direcionado |
 |-----------|---------------|
-| "I don't have time to implement this" | Done-for-you setup, day 1 |
-| "I don't know which tools to use" | Pre-vetted tool stack with discount codes |
-| "What if I get stuck?" | 30-day async support |
-| "I'm not sure my team will buy in" | Stakeholder pitch deck for your team |
-| "I've tried something like this before and it didn't work" | Case study of someone in your exact situation |
+| "Não tenho tempo para implementar isso" | Configuração done-for-you, dia 1 |
+| "Não sei quais ferramentas usar" | Stack de ferramentas pré-selecionadas com códigos de desconto |
+| "E se eu travar?" | 30 dias de suporte assíncrono |
+| "Não tenho certeza de que meu time vai topar" | Deck de pitch para stakeholders do seu time |
+| "Já tentei algo parecido e não funcionou" | Case de alguém exatamente na sua situação |
 
-A 4-bonus stack that closes 4 specific objections converts massively better than a 4-bonus stack of generic "extras."
+Uma pilha de 4 bônus que fecha 4 objeções específicas converte muito melhor que uma pilha de 4 "extras" genéricos.
 
-### Don't inflate
+### Não infle
 
-"$50,000 in bonuses!" on a $500 offer reads as scam. The asymmetry destroys trust.
+"$50.000 em bônus!" em uma oferta de $500 parece golpe. A assimetria destrói a confiança.
 
-Bonuses should:
-- Have a stated value the buyer can verify (compare to a comparable product)
-- Total to less than 2x the price (e.g., a $1K offer can have ~$1.5K in bonuses comfortably)
-- Be things you'd actually sell separately if you wanted
+Os bônus devem:
+- Ter um valor declarado que o comprador consiga verificar (compare com um produto comparável)
+- Somar menos de 2x o preço (por ex., uma oferta de $1K pode ter ~$1,5K em bônus com folga)
+- Ser coisas que você realmente venderia separadamente, se quisesse
 
-For the full bonus-stacking framework, see [bonus-stacking.md](bonus-stacking.md).
-
----
-
-## 3. Guarantee
-
-What happens if it doesn't work.
-
-A guarantee directly raises perceived likelihood of achievement (the buyer thinks: "they'll only offer this if they're sure"). It also lowers effort & sacrifice (less emotional risk).
-
-The wrong guarantee can hurt:
-- Over-promising guarantees attract refund-seekers
-- Generic "100% guaranteed" with no conditions reads as legally unenforceable
-- No guarantee at all signals you're not confident
-
-The right type depends on your business model, refund risk tolerance, and buyer sophistication. For the full taxonomy, see [guarantee-design.md](guarantee-design.md).
+Para o framework completo de empilhamento de bônus, veja [bonus-stacking.md](bonus-stacking.md).
 
 ---
 
-## 4. Scarcity / urgency
+## 3. Garantia
 
-The reason to buy now, not later.
+O que acontece se não funcionar.
 
-Two flavors:
-- **Scarcity** — limited *quantity* (cohort size, seats, inventory, batch)
-- **Urgency** — limited *time* (cohort deadline, season, bonus expiry)
+Uma garantia eleva diretamente a probabilidade percebida de alcançar o resultado (o comprador pensa: "eles só oferecem isso se tiverem certeza"). Ela também reduz o esforço e o sacrifício (menos risco emocional).
 
-The bar: **the scarcity has to be real.** Fake countdown timers and "only 3 spots left" lies work once and torch trust permanently. The internet is small; you will be caught.
+A garantia errada pode prejudicar:
+- Garantias de promessa exagerada atraem caçadores de reembolso
+- Um "100% garantido" genérico sem condições soa juridicamente inexequível
+- Nenhuma garantia sinaliza que você não está confiante
 
-Common honest scarcity formats:
-- Cohort closes Friday (because the cohort actually starts Monday)
-- Founding-member pricing for the first 20 customers (because you're capacity-constrained)
-- Seasonal product or service (because demand is seasonal)
-- Bonus expires at launch end (because the bonus is your time)
-- Capacity-based service tier (because you literally can't take more clients)
-
-For full guidance on creating real scarcity, see [scarcity-urgency.md](scarcity-urgency.md).
+O tipo certo depende do seu modelo de negócio, da sua tolerância ao risco de reembolso e da sofisticação do comprador. Para a taxonomia completa, veja [guarantee-design.md](guarantee-design.md).
 
 ---
 
-## 5. Name
+## 4. Escassez / urgência
 
-What this thing is called.
+O motivo para comprar agora, e não depois.
 
-A named offer beats an unnamed offer for three reasons:
-1. **Repeatability** — buyers can tell their friend about it
-2. **Distinction** — a name makes it a *thing*, not a generic service
-3. **Pricing power** — branded offers can charge more than the same delivery sold as a service
+Dois sabores:
+- **Escassez**: *quantidade* limitada (tamanho da turma, vagas, estoque, lote)
+- **Urgência**: *tempo* limitado (prazo da turma, estação, expiração de bônus)
 
-### Naming patterns that work
+A régua: **a escassez precisa ser real.** Contadores regressivos falsos e mentiras do tipo "só restam 3 vagas" funcionam uma vez e queimam a confiança para sempre. A internet é pequena; você será pego.
 
-- **Outcome-named:** "The 30-Day Activation Sprint" — names what they get
-- **Methodology-named:** "The VAULT Framework" — names how you do it
-- **Identity-named:** "Founder Marketing OS" — names who it's for
-- **Compression-named:** "5-Day Cohort" — names the timing/structure
+Formatos honestos comuns de escassez:
+- A turma fecha na sexta (porque a turma realmente começa na segunda)
+- Preço de membro-fundador para os primeiros 20 clientes (porque você tem capacidade limitada)
+- Produto ou serviço sazonal (porque a demanda é sazonal)
+- O bônus expira no fim do lançamento (porque o bônus é o seu tempo)
+- Nível de serviço baseado em capacidade (porque você literalmente não consegue aceitar mais clientes)
 
-### Naming patterns that don't work
-
-- **Generic descriptors:** "Marketing Coaching Program" — forgettable
-- **Internal jargon:** "Tier 2 Standard" — buyer can't repeat
-- **Course-bro:** "The Money-Making Machine" — pattern-matches to scam
-- **Pun-overload:** "GrowthGoGetter" — reads as low-status
-
-### Practical test
-
-Can a buyer text a friend: "I just signed up for *the [name]*. It's $X and you get [one-line outcome]"? If yes, the name works. If no, rename.
+Para orientação completa sobre como criar escassez real, veja [scarcity-urgency.md](scarcity-urgency.md).
 
 ---
 
-## 6. Price + payment structure
+## 5. Nome
 
-The price is the obvious part. The structure is the underrated part.
+Como se chama essa coisa.
 
-### Price isn't a number, it's a comparison
+Uma oferta com nome vence uma oferta sem nome por três motivos:
+1. **Repetibilidade**: os compradores conseguem contar a um amigo
+2. **Distinção**: um nome a torna uma *coisa*, não um serviço genérico
+3. **Poder de precificação**: ofertas com marca podem cobrar mais do que a mesma entrega vendida como serviço
 
-Buyers compare the price to:
-- The dream outcome (does this get me the result I want?)
-- The next-best alternative (what else could I buy?)
-- The cost of doing nothing (what does the status quo cost me?)
-- Other items in your own catalog (anchor pricing)
+### Padrões de nome que funcionam
 
-You can move price perception without changing the number by:
-- Showing the cost of doing nothing more vividly
-- Anchoring against a higher-priced alternative
-- Sequencing other items in your catalog at higher prices first
+- **Nome pelo resultado:** "O Sprint de Ativação de 30 Dias": nomeia o que eles recebem
+- **Nome pela metodologia:** "O Framework VAULT": nomeia como você faz
+- **Nome pela identidade:** "Founder Marketing OS": nomeia para quem é
+- **Nome por compressão:** "Turma de 5 Dias": nomeia o prazo/estrutura
 
-### Payment structure is its own lever
+### Padrões de nome que não funcionam
 
-Same total price, different structures convert very differently:
+- **Descritores genéricos:** "Programa de Coaching de Marketing": esquecível
+- **Jargão interno:** "Tier 2 Standard": o comprador não consegue repetir
+- **Course-bro:** "A Máquina de Fazer Dinheiro": remete a golpe
+- **Excesso de trocadilhos:** "GrowthGoGetter": parece de baixo status
 
-| Structure | When it works | Trade-off |
+### Teste prático
+
+Um comprador consegue mandar uma mensagem a um amigo: "Acabei de entrar no *[nome]*. Custa $X e você leva [resultado em uma linha]"? Se sim, o nome funciona. Se não, renomeie.
+
+---
+
+## 6. Preço + estrutura de pagamento
+
+O preço é a parte óbvia. A estrutura é a parte subestimada.
+
+### Preço não é um número, é uma comparação
+
+Os compradores comparam o preço com:
+- O resultado dos sonhos (isso me dá o resultado que eu quero?)
+- A melhor alternativa seguinte (o que mais eu poderia comprar?)
+- O custo de não fazer nada (quanto o status quo me custa?)
+- Outros itens do seu próprio catálogo (preço-âncora)
+
+Você pode mover a percepção de preço sem mudar o número:
+- Mostrando o custo de não fazer nada de forma mais vívida
+- Ancorando contra uma alternativa de preço mais alto
+- Sequenciando primeiro outros itens do catálogo com preços mais altos
+
+### A estrutura de pagamento é uma alavanca por si só
+
+O mesmo preço total, com estruturas diferentes, converte de formas muito diferentes:
+
+| Estrutura | Quando funciona | Trade-off |
 |-----------|---------------|-----------|
-| **Pay in full** | High-trust buyers, lower price points | Highest perceived commitment, smallest buyer pool |
-| **Pay in 2-4 installments** | Mid-range price, hesitant buyers | More buyers, payment defaults |
-| **Monthly subscription** | SaaS, ongoing services | Annuity revenue, churn risk |
-| **Pay-after-results** | High-confidence delivery, sophisticated buyers | Cash flow lag, fewer disputes |
-| **Down payment + balance on delivery** | Services with milestone-based delivery | Balance risk on backend |
-| **Free trial → paid** | Low-friction SaaS, info products | Conversion drop-off |
+| **À vista** | Compradores de alta confiança, preços mais baixos | Maior compromisso percebido, menor base de compradores |
+| **Em 2 a 4 parcelas** | Preço médio, compradores hesitantes | Mais compradores, inadimplência |
+| **Assinatura mensal** | SaaS, serviços contínuos | Receita recorrente, risco de churn |
+| **Pagar depois dos resultados** | Entrega de alta confiança, compradores sofisticados | Defasagem no fluxo de caixa, menos disputas |
+| **Entrada + saldo na entrega** | Serviços com entrega por marcos | Risco do saldo no final |
+| **Teste grátis → pago** | SaaS de baixo atrito, infoprodutos | Queda na conversão |
 
-Often the right move isn't lowering price — it's adding a payment plan. Same $6K price, "$6K today" vs "$2K × 3 monthly" converts very differently.
+Muitas vezes o movimento certo não é baixar o preço, é adicionar um plano de pagamento. O mesmo preço de $6K, "$6K hoje" vs. "$2K × 3 mensais", converte de forma muito diferente.
 
 ---
 
-## Putting it together: an example
+## Juntando tudo: um exemplo
 
-A B2B fractional CMO service.
+Um serviço B2B de CMO fracionado.
 
-| Component | Weak version | Strong version |
+| Componente | Versão fraca | Versão forte |
 |-----------|--------------|----------------|
-| **Core** | "Fractional CMO services" | "8-week marketing audit + 90-day execution plan, delivered by a CMO who's done it for 3+ similar companies" |
-| **Bonuses** | None | (1) 1:1 weekly check-ins for 90 days; (2) pre-vetted execution-partner introductions; (3) board-deck for marketing strategy section |
-| **Guarantee** | None | "If after the 8-week audit you don't have a clear 90-day plan you'd run yourself, you don't pay the audit fee" |
-| **Scarcity** | None | "We take 2 engagements per quarter — next slot opens [date]" |
-| **Name** | "fCMO Consulting" | "The 90-Day Marketing Reset" |
-| **Price** | "$15K, paid up front" | "$15K → $5K to start, $5K at week 8, $5K at week 16" |
+| **Principal** | "Serviços de CMO fracionado" | "Auditoria de marketing de 8 semanas + plano de execução de 90 dias, entregue por um CMO que já fez isso para 3+ empresas semelhantes" |
+| **Bônus** | Nenhum | (1) Check-ins individuais semanais por 90 dias; (2) apresentações a parceiros de execução pré-selecionados; (3) deck para a seção de estratégia de marketing do board |
+| **Garantia** | Nenhuma | "Se depois da auditoria de 8 semanas você não tiver um plano claro de 90 dias que você mesmo executaria, não paga o valor da auditoria" |
+| **Escassez** | Nenhuma | "Aceitamos 2 contratos por trimestre: a próxima vaga abre em [data]" |
+| **Nome** | "Consultoria de fCMO" | "O Reset de Marketing de 90 Dias" |
+| **Preço** | "$15K, pagos adiantado" | "$15K → $5K no início, $5K na semana 8, $5K na semana 16" |
 
-Same delivery. Same person. Different offer. Different conversion.
+Mesma entrega. Mesma pessoa. Oferta diferente. Conversão diferente.
 
-The point: most "we need to lower our price" conversations are actually "we have one of six components missing or weak" conversations.
+O ponto: a maioria das conversas de "precisamos baixar nosso preço" são, na verdade, conversas de "falta ou está fraco um dos seis componentes".

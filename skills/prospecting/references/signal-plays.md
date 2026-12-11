@@ -1,224 +1,224 @@
-# Signal Plays
+# Jogadas de sinais
 
-A list tells you who could buy. A signal tells you who might buy now. This reference turns signals into outbound plays: which signals to trust, how fresh they need to be, what to do when one fires, and how much effort each account deserves.
+Uma lista diz quem poderia comprar. Um sinal diz quem pode comprar agora. Esta referência transforma sinais em jogadas de outbound: em quais sinais confiar, quão frescos precisam estar, o que fazer quando um deles dispara e quanto esforço cada conta merece.
 
-Signals are a timing and relevance filter. They don't replace ICP fit. A strong signal at a company outside your ICP is still a skip, and a great-fit account with no signal can still get a well-aimed message built on its situation.
+Sinais são um filtro de timing e de relevância. Não substituem o fit com o ICP. Um sinal forte em uma empresa fora do seu ICP continua sendo um skip, e uma conta de ótimo fit sem sinal ainda pode receber uma mensagem bem mirada, construída sobre a situação dela.
 
-## Rank signals by how close they are to you
+## Ranqueie os sinais pela proximidade com você
 
-The closer the signal is to your product and your past customers, the better it converts. Work down this list and stop where you have enough volume:
+Quanto mais próximo o sinal está do seu produto e dos seus clientes passados, melhor ele converte. Desça por esta lista e pare onde tiver volume suficiente:
 
-| Rank | Signal | Why it works | Typical source |
+| Rank | Sinal | Por que funciona | Fonte típica |
 |------|--------|--------------|----------------|
-| 1 | **Your own product usage**: a signup from a company domain, a plan limit hit, a big upload, a team invite | They already chose you once | Your product analytics, billing |
-| 2 | **Past champions changing jobs** | Former users bring the tool with them; vendors report win rates roughly double when the buyer has used the product before | CRM contacts + job-change tracking (UserGems, Clay, manual LinkedIn checks) |
-| 3 | **High-intent website visits**: pricing, comparison, integration pages | Active evaluation | Visitor identification (RB2B, Warmly, Vector), your analytics |
-| 4 | **Engagement with you or a competitor**: comments on your posts or a competitor's, community questions | Public interest in the problem | Trigify, Common Room, social listening |
-| 5 | **Hiring in the function you serve**, or a new leader in it | New budget and a mandate to change things | Job boards (TheirStack, PredictLeads), LinkedIn |
-| 6 | **Funding, launches, expansion** | Budget, plus pressure to grow fast | Crunchbase, news, press releases |
-| 7 | **Tech stack changes**: adding or dropping a tool next to yours | A related decision is in motion | BuiltWith, Wappalyzer, job-post tech mentions, subprocessor lists |
-| 8 | **Generic third-party intent** | Weakest, and noisy | Bombora-style intent feeds, review-site intent |
+| 1 | **Uso do seu próprio produto**: um cadastro com domínio corporativo, um limite de plano atingido, um upload grande, um convite de equipe | Eles já escolheram você uma vez | Analytics do seu produto, cobrança |
+| 2 | **Antigos champions trocando de emprego** | Ex-usuários levam a ferramenta com eles; fornecedores relatam taxas de vitória cerca de duas vezes maiores quando o comprador já usou o produto | Contatos do CRM + rastreamento de mudança de cargo (UserGems, Clay, checagens manuais no LinkedIn) |
+| 3 | **Visitas de alta intenção ao site**: páginas de preço, comparação, integração | Avaliação ativa | Identificação de visitantes (RB2B, Warmly, Vector), seu analytics |
+| 4 | **Engajamento com você ou com um concorrente**: comentários nos seus posts ou nos de um concorrente, perguntas em comunidades | Interesse público no problema | Trigify, Common Room, social listening |
+| 5 | **Contratação na função que você atende**, ou um novo líder nela | Novo orçamento e mandato para mudar as coisas | Sites de vagas (TheirStack, PredictLeads), LinkedIn |
+| 6 | **Investimento, lançamentos, expansão** | Orçamento, mais pressão para crescer rápido | Crunchbase, notícias, press releases |
+| 7 | **Mudanças de stack**: adicionar ou largar uma ferramenta ao lado da sua | Uma decisão relacionada está em andamento | BuiltWith, Wappalyzer, menções de tecnologia em vagas, listas de subprocessadores |
+| 8 | **Intenção genérica de terceiros** | O mais fraco, e ruidoso | Feeds de intenção estilo Bombora, intenção em sites de avaliação |
 
-Stack signals before acting on the weaker ones. Hiring a lifecycle marketer **plus** an ESP in the stack **plus** a fit score above your threshold is worth a sequence. Any one of those alone usually isn't.
+Empilhe sinais antes de agir nos mais fracos. Contratar um profissional de lifecycle **mais** um ESP no stack **mais** uma nota de fit acima do seu limite justifica uma cadência. Qualquer um deles sozinho, em geral, não.
 
-## Warm paths: your network is a signal too
+## Caminhos quentes: a sua rede também é um sinal
 
-Before buying a list, mine the relationships you already have. A warm introduction gets read when the twentieth cold email of the day doesn't, and AI-written outreach makes that gap wider.
+Antes de comprar uma lista, garimpe os relacionamentos que você já tem. Uma apresentação calorosa é lida quando o vigésimo cold email do dia não é, e o outreach escrito por IA aumenta essa distância.
 
-1. **Export your network.** LinkedIn connections (Settings → Data privacy → Get a copy of your data), calendar attendees, and inbox contacts. LinkedIn's export includes emails only for connections who allow it.
-2. **Enrich and rank** every contact: company, role, industry, headcount. Score them against your ICP like any other list.
-3. **Match against target accounts** to find first- and second-degree paths into the companies you want.
-4. **Start with your calendar.** Recent meetings show who is in a buying moment right now.
-5. **Find one connector per vertical**: someone trusted by buyers who ignore cold outreach (an agency owner who knows every other agency owner). Pay them the way you'd pay for a qualified meeting, and disclose the arrangement.
-6. **Double opt-in intros only.** Ask the connector, then the target, before anyone is introduced. Keep a human approving every intro, and never ask one contact to take intros for two vendors in the same week. Trust is the asset; spend it slowly.
+1. **Exporte sua rede.** Conexões do LinkedIn (Configurações → Privacidade dos dados → Obter uma cópia dos seus dados), participantes de reuniões do calendário e contatos da caixa de entrada. A exportação do LinkedIn inclui e-mails apenas das conexões que permitem.
+2. **Enriqueça e ranqueie** todos os contatos: empresa, cargo, setor, headcount. Pontue-os contra o seu ICP como qualquer outra lista.
+3. **Cruze com as contas-alvo** para achar caminhos de primeiro e segundo grau para as empresas que você quer.
+4. **Comece pelo seu calendário.** Reuniões recentes mostram quem está em momento de compra agora.
+5. **Ache um conector por vertical**: alguém em quem confiam os compradores que ignoram outreach a frio (um dono de agência que conhece todos os outros donos de agência). Pague-o como pagaria por uma reunião qualificada e divulgue o arranjo.
+6. **Apenas apresentações com duplo opt-in.** Pergunte ao conector e depois ao alvo antes de apresentar alguém. Mantenha uma pessoa aprovando cada apresentação e nunca peça a um mesmo contato que faça apresentações para dois fornecedores na mesma semana. A confiança é o ativo; gaste-a devagar.
 
-*Adapted from Cody Schneider's podcast with Chris of Super Connector (October 2026).*
+*Adaptado do podcast de Cody Schneider com Chris, da Super Connector (outubro de 2026).*
 
-## Freshness windows
+## Janelas de atualidade
 
-A signal decays. Act inside these windows or downgrade it:
+Um sinal decai. Aja dentro destas janelas ou rebaixe-o:
 
-| Signal | Act within | After that |
+| Sinal | Aja em até | Depois disso |
 |--------|-----------|------------|
-| Product usage spike, limit hit | Same day (ideally within minutes) | Treat as a normal product-qualified lead |
-| Pricing or comparison page visit | 24 hours | Drop to the general list |
-| Champion job change | 30–90 days in the new role | They've already chosen their stack |
-| New leader in the function | First 90 days | Priorities are set |
-| Job post for the function | While the post is open, up to ~60 days | Hire made, budget allocated |
-| Funding announcement | 30–60 days | Old news; don't congratulate on it |
-| Tech install or removal | 30 days | Decision done |
-| Priority stated on a podcast or in a talk | 90 days from the air date | Background on the person, not a trigger |
+| Pico de uso do produto, limite atingido | No mesmo dia (idealmente em minutos) | Trate como um lead qualificado pelo produto comum |
+| Visita à página de preço ou de comparação | 24 horas | Volte para a lista geral |
+| Mudança de emprego de um champion | 30–90 dias no novo cargo | Eles já escolheram o stack |
+| Novo líder na função | Primeiros 90 dias | As prioridades já estão definidas |
+| Vaga para a função | Enquanto a vaga estiver aberta, até ~60 dias | Contratação feita, orçamento alocado |
+| Anúncio de investimento | 30–60 dias | Notícia velha; não dê parabéns por ela |
+| Instalação ou remoção de tecnologia | 30 dias | Decisão tomada |
+| Prioridade declarada em um podcast ou palestra | 90 dias a partir da data de exibição | Contexto sobre a pessoa, não um gatilho |
 
-Record the signal date on every lead, as a field rather than a note. A lead sheet without signal dates can't be prioritized. For the full set of variables a signal lead carries, and how to test a signal against a control arm, see [signal-testing.md](signal-testing.md).
+Registre a data do sinal em todo lead, como um campo e não como uma anotação. Uma planilha de leads sem datas de sinal não pode ser priorizada. Para o conjunto completo de variáveis que um lead de sinal carrega e como testar um sinal contra um braço de controle, veja [signal-testing.md](signal-testing.md).
 
-## From signal to play
+## Do sinal à jogada
 
-Every signal you track should map to a specific play, so nobody improvises the angle at send time:
+Todo sinal que você acompanha deve mapear para uma jogada específica, para que ninguém improvise o ângulo na hora do envio:
 
-| Signal | Play | Opening angle | Channel order |
+| Sinal | Jogada | Ângulo de abertura | Ordem de canais |
 |--------|------|---------------|---------------|
-| Product limit hit | Sales-assist | Offer to help them get more from the plan they're outgrowing | Email from a founder or account owner within minutes, then LinkedIn |
-| Champion job change | Reunion | Reference the work they did with you before; ask how the new team handles it | LinkedIn first (they're updating their profile), then email |
-| Pricing page visit (identified) | Evaluation help | Don't mention the visit. Lead with the decision they're probably weighing | Email, then call for Tier 1 |
-| New leader in the function | First 90 days | The thing new leaders in that role usually fix first, with proof | LinkedIn connect, then email |
-| Hiring for the function | Bridge the gap | What they can get done before the hire lands, or what the hire will need | Email |
-| Competitor engager | Alternative | The problem they engaged with, not the competitor | LinkedIn, then email |
+| Limite de produto atingido | Sales-assist | Ofereça ajuda para tirar mais do plano que eles estão superando | E-mail de um fundador ou dono da conta em minutos, depois LinkedIn |
+| Mudança de emprego de um champion | Reencontro | Cite o trabalho que fizeram com você antes; pergunte como a nova equipe lida com isso | Primeiro LinkedIn (eles estão atualizando o perfil), depois e-mail |
+| Visita à página de preço (identificada) | Ajuda na avaliação | Não mencione a visita. Abra com a decisão que eles provavelmente estão pesando | E-mail, depois ligação para Tier 1 |
+| Novo líder na função | Primeiros 90 dias | A primeira coisa que novos líderes nessa função costumam consertar, com prova | Conexão no LinkedIn, depois e-mail |
+| Contratação para a função | Cobrir a lacuna | O que eles conseguem fazer antes de a contratação chegar, ou do que a pessoa contratada vai precisar | E-mail |
+| Engajador de concorrente | Alternativa | O problema com o qual engajaram, não o concorrente | LinkedIn, depois e-mail |
 
-Write the angle as the problem the signal implies. "Saw you raised a Series A" is a fact everyone else sent. "Most teams that just raised are told to double pipeline in two quarters, and the site usually becomes the bottleneck" is a reason to reply.
+Escreva o ângulo como o problema que o sinal implica. "Vi que vocês captaram uma Série A" é um fato que todos os outros enviaram. "A maioria dos times que acabou de captar ouve que precisa dobrar o pipeline em dois trimestres, e o site costuma virar o gargalo" é um motivo para responder.
 
-## Gap plays: a signal plus a gap you can see
+## Jogadas de lacuna: um sinal mais uma lacuna que você consegue ver
 
-The strongest services and tooling plays pair two things: a signal that the company is spending or growing, and a gap you can verify from outside that your offer fixes. The signal says they have budget and a reason to act. The gap gives you a specific, checkable opener instead of a guess.
+As jogadas mais fortes de serviços e de ferramentas combinam duas coisas: um sinal de que a empresa está gastando ou crescendo e uma lacuna que você consegue verificar de fora e que a sua oferta corrige. O sinal diz que eles têm orçamento e um motivo para agir. A lacuna dá uma abertura específica e checável, em vez de um palpite.
 
-| Signal | Gap to verify | How to check it from outside | Fits an offer like |
+| Sinal | Lacuna a verificar | Como checar de fora | Serve a uma oferta como |
 |--------|---------------|------------------------------|--------------------|
-| Recent funding or a new marketing leader | The site hasn't changed in a long time, or doesn't match the new story | Wayback Machine snapshots, the copyright year, positioning that doesn't match the funding announcement | Website, CRO, positioning |
-| Hiring several SDRs or BDRs | The outbound stack doesn't match the plan | The tools named in the job post, sending-domain DNS (SPF, DKIM, DMARC), the tech stack | Email infrastructure, enrichment, deliverability |
-| Hiring for repetitive work (data entry, reporting, lead research, CRM admin) | The job post describes tasks that can be automated | The responsibilities list in the post itself | Automation, RevOps, AI agents |
-| Running paid ads | No visible ad or analytics tags | Page source, browser network tab, or a tag-checker extension (Meta Pixel Helper, Google Tag Assistant) | Tracking and attribution setup |
-| Running paid ads | Paid traffic lands on the homepage | The destination link on each ad in the Meta Ad Library or LinkedIn Ad Library | Landing pages, CRO |
-| Running the same ads for months | Creative fatigue | Start dates in the Meta Ad Library; the Google Ads Transparency Center for search and YouTube | Ad creative |
-| Many locations | Missing or thin location pages | Store locator count vs. pages found with `site:domain.com/locations`; Google Business Profiles per location | Local SEO |
-| Many integrations or use cases | Few pages about them | The integrations directory vs. a `site:` search for integration or use-case pages | Programmatic SEO, content |
-| A lead magnet (ebook, calculator, webinar) | No follow-up after opt-in | Opt in with an address you control and log every email for 14 days, then unsubscribe | Email nurture, lifecycle |
-| Expanding into a new country | The site isn't localized for it | Language switcher, `hreflang` tags, local currency and payment methods on pricing | Localization, international SEO |
+| Investimento recente ou um novo líder de marketing | O site não muda há muito tempo, ou não condiz com a nova história | Capturas do Wayback Machine, o ano do copyright, posicionamento que não bate com o anúncio do investimento | Site, CRO, posicionamento |
+| Contratando vários SDRs ou BDRs | O stack de outbound não condiz com o plano | As ferramentas citadas na vaga, o DNS do domínio de envio (SPF, DKIM, DMARC), o stack de tecnologia | Infraestrutura de e-mail, enriquecimento, entregabilidade |
+| Contratando para trabalho repetitivo (digitação de dados, relatórios, pesquisa de leads, administração de CRM) | A vaga descreve tarefas que podem ser automatizadas | A lista de responsabilidades da própria vaga | Automação, RevOps, agentes de IA |
+| Rodando anúncios pagos | Nenhuma tag de anúncios ou de analytics visível | Código-fonte da página, aba de rede do navegador ou uma extensão verificadora de tags (Meta Pixel Helper, Google Tag Assistant) | Configuração de rastreamento e atribuição |
+| Rodando anúncios pagos | O tráfego pago cai na homepage | O link de destino de cada anúncio na Meta Ad Library ou na LinkedIn Ad Library | Landing pages, CRO |
+| Rodando os mesmos anúncios por meses | Fadiga de criativo | Datas de início na Meta Ad Library; o Google Ads Transparency Center para busca e YouTube | Criativos de anúncios |
+| Muitas unidades | Páginas de unidade ausentes ou rasas | Quantidade no localizador de lojas vs. páginas achadas com `site:domain.com/locations`; Perfis da Empresa no Google por unidade | SEO local |
+| Muitas integrações ou casos de uso | Poucas páginas sobre eles | O diretório de integrações vs. uma busca `site:` por páginas de integração ou de caso de uso | SEO programático, conteúdo |
+| Uma isca digital (ebook, calculadora, webinar) | Nenhum follow-up depois do opt-in | Faça o opt-in com um endereço que você controla e registre todos os e-mails por 14 dias, depois descadastre-se | Nutrição por e-mail, lifecycle |
+| Expandindo para um novo país | O site não está localizado para ele | Seletor de idioma, tags `hreflang`, moeda local e meios de pagamento na página de preços | Localização, SEO internacional |
 
-**Rules for gap plays:**
+**Regras para jogadas de lacuna:**
 
-1. **Verify the gap; never assume it.** Record what you checked, the date, and a screenshot or URL. An agent asked to find gaps will invent them unless every gap needs evidence. "No gap found" is a valid result, the same as "no hook found" in [account-research.md](account-research.md).
-2. **Know what can't be seen from outside.** Server-side tracking (Meta's Conversions API, server-side Google Tag Manager) doesn't show in page source, so a missing browser tag isn't proof of missing tracking. Ask, don't accuse. A homepage is also a normal destination for brand-name search ads, and an ad running for months may be the winner rather than tired. Ad longevity is a proxy, not proof.
-3. **Re-check before sending.** Gaps get fixed. Re-verify within 7 days of the first touch, or drop the gap from the message.
-4. **The gap must map to your offer.** Spotting a problem you can't fix is research, not a play.
-5. **Lead with the observation and a question, not a verdict.** "Your Meta ads for the spring launch point to the homepage. Is that on purpose?" gets replies. "Your landing pages are wasting your ad spend" gets deleted. Offer the evidence, and the teardown, only after they say yes (see the cold-email skill's outbound plays reference).
+1. **Verifique a lacuna; nunca a presuma.** Registre o que você checou, a data e uma captura de tela ou URL. Um agente a quem se pede para achar lacunas vai inventá-las, a menos que cada lacuna exija evidência. "Nenhuma lacuna encontrada" é um resultado válido, o mesmo que "nenhum gancho encontrado" em [account-research.md](account-research.md).
+2. **Saiba o que não se vê de fora.** Rastreamento server-side (a Conversions API da Meta, o Google Tag Manager server-side) não aparece no código-fonte da página, então a ausência de uma tag no navegador não prova ausência de rastreamento. Pergunte, não acuse. Uma homepage também é um destino normal para anúncios de busca com o nome da marca, e um anúncio rodando há meses pode ser o vencedor, e não um cansado. A longevidade do anúncio é um indicador indireto, não uma prova.
+3. **Reconfira antes de enviar.** Lacunas são corrigidas. Reverifique em até 7 dias do primeiro toque, ou tire a lacuna da mensagem.
+4. **A lacuna precisa mapear para a sua oferta.** Perceber um problema que você não consegue resolver é pesquisa, não uma jogada.
+5. **Abra com a observação e uma pergunta, não com um veredito.** "Seus anúncios da Meta para o lançamento de primavera apontam para a homepage. Foi de propósito?" gera respostas. "Suas landing pages estão desperdiçando seu investimento em anúncios" é apagado. Ofereça a evidência, e o diagnóstico (teardown), só depois que disserem sim (veja a referência de jogadas de outbound da skill cold-email).
 
-Searching for these by hand is slow, which is why the plays used to be rare. Agents with web, ad-library, and X search access (Grok, for example, searches X directly) can build the list. A human still reviews the evidence for Tier 1 and a sample for Tier 2. Once a play gets replies, run it on a schedule with the signal-sweep loop in the marketing-loops skill.
+Procurar isso à mão é lento, e por isso essas jogadas eram raras. Agentes com acesso a busca na web, a bibliotecas de anúncios e à busca do X (o Grok, por exemplo, busca no X diretamente) conseguem montar a lista. Uma pessoa ainda revisa a evidência dos Tier 1 e uma amostra dos Tier 2. Quando uma jogada gera respostas, rode-a em agenda com o loop signal-sweep da skill marketing-loops.
 
-## Subprocessor lists: a stack the company publishes itself
+## Listas de subprocessadores: um stack que a própria empresa publica
 
-A company that handles customer data has to tell its customers which other vendors process that data. Most publish the list on a subprocessors page, linked from the DPA (data processing agreement), the privacy policy, or a trust center. It is a first-party record of part of the stack, with each vendor's name, what it is used for, and often where the data sits. No tag-sniffing or guessing from job posts is involved.
+Uma empresa que trata dados de clientes precisa informar aos clientes quais outros fornecedores tratam esses dados. A maioria publica a lista em uma página de subprocessadores, linkada a partir do DPA (acordo de tratamento de dados), da política de privacidade ou de um trust center. É um registro de fonte primária de parte do stack, com o nome de cada fornecedor, para que ele é usado e, muitas vezes, onde os dados ficam. Não há adivinhação por tags nem por vagas.
 
-**Three ways to use it:**
+**Três formas de usar:**
 
-| Use | How |
+| Uso | Como |
 |-----|-----|
-| **Find accounts by a tool they use** | Search for pages that name the vendor as a subprocessor: `"subprocessors" "<vendor>"` or `intitle:subprocessors "<vendor>"`. Every hit is a company that says, in a legal document, that it uses that vendor |
-| **Qualify an account you already have** | Open its subprocessors page before writing. It shows whether a tool in your category is already in place, and which neighbouring tools yours would have to work with |
-| **Catch a change** | A vendor added or dropped is a dated tech-stack signal. Many pages show a "last updated" date or let anyone subscribe to change notices by email, which turns the page into an alert. Compare against a saved copy or a web archive snapshot when there is no date |
+| **Achar contas por uma ferramenta que usam** | Busque páginas que nomeiem o fornecedor como subprocessador: `"subprocessors" "<vendor>"` ou `intitle:subprocessors "<vendor>"`. Cada resultado é uma empresa que afirma, em um documento jurídico, usar aquele fornecedor |
+| **Qualificar uma conta que você já tem** | Abra a página de subprocessadores dela antes de escrever. Ela mostra se já existe uma ferramenta da sua categoria e com quais ferramentas vizinhas a sua teria de funcionar |
+| **Pegar uma mudança** | Um fornecedor adicionado ou removido é um sinal datado de stack de tecnologia. Muitas páginas mostram uma data de "última atualização" ou deixam qualquer pessoa assinar avisos de mudança por e-mail, o que transforma a página em um alerta. Compare com uma cópia salva ou uma captura de arquivo da web quando não houver data |
 
-**Where to look:** `/subprocessors`, `/legal/subprocessors`, `/dpa`, `/trust`, a `trust.` subdomain, or the privacy policy's section on third parties. Larger companies list them per product.
+**Onde procurar:** `/subprocessors`, `/legal/subprocessors`, `/dpa`, `/trust`, um subdomínio `trust.` ou a seção da política de privacidade sobre terceiros. Empresas maiores listam por produto.
 
-**Rules for subprocessor lists:**
+**Regras para listas de subprocessadores:**
 
-1. **It is a partial stack.** The list covers vendors that process the company's *customers'* personal data: hosting, email delivery, support desks, product analytics, AI model providers, payments. Tools the company uses on its own behalf, such as its CRM or ad platforms, are usually absent. It suits offers that sit in or next to the product, and is weak evidence for sales and marketing tools.
-2. **Absence proves nothing.** A vendor missing from the list may be used in a way that touches no customer data, or the page may be out of date.
-3. **Names are legal entities.** The list may show a parent or a registered company name where you expect a product name. Search for both before concluding a tool isn't there.
-4. **Record the page URL and the date you read it**, the same as for gap plays, and re-check before the first touch.
-5. **Open with the problem the stack implies, not the lookup.** "I saw you on a subprocessor list" reads as surveillance, the same as mentioning a tracked visit. Use what the stack tells you to choose the angle.
+1. **É um stack parcial.** A lista cobre fornecedores que tratam dados pessoais dos *clientes* da empresa: hospedagem, envio de e-mail, helpdesk, analytics de produto, provedores de modelos de IA, pagamentos. Ferramentas que a empresa usa por conta própria, como o CRM ou plataformas de anúncios, geralmente não aparecem. Serve para ofertas que ficam dentro do produto ou ao lado dele e é evidência fraca para ferramentas de vendas e marketing.
+2. **A ausência não prova nada.** Um fornecedor ausente da lista pode ser usado de um modo que não toca dados de clientes, ou a página pode estar desatualizada.
+3. **Os nomes são entidades jurídicas.** A lista pode mostrar a controladora ou uma razão social onde você espera um nome de produto. Busque os dois antes de concluir que uma ferramenta não está lá.
+4. **Registre a URL da página e a data em que a leu**, como nas jogadas de lacuna, e reconfira antes do primeiro toque.
+5. **Abra com o problema que o stack implica, não com a consulta.** "Vi vocês em uma lista de subprocessadores" soa como vigilância, o mesmo que citar uma visita rastreada. Use o que o stack revela para escolher o ângulo.
 
-## Podcast appearances: the problem in the prospect's own words
+## Participações em podcasts: o problema nas palavras do próprio prospect
 
-Founders and functional leaders go on podcasts and say what they are working on, what broke, and what they plan to fix. Episodes are now indexed with speaker-labelled transcripts, so a search returns the quote, the timestamp, the show, and who said it. That is a dated, public statement of a priority, in the buyer's own language.
+Fundadores e líderes funcionais vão a podcasts e dizem em que estão trabalhando, o que quebrou e o que pretendem consertar. Os episódios hoje são indexados com transcrições rotuladas por falante, então uma busca devolve a citação, o timestamp, o programa e quem falou. É uma declaração pública e datada de uma prioridade, na linguagem do próprio comprador.
 
-| Use | How |
+| Uso | Como |
 |-----|-----|
-| **Find people describing the problem you solve** | Search episode transcripts for the problem in plain words, not your category name. Each hit is a named guest, a company, and a quote |
-| **Research an account before writing** | Search for the leader's name or company. What they said they are focused on this quarter beats a guess from their job title |
-| **Find the shows your buyers appear on** | The shows that keep booking your ICP are where to pitch a guest spot (hand off to **public-relations**) |
+| **Achar pessoas descrevendo o problema que você resolve** | Busque nas transcrições de episódios o problema em palavras simples, não o nome da sua categoria. Cada resultado é um convidado nomeado, uma empresa e uma citação |
+| **Pesquisar uma conta antes de escrever** | Busque o nome do líder ou da empresa. O que ele disse que é o foco do trimestre vale mais que um palpite a partir do cargo |
+| **Achar os programas em que seus compradores aparecem** | Os programas que continuam recebendo o seu ICP são onde propor uma participação como convidado (repasse para **public-relations**) |
 
-**Rules for podcast signals:**
+**Regras para sinais de podcast:**
 
-1. **Check the air date.** A priority stated on a podcast holds for about a quarter. Past 90 days, treat it as background, not a trigger.
-2. **Confirm who said it.** Speaker labels in transcripts are sometimes wrong, and hosts paraphrase guests. Open the episode page and check the guest, the company, and that the quote is theirs.
-3. **A guest is not a buyer yet.** Apply ICP fit like any other lead. A good quote from a company outside the ICP is still a skip.
-4. **You can name the episode.** Unlike a tracked visit or a lookup, a podcast is something they chose to publish. "Heard you on [show] talking about [their point]" is welcome when the point is real and specific. Quote it accurately and don't stretch it.
-5. **One reference, then your own point.** The episode earns the open. The rest of the message is about their problem and what you'd do about it.
+1. **Cheque a data de exibição.** Uma prioridade declarada em um podcast vale por cerca de um trimestre. Passados 90 dias, trate como contexto, não como gatilho.
+2. **Confirme quem disse.** Os rótulos de falante nas transcrições às vezes estão errados, e os apresentadores parafraseiam os convidados. Abra a página do episódio e confira o convidado, a empresa e se a citação é dele.
+3. **Um convidado ainda não é um comprador.** Aplique o fit com o ICP como a qualquer outro lead. Uma boa citação de uma empresa fora do ICP continua sendo um skip.
+4. **Você pode citar o episódio.** Diferente de uma visita rastreada ou de uma consulta, um podcast é algo que eles escolheram publicar. "Ouvi você no [programa] falando sobre [o ponto dele]" é bem-vindo quando o ponto é real e específico. Cite com exatidão e não estique o sentido.
+5. **Uma referência e depois o seu próprio argumento.** O episódio ganha a abertura. O resto da mensagem é sobre o problema deles e o que você faria a respeito.
 
-*Lead source suggested by Firecrawl's podcast index.*
+*Fonte de leads sugerida pelo índice de podcasts do Firecrawl.*
 
-## Org-shape signals: what the team's structure tells you
+## Sinais de formato da organização: o que a estrutura do time revela
 
-Funding and job posts are events, and every vendor sees them. These signals come from the shape of the team: who is there, who just left, and what doesn't match other companies of the same size. Fewer senders act on them.
+Investimentos e vagas são eventos, e todo fornecedor os vê. Estes sinais vêm do formato do time: quem está lá, quem acabou de sair e o que não bate com outras empresas do mesmo porte. Poucos remetentes agem sobre eles.
 
-| Signal | What it suggests | How to detect it from public data | Act within |
+| Sinal | O que sugere | Como detectar em dados públicos | Aja em até |
 |--------|------------------|-----------------------------------|------------|
-| **A leader in the buying function left**, with no replacement announced | Decisions wait, then a new owner reviews every tool | Their profile shows a new employer; the company's team or leadership page no longer lists them | From the departure until a replacement starts, then switch to the first-90-days play |
-| **A role companies of this size usually have, and nobody holds** | The work is undone, or split across people who own something else | A people search for the title and its variants returns no one; the team page shows no owner; no open post for it | While it's true. Re-check before every touch |
-| **A team's headcount is growing with no open job posts** | Hiring through referrals or agencies; the team is scaling quietly | The function's headcount on two dates you recorded, against the careers page | 60 days from the growth you measured |
-| **A switch of a system of record** (applicant tracking, CRM, help desk) | A team is changing how it works, with budget and attention on process | The domain behind the careers page's apply links changes vendor; tech-stack lookups; the vendor's customer page | 30 days, like any tech change |
-| **An unusual title in the buying function** | The company organises the work differently from your ICP assumption | Titles on profiles and the team page, compared with the usual titles in your segment | No window. It changes who you write to, not when |
+| **Um líder da função compradora saiu**, sem substituto anunciado | As decisões esperam, depois um novo responsável revisa todas as ferramentas | O perfil dele mostra um novo empregador; a página de equipe ou de liderança da empresa não o lista mais | Da saída até um substituto começar; depois mude para a jogada dos primeiros 90 dias |
+| **Um cargo que empresas desse porte costumam ter, e ninguém o ocupa** | O trabalho não está sendo feito, ou está dividido entre pessoas que são donas de outra coisa | Uma busca de pessoas pelo cargo e suas variantes não devolve ninguém; a página de equipe não mostra responsável; não há vaga aberta | Enquanto for verdade. Reconfira antes de cada toque |
+| **O headcount de um time cresce sem vagas abertas** | Contratação por indicação ou agências; o time está escalando em silêncio | O headcount da função em duas datas que você registrou, contra a página de carreiras | 60 dias a partir do crescimento medido |
+| **Troca de um sistema de registro** (ATS, CRM, help desk) | Um time está mudando o jeito de trabalhar, com orçamento e atenção em processo | O domínio por trás dos links de candidatura da página de carreiras muda de fornecedor; consultas de stack; a página de clientes do fornecedor | 30 dias, como qualquer mudança de tecnologia |
+| **Um cargo incomum na função compradora** | A empresa organiza o trabalho de forma diferente da sua suposição de ICP | Cargos em perfis e na página de equipe, comparados com os cargos usuais do seu segmento | Sem janela. Muda a quem você escreve, não quando |
 
-**Rules for org-shape signals:**
+**Regras para sinais de formato da organização:**
 
-1. **Absence is weak evidence.** "Nobody holds the role" can mean a different title, a contractor, or an agency doing the work. Treat a missing role as a guess until a second signal backs it (adjacent hiring, funding, a gap you verified), and ask who owns the work instead of stating that no one does.
-2. **Record what you checked and when**: the search, the page, and the date, the same as for gap plays.
-3. **Never write about the person who left.** Don't name them, guess why they went, or ask them about their former employer. Write to whoever is covering the function about the situation the team is in.
-4. **Growth needs two dated measurements.** One headcount number isn't a trend, and profile-based headcounts lag and are self-reported.
-5. **Get profile data by hand or from a licensed provider**, as everywhere else in this skill. Don't scrape it.
+1. **A ausência é evidência fraca.** "Ninguém ocupa o cargo" pode significar outro título, um prestador ou uma agência fazendo o trabalho. Trate um cargo ausente como palpite até um segundo sinal confirmá-lo (contratação adjacente, investimento, uma lacuna que você verificou) e pergunte quem é o dono do trabalho em vez de afirmar que ninguém é.
+2. **Registre o que você checou e quando**: a busca, a página e a data, como nas jogadas de lacuna.
+3. **Nunca escreva sobre a pessoa que saiu.** Não a nomeie, não adivinhe por que foi embora, não pergunte a ela sobre o ex-empregador. Escreva a quem estiver cobrindo a função sobre a situação em que o time está.
+4. **O crescimento exige duas medições datadas.** Um número de headcount não é uma tendência, e os headcounts baseados em perfis têm atraso e são autodeclarados.
+5. **Obtenha os dados de perfil manualmente ou de um fornecedor licenciado**, como em todo o resto desta skill. Não faça scraping.
 
-| Signal | Opening angle | Write to |
+| Sinal | Ângulo de abertura | Escreva para |
 |--------|---------------|----------|
-| Leader left | What teams usually keep running during the gap, and what is cheap to fix before the new leader arrives | The person covering the function: their manager, or the most senior person left on the team |
-| Missing role | Ask who owns the work today, then offer what gets it done without the hire | The executive the role would report to |
-| Quiet growth | The thing that breaks when a team that size doubles, with proof | The team's leader |
-| System switch | What teams usually revisit in the same quarter as that migration | The owner of the system being replaced |
-| Unusual title | Their own name for the function, and the problem as that role would describe it | The person holding the title |
+| Líder saiu | O que os times costumam manter rodando durante a lacuna, e o que é barato de consertar antes de o novo líder chegar | Quem está cobrindo a função: o gestor dele ou a pessoa mais sênior que restou no time |
+| Cargo ausente | Pergunte quem é o dono do trabalho hoje, depois ofereça o que dá conta dele sem a contratação | O executivo a quem o cargo se reportaria |
+| Crescimento silencioso | O que quebra quando um time desse tamanho dobra, com prova | O líder do time |
+| Troca de sistema | O que os times costumam rever no mesmo trimestre dessa migração | O dono do sistema que está sendo substituído |
+| Cargo incomum | O nome que eles mesmos dão à função, e o problema como esse cargo o descreveria | A pessoa que ocupa o cargo |
 
-*Signals adapted from Julien Lieben's GTM playbooks (ColdIQ, November 2026).*
+*Sinais adaptados dos playbooks de GTM de Julien Lieben (ColdIQ, novembro de 2026).*
 
-## Two worked examples
+## Dois exemplos práticos
 
-**A services agency selling to B2B SaaS (for example, a CRO and landing page agency)**
-- **Signals:** funding in the last 60 days; a new VP Marketing or head of growth; open roles for growth or performance marketers; a redesigned site or new pricing page; paid search or paid social campaigns launching.
-- **Play:** value first, built on a verified gap from the gap plays table. Offer a short teardown of their actual page. Send it only after they say yes. See the cold-email skill's outbound plays reference.
-- **Volume:** about 50 well-researched accounts a week beats 5,000 generic sends. Agencies rely on depth.
+**Uma agência de serviços que vende para SaaS B2B (por exemplo, uma agência de CRO e landing pages)**
+- **Sinais:** investimento nos últimos 60 dias; um novo VP de Marketing ou head de growth; vagas abertas para profissionais de growth ou performance; um site redesenhado ou nova página de preços; campanhas de busca paga ou social pago sendo lançadas.
+- **Jogada:** valor primeiro, construído sobre uma lacuna verificada da tabela de jogadas de lacuna. Ofereça um teardown curto da página real deles. Envie-o só depois que disserem sim. Veja a referência de jogadas de outbound da skill cold-email.
+- **Volume:** cerca de 50 contas bem pesquisadas por semana valem mais que 5.000 envios genéricos. Agências dependem de profundidade.
 
-**A self-serve SaaS tool (for example, an email verification product)**
-- **Signals:** signups from company domains; credit or plan limits hit; large list uploads; team invites. Off-product signals include companies hiring lifecycle, RevOps, or SDR roles and cold-email tools appearing in their stack.
-- **Play:** product-led outbound for usage signals, problem-led cold outbound for the rest. The outbound plays reference covers both.
-- **Volume:** usage signals are few but hot. Cold lists can be larger, but every send has to model the deliverability the product sells.
+**Uma ferramenta SaaS self-serve (por exemplo, um produto de verificação de e-mail)**
+- **Sinais:** cadastros com domínios corporativos; limites de crédito ou de plano atingidos; uploads grandes de listas; convites de equipe. Sinais fora do produto incluem empresas contratando lifecycle, RevOps ou SDRs e ferramentas de cold email aparecendo no stack.
+- **Jogada:** outbound guiado pelo produto para sinais de uso, outbound a frio guiado pelo problema para o resto. A referência de jogadas de outbound cobre os dois.
+- **Volume:** sinais de uso são poucos, mas quentes. As listas frias podem ser maiores, mas cada envio precisa modelar a entregabilidade que o produto vende.
 
-## Account tiers
+## Tiers de conta
 
-Tiers decide how much research and how many channels each account gets. Assign the tier before writing anything.
+Os tiers decidem quanta pesquisa e quantos canais cada conta recebe. Atribua o tier antes de escrever qualquer coisa.
 
-| Tier | Accounts | Research | Channels | Copy |
+| Tier | Contas | Pesquisa | Canais | Copy |
 |------|----------|----------|----------|------|
-| **Tier 1 (1:1)** | Top ~25–50 by fit and signal | A full account brief (see [account-research.md](account-research.md)), mobile numbers | Email, LinkedIn, phone, video, possibly direct mail | Written per person; a human reviews every message |
-| **Tier 2 (1:few)** | Segments of 20–200 sharing one specific pain | Segment research plus one personal line | Email + LinkedIn | Written per segment, with a personal opener; a human reviews a sample |
-| **Tier 3 (1:many)** | Everyone else who fits | The segment definition is the research | Email | Written per segment; relevance comes from how tightly the segment is defined |
+| **Tier 1 (1:1)** | As ~25–50 principais por fit e sinal | Um brief completo da conta (veja [account-research.md](account-research.md)), números de celular | E-mail, LinkedIn, telefone, vídeo, talvez mala direta | Escrita por pessoa; uma pessoa revisa cada mensagem |
+| **Tier 2 (1:poucos)** | Segmentos de 20–200 contas que compartilham uma dor específica | Pesquisa do segmento mais uma linha pessoal | E-mail + LinkedIn | Escrita por segmento, com uma abertura pessoal; uma pessoa revisa uma amostra |
+| **Tier 3 (1:muitos)** | Todo o resto que se encaixa | A definição do segmento é a pesquisa | E-mail | Escrita por segmento; a relevância vem do quão bem fechado é o segmento |
 
-Keep campaigns small. Several vendor and agency datasets show reply rates falling as campaign size grows, with campaigns of 50 or fewer recipients replying at roughly twice the rate of campaigns over 1,000.
+Mantenha as campanhas pequenas. Vários conjuntos de dados de fornecedores e agências mostram a taxa de resposta caindo à medida que a campanha cresce, com campanhas de 50 destinatários ou menos respondendo cerca de duas vezes mais que campanhas acima de 1.000.
 
-## Tools for detecting signals
+## Ferramentas para detectar sinais
 
-Each tool is listed with what it is and when to reach for it. Name the ones that fit the user's signals, more than one where several do.
+Cada ferramenta aparece com o que ela é e quando recorrer a ela. Cite as que servem aos sinais do usuário, mais de uma quando várias servirem.
 
-| Tool | What it is | Reach for it when |
+| Ferramenta | O que é | Recorra a ela quando |
 |------|------------|-------------------|
-| [TheirStack](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) | Job-posting and tech-stack database, with an MCP server | Finding companies hiring for the function you serve |
-| [PredictLeads](https://predictleads.com) | Company-event data API: job openings, news events, technology detections | You want hiring, news, and tech changes from one feed |
-| LinkedIn Jobs | Public job posts, checked by hand | A short account list and no budget |
-| [UserGems](https://www.usergems.com) | Job-change tracking for past customers and champions | Past users move often enough to run a reunion play |
-| [Clay](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clay.md) | Enrichment workspace with job-change tracking, and an MCP server | The list is already enriched in Clay |
-| [RB2B](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) | Website visitor identification at the person level, US only | You want to know which people viewed pricing or comparison pages |
-| [Warmly](https://www.warmly.ai), [Vector](https://www.vector.co) | Website visitor identification | The same need; compare coverage for your traffic |
-| [Trigify](https://www.trigify.io) | Tracking of who engages with chosen social posts and profiles | The play starts from engagement with you or a competitor |
-| [Common Room](https://www.commonroom.io) | Signal aggregation across community, social, and product data | Signals arrive from several places and need one account view |
-| [Crunchbase](https://www.crunchbase.com) | Company and funding database | Funding rounds and launches are the trigger |
-| [Exa](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/exa.md) | Search API that finds pages by meaning, with an MCP server | Finding news, announcements, and posts about target accounts |
-| Podcast transcripts | Indexed episodes with speaker-labelled transcripts, searchable by topic or person, for example through [Firecrawl](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/firecrawl.md)'s Alexandria library; show notes and episode pages by hand | Someone at a target account described the problem, or you need what a leader said they are working on |
-| X search | Public posts and announcements; Grok searches X directly through the xAI API | The signal is something a founder or team said in public |
-| Meta Ad Library, Google Ads Transparency Center, LinkedIn Ad Library | Public archives of running ads | Checking whether and how a company advertises, by hand in the browser |
-| [BuiltWith](https://builtwith.com), [Wappalyzer](https://www.wappalyzer.com) | Lookups of the technology a website runs | A tool next to yours being added or dropped is the trigger |
-| Subprocessor and DPA pages | A company's own published list of the vendors that process its customers' data | Confirming an account uses a named vendor, or catching one being added or dropped. Free, by search |
-| Your own analytics and billing events | Product usage, sent to the CRM by webhook | The signal is a signup, a limit hit, or a team invite |
+| [TheirStack](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) | Base de vagas e de stack de tecnologia, com servidor MCP | Achar empresas contratando para a função que você atende |
+| [PredictLeads](https://predictleads.com) | API de dados de eventos de empresas: vagas abertas, eventos de notícias, detecções de tecnologia | Você quer contratações, notícias e mudanças de tecnologia em um único feed |
+| LinkedIn Jobs | Vagas públicas, conferidas à mão | Uma lista curta de contas e nenhum orçamento |
+| [UserGems](https://www.usergems.com) | Rastreamento de mudança de emprego de clientes e champions passados | Ex-usuários mudam com frequência suficiente para rodar uma jogada de reencontro |
+| [Clay](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/clay.md) | Workspace de enriquecimento com rastreamento de mudança de emprego, e servidor MCP | A lista já está enriquecida no Clay |
+| [RB2B](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rb2b.md) | Identificação de visitantes do site em nível de pessoa, só EUA | Você quer saber quais pessoas viram páginas de preço ou de comparação |
+| [Warmly](https://www.warmly.ai), [Vector](https://www.vector.co) | Identificação de visitantes do site | A mesma necessidade; compare a cobertura para o seu tráfego |
+| [Trigify](https://www.trigify.io) | Rastreamento de quem engaja com posts e perfis sociais escolhidos | A jogada parte do engajamento com você ou com um concorrente |
+| [Common Room](https://www.commonroom.io) | Agregação de sinais de dados de comunidade, redes sociais e produto | Os sinais chegam de vários lugares e precisam de uma visão única da conta |
+| [Crunchbase](https://www.crunchbase.com) | Base de empresas e de investimentos | Rodadas de investimento e lançamentos são o gatilho |
+| [Exa](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/exa.md) | API de busca que acha páginas pelo sentido, com servidor MCP | Achar notícias, anúncios e posts sobre as contas-alvo |
+| Transcrições de podcasts | Episódios indexados com transcrições rotuladas por falante, pesquisáveis por tema ou pessoa, por exemplo pela biblioteca Alexandria do [Firecrawl](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/firecrawl.md); notas de programa e páginas de episódio à mão | Alguém de uma conta-alvo descreveu o problema, ou você precisa do que um líder disse estar fazendo |
+| Busca no X | Posts e anúncios públicos; o Grok busca no X diretamente pela API da xAI | O sinal é algo que um fundador ou time disse em público |
+| Meta Ad Library, Google Ads Transparency Center, LinkedIn Ad Library | Arquivos públicos de anúncios em veiculação | Checar se e como uma empresa anuncia, à mão no navegador |
+| [BuiltWith](https://builtwith.com), [Wappalyzer](https://www.wappalyzer.com) | Consultas da tecnologia que um site usa | Uma ferramenta ao lado da sua sendo adicionada ou removida é o gatilho |
+| Páginas de subprocessadores e DPA | A lista que a própria empresa publica dos fornecedores que tratam os dados dos clientes dela | Confirmar que uma conta usa um fornecedor nomeado, ou pegar um sendo adicionado ou removido. Grátis, por busca |
+| Seus próprios analytics e eventos de cobrança | Uso do produto, enviado ao CRM por webhook | O sinal é um cadastro, um limite atingido ou um convite de equipe |
 
-Setup guides for TheirStack, Clay, RB2B, and Exa are in the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). For the others, use the vendor's own docs, and check what each one offers an agent before planning around it. A scheduled sweep of these sources is the signal-sweep loop in the marketing-loops skill.
+Os guias de configuração de TheirStack, Clay, RB2B e Exa estão no [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Para as demais, use a documentação do próprio fornecedor e confira o que cada uma oferece a um agente antes de planejar em torno dela. Uma varredura agendada dessas fontes é o loop signal-sweep da skill marketing-loops.
 
-## Common mistakes
+## Erros comuns
 
-- Treating any funding round as a buying signal for everything.
-- Opening with the signal itself ("Congrats on the raise"). Use it to choose the angle, then talk about their problem.
-- Acting on stale signals. A six-month-old job change is just a job.
-- Mentioning website visits that the prospect doesn't know were tracked. It reads as surveillance.
-- Running every account at the same depth. Tier first.
+- Tratar qualquer rodada de investimento como sinal de compra para tudo.
+- Abrir com o próprio sinal ("Parabéns pela captação"). Use-o para escolher o ângulo e depois fale do problema deles.
+- Agir sobre sinais defasados. Uma mudança de emprego de seis meses atrás é só um emprego.
+- Mencionar visitas ao site que o prospect não sabia que eram rastreadas. Soa como vigilância.
+- Rodar todas as contas com a mesma profundidade. Primeiro o tier.

@@ -1,6 +1,6 @@
-# Platform Specs Reference
+# Referência de Specs das Plataformas
 
-Complete character limits, format requirements, and best practices for each ad platform.
+Limites completos de caracteres, requisitos de formato e boas práticas de cada plataforma de anúncios.
 
 ---
 
@@ -8,208 +8,208 @@ Complete character limits, format requirements, and best practices for each ad p
 
 ### Responsive Search Ads (RSAs)
 
-| Element | Character Limit | Required | Notes |
-|---------|----------------|----------|-------|
-| Headline | 30 chars | 3 minimum, 15 max | Any 3 may be shown together |
-| Description | 90 chars | 2 minimum, 4 max | Any 2 may be shown together |
-| Display path 1 | 15 chars | Optional | Appears after domain in URL |
-| Display path 2 | 15 chars | Optional | Appears after path 1 |
-| Final URL | No limit | Required | Landing page URL |
+| Elemento | Limite de Caracteres | Obrigatório | Observações |
+|----------|---------------------|-------------|-------------|
+| Headline | 30 caracteres | Mínimo 3, máximo 15 | Quaisquer 3 podem aparecer juntas |
+| Descrição | 90 caracteres | Mínimo 2, máximo 4 | Quaisquer 2 podem aparecer juntas |
+| Caminho de exibição 1 | 15 caracteres | Opcional | Aparece depois do domínio na URL |
+| Caminho de exibição 2 | 15 caracteres | Opcional | Aparece depois do caminho 1 |
+| URL final | Sem limite | Obrigatório | URL da landing page |
 
-**Combination rules:**
-- Google selects up to 3 headlines and 2 descriptions to show
-- Headlines appear separated by " | " or stacked
-- Any headline can appear in any position unless pinned
-- Pinning reduces Google's ability to optimize — use sparingly
+**Regras de combinação:**
+- O Google seleciona até 3 headlines e 2 descrições para exibir
+- As headlines aparecem separadas por " | " ou empilhadas
+- Qualquer headline pode aparecer em qualquer posição, a menos que esteja fixada
+- Fixar reduz a capacidade de otimização do Google: use com moderação
 
-**Pinning strategy:**
-- Pin your brand name to position 1 if brand guidelines require it
-- Pin your strongest CTA to position 2 or 3
-- Leave most headlines unpinned for machine learning
+**Estratégia de fixação:**
+- Fixe o nome da marca na posição 1 se as diretrizes da marca exigirem
+- Fixe seu CTA mais forte na posição 2 ou 3
+- Deixe a maioria das headlines sem fixação para o aprendizado de máquina
 
-**Headline mix recommendation (15 headlines):**
-- 3-4 keyword-focused (match search intent)
-- 3-4 benefit-focused (what they get)
-- 2-3 social proof (numbers, awards, customers)
-- 2-3 CTA-focused (action to take)
-- 1-2 differentiators (why you over competitors)
-- 1 brand name headline
+**Mix de headlines recomendado (15 headlines):**
+- 3-4 focadas em palavra-chave (combinam com a intenção de busca)
+- 3-4 focadas em benefício (o que a pessoa recebe)
+- 2-3 de prova social (números, prêmios, clientes)
+- 2-3 focadas em CTA (ação a tomar)
+- 1-2 diferenciais (por que você e não os concorrentes)
+- 1 headline com o nome da marca
 
-**Description mix recommendation (4 descriptions):**
-- 1 benefit + proof point
-- 1 feature + outcome
-- 1 social proof + CTA
-- 1 urgency/offer + CTA (if applicable)
+**Mix de descrições recomendado (4 descrições):**
+- 1 benefício + ponto de prova
+- 1 funcionalidade + resultado
+- 1 prova social + CTA
+- 1 urgência/oferta + CTA (se aplicável)
 
 ### Performance Max
 
-| Element | Character Limit | Notes |
-|---------|----------------|-------|
-| Headline | 30 chars (3 minimum, 15 max) | Short headlines for various placements; include at least one of 15 chars or fewer |
-| Long headline | 90 chars (1 minimum, 5 max) | Used in display, video, discover |
-| Description | 90 chars (2 minimum, 5 max) | Accompany various ad formats |
-| Business name | 25 chars | Required |
+| Elemento | Limite de Caracteres | Observações |
+|----------|---------------------|-------------|
+| Headline | 30 caracteres (mínimo 3, máximo 15) | Headlines curtas para vários posicionamentos; inclua pelo menos uma de 15 caracteres ou menos |
+| Headline longa | 90 caracteres (mínimo 1, máximo 5) | Usada em display, vídeo, discover |
+| Descrição | 90 caracteres (mínimo 2, máximo 5) | Acompanham vários formatos de anúncio |
+| Nome da empresa | 25 caracteres | Obrigatório |
 
-Minimums are what Google requires to publish an asset group without a Merchant Center feed. Google recommends more for Ad Strength: 11+ headlines, 2+ long headlines, 4+ descriptions ([Performance Max specs](https://support.google.com/google-ads/answer/17091269)).
+Os mínimos são o que o Google exige para publicar um grupo de ativos sem um feed do Merchant Center. O Google recomenda mais para a Ad Strength: 11+ headlines, 2+ headlines longas, 4+ descrições ([specs do Performance Max](https://support.google.com/google-ads/answer/17091269)).
 
-### Display Ads
+### Anúncios de Display
 
-| Element | Character Limit |
-|---------|----------------|
-| Headline | 30 chars |
-| Long headline | 90 chars |
-| Description | 90 chars |
-| Business name | 25 chars |
+| Elemento | Limite de Caracteres |
+|----------|---------------------|
+| Headline | 30 caracteres |
+| Headline longa | 90 caracteres |
+| Descrição | 90 caracteres |
+| Nome da empresa | 25 caracteres |
 
 ---
 
-## Meta Ads (Facebook & Instagram)
+## Meta Ads (Facebook e Instagram)
 
-### Single Image / Video / Carousel
+### Imagem Única / Vídeo / Carrossel
 
-| Element | Recommended | Maximum | Notes |
-|---------|-------------|---------|-------|
-| Primary text | 125 chars | 2,200 chars | Text above image; truncated after ~125 |
-| Headline | 40 chars | 255 chars | Below image; truncated after ~40 |
-| Description | 30 chars | 255 chars | Below headline; may not show |
-| URL display link | 40 chars | N/A | Optional custom display URL |
+| Elemento | Recomendado | Máximo | Observações |
+|----------|-------------|--------|-------------|
+| Texto principal | 125 caracteres | 2.200 caracteres | Texto acima da imagem; cortado depois de ~125 |
+| Headline | 40 caracteres | 255 caracteres | Abaixo da imagem; cortada depois de ~40 |
+| Descrição | 30 caracteres | 255 caracteres | Abaixo da headline; pode não aparecer |
+| Link de exibição da URL | 40 caracteres | N/A | URL de exibição personalizada opcional |
 
-**Placement-specific notes:**
-- **Feed**: All elements show; primary text most visible
-- **Stories/Reels**: Primary text overlaid; keep under 72 chars
-- **Right column**: Only headline visible; skip description
-- **Audience Network**: Varies by publisher
+**Observações por posicionamento:**
+- **Feed**: todos os elementos aparecem; o texto principal é o mais visível
+- **Stories/Reels**: texto principal sobreposto; mantenha abaixo de 72 caracteres
+- **Coluna da direita**: só a headline fica visível; dispense a descrição
+- **Audience Network**: varia conforme o publisher
 
-**Best practices:**
-- Front-load the hook in primary text (first 125 chars)
-- Use line breaks for readability in longer primary text
-- Emojis: test, but don't overuse — 1-2 per ad max
-- Questions in primary text increase engagement
-- Headline should be a clear CTA or value statement
+**Boas práticas:**
+- Coloque o gancho no início do texto principal (primeiros 125 caracteres)
+- Use quebras de linha para facilitar a leitura em textos principais mais longos
+- Emojis: teste, mas não exagere (1-2 por anúncio no máximo)
+- Perguntas no texto principal aumentam o engajamento
+- A headline deve ser um CTA claro ou uma declaração de valor
 
-### Lead Ads (Instant Form)
+### Lead Ads (Formulário Instantâneo)
 
-| Element | Limit |
-|---------|-------|
-| Greeting headline | 60 chars |
-| Greeting description | 360 chars |
-| Privacy policy text | 200 chars |
+| Elemento | Limite |
+|----------|--------|
+| Headline de saudação | 60 caracteres |
+| Descrição de saudação | 360 caracteres |
+| Texto da política de privacidade | 200 caracteres |
 
 ---
 
 ## LinkedIn Ads
 
-### Single Image Ad
+### Anúncio de Imagem Única
 
-| Element | Recommended | Maximum | Notes |
-|---------|-------------|---------|-------|
-| Intro text | 150 chars | 600 chars | Above the image; truncated after ~150 |
-| Headline | 70 chars | 200 chars | Below the image |
-| Description | 100 chars | 300 chars | Only shows on Audience Network |
+| Elemento | Recomendado | Máximo | Observações |
+|----------|-------------|--------|-------------|
+| Texto introdutório | 150 caracteres | 600 caracteres | Acima da imagem; cortado depois de ~150 |
+| Headline | 70 caracteres | 200 caracteres | Abaixo da imagem |
+| Descrição | 100 caracteres | 300 caracteres | Só aparece no Audience Network |
 
-### Carousel Ad
+### Anúncio em Carrossel
 
-| Element | Limit |
-|---------|-------|
-| Intro text | 255 chars |
-| Card headline | 45 chars |
-| Card count | 2-10 cards |
+| Elemento | Limite |
+|----------|--------|
+| Texto introdutório | 255 caracteres |
+| Headline do card | 45 caracteres |
+| Quantidade de cards | 2-10 cards |
 
-### Message Ad (InMail)
+### Anúncio de Mensagem (InMail)
 
-| Element | Limit |
-|---------|-------|
-| Subject line | 60 chars |
-| Message body | 1,500 chars |
-| CTA button | 20 chars |
+| Elemento | Limite |
+|----------|--------|
+| Linha de assunto | 60 caracteres |
+| Corpo da mensagem | 1.500 caracteres |
+| Botão de CTA | 20 caracteres |
 
-### Text Ad
+### Anúncio de Texto
 
-| Element | Limit |
-|---------|-------|
-| Headline | 25 chars |
-| Description | 75 chars |
+| Elemento | Limite |
+|----------|--------|
+| Headline | 25 caracteres |
+| Descrição | 75 caracteres |
 
-**LinkedIn-specific guidelines:**
-- Professional tone, but not boring
-- Use job-specific language the audience recognizes
-- Statistics and data points perform well
-- Avoid consumer-style hype ("Amazing!" "Incredible!")
-- First-person testimonials from peers resonate
+**Diretrizes específicas do LinkedIn:**
+- Tom profissional, mas não chato
+- Use linguagem específica do cargo que o público reconhece
+- Estatísticas e dados têm bom desempenho
+- Evite o exagero de estilo consumidor ("Incrível!" "Fantástico!")
+- Depoimentos em primeira pessoa de colegas de profissão ressoam
 
 ---
 
 ## TikTok Ads
 
-### In-Feed Ads
+### Anúncios In-Feed
 
-| Element | Recommended | Maximum | Notes |
-|---------|-------------|---------|-------|
-| Ad text | 80 chars | 100 chars | Above the video |
-| Display name | N/A | 40 chars | Brand name |
-| CTA button | Platform options | Predefined | Select from TikTok's options |
+| Elemento | Recomendado | Máximo | Observações |
+|----------|-------------|--------|-------------|
+| Texto do anúncio | 80 caracteres | 100 caracteres | Acima do vídeo |
+| Nome de exibição | N/A | 40 caracteres | Nome da marca |
+| Botão de CTA | Opções da plataforma | Predefinido | Escolha entre as opções do TikTok |
 
-### Spark Ads (Boosted Organic)
+### Spark Ads (Orgânico Impulsionado)
 
-| Element | Notes |
-|---------|-------|
-| Caption | Uses original post caption |
-| CTA button | Added by advertiser |
-| Display name | Original creator's handle |
+| Elemento | Observações |
+|----------|-------------|
+| Legenda | Usa a legenda do post original |
+| Botão de CTA | Adicionado pelo anunciante |
+| Nome de exibição | O handle do creator original |
 
-**TikTok-specific guidelines:**
-- Native content outperforms polished ads
-- First 2 seconds determine if they watch
-- Use trending sounds and formats
-- Text overlay is essential (most watch with sound off)
-- Vertical video only (9:16)
+**Diretrizes específicas do TikTok:**
+- Conteúdo nativo supera anúncios polidos
+- Os 2 primeiros segundos determinam se a pessoa assiste
+- Use sons e formatos em alta
+- Texto sobreposto é essencial (a maioria assiste sem som)
+- Apenas vídeo vertical (9:16)
 
 ---
 
 ## Twitter/X Ads
 
-### Promoted Tweets
+### Tweets Promovidos
 
-| Element | Limit | Notes |
-|---------|-------|-------|
-| Tweet text | 280 chars | Full tweet with image/video |
-| Card headline | 70 chars | Website card |
-| Card description | 200 chars | Website card |
+| Elemento | Limite | Observações |
+|----------|--------|-------------|
+| Texto do tweet | 280 caracteres | Tweet completo com imagem/vídeo |
+| Headline do card | 70 caracteres | Website card |
+| Descrição do card | 200 caracteres | Website card |
 
 ### Website Cards
 
-| Element | Limit |
-|---------|-------|
-| Headline | 70 chars |
-| Description | 200 chars |
+| Elemento | Limite |
+|----------|--------|
+| Headline | 70 caracteres |
+| Descrição | 200 caracteres |
 
-**Twitter/X-specific guidelines:**
-- Conversational, casual tone
-- Short sentences work best
-- One clear message per tweet
-- Hashtags: 1-2 max (0 is often better for ads)
-- Threads can work for consideration-stage content
-
----
-
-## Character Counting Tips
-
-- **Spaces count** as characters on all platforms
-- **Emojis** count as 1-2 characters depending on platform
-- **Special characters** (|, &, etc.) count as 1 character
-- **URLs** in body text count against limits
-- **Dynamic keyword insertion** (`{KeyWord:default}`) can exceed limits — set safe defaults
-- Always verify in the platform's ad preview before launching
+**Diretrizes específicas do Twitter/X:**
+- Tom conversacional e casual
+- Frases curtas funcionam melhor
+- Uma mensagem clara por tweet
+- Hashtags: 1-2 no máximo (0 costuma ser melhor para anúncios)
+- Threads podem funcionar para conteúdo de fase de consideração
 
 ---
 
-## Multi-Platform Creative Adaptation
+## Dicas para Contagem de Caracteres
 
-When creating for multiple platforms simultaneously, start with the most restrictive format:
+- **Espaços contam** como caracteres em todas as plataformas
+- **Emojis** contam como 1-2 caracteres, dependendo da plataforma
+- **Caracteres especiais** (|, &, etc.) contam como 1 caractere
+- **URLs** no corpo do texto contam para os limites
+- A **inserção dinâmica de palavra-chave** (`{KeyWord:default}`) pode estourar os limites: defina padrões seguros
+- Sempre confira na prévia de anúncio da plataforma antes de lançar
 
-1. **Google Search headlines** (30 chars) — forces the tightest messaging
-2. **Expand to Meta headlines** (40 chars) — add a word or two
-3. **Expand to LinkedIn intro text** (150 chars) — add context and proof
-4. **Expand to Meta primary text** (125+ chars) — full hook and value prop
+---
 
-This cascading approach ensures your core message works everywhere, then gets enriched for platforms that allow more space.
+## Adaptação de Criativos para Várias Plataformas
+
+Ao criar para várias plataformas ao mesmo tempo, comece pelo formato mais restritivo:
+
+1. **Headlines do Google Search** (30 caracteres): força a mensagem mais enxuta
+2. **Expanda para as headlines da Meta** (40 caracteres): acrescente uma ou duas palavras
+3. **Expanda para o texto introdutório do LinkedIn** (150 caracteres): acrescente contexto e prova
+4. **Expanda para o texto principal da Meta** (125+ caracteres): gancho completo e proposta de valor
+
+Essa abordagem em cascata garante que sua mensagem central funcione em todo lugar e depois seja enriquecida nas plataformas que permitem mais espaço.

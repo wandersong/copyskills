@@ -1,88 +1,88 @@
-# Healthcare: Teardown Pack
+# Saúde: Pacote de Teardown
 
-Load this pack when the target is a clinic, dental or dermatology practice, med spa, telehealth or digital health company, or a medtech or pharma brand. Growth here runs through trust, insurance, and regulation. Tracking is restricted, ad claims are policed, and the patient journey often involves a referral, a payer, or a prescriber.
+Carregue este pacote quando o alvo for uma clínica, um consultório odontológico ou dermatológico, uma clínica de estética (med spa), uma empresa de telessaúde ou saúde digital ou uma marca de medtech ou farmacêutica. O crescimento aqui passa por confiança, convênios e regulação. O rastreamento é restrito, as alegações de anúncios são fiscalizadas e a jornada do paciente muitas vezes envolve uma indicação, um pagador ou um prescritor.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Booking widgets from scheduling platforms (Zocdoc, NexHealth, Solutionreach, Jane, Healthie) and "book an appointment" as the main CTA.
-- Insurance pages ("insurances we accept"), provider bio pages with credentials, and location pages per clinic.
-- Telehealth patterns: an intake quiz before pricing, "prescribed by a licensed provider", state availability lists, and subscription pricing.
-- Pharma and medtech patterns: "Important Safety Information" blocks, "Indication" sections, HCP vs patient site splits (`/hcp`, `hcp.` subdomains found by `teardown.mjs subdomains`).
-- Consent-heavy analytics: server-side tagging, HIPAA-compliant analytics tools, and few or no ad pixels on logged-in or intake pages. `teardown.mjs detect <domain>` and `teardown.mjs stack <domain>` show this.
+- Widgets de agendamento de plataformas (Zocdoc, NexHealth, Solutionreach, Jane, Healthie) e "agende uma consulta" como CTA principal.
+- Páginas de convênios ("convênios que aceitamos"), páginas de biografia de profissionais com credenciais e páginas de unidade por clínica.
+- Padrões de telessaúde: um quiz de triagem antes dos preços, "prescrito por um profissional licenciado", listas de estados atendidos e preços por assinatura.
+- Padrões de farmacêuticas e medtech: blocos de "Important Safety Information", seções de "Indicação", separação entre sites para profissionais de saúde (HCP) e para pacientes (`/hcp`, subdomínios `hcp.` encontrados pelo `teardown.mjs subdomains`).
+- Analytics com forte controle de consentimento: tag server-side, ferramentas de analytics compatíveis com a HIPAA e poucos ou nenhum pixel de anúncios em páginas logadas ou de triagem. `teardown.mjs detect <domain>` e `teardown.mjs stack <domain>` mostram isso.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Who decides varies.** In clinics, patients choose. In specialty care, referring doctors choose. In pharma, prescribers and payers choose. Find which one the target markets to before judging its channels.
-- **Insurance and price shape demand.** Cash-pay businesses (med spas, telehealth, cosmetic dental) market like ecommerce. In-network practices grow through payer directories, referrals, and local search.
-- **Trust signals convert.** Provider credentials, reviews, before/after galleries where allowed, and condition content written or reviewed by clinicians.
-- **Tracking is constrained.** After HHS issued guidance on tracking technologies (December 2022, revised March 2024), many providers removed pixels. A federal court vacated part of that guidance in June 2024 (*AHA v. Becerra*), but HIPAA still bars sending patient information to ad platforms, and the FTC has acted against health apps for the same thing. Meta also restricts lower-funnel conversion events for many health and wellness advertisers. Missing pixels or missing purchase events may be compliance, not a lack of paid ads.
-- **Telehealth grows like DTC with a clinical gate:** paid social, influencers, quizzes, and subscriptions, limited by state licensing and prescribing rules.
+- **Quem decide varia.** Em clínicas, o paciente escolhe. Em cuidados especializados, o médico que encaminha escolhe. Em farmacêuticas, prescritores e pagadores escolhem. Descubra a quem o alvo faz marketing antes de julgar os canais dele.
+- **Convênio e preço moldam a demanda.** Negócios de pagamento particular (med spas, telessaúde, odontologia estética) fazem marketing como ecommerce. Consultórios credenciados a convênios crescem por diretórios de pagadores, indicações e busca local.
+- **Sinais de confiança convertem.** Credenciais dos profissionais, reviews, galerias de antes e depois onde permitidas e conteúdo sobre condições escrito ou revisado por clínicos.
+- **O rastreamento é restrito.** Depois que o HHS emitiu orientações sobre tecnologias de rastreamento (dezembro de 2022, revisadas em março de 2024), muitos prestadores removeram pixels. Um tribunal federal anulou parte dessa orientação em junho de 2024 (*AHA v. Becerra*), mas a HIPAA ainda proíbe enviar informações de pacientes a plataformas de anúncios, e a FTC agiu contra apps de saúde pelo mesmo motivo. A Meta também restringe eventos de conversão de fundo de funil para muitos anunciantes de saúde e bem-estar. Pixels ausentes ou eventos de compra ausentes podem ser conformidade, não falta de anúncios pagos.
+- **A telessaúde cresce como DTC com uma barreira clínica:** paid social, influenciadores, quizzes e assinaturas, limitados pelo licenciamento estadual e pelas regras de prescrição.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| Location and provider count over time | Wayback captures of location and provider directory pages | Expansion pace and acquisitions; each wave is a move in moves.csv |
-| Condition and treatment page library | `teardown.mjs site` and `sitemap-growth` | Their SEO engine; when each family launched |
-| ★ Medical reviewer bylines | Read condition pages for "medically reviewed by" and author credentials | How they build credibility for health searches |
-| Reviews per location | Official Places API or manual reads; Healthgrades, Zocdoc, Vitals profiles | Review velocity; spikes are review campaigns |
-| Payer and directory listings | Insurance pages, Zocdoc and insurer directories | Which networks they're in and where patients find them |
-| ★ Pixel removal or consent changes | `teardown.mjs stack <domain>` over time | When they changed tracking, which can explain a dip in reported paid performance |
-| Ad library presence and claims | `teardown.mjs ads` and `sc-ads`; Meta and Google libraries | Which treatments they advertise and how they phrase claims within policy |
-| Intake quiz flow | Walk the public quiz up to the point of entering health data | Segmentation, qualification, and price reveal timing |
-| State availability changes | Wayback of the "where we're available" page | Licensing expansion; each new state is a move |
-| Influencer and creator content | Search social for the brand and #ad or #sponsored | Telehealth and aesthetics creator programs |
-| Clinical trials and approvals | ClinicalTrials.gov, FDA announcements, press releases | Pipeline and launch timing for medtech and pharma |
-| ★ Provider records | The NPPES NPI Registry (public search and API) by organization name and location | Providers tied to the organization and when each was enumerated, a check on provider-count claims and new-location hiring |
-| State licensing for telehealth | State medical board license lookups for the target's clinicians | Which states they can actually serve, and when each license was issued |
-| ★ Open payments to physicians | CMS Open Payments database | Which doctors a pharma or device company pays for speaking and consulting, a proxy for prescriber marketing |
+| Número de unidades e profissionais ao longo do tempo | Capturas do Wayback das páginas de unidades e do diretório de profissionais | Ritmo de expansão e aquisições; cada onda é um movimento no moves.csv |
+| Biblioteca de páginas de condições e tratamentos | `teardown.mjs site` e `sitemap-growth` | O motor de SEO deles; quando cada família foi lançada |
+| ★ Assinaturas de revisores médicos | Leia as páginas de condições em busca de "revisado clinicamente por" e credenciais do autor | Como constroem credibilidade para buscas de saúde |
+| Reviews por unidade | API oficial do Places ou leitura manual; perfis no Healthgrades, Zocdoc, Vitals | Velocidade de reviews; picos são campanhas de reviews |
+| Listagens em pagadores e diretórios | Páginas de convênios, diretórios do Zocdoc e de operadoras | Em quais redes estão e onde os pacientes os encontram |
+| ★ Remoção de pixels ou mudanças de consentimento | `teardown.mjs stack <domain>` ao longo do tempo | Quando mudaram o rastreamento, o que pode explicar uma queda no desempenho pago reportado |
+| Presença e alegações na biblioteca de anúncios | `teardown.mjs ads` e `sc-ads`; bibliotecas da Meta e do Google | Quais tratamentos eles anunciam e como formulam as alegações dentro da política |
+| Fluxo do quiz de triagem | Percorra o quiz público até o ponto de inserir dados de saúde | Segmentação, qualificação e o timing de revelação do preço |
+| Mudanças de disponibilidade por estado | Wayback da página "onde estamos disponíveis" | Expansão de licenciamento; cada novo estado é um movimento |
+| Conteúdo de influenciadores e criadores | Busque nas redes sociais pela marca e por #ad ou #sponsored | Programas de criadores de telessaúde e estética |
+| Ensaios clínicos e aprovações | ClinicalTrials.gov, comunicados da FDA, press releases | Pipeline e timing de lançamento para medtech e farmacêuticas |
+| ★ Registros de profissionais | O NPPES NPI Registry (busca pública e API) por nome da organização e localização | Profissionais vinculados à organização e quando cada um foi cadastrado, uma conferência de alegações de número de profissionais e de contratações em novas unidades |
+| Licenciamento estadual para telessaúde | Consultas de licenças em conselhos médicos estaduais para os clínicos do alvo | Quais estados eles realmente podem atender e quando cada licença foi emitida |
+| ★ Pagamentos abertos a médicos | A base CMS Open Payments | Quais médicos uma farmacêutica ou empresa de dispositivos paga por palestras e consultoria, um indicador de marketing para prescritores |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Never book an appointment you won't keep.** A no-show costs a practice a real slot and may block a real patient. Only book if the user actually wants the care.
-- **Never enter real or fake health information.** Stop intake quizzes before the health questions, or use questions that don't require personal health data. Don't create a patient record.
-- With approval, it's fine to: read public pricing, call the front desk to ask about pricing, insurance, and availability under the user's real name, and record response speed and the scheduling flow.
-- For telehealth, walk the funnel to the checkout or medical intake and stop. Screenshot pricing, plans, and the subscription terms.
+- **Nunca agende uma consulta a que não vai comparecer.** Uma falta custa ao consultório um horário real e pode bloquear um paciente de verdade. Agende apenas se o usuário realmente quiser o atendimento.
+- **Nunca insira informações de saúde, reais ou falsas.** Interrompa os quizzes de triagem antes das perguntas de saúde ou use perguntas que não exijam dados pessoais de saúde. Não crie um prontuário de paciente.
+- Com aprovação, é aceitável: ler preços públicos, ligar para a recepção para perguntar sobre preços, convênios e disponibilidade sob o nome real do usuário e registrar a velocidade de resposta e o fluxo de agendamento.
+- Para telessaúde, percorra o funil até o checkout ou a triagem médica e pare. Tire screenshot dos preços, planos e termos da assinatura.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **HIPAA and HHS tracking guidance:** covered entities can't send protected health information to ad platforms through pixels. Copying a competitor's tracking setup can create violations. Check with counsel.
-- **FTC Health Breach Notification Rule** applies to many health apps that aren't covered by HIPAA.
-- **FDA and FTC split the work.** The FDA governs prescription drug and restricted device advertising: fair balance, Important Safety Information, and approved indications only. The FTC covers over-the-counter drugs, supplements, most devices, and health claims in general. In September 2025 the FDA began a broad enforcement push on drug ads, including social media and influencer posts, and it has warned telehealth companies against marketing compounded drugs as if they were approved products.
-- **FTC substantiation:** health claims need competent and reliable scientific evidence. Before/after claims need typical-result context.
-- **Platform policies:** Google's healthcare and medicines policy requires certification for some categories (online pharmacies, addiction services). Meta restricts targeting and personal health assertions ("Are you struggling with...").
-- **Controlled substances:** prescribing them through telehealth falls under DEA rules whose temporary flexibilities have been extended several times. Check the current status before copying a telehealth model.
-- **State rules:** medical advertising, corporate practice of medicine, and telehealth licensing vary by state. Check with counsel.
+- **HIPAA e orientações de rastreamento do HHS:** as entidades cobertas não podem enviar informações protegidas de saúde a plataformas de anúncios por meio de pixels. Copiar a configuração de rastreamento de um concorrente pode gerar violações. Consulte um advogado.
+- **A FTC Health Breach Notification Rule** se aplica a muitos apps de saúde que não são cobertos pela HIPAA.
+- **FDA e FTC dividem o trabalho.** A FDA rege a publicidade de medicamentos de prescrição e de dispositivos restritos: equilíbrio justo (fair balance), Important Safety Information e apenas indicações aprovadas. A FTC cobre medicamentos de venda livre, suplementos, a maioria dos dispositivos e as alegações de saúde em geral. Em setembro de 2025, a FDA iniciou uma ampla ofensiva de fiscalização sobre anúncios de medicamentos, incluindo posts em redes sociais e de influenciadores, e alertou empresas de telessaúde contra divulgar medicamentos manipulados como se fossem produtos aprovados.
+- **Comprovação pela FTC:** alegações de saúde precisam de evidência científica competente e confiável. Alegações de antes e depois precisam de contexto sobre o resultado típico.
+- **Políticas das plataformas:** a política de saúde e medicamentos do Google exige certificação para algumas categorias (farmácias online, serviços de dependência). A Meta restringe a segmentação e afirmações pessoais sobre saúde ("Você está lutando contra...").
+- **Substâncias controladas:** prescrevê-las por telessaúde cai nas regras da DEA, cujas flexibilidades temporárias foram prorrogadas várias vezes. Confira o status atual antes de copiar um modelo de telessaúde.
+- **Regras estaduais:** publicidade médica, a prática corporativa da medicina e o licenciamento de telessaúde variam por estado. Consulte um advogado.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Condition and treatment page library with clinician review | **content-strategy**, **programmatic-seo** |
-| Provider and location pages with schema | **schema**, **site-architecture** |
-| Review program after visits, within platform rules | **referrals** |
-| Intake quiz that segments and reveals price | **lead-magnets**, **cro** |
-| Compliant ad creative with claim substantiation | **ad-creative**, **ads** |
-| Server-side, consent-aware conversion tracking | **conversion-tracking**, **analytics** |
-| Referral relationships with referring providers, with no payment or gifts tied to referrals unless counsel clears them (Anti-Kickback Statute, Stark Law) | **co-marketing**, **sales-enablement** |
+| Biblioteca de páginas de condições e tratamentos com revisão clínica | **content-strategy**, **programmatic-seo** |
+| Páginas de profissionais e unidades com schema | **schema**, **site-architecture** |
+| Programa de reviews após as consultas, dentro das regras das plataformas | **referrals** |
+| Quiz de triagem que segmenta e revela o preço | **lead-magnets**, **cro** |
+| Criativos de anúncios em conformidade com comprovação das alegações | **ad-creative**, **ads** |
+| Rastreamento de conversões server-side e atento ao consentimento | **conversion-tracking**, **analytics** |
+| Relações de indicação com profissionais que encaminham, sem pagamento nem presentes atrelados às indicações, a menos que o jurídico libere (Anti-Kickback Statute, Stark Law) | **co-marketing**, **sales-enablement** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Cost per booked appointment:** spend divided by kept appointments, not form fills.
-- **Show rate:** share of booked appointments kept.
-- **New patient volume:** per location per month.
-- **Patient lifetime value:** visits or subscription months times margin.
-- **Referral share:** patients from referring providers vs self-referred.
-- **Intake completion rate:** for telehealth, quiz start to paid consult.
-- **Retention:** subscription churn for telehealth, recall rate for practices.
+- **Custo por consulta agendada:** gasto dividido por consultas realizadas, não por formulários preenchidos.
+- **Taxa de comparecimento:** parcela das consultas agendadas que são realizadas.
+- **Volume de novos pacientes:** por unidade por mês.
+- **Lifetime value do paciente:** visitas ou meses de assinatura vezes a margem.
+- **Parcela de indicações:** pacientes vindos de profissionais que encaminham vs. por conta própria.
+- **Taxa de conclusão da triagem:** para telessaúde, do início do quiz à consulta paga.
+- **Retenção:** churn de assinatura para telessaúde, taxa de retorno para consultórios.

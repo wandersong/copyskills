@@ -1,308 +1,308 @@
-# The 12 Programmatic SEO Playbooks
+# Os 12 Playbooks de SEO Programático
 
-Beyond mixing and matching data point permutations, these are the proven playbooks for programmatic SEO.
+Além de misturar permutações de pontos de dados, estes são os playbooks comprovados de SEO programático.
 
-## Contents
+## Conteúdo
 - 1. Templates
-- 2. Curation
-- 3. Conversions
-- 4. Comparisons
-- 5. Examples
-- 6. Locations
+- 2. Curadoria
+- 3. Conversões
+- 4. Comparações
+- 5. Exemplos
+- 6. Localizações
 - 7. Personas
-- 8. Integrations
-- 9. Glossary
-- 10. Translations
-- 11. Directory
-- 12. Profiles
-- Choosing Your Playbook (Match to Your Assets, Combine Playbooks)
+- 8. Integrações
+- 9. Glossário
+- 10. Traduções
+- 11. Diretório
+- 12. Perfis
+- Escolhendo o Seu Playbook (Combine com os Seus Ativos, Combine Playbooks)
 
 ## 1. Templates
 
-**Pattern**: "[Type] template" or "free [type] template"
-**Example searches**: "resume template", "invoice template", "pitch deck template"
+**Padrão**: "modelo de [tipo]" ou "modelo de [tipo] grátis"
+**Exemplos de buscas**: "modelo de currículo", "modelo de fatura", "modelo de pitch deck"
 
-**What it is**: Downloadable or interactive templates users can use directly.
+**O que é**: Templates para download ou interativos que os usuários podem usar diretamente.
 
-**Why it works**:
-- High intent—people need it now
-- Shareable/linkable assets
-- Natural for product-led companies
+**Por que funciona**:
+- Alta intenção — as pessoas precisam agora
+- Ativos compartilháveis/linkáveis
+- Natural para empresas product-led
 
-**Value requirements**:
-- Actually usable templates (not just previews)
-- Multiple variations per type
-- Quality comparable to paid options
-- Easy download/use flow
+**Requisitos de valor**:
+- Templates realmente utilizáveis (não só prévias)
+- Várias variações por tipo
+- Qualidade comparável às opções pagas
+- Fluxo de download/uso fácil
 
-**URL structure**: `/templates/[type]/` or `/templates/[category]/[type]/`
-
----
-
-## 2. Curation
-
-**Pattern**: "best [category]" or "top [number] [things]"
-**Example searches**: "best website builders", "top 10 crm software", "best free design tools"
-
-**What it is**: Curated lists ranking or recommending options in a category.
-
-**Why it works**:
-- Comparison shoppers searching for guidance
-- High commercial intent
-- Evergreen with updates
-
-**Value requirements**:
-- Genuine evaluation criteria
-- Real testing or expertise
-- Regular updates (date visible)
-- Not just affiliate-driven rankings
-
-**URL structure**: `/best/[category]/` or `/[category]/best/`
+**Estrutura de URL**: `/templates/[type]/` ou `/templates/[category]/[type]/`
 
 ---
 
-## 3. Conversions
+## 2. Curadoria
 
-**Pattern**: "[X] to [Y]" or "[amount] [unit] in [unit]"
-**Example searches**: "$10 USD to GBP", "100 kg to lbs", "pdf to word"
+**Padrão**: "melhores [categoria]" ou "top [número] [coisas]"
+**Exemplos de buscas**: "melhores criadores de sites", "top 10 softwares de CRM", "melhores ferramentas de design grátis"
 
-**What it is**: Tools or pages that convert between formats, units, or currencies.
+**O que é**: Listas curadas que ranqueiam ou recomendam opções em uma categoria.
 
-**Why it works**:
-- Instant utility
-- Extremely high search volume
-- Repeat usage potential
+**Por que funciona**:
+- Compradores que comparam e buscam orientação
+- Alta intenção comercial
+- Perenes, com atualizações
 
-**Value requirements**:
-- Accurate, real-time data
-- Fast, functional tool
-- Related conversions suggested
-- Mobile-friendly interface
+**Requisitos de valor**:
+- Critérios de avaliação genuínos
+- Testes reais ou expertise
+- Atualizações regulares (data visível)
+- Não apenas rankings guiados por afiliados
 
-**URL structure**: `/convert/[from]-to-[to]/` or `/[from]-to-[to]-converter/`
-
----
-
-## 4. Comparisons
-
-**Pattern**: "[X] vs [Y]" or "[X] alternative"
-**Example searches**: "webflow vs wordpress", "notion vs coda", "figma alternatives"
-
-**What it is**: Head-to-head comparisons between products, tools, or options.
-
-**Why it works**:
-- High purchase intent
-- Clear search pattern
-- Scales with number of competitors
-
-**Value requirements**:
-- Honest, balanced analysis
-- Actual feature comparison data
-- Clear recommendation by use case
-- Updated when products change
-
-**URL structure**: `/compare/[x]-vs-[y]/` or `/[x]-vs-[y]/`
-
-*See also: competitors skill for detailed frameworks*
+**Estrutura de URL**: `/best/[category]/` ou `/[category]/best/`
 
 ---
 
-## 5. Examples
+## 3. Conversões
 
-**Pattern**: "[type] examples" or "[category] inspiration"
-**Example searches**: "saas landing page examples", "email subject line examples", "portfolio website examples"
+**Padrão**: "[X] para [Y]" ou "[quantidade] [unidade] em [unidade]"
+**Exemplos de buscas**: "10 dólares em reais", "100 kg em libras", "pdf para word"
 
-**What it is**: Galleries or collections of real-world examples for inspiration.
+**O que é**: Ferramentas ou páginas que convertem entre formatos, unidades ou moedas.
 
-**Why it works**:
-- Research phase traffic
-- Highly shareable
-- Natural for design/creative tools
+**Por que funciona**:
+- Utilidade instantânea
+- Volume de busca extremamente alto
+- Potencial de uso recorrente
 
-**Value requirements**:
-- Real, high-quality examples
-- Screenshots or embeds
-- Categorization/filtering
-- Analysis of why they work
+**Requisitos de valor**:
+- Dados precisos, em tempo real
+- Ferramenta rápida e funcional
+- Conversões relacionadas sugeridas
+- Interface amigável para mobile
 
-**URL structure**: `/examples/[type]/` or `/[type]-examples/`
+**Estrutura de URL**: `/convert/[from]-to-[to]/` ou `/[from]-to-[to]-converter/`
 
 ---
 
-## 6. Locations
+## 4. Comparações
 
-**Pattern**: "[service/thing] in [location]"
-**Example searches**: "coworking spaces in san diego", "dentists in austin", "best restaurants in brooklyn"
+**Padrão**: "[X] vs [Y]" ou "alternativa ao [X]"
+**Exemplos de buscas**: "webflow vs wordpress", "notion vs coda", "alternativas ao figma"
 
-**What it is**: Location-specific pages for services, businesses, or information.
+**O que é**: Comparações frente a frente entre produtos, ferramentas ou opções.
 
-**Why it works**:
-- Local intent is massive
-- Scales with geography
-- Natural for marketplaces/directories
+**Por que funciona**:
+- Alta intenção de compra
+- Padrão de busca claro
+- Escala com o número de concorrentes
 
-**Value requirements**:
-- Actual local data (not just city name swapped)
-- Local providers/options listed
-- Location-specific insights (pricing, regulations)
-- Map integration helpful
+**Requisitos de valor**:
+- Análise honesta e equilibrada
+- Dados reais de comparação de recursos
+- Recomendação clara por caso de uso
+- Atualizada quando os produtos mudam
 
-**URL structure**: `/[service]/[city]/` or `/locations/[city]/[service]/`
+**Estrutura de URL**: `/compare/[x]-vs-[y]/` ou `/[x]-vs-[y]/`
+
+*Veja também: a skill competitors para frameworks detalhados*
+
+---
+
+## 5. Exemplos
+
+**Padrão**: "exemplos de [tipo]" ou "inspiração de [categoria]"
+**Exemplos de buscas**: "exemplos de landing page saas", "exemplos de assunto de e-mail", "exemplos de site de portfólio"
+
+**O que é**: Galerias ou coleções de exemplos reais, para inspiração.
+
+**Por que funciona**:
+- Tráfego da fase de pesquisa
+- Muito compartilháveis
+- Natural para ferramentas de design/criativas
+
+**Requisitos de valor**:
+- Exemplos reais e de alta qualidade
+- Screenshots ou embeds
+- Categorização/filtros
+- Análise de por que funcionam
+
+**Estrutura de URL**: `/examples/[type]/` ou `/[type]-examples/`
+
+---
+
+## 6. Localizações
+
+**Padrão**: "[serviço/coisa] em [local]"
+**Exemplos de buscas**: "coworking em São Paulo", "dentistas em Curitiba", "melhores restaurantes no Rio de Janeiro"
+
+**O que é**: Páginas específicas de um local para serviços, negócios ou informações.
+
+**Por que funciona**:
+- A intenção local é enorme
+- Escala com a geografia
+- Natural para marketplaces/diretórios
+
+**Requisitos de valor**:
+- Dados locais reais (não só o nome da cidade trocado)
+- Fornecedores/opções locais listados
+- Insights específicos do local (preços, regulamentações)
+- Integração com mapa ajuda
+
+**Estrutura de URL**: `/[service]/[city]/` ou `/locations/[city]/[service]/`
 
 ---
 
 ## 7. Personas
 
-**Pattern**: "[product] for [audience]" or "[solution] for [role/industry]"
-**Example searches**: "payroll software for agencies", "crm for real estate", "project management for freelancers"
+**Padrão**: "[produto] para [público]" ou "[solução] para [cargo/setor]"
+**Exemplos de buscas**: "software de folha de pagamento para agências", "crm para imobiliárias", "gestão de projetos para freelancers"
 
-**What it is**: Tailored landing pages addressing specific audience segments.
+**O que é**: Landing pages sob medida para segmentos específicos de público.
 
-**Why it works**:
-- Speaks directly to searcher's context
-- Higher conversion than generic pages
-- Scales with personas
+**Por que funciona**:
+- Fala diretamente com o contexto de quem busca
+- Converte mais que páginas genéricas
+- Escala com as personas
 
-**Value requirements**:
-- Genuine persona-specific content
-- Relevant features highlighted
-- Testimonials from that segment
-- Use cases specific to audience
+**Requisitos de valor**:
+- Conteúdo genuinamente específico para a persona
+- Recursos relevantes em destaque
+- Depoimentos desse segmento
+- Casos de uso específicos para o público
 
-**URL structure**: `/for/[persona]/` or `/solutions/[industry]/`
-
----
-
-## 8. Integrations
-
-**Pattern**: "[your product] [other product] integration" or "[product] + [product]"
-**Example searches**: "slack asana integration", "zapier airtable", "hubspot salesforce sync"
-
-**What it is**: Pages explaining how your product works with other tools.
-
-**Why it works**:
-- Captures users of other products
-- High intent (they want the solution)
-- Scales with integration ecosystem
-
-**Value requirements**:
-- Real integration details
-- Setup instructions
-- Use cases for the combination
-- Working integration (not vaporware)
-
-**URL structure**: `/integrations/[product]/` or `/connect/[product]/`
+**Estrutura de URL**: `/for/[persona]/` ou `/solutions/[industry]/`
 
 ---
 
-## 9. Glossary
+## 8. Integrações
 
-**Pattern**: "what is [term]" or "[term] definition" or "[term] meaning"
-**Example searches**: "what is pSEO", "api definition", "what does crm stand for"
+**Padrão**: "integração [seu produto] [outro produto]" ou "[produto] + [produto]"
+**Exemplos de buscas**: "integração slack asana", "zapier airtable", "sincronizar hubspot salesforce"
 
-**What it is**: Educational definitions of industry terms and concepts.
+**O que é**: Páginas que explicam como o seu produto funciona com outras ferramentas.
 
-**Why it works**:
-- Top-of-funnel awareness
-- Establishes expertise
-- Natural internal linking opportunities
+**Por que funciona**:
+- Captura usuários de outros produtos
+- Alta intenção (eles querem a solução)
+- Escala com o ecossistema de integrações
 
-**Value requirements**:
-- Clear, accurate definitions
-- Examples and context
-- Related terms linked
-- More depth than a dictionary
+**Requisitos de valor**:
+- Detalhes reais da integração
+- Instruções de configuração
+- Casos de uso da combinação
+- Integração funcionando (não vaporware)
 
-**URL structure**: `/glossary/[term]/` or `/learn/[term]/`
-
----
-
-## 10. Translations
-
-**Pattern**: Same content in multiple languages
-**Example searches**: "qué es pSEO", "was ist SEO", "マーケティングとは"
-
-**What it is**: Your content translated and localized for other language markets.
-
-**Why it works**:
-- Opens entirely new markets
-- Lower competition in many languages
-- Multiplies your content reach
-
-**Value requirements**:
-- Quality translation (not just Google Translate)
-- Cultural localization
-- hreflang tags properly implemented
-- Native speaker review
-
-**URL structure**: `/[lang]/[page]/` or `yoursite.com/es/`, `/de/`, etc.
+**Estrutura de URL**: `/integrations/[product]/` ou `/connect/[product]/`
 
 ---
 
-## 11. Directory
+## 9. Glossário
 
-**Pattern**: "[category] tools" or "[type] software" or "[category] companies"
-**Example searches**: "ai copywriting tools", "email marketing software", "crm companies"
+**Padrão**: "o que é [termo]" ou "[termo] definição" ou "[termo] significado"
+**Exemplos de buscas**: "o que é pSEO", "definição de api", "o que significa crm"
 
-**What it is**: Comprehensive directories listing options in a category.
+**O que é**: Definições educacionais de termos e conceitos do setor.
 
-**Why it works**:
-- Research phase capture
-- Link building magnet
-- Natural for aggregators/reviewers
+**Por que funciona**:
+- Conscientização de topo de funil
+- Estabelece expertise
+- Oportunidades naturais de links internos
 
-**Value requirements**:
-- Comprehensive coverage
-- Useful filtering/sorting
-- Details per listing (not just names)
-- Regular updates
+**Requisitos de valor**:
+- Definições claras e precisas
+- Exemplos e contexto
+- Termos relacionados linkados
+- Mais profundidade que um dicionário
 
-**URL structure**: `/directory/[category]/` or `/[category]-directory/`
-
----
-
-## 12. Profiles
-
-**Pattern**: "[person/company name]" or "[entity] + [attribute]"
-**Example searches**: "stripe ceo", "airbnb founding story", "elon musk companies"
-
-**What it is**: Profile pages about notable people, companies, or entities.
-
-**Why it works**:
-- Informational intent traffic
-- Builds topical authority
-- Natural for B2B, news, research
-
-**Value requirements**:
-- Accurate, sourced information
-- Regularly updated
-- Unique insights or aggregation
-- Not just Wikipedia rehash
-
-**URL structure**: `/people/[name]/` or `/companies/[name]/`
+**Estrutura de URL**: `/glossary/[term]/` ou `/learn/[term]/`
 
 ---
 
-## Choosing Your Playbook
+## 10. Traduções
 
-### Match to Your Assets
+**Padrão**: O mesmo conteúdo em vários idiomas
+**Exemplos de buscas**: "qué es pSEO", "was ist SEO", "マーケティングとは"
 
-| If you have... | Consider... |
-|----------------|-------------|
-| Proprietary data | Directory, Profiles, Curation |
-| Product with integrations | Integrations |
-| Design/creative product | Templates, Examples |
-| Multi-segment audience | Personas |
-| Local presence | Locations |
-| Tool or utility product | Conversions |
-| Content/expertise | Glossary, Curation |
-| International potential | Translations |
-| Competitor landscape | Comparisons |
+**O que é**: O seu conteúdo traduzido e localizado para outros mercados de idioma.
 
-### Combine Playbooks
+**Por que funciona**:
+- Abre mercados totalmente novos
+- Menos concorrência em muitos idiomas
+- Multiplica o alcance do seu conteúdo
 
-You can layer multiple playbooks:
-- **Locations + Personas**: "Marketing agencies for startups in Austin"
-- **Curation + Locations**: "Best coworking spaces in San Diego"
-- **Integrations + Personas**: "Slack for sales teams"
-- **Glossary + Translations**: Multi-language educational content
+**Requisitos de valor**:
+- Tradução de qualidade (não só Google Tradutor)
+- Localização cultural
+- Tags hreflang implementadas corretamente
+- Revisão por falante nativo
+
+**Estrutura de URL**: `/[lang]/[page]/` ou `yoursite.com/es/`, `/de/` etc.
+
+---
+
+## 11. Diretório
+
+**Padrão**: "ferramentas de [categoria]" ou "software de [tipo]" ou "empresas de [categoria]"
+**Exemplos de buscas**: "ferramentas de copywriting com ia", "software de e-mail marketing", "empresas de crm"
+
+**O que é**: Diretórios abrangentes que listam as opções de uma categoria.
+
+**Por que funciona**:
+- Captura na fase de pesquisa
+- Ímã de link building
+- Natural para agregadores/avaliadores
+
+**Requisitos de valor**:
+- Cobertura abrangente
+- Filtros/ordenação úteis
+- Detalhes por listagem (não só nomes)
+- Atualizações regulares
+
+**Estrutura de URL**: `/directory/[category]/` ou `/[category]-directory/`
+
+---
+
+## 12. Perfis
+
+**Padrão**: "[nome da pessoa/empresa]" ou "[entidade] + [atributo]"
+**Exemplos de buscas**: "ceo da stripe", "história de fundação do airbnb", "empresas do elon musk"
+
+**O que é**: Páginas de perfil sobre pessoas, empresas ou entidades notáveis.
+
+**Por que funciona**:
+- Tráfego de intenção informacional
+- Constrói autoridade temática
+- Natural para B2B, notícias, pesquisa
+
+**Requisitos de valor**:
+- Informações precisas e com fontes
+- Atualizadas regularmente
+- Insights únicos ou agregação
+- Não apenas uma releitura da Wikipédia
+
+**Estrutura de URL**: `/people/[name]/` ou `/companies/[name]/`
+
+---
+
+## Escolhendo o Seu Playbook
+
+### Combine com os seus ativos
+
+| Se você tem... | Considere... |
+|----------------|--------------|
+| Dados proprietários | Diretório, Perfis, Curadoria |
+| Produto com integrações | Integrações |
+| Produto de design/criativo | Templates, Exemplos |
+| Audiência com vários segmentos | Personas |
+| Presença local | Localizações |
+| Produto de ferramenta ou utilitário | Conversões |
+| Conteúdo/expertise | Glossário, Curadoria |
+| Potencial internacional | Traduções |
+| Cenário de concorrentes | Comparações |
+
+### Combine playbooks
+
+Você pode sobrepor vários playbooks:
+- **Localizações + Personas**: "Agências de marketing para startups em Austin"
+- **Curadoria + Localizações**: "Melhores coworkings em San Diego"
+- **Integrações + Personas**: "Slack para times de vendas"
+- **Glossário + Traduções**: conteúdo educacional em vários idiomas

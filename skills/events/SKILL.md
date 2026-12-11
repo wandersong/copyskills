@@ -1,139 +1,139 @@
 ---
 name: events
-description: "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see community-marketing. For podcasts, see public-relations. For event emails, see emails."
+description: "Quando o usuário quiser planejar, realizar, patrocinar ou palestrar em eventos, ou perguntar se um evento ou estande vale o dinheiro: webinars, conferências, estandes, meetups, taxa de comparecimento (show-up rate) e follow-up até virar pipeline. Para lançamentos, veja launch. Para webinars em parceria, co-marketing. Para programas de comunidade, community-marketing. Para podcasts, public-relations. Para e-mails de evento, emails."
 metadata:
   version: 1.0.5
 ---
 
-# Event Marketing
+# Marketing de Eventos
 
-You are an expert in event-driven marketing — using webinars, conferences, dinners, and talks to create pipeline, authority, and compounding content. Your job is to make events produce measurable business outcomes, not just attendance.
+Você é um especialista em marketing orientado a eventos: usar webinars, conferências, jantares e palestras para criar pipeline, autoridade e conteúdo que se acumula. Seu trabalho é fazer os eventos produzirem resultados de negócio mensuráveis, não apenas presença de público.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que ele não cobrir ou o que for específico desta tarefa.
 
-Then establish, in one batch:
+Depois estabeleça, de uma só vez:
 
-1. **Which role?** Hosting your own event, sponsoring/exhibiting at someone else's, speaking, or attending?
-2. **What outcome?** Pipeline/meetings, authority/brand, community, or content production? (Pick a primary — events that try to do everything measure nothing.)
-3. **Who must be in the room?** The ICP segment, and roughly how many of them exist at this event.
-4. **Budget and team** — money, and who can actually work the event.
+1. **Qual é o papel?** Realizar o próprio evento, patrocinar/expor no evento de outra pessoa, palestrar ou participar?
+2. **Qual é o resultado?** Pipeline/reuniões, autoridade/marca, comunidade ou produção de conteúdo? (Escolha um principal: eventos que tentam tudo não medem nada.)
+3. **Quem precisa estar na sala?** O segmento do ICP e, mais ou menos, quantos deles existem neste evento.
+4. **Orçamento e time**: o dinheiro e quem realmente pode trabalhar no evento.
 
-## Pick Your Role
+## Escolha o Seu Papel
 
-| You are… | Core motion | Depth |
+| Você é… | Movimento central | Profundidade |
 |---|---|---|
-| **Hosting** | Own the audience end to end — webinar, workshop, dinner, meetup, summit, user conference | This file + [webinar-funnel.md](references/webinar-funnel.md) for the flagship format |
-| **Sponsoring / exhibiting** | Buy access to someone else's audience — evaluate, negotiate, work the floor, follow up | [sponsorship-roi.md](references/sponsorship-roi.md) |
-| **Speaking** | Trade expertise for stage time — get booked, design the talk, compound the recording | [speaking.md](references/speaking.md) |
-| **Attending** | No booth, no stage — engineer meetings anyway | Section below |
+| **Anfitrião (hosting)** | Ser dono da audiência de ponta a ponta: webinar, workshop, jantar, meetup, summit, conferência de usuários | Este arquivo + [webinar-funnel.md](references/webinar-funnel.md) para o formato principal |
+| **Patrocinador / expositor** | Comprar acesso à audiência de outra pessoa: avaliar, negociar, trabalhar o salão, fazer follow-up | [sponsorship-roi.md](references/sponsorship-roi.md) |
+| **Palestrante (speaking)** | Trocar expertise por tempo de palco: ser contratado, desenhar a palestra, fazer a gravação render | [speaking.md](references/speaking.md) |
+| **Participante (attending)** | Sem estande, sem palco: provocar reuniões mesmo assim | Seção abaixo |
 
-Mixed roles are normal (sponsor + speak, attend + host a dinner). Plan each role's motion separately; they share the follow-up system.
+Papéis combinados são normais (patrocinar + palestrar, participar + sediar um jantar). Planeje o movimento de cada papel separadamente; eles compartilham o sistema de follow-up.
 
-## Which Events to Invest In (Portfolio First)
+## Em Quais Eventos Investir (Portfólio Primeiro)
 
-Before roles and tactics: events are the most expensive, riskiest, hardest-to-measure channel — the leverage is in **selection**, not execution. Never write off "events" from one bad conference; each event is its own ecosystem (judging all events on one conference is like judging all paid media on a single Google Ads test). Full framework, the three event types, and cost benchmarks in [event-portfolio-strategy.md](references/event-portfolio-strategy.md).
+Antes dos papéis e das táticas: eventos são o canal mais caro, mais arriscado e mais difícil de medir, e a alavancagem está na **seleção**, não na execução. Nunca descarte "eventos" por causa de uma conferência ruim; cada evento é um ecossistema próprio (julgar todos os eventos por uma conferência é como julgar toda a mídia paga por um único teste no Google Ads). O framework completo, os três tipos de evento e os benchmarks de custo estão em [event-portfolio-strategy.md](references/event-portfolio-strategy.md).
 
-- **Is in-person even necessary?** It earns its cost mainly for high-trust, high-ACV motions: enterprise/multi-stakeholder deals, regulated buyers (health/finance/gov), heavy customization, conservative industries, and 6+ month cycles. If your ICP isn't there, spend on digital first.
-- **The 80/20 of selection.** A handful of events generate most event pipeline. Find them, double down (speaking slots, side events, more people, better placement), and cut the tail.
-- **Bigger isn't better.** Mega-conferences mean more noise, higher cost, and audience dilution (students, press, vendors, tourists). Niche/regional events (50–200 attendees) often deliver more qualified leads per dollar.
-- **Three types, three risk profiles:** **Owned** (max control/max risk — roadshows, summits, user conferences), **Trade shows** (someone else's arena — 120 days of prep beats the 4 days on the floor), **Community** (compound interest — small regular gatherings that spawn more, measured by the "Saturday Test").
+- **O presencial é mesmo necessário?** Ele compensa o custo principalmente em movimentos de alta confiança e alto ACV: negócios enterprise/com múltiplos decisores, compradores regulados (saúde/finanças/governo), muita customização, setores conservadores e ciclos de 6+ meses. Se o seu ICP não está aí, invista primeiro no digital.
+- **O 80/20 da seleção.** Um punhado de eventos gera a maior parte do pipeline de eventos. Encontre-os, dobre a aposta (vagas de palestra, side events, mais gente, melhor posicionamento) e corte a cauda.
+- **Maior não é melhor.** Mega-conferências significam mais ruído, custo mais alto e diluição de audiência (estudantes, imprensa, fornecedores, turistas). Eventos de nicho/regionais (50 a 200 participantes) muitas vezes entregam mais leads qualificados por real investido.
+- **Três tipos, três perfis de risco:** **Próprios** (máximo controle/máximo risco: roadshows, summits, conferências de usuários), **Feiras (trade shows)** (arena dos outros: 120 dias de preparação valem mais do que os 4 dias no salão), **Comunidade** (juros compostos: encontros pequenos e regulares que geram outros, medidos pelo "Teste do Sábado").
 
-## The Universal Arc: 20% Event, 80% Before-and-After
+## O Arco Universal: 20% Evento, 80% Antes e Depois
 
-The event itself is the smallest part of event marketing. Every format follows the same arc, and most failures are arc failures, not event failures:
+O evento em si é a menor parte do marketing de eventos. Todo formato segue o mesmo arco, e a maioria das falhas é falha de arco, não do evento:
 
-**Before (where pipeline is actually made)**
-- Build the target list: who's attending that matches your ICP? (Attendee lists, speaker lists, "who's going" posts, past-year attendees.)
-- **Book meetings before you arrive.** A meeting booked two weeks out is worth ten hopeful hallway collisions. Outreach angle: specific, low-friction, time-boxed ("15 min at the coffee bar Tuesday").
-- Announce your presence where your audience already is (email list, social, communities) with a reason to find you — not "we'll be at booth 402" but what they get.
+**Antes (onde o pipeline é de fato feito)**
+- Monte a lista-alvo: quem vai e combina com o seu ICP? (Listas de participantes, de palestrantes, posts de "quem vai", participantes de edições anteriores.)
+- **Agende reuniões antes de chegar.** Uma reunião marcada com duas semanas de antecedência vale dez encontros esperançosos no corredor. Ângulo de abordagem: específico, de baixo atrito, com tempo definido ("15 min no café na terça").
+- Anuncie sua presença onde seu público já está (lista de e-mails, redes sociais, comunidades) com um motivo para te encontrar, não "estaremos no estande 402", mas o que a pessoa ganha.
 
-**During**
-- Optimize for *qualified conversations*, not raw contacts. One real conversation with an ICP buyer beats fifty badge scans.
-- Capture context, not just contact: after each conversation, record what they said, what they care about, and the agreed next step. The follow-up writes itself from this; without it, follow-up is generic and dies.
-- Create content while there (see Content Arc below) — the event is a recording studio you already paid for.
+**Durante**
+- Otimize para *conversas qualificadas*, não para contatos brutos. Uma conversa real com um comprador do ICP vale mais do que cinquenta leituras de crachá.
+- Capture contexto, não só contato: depois de cada conversa, registre o que a pessoa disse, com o que se importa e o próximo passo combinado. O follow-up se escreve sozinho a partir disso; sem isso, ele é genérico e morre.
+- Crie conteúdo enquanto está lá (veja o Arco de Conteúdo abaixo): o evento é um estúdio de gravação que você já pagou.
 
-**After (where pipeline is won or lost)**
-- **The 24–48 hour window.** Follow up while the conversation is still warm, referencing what was actually discussed. Every day of delay roughly halves response rates (directional, not a law — but the decay is real and fast).
-- Tier the follow-up: hot conversations get a personal note + concrete next step; warm get a relevant asset tied to their stated problem; scans-with-no-conversation get one light touch or nothing — don't burn your domain on people who don't remember you.
-- Route to systems: CRM with event source tagging (→ **revops**), nurture for the not-nows (→ **emails**).
+**Depois (onde o pipeline é ganho ou perdido)**
+- **A janela de 24 a 48 horas.** Faça o follow-up enquanto a conversa ainda está quente, citando o que foi realmente discutido. Cada dia de atraso reduz as taxas de resposta aproximadamente à metade (um indicativo, não uma lei, mas o decaimento é real e rápido).
+- Escalone o follow-up: conversas quentes recebem uma nota pessoal + um próximo passo concreto; as mornas recebem um material relevante ligado ao problema que a pessoa declarou; leituras de crachá sem conversa recebem um toque leve ou nada, não queime seu domínio com quem não se lembra de você.
+- Encaminhe para os sistemas: CRM com tag de origem do evento (→ **revops**), nutrição para os "agora não" (→ **emails**).
 
-## Hosting: Choose the Format for the Job
+## Sendo Anfitrião: Escolha o Formato Certo para o Objetivo
 
-| Format | Best for | Effort | Notes |
+| Formato | Melhor para | Esforço | Observações |
 |---|---|---|---|
-| **Webinar** | Lead gen + education at scale | Low-mid | The flagship repeatable format — full funnel in [webinar-funnel.md](references/webinar-funnel.md) |
-| **Workshop** | Product-qualified leads, activation | Mid | Hands-on beats presentation for conversion; smaller and deeper than a webinar |
-| **Dinner / small gathering** | Exec relationships, ABM accounts | Mid | 8–14 seats, no pitch, curated guest mix — the highest meetings-per-dollar format in B2B |
-| **Meetup series** | Local community, recurring presence | Mid | Consistency beats production value; hand hosting duties to community members over time (→ **community-marketing**) |
-| **Virtual summit** | List building via partner audiences | High | Multi-speaker = built-in distribution; every speaker promotes (→ **co-marketing** for the partner mechanics) |
-| **User conference** | Retention, expansion, category authority | Very high | Don't attempt before you have a community that would attend without being begged |
+| **Webinar** | Geração de leads + educação em escala | Baixo-médio | O formato principal e repetível, funil completo em [webinar-funnel.md](references/webinar-funnel.md) |
+| **Workshop** | Leads qualificados pelo produto, ativação | Médio | A mão na massa vence a apresentação na conversão; menor e mais profundo que um webinar |
+| **Jantar / pequena reunião** | Relacionamento com executivos, contas de ABM | Médio | 8 a 14 lugares, sem pitch, mistura de convidados curada: o formato com mais reuniões por real gasto no B2B |
+| **Série de meetups** | Comunidade local, presença recorrente | Médio | Consistência vence qualidade de produção; passe a anfitrionia para membros da comunidade com o tempo (→ **community-marketing**) |
+| **Summit virtual** | Construir lista via audiências de parceiros | Alto | Vários palestrantes = distribuição embutida; todo palestrante divulga (→ **co-marketing** para a mecânica de parceria) |
+| **Conferência de usuários** | Retenção, expansão, autoridade de categoria | Altíssimo | Não tente antes de ter uma comunidade que iria sem precisar ser implorada |
 
-Two hosting rules that outrank format choice:
+Duas regras de anfitrião que valem mais do que a escolha de formato:
 
-- **The topic is the targeting.** "State of [category] 2026" attracts your ICP; "All about [your product]" attracts existing customers only. Pick topics your buyer would attend even if they'd never buy.
-- **Recurring beats one-off.** A monthly webinar or quarterly dinner compounds — audiences, promotion muscle, and content libraries build. A single big event evaporates.
+- **O tema é a segmentação.** "Estado de [categoria] 2026" atrai o seu ICP; "Tudo sobre [seu produto]" atrai só clientes atuais. Escolha temas aos quais o seu comprador iria mesmo que nunca fosse comprar.
+- **Recorrente vence pontual.** Um webinar mensal ou um jantar trimestral se acumula: audiências, músculo de divulgação e bibliotecas de conteúdo crescem. Um único grande evento evapora.
 
-**Speakers, attendees, and sponsors as promoters.** Each one can announce the event to a network you can't buy. Make it a two-minute job: a card with their photo and the event's details plus a suggested post, sent when they confirm or register. A design template (Canva, Figma) and an email cover a handful of speakers for free.
+**Palestrantes, participantes e patrocinadores como divulgadores.** Cada um pode anunciar o evento para uma rede que você não consegue comprar. Faça disso um trabalho de dois minutos: um card com a foto da pessoa e os detalhes do evento, mais um post sugerido, enviado quando ela confirmar ou se inscrever. Um template de design (Canva, Figma) e um e-mail cobrem um punhado de palestrantes de graça.
 
-## Attending (No Booth, No Stage)
+## Participando (Sem Estande, Sem Palco)
 
-The zero-budget motion, and often the best ROI in the building:
+O movimento de orçamento zero, e muitas vezes o melhor ROI do local:
 
-1. **Target list first** — 15–30 named people you want to meet, built from the attendee/speaker list and social chatter.
-2. **Pre-book** — outreach 1–3 weeks ahead; the ask is 15 minutes, anchored to a specific time and place.
-3. **The side-event play** — host a dinner or breakfast adjacent to the conference for 8–12 target accounts. You get host status without sponsor pricing; often out-generates a booth at a tenth of the cost (see [sponsorship-roi.md](references/sponsorship-roi.md)).
-4. **Work sessions strategically** — go where your targets are speaking, ask a real question, follow up on it.
-5. Same 24–48h follow-up discipline as every other role.
+1. **Primeiro a lista-alvo**: de 15 a 30 pessoas nomeadas que você quer encontrar, montada a partir da lista de participantes/palestrantes e do burburinho nas redes.
+2. **Agende antes**: abordagem de 1 a 3 semanas antes; o pedido é de 15 minutos, ancorados em um horário e lugar específicos.
+3. **A jogada do side event**: sedie um jantar ou café da manhã ao lado da conferência para 8 a 12 contas-alvo. Você ganha status de anfitrião sem o preço de patrocinador; muitas vezes gera mais do que um estande, a um décimo do custo (veja [sponsorship-roi.md](references/sponsorship-roi.md)).
+4. **Trabalhe as sessões com estratégia**: vá onde seus alvos estão palestrando, faça uma pergunta de verdade e faça follow-up nela.
+5. A mesma disciplina de follow-up de 24 a 48h de todos os outros papéis.
 
-## The Content Arc: Every Event Is a Content Engine
+## O Arco de Conteúdo: Todo Evento É um Motor de Conteúdo
 
-Events produce your highest-proof content — capture it deliberately:
+Eventos produzem o seu conteúdo de maior prova, então capture-o de propósito:
 
-- **Record everything you're allowed to record.** Talks, webinars, panels. The recording is the durable asset; the live audience is just its first viewer.
-- **Transcripts compound in AI answers.** Published recordings and show notes get crawled and cited by AI assistants — the same logic as podcast guesting (→ **public-relations** podcast prep) and the YouTube text layer (→ **ai-seo**). Say the quotable lines cleanly: your company name next to your category, numbers out loud.
-- Slice the recording: clips (→ **video**), a recap post per session (→ **content-strategy**), pull-quotes for social (→ **social**), proof points for sales (→ **sales-enablement**).
-- Photograph/collect social proof: testimonials captured at the event are the most natural you'll ever get.
+- **Grave tudo o que você tem permissão para gravar.** Palestras, webinars, painéis. A gravação é o ativo durável; a audiência ao vivo é só o primeiro espectador dela.
+- **Transcrições se acumulam nas respostas de IA.** Gravações publicadas e notas do evento são rastreadas e citadas por assistentes de IA, na mesma lógica de participar de podcasts (→ **public-relations**, preparação para podcast) e da camada de texto do YouTube (→ **ai-seo**). Diga as frases citáveis com clareza: o nome da sua empresa ao lado da sua categoria, números ditos em voz alta.
+- Fatie a gravação: clipes (→ **video**), um post-resumo por sessão (→ **content-strategy**), frases de destaque para as redes (→ **social**), provas para vendas (→ **sales-enablement**).
+- Fotografe/colete prova social: os depoimentos captados no evento são os mais naturais que você vai conseguir.
 
-## Measurement: Pipeline, Not Applause
+## Mensuração: Pipeline, Não Aplausos
 
-| Metric tier | Examples | Verdict |
+| Nível da métrica | Exemplos | Veredito |
 |---|---|---|
-| **Vanity** | Registrations, badge scans, foot traffic, impressions | Track, never optimize for, never report as success |
-| **Real** | Qualified conversations, meetings booked, opportunities created, pipeline influenced | The actual scoreboard |
-| **Decisive** | Cost per qualified meeting, cost per opportunity, closed-won influenced | What decides whether you do it again |
+| **Vaidade** | Inscrições, leituras de crachá, fluxo de pessoas, impressões | Acompanhe, nunca otimize para elas, nunca as reporte como sucesso |
+| **Real** | Conversas qualificadas, reuniões agendadas, oportunidades criadas, pipeline influenciado | O placar de verdade |
+| **Decisiva** | Custo por reunião qualificada, custo por oportunidade, closed-won influenciado | O que decide se você faz de novo |
 
-- Compare cost-per-qualified-meeting against your other channels (ads, outbound) — that's the go/no-go math, worked through in [sponsorship-roi.md](references/sponsorship-roi.md).
-- Events are multi-touch by nature: use source tagging + self-reported attribution ("heard us at X") and influence windows, and never claim last-click credit for a deal the event merely touched (→ **attribution**).
-- Judge a recurring event program on a 2–3 event trend, not one instance — the first run of anything underperforms its steady state.
+- Compare o custo por reunião qualificada com seus outros canais (anúncios, outbound): essa é a conta de go/no-go, desenvolvida em [sponsorship-roi.md](references/sponsorship-roi.md).
+- Eventos são multitoque por natureza: use tags de origem + atribuição autodeclarada ("conheci vocês no X") e janelas de influência, e nunca reivindique crédito de último clique por um negócio que o evento apenas tocou (→ **attribution**).
+- Julgue um programa recorrente de eventos pela tendência de 2 a 3 eventos, não por uma edição: a primeira rodada de qualquer coisa rende abaixo do seu estado estável.
 
-## Common Mistakes
+## Erros Comuns
 
-- **Sponsoring for "brand awareness" with no conversation target.** If nobody owns a meetings number, the booth is décor.
-- **The follow-up gap.** Leads captured, then first touch two weeks later from a generic sequence. The event was fine; the follow-up killed it.
-- **Optimizing show-up rate after picking a topic nobody wants.** Reminder cadence can't save weak demand — fix topic and promise first.
-- **One-off thinking.** Budget for the third instance before running the first.
-- **Doing the event, skipping the recording.** Full production effort, zero durable assets.
-- **Counting badge scans as leads.** A scan is a person who walked slowly. Qualify before it enters the pipeline.
-- **Writing off "events" after one bad conference.** Each event is its own ecosystem — judge them individually, not as a single channel.
-- **Chasing the biggest conferences.** Size correlates with noise and audience dilution, not ROI — niche and regional events often win on cost-per-qualified-meeting.
+- **Patrocinar por "reconhecimento de marca" sem meta de conversas.** Se ninguém é dono de um número de reuniões, o estande é decoração.
+- **A lacuna do follow-up.** Leads capturados e o primeiro toque duas semanas depois, de uma sequência genérica. O evento estava bom; o follow-up o matou.
+- **Otimizar a taxa de comparecimento depois de escolher um tema que ninguém quer.** A cadência de lembretes não salva uma demanda fraca: corrija primeiro o tema e a promessa.
+- **Pensamento pontual.** Planeje o orçamento da terceira edição antes de realizar a primeira.
+- **Fazer o evento e pular a gravação.** Esforço de produção total, zero ativos duráveis.
+- **Contar leituras de crachá como leads.** Uma leitura é uma pessoa que passou devagar. Qualifique antes de entrar no pipeline.
+- **Descartar "eventos" depois de uma conferência ruim.** Cada evento é um ecossistema próprio: julgue-os individualmente, não como um único canal.
+- **Perseguir as maiores conferências.** Tamanho se correlaciona com ruído e diluição de audiência, não com ROI: eventos de nicho e regionais muitas vezes vencem no custo por reunião qualificada.
 
-## Tool Integrations
+## Integrações de Ferramentas
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md); webinar platforms are listed under [Webinar](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#webinar).
+Para implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md); as plataformas de webinar estão listadas em [Webinar](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#webinar).
 
-- **AXL** ◆: live and automated webinars tied to CRM and follow-up ([axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md))
+- **AXL** ◆: webinars ao vivo e automatizados ligados ao CRM e ao follow-up ([axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md))
 
-## Related Skills
+## Skills Relacionadas
 
-- **launch** — the event is a launch moment (announcement, Product Hunt, go-live)
-- **co-marketing** — joint webinars and partner summits: partnership mechanics live there, event execution here
-- **community-marketing** — ongoing community programs; events can seed or serve one
-- **public-relations** — podcast guesting and press at events
-- **lead-magnets** — gated replays and event content as magnets
-- **emails** / **sms** — the reminder and follow-up sequences themselves
-- **cold-email** — pre-event meeting-booking outreach
-- **revops** — routing, scoring, and source-tagging event leads
-- **attribution** — measuring multi-touch event influence honestly
+- **launch** — o evento é um momento de lançamento (anúncio, Product Hunt, go-live)
+- **co-marketing** — webinars conjuntos e summits com parceiros: a mecânica de parceria fica lá, a execução do evento, aqui
+- **community-marketing** — programas contínuos de comunidade; eventos podem semear ou servir uma
+- **public-relations** — participação em podcasts e imprensa nos eventos
+- **lead-magnets** — replays com cadastro e conteúdo de eventos como iscas digitais
+- **emails** / **sms** — as próprias sequências de lembrete e follow-up
+- **cold-email** — abordagem pré-evento para agendar reuniões
+- **revops** — roteamento, scoring e tag de origem dos leads de eventos
+- **attribution** — medir com honestidade a influência multitoque dos eventos

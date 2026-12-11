@@ -1,85 +1,85 @@
-# Landscape Mode
+# Modo Landscape
 
-Compare three to five competitors side by side before tearing any one of them down. A single teardown shows what one company did. A landscape shows what the whole category does, which plays are table stakes, which are one company's bet, and where nobody is playing.
+Compare de três a cinco concorrentes lado a lado antes de fazer o teardown de qualquer um deles. Um único teardown mostra o que uma empresa fez. Um landscape mostra o que a categoria inteira faz, quais plays são o mínimo esperado, quais são a aposta de uma só empresa e onde ninguém está jogando.
 
-## Contents
-- When to run it
-- Run the comparison
-- Read the matrix
-- Add the paid and hand-read columns
-- Pick who to tear down
-- The landscape deliverable
+## Conteúdo
+- Quando rodar
+- Rodar a comparação
+- Ler a matriz
+- Adicionar as colunas pagas e de leitura manual
+- Escolher quem estudar
+- A entrega do landscape
 
 ---
 
-## When to Run It
+## Quando Rodar
 
-- The user names several competitors, or asks "what is everyone in my category doing?"
-- Before a full teardown, to pick the company most worth studying.
-- When the user has no clear lead competitor and needs to see the field first.
+- O usuário cita vários concorrentes ou pergunta "o que todo mundo na minha categoria está fazendo?"
+- Antes de um teardown completo, para escolher a empresa que mais vale a pena estudar.
+- Quando o usuário não tem um concorrente principal claro e precisa ver o campo primeiro.
 
-Use three to five competitors. Fewer than three gives no pattern; more than six becomes noise.
+Use de três a cinco concorrentes. Menos de três não forma padrão; mais de seis vira ruído.
 
-## Run the Comparison
+## Rodar a Comparação
 
 ```bash
 node <skill-dir>/scripts/teardown.mjs compare a.com b.com c.com --you yours.com --out teardowns/landscape/matrix.csv
 ```
 
-For each domain, `compare` reads, all for free:
+Para cada domínio, o `compare` lê, tudo gratuitamente:
 
-- **Homepage scripts:** ad pixels, analytics, testing, referral, and lifecycle tools (from `stack`'s signatures, current homepage only)
-- **DNS:** marketing email platforms, ad and social account verifications, and the platforms behind marketing subdomains
-- **Sitemap:** page families with 10 or more pages (templates, integrations, compare, customers, a localized site)
-- **Hiring:** the marketing channels on a public Greenhouse, Lever, or Ashby board (from `jobs`)
+- **Scripts da home:** pixels de anúncios, analytics, testes, indicação e ferramentas de ciclo de vida (das assinaturas do `stack`, apenas a home atual)
+- **DNS:** plataformas de e-mail marketing, verificações de contas de anúncios e redes sociais e as plataformas por trás de subdomínios de marketing
+- **Sitemap:** famílias de páginas com 10 ou mais páginas (templates, integrações, comparações, clientes, um site localizado)
+- **Contratação:** os canais de marketing em um quadro público do Greenhouse, Lever ou Ashby (do `jobs`)
 
-It returns:
+Ele devolve:
 
-| Field | Meaning |
+| Campo | Significado |
 |---|---|
-| `everyone` | Signals every competitor shows. Table stakes in this category |
-| `most` | Signals at least half of them show |
-| `only_one` | Signals one company shows and the rest don't. Each is a bet, worth checking in a full teardown |
-| `you_missing` | Signals at least half of them show and the user doesn't (needs `--you`) |
-| `you_unchecked` | Gaps in a source that couldn't be read for the user's site (homepage, sitemap, or job board). Unknown, not missing: check by hand |
-| `you_only` | Signals the user shows and no competitor does |
-| `profiles` | Per company: headline, likely industry, sitemap size, top page families, open roles by function |
+| `everyone` | Sinais que todo concorrente apresenta. O mínimo esperado nesta categoria |
+| `most` | Sinais que pelo menos metade deles apresenta |
+| `only_one` | Sinais que uma empresa apresenta e as demais não. Cada um é uma aposta, que vale verificar em um teardown completo |
+| `you_missing` | Sinais que pelo menos metade deles apresenta e o usuário não (precisa de `--you`) |
+| `you_unchecked` | Lacunas em uma fonte que não pôde ser lida para o site do usuário (home, sitemap ou quadro de vagas). Desconhecido, não ausente: verifique manualmente |
+| `you_only` | Sinais que o usuário apresenta e nenhum concorrente apresenta |
+| `profiles` | Por empresa: headline, provável setor, tamanho do sitemap, principais famílias de páginas, vagas abertas por função |
 
-The CSV is the full matrix: one row per signal, one column per domain.
+O CSV é a matriz completa: uma linha por sinal, uma coluna por domínio.
 
-## Read the Matrix
+## Ler a Matriz
 
-- **Table stakes the user lacks** are the first gaps to close, but only when they make sense for the user's stage. Every competitor running a Meta pixel says the channel is normal here, not that the user should start tomorrow.
-- **One company's bet** is the most interesting row. Check whether that company is growing faster than the rest (same-vendor traffic estimates, or `adoption` for developer tools). A bet plus faster growth is the teardown to run first.
-- **Nobody does it** is an open lane or a dead end. A missing page family might be untapped search demand, or it might have been tried and dropped. Check `sitemap-growth` or Wayback for a family that once existed and was removed, and check search volume, before calling it an opportunity.
-- **Hiring rows lead the rest.** A competitor hiring for SEO or partnerships today will show those page families or programs in three to six months.
-- **Signals are Observed; strategy is Inferred.** "Has a Meta pixel" is Observed. "Runs Meta ads" needs the ad library. "Meta ads drive their growth" needs a full teardown.
+- **O mínimo esperado que o usuário não tem** são os primeiros gaps a fechar, mas só quando fazem sentido para o estágio do usuário. Todo concorrente rodando um pixel da Meta diz que o canal é normal aqui, não que o usuário deva começar amanhã.
+- **A aposta de uma única empresa** é a linha mais interessante. Verifique se essa empresa está crescendo mais rápido que as outras (estimativas de tráfego do mesmo fornecedor, ou `adoption` para ferramentas de desenvolvedor). Uma aposta mais crescimento mais rápido é o teardown a rodar primeiro.
+- **Ninguém faz** é uma faixa livre ou um beco sem saída. Uma família de páginas ausente pode ser demanda de busca inexplorada, ou pode ter sido tentada e abandonada. Verifique o `sitemap-growth` ou o Wayback em busca de uma família que existiu e foi removida e confira o volume de busca antes de chamá-la de oportunidade.
+- **As linhas de contratação antecipam o resto.** Um concorrente contratando para SEO ou parcerias hoje mostrará essas famílias de páginas ou programas daqui a três a seis meses.
+- **Sinais são Observados; estratégia é Inferida.** "Tem um pixel da Meta" é Observado. "Roda anúncios na Meta" exige a biblioteca de anúncios. "Os anúncios da Meta impulsionam o crescimento deles" exige um teardown completo.
 
-## Add the Paid and Hand-Read Columns
+## Adicionar as Colunas Pagas e de Leitura Manual
 
-`compare` covers what's free and fast. Add these columns by hand or with the user's tools, labeled with source and date:
+O `compare` cobre o que é gratuito e rápido. Adicione estas colunas manualmente ou com as ferramentas do usuário, rotuladas com fonte e data:
 
-| Column | Source |
+| Coluna | Fonte |
 |---|---|
-| Traffic estimate and 12-month trend | One vendor for every company (DataForSEO, Semrush, Ahrefs, or Similarweb) |
-| Non-brand share and top page family by traffic | The same SEO tool |
-| Active ads per network | `sc-ads` or the ad library links from `ads` |
-| AI answer share of voice | The prompt tracker from stage 2, same prompt set for all |
-| Pricing: entry price, free plan, trial | Each pricing page, on the same date |
-| Review count and rating | `reviews` for app stores; G2, Capterra, or Trustpilot by hand |
-| Positioning | The `headline` from each profile, side by side |
+| Estimativa de tráfego e tendência de 12 meses | Um único fornecedor para todas as empresas (DataForSEO, Semrush, Ahrefs ou Similarweb) |
+| Parcela não marca e principal família de páginas por tráfego | A mesma ferramenta de SEO |
+| Anúncios ativos por rede | `sc-ads` ou os links das bibliotecas de anúncios do `ads` |
+| Share of voice em respostas de IA | O rastreador de prompts da etapa 2, o mesmo conjunto de prompts para todas |
+| Preços: preço de entrada, plano gratuito, trial | Cada página de preços, na mesma data |
+| Quantidade de reviews e nota | `reviews` para lojas de apps; G2, Capterra ou Trustpilot manualmente |
+| Posicionamento | O `headline` de cada perfil, lado a lado |
 
-## Pick Who to Tear Down
+## Escolher Quem Estudar
 
-Rank the competitors by: growth rate (same vendor), the number of `only_one` bets they hold, and closeness to the user's buyer. Recommend one company for a full teardown and say why in one line.
+Ranqueie os concorrentes por: taxa de crescimento (mesmo fornecedor), número de apostas `only_one` que possuem e proximidade com o comprador do usuário. Recomende uma empresa para um teardown completo e diga por que em uma linha.
 
-## The Landscape Deliverable
+## A Entrega do Landscape
 
 `teardowns/landscape/landscape.md`:
 
-1. **The field:** one line per company with headline, traffic trend, and open roles
-2. **Table stakes:** what everyone does, and which of these the user lacks
-3. **Bets:** each company's unique signals, with whether that company is growing faster
-4. **Open lanes:** what nobody does, each checked against search demand and Wayback
-5. **Where each one is weak:** the top complaint or gap per company (see [weak-spots.md](weak-spots.md))
-6. **Recommendation:** the company to tear down first, and the one gap to close this month, with the skill that runs it
+1. **O campo:** uma linha por empresa com headline, tendência de tráfego e vagas abertas
+2. **O mínimo esperado:** o que todos fazem e quais desses itens o usuário não tem
+3. **Apostas:** os sinais exclusivos de cada empresa, com a indicação de se essa empresa está crescendo mais rápido
+4. **Faixas livres:** o que ninguém faz, cada uma verificada contra a demanda de busca e o Wayback
+5. **Onde cada um é fraco:** a principal reclamação ou lacuna por empresa (veja [weak-spots.md](weak-spots.md))
+6. **Recomendação:** a empresa a estudar primeiro e o gap a fechar neste mês, com a skill que o executa

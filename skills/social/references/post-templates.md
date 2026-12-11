@@ -1,179 +1,179 @@
-# Post Format Templates
+# Templates de Formato de Post
 
-Ready-to-use templates for different platforms and content types.
+Templates prontos para usar em diferentes plataformas e tipos de conteúdo.
 
-## Contents
-- LinkedIn Post Templates (The Story Post, The Contrarian Take, The List Post, The How-To)
-- Twitter/X Thread Templates (The Tutorial Thread, The Story Thread, The Breakdown Thread)
-- Instagram Templates (The Carousel Hook, The Reel Script)
-- Hook Formulas (Curiosity Hooks, Story Hooks, Value Hooks, Contrarian Hooks, Social Proof Hooks)
+## Conteúdo
+- Templates de Post para LinkedIn (O Post de História, A Opinião Contrária, O Post de Lista, O Passo a Passo)
+- Templates de Thread para Twitter/X (A Thread Tutorial, A Thread de História, A Thread de Análise)
+- Templates para Instagram (O Hook de Carrossel, O Roteiro de Reel)
+- Fórmulas de Hook (Hooks de Curiosidade, Hooks de História, Hooks de Valor, Hooks Contrários, Hooks de Prova Social)
 
-## LinkedIn Post Templates
+## Templates de Post para LinkedIn
 
-### The Story Post
+### O Post de História
 ```
-[Hook: Unexpected outcome or lesson]
+[Hook: resultado ou lição inesperados]
 
-[Set the scene: When/where this happened]
+[Monte a cena: quando/onde isso aconteceu]
 
-[The challenge you faced]
+[O desafio que você enfrentou]
 
-[What you tried / what happened]
+[O que você tentou / o que aconteceu]
 
-[The turning point]
+[A virada]
 
-[The result]
+[O resultado]
 
-[The lesson for readers]
+[A lição para os leitores]
 
-[Question to prompt engagement]
-```
-
-### The Contrarian Take
-```
-[Unpopular opinion stated boldly]
-
-[What you saw that changed your mind, with a number]
-
-[Reason 1]
-[Reason 2]
-[Reason 3]
-
-[What you recommend instead]
-
-[Invite discussion: "Am I wrong?"]
+[Pergunta para estimular o engajamento]
 ```
 
-### The List Post
+### A Opinião Contrária
 ```
-[X things I learned about [topic] after [credibility builder]:
+[Opinião impopular declarada com ousadia]
 
-1. [Point]: [Brief explanation]
+[O que você viu que mudou a sua cabeça, com um número]
 
-2. [Point]: [Brief explanation]
+[Motivo 1]
+[Motivo 2]
+[Motivo 3]
 
-3. [Point]: [Brief explanation]
+[O que você recomenda no lugar]
 
-[Wrap-up insight]
-
-Which resonates most with you?
-```
-
-### The How-To
-```
-How to [achieve outcome] in [timeframe]:
-
-Step 1: [Action]
-↳ [Why this matters]
-
-Step 2: [Action]
-↳ [Key detail]
-
-Step 3: [Action]
-↳ [Common mistake to avoid]
-
-[Result you can expect]
-
-[CTA or question]
+[Convide à discussão: "Estou errado?"]
 ```
 
----
-
-## Twitter/X Thread Templates
-
-### The Tutorial Thread
+### O Post de Lista
 ```
-Tweet 1: [Hook + promise of value]
+[X coisas que aprendi sobre [tema] depois de [construtor de credibilidade]:
 
-"Here's exactly how to [outcome] (step-by-step):"
+1. [Ponto]: [Explicação breve]
 
-Tweet 2-7: [One step per tweet with details]
+2. [Ponto]: [Explicação breve]
 
-Final tweet: [Summary + CTA]
+3. [Ponto]: [Explicação breve]
 
-"If this was helpful, follow me for more on [topic]"
+[Insight de fechamento]
+
+Qual delas mais ressoa com você?
 ```
 
-### The Story Thread
+### O Passo a Passo
 ```
-Tweet 1: [Intriguing hook]
+Como [alcançar o resultado] em [prazo]:
 
-"[Time] ago, [unexpected thing happened]. Here's the full story:"
+Passo 1: [Ação]
+↳ [Por que isso importa]
 
-Tweet 2-6: [Story beats, building tension]
+Passo 2: [Ação]
+↳ [Detalhe-chave]
 
-Tweet 7: [Resolution and lesson]
+Passo 3: [Ação]
+↳ [Erro comum a evitar]
 
-Final tweet: [Takeaway + engagement ask]
-```
+[Resultado que você pode esperar]
 
-### The Breakdown Thread
-```
-Tweet 1: [Company/person] just [did thing].
-
-[One-line takeaway: what they did and the result, with a number]
-
-Tweet 2-6: [Analysis points]
-
-Tweet 7: [Your key takeaway]
-
-"[Related insight + follow CTA]"
+[CTA ou pergunta]
 ```
 
 ---
 
-## Instagram Templates
+## Templates de Thread para Twitter/X
 
-### The Carousel Hook
+### A Thread Tutorial
 ```
-[Slide 1: Bold statement or question]
-[Slides 2-9: One point per slide, visual + text]
-[Slide 10: Summary + CTA]
+Tweet 1: [Hook + promessa de valor]
 
-Caption: [Expand on the topic, add context, include CTA]
+"Veja exatamente como [resultado] (passo a passo):"
+
+Tweets 2-7: [Um passo por tweet, com detalhes]
+
+Último tweet: [Resumo + CTA]
+
+"Se foi útil, me siga para ver mais sobre [tema]"
 ```
 
-This is the generic shape. For five full slide-by-slide narrative architectures (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough) with selection guidance and per-slide copy slots, see [carousel-frameworks.md](carousel-frameworks.md).
-
-### The Reel Script
+### A Thread de História
 ```
-Hook (0-2 sec): [Pattern interrupt or bold claim]
-Setup (2-5 sec): [Context for the tip]
-Value (5-25 sec): [The actual advice/content]
-CTA (25-30 sec): [Follow, comment, share, link]
+Tweet 1: [Hook intrigante]
+
+"[Tempo] atrás, [algo inesperado aconteceu]. Aqui está a história completa:"
+
+Tweets 2-6: [Momentos da história, construindo tensão]
+
+Tweet 7: [Resolução e lição]
+
+Último tweet: [Aprendizado + pedido de engajamento]
+```
+
+### A Thread de Análise
+```
+Tweet 1: [Empresa/pessoa] acabou de [fazer algo].
+
+[Aprendizado em uma linha: o que fizeram e o resultado, com um número]
+
+Tweets 2-6: [Pontos de análise]
+
+Tweet 7: [O seu principal aprendizado]
+
+"[Insight relacionado + CTA para seguir]"
 ```
 
 ---
 
-## Hook Formulas
+## Templates para Instagram
 
-The first line determines whether anyone reads the rest.
+### O Hook de Carrossel
+```
+[Slide 1: afirmação ousada ou pergunta]
+[Slides 2-9: um ponto por slide, visual + texto]
+[Slide 10: resumo + CTA]
 
-### Curiosity Hooks
-- "I was wrong about [common belief]."
-- "[Outcome] usually comes down to [specific, surprising cause]."
-- "[Impressive result] in [surprisingly short time]."
-- "Nobody talks about [insider knowledge]."
+Legenda: [Aprofunde o tema, acrescente contexto, inclua um CTA]
+```
 
-### Story Hooks
-- "Last week, [unexpected thing] happened."
-- "I almost [big mistake/failure]."
-- "3 years ago, I [past state]. Today, [current state]."
-- "[Person] told me something I'll never forget."
+Esta é a forma genérica. Para cinco arquiteturas narrativas completas, slide a slide (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough), com orientação de escolha e espaços de copy por slide, veja [carousel-frameworks.md](carousel-frameworks.md).
 
-### Value Hooks
-- "How to [desirable outcome] (without [common pain]):"
-- "[Number] [things] that [outcome]:"
-- "The simplest way to [outcome]:"
-- "Stop [common mistake]. Do this instead:"
+### O Roteiro de Reel
+```
+Hook (0-2 s): [Quebra de padrão ou afirmação ousada]
+Preparação (2-5 s): [Contexto para a dica]
+Valor (5-25 s): [O conselho/conteúdo em si]
+CTA (25-30 s): [Seguir, comentar, compartilhar, link]
+```
 
-### Contrarian Hooks
-- "Unpopular opinion: [bold statement]"
-- "[Common advice] cost us [specific result]."
-- "I stopped [common practice] and [positive result]."
-- "Everyone says [X]. In our [N] [accounts/clients/tests], [Y]."
+---
 
-### Social Proof Hooks
-- "We [achieved result] in [timeframe]. Here's the full story:"
-- "[Number] people asked me about [topic]. Here's my answer:"
-- "[Authority figure] taught me [lesson]."
+## Fórmulas de Hook
+
+A primeira linha determina se alguém vai ler o resto.
+
+### Hooks de Curiosidade
+- "Eu estava errado sobre [crença comum]."
+- "[Resultado] geralmente se resume a [causa específica e surpreendente]."
+- "[Resultado impressionante] em [prazo surpreendentemente curto]."
+- "Ninguém fala sobre [conhecimento de bastidor]."
+
+### Hooks de História
+- "Semana passada, [algo inesperado] aconteceu."
+- "Eu quase [grande erro/fracasso]."
+- "Há 3 anos, eu [estado passado]. Hoje, [estado atual]."
+- "[Pessoa] me disse algo que nunca vou esquecer."
+
+### Hooks de Valor
+- "Como [resultado desejável] (sem [dor comum]):"
+- "[Número] [coisas] que [resultado]:"
+- "O jeito mais simples de [resultado]:"
+- "Pare de [erro comum]. Faça isto no lugar:"
+
+### Hooks Contrários ao Senso Comum
+- "Opinião impopular: [afirmação ousada]"
+- "[Conselho comum] nos custou [resultado específico]."
+- "Parei de [prática comum] e [resultado positivo]."
+- "Todo mundo diz [X]. Nos nossos [N] [contas/clientes/testes], [Y]."
+
+### Hooks de Prova Social
+- "Nós [alcançamos o resultado] em [prazo]. Aqui está a história completa:"
+- "[Número] pessoas me perguntaram sobre [tema]. Aqui está a minha resposta:"
+- "[Figura de autoridade] me ensinou [lição]."

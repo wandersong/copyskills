@@ -1,119 +1,119 @@
-# Code-Rendered Product Films
+# Filmes de Produto Renderizados por Código
 
-How to make a library of product videos (landing hero, launch films, feature walkthroughs for app and docs) entirely in code, with agents doing the production and a human giving taste feedback. No screen recording, no video editor.
+Como produzir uma biblioteca de vídeos de produto (hero da landing page, filmes de lançamento, walkthroughs de funcionalidades para o app e a documentação) inteiramente em código, com agentes fazendo a produção e um humano dando feedback de bom gosto. Sem gravação de tela, sem editor de vídeo.
 
-*Adapted from Elie Steinbock's write-up of how Inbox Zero produced its hero, launch films, and about 15 walkthroughs, each well under $1 in API calls (October 2026).*
+*Adaptado do texto de Elie Steinbock sobre como a Inbox Zero produziu seu hero, os filmes de lançamento e cerca de 15 walkthroughs, cada um custando bem menos de US$ 1 em chamadas de API (outubro de 2026).*
 
-## When to Use This Format
+## Quando Usar Este Formato
 
-| Need | Use |
+| Necessidade | Use |
 |---|---|
-| A library of walkthroughs that must stay accurate as the UI changes | This method |
-| One repeatable recording of a flow, re-run each release | [product-demo-recording.md](product-demo-recording.md) (Playwright drives the live app) |
-| Personality-led narrated demo | Live screen recording |
-| Per-account films at volume | The Personalized Video per Account workflow in SKILL.md (same foundations) |
+| Uma biblioteca de walkthroughs que precisa continuar precisa conforme a interface muda | Este método |
+| Uma gravação repetível de um fluxo, refeita a cada versão | [product-demo-recording.md](product-demo-recording.md) (o Playwright conduz o app ao vivo) |
+| Demo narrada, conduzida pela personalidade de quem apresenta | Gravação de tela ao vivo |
+| Filmes por conta em volume | O fluxo Vídeo Personalizado por Conta do SKILL.md (mesmas fundações) |
 
-The upfront cost is the kit (captured UI, engine, briefs). It pays back from the third or fourth video.
+O custo inicial é o kit (interface capturada, motor, briefings). Ele se paga a partir do terceiro ou quarto vídeo.
 
-## Core Idea: Every Frame Is a Function of Time
+## Ideia Central: Cada Frame É uma Função do Tempo
 
-Each video is an HTML/CSS/JS page where every frame is a pure function of `t`. Headless Chrome screenshots each frame and ffmpeg encodes them.
+Cada vídeo é uma página HTML/CSS/JS em que cada frame é uma função pura de `t`. O Chrome headless tira uma captura de cada frame e o ffmpeg os codifica.
 
-- **Copy changes are re-renders, not re-edits.**
-- **Frames render in parallel**, because nothing carries over between frames.
-- **Render purity is mandatory**: no `Date.now()`, no randomness without a seed, no state carried between frames. Workers start mid-timeline.
-- Hide scenes with `display:none`, not `visibility:hidden` (visible children leak through a hidden parent).
-- Camera moves, cursor paths, typing, and highlights are all CSS transforms computed from `t` with springs and easing.
-- Preview in a browser with a `?t=17` parameter to jump to 17s.
+- **Mudanças de texto são re-renderizações, não re-edições.**
+- **Os frames são renderizados em paralelo**, porque nada é carregado de um frame para o outro.
+- **A pureza da renderização é obrigatória**: nada de `Date.now()`, nada de aleatoriedade sem seed, nada de estado carregado entre frames. Os workers começam no meio da timeline.
+- Esconda cenas com `display:none`, não com `visibility:hidden` (filhos visíveis vazam através de um pai escondido).
+- Movimentos de câmera, trajetos de cursor, digitação e destaques são todos transformações CSS calculadas a partir de `t` com molas (springs) e easing.
+- Visualize no navegador com um parâmetro `?t=17` para pular para 17s.
 
-A small engine (a few hundred lines) is enough; Hyperframes and Remotion use the same model if you'd rather not write one.
+Um motor pequeno (algumas centenas de linhas) basta; o Hyperframes e o Remotion usam o mesmo modelo se você preferir não escrever um.
 
-## Set Up a Private Video Repo
+## Monte um Repositório Privado de Vídeo
 
-Keep videos in their own private repo, separate from the product.
+Mantenha os vídeos em um repositório privado próprio, separado do produto.
 
 ```
-AGENTS.md     # read-first: pipeline, taste rules, mistakes made
-README.md     # catalog: every video, its branch, length, status, where it's used
-BRIEF.md      # product truths, fictional cast, kit API, end-card and taste rules
-engine.js     # renderAt(t), scenes, easing, word-by-word captions
-render.mjs    # parallel Playwright frame renderer → ffmpeg
-mix.sh        # voice + music mix
-kit/app/      # real app screens captured as DOM snapshots
-kit/          # overlays (captions, callouts, cursor, toasts), end card, third-party UI mocks
-music/        # shared music beds
+AGENTS.md     # leitura obrigatória primeiro: pipeline, regras de bom gosto, erros cometidos
+README.md     # catálogo: cada vídeo, sua branch, duração, status, onde é usado
+BRIEF.md      # verdades do produto, elenco fictício, API do kit, regras de tela final e de bom gosto
+engine.js     # renderAt(t), cenas, easing, legendas palavra por palavra
+render.mjs    # renderizador paralelo de frames com Playwright → ffmpeg
+mix.sh        # mixagem de voz + música
+kit/app/      # telas reais do app capturadas como snapshots do DOM
+kit/          # sobreposições (legendas, callouts, cursor, toasts), tela final, simulações de interfaces de terceiros
+music/        # bases musicais compartilhadas
 ```
 
-- **One branch and one git worktree per video.** `main` holds only shared things (kit, briefs, tools). Commit kit fixes found mid-video separately so they can be cherry-picked to `main`.
-- Commit each video's web encode, poster, `.vtt` captions, and a `VARIANT.md` (script, timings, chapters, claim checks, docs-vs-UI discrepancies). Git-ignore masters and intermediates.
-- **Keep `AGENTS.md` alive.** Every reviewer note and every agent mistake becomes a one-line rule. This is what makes the tenth video right on the first try.
+- **Uma branch e um git worktree por vídeo.** A `main` guarda apenas o que é compartilhado (kit, briefings, ferramentas). Faça commit separado das correções de kit encontradas no meio de um vídeo, para poder fazer cherry-pick para a `main`.
+- Faça commit da codificação web de cada vídeo, do pôster, das legendas `.vtt` e de um `VARIANT.md` (roteiro, tempos, capítulos, checagens de alegações, discrepâncias entre documentação e interface). Coloque no git-ignore os masters e os intermediários.
+- **Mantenha o `AGENTS.md` vivo.** Cada nota de revisor e cada erro de agente vira uma regra de uma linha. É isso que faz o décimo vídeo sair certo de primeira.
 
-## Capture the Real UI
+## Capture a Interface Real
 
-1. Run the app locally on a **seeded database of fictional data**: one consistent cast (a main user, 4–5 contacts, a fictional company) with realistic fake records. Use local emulators for third-party APIs where you can.
-2. A Playwright script visits each screen and state the videos need and saves the **rendered DOM with inlined CSS** as a standalone HTML snapshot, plus a PNG for reference.
-3. Missing states are **derived** from the nearest snapshot by editing the DOM to match the real component's source. Never invent UI.
-4. **Audit every snapshot for leaks before committing**: real names, emails, avatars, API keys, and the capture machine's timezone and locale. Once committed, a leak is in git history.
+1. Rode o app localmente sobre um **banco de dados com dados fictícios**: um elenco consistente (um usuário principal, 4–5 contatos, uma empresa fictícia) com registros falsos realistas. Use emuladores locais para APIs de terceiros sempre que possível.
+2. Um script do Playwright visita cada tela e estado de que os vídeos precisam e salva o **DOM renderizado com CSS embutido** como um snapshot HTML independente, mais um PNG de referência.
+3. Estados que faltam são **derivados** do snapshot mais próximo, editando o DOM para corresponder ao código-fonte do componente real. Nunca invente interface.
+4. **Audite cada snapshot em busca de vazamentos antes do commit**: nomes reais, e-mails, avatares, chaves de API, e o fuso horário e a localidade da máquina de captura. Depois do commit, um vazamento fica no histórico do git.
 
-## Write the Script (Accuracy First)
+## Escreva o Roteiro (Precisão em Primeiro Lugar)
 
-- Read the docs page **and the app source** for the feature. Every label, button, and step on screen must match the product.
-- **When docs and UI disagree, the UI wins.** Log the discrepancy in `VARIANT.md` and fix the docs afterward. This turns video production into a steady source of docs fixes and bug reports.
-- **Check claims in code**, not just docs ("does feature X actually use data Y?").
-- Keep **product truths** in `BRIEF.md`: supported platforms, trial terms, what's early access.
-- Walkthrough shape: a 1–2s product payoff up front, numbered steps with one caption each, one result shot, a minimal end card.
-- Hero and launch openers must say what the product *is* in the first line. Write several candidates and let the reviewer pick, then record the pick.
+- Leia a página de documentação **e o código-fonte do app** da funcionalidade. Cada rótulo, botão e passo na tela deve corresponder ao produto.
+- **Quando documentação e interface divergem, a interface vence.** Registre a discrepância no `VARIANT.md` e corrija a documentação depois. Isso transforma a produção de vídeo numa fonte constante de correções de documentação e relatos de bugs.
+- **Confira as alegações no código**, não só na documentação ("a funcionalidade X realmente usa o dado Y?").
+- Guarde as **verdades do produto** no `BRIEF.md`: plataformas suportadas, termos do período de teste, o que está em acesso antecipado.
+- Formato do walkthrough: um ganho do produto de 1–2s logo de início, passos numerados com uma legenda cada, um plano de resultado, uma tela final mínima.
+- Aberturas de hero e de lançamento precisam dizer o que o produto *é* na primeira linha. Escreva vários candidatos, deixe o revisor escolher e registre a escolha.
 
-## Starter Taste Rules
+## Regras Iniciais de Bom Gosto
 
-Add your reviewer's rules to these:
+Some a estas as regras do seu revisor:
 
-- **Openers**: light and product-native; reach the product payoff within ~2s. No dark gradients, fake app icons with badges, or captions over blurred clutter.
-- **No recaps** in words or as a closing montage.
-- **End cards**: centered logo lockup, one line, a quiet URL. Landing cuts can carry one CTA. No dot-joined copy, no text-stuffed buttons.
-- **Legibility**: body text ≥ 20px at 1080p; no wide shot of unreadable UI for more than ~1s; no words sliced at frame edges; captions settled ≥ 0.4s before the click they describe.
-- **Transitions**: no long crossfades between two busy UIs. Cut, push the camera, or use a short blur-through.
+- **Aberturas**: leves e nativas do produto; chegue ao ganho do produto em ~2s. Sem gradientes escuros, ícones de app falsos com badges, nem legendas sobre fundo borrado e poluído.
+- **Sem recapitulações**, nem em palavras nem como montagem final.
+- **Telas finais**: lockup de logo centralizado, uma linha, uma URL discreta. Cortes de landing podem levar um CTA. Sem texto separado por pontos, sem botões lotados de texto.
+- **Legibilidade**: texto de corpo ≥ 20px em 1080p; nenhum plano aberto de interface ilegível por mais de ~1s; nenhuma palavra cortada nas bordas do frame; legendas estabilizadas ≥ 0,4s antes do clique que descrevem.
+- **Transições**: nada de crossfades longos entre duas interfaces carregadas. Corte, empurre a câmera ou use um blur-through curto.
 
-## Audio
+## Áudio
 
-- **Voiceover**: a TTS model with style instructions, one voice per format. Generate 2–3 takes per line and have an audio-capable model score pacing, mispronunciations, odd stresses, and clipped endings, then pick.
-- **Music**: one shared bed per format. Music models ignore the requested length, so detect the beat grid (e.g. librosa) and cut or loop at phrase boundaries.
-- **Mix**: duck music under the voice with a sidechain, then normalize in two passes to −14 LUFS integrated and −1.2 dBTP true peak.
-- **Agents can't listen.** Flag music endings and loop points for a human ear-check.
+- **Narração (voiceover)**: um modelo de TTS com instruções de estilo, uma voz por formato. Gere 2–3 takes por fala e faça um modelo com capacidade de áudio avaliar ritmo, erros de pronúncia, acentuações estranhas e finais cortados; depois escolha.
+- **Música**: uma base compartilhada por formato. Os modelos de música ignoram a duração pedida, então detecte a grade de batidas (por exemplo, com librosa) e corte ou faça loop nas fronteiras de frase.
+- **Mixagem**: abaixe a música sob a voz com sidechain e depois normalize em duas passagens para −14 LUFS integrado e −1,2 dBTP de true peak.
+- **Agentes não conseguem ouvir.** Sinalize finais de música e pontos de loop para uma checagem de ouvido humana.
 
-## Render
+## Renderização
 
-- Split frames across N Playwright workers; each loads the page, sets `t`, screenshots. Encode a high-quality master (CRF ~12) and a web copy (CRF ~20).
-- Add a screenshot timeout and retry; long renders hit flaky frames.
-- Support rendering a sub-range or one segment, so a fix doesn't need a full render.
-- **On a shared machine**: cap workers per agent and stop only your own processes by PID. A broad `pkill` kills other agents' renders.
+- Divida os frames entre N workers do Playwright; cada um carrega a página, define `t` e tira a captura. Codifique um master de alta qualidade (CRF ~12) e uma cópia web (CRF ~20).
+- Adicione timeout e nova tentativa nas capturas; renderizações longas esbarram em frames instáveis.
+- Suporte renderizar um subintervalo ou um único segmento, para que uma correção não exija renderizar tudo de novo.
+- **Em máquina compartilhada**: limite os workers por agente e encerre apenas os seus próprios processos pelo PID. Um `pkill` amplo mata as renderizações de outros agentes.
 
-## Review Before Anyone Sees It
+## Revise Antes de Qualquer Pessoa Ver
 
-- Sample frames into 2×2 contact sheets and **look at them yourself**, zooming in on captions, edges, and data. This is the main review.
-- A video-capable model can check timing and caption order across the whole film, but **treat its output as hints**: video and audio judges report glitches that aren't there. Verify every claim against frames.
-- Checklist: claims match code, fictional cast only, no leaks, legibility rules, end card.
-- Hand the reviewer the finished files along with the `VARIANT.md` discrepancy list.
+- Amostre frames em contact sheets 2×2 e **olhe você mesmo**, dando zoom em legendas, bordas e dados. Esta é a revisão principal.
+- Um modelo com capacidade de vídeo pode conferir tempos e ordem das legendas no filme inteiro, mas **trate o resultado dele como pistas**: juízes de vídeo e áudio relatam falhas que não existem. Verifique cada alegação contra os frames.
+- Checklist: alegações batem com o código, apenas elenco fictício, sem vazamentos, regras de legibilidade, tela final.
+- Entregue ao revisor os arquivos prontos junto com a lista de discrepâncias do `VARIANT.md`.
 
-## Parallel Production
+## Produção em Paralelo
 
-Once the kit and briefs exist, run **one subagent per video**, each with its own worktree and branch, the brief, the relevant docs page, and an instruction to read `AGENTS.md` first. Each writes, builds, renders, reviews, and reports back the file path and discrepancies found. A coordinator merges kit fixes into `main`, uploads, and places the videos.
+Quando o kit e os briefings existirem, rode **um subagente por vídeo**, cada um com seu próprio worktree e branch, o briefing, a página de documentação relevante e a instrução de ler o `AGENTS.md` primeiro. Cada um escreve, monta, renderiza, revisa e devolve o caminho do arquivo e as discrepâncias encontradas. Um coordenador faz o merge das correções de kit na `main`, publica os uploads e posiciona os vídeos.
 
-## Publish and Measure
+## Publicar e Medir
 
-- **Hosting**: a video host with a clean player (no recommendations) and auto-captions, rather than YouTube embeds. Record each asset ID in the repo; pass API tokens via env vars. Upload scripts must surface API errors (a plan limit silently swallowed is a missing video).
-- **In the app and docs**: lazy-load the player so it adds nothing to the page until opened.
-- **Landing hero**: track click, start, progress, completion, and close events with a `video_id`. Don't A/B test the hero video on overall signups: only the visitors who click play can be affected, so the test is underpowered. Ship the better cut and compare cuts on watch-through and viewer-to-signup rate by `video_id`. See ab-testing.
-- **YouTube**: the API keeps uploads from unaudited projects private, so upload through Studio. If an agent automates Studio, have it read every field back before scheduling.
+- **Hospedagem**: um host de vídeo com player limpo (sem recomendações) e legendas automáticas, em vez de embeds do YouTube. Registre o ID de cada ativo no repositório; passe os tokens de API por variáveis de ambiente. Scripts de upload precisam expor erros da API (um limite de plano engolido em silêncio é um vídeo faltando).
+- **No app e na documentação**: carregue o player sob demanda (lazy-load) para que não acrescente nada à página até ser aberto.
+- **Hero da landing**: acompanhe os eventos de clique, início, progresso, conclusão e fechamento com um `video_id`. Não faça A/B test do vídeo do hero sobre os cadastros totais: só os visitantes que clicam em play podem ser afetados, então o teste tem poder estatístico insuficiente. Publique o corte melhor e compare os cortes por watch-through e por taxa de espectador-para-cadastro por `video_id`. Veja ab-testing.
+- **YouTube**: a API mantém privados os uploads de projetos não auditados, então faça o upload pelo Studio. Se um agente automatizar o Studio, faça-o reler cada campo antes de agendar.
 
-## Mistakes to Skip
+## Erros a Evitar
 
-| Mistake | Rule |
+| Erro | Regra |
 |---|---|
-| Invented UI in the first cut | Real DOM snapshots only |
-| A claim the product doesn't make | Check claims in code |
-| A tagline the company doesn't use | Offer options, record the reviewer's pick |
-| A real timezone leaked into a committed snapshot | Audit snapshots before committing |
-| Agents killed each other's renders | Stop processes only by your own PID |
-| A judge model "found" glitches that weren't there | Verify against frames |
-| An upload script swallowed a hosting error | Scripts surface API errors |
+| Interface inventada no primeiro corte | Apenas snapshots reais do DOM |
+| Uma alegação que o produto não faz | Confira as alegações no código |
+| Um slogan que a empresa não usa | Ofereça opções, registre a escolha do revisor |
+| Um fuso horário real vazou para um snapshot commitado | Audite os snapshots antes do commit |
+| Agentes mataram as renderizações uns dos outros | Encerre processos apenas pelo seu próprio PID |
+| Um modelo-juiz "encontrou" falhas que não existiam | Verifique contra os frames |
+| Um script de upload engoliu um erro do host | Scripts expõem erros da API |

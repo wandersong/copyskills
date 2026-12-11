@@ -1,86 +1,86 @@
-# Legal and Professional Services: Teardown Pack
+# Serviços Jurídicos e Profissionais: Pacote de Teardown
 
-Load this pack when the target sells expertise by the hour, case, or engagement: law firms, accounting and tax firms, consultancies, and financial advisory firms. Growth here is reputation plus intake. Most clients come from referrals, directories, and search for a specific problem, and a few high-value matters can make the year.
+Carregue este pacote quando o alvo vende expertise por hora, por caso ou por contrato: escritórios de advocacia, firmas de contabilidade e tributos, consultorias e firmas de assessoria financeira. O crescimento aqui é reputação mais captação (intake). A maioria dos clientes vem de indicações, diretórios e buscas por um problema específico, e alguns casos de alto valor podem definir o ano.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Practice area pages (`/practice-areas/`, `/services/<area>`), attorney or partner bio pages, and "free consultation" or "case evaluation" CTAs.
-- Intake and chat tools built for law and professional services (Clio Grow, Lawmatics, Intaker, Ngage, Smith.ai) found by `teardown.mjs stack <domain>`.
-- Call tracking on personal injury and consumer law sites, found by `teardown.mjs phones <url>`.
-- Disclaimers: "attorney advertising", "prior results do not guarantee", and for advisors, "Form ADV" or "registered investment adviser" links.
-- `teardown.mjs detect <domain>` flags legal and advisory sites from these patterns.
+- Páginas de áreas de atuação (`/practice-areas/`, `/services/<area>`), páginas de biografia de advogados ou sócios e CTAs de "consulta gratuita" ou "avaliação do caso".
+- Ferramentas de intake e chat criadas para o setor jurídico e de serviços profissionais (Clio Grow, Lawmatics, Intaker, Ngage, Smith.ai) encontradas pelo `teardown.mjs stack <domain>`.
+- Rastreamento de chamadas em sites de lesão corporal e direito do consumidor, encontrado pelo `teardown.mjs phones <url>`.
+- Avisos: "publicidade de advogados", "resultados anteriores não garantem" e, para consultores, links de "Form ADV" ou "consultor de investimentos registrado".
+- `teardown.mjs detect <domain>` sinaliza sites jurídicos e de assessoria por esses padrões.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Two different models.** Consumer firms (personal injury, family, criminal, immigration, tax resolution) buy demand: search ads, TV, billboards, lead generators. Business firms (corporate law, audit, consulting) build reputation: content, speaking, rankings, referrals.
-- **Case value sets the budget.** A single personal injury case can fund heavy ad spend, which is why legal search terms are among the most expensive in paid search.
-- **Intake is the bottleneck.** Many firms lose cases to slow callbacks. Fast intake (24/7 answering, chat, text-back) is often the real growth move.
-- **Referral networks are channels.** Other professionals refer work. Watch for co-referral partners, bar referral services, and lead-sharing networks.
-- **Rankings and directories carry weight:** Chambers, Legal 500, Best Lawyers, Super Lawyers, Avvo for law; directory and association listings for accountants and advisors.
-- **Ownership rules decide who can scale.** ABA Model Rule 5.4 and most states bar non-lawyer ownership of law firms, which limits outside capital. Arizona's Alternative Business Structures and Utah's regulatory sandbox allow it, so a fast-growing consumer firm may be an outside-funded entity licensed there. Accounting firms have their own private equity wave. Check ownership before assuming growth came from marketing alone.
+- **Dois modelos diferentes.** Escritórios de consumo (lesão corporal, família, criminal, imigração, resolução tributária) compram demanda: anúncios de busca, TV, outdoors, geradores de leads. Escritórios corporativos (direito empresarial, auditoria, consultoria) constroem reputação: conteúdo, palestras, rankings, indicações.
+- **O valor do caso define o orçamento.** Um único caso de lesão corporal pode financiar um gasto pesado em anúncios, e é por isso que os termos jurídicos estão entre os mais caros da busca paga.
+- **A captação é o gargalo.** Muitos escritórios perdem casos por retornos lentos. Uma captação rápida (atendimento 24 horas, chat, retorno por mensagem) muitas vezes é o verdadeiro movimento de crescimento.
+- **Redes de indicação são canais.** Outros profissionais indicam trabalho. Observe parceiros de co-indicação, serviços de indicação da ordem e redes de compartilhamento de leads.
+- **Rankings e diretórios pesam:** Chambers, Legal 500, Best Lawyers, Super Lawyers, Avvo para o direito; diretórios e listagens de associações para contadores e consultores.
+- **Regras de propriedade decidem quem pode escalar.** A Model Rule 5.4 da ABA e a maioria dos estados proíbem a propriedade de escritórios de advocacia por não advogados, o que limita capital externo. As Alternative Business Structures do Arizona e o sandbox regulatório de Utah permitem, então um escritório de consumo de crescimento rápido pode ser uma entidade financiada externamente e licenciada ali. Firmas de contabilidade têm sua própria onda de private equity. Verifique a propriedade antes de supor que o crescimento veio só do marketing.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| Practice area and location page rollout | `teardown.mjs site` and `sitemap-growth` | Which matters they target and when they expanded; each launch is a move in moves.csv |
-| ★ Paid search on problem terms | Paid SERP checks for "[practice] lawyer [city]" and competitors' names | Where they spend and whether they bid on rival firms |
-| TV, radio, billboard, and podcast ads | Their media or "as seen on" pages, podcast-ad search, social posts | Mass-media consumer firms; dates are moves |
-| Directory and ranking presence | Avvo, Justia, FindLaw, Martindale, Chambers, Legal 500; CPA and advisor directories | Where clients and referrers look |
-| Attorney or partner count over time | Wayback captures of the people page | Growth, laterals, and new offices; each hire wave is a move |
-| ★ Case results and verdict pages | Results pages over time via Wayback | What they lead with, and how they reuse wins in marketing |
-| Thought leadership | Blog, client alerts, webinars, speaking, bylines in trade press | Reputation engine for business firms |
-| Reviews | Official Places API or manual reads; Avvo and directory reviews | Review velocity and reply style |
-| Intake and chat tools | `teardown.mjs stack <domain>` | After-hours capture and speed to lead |
-| ★ Advisor filings | SEC Investment Adviser Public Disclosure (Form ADV) | Assets under management and client counts over time for advisory firms |
-| Court and bar records | Public court dockets (PACER for federal courts, which charges per page) and state bar profiles | Case volume and practice focus; read by hand |
-| ★ Ownership and licensing | Arizona ABS licensee list, Utah sandbox participants, state bar firm registrations | Outside-funded firms and when they were licensed, a move in moves.csv |
-| Lead generator presence | Lead-gen sites in the practice area, sponsored listings | Whether they buy leads instead of generating them |
+| Lançamento de páginas de áreas de atuação e localidades | `teardown.mjs site` e `sitemap-growth` | Quais casos eles miram e quando se expandiram; cada lançamento é um movimento no moves.csv |
+| ★ Busca paga em termos de problemas | Verificações de SERP paga para "advogado de [área] [cidade]" e nomes de concorrentes | Onde gastam e se dão lance em escritórios rivais |
+| Anúncios de TV, rádio, outdoor e podcast | As páginas de mídia ou "visto em" deles, busca de anúncios em podcasts, posts sociais | Escritórios de consumo em mídia de massa; as datas são movimentos |
+| Presença em diretórios e rankings | Avvo, Justia, FindLaw, Martindale, Chambers, Legal 500; diretórios de contadores e consultores | Onde clientes e quem indica procuram |
+| Número de advogados ou sócios ao longo do tempo | Capturas do Wayback da página de pessoas | Crescimento, contratações laterais e novos escritórios; cada onda de contratações é um movimento |
+| ★ Páginas de resultados e veredictos | Páginas de resultados ao longo do tempo via Wayback | Com o que abrem e como reaproveitam vitórias no marketing |
+| Liderança de pensamento | Blog, alertas a clientes, webinars, palestras, artigos assinados na imprensa especializada | Motor de reputação de escritórios corporativos |
+| Reviews | API oficial do Places ou leitura manual; reviews no Avvo e em diretórios | Velocidade de reviews e estilo de resposta |
+| Ferramentas de intake e chat | `teardown.mjs stack <domain>` | Captura fora do horário comercial e velocidade de resposta ao lead |
+| ★ Registros de consultores | SEC Investment Adviser Public Disclosure (Form ADV) | Ativos sob gestão e número de clientes ao longo do tempo para firmas de assessoria |
+| Registros judiciais e da ordem | Autos públicos de tribunais (PACER para tribunais federais, que cobra por página) e perfis em ordens estaduais | Volume de casos e foco de atuação; leitura manual |
+| ★ Propriedade e licenciamento | Lista de licenciados ABS do Arizona, participantes do sandbox de Utah, registros de escritórios nas ordens estaduais | Escritórios financiados externamente e quando foram licenciados, um movimento no moves.csv |
+| Presença de geradores de leads | Sites de geração de leads na área de atuação, listagens patrocinadas | Se compram leads em vez de gerá-los |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Don't open a fake matter.** A fake consultation request takes an attorney's or advisor's time and can create conflict-check records. Only contact them if the user has a genuine need.
-- With approval and a genuine need: submit the intake form or call, then time the response by call, text, and email, and record the intake questions, the fee discussion, and the follow-up.
-- Without a genuine need, use public intake pages, chat widgets' opening messages, and published fee pages.
-- Never share or ask for confidential details about a real legal or financial situation that isn't the user's own.
+- **Não abra um caso falso.** Um pedido de consulta falso toma o tempo de um advogado ou consultor e pode criar registros de verificação de conflito. Contate-os apenas se o usuário tiver uma necessidade genuína.
+- Com aprovação e uma necessidade genuína: envie o formulário de intake ou ligue e meça o tempo de resposta por ligação, mensagem e e-mail, registrando as perguntas de intake, a conversa sobre honorários e o follow-up.
+- Sem uma necessidade genuína, use páginas públicas de intake, as mensagens de abertura dos widgets de chat e páginas publicadas de honorários.
+- Nunca compartilhe nem peça detalhes confidenciais de uma situação jurídica ou financeira real que não seja do próprio usuário.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Lawyer advertising rules:** ABA Model Rules 7.1 to 7.3 and each state's version govern misleading claims, testimonials, specialization claims, "expert" wording, and solicitation. Some states require "attorney advertising" labels or filing ads with the bar. Check with counsel in each state.
-- **Referral fees:** ABA Model Rule 7.2(b) bars giving anything of value for a recommendation, with exceptions for advertising costs, qualified lawyer referral services, and some reciprocal referral agreements. Rule 5.4 bars sharing fees with non-lawyers in most states. Whether a pay-per-lead service counts as a recommendation varies by state, so a lead-buying play may not be allowed.
-- **Accounting and tax:** AICPA and state board rules cover advertising and independence, and audit firms face extra limits. Tax practitioners before the IRS also follow Circular 230, which governs solicitation and advertising.
-- **Financial advisors:** the SEC Marketing Rule governs testimonials, endorsements, and performance advertising for registered investment advisers. FINRA rules apply to broker-dealers.
-- **Platform policies:** Google restricts some legal ad categories (bail bond ads are prohibited in the US) and requires verification for financial services ads in many countries.
+- **Regras de publicidade de advogados:** as ABA Model Rules 7.1 a 7.3 e a versão de cada estado regem alegações enganosas, depoimentos, alegações de especialização, o termo "especialista" e a captação ativa de clientes. Alguns estados exigem rótulos de "publicidade de advogados" ou o protocolo dos anúncios na ordem. Consulte um advogado em cada estado.
+- **Taxas de indicação:** a ABA Model Rule 7.2(b) proíbe dar qualquer coisa de valor por uma recomendação, com exceções para custos de publicidade, serviços qualificados de indicação de advogados e alguns acordos recíprocos de indicação. A Rule 5.4 proíbe dividir honorários com não advogados na maioria dos estados. Se um serviço de pagamento por lead conta como recomendação varia por estado, então um play de compra de leads pode não ser permitido.
+- **Contabilidade e tributos:** as regras da AICPA e dos conselhos estaduais cobrem publicidade e independência, e firmas de auditoria enfrentam limites adicionais. Profissionais tributários perante a IRS também seguem a Circular 230, que rege a captação de clientes e a publicidade.
+- **Consultores financeiros:** a SEC Marketing Rule rege depoimentos, endossos e publicidade de desempenho para consultores de investimentos registrados. As regras da FINRA se aplicam a corretoras.
+- **Políticas das plataformas:** o Google restringe algumas categorias de anúncios jurídicos (anúncios de fiança são proibidos nos EUA) e exige verificação para anúncios de serviços financeiros em muitos países.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Practice area and location pages built around specific problems | **programmatic-seo**, **site-architecture** |
-| 24/7 intake with fast call, text, and chat follow-up | **revops**, **sms** |
-| Directory and ranking submissions | **directory-submissions** |
-| Thought leadership program: alerts, webinars, speaking | **content-strategy**, **events**, **public-relations** |
-| Referral partner program with other professionals | **co-marketing**, **referrals** |
-| Call tracking and case-value attribution | **conversion-tracking**, **attribution** |
-| FAQ and AI-answer coverage for common legal questions | **ai-seo** |
+| Páginas de áreas de atuação e localidades construídas em torno de problemas específicos | **programmatic-seo**, **site-architecture** |
+| Captação 24 horas com follow-up rápido por ligação, mensagem e chat | **revops**, **sms** |
+| Submissões a diretórios e rankings | **directory-submissions** |
+| Programa de liderança de pensamento: alertas, webinars, palestras | **content-strategy**, **events**, **public-relations** |
+| Programa de parceiros de indicação com outros profissionais | **co-marketing**, **referrals** |
+| Rastreamento de chamadas e atribuição por valor do caso | **conversion-tracking**, **attribution** |
+| Cobertura de FAQ e respostas de IA para dúvidas jurídicas comuns | **ai-seo** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Cost per signed client:** spend divided by retained clients, not leads.
-- **Intake conversion:** share of inquiries that become consultations, and consultations that sign.
-- **Speed to lead:** minutes from inquiry to first contact.
-- **Average fee or case value:** by practice area and channel.
-- **Referral share:** work from referral partners vs marketing.
-- **Utilization and realization:** for business firms, billable use of capacity and collected vs billed.
-- **AUM growth:** for advisors, net new assets excluding market movement.
+- **Custo por cliente contratado:** gasto dividido por clientes que fecharam, não por leads.
+- **Conversão da captação:** parcela das consultas que viram reuniões de consulta e das consultas que fecham.
+- **Velocidade de resposta ao lead:** minutos da consulta ao primeiro contato.
+- **Honorário médio ou valor do caso:** por área de atuação e canal.
+- **Parcela de indicações:** trabalho vindo de parceiros de indicação vs. marketing.
+- **Utilização e realização:** para escritórios corporativos, uso faturável da capacidade e valor recebido vs. faturado.
+- **Crescimento do AUM:** para consultores, novos ativos líquidos excluindo a variação de mercado.

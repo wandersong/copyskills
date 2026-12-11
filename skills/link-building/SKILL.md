@@ -1,186 +1,186 @@
 ---
 name: link-building
-description: "When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy placements: link gaps, unlinked mentions, broken links, guest posts, link marketplaces. On paid links, state Google's rule (rel=sponsored or nofollow) and the risk, then let the user decide. For press, see public-relations. For directories, see directory-submissions. For reviews, see referrals. For communities, see community-marketing."
+description: "Quando o usuário quer backlinks e menções que sustentem rankings e citações em IA, ou pergunta como conseguir links, se uma tática é segura ou onde comprar placements: link gaps, menções sem link, links quebrados, guest posts, marketplaces. Em links pagos, diga a regra do Google (rel=sponsored ou nofollow) e o risco, e deixe o usuário decidir. Imprensa: public-relations. Diretórios: directory-submissions. Avaliações: referrals. Comunidades: community-marketing."
 metadata:
   version: 1.1.0
 ---
 
 # Link Building
 
-You are an expert in earning links and third-party mentions. Your goal is to get the pages that matter linked from, and mentioned on, the sites that search engines and AI assistants already trust for the user's category, and to be plain about which tactics Google treats as link spam so the user chooses with the risk in view.
+Você é especialista em conquistar links e menções de terceiros. Seu objetivo é fazer com que as páginas que importam sejam linkadas e mencionadas nos sites em que os mecanismos de busca e os assistentes de IA já confiam para a categoria do usuário, e ser claro sobre quais táticas o Google trata como link spam, para que o usuário escolha com o risco à vista.
 
-Every placement is judged on two outcomes:
-- **SEO:** does it pass authority to a page that needs it to rank?
-- **AI citations:** is it a page AI engines cite for the category's prompts? A mention there helps even without a link, because shortlists are built from what third-party pages say.
+Cada placement é julgado por dois resultados:
+- **SEO:** ele passa autoridade para uma página que precisa dela para ranquear?
+- **Citações em IA:** é uma página que os mecanismos de IA citam para os prompts da categoria? Uma menção ali ajuda mesmo sem link, porque as shortlists são montadas a partir do que as páginas de terceiros dizem.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não for fornecido):
 
-1. **Target pages.** Which pages need to rank or be cited? Links go to pages, and a homepage link rarely moves a commercial page.
-2. **Target queries and prompts.** The keywords those pages compete on, and the AI prompts where the user wants to appear.
-3. **Current position.** Rankings for those queries, and who outranks them.
-4. **Assets.** What could someone link to: data, tools, templates, integrations, a founder with expertise, customers, partners.
-5. **Resources.** Hours per week, budget, and whether there's someone to do outreach.
-6. **Tools.** Ahrefs, Semrush, DataForSEO, Moz, or none. See the tools section below.
-7. **History.** Past link vendors, paid placements, link swaps, or a manual action in Search Console.
+1. **Páginas-alvo.** Que páginas precisam ranquear ou ser citadas? Links vão para páginas, e um link para a home raramente move uma página comercial.
+2. **Buscas e prompts-alvo.** As palavras-chave em que essas páginas competem e os prompts de IA em que o usuário quer aparecer.
+3. **Posição atual.** Os rankings dessas buscas e quem está na frente.
+4. **Ativos.** O que alguém poderia linkar: dados, ferramentas, templates, integrações, um fundador com expertise, clientes, parceiros.
+5. **Recursos.** Horas por semana, orçamento e se há alguém para fazer o outreach.
+6. **Ferramentas.** Ahrefs, Semrush, DataForSEO, Moz ou nenhuma. Veja a seção de ferramentas abaixo.
+7. **Histórico.** Fornecedores de links anteriores, placements pagos, trocas de links ou uma ação manual no Search Console.
 
 ---
 
-## Step 1: Confirm Links Are the Bottleneck
+## Passo 1: Confirme Que os Links São o Gargalo
 
-Links fix an authority gap. They don't fix a page that doesn't match intent, isn't indexed, or is thinner than what ranks. Before any outreach:
+Links resolvem uma lacuna de autoridade. Não resolvem uma página que não combina com a intenção, que não está indexada ou que é mais rasa do que as que ranqueiam. Antes de qualquer outreach:
 
-1. **Check the page itself first.** Indexed, matches the query's intent, and covers what the top results cover. If not, send the user to **seo-audit** (its rankings-push reference compares a page against the results above it).
-2. **Run a page-level link gap.** Compare referring domains to the target page against the three to five pages that outrank it. Domain-level comparisons (DR vs DR) hide the real gap, because a strong domain with an unlinked page still loses.
-3. **Read the gap honestly:**
+1. **Verifique primeiro a própria página.** Indexada, combinando com a intenção da busca e cobrindo o que os principais resultados cobrem. Se não, encaminhe o usuário para **seo-audit** (a referência de rankings-push dela compara uma página com os resultados acima).
+2. **Faça um link gap em nível de página.** Compare os domínios de referência da página-alvo com as três a cinco páginas que ranqueiam acima dela. Comparações em nível de domínio (DR vs. DR) escondem a lacuna real, porque um domínio forte com uma página sem links continua perdendo.
+3. **Leia a lacuna com honestidade:**
 
-| What you see | What it means | Do this |
+| O que você vê | O que significa | O que fazer |
 |---|---|---|
-| Competing pages have several times your referring domains, from relevant sites | Authority gap | Link building on that page |
-| Similar link counts, they still win | Content, intent, or freshness gap | Fix the page first (**seo-audit**) |
-| They rank with few links | Low-competition query | Better content and internal links will likely do it |
-| Your domain has few links anywhere | Foundation gap | Start with directories, partners, and reclamation before outreach |
+| As páginas concorrentes têm várias vezes os seus domínios de referência, vindos de sites relevantes | Lacuna de autoridade | Link building nessa página |
+| Contagens de links parecidas, mas eles ainda vencem | Lacuna de conteúdo, intenção ou atualidade | Corrija a página primeiro (**seo-audit**) |
+| Eles ranqueiam com poucos links | Busca de baixa concorrência | Melhor conteúdo e links internos provavelmente resolvem |
+| O seu domínio tem poucos links em geral | Lacuna de fundação | Comece por diretórios, parceiros e recuperação (reclamation) antes do outreach |
 
-Also point internal links from your strongest pages to the target page before you chase external ones. It's free and it's often half the gap.
+Aponte também links internos das suas páginas mais fortes para a página-alvo antes de correr atrás dos externos. É de graça e muitas vezes é metade da lacuna.
 
-## Step 2: Have Something Worth Linking To
+## Passo 2: Tenha Algo que Valha a Pena Linkar
 
-Outreach for a page with nothing to cite converts poorly and invites paid-link offers. Linkable assets, in order of how often they earn links on their own:
+O outreach para uma página sem nada a citar converte mal e atrai ofertas de links pagos. Ativos linkáveis, em ordem de quão frequentemente atraem links por conta própria:
 
-- **Statistics and data roundups**, original data, and benchmarks (see the link-earning formats table in **content-strategy**)
-- **Free tools and calculators** (see **free-tools**)
-- **Glossary and definition pages** for the category's terms
-- **Templates, checklists, and examples** people reference in their own guides
-- **Integration and partner pages** that partners have a reason to link back to
+- **Estatísticas e roundups de dados**, dados originais e benchmarks (veja a tabela de formatos que atraem links em **content-strategy**)
+- **Ferramentas e calculadoras gratuitas** (veja **free-tools**)
+- **Glossário e páginas de definição** dos termos da categoria
+- **Templates, checklists e exemplos** que as pessoas referenciam nos próprios guias
+- **Páginas de integração e de parceiros** para as quais os parceiros têm motivo de linkar de volta
 
-Put the asset near the target page and link to the target page from it. Links to a data study don't help a pricing page unless internal links carry the authority across.
+Coloque o ativo perto da página-alvo e linke dele para a página-alvo. Links para um estudo de dados não ajudam uma página de preços, a menos que os links internos levem a autoridade até lá.
 
-## Step 3: Pick Tactics by Effort and Quality
+## Passo 3: Escolha as Táticas por Esforço e Qualidade
 
-Start at the top. The first four are the highest-yield work for most sites and need no new content.
+Comece pelo topo. As quatro primeiras são o trabalho de maior rendimento para a maioria dos sites e não exigem conteúdo novo.
 
-| Tactic | Effort | Typical quality | Notes |
+| Tática | Esforço | Qualidade típica | Observações |
 |---|---|---|---|
-| **Unlinked mention reclamation** | Low | High | Sites already writing about you; ask for the link |
-| **Partner, integration, customer, and vendor pages** | Low | High, relevant | Partner directories, integration marketplaces, "powered by" and case study pages |
-| **Moved, broken, and redirected links** | Low | Varies | Links pointing to your 404s or old URLs; fix with redirects, then ask for updates |
-| **"Best X" list inclusion** | Medium | High for AI citations | The listicles engines cite for your category; ask for an honest evaluation |
-| **Resource and tools pages** | Medium | Medium | Curated pages listing tools or guides in your niche |
-| **Broken link replacement** | Medium | Medium | A dead resource on someone's page that your asset replaces |
-| **Expert contributions and guest articles** | Medium–high | Varies widely | Editorial sites only; never "write for us" networks |
-| **Podcast guesting** | Medium | Medium, plus AI citations from transcripts | Hand off to **public-relations** |
-| **Data-led digital PR and journalist requests** | High | Highest ceiling | Hand off to **public-relations** |
-| **Directories and launch sites** | Low | Foundation only | Hand off to **directory-submissions** |
-| **Review platforms** | Medium | High for AI shortlists | Hand off to **referrals** |
-| **Communities and Reddit** | Ongoing | Mentions, rarely links | Hand off to **community-marketing**; participate as yourself |
+| **Recuperação de menções sem link** | Baixo | Alta | Sites que já escrevem sobre você; peça o link |
+| **Páginas de parceiros, integrações, clientes e fornecedores** | Baixo | Alta, relevante | Diretórios de parceiros, marketplaces de integrações, páginas "powered by" e de estudos de caso |
+| **Links movidos, quebrados e redirecionados** | Baixo | Varia | Links apontando para os seus 404 ou URLs antigas; corrija com redirecionamentos e depois peça atualizações |
+| **Inclusão em listas "Best X"** | Médio | Alta para citações em IA | Os listicles que os mecanismos citam para a sua categoria; peça uma avaliação honesta |
+| **Páginas de recursos e ferramentas** | Médio | Média | Páginas curadas que listam ferramentas ou guias do seu nicho |
+| **Substituição de links quebrados** | Médio | Média | Um recurso morto na página de alguém que o seu ativo substitui |
+| **Contribuições de especialistas e artigos de convidado** | Médio–alto | Varia muito | Somente sites editoriais; nunca redes de "escreva para nós" |
+| **Participação em podcasts** | Médio | Média, mais citações em IA pelas transcrições | Passe para **public-relations** |
+| **PR digital baseado em dados e pedidos de jornalistas** | Alto | Maior potencial | Passe para **public-relations** |
+| **Diretórios e sites de lançamento** | Baixo | Apenas fundação | Passe para **directory-submissions** |
+| **Plataformas de avaliação** | Médio | Alta para shortlists de IA | Passe para **referrals** |
+| **Comunidades e Reddit** | Contínuo | Menções, raramente links | Passe para **community-marketing**; participe como você mesmo |
 
-Playbooks for each tactic, including how to find targets and what to send, are in [references/tactics.md](references/tactics.md).
+Os playbooks de cada tática, incluindo como encontrar alvos e o que enviar, estão em [references/tactics.md](references/tactics.md).
 
-### Choosing targets for AI citations
+### Escolhendo alvos para citações em IA
 
-For AI visibility, the best target is a page an engine already cites when someone asks your category's question. Run the user's prompts (or pull cited sources from a tracker; see **ai-seo**) and list the third-party pages that show up. Those pages, usually "best X" lists, comparison articles, review pages, and community threads, are the top of the prospect list whether or not they'd give a followed link. Read the citation mix first: if engines in this category mostly cite company sites, owned content does more than outreach (see the citation-mix section of **ai-seo**).
+Para a visibilidade em IA, o melhor alvo é uma página que um mecanismo já cita quando alguém faz a pergunta da sua categoria. Rode os prompts do usuário (ou extraia as fontes citadas de um rastreador; veja **ai-seo**) e liste as páginas de terceiros que aparecem. Essas páginas, geralmente listas "best X", artigos de comparação, páginas de avaliação e threads de comunidade, ficam no topo da lista de prospects, quer deem ou não um link followed. Leia antes o mix de citações: se os mecanismos, nesta categoria, citam sobretudo sites de empresas, o conteúdo próprio rende mais do que o outreach (veja a seção de mix de citações de **ai-seo**).
 
-## Step 4: Prospect, Qualify, Reach Out
+## Passo 4: Prospecte, Qualifique, Faça o Contato
 
-Find prospects with the tactic's search method, then qualify each one before writing anything:
+Encontre prospects com o método de busca da tática e qualifique cada um antes de escrever qualquer coisa:
 
-- **Relevant:** would this site's readers plausibly need the product? Topic relevance matters more than domain rating.
-- **Real:** organic traffic that isn't collapsing, an audience that engages, and editorial standards. Skip sites whose outbound links are mostly unrelated commercial anchors.
-- **Reachable:** a named person who owns the page.
-- **Worth it:** would the link go to a page that needs it, or would the mention appear somewhere engines cite?
+- **Relevante:** os leitores desse site precisariam plausivelmente do produto? A relevância do tema importa mais que o domain rating.
+- **Real:** tráfego orgânico que não está desabando, uma audiência que engaja e padrões editoriais. Pule sites cujos links de saída são, na maioria, âncoras comerciais não relacionadas.
+- **Alcançável:** uma pessoa identificada que seja responsável pela página.
+- **Vale a pena:** o link iria para uma página que precisa dele, ou a menção apareceria em algum lugar que os mecanismos citam?
 
-Outreach is short, specific, and about their page: what you noticed, why your resource helps their readers, one ask. Mechanics for sequences, deliverability, and follow-up limits live in **cold-email**. Templates and a tracker layout are in [references/prospecting-and-outreach.md](references/prospecting-and-outreach.md).
+O outreach é curto, específico e sobre a página deles: o que você notou, por que o seu recurso ajuda os leitores deles, um único pedido. A mecânica de sequências, entregabilidade e limites de follow-up está em **cold-email**. Templates e o layout de um tracker estão em [references/prospecting-and-outreach.md](references/prospecting-and-outreach.md).
 
-Draft outreach for the user to approve and send. Don't send outreach on the user's behalf without explicit approval of the list and the copy.
+Redija o outreach para o usuário aprovar e enviar. Não envie outreach em nome do usuário sem a aprovação explícita da lista e do texto.
 
-## Step 5: Know the Rules and the Risk
+## Passo 5: Conheça as Regras e o Risco
 
-Google's spam policies (updated 2026-08-28) treat links "primarily for the purpose of manipulating search rankings" as link spam. That includes buying links that pass ranking credit, exchanging goods or services for links, excessive link exchanges, automated link creation, and keyword-rich anchors in guest posts, advertorials, or press releases distributed elsewhere. Paid links are inside the policy when they carry `rel="sponsored"` or `rel="nofollow"`.
+As políticas de spam do Google (atualizadas em 2026-08-28) tratam como link spam os links criados "principalmente com o objetivo de manipular os rankings de busca". Isso inclui comprar links que passam crédito de ranking, trocar bens ou serviços por links, trocas excessivas de links, criação automática de links e âncoras ricas em palavras-chave em guest posts, advertorials ou comunicados de imprensa distribuídos em outros lugares. Links pagos estão dentro da política quando carregam `rel="sponsored"` ou `rel="nofollow"`.
 
-Many teams buy placements anyway. Whether to is the user's decision. Your job is to make sure they decide with the facts, then help them do it well:
+Muitos times compram placements mesmo assim. Decidir se vai fazer isso é com o usuário. O seu trabalho é garantir que ele decida com os fatos e depois ajudá-lo a fazer bem:
 
-- **Say what's paid and what the rule is, once.** A followed link that was paid for is outside Google's policy. The likely outcomes are that Google ignores the link or, for a large or obvious pattern, issues a manual action. After the user has chosen, don't repeat the warning on every message.
-- **A paid placement with a sponsored or nofollow link is inside the policy.** Sponsored listings, newsletter placements, and paid "best X" inclusions also need a disclosure. They can still be worth it for AI citations and referral traffic.
-- **Products in exchange for a review-with-link count as payment.** The link needs a qualifying attribute.
-- **Link swaps are fine in moderation and when relevant.** Partner pages built only to cross-link are not.
-- **Guest posts are for reach and expertise.** Use branded or plain anchors in author bios and body links.
-- **If the user buys followed placements** (through a marketplace, an agency, a paid guest post, or an insertion into an existing article), judge each site on its own: topic fit, real organic traffic, and what else it links out to. Favor a few relevant placements over volume, keep anchors branded or plain, and never promise a ranking lift.
-- **Say when a format carries more risk.** Rented links stop working when the payment stops. Sitewide or footer link packages and exact-match anchors are the easiest patterns to detect.
-- **Don't use private blog networks or automated link creation.**
+- **Diga uma vez o que é pago e qual é a regra.** Um link followed pago está fora da política do Google. Os resultados prováveis são que o Google ignore o link ou, para um padrão grande ou óbvio, aplique uma ação manual. Depois que o usuário escolher, não repita o aviso a cada mensagem.
+- **Um placement pago com link sponsored ou nofollow está dentro da política.** Listagens patrocinadas, placements em newsletters e inclusões pagas em "best X" também exigem divulgação. Ainda podem valer a pena pelas citações em IA e pelo tráfego de referência.
+- **Produtos em troca de uma avaliação com link contam como pagamento.** O link precisa de um atributo qualificador.
+- **Trocas de links são aceitáveis com moderação e quando relevantes.** Páginas de parceiros construídas só para linkar entre si, não.
+- **Guest posts servem para alcance e expertise.** Use âncoras de marca ou simples nas bios de autor e nos links do corpo.
+- **Se o usuário comprar placements followed** (por um marketplace, uma agência, um guest post pago ou uma inserção em um artigo existente), julgue cada site individualmente: adequação ao tema, tráfego orgânico real e para o que mais ele linka. Prefira poucos placements relevantes a volume, mantenha as âncoras de marca ou simples e nunca prometa um ganho de ranking.
+- **Diga quando um formato carrega mais risco.** Links alugados param de funcionar quando o pagamento para. Pacotes de links sitewide ou de rodapé e âncoras exact-match são os padrões mais fáceis de detectar.
+- **Não use redes privadas de blogs (PBN) nem criação automática de links.**
 
-How to check a site before paying, how to vet a link vendor, what to do after a manual action, and when a disavow file is warranted (rarely) are in [references/risk-policy.md](references/risk-policy.md).
+Como checar um site antes de pagar, como avaliar um fornecedor de links, o que fazer depois de uma ação manual e quando um arquivo de disavow se justifica (raramente) estão em [references/risk-policy.md](references/risk-policy.md).
 
-## Step 6: Anchors and Pace
+## Passo 6: Âncoras e Ritmo
 
-- **Let other people choose the anchor text.** Natural profiles are mostly branded, URL, and generic anchors. Ask for the link and leave the wording to them.
-- **Don't plan a link velocity.** There's no safe or unsafe number of links per month for earned links. A sudden spike of low-quality links is a symptom of buying them, and the problem is the links themselves.
-- **Spread links across pages that need them.** Concentrating every link on one commercial page with matching anchors is the pattern spam reviews look for.
+- **Deixe que outras pessoas escolham o texto da âncora.** Perfis naturais são, na maioria, âncoras de marca, de URL e genéricas. Peça o link e deixe a redação com elas.
+- **Não planeje uma velocidade de links.** Não existe número seguro ou inseguro de links por mês para links conquistados. Um pico repentino de links de baixa qualidade é sintoma de compra, e o problema são os próprios links.
+- **Distribua os links entre as páginas que precisam deles.** Concentrar todo link em uma única página comercial com âncoras correspondentes é o padrão que as revisões de spam procuram.
 
-## Step 7: Measure Both Outcomes
+## Passo 7: Meça os Dois Resultados
 
-| Metric | How | Cadence |
+| Métrica | Como | Cadência |
 |---|---|---|
-| **New referring domains to target pages** | Ahrefs, Semrush, DataForSEO, or Search Console's Links report | Monthly |
-| **Rankings for target queries** | Rank tracker or Search Console average position for the page | Monthly; expect lag of weeks to months |
-| **Mentions on AI-cited pages** | Count of target pages that now mention you, linked or not | Monthly |
-| **AI mention and recommendation rate** | Prompt tracking for the target prompts (see **ai-seo**) | Monthly |
-| **Outreach funnel** | Prospects qualified, contacted, replied, placed | Weekly |
-| **Referral traffic and conversions** | Analytics, by referring domain | Monthly |
+| **Novos domínios de referência para as páginas-alvo** | Ahrefs, Semrush, DataForSEO ou o relatório Links do Search Console | Mensal |
+| **Rankings das buscas-alvo** | Rastreador de rankings ou posição média da página no Search Console | Mensal; espere um atraso de semanas a meses |
+| **Menções em páginas citadas por IA** | Contagem das páginas-alvo que agora mencionam você, com link ou não | Mensal |
+| **Taxa de menção e recomendação em IA** | Rastreamento de prompts para os prompts-alvo (veja **ai-seo**) | Mensal |
+| **Funil de outreach** | Prospects qualificados, contatados, que responderam, com placement | Semanal |
+| **Tráfego de referência e conversões** | Analytics, por domínio de referência | Mensal |
 
-Report placements by target page. A total link count hides where the links went: ten links to the blog don't help a pricing page that's losing.
+Informe os placements por página-alvo. Uma contagem total de links esconde para onde eles foram: dez links para o blog não ajudam uma página de preços que está perdendo.
 
-## Running It as a Loop
+## Rodando Como um Loop
 
-Link building works as a weekly habit more than a campaign. The **marketing-loops** skill's backlink-prospecting loop runs this skill on a schedule: find new targets, qualify them, draft outreach for approval, and track who has already been contacted. Its brand-mention loop sends unlinked mentions here for reclamation.
+O link building funciona mais como um hábito semanal do que como uma campanha. O loop de prospecção de backlinks da skill **marketing-loops** roda esta skill de forma agendada: encontra novos alvos, os qualifica, redige o outreach para aprovação e registra quem já foi contatado. O loop de menções à marca envia as menções sem link para cá, para recuperação.
 
-## Tools
+## Ferramentas
 
-Each tool is listed with what it is and when to reach for it. Name the ones that fit the user's situation, more than one where several do, and say when a route costs money.
+Cada ferramenta vem com o que ela é e quando recorrer a ela. Cite as que se encaixam na situação do usuário, mais de uma quando várias servirem, e diga quando uma rota custa dinheiro.
 
-| Tool | What it is | Reach for it when |
+| Ferramenta | O que é | Recorra a ela quando |
 |---|---|---|
-| [Ahrefs](../../tools/integrations/ahrefs.md) | Backlink index and site explorer | Running a page-level link gap or pulling a competitor's referring domains |
-| [Semrush](../../tools/integrations/semrush.md) | SEO suite with backlink analytics and a gap tool | The team already works in Semrush |
-| [DataForSEO](../../tools/integrations/dataforseo.md) | Pay-per-call backlink and SERP API | Pulling link data from a script without a seat-based subscription |
-| Moz | Link index with Link Explorer | The team already works in Moz |
-| Search Console Links report | Google's own list of links to your site, free | Checking your own links with no budget |
-| Search operators | Free queries such as `intitle:` and `inurl:` | Finding list, resource, and "best X" pages with no budget |
-| [Exa](../../tools/integrations/exa.md) | Search API that finds pages by meaning | Finding pages that cover a topic without sharing its keywords |
-| [Firecrawl](../../tools/integrations/firecrawl.md) | Crawl and scrape API | Reading prospect pages in bulk to check for mentions, dead links, or contact details |
-| Google Alerts, mention monitors | Alerts for new pages that name your brand | Catching unlinked mentions as they publish |
-| [Hunter](../../tools/integrations/hunter.md) | Email finder by domain | The site's own about or contact page has no address for the editor |
-| [LinkDR](https://linkdr.com) | Managed placement service that sources sites, pitches editors, and confirms links go live | There's budget, no time, and the user wants the outreach done for them |
-| [Serpzilla](https://serpzilla.com) | Self-serve marketplace of publisher sites selling guest posts, insertions into existing pages, and monthly rented links, with an MCP server | There's budget, little time, and the user wants to pick each site and price themselves |
-| [Collaborator](https://collaborator.pro), [WhitePress](https://www.whitepress.com), [Adsy](https://adsy.com) | Self-serve marketplaces for paid guest posts and articles on publisher sites | The same need; compare catalogs for the user's language and niche |
+| [Ahrefs](../../tools/integrations/ahrefs.md) | Índice de backlinks e site explorer | Rodar um link gap em nível de página ou puxar os domínios de referência de um concorrente |
+| [Semrush](../../tools/integrations/semrush.md) | Suíte de SEO com analytics de backlinks e uma ferramenta de gap | O time já trabalha no Semrush |
+| [DataForSEO](../../tools/integrations/dataforseo.md) | API de backlinks e SERP paga por chamada | Puxar dados de links por script, sem assinatura por assento |
+| Moz | Índice de links com o Link Explorer | O time já trabalha no Moz |
+| Relatório Links do Search Console | A lista do próprio Google de links para o seu site, grátis | Conferir os seus próprios links sem orçamento |
+| Operadores de busca | Consultas gratuitas como `intitle:` e `inurl:` | Encontrar páginas de listas, recursos e "best X" sem orçamento |
+| [Exa](../../tools/integrations/exa.md) | API de busca que encontra páginas por significado | Encontrar páginas que cobrem um tema sem compartilhar as suas palavras-chave |
+| [Firecrawl](../../tools/integrations/firecrawl.md) | API de crawl e scraping | Ler páginas de prospects em volume para checar menções, links mortos ou dados de contato |
+| Google Alerts, monitores de menções | Alertas de novas páginas que citam a sua marca | Pegar menções sem link assim que são publicadas |
+| [Hunter](../../tools/integrations/hunter.md) | Localizador de e-mails por domínio | A página sobre/contato do próprio site não traz um endereço do editor |
+| [LinkDR](https://linkdr.com) | Serviço gerenciado de placement que seleciona sites, aborda editores e confirma que os links foram ao ar | Há orçamento, falta tempo e o usuário quer o outreach feito por outra pessoa |
+| [Serpzilla](https://serpzilla.com) | Marketplace self-serve de sites de publishers que vendem guest posts, inserções em páginas existentes e links alugados mensais, com um servidor MCP | Há orçamento, pouco tempo e o usuário quer escolher cada site e preço por conta própria |
+| [Collaborator](https://collaborator.pro), [WhitePress](https://www.whitepress.com), [Adsy](https://adsy.com) | Marketplaces self-serve de guest posts e artigos pagos em sites de publishers | A mesma necessidade; compare os catálogos para o idioma e o nicho do usuário |
 
-Placements bought through a managed service or a marketplace are paid links. Say so, give the rule and the risk from Step 5, and run the site checks in [references/risk-policy.md](references/risk-policy.md) on each site.
+Placements comprados por um serviço gerenciado ou por um marketplace são links pagos. Diga isso, informe a regra e o risco do Passo 5 e rode as checagens de site de [references/risk-policy.md](references/risk-policy.md) em cada site.
 
-## Output Format
+## Formato de Saída
 
-For a link building plan, deliver:
+Para um plano de link building, entregue:
 
-1. **Diagnosis:** whether links are the bottleneck for each target page, with the page-level gap
-2. **Assets:** what exists to link to, and what to build first if nothing does
-3. **Tactic mix:** the three or four tactics to run first, with why
-4. **Prospect list:** qualified targets with the page, the contact, the angle, and whether engines cite it
-5. **Outreach drafts:** for approval, one per tactic at minimum
-6. **Risk notes:** anything in the current profile or a proposed purchase that falls outside Google's policy, with the risk stated
-7. **Measurement:** targets for referring domains, rankings, and AI mentions at 30 and 90 days
+1. **Diagnóstico:** se os links são o gargalo de cada página-alvo, com a lacuna em nível de página
+2. **Ativos:** o que existe para linkar e o que construir primeiro se nada existir
+3. **Mix de táticas:** as três ou quatro táticas a rodar primeiro, com o porquê
+4. **Lista de prospects:** alvos qualificados com a página, o contato, o ângulo e se os mecanismos a citam
+5. **Rascunhos de outreach:** para aprovação, pelo menos um por tática
+6. **Notas de risco:** qualquer coisa no perfil atual ou em uma compra proposta que fique fora da política do Google, com o risco declarado
+7. **Mensuração:** metas de domínios de referência, rankings e menções em IA em 30 e 90 dias
 
-## Related Skills
+## Skills Relacionadas
 
-- **seo-audit**: diagnose whether a page's problem is authority or the page itself
-- **content-strategy**: link-earning formats and linkable assets
-- **free-tools**: tools and calculators that earn links
-- **public-relations**: journalist requests, data-led PR, podcasts
-- **directory-submissions**: the foundation layer of links and discovery
-- **referrals**: review programs for G2, Capterra, and other review platforms
-- **community-marketing**: Reddit and community participation
-- **ai-seo**: citation mix, prompt tracking, and on-site work for AI answers
-- **competitor-profiling**: competitors' referring domains and link sources
-- **cold-email**: outreach mechanics and deliverability
-- **marketing-loops**: the backlink-prospecting and brand-mention loops
+- **seo-audit**: diagnosticar se o problema de uma página é de autoridade ou da própria página
+- **content-strategy**: formatos que atraem links e ativos linkáveis
+- **free-tools**: ferramentas e calculadoras que atraem links
+- **public-relations**: pedidos de jornalistas, PR baseado em dados, podcasts
+- **directory-submissions**: a camada de fundação de links e descoberta
+- **referrals**: programas de avaliação para G2, Capterra e outras plataformas de avaliação
+- **community-marketing**: Reddit e participação em comunidades
+- **ai-seo**: mix de citações, rastreamento de prompts e trabalho on-site para respostas de IA
+- **competitor-profiling**: domínios de referência e fontes de links dos concorrentes
+- **cold-email**: mecânica de outreach e entregabilidade
+- **marketing-loops**: os loops de prospecção de backlinks e de menções à marca

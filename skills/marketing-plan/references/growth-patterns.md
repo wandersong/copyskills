@@ -1,200 +1,200 @@
-# Growth Patterns — The Real Shape of SaaS Growth
+# Padrões de Crescimento — O formato real do crescimento de SaaS
 
-The 12-month outlook in every plan (Section 10) describes a trajectory. This doc names the shape of that trajectory honestly — what real SaaS growth looks like, when to expect plateaus, and how to plan for the next leg of growth before the current one stalls.
+A visão de 12 meses de todo plano (Seção 10) descreve uma trajetória. Este documento nomeia o formato dessa trajetória com honestidade — como é o crescimento real de SaaS, quando esperar platôs e como planejar a próxima perna do crescimento antes que a atual emperre.
 
-Excerpted and adapted from *Founding Marketing* by Corey Haines.
+Trecho adaptado de *Founding Marketing*, de Corey Haines.
 
-## Contents
-- [The long, slow SaaS ramp of death](#the-long-slow-saas-ramp-of-death)
-- [Two real growth patterns (and the exponential myth)](#two-real-growth-patterns-and-the-exponential-myth)
-- [Layering growth curves: Channel × Product × Market](#layering-growth-curves--channel--product--market)
-- [The 70/20/10 resource-allocation rule](#the-702010-resource-allocation-rule)
-- [Weekly tracking cadence and plateau alerts](#weekly-tracking-cadence-and-plateau-alerts)
-- [The 3-3-2-2-2 VC growth path](#the-3-3-2-2-2-vc-growth-path)
-- [How this informs the plan](#how-this-informs-the-plan)
-- [Operational guidance for the planner](#operational-guidance-for-the-planner)
+## Conteúdo
+- [A longa e lenta rampa mortal do SaaS](#a-longa-e-lenta-rampa-mortal-do-saas)
+- [Dois padrões reais de crescimento (e o mito do exponencial)](#dois-padrões-reais-de-crescimento-e-o-mito-do-exponencial)
+- [Empilhando curvas de crescimento: Canal × Produto × Mercado](#empilhando-curvas-de-crescimento--canal--produto--mercado)
+- [A regra de alocação de recursos 70/20/10](#a-regra-de-alocação-de-recursos-702010)
+- [Cadência semanal de acompanhamento e alertas de platô](#cadência-semanal-de-acompanhamento-e-alertas-de-platô)
+- [O caminho de crescimento de VC 3-3-2-2-2](#o-caminho-de-crescimento-de-vc-3-3-2-2-2)
+- [Como isso informa o plano](#como-isso-informa-o-plano)
+- [Orientação operacional para quem planeja](#orientação-operacional-para-quem-planeja)
 
-## The long, slow SaaS ramp of death
+## A longa e lenta rampa mortal do SaaS
 
-Pitch decks show hockey sticks. Real growth shows a series of S-curves — each representing a distinct phase followed by a plateau that tests resolve and creativity.
+Pitch decks mostram tacos de hóquei. O crescimento real mostra uma série de curvas em S — cada uma representando uma fase distinta, seguida de um platô que testa a determinação e a criatividade.
 
-### Phase 1 — $0 → $10K ARR (the grueling phase)
+### Fase 1 — US$ 0 → US$ 10 mil de ARR (a fase exaustiva)
 
-The hardest milestone. Every customer is a hard-won victory. Typical time: **6–12 months.** Most companies pivot the product multiple times during this phase.
+O marco mais difícil. Cada cliente é uma vitória suada. Tempo típico: **6–12 meses.** A maioria das empresas pivota o produto várias vezes nessa fase.
 
-What it requires:
-- Runway long enough to keep experimenting until something clicks
-- A financial cushion or additional income sources (often the difference between success and shutdown)
-- Tolerance for ambiguity — the product positioning, the pricing, and the channel can all still be wrong at this stage
+O que ela exige:
+- Runway longo o bastante para continuar experimentando até algo funcionar
+- Um colchão financeiro ou fontes de renda adicionais (muitas vezes a diferença entre o sucesso e o encerramento)
+- Tolerância à ambiguidade — o posicionamento do produto, o preço e o canal ainda podem estar errados nessa etapa
 
-### Phase 2 — $10K → $100K ARR (the treacherous middle)
+### Fase 2 — US$ 10 mil → US$ 100 mil de ARR (o meio traiçoeiro)
 
-The middle ground that kills most promising startups. The average company reaches ~$40K ARR in year one. The danger: enough revenue to prove the concept, not enough to support a team.
+O território intermediário que mata a maioria das startups promissoras. A empresa média chega a ~US$ 40 mil de ARR no primeiro ano. O perigo: receita suficiente para provar o conceito, mas insuficiente para sustentar um time.
 
-The threshold to watch for: **$8–10K MRR.** That's when founders can typically go full-time on the business without other income sources. Until then, careful cash management or side income carries the company through.
+O limiar a observar: **US$ 8–10 mil de MRR.** É quando os fundadores costumam conseguir se dedicar em tempo integral ao negócio sem outras fontes de renda. Até lá, uma gestão cuidadosa de caixa ou uma renda complementar sustenta a empresa.
 
-Companies that flame out in Phase 2 usually run out of runway just as things start working.
+As empresas que queimam na Fase 2 normalmente ficam sem runway justamente quando as coisas começam a funcionar.
 
-### Phase 3 — $100K → $1M ARR (the acceleration phase)
+### Fase 3 — US$ 100 mil → US$ 1 milhão de ARR (a fase de aceleração)
 
-Where things get interesting. Typical time: nearly 2 years total to reach $1M. But there's an acceleration pattern: **once across $100K, companies often double from $100K → $200K in one-third the time it took to reach the first $100K.**
+Onde as coisas ficam interessantes. Tempo típico: quase 2 anos no total para chegar a US$ 1 milhão. Mas há um padrão de aceleração: **depois de passar dos US$ 100 mil, as empresas frequentemente dobram de US$ 100 mil → US$ 200 mil em um terço do tempo que levaram para chegar aos primeiros US$ 100 mil.**
 
-Why: critical mass kicks in. Word-of-mouth starts working. Early customers become your best salespeople. The product has proven itself, and growth becomes more about execution than experimentation.
+Por quê: a massa crítica entra em ação. O boca a boca começa a funcionar. Os primeiros clientes viram seus melhores vendedores. O produto se provou, e o crescimento passa a ser mais sobre execução do que sobre experimentação.
 
-This is the phase where the marketing plan's 90-day roadmap (Section 9) starts compounding instead of just covering ground.
+É a fase em que o roadmap de 90 dias do plano (Seção 9) começa a se compor, em vez de apenas cobrir terreno.
 
-## Two real growth patterns (and the exponential myth)
+## Dois padrões reais de crescimento (e o mito do exponencial)
 
-The myth: successful SaaS companies grow exponentially, doubling revenue month over month like clockwork.
+O mito: empresas de SaaS bem-sucedidas crescem de forma exponencial, dobrando a receita mês a mês como um relógio.
 
-The reality: two distinct patterns, often combining at scale to *look* exponential when zoomed out.
+A realidade: dois padrões distintos, que frequentemente se combinam em escala e *parecem* exponenciais quando vistos de longe.
 
-### Pattern 1 — Linear growth
+### Padrão 1 — Crescimento linear
 
-Build a predictable revenue machine. Find a channel that works (content, partnerships, paid, outbound) and steadily scale it. Some companies reliably add **$10K MRR per month** through a well-oiled marketing engine.
+Construa uma máquina de receita previsível. Encontre um canal que funcione (conteúdo, parcerias, mídia paga, outbound) e escale-o de forma constante. Algumas empresas acrescentam de forma confiável **US$ 10 mil de MRR por mês** com um motor de marketing bem lubrificado.
 
-Less sexy than exponential. Far more sustainable. Crucially, **plannable**: when you know what you can count on adding each month, hiring decisions, product roadmap, and expansion planning all become tractable.
+Menos sedutor do que o exponencial. Muito mais sustentável. E, crucialmente, **planejável**: quando você sabe com o que pode contar a cada mês, as decisões de contratação, o roadmap de produto e o planejamento de expansão se tornam tratáveis.
 
-### Pattern 2 — Step-function growth
+### Padrão 2 — Crescimento em degraus
 
-Periods of plateau followed by sudden jumps. Jumps aren't random — they're triggered by specific events:
-- Breaking into a new market segment (e.g., enterprise after starting SMB)
-- Launching a major product expansion (new feature line, new tier)
-- Cracking a new marketing channel that compounds
+Períodos de platô seguidos de saltos repentinos. Os saltos não são aleatórios — são disparados por eventos específicos:
+- Entrar em um novo segmento de mercado (ex.: enterprise depois de começar em SMB)
+- Lançar uma grande expansão de produto (nova linha de funcionalidades, novo tier)
+- Destravar um novo canal de marketing que se compõe
 
-Example: one founder saw revenue triple in two months after launching enterprise features — following six months of flat growth.
+Exemplo: um fundador viu a receita triplicar em dois meses após lançar funcionalidades enterprise — depois de seis meses de crescimento estagnado.
 
-Key insight for the plan: **each step requires deliberate action and investment.** Steps don't happen by waiting. While standing on the current step, you have to be actively building the next one.
+Insight central para o plano: **cada degrau exige ação deliberada e investimento.** Degraus não acontecem esperando. Enquanto você está no degrau atual, precisa estar construindo ativamente o próximo.
 
-### How they combine
+### Como eles se combinam
 
-Zoom out far enough and a series of linear phases + step functions can look exponential. That's where the myth comes from. Understanding it's actually a series of plannable shapes changes how you build the plan:
+Se você se afastar o bastante, uma série de fases lineares + funções de degrau pode parecer exponencial. É daí que vem o mito. Entender que na verdade é uma série de formatos planejáveis muda a forma de montar o plano:
 
-- Don't chase the myth of doubling every month
-- Build sustainable linear systems (Sections 4–8 AARRR moves)
-- Plan deliberate step functions (Section 10 12-month milestones)
+- Não persiga o mito de dobrar todo mês
+- Construa sistemas lineares sustentáveis (movimentos AARRR das Seções 4–8)
+- Planeje degraus deliberados (marcos de 12 meses da Seção 10)
 
-## Layering growth curves — Channel × Product × Market
+## Empilhando curvas de crescimento — Canal × Produto × Mercado
 
-The secret to sustained growth isn't one perfect channel. It's orchestrating multiple S-curves that work together. Three S-curves to track:
+O segredo do crescimento sustentado não é um canal perfeito. É orquestrar várias curvas em S que trabalham juntas. Três curvas em S para acompanhar:
 
-### Channel S-curves
+### Curvas em S de canais
 
-Every marketing channel has its own lifecycle:
-- **SEO** — 6–12 months to mature; once it does, steady leads for years. Marathon runner.
-- **Paid ads** — quick wins; diminishing returns as you scale.
-- **Content marketing** — slow to start, compounds beautifully over time.
-- **Partnerships / co-marketing** — episodic; high yield when the right partner aligns.
-- **Outbound** — predictable when calibrated; CAC-heavy and plateaus at team capacity.
-- **PR** — spike-driven; sustains awareness rather than direct conversion.
+Todo canal de marketing tem o seu próprio ciclo de vida:
+- **SEO** — 6–12 meses para amadurecer; depois disso, leads constantes por anos. Corredor de maratona.
+- **Anúncios pagos** — vitórias rápidas; retornos decrescentes à medida que você escala.
+- **Marketing de conteúdo** — lento para começar, se compõe lindamente com o tempo.
+- **Parcerias / co-marketing** — episódico; alto rendimento quando o parceiro certo se alinha.
+- **Outbound** — previsível quando calibrado; pesado em CAC e estaciona na capacidade do time.
+- **PR** — movido por picos; sustenta a consciência em vez de gerar conversão direta.
 
-**The rule:** start the next channel before the current one plateaus. Riding one channel to its ceiling before investing in the next produces a multi-month growth plateau that takes more effort to break out of than it would have taken to start the next channel earlier.
+**A regra:** comece o próximo canal antes que o atual estabilize. Cavalgar um canal até o teto antes de investir no próximo produz um platô de crescimento de vários meses, que dá mais trabalho para romper do que teria dado começar o próximo canal mais cedo.
 
-In the plan: Section 4 (Acquisition) names current channels, planned channels, and skipped channels. The 12-month roadmap (Section 10) sequences when the next channel investment begins.
+No plano: a Seção 4 (Aquisição) nomeia canais atuais, planejados e descartados. O roadmap de 12 meses (Seção 10) sequencia quando começa o investimento no próximo canal.
 
-### Product S-curves
+### Curvas em S de produto
 
-Your core product naturally hits a growth ceiling as you saturate the initial market. Pushing harder on the same features doesn't break through. What does:
+O seu produto central naturalmente bate em um teto de crescimento à medida que você satura o mercado inicial. Pisar mais fundo nas mesmas funcionalidades não rompe esse teto. O que rompe:
 
-- Adding features that target new use cases
-- Extending the product line to serve adjacent needs
-- Expanding into new market segments (e.g., team collaboration added to a single-user tool — opens a new market)
+- Acrescentar funcionalidades que mirem novos casos de uso
+- Estender a linha de produto para atender necessidades adjacentes
+- Expandir para novos segmentos de mercado (ex.: colaboração em time adicionada a uma ferramenta de usuário único — abre um novo mercado)
 
-In the plan: Sections 5 (Activation) and 8 (Revenue) name where the product needs to grow to unlock the next growth tier.
+No plano: as Seções 5 (Ativação) e 8 (Receita) nomeiam onde o produto precisa crescer para liberar o próximo patamar de crescimento.
 
-### Market S-curves
+### Curvas em S de mercado
 
-Every market segment has its own growth ceiling. Time the expansion into the next segment while the current segment is still showing strong growth. Common patterns:
+Todo segmento de mercado tem o seu próprio teto de crescimento. Faça o timing da expansão para o próximo segmento enquanto o atual ainda mostra crescimento forte. Padrões comuns:
 
 - SMB → mid-market → enterprise
-- Single vertical → adjacent verticals
-- Domestic → international
+- Uma vertical → verticais adjacentes
+- Doméstico → internacional
 
-Waiting until a segment is saturated makes the transition harder.
+Esperar um segmento saturar torna a transição mais difícil.
 
-In the plan: Section 2 (Strategic frame) names current segment + future segments. Section 10 (12-month outlook) sequences when expansion moves begin.
+No plano: a Seção 2 (Quadro estratégico) nomeia o segmento atual + os segmentos futuros. A Seção 10 (Visão de 12 meses) sequencia quando os movimentos de expansão começam.
 
-### The orchestration
+### A orquestração
 
-The real magic: while SEO is maturing, you're using paid for quick wins. As those channels mature, you're developing product features that unlock enterprise. Meanwhile, the groundwork for international expansion is being laid for when domestic saturates.
+A verdadeira mágica: enquanto o SEO amadurece, você usa mídia paga para vitórias rápidas. À medida que esses canais amadurecem, você desenvolve funcionalidades de produto que destravam o enterprise. Enquanto isso, a base para a expansão internacional vai sendo preparada para quando o mercado doméstico saturar.
 
-This is the operational thesis behind the AARRR mapping (Sections 4–8) and the 12-month outlook (Section 10): each section is a curve, and the plan sequences them so the next curve is ramping while the current one is still growing.
+Essa é a tese operacional por trás do mapeamento AARRR (Seções 4–8) e da visão de 12 meses (Seção 10): cada seção é uma curva, e o plano as sequencia para que a próxima curva esteja subindo enquanto a atual ainda cresce.
 
-## The 70/20/10 resource-allocation rule
+## A regra de alocação de recursos 70/20/10
 
-Layering S-curves only works if the next curve is funded *before* the current one plateaus. The 70/20/10 rule is the budgeting discipline that guarantees it. Split marketing effort and spend across three buckets:
+Empilhar curvas em S só funciona se a próxima curva for financiada *antes* de a atual estabilizar. A regra 70/20/10 é a disciplina orçamentária que garante isso. Divida o esforço e o gasto de marketing em três baldes:
 
-| Bucket | Share | What it covers |
+| Balde | Fatia | O que cobre |
 |---|---|---|
-| **Current** | **70%** | The initiatives already working — the channels, content, and campaigns driving today's growth. Protect and optimize. |
-| **Next** | **20%** | The S-curve you're deliberately building — the channel/product/market bet that becomes the *current* 70% in 2–4 quarters. |
-| **Experimental** | **10%** | Unproven bets and small tests. Most fail; the ones that work graduate into the 20%, then the 70%. |
+| **Atual** | **70%** | As iniciativas que já funcionam — os canais, conteúdos e campanhas que movem o crescimento de hoje. Proteger e otimizar. |
+| **Próximo** | **20%** | A curva em S que você está construindo de propósito — a aposta de canal/produto/mercado que vira o *atual* 70% em 2–4 trimestres. |
+| **Experimental** | **10%** | Apostas não comprovadas e pequenos testes. A maioria falha; as que funcionam se graduam para os 20% e depois para os 70%. |
 
-Why it matters for the plan:
+Por que isso importa para o plano:
 
-- It operationalizes "start the next S-curve before the current one plateaus" — the 20% + 10% *is* the next curve, funded on purpose rather than scrambled for after a plateau hits.
-- It maps cleanly onto the **10–20% experimental budget buffer** in `budget-planning.md` — the experimental layer is the 10% here.
-- It gives Section 11 (Ops stack) and Section 10 (12-month outlook) a defensible allocation logic instead of dumping the whole budget into what's currently working.
+- Operacionaliza "comece a próxima curva em S antes que a atual estabilize" — os 20% + 10% *são* a próxima curva, financiada de propósito, em vez de improvisada depois que o platô bate.
+- Mapeia de forma limpa no **buffer de orçamento experimental de 10–20%** do `budget-planning.md` — a camada experimental é o 10% daqui.
+- Dá à Seção 11 (Stack de ops) e à Seção 10 (Visão de 12 meses) uma lógica de alocação defensável, em vez de jogar o orçamento inteiro no que está funcionando hoje.
 
-**In the plan:** Section 10 (12-month outlook) names what sits in each bucket now, and what's expected to graduate. Section 11 (Ops stack) shows the 70/20/10 split across the AARRR stages. Adjust the ratio by phase — Phase 1 companies (still hunting for any channel that works) may run closer to 40/30/30; Phase 3 companies with a proven engine can run 80/15/5.
+**No plano:** a Seção 10 (Visão de 12 meses) nomeia o que está em cada balde agora e o que deve se graduar. A Seção 11 (Stack de ops) mostra a divisão 70/20/10 pelos estágios do AARRR. Ajuste a proporção por fase — empresas na Fase 1 (ainda caçando qualquer canal que funcione) podem rodar mais perto de 40/30/30; empresas na Fase 3 com um motor comprovado podem rodar 80/15/5.
 
-## Weekly tracking cadence and plateau alerts
+## Cadência semanal de acompanhamento e alertas de platô
 
-S-curve plateaus are the single most important thing to catch early — the whole point of layering curves is to shift weight to the next one *before* the current plateau bites. That requires a review rhythm, not an annual look-back.
+Os platôs das curvas em S são a coisa mais importante a captar cedo — todo o sentido de empilhar curvas é deslocar o peso para a próxima *antes* de o platô atual morder. Isso exige um ritmo de revisão, não uma retrospectiva anual.
 
-### The cadence
+### A cadência
 
-- **Weekly** — review the leading indicators for each active S-curve (new signups per channel, content velocity, activation rate, MRR added). Weekly is frequent enough to spot a curve flattening while there's still time to act.
-- **Monthly** — roll the weeklies up; confirm which bucket (70/20/10) each initiative belongs in and whether anything should graduate or be cut.
-- **Quarterly** — the plan itself adjusts (re-sequence Section 10, reallocate the budget).
+- **Semanal** — revise os indicadores antecedentes de cada curva em S ativa (novos cadastros por canal, velocidade de conteúdo, taxa de ativação, MRR adicionado). A frequência semanal basta para perceber uma curva achatando enquanto ainda há tempo de agir.
+- **Mensal** — consolide os semanais; confirme em qual balde (70/20/10) cada iniciativa está e se algo deve se graduar ou ser cortado.
+- **Trimestral** — o próprio plano se ajusta (re-sequenciar a Seção 10, realocar o orçamento).
 
-### Plateau-indicator alerts
+### Alertas indicadores de platô
 
-Watch for these signals that a curve is topping out — each is a trigger to shift weight toward the next curve, not to push harder on the current one:
+Fique atento a estes sinais de que uma curva está chegando ao topo — cada um é um gatilho para deslocar peso para a próxima curva, não para pisar mais fundo na atual:
 
-- **Week-over-week additions flattening** — the channel is adding the same absolute numbers it did last month despite equal or greater effort (declining marginal return).
-- **Rising CAC on a formerly cheap channel** — paying more for the same result is the classic plateau tell.
-- **Engagement/activation softening at the top of the funnel** — the audience for this channel/message is saturating.
-- **Effort up, output flat** — the team is working harder to hold the line rather than to grow it.
+- **Adições semana a semana achatando** — o canal está adicionando os mesmos números absolutos do mês passado apesar de esforço igual ou maior (retorno marginal decrescente).
+- **CAC subindo em um canal antes barato** — pagar mais pelo mesmo resultado é o sinal clássico de platô.
+- **Engajamento/ativação enfraquecendo no topo do funil** — a audiência desse canal/mensagem está saturando.
+- **Esforço subindo, resultado estagnado** — o time está trabalhando mais para segurar a linha em vez de crescer.
 
-When two or more fire on the same curve, that's the trigger to accelerate the **20% "next" bucket** — the plateau is the moment between two S-curves, and it should already have a successor ramping.
+Quando dois ou mais disparam na mesma curva, é o gatilho para acelerar o **balde "próximo" de 20%** — o platô é o momento entre duas curvas em S, e ele já deveria ter um sucessor subindo.
 
-**In the plan:** Section 13 (Measurement) names the weekly leading indicators per S-curve and the specific plateau thresholds that trigger the next move. This turns "watch for plateaus" from a platitude into an operational alert.
+**No plano:** a Seção 13 (Mensuração) nomeia os indicadores antecedentes semanais por curva em S e os limiares específicos de platô que disparam o próximo movimento. Isso transforma "fique de olho nos platôs" de platitude em alerta operacional.
 
-## The 3-3-2-2-2 VC growth path
+## O caminho de crescimento de VC 3-3-2-2-2
 
-For companies that have crossed $1M ARR and raised institutional capital, the VC benchmark is:
+Para empresas que passaram de US$ 1 milhão de ARR e captaram capital institucional, o benchmark de VC é:
 
-| Year | Multiple | Cumulative ARR (from $1M) |
+| Ano | Múltiplo | ARR acumulado (partindo de US$ 1 milhão) |
 |---|---|---|
-| Year 0 | — | $1M |
-| Year +1 | 3× | $3M |
-| Year +2 | 3× | $9M |
-| Year +3 | 2× | $18M |
-| Year +4 | 2× | $36M |
-| Year +5 | 2× | $72M |
-| Year +6 | 2× | $144M |
-| Year +7 | 2× | $288M |
+| Ano 0 | — | US$ 1 milhão |
+| Ano +1 | 3× | US$ 3 milhões |
+| Ano +2 | 3× | US$ 9 milhões |
+| Ano +3 | 2× | US$ 18 milhões |
+| Ano +4 | 2× | US$ 36 milhões |
+| Ano +5 | 2× | US$ 72 milhões |
+| Ano +6 | 2× | US$ 144 milhões |
+| Ano +7 | 2× | US$ 288 milhões |
 
-Most companies don't hit this. Useful regardless — anchoring the 12-month outlook against this benchmark forces the plan to either (a) match it and show how, or (b) explicitly defend choosing a slower trajectory.
+A maioria das empresas não chega lá. Útil de qualquer forma — ancorar a visão de 12 meses nesse benchmark obriga o plano a (a) igualá-lo e mostrar como, ou (b) defender explicitamente a escolha de uma trajetória mais lenta.
 
-For non-VC-backed (bootstrapped, founder-funded, profit-focused) companies, this curve doesn't apply. Use linear or step-function targeting instead.
+Para empresas sem apoio de VC (bootstrapped, financiadas pelo fundador, focadas em lucro), essa curva não se aplica. Use metas lineares ou em degraus.
 
-## How this informs the plan
+## Como isso informa o plano
 
-| Section | What to include |
+| Seção | O que incluir |
 |---|---|
-| **3 (Current state)** | Where the company is on each S-curve (channel maturity, product maturity, market saturation). Name the current phase ($0–10K / $10K–100K / $100K–1M / $1M+). |
-| **4 (Acquisition)** | Current channels + their position on the S-curve (early / mature / plateauing). Next channel investment with rationale. |
-| **5–8 (AARRR)** | Each section names the binding constraint at the current phase. For Phase 2 companies, Activation is usually the leverage point. For Phase 3, Retention + Referral compound the existing growth. |
-| **9 (90-day roadmap)** | Linear-pattern moves dominate (predictable additions). Step-function setups (the build-up to a launch, an enterprise tier, a new market segment) live here. |
-| **10 (12-month outlook)** | Sequence channel S-curves, product S-curves, market S-curves. Apply the 70/20/10 split (current / next / experimental) so the next curve is funded before the current one plateaus. If VC-backed Series A+, anchor against 3-3-2-2-2. If not, name the linear or step-function targets. |
-| **11 (Ops stack)** | Show the 70/20/10 allocation across the AARRR stages — what share protects what's working vs. builds the next curve vs. experiments. |
-| **13 (Measurement)** | The north-star metric reflects the current phase (Phase 1 is usually pure new-signup; Phase 3 is usually expansion ARR or NRR). Name the weekly leading indicators per S-curve and the plateau thresholds that trigger the next move. |
+| **3 (Estado atual)** | Onde a empresa está em cada curva em S (maturidade do canal, maturidade do produto, saturação do mercado). Nomeie a fase atual (US$ 0–10 mil / US$ 10 mil–100 mil / US$ 100 mil–1 milhão / US$ 1 milhão+). |
+| **4 (Aquisição)** | Canais atuais + sua posição na curva em S (inicial / maduro / estabilizando). Próximo investimento em canal, com justificativa. |
+| **5–8 (AARRR)** | Cada seção nomeia a restrição limitante na fase atual. Para empresas na Fase 2, a Ativação costuma ser o ponto de alavancagem. Na Fase 3, Retenção + Referral compõem o crescimento existente. |
+| **9 (Roadmap de 90 dias)** | Movimentos de padrão linear dominam (adições previsíveis). Os preparativos para degraus (a construção até um lançamento, um tier enterprise, um novo segmento de mercado) ficam aqui. |
+| **10 (Visão de 12 meses)** | Sequencie curvas em S de canal, de produto e de mercado. Aplique a divisão 70/20/10 (atual / próximo / experimental) para que a próxima curva seja financiada antes de a atual estabilizar. Se for Série A+ com apoio de VC, ancore na 3-3-2-2-2. Se não, nomeie as metas lineares ou em degraus. |
+| **11 (Stack de ops)** | Mostre a alocação 70/20/10 pelos estágios do AARRR — que fatia protege o que funciona, qual constrói a próxima curva e qual experimenta. |
+| **13 (Mensuração)** | A métrica norte reflete a fase atual (a Fase 1 costuma ser puro novo cadastro; a Fase 3 costuma ser ARR de expansão ou NRR). Nomeie os indicadores antecedentes semanais por curva em S e os limiares de platô que disparam o próximo movimento. |
 
-## Operational guidance for the planner
+## Orientação operacional para quem planeja
 
-- **Don't promise exponential.** If the plan implies doubling every month, the founder will use it against you in 90 days. Linear + step-function is honest.
-- **Name the binding constraint.** Phase 1 binding constraint is finding any channel that works. Phase 2 is funding the team. Phase 3 is breaking the ceiling on whichever channel got you here.
-- **Plateaus aren't failures.** They're the moment between two S-curves. The plan should anticipate them and stage the next move.
-- **Don't conflate "growth" with "growth rate."** A company adding $20K MRR each month for 24 months has built a remarkable machine. The fact that the *percentage* growth rate declines as the base grows is arithmetic, not failure.
+- **Não prometa exponencial.** Se o plano sugere dobrar todo mês, o fundador vai usar isso contra você em 90 dias. Linear + degraus é honesto.
+- **Nomeie a restrição limitante.** A restrição limitante da Fase 1 é achar qualquer canal que funcione. A da Fase 2 é financiar o time. A da Fase 3 é romper o teto do canal que trouxe você até aqui.
+- **Platôs não são fracassos.** São o momento entre duas curvas em S. O plano deve antecipá-los e preparar o próximo movimento.
+- **Não confunda "crescimento" com "taxa de crescimento".** Uma empresa que adiciona US$ 20 mil de MRR a cada mês durante 24 meses construiu uma máquina notável. O fato de a taxa de crescimento *percentual* cair à medida que a base cresce é aritmética, não fracasso.

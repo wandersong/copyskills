@@ -1,59 +1,59 @@
-# LinkedIn Content That Gets Cited by AI
+# Conteúdo do LinkedIn que é citado pela IA
 
-LinkedIn is one of the most-cited domains for professional and B2B queries. But which LinkedIn surface gets cited depends heavily on the engine, and the mix moved sharply during 2026. Treat every number here as a dated snapshot and check your own prompts.
+O LinkedIn é um dos domínios mais citados em consultas profissionais e B2B. Mas qual superfície do LinkedIn é citada depende muito do mecanismo, e o mix mudou bastante durante 2026. Trate todo número aqui como um retrato datado e confira os seus próprios prompts.
 
-## Contents
-- Which Surface, Which Engine
-- Who Can Crawl What
-- What Makes LinkedIn Content Citable
-- Durability
-- Risks
+## Conteúdo
+- Qual superfície, qual mecanismo
+- Quem pode rastrear o quê
+- O que torna o conteúdo do LinkedIn citável
+- Durabilidade
+- Riscos
 - Checklist
-- Sources
+- Fontes
 
 ---
 
-## Which Surface, Which Engine
+## Qual superfície, qual mecanismo
 
-| Engine | What it cites from LinkedIn (2026) |
+| Mecanismo | O que cita do LinkedIn (2026) |
 |---|---|
-| **ChatGPT** | Shifted from Pulse articles to feed posts. Ahrefs data shows ChatGPT citations of `/pulse/` down ~86% and `/posts/` up ~74% between May and Oct 2026, with a ~36% overall LinkedIn drop in the mid-August retrieval change that also hit Reddit |
-| **Perplexity** | Largest raw count of LinkedIn citations in OtterlyAI's sample and our Ahrefs pull, with company pages the biggest share in Ahrefs. (Semrush, measuring the share of answers that cite LinkedIn at all, found it lower on Perplexity than on ChatGPT or AI Mode, so the ranking depends on the measure) |
-| **Copilot** | Cites LinkedIn heavily and increasingly (citations more than doubled May → Oct 2026, ~6.5× its Reddit citations). Pulse and posts both appear |
-| **Google AI Overviews / AI Mode** | Posts and Pulse both cited, plus company pages |
-| **Gemini** | Almost never cites LinkedIn (~0 in three separate datasets). Don't count on LinkedIn for Gemini visibility |
-| **Claude** | Its search crawler is allowed on articles, posts, profiles, and company pages; little published citation data |
+| **ChatGPT** | Passou de artigos Pulse para posts do feed. Dados da Ahrefs mostram as citações do ChatGPT a `/pulse/` caindo ~86% e a `/posts/` subindo ~74% entre maio e outubro de 2026, com uma queda geral de ~36% do LinkedIn na mudança de recuperação de meados de agosto que também atingiu o Reddit |
+| **Perplexity** | A maior contagem bruta de citações do LinkedIn na amostra da OtterlyAI e na nossa extração da Ahrefs, com as páginas de empresas como a maior parcela na Ahrefs. (A Semrush, medindo a parcela de respostas que citam o LinkedIn de alguma forma, achou-a menor no Perplexity do que no ChatGPT ou no AI Mode, então o ranking depende da medida) |
+| **Copilot** | Cita muito o LinkedIn e cada vez mais (as citações mais que dobraram de maio a outubro de 2026, ~6,5× as citações dele ao Reddit). Pulse e posts aparecem |
+| **Google AI Overviews / AI Mode** | Posts e Pulse citados, mais páginas de empresas |
+| **Gemini** | Quase nunca cita o LinkedIn (~0 em três conjuntos de dados separados). Não conte com o LinkedIn para a visibilidade no Gemini |
+| **Claude** | O crawler de busca dele é permitido em artigos, posts, perfis e páginas de empresas; poucos dados de citação publicados |
 
-**What this means:**
-- Publish both: feed posts for ChatGPT, long-form articles for Perplexity, Copilot, and Google's AI features.
-- Maintain the company page as well as people's profiles. Perplexity cites company pages most; ChatGPT and AI Mode mostly cite individual members.
-- Skip collaborative articles (`/advice/`). They're effectively uncited now.
+**O que isso significa:**
+- Publique nos dois: posts do feed para o ChatGPT, artigos longos para Perplexity, Copilot e os recursos de IA do Google.
+- Mantenha a página da empresa, além dos perfis das pessoas. O Perplexity cita mais as páginas de empresas; ChatGPT e AI Mode citam principalmente membros individuais.
+- Pule os artigos colaborativos (`/advice/`). Hoje, na prática, não são citados.
 
-**Our Ahrefs snapshot** (citations of linkedin.com URLs in Ahrefs' AI-responses data, pulled 2026-10-02; the prompt pool changes over time, so treat as directional):
+**Nosso retrato da Ahrefs** (citações de URLs de linkedin.com nos dados de respostas de IA da Ahrefs, extraídos em 02/10/2026; o conjunto de prompts muda com o tempo, então trate como direcional):
 
-| Path | ChatGPT, May 1 | ChatGPT, now | Perplexity | AI Overviews | AI Mode | Copilot | Gemini |
+| Caminho | ChatGPT, 1º de maio | ChatGPT, agora | Perplexity | AI Overviews | AI Mode | Copilot | Gemini |
 |---|---|---|---|---|---|---|---|
-| All linkedin.com | 239K | 185K | 787K | 352K | 292K | 154K (65K in May) | ~0.7K |
-| `/pulse/` articles | 22.7K | 3.3K | 84K | 43K | 51K | 23K | ~0 |
-| `/posts/` | 17.7K | 30.8K | 133K | 62K | 55K | 18K | 0 |
-| `/company/` | — | — | 474K | 51K | 41K | 15K | — |
-| `/in/` profiles | — | — | 103K | 12K | 13K | 15K | — |
+| Todo o linkedin.com | 239 mil | 185 mil | 787 mil | 352 mil | 292 mil | 154 mil (65 mil em maio) | ~0,7 mil |
+| Artigos `/pulse/` | 22,7 mil | 3,3 mil | 84 mil | 43 mil | 51 mil | 23 mil | ~0 |
+| `/posts/` | 17,7 mil | 30,8 mil | 133 mil | 62 mil | 55 mil | 18 mil | 0 |
+| `/company/` | — | — | 474 mil | 51 mil | 41 mil | 15 mil | — |
+| Perfis `/in/` | — | — | 103 mil | 12 mil | 13 mil | 15 mil | — |
 
 ---
 
-## Who Can Crawl What
+## Quem pode rastrear o quê
 
-LinkedIn's robots.txt (checked 2026-10-02):
+O robots.txt do LinkedIn (conferido em 02/10/2026):
 
-| Crawler | Articles, posts, profiles, company pages |
+| Crawler | Artigos, posts, perfis, páginas de empresas |
 |---|---|
-| Googlebot, Bingbot | Allowed |
-| OAI-SearchBot (ChatGPT search), Claude-SearchBot | Allowed |
-| GPTBot, ChatGPT-User, ClaudeBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended, CCBot | Blocked |
+| Googlebot, Bingbot | Permitido |
+| OAI-SearchBot (busca do ChatGPT), Claude-SearchBot | Permitido |
+| GPTBot, ChatGPT-User, ClaudeBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended, CCBot | Bloqueado |
 
-So ChatGPT and Claude can cite LinkedIn from their search indexes, but their live "go read this page" agents can't fetch it. Perplexity cites LinkedIn most despite both of its bots being blocked, presumably through another index.
+Então ChatGPT e Claude podem citar o LinkedIn a partir dos índices de busca deles, mas os agentes ao vivo de "vá ler esta página" não conseguem buscá-lo. O Perplexity cita mais o LinkedIn apesar de os dois bots dele estarem bloqueados, presumivelmente por meio de outro índice.
 
-**Check your own articles for `noindex`.** LinkedIn appears to noindex some Pulse articles, reportedly from low-follower or low-engagement accounts, and only for crawlers, so the logged-in author never sees it (one small test, n=3). Check both the robots meta tag and the `X-Robots-Tag` header on the final response, for each crawler you care about:
+**Confira os seus próprios artigos em busca de `noindex`.** O LinkedIn parece aplicar noindex a alguns artigos Pulse, segundo relatos de contas com poucos seguidores ou pouco engajamento, e só para crawlers, de modo que o autor logado nunca vê (um pequeno teste, n=3). Confira tanto a meta tag robots quanto o header `X-Robots-Tag` na resposta final, para cada crawler que importa:
 
 ```bash
 URL=https://www.linkedin.com/pulse/your-article-slug
@@ -64,68 +64,68 @@ for UA in Googlebot bingbot OAI-SearchBot; do
 done
 ```
 
-A `noindex` in either place for a crawler means that engine's index likely won't carry the article. An absent tag isn't proof it's indexed; confirm with a `site:` search.
+Um `noindex` em qualquer um dos dois lugares para um crawler significa que o índice daquele mecanismo provavelmente não carregará o artigo. Uma tag ausente não prova que ele está indexado; confirme com uma busca `site:`.
 
 ---
 
-## What Makes LinkedIn Content Citable
+## O que torna o conteúdo do LinkedIn citável
 
-**Supported by independent data:**
-- **Engagement barely matters.** Likes and comments show almost no correlation with citation. The median cited post has 15–25 reactions; 100 reactions get cited about as often as 10,000.
-- **Follower count matters little.** Authors under 500 followers get cited, and about half of citations come from authors under 10K.
-- **Original over reshared.** About 95% of cited posts are original.
-- **Teach something.** Most cited posts share knowledge or advice.
-- **Consistency.** About 75% of cited post authors posted 5+ times in the prior four weeks.
-- **Length.** Cited articles are mostly 500–2,000 words; cited posts mostly 50–300 words.
-- **Recent.** About half of cited content is under three months old.
+**Sustentado por dados independentes:**
+- **O engajamento quase não importa.** Curtidas e comentários mostram quase nenhuma correlação com a citação. O post citado mediano tem de 15 a 25 reações; 100 reações são citadas quase tanto quanto 10.000.
+- **O número de seguidores importa pouco.** Autores com menos de 500 seguidores são citados, e cerca de metade das citações vem de autores com menos de 10 mil.
+- **Original, não compartilhado.** Cerca de 95% dos posts citados são originais.
+- **Ensine algo.** A maioria dos posts citados compartilha conhecimento ou conselhos.
+- **Consistência.** Cerca de 75% dos autores de posts citados publicaram 5 ou mais vezes nas quatro semanas anteriores.
+- **Tamanho.** Os artigos citados têm, na maioria, de 500 a 2.000 palavras; os posts citados, de 50 a 300 palavras.
+- **Recente.** Cerca de metade do conteúdo citado tem menos de três meses.
 
-**Vendor causal model (Scrunch, ~4K posts, treat as directional):** technical detail (+77%), named entities like tools, companies, and people (+33%), and a niche topic (+18%) raised citation. Unicode bold or italic text (−58%) and "link in comments" (−31%) lowered the post's own citations. The study is about ChatGPT, and it also found link-in-comments can help the linked page get cited, so it's a trade-off if your goal is citations for your own site.
+**Modelo causal de fornecedor (Scrunch, ~4 mil posts, trate como direcional):** detalhe técnico (+77%), entidades nomeadas como ferramentas, empresas e pessoas (+33%) e um tema de nicho (+18%) elevaram a citação. Texto em negrito ou itálico Unicode (−58%) e "link nos comentários" (−31%) reduziram as citações do próprio post. O estudo é sobre o ChatGPT e também achou que o link nos comentários pode ajudar a página linkada a ser citada, então há um trade-off se o seu objetivo são citações para o seu próprio site.
 
-**Platform-reported (LinkedIn's guide, Mar 2026):** articles of 800–1,200 words, posts of 200–300 words, post 2–3 times a week. The guide also suggests 3,000+ followers and 10+ comments help, which the independent data above doesn't support.
+**Reportado pela plataforma (guia do LinkedIn, mar/2026):** artigos de 800 a 1.200 palavras, posts de 200 a 300 palavras, publicar 2 a 3 vezes por semana. O guia também sugere que ajudam 3.000+ seguidores e 10+ comentários, o que os dados independentes acima não sustentam.
 
-**Mechanics:**
-- A post's first words become its URL slug, so front-load the target phrase.
-- Structure articles like blog content: clear headings, a direct answer early, specific numbers and names.
-
----
-
-## Durability
-
-- Citations can be durable for specific, low-competition prompts. One B2B writer's six Pulse articles were cited in 54–86% of 28 tracked runs over ~20 weeks for a niche prompt (Kaleigh Moore, Sep 2026, anecdote).
-- At the platform level they're volatile. One fixed-prompt study measured LinkedIn's share of AI answers falling ~65% from Feb to Jul 2026, while others measured it rising on Perplexity over the same months. Track by engine, and don't put all your third-party effort into LinkedIn (see the volatility section in [agent-readiness.md](agent-readiness.md)).
+**Mecânica:**
+- As primeiras palavras de um post viram o slug da URL, então coloque a frase-alvo no começo.
+- Estruture os artigos como conteúdo de blog: títulos claros, uma resposta direta logo no início, números e nomes específicos.
 
 ---
 
-## Risks
+## Durabilidade
 
-- **No canonical control.** LinkedIn sets its own canonical on articles, so a full republish of your blog post competes with your own page. Publish on your site first, then post an adapted version (rewrite a meaningful share of it) or a summary that links back.
-- **You don't own it.** LinkedIn decides indexing, can noindex articles, and changes formats. By default, US members' content can be used to train LinkedIn and Microsoft models.
-- **Gemini blind spot.** Visibility built on LinkedIn won't carry to Gemini.
+- As citações podem ser duráveis para prompts específicos e de baixa concorrência. Seis artigos Pulse de uma redatora B2B foram citados em 54–86% de 28 execuções acompanhadas ao longo de ~20 semanas para um prompt de nicho (Kaleigh Moore, set/2026, anedota).
+- No nível da plataforma, são voláteis. Um estudo de prompt fixo mediu a parcela do LinkedIn nas respostas de IA caindo ~65% de fev a jul de 2026, enquanto outros a mediram subindo no Perplexity nos mesmos meses. Acompanhe por mecanismo e não ponha todo o seu esforço de terceiros no LinkedIn (veja a seção de volatilidade em [agent-readiness.md](agent-readiness.md)).
+
+---
+
+## Riscos
+
+- **Sem controle de canonical.** O LinkedIn define o próprio canonical nos artigos, então republicar por inteiro o seu post de blog compete com a sua própria página. Publique primeiro no seu site e depois poste uma versão adaptada (reescreva uma parte significativa) ou um resumo que linke de volta.
+- **Você não é o dono.** O LinkedIn decide a indexação, pode aplicar noindex em artigos e muda formatos. Por padrão, o conteúdo de membros dos EUA pode ser usado para treinar modelos do LinkedIn e da Microsoft.
+- **Ponto cego do Gemini.** A visibilidade construída no LinkedIn não se transfere para o Gemini.
 
 ---
 
 ## Checklist
 
-- [ ] Feed posts and long-form articles both in the mix, matched to the engines you care about
-- [ ] Company page complete and consistent with your About page (see [positioning-and-consensus.md](positioning-and-consensus.md))
-- [ ] Target phrase in a post's first words
-- [ ] Original, specific, technical content with named entities; no Unicode bold; decide deliberately where the link goes (in-post helps the post, in-comments may help the destination)
-- [ ] Articles checked for crawler `noindex`
-- [ ] Blog posts published on your own site first; LinkedIn version adapted, not duplicated
-- [ ] Citations tracked per engine, re-checked monthly
+- [ ] Posts do feed e artigos longos no mix, combinados com os mecanismos que importam
+- [ ] Página da empresa completa e consistente com a sua página Sobre (veja [positioning-and-consensus.md](positioning-and-consensus.md))
+- [ ] Frase-alvo nas primeiras palavras de um post
+- [ ] Conteúdo original, específico e técnico com entidades nomeadas; sem negrito Unicode; decida de forma deliberada onde o link vai (no post ajuda o post, nos comentários pode ajudar o destino)
+- [ ] Artigos conferidos quanto a `noindex` de crawlers
+- [ ] Posts de blog publicados primeiro no seu próprio site; a versão do LinkedIn adaptada, não duplicada
+- [ ] Citações acompanhadas por mecanismo, reconferidas mensalmente
 
 ---
 
-## Sources
+## Fontes
 
-All dated; most are vendor studies running their own trackers, so none is fully neutral.
+Todas datadas; a maioria são estudos de fornecedores que rodam os próprios trackers, então nenhuma é totalmente neutra.
 
-- Profound, LinkedIn as most-cited domain for professional queries (Mar 2026): https://www.tryprofound.com/blog/linkedin-is-the-most-cited-domain-for-professional-queries-in-ai-search
-- Semrush, LinkedIn AI visibility study, 325K prompts (Mar 2026): https://www.semrush.com/blog/linkedin-ai-visibility-study/
-- OtterlyAI, LinkedIn AI search citations study, 1.31M citations (Jun 2026): https://otterly.ai/blog/linkedin-ai-search-citations-study/
-- Cloro, LinkedIn articles vs posts (Aug–Sep 2026): https://cloro.dev/blog/linkedin-articles-vs-posts/
-- Goodie, social media AI citations study (Sep 2026): https://higoodie.com/blog/social-media-ai-citations-study-2026/
-- Scrunch, LinkedIn posts and ChatGPT citations (May 2026): https://scrunch.com/blog/linkedin-posts-robots-cant-resist-what-data-says-about-chatgpt-citations
-- Mid-August 2026 ChatGPT source shift (Josh Bernstein, Something Inc., summarizing Promptwatch and Petra Labs data; link removed after a security scanner flagged the site). Dated observations, with the limits of those studies: ChatGPT cut Reddit and LinkedIn citations and cited more first-party product docs, help centers, integration pages, and marketplace listings. The lesson that holds beyond August: citation sources shift fast and differ by engine, so don't stake visibility on one third-party platform; keep crawlable, specific, self-contained first-party answers (not behind logins or JavaScript-only UI); and track brand recommendations separately from citation share, since an engine can change which URLs it cites while recommending the same brands.
-- Ahrefs AI responses data by URL path, pulled 2026-10-02 (directional; the prompt pool changes over time)
-- LinkedIn robots.txt, fetched 2026-10-02; LinkedIn's AEO guide (Mar 2026)
+- Profound, LinkedIn como domínio mais citado em consultas profissionais (mar/2026): https://www.tryprofound.com/blog/linkedin-is-the-most-cited-domain-for-professional-queries-in-ai-search
+- Semrush, estudo de visibilidade do LinkedIn em IA, 325 mil prompts (mar/2026): https://www.semrush.com/blog/linkedin-ai-visibility-study/
+- OtterlyAI, estudo de citações do LinkedIn na busca por IA, 1,31 milhão de citações (jun/2026): https://otterly.ai/blog/linkedin-ai-search-citations-study/
+- Cloro, artigos vs posts do LinkedIn (ago–set/2026): https://cloro.dev/blog/linkedin-articles-vs-posts/
+- Goodie, estudo de citações de IA em mídias sociais (set/2026): https://higoodie.com/blog/social-media-ai-citations-study-2026/
+- Scrunch, posts do LinkedIn e citações do ChatGPT (mai/2026): https://scrunch.com/blog/linkedin-posts-robots-cant-resist-what-data-says-about-chatgpt-citations
+- A virada de fontes do ChatGPT em meados de agosto de 2026 (Josh Bernstein, Something Inc., resumindo dados da Promptwatch e da Petra Labs; link removido depois que um scanner de segurança sinalizou o site). Observações datadas, com os limites desses estudos: o ChatGPT cortou citações do Reddit e do LinkedIn e citou mais docs de produto próprios, centrais de ajuda, páginas de integração e listagens de marketplaces. A lição que vale além de agosto: as fontes de citação mudam rápido e diferem por mecanismo, então não aposte a visibilidade em uma só plataforma de terceiros; mantenha respostas próprias rastreáveis, específicas e autossuficientes (não atrás de logins nem de UI só em JavaScript); e acompanhe as recomendações de marca separadamente da parcela de citações, já que um mecanismo pode mudar quais URLs cita enquanto recomenda as mesmas marcas.
+- Dados de respostas de IA da Ahrefs por caminho de URL, extraídos em 02/10/2026 (direcionais; o conjunto de prompts muda com o tempo)
+- robots.txt do LinkedIn, buscado em 02/10/2026; guia de AEO do LinkedIn (mar/2026)

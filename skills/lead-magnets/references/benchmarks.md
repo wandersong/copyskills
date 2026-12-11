@@ -1,129 +1,129 @@
-# Lead Magnet Benchmarks
+# Benchmarks de Iscas Digitais
 
-Reference data for planning and evaluating lead magnet performance.
+Dados de referência para planejar e avaliar o desempenho de iscas digitais.
 
 ---
 
-## Conversion Rate Benchmarks
+## Benchmarks de Taxa de Conversão
 
-### By Format Type
+### Por Tipo de Formato
 
-| Format | Landing Page Conversion | Notes |
+| Formato | Conversão da landing page | Observações |
 |--------|------------------------|-------|
-| Checklist | 30-50% | High because low commitment |
-| Cheat sheet | 25-40% | Quick reference appeal |
-| Template | 25-45% | Immediate utility drives conversion |
-| Ebook/guide | 20-35% | Higher commitment, lower rate |
-| Quiz | 30-50% | Engagement drives completion |
-| Webinar | 20-40% (registration) | 30-50% attendance rate of registrants |
-| Mini-course | 15-30% | Higher commitment, higher quality leads |
-| Free trial | 5-15% | High intent but high friction |
+| Checklist | 30-50% | Alta porque o comprometimento é baixo |
+| Cheat sheet | 25-40% | Apelo de consulta rápida |
+| Template | 25-45% | A utilidade imediata impulsiona a conversão |
+| Ebook/guia | 20-35% | Comprometimento maior, taxa menor |
+| Quiz | 30-50% | O engajamento impulsiona a conclusão |
+| Webinar | 20-40% (inscrição) | 30-50% de comparecimento entre os inscritos |
+| Minicurso | 15-30% | Comprometimento maior, leads de maior qualidade |
+| Teste gratuito | 5-15% | Alta intenção, mas alto atrito |
 
-### By Traffic Source
+### Por Fonte de Tráfego
 
-| Source | Expected Conversion | Why |
+| Fonte | Conversão esperada | Por quê |
 |--------|-------------------|-----|
-| Blog content upgrade | 3-8% of post readers | Contextually relevant |
-| Dedicated landing page (organic) | 20-40% | High intent |
-| Dedicated landing page (paid) | 10-25% | Cold traffic |
-| Exit-intent popup | 2-5% of visitors | Interruption-based |
-| Sidebar/banner CTA | 0.5-2% | Low engagement |
-| Social media link | 10-20% | Warm but browsing |
+| Content upgrade no blog | 3-8% dos leitores do post | Relevante pelo contexto |
+| Landing page dedicada (orgânico) | 20-40% | Alta intenção |
+| Landing page dedicada (pago) | 10-25% | Tráfego frio |
+| Popup de exit-intent | 2-5% dos visitantes | Baseado em interrupção |
+| CTA na barra lateral/banner | 0,5-2% | Baixo engajamento |
+| Link em redes sociais | 10-20% | Morno, mas navegando |
 
-### By Industry (Landing Page)
+### Por Setor (Landing Page)
 
-| Industry | Average Conversion |
+| Setor | Conversão média |
 |----------|-------------------|
-| SaaS/Tech | 15-25% |
-| Marketing/Agency | 20-35% |
-| Finance | 10-20% |
+| SaaS/Tecnologia | 15-25% |
+| Marketing/Agência | 20-35% |
+| Finanças | 10-20% |
 | E-commerce | 10-20% |
-| Education | 20-35% |
-| Health/Wellness | 15-25% |
+| Educação | 20-35% |
+| Saúde/Bem-estar | 15-25% |
 
 ---
 
-## Lead Quality Indicators
+## Indicadores de Qualidade do Lead
 
-### Signals of High-Quality Leads
-- Open first 3 emails at 40%+ rate
-- Click through to content or product pages
-- Return to site within 30 days
-- Match ICP demographics (role, company size, industry)
-- Progress to trial, demo, or purchase within 90 days
+### Sinais de Leads de Alta Qualidade
+- Abrem os 3 primeiros e-mails a uma taxa de 40%+
+- Clicam para páginas de conteúdo ou de produto
+- Voltam ao site em até 30 dias
+- Correspondem à demografia do ICP (cargo, porte da empresa, setor)
+- Avançam para trial, demo ou compra em até 90 dias
 
-### Signals of Low-Quality Leads
-- Unsubscribe within first 3 emails
-- Never open beyond delivery email
-- Use disposable email addresses
-- Don't match target customer profile
-- Downloaded for the content, no product interest
+### Sinais de Leads de Baixa Qualidade
+- Descadastram-se nos 3 primeiros e-mails
+- Nunca abrem nada além do e-mail de entrega
+- Usam endereços de e-mail descartáveis
+- Não correspondem ao perfil do cliente-alvo
+- Baixaram pelo conteúdo, sem interesse no produto
 
-### Quality vs. Quantity by Format
+### Qualidade vs. Quantidade por Formato
 
-| Format | Lead Volume | Lead Quality | Net Value |
+| Formato | Volume de leads | Qualidade do lead | Valor líquido |
 |--------|-------------|-------------|-----------|
-| Generic ebook | High | Low-Medium | Medium |
-| Specific template | Medium | High | High |
-| Industry report | Medium | Medium-High | High |
-| Quiz/assessment | High | Medium (segmentable) | High |
-| Webinar | Low-Medium | High | High |
-| Checklist | High | Low-Medium | Medium |
-| Free trial | Low | Very High | Very High |
+| Ebook genérico | Alto | Baixa-Média | Médio |
+| Template específico | Médio | Alta | Alto |
+| Relatório do setor | Médio | Média-Alta | Alto |
+| Quiz/avaliação | Alto | Média (segmentável) | Alto |
+| Webinar | Baixo-Médio | Alta | Alto |
+| Checklist | Alto | Baixa-Média | Médio |
+| Teste gratuito | Baixo | Altíssima | Altíssimo |
 
 ---
 
-## Cost Benchmarks
+## Benchmarks de Custo
 
-### Cost Per Lead by Channel
+### Custo por Lead por Canal
 
-| Channel | Typical CPL | Notes |
+| Canal | CPL típico | Observações |
 |---------|-------------|-------|
-| Organic search | $0-5 | Lowest, but slow to build |
-| Blog content upgrade | $0-2 | Nearly free if you have traffic |
-| Facebook/Instagram Ads | $3-15 | B2C lower, B2B higher |
-| Google Ads | $10-50 | High intent, higher cost |
-| LinkedIn Ads | $25-75 | B2B, expensive but qualified |
-| Partner co-promotion | $0-5 | Depends on relationship |
+| Busca orgânica | $0-5 | O mais baixo, mas lento para construir |
+| Content upgrade no blog | $0-2 | Quase de graça se você tem tráfego |
+| Anúncios no Facebook/Instagram | $3-15 | B2C mais baixo, B2B mais alto |
+| Google Ads | $10-50 | Alta intenção, custo mais alto |
+| Anúncios no LinkedIn | $25-75 | B2B, caro, mas qualificado |
+| Co-promoção com parceiros | $0-5 | Depende do relacionamento |
 
-### Creation Cost by Format
+### Custo de Criação por Formato
 
-| Format | DIY Cost | With Designer/Freelancer |
+| Formato | Custo se você mesmo fizer | Com designer/freelancer |
 |--------|----------|-------------------------|
-| Checklist | Free | $100-300 |
-| Cheat sheet | Free | $200-500 |
-| Template | Free | $100-500 |
-| Ebook (10-25 pages) | Free | $500-2,000 |
-| Quiz | $0-100/mo (tool) | $500-2,000 |
-| Webinar | Free (Zoom) | $500-1,500 (production) |
-| Mini-course (email) | Free | $500-1,500 (copywriting) |
-| Video course | $0-200 (gear) | $2,000-5,000 |
+| Checklist | Grátis | $100-300 |
+| Cheat sheet | Grátis | $200-500 |
+| Template | Grátis | $100-500 |
+| Ebook (10-25 páginas) | Grátis | $500-2.000 |
+| Quiz | $0-100/mês (ferramenta) | $500-2.000 |
+| Webinar | Grátis (Zoom) | $500-1.500 (produção) |
+| Minicurso (e-mail) | Grátis | $500-1.500 (copywriting) |
+| Curso em vídeo | $0-200 (equipamento) | $2.000-5.000 |
 
 ---
 
-## Timeline Expectations
+## Expectativas de Prazo
 
-### Time to Create
+### Tempo para Criar
 
-| Format | Solo Creator | With Team |
+| Formato | Criador solo | Com equipe |
 |--------|-------------|-----------|
-| Checklist | 1-2 hours | Same day |
-| Cheat sheet | 2-4 hours | Same day |
-| Template | 2-8 hours | 1-2 days |
-| Swipe file | 4-8 hours | 1-2 days |
-| Ebook | 1-3 weeks | 1-2 weeks |
-| Quiz | 1-2 weeks | 1 week |
-| Webinar prep | 1 week | 3-5 days |
-| Mini-course | 1-2 weeks | 1 week |
+| Checklist | 1-2 horas | No mesmo dia |
+| Cheat sheet | 2-4 horas | No mesmo dia |
+| Template | 2-8 horas | 1-2 dias |
+| Swipe file | 4-8 horas | 1-2 dias |
+| Ebook | 1-3 semanas | 1-2 semanas |
+| Quiz | 1-2 semanas | 1 semana |
+| Preparação de webinar | 1 semana | 3-5 dias |
+| Minicurso | 1-2 semanas | 1 semana |
 
-### Time to See Results
+### Tempo para Ver Resultados
 
-| Phase | Timeline |
+| Fase | Prazo |
 |-------|----------|
-| First leads | Immediately with existing traffic or paid |
-| Organic traffic growth | 2-6 months (SEO) |
-| Meaningful lead volume | 1-3 months |
-| Measurable impact on pipeline | 3-6 months |
-| Full ROI assessment | 6-12 months |
+| Primeiros leads | Imediato, com tráfego existente ou pago |
+| Crescimento do tráfego orgânico | 2-6 meses (SEO) |
+| Volume significativo de leads | 1-3 meses |
+| Impacto mensurável no pipeline | 3-6 meses |
+| Avaliação completa de ROI | 6-12 meses |
 
-**Note**: These benchmarks are general guidelines. Your actual results depend on audience, niche, traffic volume, and offer quality. Start measuring from day one and build your own benchmarks.
+**Observação**: estes benchmarks são orientações gerais. Seus resultados reais dependem do público, do nicho, do volume de tráfego e da qualidade da oferta. Comece a medir desde o primeiro dia e construa seus próprios benchmarks.

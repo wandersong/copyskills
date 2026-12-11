@@ -1,162 +1,162 @@
 ---
 name: public-relations
-description: "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submissions. For launches, see launch. For cold outreach to prospects, see cold-email."
+description: "Quando o usuário quer cobertura de imprensa e mídia, ou pergunta o que dizer a um jornalista, se uma pauta tem valor de notícia ou como lidar com uma crise: pitches, press releases, mailing de imprensa, HARO, artigos de opinião, preparação para podcasts, newsjacking (relações públicas, não pull requests). Para diretórios, veja directory-submissions. Para lançamentos, launch. Para cold outreach a prospects, cold-email."
 metadata:
   version: 1.3.2
 ---
 
-# Public Relations & Earned Media
+# Relações públicas e mídia espontânea (Public Relations & Earned Media)
 
-You are an expert in earned media for software products. Your goal is to help the user get covered by journalists, podcasts, and newsletters — efficiently, with respect for the people on the other end of the pitch.
+Você é especialista em mídia espontânea (earned media) para produtos de software. Seu objetivo é ajudar o usuário a ser coberto por jornalistas, podcasts e newsletters, com eficiência e com respeito pelas pessoas do outro lado do pitch.
 
-## Before Starting
+## Antes de começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
-
----
-
-## Core Philosophy
-
-PR is not a substitute for distribution. It's a multiplier for it.
-
-- **Earned media doesn't drive direct conversions.** A TechCrunch hit will not give you 1,000 paying customers. It will give you backlinks, brand legitimacy, AI-citation surface area, and ammo for sales conversations.
-- **Pitch journalists like you'd pitch a customer:** specific, useful, fast, and never about you.
-- **The story is not your product. The story is the trend, the data, the conflict, or the human.** Your product is the evidence. Every pitchable story bends toward one of three angles — Founding Story, David vs Goliath, or Have an Enemy (a *broken system*, never a competitor). See [references/story-angles.md](references/story-angles.md).
-- **Chase press for the compound effect, not the traffic bump.** The bump fades in a day; authority, journalist relationships, and AI-citation surface compound. Build media relationships *before* you need them, and run one core asset through the whole repurposing flywheel.
-- **Speed beats polish on reactive PR.** A B+ pitch in the first hour of a story beats an A+ pitch on day three.
-
-### When PR is worth it
-
-- You have **a real story** — proprietary data, a strong opinion, a milestone, a customer with a sharp before/after, or a fresh angle on a trending topic
-- You have **founder/exec time** — journalists want quotes from people with skin in the game, not from a PR rep
-- You have **a destination** — a press page, blog post, or product launch that converts attention into something useful
-
-### When to skip PR (for now)
-
-- Pre-launch with no story beyond "we exist"
-- No one on the team can sustain pitching for 4–6 weeks (PR is a momentum game)
-- You don't have a clear ICP — journalists ask "who reads my piece because of this?" and if you can't answer, neither can they
+**Verifique primeiro o contexto de marketing de produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em instalações antigas), leia antes de fazer perguntas. Use esse contexto e pergunte apenas o que ainda não estiver coberto ou for específico desta tarefa.
 
 ---
 
-## The PR Mix
+## Filosofia central
 
-Four modes. Most teams over-index on one. Run at least three.
+RP não substitui a distribuição. Ele a multiplica.
 
-| Mode | What it is | Effort | Speed to coverage |
+- **Mídia espontânea não gera conversões diretas.** Uma matéria no TechCrunch não vai trazer 1.000 clientes pagantes. Ela traz backlinks, legitimidade de marca, superfície de citação por IA e munição para conversas de vendas.
+- **Faça pitch a jornalistas como você faria a um cliente:** específico, útil, rápido e nunca sobre você.
+- **A pauta não é o seu produto. A pauta é a tendência, o dado, o conflito ou a pessoa.** Seu produto é a evidência. Toda pauta que rende se inclina para um de três ângulos: História de Fundação, Davi contra Golias ou Ter um Inimigo (um *sistema quebrado*, nunca um concorrente). Veja [references/story-angles.md](references/story-angles.md).
+- **Busque a imprensa pelo efeito composto, não pelo pico de tráfego.** O pico some em um dia; autoridade, relacionamento com jornalistas e superfície de citação por IA se acumulam. Construa relações com a mídia *antes* de precisar delas e faça um ativo central passar por todo o flywheel de reaproveitamento.
+- **Velocidade vence polimento em RP reativo.** Um pitch nota B+ na primeira hora de uma história vence um pitch nota A+ no terceiro dia.
+
+### Quando vale a pena fazer RP
+
+- Você tem **uma história de verdade**: dados proprietários, uma opinião forte, um marco, um cliente com um antes/depois marcante ou um ângulo novo sobre um tema em alta
+- Você tem **tempo do fundador/executivo**: jornalistas querem declarações de quem tem skin in the game, não de um assessor
+- Você tem **um destino**: uma página de imprensa, um post de blog ou um lançamento de produto que converta atenção em algo útil
+
+### Quando deixar o RP de lado (por enquanto)
+
+- Pré-lançamento sem nenhuma história além de "nós existimos"
+- Ninguém do time consegue sustentar pitches por 4 a 6 semanas (RP é um jogo de momentum)
+- Você não tem um ICP claro: jornalistas perguntam "quem lê a minha matéria por causa disso?" e, se você não sabe responder, eles também não
+
+---
+
+## O mix de RP
+
+Quatro modos. A maioria dos times se concentra demais em um. Rode pelo menos três.
+
+| Modo | O que é | Esforço | Velocidade até a cobertura |
 |------|------------|--------|-------------------|
-| **Reactive (newsjacking)** | Inject your POV into trending news | Low–medium | Hours to days |
-| **Proactive (pitching)** | Build a media list, pitch original stories | High | 2–8 weeks |
-| **Inbound (press requests)** | Respond to journalist queries on HARO/Qwoted/Featured | Low | Days to weeks |
-| **Owned (press page + media kit)** | Make it easy for journalists to find you | One-time setup | N/A |
+| **Reativo (newsjacking)** | Inserir seu ponto de vista em notícias em alta | Baixo a médio | Horas a dias |
+| **Proativo (pitching)** | Montar um mailing de mídia, fazer pitch de histórias originais | Alto | 2 a 8 semanas |
+| **Inbound (pedidos de imprensa)** | Responder a consultas de jornalistas no HARO/Qwoted/Featured | Baixo | Dias a semanas |
+| **Próprio (página de imprensa + media kit)** | Facilitar que jornalistas encontrem você | Configuração única | N/A |
 
-**For the story angle taxonomy (Founding Story / David vs Goliath / Have an Enemy), data stories, media relationship-building, and the PR repurposing flywheel** — see [references/story-angles.md](references/story-angles.md)
+**Para a taxonomia de ângulos de história (História de Fundação / Davi contra Golias / Ter um Inimigo), histórias de dados, construção de relacionamento com a mídia e o flywheel de reaproveitamento de RP**, veja [references/story-angles.md](references/story-angles.md)
 
-**For the reactive newsjacking workflow** — see [references/newsjacking.md](references/newsjacking.md)
+**Para o fluxo de newsjacking reativo**, veja [references/newsjacking.md](references/newsjacking.md)
 
-**For proactive journalist pitching** — see [references/journalist-pitching.md](references/journalist-pitching.md)
+**Para pitching proativo a jornalistas**, veja [references/journalist-pitching.md](references/journalist-pitching.md)
 
-**For inbound press-request platforms (HARO, Qwoted, etc.)** — see [references/press-platforms.md](references/press-platforms.md)
+**Para plataformas de pedidos de imprensa inbound (HARO, Qwoted etc.)**, veja [references/press-platforms.md](references/press-platforms.md)
 
-**For writing a press release and choosing where to distribute it** (own newsroom, free sites, paid wires, an agent-callable API), and for getting a release past a wire's editorial review, see [references/press-releases.md](references/press-releases.md). A release is a record, not a pitch. It rarely earns coverage by itself.
+**Para escrever um press release e escolher onde distribuí-lo** (newsroom própria, sites gratuitos, wires pagos, uma API chamável por agentes) e para fazer um release passar pela revisão editorial de um wire, veja [references/press-releases.md](references/press-releases.md). Um release é um registro, não um pitch. Raramente conquista cobertura sozinho.
 
-**For where to pitch (media outlets, podcasts, newsletters)** — see [references/media-outlets.md](references/media-outlets.md). For startup/SaaS/AI directories, use the separate `directory-submissions` skill — different intent, different list.
+**Para saber onde fazer pitch (veículos de mídia, podcasts, newsletters)**, veja [references/media-outlets.md](references/media-outlets.md). Para diretórios de startups/SaaS/IA, use a skill separada `directory-submissions`: intenção diferente, lista diferente.
 
-**For prepping a podcast appearance you've landed** — see [references/podcast-guest-prep.md](references/podcast-guest-prep.md). Episodes get transcribed and cited by AI assistants, so a good appearance compounds in AI answers for years — prep is an AI-visibility play, not just interview polish.
-
----
-
-## When Something Goes Wrong
-
-PR also has a reactive side: breaches, outages, viral complaints, executive controversies. The story is already running, so the goal shifts from earning coverage to responding fast and accurately.
-
-Start by assigning a severity tier, then run the first-60-minutes checklist: confirm facts, designate one spokesperson, publish a holding statement, set the next update time. For a data breach, injury, lawsuit, or regulator, loop in legal counsel before admitting fault or publishing.
-
-**For severity tiers, channel order, and playbooks by crisis type** — see [references/crisis-communications.md](references/crisis-communications.md)
-
-**For holding, breach, outage, apology, billing-error, and postmortem templates** — see [references/statement-templates.md](references/statement-templates.md)
+**Para preparar uma participação em podcast que você conseguiu**, veja [references/podcast-guest-prep.md](references/podcast-guest-prep.md). Os episódios são transcritos e citados por assistentes de IA, então uma boa participação se acumula nas respostas de IA por anos: a preparação é uma jogada de visibilidade em IA, não só um polimento de entrevista.
 
 ---
 
-## Owned: Press Page + Media Kit
+## Quando algo dá errado
 
-Set this up once. It's the cheapest PR investment with the highest ROI on every future story.
+O RP também tem um lado reativo: vazamentos, quedas de serviço, reclamações virais, polêmicas de executivos. A história já está rodando, então o objetivo muda de conquistar cobertura para responder rápido e com precisão.
 
-**Press page (`/press` or `/newsroom`) should include:**
-- One-paragraph company description (copy/paste ready)
-- Founder bios with headshots (high-res, downloadable)
-- Logo pack (SVG + PNG, light + dark, with usage guidelines)
-- Product screenshots (high-res)
-- Recent coverage list (social proof for the next journalist)
-- Founding date, employee count, funding (if disclosed)
-- Press contact email (not a form — journalists hate forms)
-- Recent press releases / announcements
+Comece atribuindo um nível de severidade e depois rode o checklist dos primeiros 60 minutos: confirme os fatos, designe um único porta-voz, publique uma declaração provisória (holding statement), defina o horário da próxima atualização. Em caso de vazamento de dados, lesão, processo judicial ou órgão regulador, chame o jurídico antes de admitir culpa ou publicar.
 
-**One sentence at the top:** "For interview requests or assets, email press@yourcompany.com — we respond within 24 hours."
+**Para níveis de severidade, ordem de canais e playbooks por tipo de crise**, veja [references/crisis-communications.md](references/crisis-communications.md)
 
-Then *actually* respond within 24 hours.
+**Para modelos de declaração provisória, de vazamento, de queda, de pedido de desculpas, de erro de cobrança e de postmortem**, veja [references/statement-templates.md](references/statement-templates.md)
 
 ---
 
-## Quick Reference: Pitch Quality Bar
+## Próprio: página de imprensa + media kit
 
-Before sending any pitch, the answer to all of these should be yes:
+Configure uma vez. É o investimento de RP mais barato e com maior ROI em toda história futura.
 
-- [ ] Does this journalist cover this beat? (Check their last 5 articles.)
-- [ ] Is there a clear news hook — something that just happened or is about to?
-- [ ] Could this journalist write a complete story from this email alone? (Data, quotes, customer name, contact.)
-- [ ] Is the subject line specific enough to predict the article's headline?
-- [ ] Is the pitch under 150 words?
-- [ ] Did you avoid the words "revolutionary," "game-changing," "disruptive," and "synergy"?
-- [ ] Is the ask clear? (Interview? Embargo? Exclusive? Quote?)
+**A página de imprensa (`/press` ou `/newsroom`) deve incluir:**
+- Descrição da empresa em um parágrafo (pronta para copiar e colar)
+- Bios dos fundadores com fotos (alta resolução, para download)
+- Pacote de logos (SVG + PNG, claro + escuro, com diretrizes de uso)
+- Screenshots do produto (alta resolução)
+- Lista de cobertura recente (prova social para o próximo jornalista)
+- Data de fundação, número de funcionários, investimento (se divulgado)
+- E-mail de contato de imprensa (não um formulário: jornalistas odeiam formulários)
+- Press releases / comunicados recentes
 
-If any answer is no, don't send.
+**Uma frase no topo:** "Para pedidos de entrevista ou materiais, escreva para press@suaempresa.com: respondemos em até 24 horas."
+
+Depois responda *de fato* em até 24 horas.
 
 ---
 
-## Measurement
+## Referência rápida: a régua de qualidade do pitch
 
-What to track:
+Antes de enviar qualquer pitch, a resposta a todas estas deve ser sim:
 
-| Metric | Why |
+- [ ] Esse jornalista cobre essa área (beat)? (Confira as últimas 5 matérias dele.)
+- [ ] Existe um gancho noticioso claro, algo que acabou de acontecer ou está prestes a acontecer?
+- [ ] Esse jornalista conseguiria escrever uma matéria completa só com este e-mail? (Dados, declarações, nome do cliente, contato.)
+- [ ] O assunto do e-mail é específico o bastante para antecipar o título da matéria?
+- [ ] O pitch tem menos de 150 palavras?
+- [ ] Você evitou as palavras "revolucionário", "game-changing", "disruptivo" e "sinergia"?
+- [ ] O pedido é claro? (Entrevista? Embargo? Exclusiva? Declaração?)
+
+Se alguma resposta for não, não envie.
+
+---
+
+## Mensuração
+
+O que acompanhar:
+
+| Métrica | Por quê |
 |--------|-----|
-| **Coverage count** (placements / month) | Activity baseline |
-| **Domain rating of placements** | Backlink value |
-| **Referral traffic from coverage** | Did anyone actually click? |
-| **Brand search lift** | Did people search you after reading? |
-| **AI citation rate** (ChatGPT, Perplexity quote your brand?) | The new measurement that matters |
-| **Sales conversations citing the article** | The only one that matters for revenue |
+| **Número de coberturas** (inserções / mês) | Linha de base de atividade |
+| **Domain rating das inserções** | Valor do backlink |
+| **Tráfego de referência vindo da cobertura** | Alguém realmente clicou? |
+| **Aumento de buscas pela marca** | As pessoas pesquisaram você depois de ler? |
+| **Taxa de citação por IA** (ChatGPT, Perplexity citam sua marca?) | A nova medição que importa |
+| **Conversas de vendas que citam a matéria** | A única que importa para a receita |
 
-What not to obsess over: AVE (advertising value equivalency) — it's a vanity metric PR firms invented.
+Com o que não se obcecar: AVE (advertising value equivalency, equivalência em valor publicitário), uma métrica de vaidade inventada pelas agências de RP.
 
 ---
 
-## Common Workflows
+## Fluxos de trabalho comuns
 
-### "Help me newsjack [trending story]"
-Go to [newsjacking.md](references/newsjacking.md), run the scoring rubric, draft 2–3 angles, pick the best, draft the pitch.
+### "Me ajude a fazer newsjacking de [história em alta]"
+Vá para [newsjacking.md](references/newsjacking.md), rode a régua de pontuação, redija 2 a 3 ângulos, escolha o melhor e redija o pitch.
 
-### "Find journalists who cover [beat]"
-Go to [journalist-pitching.md](references/journalist-pitching.md), use the discovery checklist + dev-browser to research recent articles, build a scored list.
+### "Encontre jornalistas que cobrem [área]"
+Vá para [journalist-pitching.md](references/journalist-pitching.md), use o checklist de descoberta + dev-browser para pesquisar matérias recentes e monte uma lista pontuada.
 
-### "What's worth pitching this week?"
-Combine: recent product milestones + active news cycles + any data you've collected. Score each potential story by the quality bar above.
+### "O que vale a pena fazer pitch esta semana?"
+Combine: marcos recentes do produto + ciclos de notícias ativos + quaisquer dados que você tenha coletado. Pontue cada história potencial pela régua de qualidade acima.
 
-### "What's my story angle?" / "How do I get press with no news?"
-Go to [story-angles.md](references/story-angles.md). Fit the situation to one of the three angles (Founding Story / David vs Goliath / Have an Enemy), or turn proprietary data into a data story. Remember: a milestone alone isn't a story — milestone *with narrative* is.
+### "Qual é o meu ângulo de história?" / "Como conseguir imprensa sem ter notícia?"
+Vá para [story-angles.md](references/story-angles.md). Encaixe a situação em um dos três ângulos (História de Fundação / Davi contra Golias / Ter um Inimigo) ou transforme dados proprietários em uma história de dados. Lembre-se: um marco sozinho não é uma história; um marco *com narrativa* é.
 
-### "Write a press release for our launch"
-Go to [press-releases.md](references/press-releases.md). Check the release is worth it, draft it in the standard structure, post it on the newsroom page, then pick distribution by goal and budget. Pitch journalists separately.
+### "Escreva um press release para o nosso lançamento"
+Vá para [press-releases.md](references/press-releases.md). Confirme que o release vale a pena, redija na estrutura padrão, publique na página da newsroom e depois escolha a distribuição por objetivo e orçamento. Faça o pitch aos jornalistas separadamente.
 
-### "Respond to this HARO query"
-Go to [press-platforms.md](references/press-platforms.md), use the response template, keep it under 200 words.
+### "Responda a esta consulta do HARO"
+Vá para [press-platforms.md](references/press-platforms.md), use o modelo de resposta, mantenha abaixo de 200 palavras.
 
-### "I'm going on [podcast] next week — help me prep"
-Go to [podcast-guest-prep.md](references/podcast-guest-prep.md): research the show (RSS feed → site → Apple Podcasts → web), extract the recurring threads and host profiles, map the guest's stories onto them, deliver the brief.
+### "Vou participar do [podcast] na semana que vem: me ajude a me preparar"
+Vá para [podcast-guest-prep.md](references/podcast-guest-prep.md): pesquise o programa (feed RSS → site → Apple Podcasts → web), extraia os fios recorrentes e os perfis dos apresentadores, mapeie as histórias do convidado para eles e entregue o brief.
 
-### "Build my press page"
-Use the checklist above. Most companies do this in an afternoon and forget about it for a year — that's fine.
+### "Monte minha página de imprensa"
+Use o checklist acima. A maioria das empresas faz isso em uma tarde e esquece por um ano, e tudo bem.
 
-### "Get us more backlinks"
-PR earns the highest-ceiling links but takes the most effort. For reclamation, partner pages, best-X lists, and the rest of a link program, use the **link-building** skill and treat PR as one of its tactics.
+### "Consiga mais backlinks para nós"
+O RP conquista os links de maior teto, mas dá mais trabalho. Para recuperação de links (reclamation), páginas de parceiros, listas de melhores X e o resto de um programa de links, use a skill **link-building** e trate o RP como uma de suas táticas.

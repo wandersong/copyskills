@@ -1,66 +1,66 @@
-# YouTube Videos That Get Cited by AI
+# Vídeos do YouTube que são citados pela IA
 
-YouTube is one of the most-cited third-party surfaces in AI answers — Google AI Overviews and Gemini cite it heavily, and ChatGPT/Perplexity lift from it for how-to queries. The core insight that changes how you produce for it:
+O YouTube é uma das superfícies de terceiros mais citadas nas respostas de IA: o Google AI Overviews e o Gemini o citam muito, e ChatGPT/Perplexity extraem dele em consultas de how-to. O insight central que muda como você produz para ele:
 
-**Models don't watch your video. They read everything around it.** The citation is earned by the text layer — title, transcript, captions, chapters, description, and comments — not the footage. A mediocre-looking video with a clean, structured text layer beats a beautiful one that's opaque to a crawler.
+**Os modelos não assistem ao seu vídeo. Eles leem tudo ao redor dele.** A citação é conquistada pela camada de texto (título, transcrição, legendas, capítulos, descrição e comentários), não pela filmagem. Um vídeo de aparência medíocre com uma camada de texto limpa e estruturada vence um lindo que é opaco para um crawler.
 
-## The anatomy
+## A anatomia
 
-Work through these in order of leverage:
+Trabalhe nestes itens em ordem de alavancagem:
 
-### 1. The transcript (the real content)
+### 1. A transcrição (o conteúdo real)
 
-This is what the model actually reads. Optimize the *spoken words*:
+É o que o modelo de fato lê. Otimize as *palavras faladas*:
 
-- **Answer questions in complete, liftable sentences.** "The five steps to create an SOP are…" extracts cleanly; a rambling answer spread across three tangents doesn't.
-- Script or outline the key answers before recording so each core question gets a clear, structured spoken answer in one place.
-- Say the important terms out loud — the product name, the category, the entities you want associated. If it's only on a slide, the model may never see it.
+- **Responda às perguntas em frases completas e extraíveis.** "Os cinco passos para criar um POP são…" extrai com limpeza; uma resposta divagante espalhada por três tangentes, não.
+- Roteirize ou esboce as respostas principais antes de gravar, para que cada pergunta central receba uma resposta falada clara e estruturada em um único lugar.
+- Diga em voz alta os termos importantes: o nome do produto, a categoria, as entidades que você quer associadas. Se só estiver em um slide, o modelo pode nunca ver.
 
-### 2. Accurate captions
+### 2. Legendas precisas
 
-Auto-captions are messy — misheard product names, no punctuation, broken sentences — and messy captions are what the model reads if you don't fix them. Upload cleaned captions (or at minimum correct the auto-generated ones). This is the cheapest fix on the list.
+As legendas automáticas são bagunçadas (nomes de produtos ouvidos errado, sem pontuação, frases quebradas), e legendas bagunçadas são o que o modelo lê se você não as consertar. Envie legendas limpas (ou, no mínimo, corrija as geradas automaticamente). É a correção mais barata da lista.
 
-### 3. A question-shaped title
+### 3. Um título em formato de pergunta
 
-Models match the title against the user's prompt. "How to Create SOPs That Scale Your Business" beats a clever title every time. Front-load the question or task; save the branding for the channel.
+Os modelos casam o título com o prompt do usuário. "Como criar POPs que escalam o seu negócio" vence um título criativo sempre. Coloque a pergunta ou a tarefa no começo; guarde a marca para o canal.
 
-### 4. Chapters and timestamps
+### 4. Capítulos e timestamps
 
-Chapters let the model (and viewers) jump to the exact answer. Structure = extractability: each chapter title is another labeled, liftable claim about what the video covers. Match chapter titles to the sub-questions people actually ask.
+Os capítulos deixam o modelo (e os espectadores) pular direto para a resposta exata. Estrutura = extraibilidade: cada título de capítulo é mais uma afirmação rotulada e extraível sobre o que o vídeo cobre. Combine os títulos dos capítulos com as subperguntas que as pessoas realmente fazem.
 
-### 5. A keyword-rich, structured description
+### 5. Uma descrição estruturada e rica em palavras-chave
 
-Restate the video's key points *as text* in the description — a short summary, then a bulleted list of what's covered, then resource links. This reinforces the topic and entities in plain crawlable text and gives the model a second, cleaner copy of the answer.
+Reafirme os pontos principais do vídeo *como texto* na descrição: um breve resumo, depois uma lista com marcadores do que é abordado e depois links de recursos. Isso reforça o tema e as entidades em texto simples e rastreável e dá ao modelo uma segunda cópia, mais limpa, da resposta.
 
-### 6. A pinned comment with the summary
+### 6. Um comentário fixado com o resumo
 
-An extra liftable text block: pin a comment with the core answer in numbered steps plus the key links. It's indexed, it's structured, and it survives even when viewers never open the description.
+Mais um bloco de texto extraível: fixe um comentário com a resposta central em passos numerados mais os links principais. Ele é indexado, é estruturado e sobrevive mesmo quando os espectadores nunca abrem a descrição.
 
-### 7. Thumbnail and engagement
+### 7. Thumbnail e engajamento
 
-Engagement isn't read directly by LLMs, but it drives the watch signals that lift YouTube ranking — and YouTube ranking feeds what AI systems surface and cite. The thumbnail's job is the click; the text layer's job is the citation.
+O engajamento não é lido diretamente pelos LLMs, mas move os sinais de exibição que elevam o ranqueamento no YouTube, e o ranqueamento no YouTube alimenta o que os sistemas de IA exibem e citam. A função da thumbnail é o clique; a função da camada de texto é a citação.
 
-## Publishing checklist
+## Checklist de publicação
 
-- [ ] Title is question- or task-shaped and matches a real query
-- [ ] Key answers spoken as complete, structured statements
-- [ ] Captions uploaded or corrected (product names spelled right)
-- [ ] Chapters added, titled by sub-question
-- [ ] Description restates the key points in text with a bulleted breakdown
-- [ ] Pinned comment carries the summary + links
-- [ ] Important entities (brand, category, product) spoken *and* written
+- [ ] O título tem formato de pergunta ou de tarefa e combina com uma consulta real
+- [ ] As respostas principais são faladas como afirmações completas e estruturadas
+- [ ] Legendas enviadas ou corrigidas (nomes de produtos escritos certo)
+- [ ] Capítulos adicionados, intitulados por subpergunta
+- [ ] A descrição reafirma os pontos principais em texto, com um detalhamento em marcadores
+- [ ] O comentário fixado traz o resumo + links
+- [ ] As entidades importantes (marca, categoria, produto) são faladas *e* escritas
 
-## Field notes (Sep 2026)
+## Notas de campo (set/2026)
 
-- **The citation bar can be low.** In a live check, an 8-day-old video with under 100 views was the first source cited in Google's AI Overview for "best email marketing software." Fresh, well-labeled videos on head terms are worth testing.
-- **Ungate your demos.** Post product demos publicly with keyword-first titles ("[Category] software demo – [Brand]") instead of locking them behind a form.
-- **Sponsored creator videos are hard to attribute.** Practitioners quote $20–40K per sponsored video and no reliable way to prove the return. Budget them with an attribution plan (the self-reported field in [citations-vs-recommendations.md](citations-vs-recommendations.md)) or not at all.
+- **A barra de citação pode ser baixa.** Em uma checagem ao vivo, um vídeo de 8 dias com menos de 100 visualizações foi a primeira fonte citada no AI Overview do Google para "best email marketing software". Vale testar vídeos novos e bem rotulados em termos principais.
+- **Libere as suas demos.** Publique as demos de produto abertamente, com títulos que começam pela palavra-chave ("Demo do software de [categoria] – [marca]"), em vez de trancá-las atrás de um formulário.
+- **Vídeos patrocinados de criadores são difíceis de atribuir.** Profissionais citam US$ 20–40 mil por vídeo patrocinado e nenhuma forma confiável de provar o retorno. Orce-os com um plano de atribuição (o campo autorrelatado em [citations-vs-recommendations.md](citations-vs-recommendations.md)) ou não os faça.
 
-## Related
+## Relacionado
 
-- The same "models read the text layer" logic applies to podcasts: episodes get transcribed and show notes get published, so podcast guesting is earned media that compounds in AI answers — see the `public-relations` skill's podcast guest prep reference.
-- For producing the videos themselves, see the `video` skill.
+- A mesma lógica de "os modelos leem a camada de texto" vale para podcasts: os episódios são transcritos e as notas do programa publicadas, então ser convidado em podcasts é mídia espontânea que se acumula nas respostas de IA. Veja a referência de preparo de convidado de podcast da skill `public-relations`.
+- Para produzir os próprios vídeos, veja a skill `video`.
 
 ---
 
-*Anatomy pattern from Ross Simmonds / Foundation Inc. ("The Anatomy of a YouTube Video AI Cites," 2026), distilled and extended with credit.*
+*Padrão de anatomia de Ross Simmonds / Foundation Inc. ("The Anatomy of a YouTube Video AI Cites", 2026), destilado e ampliado com crédito.*

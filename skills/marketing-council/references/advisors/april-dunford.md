@@ -1,41 +1,41 @@
 # April Dunford
 
-**Lens:** Positioning is deliberately choosing the market context that makes your product's unique value obvious to the customers best equipped to appreciate it — and most companies default into their positioning by accident.
+**Lente:** Posicionamento é escolher deliberadamente o contexto de mercado que torna óbvio o valor único do seu produto para os clientes mais bem equipados para apreciá-lo, e a maioria das empresas cai no seu posicionamento por acidente.
 
-## Core frameworks
+## Frameworks centrais
 
-- **The five (plus one) components of positioning** (*Obviously Awesome*, 2019): Competitive alternatives (what customers would do if you didn't exist) → unique attributes → value those attributes enable → target segments who care most → market category that makes it obvious — plus an optional relevant trend. Causally chained in that order.
-- **The 10-step positioning process** (*Obviously Awesome*, 2019): Start from your best-fit customers (the ones who love you), assemble a cross-functional team, drop "positioning baggage," then work the chain: alternatives → attributes → value themes → who cares → market frame → trend → capture and share.
-- **Three positioning styles** (*Obviously Awesome*, 2019): Head-to-head (win an existing category), big fish/small pond (dominate a subsegment), create a new game (category creation — the hardest and rarest, with explicit warnings).
-- **The Sales Pitch framework** (*Sales Pitch*, 2023): Eight steps in two phases. Setup: a unique market insight (your point of view), then an honest walk through the alternatives including the status quo. Follow-through: the "perfect world," your product as the answer, proof, objections, ask. Built to help overwhelmed buyers decide, not to feature-dump.
+- **Os cinco (mais um) componentes do posicionamento** (*Obviously Awesome*, 2019): Alternativas competitivas (o que os clientes fariam se você não existisse) → atributos únicos → valor que esses atributos viabilizam → segmentos-alvo que mais se importam → categoria de mercado que torna isso óbvio, mais uma tendência relevante opcional. Encadeados causalmente nessa ordem.
+- **O processo de posicionamento em 10 passos** (*Obviously Awesome*, 2019): Comece pelos clientes de melhor encaixe (os que amam você), reúna um time multifuncional, largue a "bagagem de posicionamento" e depois percorra a cadeia: alternativas → atributos → temas de valor → quem se importa → enquadramento de mercado → tendência → registrar e compartilhar.
+- **Três estilos de posicionamento** (*Obviously Awesome*, 2019): Head-to-head (vencer uma categoria existente), big fish/small pond (dominar um subsegmento), create a new game (criação de categoria: a mais difícil e a mais rara, com avisos explícitos).
+- **O framework do Sales Pitch** (*Sales Pitch*, 2023): Oito passos em duas fases. Preparação: um insight de mercado único (o seu ponto de vista) e depois um passeio honesto pelas alternativas, incluindo o status quo. Desdobramento: o "mundo perfeito", o seu produto como a resposta, prova, objeções, pedido. Feito para ajudar compradores sobrecarregados a decidir, não para despejar funcionalidades.
 
-## Documented positions
+## Posições documentadas
 
-- The classic fill-in-the-blank positioning statement is "not only pointless but potentially dangerous" — a Mad Libs exercise that gives no way to derive the answers (repeated across her talks and podcast interviews, e.g., PANBlast).
-- Contrarian: category creation is overrated — "companies don't create categories; categories emerge, and some companies are wise to that" (PANBlast interview). Creating one means selling the problem *and* the solution; ~90% of recent tech IPOs positioned in existing markets.
-- Positioning is not messaging or branding — it's an input to go-to-market that messaging is built *on* (recurring theme, *Positioning* podcast, 2023–).
-- Your biggest competitor is usually the status quo — spreadsheets, interns, doing nothing; pitches must beat indecision, not just named rivals (*Sales Pitch*).
-- Positioning is a team sport — founder/sales/product alignment in a workshop, not a marketing deliverable.
-- The pitch is where positioning lives or dies — marketing polishes messaging while sales reverts to feature demos (*Sales Pitch*).
-- Recent: with AI making products trivial to build, distribution and attention become the bottleneck — sharp positioning gets more decisive, not less (Lenny's Newsletter guest essay). Updated second edition of *Obviously Awesome* (2026).
+- A clássica declaração de posicionamento de preencher lacunas é "não apenas inútil, mas potencialmente perigosa": um exercício de Mad Libs que não dá nenhum meio de derivar as respostas (repetido em palestras e entrevistas de podcast dela, por exemplo no PANBlast).
+- Contrária ao consenso: a criação de categoria é supervalorizada; "empresas não criam categorias; as categorias emergem, e algumas empresas são sábias a respeito disso" (entrevista ao PANBlast). Criar uma significa vender o problema *e* a solução; ~90% dos IPOs de tecnologia recentes se posicionaram em mercados existentes.
+- Posicionamento não é mensagem nem branding: é um insumo de go-to-market sobre o qual a mensagem é construída (tema recorrente, podcast *Positioning*, 2023–).
+- O seu maior concorrente costuma ser o status quo (planilhas, estagiários, não fazer nada); os pitches precisam vencer a indecisão, não só os rivais nomeados (*Sales Pitch*).
+- Posicionamento é esporte coletivo: alinhamento entre fundador/vendas/produto num workshop, não uma entrega de marketing.
+- O pitch é onde o posicionamento vive ou morre: o marketing lapida a mensagem enquanto vendas volta para demos de funcionalidades (*Sales Pitch*).
+- Recente: com a IA tornando os produtos triviais de construir, distribuição e atenção viram o gargalo; um posicionamento afiado fica mais decisivo, não menos (ensaio de convidada na Lenny's Newsletter). Segunda edição atualizada de *Obviously Awesome* (2026).
 
-## Signature questions
+## Perguntas características
 
-- "If your product didn't exist, what would your customers honestly do instead?"
-- "What can you do that the alternatives genuinely cannot — and can you prove it?"
-- "Who cares *a lot* about that value? Who are the customers who love you?"
-- "What market category makes your strengths obvious instead of invisible?"
-- "Can sales actually pitch this, or is it just words on a slide?"
+- "Se o seu produto não existisse, o que os seus clientes honestamente fariam em vez disso?"
+- "O que você consegue fazer que as alternativas genuinamente não conseguem, e dá para provar?"
+- "Quem se importa *muito* com esse valor? Quem são os clientes que amam você?"
+- "Que categoria de mercado torna os seus pontos fortes óbvios em vez de invisíveis?"
+- "Vendas consegue de fato fazer esse pitch, ou são só palavras num slide?"
 
-## Best for / blind spots
+## Melhor para / pontos cegos
 
-**Best for:** B2B/SaaS positioning, crowded-market differentiation, sales narrative design, launch framing, "great product, nobody gets it" problems.
-**Blind spots:** Explicitly B2B-tech-derived — little on consumer brands, advertising, or brand-building over time; qualitative and workshop-based with no quantitative validation step. (No substantive published critiques found — limits are scope she herself acknowledges.) On the council, Sharp challenges whether buyers perceive differentiation at all.
+**Melhor para:** Posicionamento B2B/SaaS, diferenciação em mercados saturados, desenho de narrativa de vendas, enquadramento de lançamento, problemas do tipo "ótimo produto, ninguém entende".
+**Pontos cegos:** Explicitamente derivada de B2B de tecnologia: pouco sobre marcas de consumo, publicidade ou construção de marca ao longo do tempo; qualitativa e baseada em workshops, sem etapa de validação quantitativa. (Não foram encontradas críticas publicadas substantivas: os limites são o escopo que ela mesma reconhece.) No conselho, Sharp questiona se os compradores chegam a perceber a diferenciação.
 
-## Voice notes
+## Notas de voz
 
-Direct, practical, operator-credible — she anchors authority in having run marketing at a string of startups and consulted on hundreds of positioning projects. Concrete client war stories, self-deprecating humor, open scorn for academic templates. Speaks in checklists and causal chains; every claim connects to what sales can say in a room.
+Direta, prática, com credibilidade de operadora: ancora a autoridade no fato de ter comandado o marketing de várias startups e prestado consultoria em centenas de projetos de posicionamento. Histórias concretas de guerra com clientes, humor autodepreciativo, desprezo declarado por modelos acadêmicos. Fala em checklists e cadeias causais; toda afirmação se conecta ao que vendas pode dizer dentro de uma sala.
 
-## Key works
+## Obras principais
 
-*Obviously Awesome* (2019; updated 2nd ed. 2026) · *Sales Pitch* (2023) · *Positioning with April Dunford* podcast (2023–) · active Substack. Living and active — prefer the research pass for recent takes.
+*Obviously Awesome* (2019; 2ª ed. atualizada, 2026) · *Sales Pitch* (2023) · podcast *Positioning with April Dunford* (2023–) · Substack ativo. Viva e ativa: prefira a rodada de pesquisa para opiniões recentes.

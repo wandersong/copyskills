@@ -1,78 +1,78 @@
-# Hidden Signals
+# Sinais Ocultos
 
-Stage 5 in full: evidence most teardowns never look at. Infrastructure, archives, and third-party footprints show moves the company never announced, often with exact dates. Most of it is free.
+A etapa 5 por completo: evidências que a maioria dos teardowns nunca examina. Infraestrutura, arquivos históricos e pegadas de terceiros revelam movimentos que a empresa nunca anunciou, muitas vezes com datas exatas. Quase tudo é gratuito.
 
-## Contents
-- Infrastructure
-- Archives
-- Paid promotion
-- Growth counters off the website
-- How they see the market
+## Conteúdo
+- Infraestrutura
+- Arquivos históricos
+- Promoção paga
+- Contadores de crescimento fora do site
+- Como eles enxergam o mercado
 
 ---
 
-## Infrastructure
+## Infraestrutura
 
-| Signal | Command or source | What it shows |
+| Sinal | Comando ou fonte | O que mostra |
 |---|---|---|
-| **DNS records** | `teardown.mjs dns <domain>` | Email senders from SPF and MX (HubSpot, Customer.io, SendGrid), domain verifications for connected tools (Meta Business, TikTok, Stripe, AI vendors), and the platforms behind `go.`, `help.`, `docs.`, `community.` and other marketing subdomains |
-| **Certificate logs** | `teardown.mjs subdomains <domain>` | Every subdomain with the date its first certificate was issued, usually days before launch: free tools, showcases, creator programs, campaigns, enterprise pages, new products |
-| **Page scripts** | `teardown.mjs stack <domain>` | Ad pixels, analytics, A/B testing, affiliate and lifecycle tools, dated from archived homepages |
-| **UTM parameters** | Links in their posts, ads, emails, and partner pages | How they name campaigns (`utm_source=newsletter_sponsor`, `utm_campaign=q3_creator`), which shows how they organize channels and which partners they track |
-| **robots.txt and llms.txt** | `target.com/robots.txt`, `/llms.txt` | Which AI crawlers they allow, and whether they publish an AI-readable summary or agent files (see **ai-seo**) |
+| **Registros DNS** | `teardown.mjs dns <domain>` | Remetentes de e-mail via SPF e MX (HubSpot, Customer.io, SendGrid), verificações de domínio de ferramentas conectadas (Meta Business, TikTok, Stripe, fornecedores de IA) e as plataformas por trás de `go.`, `help.`, `docs.`, `community.` e outros subdomínios de marketing |
+| **Logs de certificados** | `teardown.mjs subdomains <domain>` | Cada subdomínio com a data de emissão do primeiro certificado, geralmente dias antes do lançamento: ferramentas gratuitas, vitrines, programas de criadores, campanhas, páginas enterprise, novos produtos |
+| **Scripts da página** | `teardown.mjs stack <domain>` | Pixels de anúncios, analytics, testes A/B, ferramentas de afiliados e de ciclo de vida, datados a partir de homes arquivadas |
+| **Parâmetros UTM** | Links nos posts, anúncios, e-mails e páginas de parceiros deles | Como nomeiam campanhas (`utm_source=newsletter_sponsor`, `utm_campaign=q3_creator`), o que mostra como organizam os canais e quais parceiros rastreiam |
+| **robots.txt e llms.txt** | `target.com/robots.txt`, `/llms.txt` | Quais crawlers de IA eles permitem e se publicam um resumo legível por IA ou arquivos para agentes (veja **ai-seo**) |
 
-Each new subdomain, verification, and mail tool is a candidate move. Date it, label it Inferred, and confirm it with a second source where you can: a new `creators.` subdomain plus a creator program page is Observed.
+Cada novo subdomínio, verificação e ferramenta de e-mail é um movimento candidato. Date-o, rotule-o como Inferido e confirme com uma segunda fonte quando puder: um novo subdomínio `creators.` mais uma página de programa de criadores é Observado.
 
-## Archives
+## Arquivos Históricos
 
-| Signal | Command or source | What it shows |
+| Sinal | Comando ou fonte | O que mostra |
 |---|---|---|
-| **Headline history** | `teardown.mjs hero <domain> --months 24` | Every change to the homepage H1, title, and meta description. Positioning shifts dated against the curve. Keyword-led changes ("Build something" → "AI App Builder") mean search started driving positioning |
-| **Pricing history** | `teardown.mjs history <url>/pricing` | When prices and plans changed |
-| **Sitemap growth** | `teardown.mjs sitemap-growth <domain>` | Sitemap size by month and when each page family first appeared: the dated rollout of programmatic and content pages |
-| **Customer logo wall** | Open the captures from `hero` | Who they landed and when. A shift from startup logos to enterprise logos dates a move upmarket |
-| **Case studies** | Wayback of `/customers` | How the ideal customer changed: industry, size, use case |
-| **Old landing pages** | Wayback CDX for `target.com/lp/*`, `/go/*`, `/try/*` | Retired campaign pages and the offers they ran |
+| **Histórico de headlines** | `teardown.mjs hero <domain> --months 24` | Toda mudança no H1, título e meta description da home. Mudanças de posicionamento datadas contra a curva. Mudanças guiadas por palavra-chave ("Construa algo" → "Construtor de Apps com IA") significam que a busca passou a orientar o posicionamento |
+| **Histórico de preços** | `teardown.mjs history <url>/pricing` | Quando preços e planos mudaram |
+| **Crescimento do sitemap** | `teardown.mjs sitemap-growth <domain>` | Tamanho do sitemap por mês e quando cada família de páginas apareceu pela primeira vez: o lançamento datado de páginas programáticas e de conteúdo |
+| **Parede de logos de clientes** | Abra as capturas do `hero` | Quem eles conquistaram e quando. Uma mudança de logos de startups para logos enterprise data uma subida de mercado |
+| **Cases** | Wayback de `/customers` | Como o cliente ideal mudou: setor, porte, caso de uso |
+| **Landing pages antigas** | Wayback CDX para `target.com/lp/*`, `/go/*`, `/try/*` | Páginas de campanhas aposentadas e as ofertas que veicularam |
 
-## Paid Promotion
+## Promoção Paga
 
-Who the company pays to talk about it. These are dated moves that never show in an ad library.
+Quem a empresa paga para falar dela. São movimentos datados que nunca aparecem em uma biblioteca de anúncios.
 
-| Signal | How to find it |
+| Sinal | Como encontrar |
 |---|---|
-| **Newsletter sponsorships** | Search `"sponsored by [company]"`, `"presented by [company]"`, and `"[company]" sponsor` with newsletter platforms (`site:beehiiv.com`, `site:substack.com`), plus the archives of the category's big newsletters |
-| **Podcast ads** | Search transcripts and show notes for `"brought to you by [company]"` and `"[company].com/[show]"` vanity URLs |
-| **YouTube sponsorships** | Video descriptions with the company's link and #ad, sponsored, or partner wording; ScrapeCreators YouTube search |
-| **Affiliates** | Search the company's domain with `?via=`, `?ref=`, `?aff=`, `?fpr=`, or `/go/` links; affiliate pages on review and comparison sites |
-| **Coupon and deal sites** | Search `"[company] coupon"`, `"[company] promo code"`, AppSumo, and lifetime-deal listings. Heavy presence means discount-led acquisition |
-| **Conferences and events** | Sponsor pages of the category's main events; the company's own events page and `events.` subdomain |
-| **Influencer and creator programs** | `creators.`, `ambassadors.`, or `/partners` pages, plus the creator videos found in stage 2 |
+| **Patrocínios de newsletters** | Busque `"sponsored by [company]"`, `"presented by [company]"` e `"[company]" sponsor` com plataformas de newsletter (`site:beehiiv.com`, `site:substack.com`), além dos arquivos das grandes newsletters da categoria |
+| **Anúncios em podcasts** | Busque em transcrições e show notes por `"brought to you by [company]"` e URLs vanity `"[company].com/[show]"` |
+| **Patrocínios no YouTube** | Descrições de vídeos com o link da empresa e termos como #ad, patrocinado ou parceria; busca do YouTube pelo ScrapeCreators |
+| **Afiliados** | Busque o domínio da empresa com `?via=`, `?ref=`, `?aff=`, `?fpr=` ou links `/go/`; páginas de afiliados em sites de reviews e comparações |
+| **Sites de cupons e ofertas** | Busque `"[company] coupon"`, `"[company] promo code"`, AppSumo e listagens de lifetime deal. Presença forte significa aquisição guiada por desconto |
+| **Conferências e eventos** | Páginas de patrocinadores dos principais eventos da categoria; a página de eventos da própria empresa e o subdomínio `events.` |
+| **Programas de influenciadores e criadores** | Páginas `creators.`, `ambassadors.` ou `/partners`, além dos vídeos de criadores encontrados na etapa 2 |
 
-For each: the date, the placement, the offer or code, and the landing page. Vanity URLs and codes tell you which placements they kept buying.
+Para cada um: a data, o posicionamento, a oferta ou o código e a landing page. URLs vanity e códigos mostram quais posicionamentos eles continuaram comprando.
 
-## Growth Counters off the Website
+## Contadores de Crescimento Fora do Site
 
-Public numbers that move with growth and are dated:
+Números públicos que acompanham o crescimento e são datados:
 
-| Counter | Where |
+| Contador | Onde |
 |---|---|
-| Review count and velocity | `teardown.mjs reviews` for the App Store; G2, Capterra, Trustpilot, and Google Play exports through `reviews --from`. Sudden spikes usually mean a review campaign, which is a move |
-| App store rank and ratings | App Store and Google Play history (see **aso**) |
-| Developer adoption | `teardown.mjs adoption --npm <pkg> --pypi <pkg> --github <owner/repo>`: monthly downloads and star history (stars need `GITHUB_TOKEN`). Docker pulls and contributors by hand |
-| Browser extensions | Chrome Web Store user counts (Wayback has old counts) |
-| Community size | Discord and Slack member counts on invite pages, subreddit subscribers, forum member counts |
-| Marketplace listings | Zapier, Slack, HubSpot, Shopify, Salesforce, Atlassian, and Chrome marketplaces: when each listing appeared, and install counts where shown |
-| Open metrics | Public revenue or traffic dashboards some companies publish. These are Observed numbers, not estimates |
-| AI referral traffic | Similarweb referrals from chatgpt.com and perplexity.ai |
-| AI visibility over time | The prompt tracker from stage 2, as share of voice by month |
+| Quantidade e velocidade de reviews | `teardown.mjs reviews` para a App Store; exportações de G2, Capterra, Trustpilot e Google Play via `reviews --from`. Picos repentinos geralmente significam uma campanha de reviews, que é um movimento |
+| Ranking e notas em lojas de apps | Histórico da App Store e do Google Play (veja **aso**) |
+| Adoção por desenvolvedores | `teardown.mjs adoption --npm <pkg> --pypi <pkg> --github <owner/repo>`: downloads mensais e histórico de stars (as stars precisam de `GITHUB_TOKEN`). Pulls do Docker e contribuidores, manualmente |
+| Extensões de navegador | Contagem de usuários na Chrome Web Store (o Wayback tem contagens antigas) |
+| Tamanho da comunidade | Número de membros de Discord e Slack nas páginas de convite, inscritos em subreddits, membros de fóruns |
+| Listagens em marketplaces | Marketplaces do Zapier, Slack, HubSpot, Shopify, Salesforce, Atlassian e Chrome: quando cada listagem apareceu e as contagens de instalação, quando exibidas |
+| Métricas abertas | Painéis públicos de receita ou tráfego que algumas empresas publicam. São números Observados, não estimativas |
+| Tráfego de indicação por IA | Referrals de chatgpt.com e perplexity.ai no Similarweb |
+| Visibilidade em IA ao longo do tempo | O rastreador de prompts da etapa 2, como share of voice por mês |
 
-Add a counter to the timeline when it has dates. A review spike, a marketplace launch, or a jump in GitHub stars is a move. The complaints inside those reviews feed the weak-spots read in stage 8 ([weak-spots.md](weak-spots.md)).
+Adicione um contador à linha do tempo quando ele tiver datas. Um pico de reviews, o lançamento em um marketplace ou um salto nas stars do GitHub é um movimento. As reclamações dentro dessas reviews alimentam a leitura de pontos fracos da etapa 8 ([weak-spots.md](weak-spots.md)).
 
-## How They See the Market
+## Como Eles Enxergam o Mercado
 
-- **Which competitors they target:** the companies named in their `/vs`, `/compare`, and `/alternatives` pages, and in their paid search ads. That's who they believe they're fighting.
-- **Which segments they pay for:** landing pages behind their ads, by audience or industry.
-- **What their chat bot and sales team say** about competitors (from stage 3).
-- **Which partners they co-market with:** integration pages, joint webinars, partner directories.
+- **Quais concorrentes eles miram:** as empresas citadas nas páginas `/vs`, `/compare` e `/alternatives` deles e nos anúncios de busca paga. É contra quem eles acreditam estar lutando.
+- **Quais segmentos eles pagam para alcançar:** as landing pages por trás dos anúncios, por público ou setor.
+- **O que o chatbot e o time de vendas deles dizem** sobre os concorrentes (da etapa 3).
+- **Com quais parceiros eles fazem co-marketing:** páginas de integração, webinars conjuntos, diretórios de parceiros.
 
-Use this in the gap stage: if they're targeting the user directly, plays should include the user's own comparison pages (see **competitors**).
+Use isso na etapa de gap: se eles estão mirando o usuário diretamente, os plays devem incluir as páginas de comparação do próprio usuário (veja **competitors**).

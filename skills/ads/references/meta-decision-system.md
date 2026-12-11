@@ -1,176 +1,176 @@
-# Meta Decision System (B2B)
+# Sistema de decisão do Meta (B2B)
 
-A quantified kill/keep/scale engine for Meta ads. Every threshold derives from one anchor number, so decisions become arithmetic instead of vibes. Pairs with the strategy-level Meta playbook in SKILL.md (creative-as-targeting, creative volume) — this file is the *operating* layer.
+Um motor quantificado de pausar/manter/escalar para anúncios do Meta. Todo limiar deriva de um único número-âncora, então as decisões viram aritmética em vez de achismo. Combina com o playbook estratégico do Meta no SKILL.md (criativo como segmentação, volume de criativos): este arquivo é a camada *operacional*.
 
-## Contents
+## Conteúdo
 
-- TCPL: the anchor variable
-- The ad-count ceiling
-- Two-campaign structure (Scaling / Testing)
-- Destination testing (CBO per persona, one ad set per destination)
-- Stage 1: delivery check (day 7)
-- Stage 2: quality evaluation (weekly)
-- Graduation criteria
-- Fatigue detection
-- Swap rules
-- Creative production math
-- Scaling protocol
-- Weekly cadence
-- Lead forms and social amnesia
-- Advantage+ transition
-- Partnership ads (the net-new-reach lever)
-- Rolling reach as a health signal
-- Benchmarks and seasonality
+- TCPL: a variável-âncora
+- O teto de quantidade de anúncios
+- Estrutura de duas campanhas (Escala / Teste)
+- Teste de destinos (CBO por persona, um conjunto de anúncios por destino)
+- Etapa 1: checagem de entrega (dia 7)
+- Etapa 2: avaliação de qualidade (semanal)
+- Critérios de graduação
+- Detecção de fadiga
+- Regras de troca
+- Conta de produção criativa
+- Protocolo de escala
+- Cadência semanal
+- Formulários de lead e amnésia social
+- Transição para Advantage+
+- Anúncios de parceria (a alavanca de alcance novo)
+- Alcance contínuo como sinal de saúde
+- Benchmarks e sazonalidade
 
-## TCPL: the anchor variable
+## TCPL: a variável-âncora
 
-TCPL = **Target Cost Per Qualified Lead** (qualified = meets your ICP bar, not just a form-fill). Set it one of three ways:
+TCPL = **Target Cost Per Qualified Lead** (custo-alvo por lead qualificado: qualificado = atinge o seu padrão de ICP, não só preencheu um formulário). Defina de uma de três maneiras:
 
-1. **From deal math (best):** TCPL = target cost per demo × qualified-lead-to-demo rate. ($2,000/demo × 0.28 = $560.)
-2. **From history:** TCPL = trailing 30-day CPL(qualified) × 0.80 — a 20% improvement is achievable through operational cleanup alone (killing zero-QL ads, graduating winners). Once you have both, use whichever is tighter.
-3. **New account:** target CAC × qualified-lead-to-customer rate, or a placeholder from your ACV tier; replace with method 2 after 30 days.
+1. **A partir da conta do negócio (melhor):** TCPL = custo-alvo por demo × taxa de lead qualificado → demo. (US$ 2.000/demo × 0,28 = US$ 560.)
+2. **A partir do histórico:** TCPL = CPL (qualificado) dos últimos 30 dias × 0,80: uma melhoria de 20% é alcançável só com faxina operacional (cortar anúncios sem leads qualificados, graduar vencedores). Quando tiver os dois, use o mais apertado.
+3. **Conta nova:** CAC-alvo × taxa de lead qualificado → cliente, ou um valor provisório da sua faixa de ACV; substitua pelo método 2 após 30 dias.
 
-Every rule below is expressed in multiples of TCPL. Review TCPL monthly.
+Toda regra abaixo é expressa em múltiplos do TCPL. Revise o TCPL todo mês.
 
-## The ad-count ceiling
+## O teto de quantidade de anúncios
 
-More active ads than your budget can feed = every ad starves and nothing gets a fair read.
+Mais anúncios ativos do que a sua verba consegue alimentar = todo anúncio passa fome e nada recebe uma leitura justa.
 
-**Ceiling = (daily budget × 14) / (2 × TCPL)** — i.e., over a 14-day evaluation window, each ad needs at least 2× TCPL of spend to be judged.
+**Teto = (verba diária × 14) / (2 × TCPL)**: ou seja, em uma janela de avaliação de 14 dias, cada anúncio precisa de pelo menos 2× o TCPL de gasto para ser julgado.
 
-$1,000/day at $500 TCPL → ceiling of 14 ads; run **6–10** (winners + 2–3 test slots). At the ceiling, launching a new test requires killing something first.
+US$ 1.000/dia com TCPL de US$ 500 → teto de 14 anúncios; rode **6–10** (vencedores + 2–3 vagas de teste). No teto, lançar um novo teste exige cortar algo antes.
 
-## Two-campaign structure (Scaling / Testing)
+## Estrutura de duas campanhas (Escala / Teste)
 
-Run two CBO campaigns over the **same audience**:
+Rode duas campanhas CBO sobre o **mesmo público**:
 
-- **Scaling campaign (~80% of budget)** — holds only graduated, proven ads.
-- **Testing campaign (~20%)** — holds new concepts and iterations, with its own protected budget.
+- **Campanha de escala (~80% da verba)**: só anúncios graduados e comprovados.
+- **Campanha de teste (~20%)**: novos conceitos e iterações, com verba própria protegida.
 
-Why: inside a single CBO, proven ads always starve new ads — tests never get enough spend to be judged. Why not ABO for testing: equal forced distribution keeps spending on ads Meta has already deprioritized. The separation is *budget protection*, not audience segmentation.
+Por quê: dentro de um único CBO, anúncios comprovados sempre deixam os novos à míngua: os testes nunca recebem gasto suficiente para serem julgados. Por que não ABO para testes: a distribuição igual forçada continua gastando em anúncios que o Meta já despriorizou. A separação é *proteção de verba*, não segmentação de público.
 
-**Image-first validation:** launch new concepts as statics first; only produce the video/carousel/UGC version after the image passes the checks below. Exception: concepts that are inherently video (testimonial, demo, UGC).
+**Validação primeiro em imagem:** lance os novos conceitos como estáticos primeiro; só produza a versão em vídeo/carrossel/UGC depois que a imagem passar nas checagens abaixo. Exceção: conceitos que são inerentemente vídeo (depoimento, demo, UGC).
 
-## Destination testing (CBO per persona, one ad set per destination)
+## Teste de destinos (CBO por persona, um conjunto de anúncios por destino)
 
-A complementary structure for when the **lander, not the creative, is the biggest unknown**: one CBO per persona; inside it, one ad set per destination type — PDP, listicle/advertorial, quiz, demo page — with the **same creatives in every ad set**. Holding creative constant makes the read clean: any CPM or performance divergence between ad sets is the destination.
+Uma estrutura complementar para quando **a página de destino, e não o criativo, é a maior incógnita**: um CBO por persona; dentro dele, um conjunto de anúncios por tipo de destino (PDP, listicle/advertorial, quiz, página de demo), com os **mesmos criativos em todos os conjuntos de anúncios**. Manter o criativo constante deixa a leitura limpa: qualquer divergência de CPM ou de performance entre os conjuntos de anúncios é o destino.
 
-Why it works: the destination is a test axis of the same rank as creative — a losing funnel can hide winning creative, and different personas convert through different funnel shapes. CBO allocates budget across destinations the way it allocates across ads, and practitioners running this report wide CPM/performance spreads between destinations plus meaningful new-reach gains (~30%) from the added variety.
+Por que funciona: o destino é um eixo de teste do mesmo nível do criativo: um funil perdedor pode esconder um criativo vencedor, e personas diferentes convertem por formatos de funil diferentes. O CBO aloca verba entre destinos do jeito que aloca entre anúncios, e profissionais que rodam isso relatam grandes diferenças de CPM/performance entre destinos, além de ganhos relevantes de alcance novo (~30%) com a variedade adicionada.
 
-Fit with the two-campaign structure: treat a destination test like a concept test — run it in the Testing campaign with a protected budget, judge each ad set against TCPL at the usual spend gates, then graduate the winning creative × destination pair. *Practitioner-reported pattern (Alexander Pauwelyn, 2026), not a platform-documented mechanic — validate against your own account data.*
+Encaixe com a estrutura de duas campanhas: trate um teste de destino como um teste de conceito: rode-o na campanha de Teste com verba protegida, julgue cada conjunto de anúncios contra o TCPL nos gates de gasto de sempre e então gradue o par criativo vencedor × destino. *Padrão relatado por profissionais (Alexander Pauwelyn, 2026), não uma mecânica documentada pela plataforma: valide contra os dados da sua própria conta.*
 
-## Stage 1: delivery check (day 7)
+## Etapa 1: checagem de entrega (dia 7)
 
-CBO's spend allocation is itself a signal — Meta pre-screens your ads. At day 7 for each test ad:
+A alocação de gasto do CBO é, por si só, um sinal: o Meta pré-seleciona os seus anúncios. No dia 7, para cada anúncio em teste:
 
-- **Fair share test:** minimum expected spend = (campaign daily budget ÷ active ads) × 7 × 0.5. Below that → **kill** (Meta actively deprioritized it). Zero spend → kill immediately.
-- **Ongoing:** if an ad has spent ≥ 1× TCPL lifetime AND averaged under ~$10/day over the last 7 days → kill. (The lifetime-spend gate stops you from killing ads CBO simply hasn't explored yet.)
+- **Teste da parcela justa:** gasto mínimo esperado = (verba diária da campanha ÷ anúncios ativos) × 7 × 0,5. Abaixo disso → **corte** (o Meta o despriorizou ativamente). Gasto zero → corte imediato.
+- **Contínuo:** se um anúncio gastou ≥ 1× o TCPL no total E teve média abaixo de ~US$ 10/dia nos últimos 7 dias → corte. (O gate de gasto total impede que você corte anúncios que o CBO simplesmente ainda não explorou.)
 
-When iterating on a delivery-killed ad, change the **hook/visual/format only** — the audience never got far enough for copy or CTA to matter.
+Ao iterar um anúncio cortado por entrega, mude **apenas o gancho/visual/formato**: o público nunca avançou o bastante para a copy ou o CTA importarem.
 
-## Stage 2: quality evaluation (weekly, rolling 14-day data)
+## Etapa 2: avaliação de qualidade (semanal, dados contínuos de 14 dias)
 
-Run in order; stop at the first triggered action:
+Rode em ordem; pare na primeira ação acionada:
 
-1. **Data gate:** spend < 3× TCPL → **wait** (not enough signal). At true cost-per-QL = target, 3× TCPL of spend should produce ~3 qualified leads; zero QLs at that spend is ~5% probability — so judging at 3× gives ~95% confidence without wasting budget (2× has a 13% false-negative rate; 5× overpays for certainty).
-2. **Zero pixel leads** at ≥3× TCPL → **swap and abandon the concept** (don't iterate a dead concept).
-3. **Quality check** (the layer Meta can't see — requires your CRM):
-   - Pixel leads but zero qualified → swap; keep the format, change the angle.
-   - Qualified rate <40% → swap; the ad attracts the wrong people. Add ICP-filtering language. (At 40% QL rate, true cost per QL is 2.5× the pixel CPL you see in Ads Manager — two ads identical in-platform can differ 60%+ in real cost.)
-   - 40–60% → monitor one more week. ≥60% → proceed.
-4. **Cost check:** cost per QL ≤ TCPL → candidate winner. 1–1.5× TCPL → monitor (normal variance). >1.5× TCPL → swap (structural underperformance, not noise).
+1. **Gate de dados:** gasto < 3× o TCPL → **espere** (sinal insuficiente). Com custo por lead qualificado real = meta, 3× o TCPL de gasto deve produzir ~3 leads qualificados; zero leads qualificados com esse gasto tem ~5% de probabilidade: então julgar em 3× dá ~95% de confiança sem desperdiçar verba (2× tem 13% de taxa de falso negativo; 5× paga demais por certeza).
+2. **Zero leads no pixel** com ≥3× o TCPL → **troque e abandone o conceito** (não itere um conceito morto).
+3. **Checagem de qualidade** (a camada que o Meta não enxerga, exige o seu CRM):
+   - Leads no pixel mas zero qualificados → troque; mantenha o formato, mude o ângulo.
+   - Taxa de qualificados <40% → troque; o anúncio atrai as pessoas erradas. Acrescente linguagem de filtro de ICP. (Com 40% de taxa de qualificados, o custo real por lead qualificado é 2,5× o CPL do pixel que você vê no Ads Manager: dois anúncios idênticos na plataforma podem diferir 60%+ no custo real.)
+   - 40–60% → monitore mais uma semana. ≥60% → siga em frente.
+4. **Checagem de custo:** custo por lead qualificado ≤ TCPL → candidato a vencedor. 1–1,5× o TCPL → monitore (variância normal). >1,5× o TCPL → troque (desempenho abaixo estrutural, não ruído).
 
-## Graduation criteria (Testing → Scaling)
+## Critérios de graduação (Teste → Escala)
 
-Graduate only when **all** are true: ≥5 qualified leads · qualified rate ≥60% · cost per QL ≤ TCPL · running ≥14 days · ≥1 QL in the last 7 days.
+Gradue apenas quando **todos** forem verdadeiros: ≥5 leads qualificados · taxa de qualificados ≥60% · custo por lead qualificado ≤ TCPL · rodando há ≥14 dias · ≥1 lead qualificado nos últimos 7 dias.
 
-## Fatigue detection
+## Detecção de fadiga
 
-Frequency bands by campaign type (safe / warning / critical):
+Faixas de frequência por tipo de campanha (seguro / alerta / crítico):
 
-| Campaign type | Safe | Warning | Critical |
+| Tipo de campanha | Seguro | Alerta | Crítico |
 |---|---|---|---|
-| Cold prospecting | 1.0–2.5 | 2.5–4.0 | >4.0 |
-| Retargeting | 2.0–4.0 | 4.0–6.0 | >6.0 |
-| ABM (small audiences) | 2.0–5.0 | 5.0–8.0 | >8.0 |
+| Prospecção fria | 1,0–2,5 | 2,5–4,0 | >4,0 |
+| Retargeting | 2,0–4,0 | 4,0–6,0 | >6,0 |
+| ABM (públicos pequenos) | 2,0–5,0 | 5,0–8,0 | >8,0 |
 
-Other signals, in urgency order: CTR down 20%+ from baseline over 7 days; CPM up 30%+ over 2 weeks (leading indicator — moves before CTR); ad relevance rankings "below average"; CPA up with stable targeting.
+Outros sinais, em ordem de urgência: CTR caindo 20%+ em relação à linha de base em 7 dias; CPM subindo 30%+ em 2 semanas (indicador antecedente: mexe antes do CTR); rankings de relevância do anúncio "abaixo da média"; CPA subindo com a segmentação estável.
 
-For **scaling-campaign ads**, apply a deliberately stricter bar than the general bands — these ads carry ~80% of spend, so fatigue there costs the most: warning at frequency 3.0–3.5 or cost +20% → start 2 iterations now (they take ~14 days to be ready); swap at >3.5, cost +40%, or >1.5× TCPL for 2 weeks.
+Para os **anúncios da campanha de escala**, aplique um padrão deliberadamente mais rígido que as faixas gerais: esses anúncios carregam ~80% do gasto, então a fadiga ali custa mais: alerta com frequência de 3,0–3,5 ou custo +20% → comece 2 iterações agora (levam ~14 dias para ficar prontas); troque com >3,5, custo +40% ou >1,5× o TCPL por 2 semanas.
 
-**Lifespan expectations (B2B):** statics 14–28 days; short video and carousels 21–35; UGC/testimonial 28–42. Small B2B audiences build frequency fast — plan refresh every 14–21 days.
+**Expectativas de vida útil (B2B):** estáticos 14–28 dias; vídeo curto e carrosséis 21–35; UGC/depoimento 28–42. Públicos B2B pequenos acumulam frequência rápido: planeje a renovação a cada 14–21 dias.
 
-**Retire (don't iterate)** when CTR drops 30%+ from peak or frequency crosses the campaign type's critical band above — the concept is exhausted, not the execution.
+**Aposente (não itere)** quando o CTR cair 30%+ em relação ao pico ou a frequência cruzar a faixa crítica do tipo de campanha acima: o conceito está esgotado, não a execução.
 
-**Rotation without resetting learning:** never edit creative inside a performing ad — that resets the learning phase. Launch new ads alongside existing ones, or spin up a new ad set with the same targeting. Pausing doesn't reset; editing does.
+**Rotação sem reiniciar o aprendizado:** nunca edite o criativo dentro de um anúncio que está performando: isso reinicia a fase de aprendizado. Lance novos anúncios ao lado dos existentes ou crie um novo conjunto de anúncios com a mesma segmentação. Pausar não reinicia; editar, sim.
 
-## Swap rules
+## Regras de troca
 
-**Never pause without a replacement.** Keep 2–3 iterations staged; replacement live within 7 days, immediately for critical fatigue. If the pipeline is empty, redirect the budget to proven ads rather than leaving a zombie running. What to change depends on why it died: delivery kill → hook/visual; quality kill → angle and ICP language; cost kill → offer and audience; fatigue → fresh execution of the same proven concept.
+**Nunca pause sem uma substituição.** Mantenha 2–3 iterações preparadas; substituição no ar em até 7 dias, imediata em caso de fadiga crítica. Se o pipeline estiver vazio, redirecione a verba para anúncios comprovados em vez de deixar um zumbi rodando. O que mudar depende de por que ele morreu: corte por entrega → gancho/visual; corte por qualidade → ângulo e linguagem de ICP; corte por custo → oferta e público; fadiga → execução nova do mesmo conceito comprovado.
 
-## Creative production math
+## Conta de produção criativa
 
-- **Test throughput** ≈ (monthly budget × 0.20) ÷ (3 × TCPL), per month. Delivery kills free budget early, so actual throughput runs ~1.5–2× the base rate.
-- **Win rates:** iterations on winners ~25%; brand-new concepts ~10%; blended ~1 in 6. To get N winners, plan ~6× N tests.
-- **Minimum proven-ad inventory** ≈ monthly budget ÷ $5,000 — each proven B2B ad absorbs roughly $5K/month before fatiguing. **You cannot scale budget ahead of creative supply**; if proven ads < minimum, fix the creative deficit before raising budget.
-- **Iteration priority** when refreshing a winner (ranked by impact): 1. hook (changes who stops) → 2. visual treatment → 3. format → 4. body copy/CTA.
+- **Vazão de testes** ≈ (verba mensal × 0,20) ÷ (3 × TCPL), por mês. Cortes por entrega liberam verba cedo, então a vazão real fica em ~1,5–2× a taxa-base.
+- **Taxas de vitória:** iterações sobre vencedores ~25%; conceitos totalmente novos ~10%; blended ~1 em 6. Para ter N vencedores, planeje ~6× N testes.
+- **Estoque mínimo de anúncios comprovados** ≈ verba mensal ÷ US$ 5.000: cada anúncio B2B comprovado absorve cerca de US$ 5 mil/mês antes de fadigar. **Você não consegue escalar a verba à frente da oferta de criativos**; se os anúncios comprovados forem menos que o mínimo, conserte o déficit criativo antes de subir a verba.
+- **Prioridade de iteração** ao renovar um vencedor (por impacto): 1. gancho (muda quem para) → 2. tratamento visual → 3. formato → 4. texto do corpo/CTA.
 
-## Scaling protocol
+## Protocolo de escala
 
-Scale only when all: proven-ad count meets the next budget level's minimum; account frequency <3.0; cost per QL ≤ TCPL for 2+ consecutive weeks; 3+ replacements staged.
+Escale apenas quando todos: a quantidade de anúncios comprovados atinge o mínimo do próximo nível de verba; frequência da conta <3,0; custo por lead qualificado ≤ TCPL por 2+ semanas consecutivas; 3+ substituições preparadas.
 
-- **Rate:** +20% every 5 days. Never +30% or more in one move — that resets learning.
-- **Rollback trigger:** cost per QL >1.5× TCPL after a scale step → cut budget 20–30% immediately, stabilize 2 weeks, resume at +10% per week.
-- **Hitting the wall** (account-wide average frequency >3.5 — an account-level *scale* guardrail, distinct from the per-ad fatigue bands above): expand lookalikes 1% → 2–3%, add new seed audiences, test broad, activate cross-channel UTM audiences (see [ABM playbook](abm-playbook.md)), re-open remarketing.
+- **Ritmo:** +20% a cada 5 dias. Nunca +30% ou mais em um único movimento: isso reinicia o aprendizado.
+- **Gatilho de rollback:** custo por lead qualificado >1,5× o TCPL após um passo de escala → corte a verba em 20–30% imediatamente, estabilize por 2 semanas, retome em +10% por semana.
+- **Bater na parede** (frequência média da conta inteira >3,5: um guardrail de *escala* no nível da conta, distinto das faixas de fadiga por anúncio acima): expanda lookalikes de 1% → 2–3%, adicione novos públicos-semente, teste amplo, ative públicos de UTM entre canais (veja o [playbook de ABM](abm-playbook.md)), reabra o remarketing.
 
-## Weekly cadence
+## Cadência semanal
 
-- **Monday — decision day:** pull rolling 14-day data; run Stage 2 on every test ad; run the fatigue check on every scaling ad.
-- **Wednesday — launch day:** launch new tests into freed slots; run Stage 1 on ads that hit day 7.
-- **Friday — scaling day:** apply scale steps or rollbacks.
-- **Monthly:** creative library audit + TCPL review.
+- **Segunda: dia de decisão:** puxe os dados contínuos de 14 dias; rode a Etapa 2 em cada anúncio em teste; rode a checagem de fadiga em cada anúncio de escala.
+- **Quarta: dia de lançamento:** lance novos testes nas vagas liberadas; rode a Etapa 1 nos anúncios que chegaram ao dia 7.
+- **Sexta: dia de escala:** aplique passos de escala ou rollbacks.
+- **Mensal:** auditoria da biblioteca de criativos + revisão do TCPL.
 
-## Lead forms and social amnesia
+## Formulários de lead e amnésia social
 
-The #1 B2B Meta lead-quality problem: frictionless auto-filled forms produce leads who don't remember converting ("social amnesia"). **Intentional friction = awareness = quality:**
+O problema nº 1 de qualidade de lead B2B no Meta: formulários sem atrito e preenchidos automaticamente produzem leads que não se lembram de ter convertido ("amnésia social"). **Atrito intencional = consciência = qualidade:**
 
-- Use **Higher Intent** form type (adds a review step), not More Volume.
-- **Require work email** — it can't auto-fill from the Facebook profile, forcing a conscious act. This is the single biggest quality lever.
-- Add 1–3 multiple-choice qualification questions (4+ spikes abandonment), ordered easiest → hardest.
-- Confirmation message sets expectations for what happens next (combats amnesia at the follow-up stage).
+- Use o tipo de formulário **Higher Intent** (acrescenta uma etapa de revisão), não More Volume.
+- **Exija e-mail corporativo**: ele não preenche sozinho a partir do perfil do Facebook, forçando um ato consciente. É a maior alavanca de qualidade isolada.
+- Acrescente 1–3 perguntas de qualificação de múltipla escolha (4+ dispara o abandono), ordenadas da mais fácil para a mais difícil.
+- A mensagem de confirmação define as expectativas do que acontece a seguir (combate a amnésia na etapa de follow-up).
 
-Lead form vs. landing page: LP converting ≥5% → use the LP; LP under ~2% → lead form; demo/trial offers → LP; content/webinar → form.
+Formulário de lead vs. landing page: LP convertendo ≥5% → use a LP; LP abaixo de ~2% → formulário de lead; ofertas de demo/trial → LP; conteúdo/webinar → formulário.
 
-## Advantage+ transition
+## Transição para Advantage+
 
-Manual is where you learn; Advantage+ is where you earn. Transition a campaign to Advantage+ only after: a proven offer, a validated audience, and **~50 conversions/week** on the optimization event (the learning-phase exit bar — budget needed ≈ target CPA × 50 ÷ 7 per day). If you can't hit 50/week on the target event, optimize a higher-volume event up-funnel and retarget converters. Advantage+ conflicts with strict ABM (you can't lock it to a list) — see the [ABM playbook](abm-playbook.md). Watch Campaign Score directionally (70+ healthy, <50 = fighting the algorithm) but never trade lead quality for score.
+O manual é onde você aprende; o Advantage+ é onde você ganha. Faça a transição de uma campanha para o Advantage+ só depois de: uma oferta comprovada, um público validado e **~50 conversões/semana** no evento de otimização (o patamar de saída da fase de aprendizado: verba necessária ≈ CPA-alvo × 50 ÷ 7 por dia). Se você não consegue chegar a 50/semana no evento-alvo, otimize um evento de maior volume mais acima no funil e faça retargeting de quem converteu. O Advantage+ conflita com o ABM rigoroso (não dá para travá-lo em uma lista): veja o [playbook de ABM](abm-playbook.md). Acompanhe o Campaign Score de forma direcional (70+ saudável, <50 = brigando com o algoritmo), mas nunca troque qualidade de lead por nota.
 
-## Partnership ads (the net-new-reach lever)
+## Anúncios de parceria (a alavanca de alcance novo)
 
-Everything above optimizes *conversion inside an audience Meta already reaches you*. Partnership ads are how you reach a **net-new** one. Andromeda targets by **persona**, not interest lists — and a creator's own following *is* a pre-assembled persona. Running an ad as a partnership (branded content from the creator's handle) inherits that seed audience, so the algorithm expands from people who already trust the fronting creator. This is the single highest-leverage lever on Meta right now; a serious account without partnership ads is bringing a butter knife to a gunfight.
+Tudo acima otimiza a *conversão dentro de um público que o Meta já alcança para você*. Anúncios de parceria são a forma de alcançar um público **novo**. O Andromeda segmenta por **persona**, não por listas de interesses, e a própria base de seguidores de um creator *é* uma persona pré-montada. Rodar um anúncio como parceria (conteúdo de marca a partir do perfil do creator) herda esse público-semente, então o algoritmo expande a partir de pessoas que já confiam no creator que dá a cara. É a alavanca de maior impacto no Meta hoje; uma conta séria sem anúncios de parceria está levando uma faca de manteiga para um tiroteio.
 
-**Where it fits the decision system:** partnership ads are a *scaling* move, not a testing gimmick. When the account hits the wall (frequency >3.5, rolling reach flattening — see below), the "add new seed audiences" step in the [scaling protocol](#scaling-protocol) is largely *this*. Judge them against TCPL like any other ad, but expect a different failure mode: a weak partnership ad is usually the wrong *creator*, not the wrong hook.
+**Onde se encaixa no sistema de decisão:** anúncios de parceria são um movimento de *escala*, não um truque de teste. Quando a conta bate na parede (frequência >3,5, alcance contínuo se achatando: veja abaixo), o passo "adicione novos públicos-semente" do [protocolo de escala](#protocolo-de-escala) é em grande parte *isto*. Julgue-os contra o TCPL como qualquer outro anúncio, mas espere um modo de falha diferente: um anúncio de parceria fraco costuma ser o *creator* errado, não o gancho errado.
 
-**Partnership-ads playbook:**
+**Playbook de anúncios de parceria:**
 
-1. **Pre-test before you promote.** Don't pay to boost a creator's post on faith. Let their content run organically (or in a cheap traffic/engagement test) first; promote only the pieces that already earn saves, shares, and watch-through. Paid spend amplifies what's working — it doesn't rescue a flat creator.
-2. **Pick for persona overlap, not follower count.** The seed audience only helps if the creator's followers *are* your ICP. A 15K-follower creator whose audience is exactly your buyer beats a 500K generalist. Vet the audience, not the vanity metric.
-3. **Deal structure basics:** get **whitelisting / branded-content-partner access** (run ads *from the creator's handle*, not just reposts — this is what unlocks the seed audience) with **usage rights** for a defined window (typically 3–6 months, renewable) plus **spend/paid-amplification rights**. Pay a flat content fee; add per-deliverable pricing for extra cuts. Avoid pure revenue-share on cold creators — you can't attribute cleanly yet.
-4. **Companion tactic — commission low-fi statics per creator.** When you contract a creator for the partnership video, *also* commission a few quick, low-fi statics (screenshot-style, "how they'd post it to their own story"). Each creator then becomes a **mini-funnel**: the partnership video punctures cold net-new reach, the low-fi statics support mid-funnel conversion under the same trusted face. Cheap to add, and it multiplies the return on the creator relationship.
+1. **Faça um pré-teste antes de promover.** Não pague para impulsionar o post de um creator por fé. Deixe o conteúdo dele rodar no orgânico (ou em um teste barato de tráfego/engajamento) primeiro; promova apenas as peças que já ganham salvamentos, compartilhamentos e retenção. O gasto pago amplifica o que funciona: não resgata um creator morno.
+2. **Escolha por sobreposição de persona, não por número de seguidores.** O público-semente só ajuda se os seguidores do creator *forem* o seu ICP. Um creator de 15 mil seguidores cujo público é exatamente o seu comprador vale mais que um generalista de 500 mil. Examine o público, não a métrica de vaidade.
+3. **Noções básicas da estrutura do acordo:** consiga **whitelisting / acesso de parceiro de conteúdo de marca** (rodar anúncios *a partir do perfil do creator*, não só reposts: é o que libera o público-semente) com **direitos de uso** por uma janela definida (tipicamente 3–6 meses, renovável) mais **direitos de gasto/amplificação paga**. Pague um valor fixo pelo conteúdo; acrescente preço por entregável para cortes extras. Evite divisão pura de receita com creators frios: você ainda não consegue atribuir com limpeza.
+4. **Tática complementar: encomende estáticos low-fi por creator.** Ao contratar um creator para o vídeo de parceria, *encomende também* alguns estáticos rápidos e low-fi (estilo screenshot, "como ele postaria nos próprios stories"). Cada creator vira então um **mini-funil**: o vídeo de parceria fura o alcance novo e frio, e os estáticos low-fi sustentam a conversão do meio de funil sob o mesmo rosto de confiança. Barato de acrescentar, e multiplica o retorno da relação com o creator.
 
-Format-level guidance on *which* creator-fronted formats to run (founder content, yapper, authority, amateur-investigation, creator low-fi statics, etc.) lives in the ad-creative format taxonomy: [meta-creative-formats.md](../../ad-creative/references/meta-creative-formats.md).
+A orientação em nível de formato sobre *quais* formatos guiados por creators rodar (conteúdo de fundador, yapper, autoridade, investigação amadora, estáticos low-fi de creators etc.) vive na taxonomia de formatos do ad-creative: [meta-creative-formats.md](../../ad-creative/references/meta-creative-formats.md).
 
-## Rolling reach as a health signal
+## Alcance contínuo como sinal de saúde
 
-Rolling **month-over-month reach** (unique people reached, MoM) is the account's net-new-audience gauge — the thing conversion metrics can't tell you. CPL and ROAS can look fine while you quietly recycle the same shrinking pool; the tell is reach going flat or declining month over month even as spend holds.
+O **alcance mês a mês** contínuo (pessoas únicas alcançadas, MoM) é o medidor de público novo da conta: aquilo que as métricas de conversão não conseguem dizer. CPL e ROAS podem parecer bons enquanto você recicla em silêncio o mesmo grupo cada vez menor; o sinal é o alcance achatando ou caindo mês a mês mesmo com o gasto constante.
 
-- **Track it monthly** alongside the TCPL review. Falling rolling reach is a *leading* indicator of the frequency wall (it moves before frequency crosses 3.5 and before CPMs spike).
-- **Trigger:** rolling reach declining MoM → **deploy partnership ads** to restore net-new reach (new seed audiences), before the fatigue bands force your hand. Treat it as the same class of guardrail as the frequency ceiling in the [scaling protocol](#scaling-protocol) — an account-level scale signal, not a per-ad fatigue read.
+- **Acompanhe-o mensalmente** junto com a revisão do TCPL. Um alcance contínuo em queda é um indicador *antecedente* da parede da frequência (mexe antes de a frequência cruzar 3,5 e antes de os CPMs dispararem).
+- **Gatilho:** alcance contínuo caindo MoM → **implante anúncios de parceria** para restaurar o alcance novo (novos públicos-semente), antes que as faixas de fadiga forcem a sua mão. Trate como a mesma classe de guardrail do teto de frequência no [protocolo de escala](#protocolo-de-escala): um sinal de escala no nível da conta, não uma leitura de fadiga por anúncio.
 
-## Benchmarks and seasonality
+## Benchmarks e sazonalidade
 
-B2B SaaS Meta ranges (practitioner-reported; recalibrate on your own first 30 days): CTR 1.0–1.5% (red flag <0.8%); CPM $10–20 (red flag >$25); CPL (form) $20–50 (red flag >$75); landing page CVR 8–12%. Seasonality: Q1 CPMs are the year's lowest (scale aggressively); Q4 runs +60–80% (consider reducing B2B spend and banking budget for January).
+Faixas do Meta para SaaS B2B (relatadas por profissionais; recalibre nos seus primeiros 30 dias): CTR 1,0–1,5% (alerta vermelho <0,8%); CPM US$ 10–20 (alerta vermelho >US$ 25); CPL (formulário) US$ 20–50 (alerta vermelho >US$ 75); CVR da landing page 8–12%. Sazonalidade: os CPMs do 1º trimestre são os menores do ano (escale com agressividade); o 4º trimestre roda +60–80% (considere reduzir a verba B2B e guardar orçamento para janeiro).
 
 ---
 
-*Framework lineage: this decision system is adapted (re-expressed, reconciled, and restructured) from practitioner operating systems, notably Ivan Falco's ads-skills. All thresholds are starting points — recalibrate against your own account.*
+*Linhagem do framework: este sistema de decisão é adaptado (reexpresso, reconciliado e reestruturado) de sistemas operacionais de profissionais, em especial o ads-skills de Ivan Falco. Todos os limiares são pontos de partida: recalibre contra a sua própria conta.*

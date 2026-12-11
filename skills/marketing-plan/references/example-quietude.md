@@ -1,987 +1,987 @@
-# Example — Quietude Marketing Plan v1
+# Exemplo — Plano de Marketing v1 da Quietude
 
-**This is one illustrative reference example for the `/marketing-plan` skill.** It's based on a real fCMO engagement for a hybrid hardware-and-software wellness platform. **Names, domains, and identifying details have been changed** — the client is called "Quietude" here, and the team members have been renamed (Alex / Sam / Casey / Devon). The funnel numbers, budget, and structural lessons preserve the shape of the original engagement so the example retains its teaching value.
+**Este é um exemplo ilustrativo de referência para a skill `/marketing-plan`.** Baseia-se em um projeto real de fCMO para uma plataforma de bem-estar híbrida de hardware e software. **Nomes, domínios e detalhes identificáveis foram alterados** — aqui o cliente se chama "Quietude" e os membros do time foram renomeados (Alex / Sam / Casey / Devon). Os números do funil, o orçamento e as lições estruturais preservam o formato do projeto original, para que o exemplo mantenha o seu valor didático.
 
-Use its specificity—owner-assigned moves, skipped ideas with reasons, and named open decisions—when drafting a new plan. Adapt the channel mix, section lengths, and numbers to the client.
+Use a sua especificidade — movimentos com responsável atribuído, ideias descartadas com motivos e decisões em aberto nomeadas — ao redigir um novo plano. Adapte o mix de canais, o tamanho das seções e os números ao cliente.
 
-**Quietude's archetype:** Hybrid hardware + software with deep-tech / clinical credibility layer. See `references/client-types.md` for archetype patterns.
+**Arquétipo da Quietude:** Híbrido hardware + software com uma camada de credibilidade deep tech / clínica. Veja `references/client-types.md` para os padrões de arquétipos.
 
-**Funding-stage context:** Pre-seed-close (mid-raise on $3M seed). Tier 1 per `references/funding-stage-unlocks.md`. $0 paid budget; organic + lifecycle + ambassador only.
+**Contexto do estágio de funding:** Pré-fechamento do seed (no meio da captação de um seed de US$ 3 milhões). Tier 1 conforme `references/funding-stage-unlocks.md`. US$ 0 de orçamento pago; apenas orgânico + lifecycle + embaixadores.
 
-**What was strong about this plan:**
-- Strategic frame (Section 2) leaned on the founder's own meditation-vs-regulation framing as the content pillar
-- Current state (Section 3) included the 17-section audit rubric scored against existing materials (no formal audit run)
-- 90-day roadmap (Section 9) had owner-assigned moves, not just actions
-- Ops stack (Section 11) included a concrete operational proof-point (Customer.io MCP used live by non-technical founder on the kickoff call)
-- Tactical idea bank (Section 12) cross-referenced all 139 marketing-ideas to AARRR + Quietude-specific status, including 23 explicit skips with rationale
+**O que foi forte neste plano:**
+- O quadro estratégico (Seção 2) se apoiou no próprio enquadramento do fundador, meditação vs. regulação, como pilar de conteúdo
+- O estado atual (Seção 3) incluiu a rubrica de auditoria de 17 seções pontuada a partir dos materiais existentes (nenhuma auditoria formal foi feita)
+- O roadmap de 90 dias (Seção 9) tinha movimentos com responsável atribuído, não só ações
+- A stack de ops (Seção 11) incluiu uma prova operacional concreta (Customer.io MCP usado ao vivo por um fundador não técnico na call de kickoff)
+- O banco de ideias táticas (Seção 12) cruzou as 139 ideias do marketing-ideas com o AARRR + o status específico da Quietude, incluindo 23 descartes explícitos com justificativa
 
-## Contents
-- [1. Executive summary](#1-executive-summary)
-- [2. Strategic frame](#2-strategic-frame)
-- [3. Current state](#3-current-state)
-- [4. Acquisition](#4-acquisition)
-- [5. Activation](#5-activation)
-- [6. Retention](#6-retention)
+## Conteúdo
+- [1. Resumo executivo](#1-resumo-executivo)
+- [2. Quadro estratégico](#2-quadro-estratégico)
+- [3. Estado atual](#3-estado-atual)
+- [4. Aquisição](#4-aquisição)
+- [5. Ativação](#5-ativação)
+- [6. Retenção](#6-retenção)
 - [7. Referral](#7-referral)
-- [8. Revenue](#8-revenue)
-- [9. 90-day roadmap](#9-90-day-roadmap)
-- [10. 12-month outlook](#10-12-month-outlook)
-- [11. Marketing operations stack](#11-marketing-operations-stack)
-- [12. Tactical idea bank: 139-idea cross-reference](#12-tactical-idea-bank--139-idea-cross-reference)
-- [13. Measurement, RACI, open decisions, appendix](#13-measurement-raci-open-decisions-appendix)
+- [8. Receita](#8-receita)
+- [9. Roadmap de 90 dias](#9-roadmap-de-90-dias)
+- [10. Visão de 12 meses](#10-visão-de-12-meses)
+- [11. Stack de operações de marketing](#11-stack-de-operações-de-marketing)
+- [12. Banco de ideias táticas: referência cruzada das 139 ideias](#12-banco-de-ideias-táticas--referência-cruzada-das-139-ideias)
+- [13. Mensuração, RACI, decisões em aberto, apêndice](#13-mensuração-raci-decisões-em-aberto-apêndice)
 
 ---
 
-# Quietude — Marketing Plan v1
+# Quietude — Plano de Marketing v1
 
-**Prepared by:** Casey Reed (fCMO)
-**For:** Alex, Sam, and the Quietude team
-**Date:** 2026-05-27
-**Status:** Draft v1 — for team review
+**Preparado por:** Casey Reed (fCMO)
+**Para:** Alex, Sam e o time da Quietude
+**Data:** 2026-05-27
+**Status:** Rascunho v1 — para revisão do time
 
-## 1. Executive summary
+## 1. Resumo executivo
 
-Quietude has built something rare: a clinically validated, brand-coherent, founder-led product in a category that doesn't yet have a name. The opportunity in the next twelve months is not to invent a marketing engine from scratch — it's to **convert the existing organic gravity into a measurable, repeatable funnel**, then layer paid acquisition on top of that funnel once the seed round closes.
+A Quietude construiu algo raro: um produto clinicamente validado, coerente com a marca e liderado pelos fundadores, em uma categoria que ainda não tem nome. A oportunidade dos próximos doze meses não é inventar um motor de marketing do zero — é **converter a gravidade orgânica que já existe em um funil mensurável e repetível** e, depois, colocar a aquisição paga por cima desse funil quando a rodada seed fechar.
 
-**Three big bets, ranked by leverage:**
+**Três grandes apostas, ranqueadas por alavancagem:**
 
-1. **Fix the leak before pouring water in.** The Day 1 → Day 35 funnel shape (1.34% → 5.46%) tells us the product converts given time and contact. What it's missing is a working first-session moment (the headphone gate is killing conversion) and a lifecycle layer to deliver the contact. These two pieces — onboarding rebuild and Customer.io flows shipped — are the unlock for everything else.
-2. **Compound the moats Quietude already has.** Peer-reviewed clinical study, longevity-influencer PR, 15K live event participants, Alex's founder voice — these are link generators, content pillars, and credibility anchors that most wellness brands would kill for. They're under-leveraged. SEO, content, and App Store optimization translate them into search and discovery surface area.
-3. **Build the founder-and-fCMO operating system that lets a 4-person team market like a 20-person one.** This is what makes the plan actually executable at Quietude's team size and burn rate — agentic tooling on top of Customer.io, Shopify, App Store, Stripe, GitHub, and the marketing skill library means we ship without hiring.
+1. **Conserte o vazamento antes de despejar mais água.** O formato do funil do Dia 1 → Dia 35 (1,34% → 5,46%) nos diz que o produto converte quando há tempo e contato. O que falta é um momento de primeira sessão que funcione (o headphone gate está matando a conversão) e uma camada de lifecycle para entregar o contato. Essas duas peças — a reconstrução do onboarding e os fluxos do Customer.io publicados — destravam todo o resto.
+2. **Componha os fossos que a Quietude já tem.** Estudo clínico revisado por pares, PR com influenciador de longevidade, 15 mil participantes de eventos ao vivo, a voz do fundador Alex — são geradores de links, pilares de conteúdo e âncoras de credibilidade que a maioria das marcas de bem-estar mataria para ter. Estão subaproveitados. SEO, conteúdo e otimização da App Store os traduzem em superfície de busca e descoberta.
+3. **Construa o sistema operacional fundadores-e-fCMO que permite a um time de 4 pessoas fazer marketing como um de 20.** É o que torna o plano realmente executável no tamanho de time e no burn da Quietude — ferramentas agênticas por cima de Customer.io, Shopify, App Store, Stripe, GitHub e da biblioteca de skills de marketing nos permitem entregar sem contratar.
 
-**What twelve months looks like, plausibly:**
+**Como são os doze meses, de forma plausível:**
 
-- App goes from beta to GA. Onboarding converts at meaningful lift over today's baseline.
-- 4 SEO content pillars staked, with Pillar 1 (Nervous System Regulation) and Pillar 2 (Sleep + Eye Mask) ranking on Tier-1 keywords.
-- Full lifecycle live in Customer.io: onboarding, lapsed re-engagement, hardware post-purchase, subscription-center opt-ins.
-- Ambassador program live with 15–25 active hosts. First Quietude Guides cert pilot run.
-- Eye mask wedge selling at scale via Shopify with a clean hardware → app activation path. Blended CAC measured and tracked.
-- Paid acquisition firing post-seed-close at $5–10K/mo initial test budget, scaling to $20–50K/mo if unit economics validate.
-- Series A narrative writes itself: clinical evidence + activation lift + lifecycle compounding + first B2B install reference cases.
+- O app passa de beta para GA. O onboarding converte com ganho relevante sobre a base de hoje.
+- 4 pilares de conteúdo de SEO fincados, com o Pilar 1 (Regulação do Sistema Nervoso) e o Pilar 2 (Sono + Máscara de dormir) ranqueando em palavras-chave Tier 1.
+- Lifecycle completo no ar no Customer.io: onboarding, reengajamento de inativos, pós-compra de hardware, opt-ins da central de assinatura.
+- Programa de embaixadores no ar com 15–25 hosts ativos. Primeiro piloto de certificação Quietude Guides rodado.
+- A cunha da máscara de dormir vendendo em escala pela Shopify, com um caminho limpo de ativação hardware → app. CAC combinado medido e acompanhado.
+- Aquisição paga rodando após o fechamento do seed, com US$ 5–10 mil/mês de orçamento de teste inicial, escalando para US$ 20–50 mil/mês se as unit economics se validarem.
+- A narrativa da Série A se escreve sozinha: evidência clínica + ganho de ativação + composição do lifecycle + primeiros casos de referência de instalações B2B.
 
-**The 90-day priorities** (which the rest of this doc operationalizes):
+**As prioridades dos 90 dias** (que o restante deste documento operacionaliza):
 
-1. Kill the headphones gate. Ship the bedrock fix this week.
-2. Run the three-variant onboarding test. Find the activation winner.
-3. Ship Customer.io Flows 6 (eye mask post-purchase) and 4 (lapsed user) — hold Flow 2 (onboarding) until app UI stabilizes.
-4. Rewrite the App Store listing in Quietude's brand voice. Highest-leverage non-site asset right now.
-5. Stake the SEO foundation: consolidate to `quietude.app`, publish Pillar 1 hub + 3 spokes, publish the peer-reviewed psychophysiology study landing page.
-6. Launch the ambassador program with the ~5 inbound waiting.
+1. Matar o headphones gate. Entregar a correção de base esta semana.
+2. Rodar o teste de onboarding com três variantes. Encontrar o vencedor de ativação.
+3. Publicar os Flows 6 (pós-compra da máscara de dormir) e 4 (usuário inativo) do Customer.io — segurar o Flow 2 (onboarding) até a UI do app estabilizar.
+4. Reescrever a listagem da App Store no tom de voz da marca da Quietude. O ativo de maior alavancagem fora do site neste momento.
+5. Fincar a base de SEO: consolidar em `quietude.app`, publicar o hub do Pilar 1 + 3 satélites, publicar a landing page do estudo de psicofisiologia revisado por pares.
+6. Lançar o programa de embaixadores com os ~5 inbound que estão esperando.
 
-Everything else compounds on top of those six.
-
----
-
-## 2. Strategic frame
-
-This section distills positioning, ICP, and brand voice into what the team needs to keep in mind while executing. Full detail lives in `marketing-os.md`, `icp.md`, and `sound-philosophy.md`.
-
-### What Quietude is, in one sentence
-
-A nervous system intelligence platform — clinically validated spatial audio + AI reflection companion (Mira) + hardware + venue installations + practitioner network. *"We start with sound. We expand to every sense. We end with cities."*
-
-### The category we're claiming (and defending)
-
-Quietude doesn't fit the meditation app category, the focus audio category, or the sleep tech category. The brand makes a stronger claim: **bottom-up nervous system regulation through spatial audio**, with clinical evidence as proof and somatic credibility as defense.
-
-The category-defining frame, per Alex (2026-05-19): **Meditation is top-down. Quietude is bottom-up.** Meditation uses the mind to command the body — mental kung fu that fails the very people most likely to need help, because the prefrontal cortex is offline when stressed. Quietude enters through the brainstem, before the thinking mind. The body responds before it has to try. (Full content-pillar treatment in `meditation-vs-regulation.md`.)
-
-This is the single most important strategic message. It belongs in App Store copy, onboarding, lifecycle email, SEO content, ambassador talking points, and the seed deck.
-
-### Who we're for (D2C ICP, distilled)
-
-Overstimulated high-achieving professionals, 25–45, urban (Bay Area, NYC, London, Berlin, Austin). Tech workers, founders, creators, academics, designers, consultants. Often neurodivergent (ADHD, HSP, gifted). Sophisticated wellness buyers — already invested heavily in their inner life.
-
-**Their stated problem:** *"I can't shut my brain off. I've tried meditation apps. They don't work."*
-
-**Their real problem:** Overstimulation, not under-motivation. Their gift (quick thinking) became a curse. They need permission to stop optimizing — including their rest.
-
-**What they're actually buying:** the *feeling* of stability, sensory indulgence, beautiful rituals, effortless effectiveness, a luxurious shortcut to the genius they can't access in chaos.
-
-### The business model logic (per seed deck)
-
-**B2B seeds the market. D2C harvests.** A venue install puts Quietude in front of ~20K people/year at ~$17K cost → 5% convert to subs → ~$430K/year per venue. Six compound channels (referral, Guides, content, home hosting, PR, community) make CAC approach zero by Year 3. Year 5: 75% of new subs come from near-zero-cost channels.
-
-**fCMO scope per kickoff: D2C-led.** Alex owns B2B sales through events/network/founder credibility. The fCMO leverage is on the app/hardware D2C side. This plan reflects that split — B2B is acknowledged as the harvest engine but not treated as primary work surface.
-
-### Brand voice (the non-negotiable)
-
-Per Marketing OS:
-- **Tone.** Authoritative yet accessible. Intimate yet professional. Revolutionary yet grounded. Authority comes from lived experience, not explanation.
-- **Speak from the body, not the mind.** Every sentence restores somatic safety and orientation. Language opens space rather than closing meaning.
-- **YES vocabulary:** Aliveness, inner life, nervous system, spatial sound, resonance, somatic safety, embodied clarity, natural rhythm, orientation, initiation, truth-telling.
-- **NO vocabulary:** Zen, chill, vibes, "high-vibe," spiritual bypass, meditation clichés, didactic/explainer language, "let me explain why this works."
-- **Core method: Initiatory Reflection.** Writing's purpose isn't to explain or convince — it's to shift the reader's internal state. The result should be *"something in me moved,"* not *"I understand this concept."*
-- **CTA rule:** Never pressure. "We do not remind. We invite."
-
-This rule constrains every piece of copy across every AARRR stage. When in doubt: rewrite from the body.
+Todo o resto se compõe em cima desses seis.
 
 ---
 
-## 3. Current state
+## 2. Quadro estratégico
 
-This is what we're starting from — team, budget, what's already in motion, what's stuck, scored against the CF Marketing Audit 17-section rubric.
+Esta seção destila posicionamento, ICP e tom de voz da marca no que o time precisa ter em mente durante a execução. O detalhe completo está em `marketing-os.md`, `icp.md` e `sound-philosophy.md`.
 
-### Team composition (marketing surface area)
+### O que a Quietude é, em uma frase
 
-| Person | Role | Marketing surface area |
+Uma plataforma de inteligência do sistema nervoso — áudio espacial clinicamente validado + companheira de reflexão com IA (Mira) + hardware + instalações em espaços + rede de praticantes. *"Começamos pelo som. Expandimos para todos os sentidos. Terminamos nas cidades."*
+
+### A categoria que estamos reivindicando (e defendendo)
+
+A Quietude não se encaixa na categoria de apps de meditação, na de áudio para foco nem na de tecnologia do sono. A marca faz uma afirmação mais forte: **regulação do sistema nervoso de baixo para cima por meio de áudio espacial**, com evidência clínica como prova e credibilidade somática como defesa.
+
+O enquadramento que define a categoria, segundo Alex (2026-05-19): **A meditação é de cima para baixo. A Quietude é de baixo para cima.** A meditação usa a mente para comandar o corpo — um kung fu mental que falha justamente com as pessoas que mais precisam de ajuda, porque o córtex pré-frontal está desligado sob estresse. A Quietude entra pelo tronco encefálico, antes da mente pensante. O corpo responde antes de precisar tentar. (Tratamento completo como pilar de conteúdo em `meditation-vs-regulation.md`.)
+
+Esta é a mensagem estratégica mais importante. Ela pertence à copy da App Store, ao onboarding, ao e-mail de lifecycle, ao conteúdo de SEO, aos argumentos dos embaixadores e ao seed deck.
+
+### Para quem somos (ICP D2C, destilado)
+
+Profissionais de alto desempenho superestimulados, 25–45 anos, urbanos (Bay Area, NYC, Londres, Berlim, Austin). Profissionais de tecnologia, fundadores, criadores, acadêmicos, designers, consultores. Frequentemente neurodivergentes (TDAH, HSP, superdotados). Compradores sofisticados de bem-estar — já investiram muito na própria vida interior.
+
+**O problema declarado:** *"Não consigo desligar o meu cérebro. Já testei apps de meditação. Não funcionam."*
+
+**O problema real:** Superestimulação, não falta de motivação. O dom deles (pensar rápido) virou uma maldição. Eles precisam de permissão para parar de otimizar — inclusive o próprio descanso.
+
+**O que eles realmente estão comprando:** a *sensação* de estabilidade, indulgência sensorial, rituais bonitos, eficácia sem esforço, um atalho luxuoso para o gênio a que não conseguem ter acesso no caos.
+
+### A lógica do modelo de negócio (conforme o seed deck)
+
+**O B2B semeia o mercado. O D2C colhe.** Uma instalação em um espaço coloca a Quietude diante de ~20 mil pessoas/ano a um custo de ~US$ 17 mil → 5% convertem em assinaturas → ~US$ 430 mil/ano por espaço. Seis canais que se compõem (referral, Guides, conteúdo, hosting em casa, PR, comunidade) fazem o CAC tender a zero até o Ano 3. Ano 5: 75% das novas assinaturas vêm de canais de custo próximo de zero.
+
+**Escopo do fCMO conforme o kickoff: liderado pelo D2C.** O Alex é dono das vendas B2B por meio de eventos/rede/credibilidade do fundador. A alavancagem do fCMO está no lado D2C do app/hardware. Este plano reflete essa divisão — o B2B é reconhecido como o motor de colheita, mas não é tratado como superfície principal de trabalho.
+
+### Tom de voz da marca (o inegociável)
+
+Conforme o Marketing OS:
+- **Tom.** Autoritativo, porém acessível. Íntimo, porém profissional. Revolucionário, porém com os pés no chão. A autoridade vem da experiência vivida, não da explicação.
+- **Falar a partir do corpo, não da mente.** Cada frase restaura a segurança somática e a orientação. A linguagem abre espaço em vez de fechar significado.
+- **Vocabulário SIM:** Vivacidade, vida interior, sistema nervoso, som espacial, ressonância, segurança somática, clareza incorporada, ritmo natural, orientação, iniciação, dizer a verdade.
+- **Vocabulário NÃO:** Zen, chill, vibes, "alta vibração", bypass espiritual, clichês de meditação, linguagem didática/explicativa, "deixa eu explicar por que isso funciona".
+- **Método central: Reflexão Iniciática.** O propósito da escrita não é explicar nem convencer — é mudar o estado interno de quem lê. O resultado deve ser *"algo em mim se moveu"*, não *"eu entendi esse conceito"*.
+- **Regra de CTA:** Nunca pressionar. "Não lembramos. Convidamos."
+
+Esta regra restringe toda peça de copy em todos os estágios do AARRR. Na dúvida: reescreva a partir do corpo.
+
+---
+
+## 3. Estado atual
+
+É daqui que estamos partindo — time, orçamento, o que já está em movimento, o que está travado, pontuado pela rubrica de 17 seções do CF Marketing Audit.
+
+### Composição do time (superfície de atuação em marketing)
+
+| Pessoa | Papel | Superfície de atuação em marketing |
 |---|---|---|
-| **Alex** | Co-founder, CEO | Owns: personal LinkedIn, live events, B2B sales, founder narrative, investor relations, brand voice authorship |
-| **Sam** | Co-founder, CXO | Owns: clinical/somatic credibility, brand-voice stewardship, somatic angle on copy review, practitioner network |
-| **Devon** | Lead Dev | Owns: product/UI build, instrumentation, Customer.io event wiring, App Store deployment |
-| **Ed Dorsey** | Design Advisor | Advisory cadence (ex-Apple/Airbnb/Strava) |
-| **Emily Babich** | Creative Strategy | Advisory cadence |
-| **Matt Mikkelsen** | Field Recording | Audio library, not marketing |
-| **Casey Reed** | fCMO | Strategy, lifecycle, SEO, onboarding tests, content, ambassador program, ops stack |
+| **Alex** | Cofundador, CEO | Dono de: LinkedIn pessoal, eventos ao vivo, vendas B2B, narrativa do fundador, relações com investidores, autoria do tom de voz da marca |
+| **Sam** | Cofundador, CXO | Dono de: credibilidade clínica/somática, curadoria do tom de voz da marca, ângulo somático na revisão de copy, rede de praticantes |
+| **Devon** | Dev Lead | Dono de: construção de produto/UI, instrumentação, integração de eventos no Customer.io, deploy na App Store |
+| **Ed Dorsey** | Advisor de Design | Cadência consultiva (ex-Apple/Airbnb/Strava) |
+| **Emily Babich** | Estratégia Criativa | Cadência consultiva |
+| **Matt Mikkelsen** | Gravação de campo | Biblioteca de áudio, não é marketing |
+| **Casey Reed** | fCMO | Estratégia, lifecycle, SEO, testes de onboarding, conteúdo, programa de embaixadores, stack de ops |
 
-**No dedicated marketing hire yet.** First hire likely post-seed close (Q3 2026 candidate): a lifecycle + content marketing manager who owns Customer.io, SEO content production, and ambassador operations day-to-day.
+**Ainda sem contratação dedicada de marketing.** A primeira contratação provavelmente virá após o fechamento do seed (candidata para o T3 2026): um gerente de marketing de lifecycle + conteúdo que seja dono, no dia a dia, do Customer.io, da produção de conteúdo de SEO e das operações dos embaixadores.
 
-### Marketing budget (current)
+### Orçamento de marketing (atual)
 
-- **Paid acquisition:** $0. Confirmed by Alex, 2026-05-20: *"D2C UA so far: My personal LinkedIn posts, live Quietude events, organic word of mouth, and organic app store discovery."* No paid layer.
-- **Tooling stack:** Customer.io subscription, Shopify (eye mask storefront), App Store Connect, GA4 (or pending), Stripe, Notion, Dub.co (ambassador attribution). Estimate ~$500–1,500/mo combined.
-- **fCMO retainer:** Casey Reed engagement.
-- **PR:** No paid PR. Organic longevity-influencer tailwind, consumer-tech angels + foundation-model lab network.
+- **Aquisição paga:** US$ 0. Confirmado pelo Alex, 2026-05-20: *"UA D2C até agora: meus posts pessoais no LinkedIn, eventos ao vivo da Quietude, boca a boca orgânico e descoberta orgânica na App Store."* Nenhuma camada paga.
+- **Stack de ferramentas:** assinatura do Customer.io, Shopify (loja da máscara de dormir), App Store Connect, GA4 (ou pendente), Stripe, Notion, Dub.co (atribuição de embaixadores). Estimativa de ~US$ 500–1.500/mês somados.
+- **Retainer do fCMO:** projeto de Casey Reed.
+- **PR:** Sem PR pago. Vento a favor orgânico do influenciador de longevidade, angels de tecnologia de consumo + rede de laboratórios de foundation models.
 
-**Implication:** The 90-day plan must produce gains without any paid lever pulled. Everything in the next 12 weeks is organic, lifecycle, or product-level. Paid is a Q2–Q3 unlock.
+**Implicação:** O plano de 90 dias precisa produzir ganhos sem acionar nenhuma alavanca paga. Tudo nas próximas 12 semanas é orgânico, de lifecycle ou no nível do produto. A mídia paga é uma liberação do T2–T3.
 
-### What's already done (acknowledge, then build on)
+### O que já foi feito (reconhecer, depois construir em cima)
 
-| Asset | Status | Marketing leverage |
+| Ativo | Status | Alavancagem de marketing |
 |---|---|---|
-| Peer-reviewed peer-reviewed psychophysiology study (2025) | Published | Anchor of clinical authority. Most undermarketed asset Quietude owns. |
-| longevity-influencer eye-mask endorsement | Live, generating Shopify sales | Press hook. Underused for landing-page social proof. |
-| consumer-tech angels + foundation-model lab investment | Closed | Investor PR opportunity. "Why I invested" Substack/Medium pieces. |
-| 15K+ live event participants over a decade | Real | Email list potential, ambassador pool, testimonial bank, B2B reference. |
-| Quietude eye mask (5K in stock) | Selling | The wedge product. Hardware → app activation path. |
-| 38% 12-month retention (vs. category avg 20%) | Real | Headline metric. Belongs everywhere. |
-| Customer.io + Shopify integration | Wired | The lifecycle infrastructure exists. Flows just need to ship. |
-| 4 GitHub repos for context + product | Set up | `quietude-context` (shared brain), `quietude-promo`, `quietude-app` (app), `mira` (AI), `quietude-api` |
-| Alex's Sound Philosophy doc | Working doc | Linkable position paper once polished and published. |
-| ~5 inbound ambassadors waiting | Inbound | Referral program ready to launch — no demand-gen needed for v1. |
-| Aurora B2B install (~€250K, July deadline) | In-flight | First flagship venue. Reference case once installed. |
-| Notion Knowledge Directory | Live | Internal context. |
-| Customer.io MCP (Claude integration) | Validated on kickoff | Non-technical team can ship flows independently. |
+| Estudo de psicofisiologia revisado por pares (2025) | Publicado | Âncora da autoridade clínica. O ativo menos divulgado que a Quietude possui. |
+| Endosso da máscara de dormir por um influenciador de longevidade | No ar, gerando vendas na Shopify | Gancho de imprensa. Subutilizado como prova social nas landing pages. |
+| Investimento de angels de tecnologia de consumo + laboratório de foundation models | Fechado | Oportunidade de PR com investidores. Textos "Por que eu investi" no Substack/Medium. |
+| 15 mil+ participantes de eventos ao vivo ao longo de uma década | Real | Potencial de lista de e-mails, pool de embaixadores, banco de depoimentos, referência B2B. |
+| Máscara de dormir Quietude (5 mil em estoque) | Vendendo | O produto-cunha. Caminho de ativação hardware → app. |
+| 38% de retenção em 12 meses (vs. média da categoria de 20%) | Real | Métrica de destaque. Pertence a todo lugar. |
+| Integração Customer.io + Shopify | Integrada | A infraestrutura de lifecycle existe. Os fluxos só precisam ser publicados. |
+| 4 repositórios no GitHub para contexto + produto | Configurados | `quietude-context` (cérebro compartilhado), `quietude-promo`, `quietude-app` (app), `mira` (IA), `quietude-api` |
+| Documento Sound Philosophy do Alex | Documento de trabalho | Position paper linkável depois de polido e publicado. |
+| ~5 embaixadores inbound esperando | Inbound | Programa de referral pronto para lançar — sem necessidade de geração de demanda na v1. |
+| Instalação B2B da Aurora (~€250 mil, prazo em julho) | Em andamento | Primeiro espaço de vitrine. Caso de referência depois de instalado. |
+| Diretório de Conhecimento no Notion | No ar | Contexto interno. |
+| Customer.io MCP (integração com o Claude) | Validado no kickoff | Um time não técnico consegue publicar fluxos de forma independente. |
 
-### What's in-flight (drafted but not shipped)
+### O que está em andamento (rascunhado mas não publicado)
 
-| Item | Status | Blocker |
+| Item | Status | Bloqueio |
 |---|---|---|
-| Flow 2 — App Onboarding (8 emails / 14 days) | Draft | App UI in flux; copy references screens that may change |
-| Flow 4 — Lapsed User Re-engagement (5 emails / 38 days) | Draft | None — ship-ready |
-| Flow 6 — Eye Mask Post-Purchase | Draft | None — ship-ready |
-| Onboarding rebuild (3-variant test plan) | Strategy doc done | Eng scoping + headphone-gate removal |
-| SEO 90-day plan + keyword research | Done | Awaiting domain consolidation decision + content production start |
+| Flow 2 — Onboarding do app (8 e-mails / 14 dias) | Rascunho | UI do app em mudança; a copy referencia telas que podem mudar |
+| Flow 4 — Reengajamento de usuário inativo (5 e-mails / 38 dias) | Rascunho | Nenhum — pronto para publicar |
+| Flow 6 — Pós-compra da máscara de dormir | Rascunho | Nenhum — pronto para publicar |
+| Reconstrução do onboarding (plano de teste de 3 variantes) | Documento de estratégia pronto | Escopo de engenharia + remoção do headphone gate |
+| Plano de SEO de 90 dias + pesquisa de palavras-chave | Pronto | Aguardando a decisão de consolidação de domínio + início da produção de conteúdo |
 
-### What's stuck (and needs to unstick this quarter)
+### O que está travado (e precisa destravar neste trimestre)
 
-| Issue | Cost of inaction | Action |
+| Problema | Custo da inação | Ação |
 |---|---|---|
-| Headphones hard-gate in onboarding | Confirmed conversion drop post-launch | Kill this week (bedrock fix) |
-| 4 domains unconsolidated (quietude.app, quietude.space, quietude.audio, quietude.center) | SEO authority fragmenting, transactional email confusion | Consolidate to `quietude.app` per SEO data |
-| App Store listing copy not in brand voice | Highest-traffic Quietude surface; off-brand experience for arriving users | Rewrite in voice (Pillar 1) |
-| Domain consolidation requires 301 plan + email sender migration | Risk of traffic loss if mishandled | Plan in weeks 1–2, execute weeks 3–4 |
-| `quietude-promo` repo hasn't shipped since March 2026 | Marketing site is stale | Confirm whether it's live; rewrite or replace |
-| 29% monthly App Store churn vs. 38% 12-month retention claim | Metric definition mismatch confusing the team | Reconcile with Devon + Customer.io data |
-| Mira post-session reflection scope unknown | Blocks Variant B and Variant C onboarding tests | Resolve with Devon |
+| Headphones hard-gate no onboarding | Queda de conversão confirmada pós-lançamento | Matar esta semana (correção de base) |
+| 4 domínios não consolidados (quietude.app, quietude.space, quietude.audio, quietude.center) | Autoridade de SEO fragmentando, confusão nos e-mails transacionais | Consolidar em `quietude.app` conforme os dados de SEO |
+| Copy da listagem da App Store fora do tom de voz da marca | Superfície mais visitada da Quietude; experiência fora da marca para quem chega | Reescrever no tom de voz (Pilar 1) |
+| A consolidação de domínio exige plano de 301 + migração do remetente de e-mail | Risco de perda de tráfego se mal conduzida | Planejar nas semanas 1–2, executar nas semanas 3–4 |
+| O repositório `quietude-promo` não recebe entrega desde março de 2026 | Site de marketing desatualizado | Confirmar se está no ar; reescrever ou substituir |
+| 29% de churn mensal na App Store vs. alegação de 38% de retenção em 12 meses | Definição de métrica divergente confundindo o time | Reconciliar com o Devon + dados do Customer.io |
+| Escopo da reflexão pós-sessão da Mira desconhecido | Bloqueia os testes de onboarding das Variantes B e C | Resolver com o Devon |
 
-### Audit rubric snapshot (17-section)
+### Snapshot da rubrica de auditoria (17 seções)
 
-Scored 0–5 from materials, using the embedded rubric in `references/current-state-rubric.md`. Marked "scored from materials" rather than "formal audit" — Alex can push back on any score where they have better data.
+Pontuado de 0 a 5 a partir dos materiais, usando a rubrica embutida em `references/current-state-rubric.md`. Marcado como "pontuado a partir dos materiais" em vez de "auditoria formal" — o Alex pode contestar qualquer nota em que tenha dados melhores.
 
-| # | Section | Score | Note |
+| # | Seção | Nota | Observação |
 |---|---|---|---|
-| 1 | Positioning | **4** | Clear, original category claim. The bottom-up frame is the strongest piece. Needs broader external articulation. |
-| 2 | Customer research | **4** | Deep founder-led research, decade of live participants. Could be more systematically captured. |
-| 3 | Homepage | **2** | `quietude-promo` hasn't shipped since March. Off-brand voice in places. |
-| 4 | Sales / product pages | **2** | Eye mask page exists on Shopify but isn't optimized for SEO or sales narrative. No app-product landing page in brand voice. |
-| 5 | Conversion pages | **2** | `/partner` exists on `quietude.app`. No `/science`, `/eye-mask`, `/ambassadors`, `/guides` pages live. |
-| 6 | Competitor comparison | **1** | Nothing exists. Big SEO + sales opportunity (own "Quietude vs. Calm/Headspace/Brain.fm/Endel" SERPs). |
-| 7 | Resources / content | **1** | Sound Philosophy not yet public. peer-reviewed psychophysiology study not yet on a dedicated page. No blog. |
-| 8 | Onboarding | **2** | Headphones gate killing conversion. Hold-and-fix project this quarter. |
-| 9 | Email lifecycle | **1** | All three flows drafted, none live. Ship-order set. |
-| 10 | Sales material | **3** | Seed deck is strong (investor-facing). B2B sales material more founder-led than asset-led. |
-| 11 | Messaging | **5** | Alex + Sam have authored the most distinctive brand voice in the wellness category. This is a moat. |
-| 12 | Pricing | **3** | $30/mo app, $45 eye mask, $7,500 speakers, $50–200K B2B. Hasn't been pressure-tested for D2C conversion lift. |
-| 13 | CRO | **2** | App Store conversion rate trackable but no A/B history. Headphones gate is the obvious first test removal. |
-| 14 | GTM / launches | **2** | App in throttled beta. Major launches (eye mask, Mira public) haven't had structured GTM. |
-| 15 | Ads | **0** | No paid layer. Reflects the current organic strategy — not a weakness, but the budget unlock means this will move. |
-| 16 | SEO | **1** | Current state: 7 organic visits/mo. Plan exists; execution not yet started. |
-| 17 | Internationalization | **1** | Finland HQ + global ICP, but EN-only and US-centric copy. Defer until Q4+. |
+| 1 | Posicionamento | **4** | Reivindicação de categoria clara e original. O enquadramento de baixo para cima é a peça mais forte. Precisa de articulação externa mais ampla. |
+| 2 | Pesquisa com clientes | **4** | Pesquisa profunda liderada pelos fundadores, uma década de participantes ao vivo. Poderia ser capturada de forma mais sistemática. |
+| 3 | Homepage | **2** | O `quietude-promo` não recebe entrega desde março. Tom de voz fora da marca em alguns pontos. |
+| 4 | Páginas de vendas / produto | **2** | A página da máscara de dormir existe na Shopify, mas não está otimizada para SEO nem para a narrativa de vendas. Não há landing page de produto do app no tom de voz da marca. |
+| 5 | Páginas de conversão | **2** | `/partner` existe em `quietude.app`. Nenhuma página `/science`, `/eye-mask`, `/ambassadors`, `/guides` no ar. |
+| 6 | Comparação com concorrentes | **1** | Não existe nada. Grande oportunidade de SEO + vendas (dominar as SERPs de "Quietude vs. Calm/Headspace/Brain.fm/Endel"). |
+| 7 | Recursos / conteúdo | **1** | A Sound Philosophy ainda não é pública. O estudo de psicofisiologia revisado por pares ainda não tem uma página dedicada. Sem blog. |
+| 8 | Onboarding | **2** | O headphones gate está matando a conversão. Projeto de segurar-e-consertar neste trimestre. |
+| 9 | E-mail de lifecycle | **1** | Os três fluxos estão rascunhados, nenhum no ar. Ordem de publicação definida. |
+| 10 | Material de vendas | **3** | O seed deck é forte (voltado a investidores). O material de vendas B2B é mais liderado pelo fundador do que baseado em ativos. |
+| 11 | Mensagens | **5** | Alex + Sam criaram o tom de voz de marca mais distintivo da categoria de bem-estar. Isso é um fosso. |
+| 12 | Preço | **3** | US$ 30/mês o app, US$ 45 a máscara de dormir, US$ 7.500 as caixas de som, US$ 50–200 mil o B2B. Não foi testado sob pressão para ganho de conversão D2C. |
+| 13 | CRO | **2** | A taxa de conversão da App Store é rastreável, mas sem histórico de testes A/B. O headphones gate é a primeira remoção de teste óbvia. |
+| 14 | Lançamentos de GTM | **2** | App em beta limitado. Grandes lançamentos (máscara de dormir, Mira pública) não tiveram GTM estruturado. |
+| 15 | Anúncios | **0** | Sem camada paga. Reflete a estratégia orgânica atual — não é uma fraqueza, mas a liberação do orçamento fará isso se mexer. |
+| 16 | SEO | **1** | Estado atual: 7 visitas orgânicas/mês. O plano existe; a execução ainda não começou. |
+| 17 | Internacionalização | **1** | Sede na Finlândia + ICP global, mas copy só em inglês e centrada nos EUA. Adiar para o T4+. |
 
-**Total: 36 / 85 (42%).** The shape matters more than the score: high in Positioning + Messaging + Customer research, low in Conversion pages + Email lifecycle + SEO + Resources + Ads. That's the gap this plan closes.
+**Total: 36 / 85 (42%).** O formato importa mais que a nota: alto em Posicionamento + Mensagens + Pesquisa com clientes, baixo em Páginas de conversão + E-mail de lifecycle + SEO + Recursos + Anúncios. Essa é a lacuna que este plano fecha.
 
 ---
 
-## 4. Acquisition
+## 4. Aquisição
 
-> *"How do strangers become aware of Quietude?"*
+> *"Como desconhecidos passam a conhecer a Quietude?"*
 
-### Current state
+### Estado atual
 
-100% organic. Four real channels: Alex's personal LinkedIn, live Quietude events, organic word of mouth, organic App Store discovery. Plus passive PR drag from longevity-influencer endorsement + clinical study.
+100% orgânico. Quatro canais reais: o LinkedIn pessoal do Alex, eventos ao vivo da Quietude, boca a boca orgânico, descoberta orgânica na App Store. Mais o arrasto passivo de PR do endosso do influenciador de longevidade + estudo clínico.
 
-This is good news, not bad. Every dollar of revenue earned to date has been earned without paid acquisition. The bar to exceed it isn't high; the upside on top of an organic base is significant.
+Isso é uma boa notícia, não uma ruim. Toda a receita obtida até hoje foi conquistada sem aquisição paga. A barra para superá-la não é alta; o potencial em cima de uma base orgânica é significativo.
 
-### The plan
+### O plano
 
-**Channel 1 — SEO (primary 90-day investment).**
-The full 90-day plan lives in `seo/plan.md`. Summary: consolidate to `quietude.app`, target three asymmetric clusters (nervous-system regulation KD 14–32, weighted/blackout sleep mask KD 6–30, WELL + social-wellness-club B2B KD 5–34), publish 4 content pillars. 90-day target: 500–1,500 organic visits/mo, 80+ ranking keywords. 12-month target: 10,000/mo, 1,000+ keywords.
+**Canal 1 — SEO (principal investimento dos 90 dias).**
+O plano completo de 90 dias está em `seo/plan.md`. Resumo: consolidar em `quietude.app`, mirar três clusters assimétricos (regulação do sistema nervoso KD 14–32, máscara de dormir com peso/blackout KD 6–30, WELL + clubes sociais de bem-estar B2B KD 5–34), publicar 4 pilares de conteúdo. Meta de 90 dias: 500–1.500 visitas orgânicas/mês, 80+ palavras-chave ranqueando. Meta de 12 meses: 10.000/mês, 1.000+ palavras-chave.
 
-**Channel 2 — App Store optimization (highest-leverage non-site asset).**
-The App Store listing is currently the most-visited Quietude URL by Apple's algorithm. Fixing the copy is higher-leverage this quarter than fixing the marketing site. Rewrite in brand voice. Add the meditation-vs-regulation framing. Lead with the clinical anchor. Test screenshot variations.
+**Canal 2 — Otimização da App Store (ativo de maior alavancagem fora do site).**
+A listagem da App Store é hoje a URL mais visitada da Quietude, pelo algoritmo da Apple. Consertar a copy tem mais alavancagem neste trimestre do que consertar o site de marketing. Reescrever no tom de voz da marca. Acrescentar o enquadramento meditação-vs-regulação. Abrir com a âncora clínica. Testar variações de screenshots.
 
-**Channel 3 — Alex's LinkedIn (productize the channel).**
-Today it's ad-hoc founder posting. The next move is structured: a 2–3x/week cadence, post categories that map to the content pillars (nervous system, sound science, founder journey, clinical evidence, behind-the-scenes), trackable links via Dub, follower → email subscriber → app install funnel measured. This is Alex's voice — the channel only works if he's the one writing. fCMO + Typefully scheduling makes the cadence sustainable.
+**Canal 3 — LinkedIn do Alex (transformar o canal em produto).**
+Hoje é publicação ad hoc do fundador. O próximo movimento é estruturar: cadência de 2–3x/semana, categorias de post que mapeiam para os pilares de conteúdo (sistema nervoso, ciência do som, jornada do fundador, evidência clínica, bastidores), links rastreáveis via Dub, funil seguidor → assinante de e-mail → instalação do app medido. Esta é a voz do Alex — o canal só funciona se for ele quem escreve. fCMO + agendamento no Typefully tornam a cadência sustentável.
 
-**Channel 4 — PR amplification.**
-longevity-influencer tailwind is real but underused on owned surfaces. Add a `/notable-users` or `/in-the-press` page. Pitch the peer-reviewed psychophysiology study to 5 outlets (wellness press: Well+Good, MindBodyGreen; tech-adjacent: Wired with the longevity-influencer hook; mainstream: Outside, Forbes Wellness). HARO/Help-A-B2B-Writer responses citing Quietude's data. Investor PR moments ("Why I invested in Quietude" Substack pieces from consumer-tech angels — push for these with backlinks).
+**Canal 4 — Amplificação de PR.**
+O vento a favor do influenciador de longevidade é real, mas subutilizado nas superfícies próprias. Adicionar uma página `/notable-users` ou `/in-the-press`. Pitchar o estudo de psicofisiologia revisado por pares para 5 veículos (imprensa de bem-estar: Well+Good, MindBodyGreen; adjacentes à tecnologia: Wired com o gancho do influenciador de longevidade; mainstream: Outside, Forbes Wellness). Respostas no HARO/Help-A-B2B-Writer citando os dados da Quietude. Momentos de PR com investidores (textos "Why I invested in Quietude" no Substack dos angels de tecnologia de consumo — incentivá-los com backlinks).
 
-**Channel 5 — Event-to-app instrumentation.**
-Live events are the highest-converting ICP exposure Quietude has (15K+ participants, decade of trust). They're un-instrumented. Add: per-event QR code → app install + email capture, post-event lifecycle (Customer.io Flow 7?), event ROI tracking. Goal: turn an event from a one-night conversion moment into a 30-day funnel.
+**Canal 5 — Instrumentação de evento-para-app.**
+Os eventos ao vivo são a exposição de ICP de maior conversão que a Quietude tem (15 mil+ participantes, uma década de confiança). Não estão instrumentados. Acrescentar: QR code por evento → instalação do app + captura de e-mail, lifecycle pós-evento (Customer.io Flow 7?), acompanhamento do ROI do evento. Meta: transformar um evento de um momento de conversão de uma noite em um funil de 30 dias.
 
-**Channel 6 — Eye mask wedge (consumer entry product).**
-5K masks in stock. Shopify storefront exists but isn't optimized. Improvements: SEO-optimize the product page (target "weighted sleep mask," "blackout sleep mask," "silk sleep mask"), add reviews via Judge.me (per kickoff decision), 30-day return policy (US-market expectation, per kickoff), build the listicle ("Quietude vs. Manta vs. Nodpod vs. Lumon"). Consider Amazon listing as a v2 distribution play.
+**Canal 6 — Cunha da máscara de dormir (produto de entrada para o consumidor).**
+5 mil máscaras em estoque. A loja Shopify existe, mas não está otimizada. Melhorias: otimizar a página de produto para SEO (mirar "weighted sleep mask", "blackout sleep mask", "silk sleep mask"), acrescentar avaliações via Judge.me (conforme decisão do kickoff), política de devolução de 30 dias (expectativa do mercado dos EUA, conforme o kickoff), construir o listicle ("Quietude vs. Manta vs. Nodpod vs. Lumon"). Considerar a listagem na Amazon como jogada de distribuição da v2.
 
-**Channel 7 — B2B venue installs (kept lean per kickoff).**
-Alex owns this. Marketing supports with: case studies after each install, `/partner` page rewrite in voice (already exists on quietude.app), Pillar 4 content ("The Missing Sound Feature in WELL"), reciprocal links from partner venues baked into contracts.
+**Canal 7 — Instalações B2B em espaços (mantido enxuto, conforme o kickoff).**
+O Alex é o dono disso. O marketing apoia com: estudos de caso após cada instalação, reescrita da página `/partner` no tom de voz (já existe em quietude.app), conteúdo do Pilar 4 ("O recurso de som que falta no WELL"), links recíprocos dos espaços parceiros incluídos nos contratos.
 
-**Channel 8 — Paid layer (unlocked post-seed close).**
-Held until seed funding lands. Initial test budget: $5–10K/mo split across Apple Search Ads (highest-intent for App Store), Meta (Instagram + Facebook for eye mask), LinkedIn (B2B venue buyers). Don't fire until: (a) onboarding bedrock fix is shipped, (b) Flow 6 is live, (c) at least one Pillar landing page is in voice. Paid amplifies what already works — premature paid amplifies what's broken.
+**Canal 8 — Camada paga (liberada após o fechamento do seed).**
+Retida até o funding entrar. Orçamento de teste inicial: US$ 5–10 mil/mês dividido entre Apple Search Ads (maior intenção para a App Store), Meta (Instagram + Facebook para a máscara de dormir) e LinkedIn (compradores B2B de espaços). Não disparar até: (a) a correção de base do onboarding estar publicada, (b) o Flow 6 estar no ar, (c) pelo menos uma landing page de Pilar estar no tom de voz. A mídia paga amplifica o que já funciona — mídia paga prematura amplifica o que está quebrado.
 
-### 90-day acquisition moves
+### Movimentos de aquisição dos 90 dias
 
-- Weeks 1–2: Domain consolidation decision + 301 plan. App Store listing rewrite first pass.
-- Weeks 3–4: Domain 301s executed. GSC migration. SEO Pillar 1 hub drafted.
-- Weeks 5–8: Pillar 1 hub + 3 spokes published. Pillar 2 (Eye Mask) hub + listicle published. Alex's LinkedIn cadence operationalized via Typefully. peer-reviewed psychophysiology study lands on dedicated `/science` page.
-- Weeks 9–12: Pillar 4 (WELL/B2B) cornerstone published. Sound Philosophy goes public at `/research/sound-philosophy`. First PR push: pitch study + longevity-influencer hook to 5 outlets.
+- Semanas 1–2: Decisão de consolidação de domínio + plano de 301. Primeira passada da reescrita da listagem da App Store.
+- Semanas 3–4: 301s de domínio executados. Migração no GSC. Hub do Pilar 1 de SEO rascunhado.
+- Semanas 5–8: Hub do Pilar 1 + 3 satélites publicados. Hub do Pilar 2 (Máscara de dormir) + listicle publicados. Cadência de LinkedIn do Alex operacionalizada via Typefully. O estudo de psicofisiologia revisado por pares vai para uma página `/science` dedicada.
+- Semanas 9–12: Conteúdo-âncora do Pilar 4 (WELL/B2B) publicado. A Sound Philosophy se torna pública em `/research/sound-philosophy`. Primeiro impulso de PR: pitch do estudo + gancho do influenciador de longevidade para 5 veículos.
 
-### 12-month acquisition outlook
+### Visão de aquisição em 12 meses
 
-- Q1 (Months 1–3): Foundation. SEO pillars staked. App Store rewrite shipped. LinkedIn cadence stable. PR push launched.
-- Q2 (Months 4–6, post-seed close): Paid acquisition pilot at $5–10K/mo. SEO compounding — Pillar 1 ranking. First B2B install reference case live.
-- Q3 (Months 7–9): Paid scales to $20–30K/mo if unit economics hold. All four pillars producing. App GA — new GTM moment.
-- Q4 (Months 10–12): Compound channels live. 50+ pieces of pillar content. First Quietude Guides program pilot creating local SEO + earned media.
+- T1 (Meses 1–3): Fundação. Pilares de SEO fincados. Reescrita da App Store publicada. Cadência de LinkedIn estável. Impulso de PR lançado.
+- T2 (Meses 4–6, após o fechamento do seed): Piloto de aquisição paga com US$ 5–10 mil/mês. SEO se compondo — Pilar 1 ranqueando. Primeiro caso de referência de instalação B2B no ar.
+- T3 (Meses 7–9): A mídia paga escala para US$ 20–30 mil/mês se as unit economics se sustentarem. Os quatro pilares produzindo. App em GA — novo momento de GTM.
+- T4 (Meses 10–12): Canais que se compõem no ar. 50+ peças de conteúdo de pilar. Primeiro piloto do programa Quietude Guides gerando SEO local + mídia espontânea.
 
-### Skills + tools
+### Skills + ferramentas
 
 - **Skills:** `seo-audit`, `ai-seo`, `programmatic-seo`, `schema`, `content-strategy`, `competitors`, `launch`, `ads`, `ad-creative`, `social`, `typefully`, `analytics`, `copywriting`, `marketing-website-design`, `free-tools`
-- **MCPs / APIs:** Ahrefs API, DataForSEO API, Typefully MCP (LinkedIn scheduling), GA4 MCP (when wired), GitHub MCP (`quietude-promo` repo work), Notion (knowledge directory), Stripe MCP (LTV / paid-CAC math), `agent-browser` (LinkedIn drafting + testing), `defuddle` (research)
+- **MCPs / APIs:** Ahrefs API, DataForSEO API, Typefully MCP (agendamento no LinkedIn), GA4 MCP (quando integrado), GitHub MCP (trabalho no repositório `quietude-promo`), Notion (diretório de conhecimento), Stripe MCP (conta de LTV / CAC pago), `agent-browser` (rascunho + testes no LinkedIn), `defuddle` (pesquisa)
 
 ---
 
-## 5. Activation
+## 5. Ativação
 
-> *"Once someone tries Quietude, do they have an experience that converts?"*
+> *"Quando alguém experimenta a Quietude, vive uma experiência que converte?"*
 
-### Current state
+### Estado atual
 
-Day 1 → paid: **1.34%**. Day 7 → paid: **3.73%**. Day 35 → paid: **5.46%**. *The funnel shape is the signal.* The ~4× lift over 35 days means the product converts given time and contact — both of which the current onboarding undermines and the lifecycle layer doesn't yet provide.
+Dia 1 → pago: **1,34%**. Dia 7 → pago: **3,73%**. Dia 35 → pago: **5,46%**. *O formato do funil é o sinal.* O ganho de ~4× em 35 dias significa que o produto converte quando há tempo e contato — e o onboarding atual prejudica os dois, enquanto a camada de lifecycle ainda não os oferece.
 
-Caveats: app is in throttled beta. Metrics are noisy. Don't optimize against absolutes; optimize against funnel *shape* and *cohort comparison*.
+Ressalvas: o app está em beta limitado. As métricas são ruidosas. Não otimize contra números absolutos; otimize contra o *formato* do funil e a *comparação entre coortes*.
 
-### The plan
+### O plano
 
-**Move 1 — Kill the headphones hard-gate (bedrock fix, this week).**
-Confirmed conversion drop after the gate shipped. The fix isn't better copy on the gate — it's removing the gate. Replace with passive headphone detection + soft single-line nudge. No regret change. Full reasoning in `onboarding-recommendation.md`.
+**Movimento 1 — Matar o headphones hard-gate (correção de base, esta semana).**
+Queda de conversão confirmada depois que o gate foi ao ar. A correção não é uma copy melhor no gate — é remover o gate. Substituir por detecção passiva de fones + um lembrete suave de uma linha. Mudança sem arrependimento. Raciocínio completo em `onboarding-recommendation.md`.
 
-**Move 2 — Run the three-variant onboarding test.**
-Three variants, each a pure expression of one belief about what drives activation in this ICP:
-- **Variant 1 — Trust First.** Bold promise + clinical anchor + testimonial wall + 1-line mechanism. Tests whether the saturated ICP needs framing before they'll invest.
-- **Variant 2 — Seen First.** Multi-step diagnostic → AI-generated "we see you" summary → personalized session. Tests whether being accurately named is the conversion event.
-- **Variant 3 — Felt First.** Audio starts on app open. ~15 words on screen. The session IS the onboarding. Tests whether the product can carry it cold.
+**Movimento 2 — Rodar o teste de onboarding com três variantes.**
+Três variantes, cada uma a expressão pura de uma crença sobre o que gera ativação neste ICP:
+- **Variante 1 — Confiança primeiro.** Promessa ousada + âncora clínica + mural de depoimentos + mecanismo em uma linha. Testa se o ICP saturado precisa de enquadramento antes de investir.
+- **Variante 2 — Ser visto primeiro.** Diagnóstico em várias etapas → resumo "nós enxergamos você" gerado por IA → sessão personalizada. Testa se ser nomeado com precisão é o evento de conversão.
+- **Variante 3 — Sentir primeiro.** O áudio começa ao abrir o app. ~15 palavras na tela. A sessão É o onboarding. Testa se o produto consegue se sustentar a frio.
 
-Test sequence (sequential, ~7 weeks to a winner): bedrock baseline → V3 vs. baseline → winner vs. V1 → winner vs. V2. Full system in `onboarding-recommendation.md`.
+Sequência de testes (sequencial, ~7 semanas até um vencedor): base de correção → V3 vs. base → vencedor vs. V1 → vencedor vs. V2. Sistema completo em `onboarding-recommendation.md`.
 
-**Move 3 — App Store listing rewrite.**
-Highest-leverage non-site asset. Rewrite in brand voice. Lead with meditation-vs-regulation. Screenshot variations to test. This is also an Acquisition move (organic discovery) but it lives here because it's the threshold to the trial.
+**Movimento 3 — Reescrita da listagem da App Store.**
+Ativo de maior alavancagem fora do site. Reescrever no tom de voz da marca. Abrir com meditação-vs-regulação. Variações de screenshots para testar. Este também é um movimento de Aquisição (descoberta orgânica), mas vive aqui porque é o limiar de entrada para o trial.
 
-**Move 4 — Customer.io Flow 2 (held until UI stable).**
-The 8-email / 14-day onboarding sequence is drafted and on-brand. Holding the ship because the emails reference in-app screens that will change during the onboarding rebuild. Once a winning onboarding variant ships, Flow 2 gets a copy refresh against the final UI and goes live.
+**Movimento 4 — Flow 2 do Customer.io (segurado até a UI estabilizar).**
+A sequência de onboarding de 8 e-mails / 14 dias está rascunhada e fiel à marca. Seguramos a publicação porque os e-mails referenciam telas do app que vão mudar durante a reconstrução do onboarding. Quando uma variante vencedora de onboarding for ao ar, o Flow 2 recebe uma atualização de copy contra a UI final e entra no ar.
 
-**Move 5 — Paywall + pricing review (cross-cuts to Revenue).**
-What's the current trial structure? Length, paywall trigger, intro pricing? When the funnel shape is "lift over 35 days," extending trial may convert better than aggressively gating earlier. To be audited in Q1.
+**Movimento 5 — Revisão de paywall + preço (cruza com Receita).**
+Qual é a estrutura atual do trial? Duração, gatilho do paywall, preço de introdução? Quando o formato do funil é "ganho ao longo de 35 dias", estender o trial pode converter melhor do que travar de forma agressiva mais cedo. A ser auditado no T1.
 
-### 90-day activation moves
+### Movimentos de ativação dos 90 dias
 
-- Week 1: Headphones gate removed. Baseline established.
-- Weeks 2–3: Variant 3 (Felt First) prototyped, instrumented, shipped to a test cohort.
-- Weeks 4–5: Read Variant 3 vs. baseline. Decide ship/iterate. Begin Variant 1 build.
-- Weeks 6–7: Variant 1 (Trust First) live.
-- Weeks 8–9: Read V1 vs. winner. Begin Variant 2 build.
-- Weeks 10–11: Variant 2 (Seen First) live.
-- Week 12: Final read. Winning variant scheduled for permanent ship. Flow 2 unblocked.
+- Semana 1: Headphones gate removido. Base estabelecida.
+- Semanas 2–3: Variante 3 (Sentir primeiro) prototipada, instrumentada e entregue a uma coorte de teste.
+- Semanas 4–5: Leitura da Variante 3 vs. base. Decidir entregar/iterar. Começar a construção da Variante 1.
+- Semanas 6–7: Variante 1 (Confiança primeiro) no ar.
+- Semanas 8–9: Leitura da V1 vs. vencedor. Começar a construção da Variante 2.
+- Semanas 10–11: Variante 2 (Ser visto primeiro) no ar.
+- Semana 12: Leitura final. Variante vencedora agendada para entrega permanente. Flow 2 destravado.
 
-### 12-month activation outlook
+### Visão de ativação em 12 meses
 
-- Q1: Winning variant identified and shipped.
-- Q2: Flow 2 ships. Paywall A/B tests start.
-- Q3: GA launch — onboarding re-validated at higher traffic. Cohort segmentation by acquisition source (Shopify/eye-mask vs. direct vs. ambassador vs. paid) starts to drive variant forks.
-- Q4: Onboarding is no longer the bottleneck. Focus moves to Activation → Retention transition (sessions 2–7).
+- T1: Variante vencedora identificada e entregue.
+- T2: Flow 2 vai ao ar. Começam os testes A/B do paywall.
+- T3: Lançamento do GA — onboarding revalidado com mais tráfego. A segmentação de coortes por fonte de aquisição (Shopify/máscara de dormir vs. direto vs. embaixador vs. pago) começa a gerar bifurcações de variantes.
+- T4: O onboarding deixa de ser o gargalo. O foco passa para a transição Ativação → Retenção (sessões 2–7).
 
-### Skills + tools
+### Skills + ferramentas
 
 - **Skills:** `onboarding`, `signup`, `cro`, `cro`, `paywalls`, `popups`, `copywriting`, `copy-editing`, `copycraft`, `marketing-website-design`, `ab-testing`, `marketing-psychology`
-- **MCPs / APIs:** App Store Connect (manual + `dev-browser` for screenshot automation), GitHub MCP (`quietude-app` app repo for onboarding code), Figma / Pencil MCP (for onboarding screen design), Customer.io MCP (for any in-app/email coordination), GA4 MCP (activation events)
+- **MCPs / APIs:** App Store Connect (manual + `dev-browser` para automação de screenshots), GitHub MCP (repositório do app `quietude-app` para o código do onboarding), Figma / Pencil MCP (para o design das telas de onboarding), Customer.io MCP (para qualquer coordenação in-app/e-mail), GA4 MCP (eventos de ativação)
 
 ---
 
-## 6. Retention
+## 6. Retenção
 
-> *"Once someone converts, do they stay — and deepen?"*
+> *"Quando alguém converte, ele fica — e aprofunda o uso?"*
 
-### Current state
+### Estado atual
 
-**Headline metric (per seed deck): 38% 12-month retention** — nearly double the category average (~20%). This is the strongest single retention signal in the deck and one of the most undermarketed claims Quietude owns.
+**Métrica de destaque (conforme o seed deck): 38% de retenção em 12 meses** — quase o dobro da média da categoria (~20%). É o sinal de retenção isolado mais forte do deck e uma das alegações menos divulgadas que a Quietude possui.
 
-**App Store snapshot, 2026-05-16:** 145 paid, 42 churned (~29% monthly churn). Definition mismatch with the 38% claim — to reconcile. Possibly: 38% is annual cohort retention (people who paid month 1 and still pay month 12), 29% is gross monthly churn (people who paid this month who didn't pay next month). Both can be true. Need to clarify which metric is reported externally and which is the actual product health signal.
+**Snapshot da App Store, 2026-05-16:** 145 pagantes, 42 em churn (~29% de churn mensal). Divergência de definição com a alegação de 38% — a reconciliar. Possivelmente: 38% é a retenção anual por coorte (quem pagou no mês 1 e ainda paga no mês 12) e 29% é o churn mensal bruto (quem pagou neste mês e não pagou no seguinte). Ambos podem ser verdade. É preciso esclarecer qual métrica é reportada externamente e qual é o sinal real de saúde do produto.
 
-### The plan
+### O plano
 
-**Move 1 — Ship Flow 6 first (Eye Mask Post-Purchase).**
-Per kickoff decision and the onboarding-recommendation doc: this is the ship-ready flow. Hardware-anchored, doesn't reference in-app screens, can ship today. Wires the hardware → app activation path (eye mask buyers should get a free 6-month Premium trial — formalize this as part of the flow).
+**Movimento 1 — Publicar primeiro o Flow 6 (Pós-compra da máscara de dormir).**
+Conforme a decisão do kickoff e o documento de recomendação de onboarding: este é o fluxo pronto para publicar. Ancorado no hardware, não referencia telas do app, pode ir ao ar hoje. Liga o caminho de ativação hardware → app (compradores da máscara de dormir devem receber um trial Premium gratuito de 6 meses — formalizar isso como parte do fluxo).
 
-**Move 2 — Ship Flow 4 second (Lapsed User Re-engagement).**
-Five emails over 38 days. Language is universal — doesn't depend on app UI state. Ship after Flow 6 is live.
+**Movimento 2 — Publicar em segundo o Flow 4 (Reengajamento de usuário inativo).**
+Cinco e-mails em 38 dias. A linguagem é universal — não depende do estado da UI do app. Publicar depois que o Flow 6 estiver no ar.
 
-**Move 3 — Hold Flow 2 (Onboarding).**
-Eight emails over 14 days. Holds until app UI stabilizes post-onboarding-rebuild. Don't ship copy that will need rewriting in 8 weeks.
+**Movimento 3 — Segurar o Flow 2 (Onboarding).**
+Oito e-mails em 14 dias. Segura até a UI do app estabilizar após a reconstrução do onboarding. Não publique copy que precisará ser reescrita em 8 semanas.
 
-**Move 4 — Customer.io subscription center with opt-in topics.**
-Per kickoff decision. Topics: events, app updates, somatics & nervous system, eye mask promotions. Users self-segment. Improves deliverability (lower complaint rates) and gives lifecycle a richer segmentation surface.
+**Movimento 4 — Central de assinatura do Customer.io com tópicos opt-in.**
+Conforme a decisão do kickoff. Tópicos: eventos, atualizações do app, somática e sistema nervoso, promoções da máscara de dormir. Os usuários se autossegmentam. Melhora a entregabilidade (taxas de reclamação menores) e dá ao lifecycle uma superfície de segmentação mais rica.
 
-**Move 5 — Mira post-session reflection (when scoped).**
-Most powerful retention move medium-term. After a session, Mira asks *"What did you notice?"* Optional preset chips + free text. Two payoffs: (a) gives Mira priors for personalization on session 2+, (b) reflection responses become a content + segmentation goldmine for the team. Scope question for Devon — does Mira currently support this, or is it new build?
+**Movimento 5 — Reflexão pós-sessão da Mira (quando tiver escopo).**
+O movimento de retenção mais poderoso no médio prazo. Depois de uma sessão, a Mira pergunta *"O que você percebeu?"* Chips predefinidos opcionais + texto livre. Dois retornos: (a) dá à Mira informações prévias para personalização a partir da sessão 2, (b) as respostas de reflexão viram uma mina de ouro de conteúdo + segmentação para o time. Pergunta de escopo para o Devon — a Mira já suporta isso ou é uma construção nova?
 
-**Move 6 — Hardware → app activation flow.**
-The eye-mask-buyer-becomes-Premium-subscriber path is hinted in the seed deck (blended CAC via hardware) but isn't visible in the App Store dashboard. Audit the existing flow: does an eye mask Shopify purchase actually deliver a free Premium code? How is it redeemed? What's the conversion rate? This is foundational to the "B2C wedge" thesis.
+**Movimento 6 — Fluxo de ativação hardware → app.**
+O caminho em que o comprador da máscara de dormir vira assinante Premium está sugerido no seed deck (CAC combinado via hardware), mas não é visível no dashboard da App Store. Auditar o fluxo existente: uma compra de máscara de dormir na Shopify realmente entrega um código Premium gratuito? Como ele é resgatado? Qual é a taxa de conversão? Isso é fundamental para a tese da "cunha B2C".
 
-**Move 7 — Reconcile the retention metric.**
-What's the actual definition of "38% 12-month retention"? Cohort? Plan type (monthly vs. annual)? Survives this even if the answer is uncomfortable — the team and investors need to be talking about the same metric.
+**Movimento 7 — Reconciliar a métrica de retenção.**
+Qual é a definição real de "38% de retenção em 12 meses"? Coorte? Tipo de plano (mensal vs. anual)? Isso vale mesmo que a resposta seja desconfortável — o time e os investidores precisam falar da mesma métrica.
 
-**Move 8 — Annual plan as default (cross-cuts to Revenue).**
-Industry pattern: defaulting to annual reduces churn anxiety and improves LTV. To test in Q2.
+**Movimento 8 — Plano anual como padrão (cruza com Receita).**
+Padrão do setor: definir o anual como padrão reduz a ansiedade de churn e melhora o LTV. A testar no T2.
 
-### 90-day retention moves
+### Movimentos de retenção dos 90 dias
 
-- Weeks 1–2: Flow 6 (eye mask post-purchase) ships. Address fixes from kickoff review (study link line break, CAN-SPAM footer, founder face-bubble signature, Judge.me reviews).
-- Weeks 3–4: Flow 4 (lapsed user re-engagement) ships.
-- Weeks 5–6: Customer.io subscription center built and live.
-- Weeks 7–8: Hardware → app activation flow audited and documented. Fix any leaks.
-- Weeks 9–10: Retention metric reconciliation (with Devon).
-- Weeks 11–12: Win-back campaign for churned cohort — test re-activation copy.
+- Semanas 1–2: Flow 6 (pós-compra da máscara de dormir) vai ao ar. Tratar os ajustes da revisão do kickoff (quebra de linha no link do estudo, rodapé CAN-SPAM, assinatura do fundador com o balão do rosto, avaliações do Judge.me).
+- Semanas 3–4: Flow 4 (reengajamento de usuário inativo) vai ao ar.
+- Semanas 5–6: Central de assinatura do Customer.io construída e no ar.
+- Semanas 7–8: Fluxo de ativação hardware → app auditado e documentado. Corrigir quaisquer vazamentos.
+- Semanas 9–10: Reconciliação da métrica de retenção (com o Devon).
+- Semanas 11–12: Campanha de win-back para a coorte em churn — testar a copy de reativação.
 
-### 12-month retention outlook
+### Visão de retenção em 12 meses
 
-- Q1: Flows 6 + 4 firing. Subscription center live.
-- Q2: Flow 2 ships (post-onboarding-rebuild). Mira post-session reflection in production. Annual plan default tested.
-- Q3: GA launch — retention metrics re-baselined at higher volume. Cohort-based lifecycle flows (eye mask vs. direct app install).
-- Q4: Full lifecycle compound. Retention is no longer a top-three concern — focus moves to Referral and Revenue.
+- T1: Flows 6 + 4 disparando. Central de assinatura no ar.
+- T2: Flow 2 vai ao ar (pós-reconstrução do onboarding). Reflexão pós-sessão da Mira em produção. Plano anual como padrão testado.
+- T3: Lançamento do GA — métricas de retenção recalibradas com mais volume. Fluxos de lifecycle baseados em coorte (máscara de dormir vs. instalação direta do app).
+- T4: Lifecycle completo se compondo. A retenção deixa de estar entre as três principais preocupações — o foco passa para Referral e Receita.
 
-### Skills + tools
+### Skills + ferramentas
 
 - **Skills:** `emails`, `churn-prevention`, `copywriting`, `copy-editing`, `paywalls`, `ab-testing`
-- **MCPs / APIs:** **Customer.io MCP** (validated on kickoff — non-technical team can ship flows), Shopify (eye mask buyers as event source), Stripe MCP (subscription state, churn cohort pulls), GA4 MCP (session events, retention curves)
+- **MCPs / APIs:** **Customer.io MCP** (validado no kickoff — um time não técnico consegue publicar fluxos), Shopify (compradores da máscara de dormir como fonte de eventos), Stripe MCP (estado da assinatura, extração de coortes de churn), GA4 MCP (eventos de sessão, curvas de retenção)
 
 ---
 
 ## 7. Referral
 
-> *"Do retained users bring more users — and at what cost?"*
+> *"Usuários retidos trazem mais usuários — e a que custo?"*
 
-### Current state
+### Estado atual
 
-~5 inbound ambassadors waiting (per kickoff). Dub.co set up. No formal program yet. WOM happens naturally per Alex's UA breakdown.
+~5 embaixadores inbound esperando (conforme o kickoff). Dub.co configurado. Ainda sem programa formal. O WOM acontece naturalmente, conforme a abertura de UA do Alex.
 
-This is one of the strongest leading indicators in the business: 5 unaffiliated people have raised their hand asking to bring Quietude to their network *before any program exists*. That signal doesn't show up in apps with weaker product-market fit.
+Este é um dos indicadores antecedentes mais fortes do negócio: 5 pessoas sem vínculo levantaram a mão pedindo para levar a Quietude à sua rede *antes de existir qualquer programa*. Esse sinal não aparece em apps com product-market fit mais fraco.
 
-### The plan
+### O plano
 
-**Move 1 — Launch the ambassador program with the 5 inbound.**
-Tier 1 of the program. Per-ambassador landing pages (e.g., `quietude.app/with/sarah`). Dub.co tracks attribution. Commission structure to determine (per kickoff, $/sub or rev-share TBD). Soft-launch with the 5 — treat as pilot cohort, gather feedback, refine before opening applications.
+**Movimento 1 — Lançar o programa de embaixadores com os 5 inbound.**
+Tier 1 do programa. Landing pages por embaixador (ex.: `quietude.app/with/sarah`). O Dub.co acompanha a atribuição. Estrutura de comissão a definir (conforme o kickoff, US$/assinatura ou rev-share a definir). Soft-launch com os 5 — tratar como coorte-piloto, coletar feedback, refinar antes de abrir inscrições.
 
-**Move 2 — Build the share-after-shift moment.**
-The Mira post-session reflection (see Retention) is the natural moment to surface a share prompt. After a user reports a felt shift, offer: *"Want to share Quietude with someone who needs this?"* Single-line, never pushy. Most powerful WOM mechanism: gift-a-month flow where the recipient gets a discounted or free intro.
+**Movimento 2 — Construir o momento de compartilhar-depois-da-mudança.**
+A reflexão pós-sessão da Mira (veja Retenção) é o momento natural para mostrar um prompt de compartilhamento. Depois que o usuário relata uma mudança sentida, oferecer: *"Quer compartilhar a Quietude com alguém que precisa disso?"* Uma linha, nunca insistente. O mecanismo de WOM mais poderoso: fluxo de presentear-um-mês, em que o destinatário recebe uma introdução com desconto ou gratuita.
 
-**Move 3 — Founder amplification (Alex + Sam as ambassador-zero).**
-Alex mentioning the fCMO engagement in fundraise pitches (permission granted). Reciprocal mentions in fCMO-side content. Sam's clinical network → practitioner ambassador pool.
+**Movimento 3 — Amplificação pelos fundadores (Alex + Sam como embaixadores zero).**
+O Alex mencionando o trabalho de fCMO em pitches de captação (permissão concedida). Menções recíprocas em conteúdo do lado do fCMO. A rede clínica da Sam → pool de embaixadores praticantes.
 
-**Move 4 — Quietude Guides cert pilot (long-term, Q3+).**
-The Guides program is the Phase-2 referral compound (per seed deck). 500–1,000 Guides across 50+ cities by Y3–5. First cert pilot: 3–5 hosts who run live sessions, get a rev-share + co-marketing. Builds local SEO + earned media + ambassador-of-ambassadors flywheel. Hold until paid + lifecycle are firing — Guides is a multi-quarter build.
+**Movimento 4 — Piloto de certificação Quietude Guides (longo prazo, T3+).**
+O programa Guides é o composto de referral da Fase 2 (conforme o seed deck). 500–1.000 Guides em 50+ cidades até o Ano 3–5. Primeiro piloto de certificação: 3–5 hosts que conduzem sessões ao vivo, recebem rev-share + co-marketing. Constrói SEO local + mídia espontânea + o flywheel de embaixador-de-embaixadores. Segurar até a mídia paga + o lifecycle estarem disparando — o Guides é uma construção de vários trimestres.
 
-**Move 5 — Eye mask gifting flow.**
-Hardware referral is rare and powerful. *"Send a friend an Quietude eye mask. They get the mask + a free 3-month Premium. You get a credit toward your next thing."* Holiday/gifting peak windows are the test.
+**Movimento 5 — Fluxo de presente da máscara de dormir.**
+Referral de hardware é raro e poderoso. *"Envie uma máscara de dormir Quietude a um amigo. Ele recebe a máscara + 3 meses de Premium grátis. Você recebe um crédito para a sua próxima compra."* As janelas de pico de feriados/presentes são o teste.
 
-### 90-day referral moves
+### Movimentos de referral dos 90 dias
 
-- Weeks 1–4: Ambassador program scoped, commission structure decided, per-ambassador landing page template built, 5 inbound onboarded.
-- Weeks 5–8: First ambassador-driven sales tracked via Dub. Attribution and payout flow validated.
-- Weeks 9–12: Open applications for next 10–15 ambassadors. Begin Quietude Guides scoping.
+- Semanas 1–4: Programa de embaixadores definido em escopo, estrutura de comissão decidida, template de landing page por embaixador construído, 5 inbound integrados.
+- Semanas 5–8: Primeiras vendas guiadas por embaixadores rastreadas via Dub. Fluxo de atribuição e pagamento validado.
+- Semanas 9–12: Abrir inscrições para os próximos 10–15 embaixadores. Começar o escopo do Quietude Guides.
 
-### 12-month referral outlook
+### Visão de referral em 12 meses
 
-- Q1: Ambassador program live with 5–10 active.
-- Q2: 15–25 active ambassadors. Share-after-shift moment in production (post-Mira reflection).
-- Q3: Guides cert pilot launched (3–5 hosts). Eye mask gifting flow live for holiday peak.
-- Q4: 50+ ambassadors + 5–10 Guides. Referral driving 15–25% of new D2C subs.
+- T1: Programa de embaixadores no ar com 5–10 ativos.
+- T2: 15–25 embaixadores ativos. Momento de compartilhar-depois-da-mudança em produção (pós-reflexão da Mira).
+- T3: Piloto de certificação Guides lançado (3–5 hosts). Fluxo de presente da máscara de dormir no ar para o pico dos feriados.
+- T4: 50+ embaixadores + 5–10 Guides. O referral responde por 15–25% das novas assinaturas D2C.
 
-### Skills + tools
+### Skills + ferramentas
 
-- **Skills:** `referrals`, `social`, `copywriting`, `marketing-website-design` (per-ambassador landing pages)
-- **MCPs / APIs:** Dub.co (attribution — already in stack), Stripe MCP (commission accounting + payouts), GitHub MCP (landing page deployment in `quietude-promo` or new `quietude-ambassadors` repo), Customer.io MCP (ambassador lifecycle: onboarding, monthly performance digest, payout notification)
+- **Skills:** `referrals`, `social`, `copywriting`, `marketing-website-design` (landing pages por embaixador)
+- **MCPs / APIs:** Dub.co (atribuição — já na stack), Stripe MCP (contabilidade de comissões + pagamentos), GitHub MCP (deploy das landing pages em `quietude-promo` ou em um novo repositório `quietude-ambassadors`), Customer.io MCP (lifecycle do embaixador: onboarding, resumo mensal de desempenho, aviso de pagamento)
 
 ---
 
-## 8. Revenue
+## 8. Receita
 
-> *"What do we charge, who pays, and how does that compound?"*
+> *"O que cobramos, quem paga e como isso se compõe?"*
 
-### Current state
+### Estado atual
 
-| Product | Price | Volume signal |
+| Produto | Preço | Sinal de volume |
 |---|---|---|
-| Quietude App + Mira | ~$30/mo | 145 paid subs (App Store snapshot 2026-05-16) |
-| Quietude Eye Mask | ~$45 | 5K in stock, longevity-influencer PR-driven sales |
-| Quietude Audio (speakers) | ~$7,500 | Niche, founder-led |
-| Quietude Spaces (B2B install) | $50–200K | Aurora flagship in-flight (~€250K), pipeline of 4 venues |
-| Quietude Experiences (events) | Varies | 15K+ historical participants |
-| Quietude Guides | Rev share | Not yet operational |
+| Quietude App + Mira | ~$30/mês | 145 assinantes pagantes (snapshot da App Store 2026-05-16) |
+| Máscara de dormir Quietude | ~$45 | 5 mil em estoque, vendas movidas por PR do influenciador de longevidade |
+| Quietude Audio (caixas de som) | ~$7.500 | Nicho, liderado pelo fundador |
+| Quietude Spaces (instalação B2B) | $50–200 mil | Vitrine da Aurora em andamento (~€250 mil), pipeline de 4 espaços |
+| Quietude Experiences (eventos) | Varia | 15 mil+ participantes históricos |
+| Quietude Guides | Rev share | Ainda não operacional |
 
-**Revenue to date: ~$500K on ~$250K raised.** Capital-efficient. Hardware + B2B + app subs all contributing.
+**Receita até hoje: ~US$ 500 mil sobre ~US$ 250 mil captados.** Eficiência de capital. Hardware + B2B + assinaturas do app, todos contribuindo.
 
-**MRR (App Store snapshot): $592.** Beta-throttled, not steady-state. The implied ~$4/sub/mo against $30/mo list suggests heavy annual plan adoption (which compresses monthly revenue but improves LTV) or significant promotional pricing — to reconcile with Alex.
+**MRR (snapshot da App Store): US$ 592.** Limitado pelo beta, não é estado estacionário. Os ~US$ 4/assinatura/mês implícitos contra os US$ 30/mês de preço de tabela sugerem forte adoção do plano anual (que comprime a receita mensal, mas melhora o LTV) ou preço promocional significativo — a reconciliar com o Alex.
 
-### The plan
+### O plano
 
-**Move 1 — Pricing audit.**
-What's actually being charged today? List price, common plan mix, intro pricing, churn-recovery offers? The $4/sub/mo implied math doesn't tell a clean story — need ground truth before recommending changes.
+**Movimento 1 — Auditoria de preço.**
+O que de fato está sendo cobrado hoje? Preço de tabela, mix de planos comum, preço de introdução, ofertas de recuperação de churn? A conta implícita de US$ 4/assinatura/mês não conta uma história limpa — é preciso a verdade de base antes de recomendar mudanças.
 
-**Move 2 — Annual plan as default (test).**
-Industry pattern, cross-references to Retention. Test in Q2.
+**Movimento 2 — Plano anual como padrão (teste).**
+Padrão do setor, com referência cruzada para Retenção. Testar no T2.
 
-**Move 3 — Hardware → app bundling formalized.**
-Per partner-event-business framing in the seed deck: blended CAC via hardware → app subscription is the play. Today an eye mask buyer gets... what, exactly? Free Premium? Trial code? Audit + formalize. The eye mask is the wedge; the app is the LTV.
+**Movimento 3 — Formalização do bundle hardware → app.**
+Conforme o enquadramento de negócio de eventos parceiros do seed deck: CAC combinado via hardware → assinatura do app é a jogada. Hoje um comprador da máscara de dormir recebe... o quê, exatamente? Premium grátis? Código de trial? Auditar + formalizar. A máscara de dormir é a cunha; o app é o LTV.
 
-**Move 4 — Eye mask Shopify storefront optimization.**
-The current page underperforms what it could. Add: SEO targeting ("weighted sleep mask," "blackout sleep mask"), Judge.me reviews (kickoff decision), 30-day return policy (kickoff decision), upsell flow into Premium app.
+**Movimento 4 — Otimização da loja Shopify da máscara de dormir.**
+A página atual rende menos do que poderia. Acrescentar: direcionamento de SEO ("weighted sleep mask", "blackout sleep mask"), avaliações do Judge.me (decisão do kickoff), política de devolução de 30 dias (decisão do kickoff), fluxo de upsell para o app Premium.
 
-**Move 5 — Consider Amazon listing for eye mask.**
-Amazon takes margin but is its own discovery engine. Test as v2 distribution if Shopify volume validates.
+**Movimento 5 — Considerar a listagem na Amazon para a máscara de dormir.**
+A Amazon leva margem, mas é um motor de descoberta por si só. Testar como distribuição v2 se o volume da Shopify validar.
 
-**Move 6 — B2B install case studies + sales material.**
-Alex owns B2B sales but marketing supports with: post-install case studies (Aurora as the flagship), `/partner` page rewrite in voice, Pillar 4 SEO content. Each B2B install is a ~$430K/year recurring + reference-case multiplier.
+**Movimento 6 — Estudos de caso de instalações B2B + material de vendas.**
+O Alex é dono das vendas B2B, mas o marketing apoia com: estudos de caso pós-instalação (a Aurora como vitrine), reescrita da página `/partner` no tom de voz, conteúdo de SEO do Pilar 4. Cada instalação B2B vale ~US$ 430 mil/ano recorrentes + o multiplicador de caso de referência.
 
-**Move 7 — Data licensing (long-term, flag for ops stack).**
-Per seed deck Y10–15 value pool: $100–160M/yr. Not immediate revenue. Belongs in the 24-month strategic agenda. Flag here so we don't lose sight.
+**Movimento 7 — Licenciamento de dados (longo prazo, sinalizar para a stack de ops).**
+Conforme o bolsão de valor do seed deck para os Anos 10–15: US$ 100–160 milhões/ano. Não é receita imediata. Pertence à agenda estratégica de 24 meses. Sinalizar aqui para não perdermos de vista.
 
-### 90-day revenue moves
+### Movimentos de receita dos 90 dias
 
-- Weeks 1–2: Pricing audit. Reconcile implied vs. listed MRR.
-- Weeks 3–4: Hardware → app activation flow audited (also Retention move 6).
-- Weeks 5–8: Eye mask Shopify page rewrite + SEO optimization + Judge.me + return policy. Aurora case study scaffolded for post-install.
-- Weeks 9–12: Annual plan default test scoped.
+- Semanas 1–2: Auditoria de preço. Reconciliar MRR implícito vs. listado.
+- Semanas 3–4: Fluxo de ativação hardware → app auditado (também o movimento 6 de Retenção).
+- Semanas 5–8: Reescrita da página da máscara de dormir na Shopify + otimização de SEO + Judge.me + política de devolução. Estudo de caso da Aurora estruturado para o pós-instalação.
+- Semanas 9–12: Teste do plano anual como padrão definido em escopo.
 
-### 12-month revenue outlook
+### Visão de receita em 12 meses
 
-- Q1: Pricing audit closes. Hardware → app activation formalized.
-- Q2: Annual plan default test live. Eye mask Shopify producing measurable lift.
-- Q3: B2B install case studies (1–2) published. GA launch + new pricing tier consideration (e.g., a higher-tier Mira-heavy plan?).
-- Q4: Pricing optimized via test results. Hardware → app blended CAC tracked and reported. First numbers on the data-licensing thesis (still very early).
+- T1: Auditoria de preço encerrada. Ativação hardware → app formalizada.
+- T2: Teste do plano anual como padrão no ar. A Shopify da máscara de dormir produzindo ganho mensurável.
+- T3: Estudos de caso de instalações B2B (1–2) publicados. Lançamento do GA + consideração de novo tier de preço (ex.: um plano de tier superior focado na Mira?).
+- T4: Preço otimizado pelos resultados dos testes. CAC combinado hardware → app acompanhado e reportado. Primeiros números da tese de licenciamento de dados (ainda muito inicial).
 
-### Skills + tools
+### Skills + ferramentas
 
 - **Skills:** `pricing`, `paywalls`, `sales-enablement`, `revops`, `ab-testing`, `copywriting`
-- **MCPs / APIs:** Stripe MCP (pricing tests, subscription analytics, churn cohort, blended CAC math), Customer.io MCP (paywall-related lifecycle), Shopify (eye mask transactions), GA4 MCP (revenue events), Notion (commercial knowledge directory)
+- **MCPs / APIs:** Stripe MCP (testes de preço, analytics de assinatura, coorte de churn, conta de CAC combinado), Customer.io MCP (lifecycle ligado a paywall), Shopify (transações da máscara de dormir), GA4 MCP (eventos de receita), Notion (diretório de conhecimento comercial)
 
 ---
 
-## 9. 90-day roadmap
+## 9. Roadmap de 90 dias
 
-Tactical execution layer. Each item is AARRR-tagged so priority is visible.
+Camada tática de execução. Cada item é etiquetado por AARRR para que a prioridade fique visível.
 
-### Weeks 1–2 — Unblock
+### Semanas 1–2 — Destravar
 
-| Move | Stage | Owner |
+| Movimento | Estágio | Responsável |
 |---|---|---|
-| Kill the headphones hard-gate | Activation | Casey + Devon |
-| Domain consolidation decision documented | Acquisition | Casey + Alex |
-| 301 plan drafted (page-by-page) | Acquisition | Casey |
-| App Store listing rewrite — first pass | Activation + Acquisition | Casey + Alex + Sam (voice review) |
-| Flow 6 (eye mask post-purchase) ships | Retention | Casey + Customer.io MCP |
-| Ambassador program scoping doc | Referral | Casey |
-| Pricing audit kicked off | Revenue | Casey + Alex |
+| Matar o headphones hard-gate | Ativação | Casey + Devon |
+| Decisão de consolidação de domínio documentada | Aquisição | Casey + Alex |
+| Plano de 301 rascunhado (página a página) | Aquisição | Casey |
+| Reescrita da listagem da App Store — primeira passada | Ativação + Aquisição | Casey + Alex + Sam (revisão de voz) |
+| Flow 6 (pós-compra da máscara de dormir) vai ao ar | Retenção | Casey + Customer.io MCP |
+| Documento de escopo do programa de embaixadores | Referral | Casey |
+| Auditoria de preço iniciada | Receita | Casey + Alex |
 
-### Weeks 3–4 — Foundation
+### Semanas 3–4 — Fundação
 
-| Move | Stage | Owner |
+| Movimento | Estágio | Responsável |
 |---|---|---|
-| Domain consolidation 301s executed | Acquisition | Devon + Casey |
-| GSC + GA4 stood up on `quietude.app` | Acquisition | Casey |
-| SEO Pillar 1 hub drafted (Nervous System Regulation) | Acquisition | Casey |
-| `/science` hub built with peer-reviewed psychophysiology study | Acquisition + brand | Casey + Sam |
-| Variant 3 (Felt First) onboarding prototyped + tested | Activation | Casey + Devon |
-| Flow 4 (lapsed user) ships | Retention | Casey |
-| Ambassador program: 5 inbound onboarded | Referral | Casey |
-| Hardware → app activation flow audited | Retention + Revenue | Casey + Devon |
-| App Store listing rewrite — final + ship | Activation + Acquisition | Alex + Sam + Casey |
+| 301s da consolidação de domínio executados | Aquisição | Devon + Casey |
+| GSC + GA4 configurados em `quietude.app` | Aquisição | Casey |
+| Hub do Pilar 1 de SEO rascunhado (Regulação do Sistema Nervoso) | Aquisição | Casey |
+| Hub `/science` construído com o estudo de psicofisiologia revisado por pares | Aquisição + marca | Casey + Sam |
+| Onboarding da Variante 3 (Sentir primeiro) prototipado + testado | Ativação | Casey + Devon |
+| Flow 4 (usuário inativo) vai ao ar | Retenção | Casey |
+| Programa de embaixadores: 5 inbound integrados | Referral | Casey |
+| Fluxo de ativação hardware → app auditado | Retenção + Receita | Casey + Devon |
+| Reescrita da listagem da App Store — final + publicação | Ativação + Aquisição | Alex + Sam + Casey |
 
-### Weeks 5–8 — Velocity
+### Semanas 5–8 — Velocidade
 
-| Move | Stage | Owner |
+| Movimento | Estágio | Responsável |
 |---|---|---|
-| Pillar 1 hub + 3 spokes published | Acquisition | Casey |
-| Pillar 2 hub (Eye Mask) + listicle published | Acquisition | Casey |
-| Alex's LinkedIn cadence operationalized (Typefully) | Acquisition | Alex + Casey |
-| First PR push: study + longevity-influencer hook to 5 outlets | Acquisition | Casey + Alex |
-| Variant 3 read; ship or iterate | Activation | Casey |
-| Variant 1 (Trust First) prototyped + tested | Activation | Casey + Devon |
-| Customer.io subscription center built | Retention | Casey |
-| Eye mask Shopify storefront rewrite (SEO + reviews + return) | Acquisition + Revenue | Casey + Alex |
-| First ambassador attribution verified via Dub | Referral | Casey |
+| Hub do Pilar 1 + 3 satélites publicados | Aquisição | Casey |
+| Hub do Pilar 2 (Máscara de dormir) + listicle publicados | Aquisição | Casey |
+| Cadência de LinkedIn do Alex operacionalizada (Typefully) | Aquisição | Alex + Casey |
+| Primeiro impulso de PR: estudo + gancho do influenciador de longevidade para 5 veículos | Aquisição | Casey + Alex |
+| Leitura da Variante 3; entregar ou iterar | Ativação | Casey |
+| Variante 1 (Confiança primeiro) prototipada + testada | Ativação | Casey + Devon |
+| Central de assinatura do Customer.io construída | Retenção | Casey |
+| Reescrita da loja Shopify da máscara de dormir (SEO + avaliações + devolução) | Aquisição + Receita | Casey + Alex |
+| Primeira atribuição de embaixador verificada via Dub | Referral | Casey |
 
-### Weeks 9–12 — Compound
+### Semanas 9–12 — Composição
 
-| Move | Stage | Owner |
+| Movimento | Estágio | Responsável |
 |---|---|---|
-| Pillar 4 (WELL/B2B) cornerstone published | Acquisition | Casey |
-| 3 more Pillar 1 spokes published | Acquisition | Casey |
-| Sound Philosophy published at `/research/sound-philosophy` | Acquisition + brand | Alex + Casey |
-| Variant 1 read; begin Variant 2 (Seen First) build (Mira-dependent) | Activation | Casey + Devon |
-| Win-back campaign for churned cohort | Retention | Casey |
-| Annual plan default test scoped | Revenue | Casey + Alex |
-| Open ambassador applications for next 10–15 | Referral | Casey |
-| 90-day review + Q2 plan recalibration | Cross-cutting | Casey + Alex |
+| Conteúdo-âncora do Pilar 4 (WELL/B2B) publicado | Aquisição | Casey |
+| Mais 3 satélites do Pilar 1 publicados | Aquisição | Casey |
+| Sound Philosophy publicada em `/research/sound-philosophy` | Aquisição + marca | Alex + Casey |
+| Leitura da Variante 1; começar a construção da Variante 2 (Ser visto primeiro) (dependente da Mira) | Ativação | Casey + Devon |
+| Campanha de win-back para a coorte em churn | Retenção | Casey |
+| Teste do plano anual como padrão definido em escopo | Receita | Casey + Alex |
+| Abrir inscrições de embaixadores para os próximos 10–15 | Referral | Casey |
+| Revisão de 90 dias + recalibragem do plano do T2 | Transversal | Casey + Alex |
 
 ---
 
-## 10. 12-month outlook
+## 10. Visão de 12 meses
 
-Quarterly milestones with funding-stage capability unlocks named explicitly.
+Marcos trimestrais com as capacidades liberadas por estágio de funding nomeadas explicitamente.
 
-### Q1 — Months 1–3 (Jun–Aug 2026)
+### T1 — Meses 1–3 (jun–ago 2026)
 
-**Funding state:** Pre-seed-close. Paid budget = $0. fCMO + founder-led + tool costs only.
+**Situação de funding:** Pré-fechamento do seed. Orçamento pago = US$ 0. Apenas fCMO + liderado pelos fundadores + custos de ferramentas.
 
-**Focus:** Foundation. Plug the leaks. Stake the SEO ground. Get lifecycle firing.
+**Foco:** Fundação. Tapar os vazamentos. Fincar o terreno de SEO. Colocar o lifecycle para disparar.
 
-**Outcomes by end of Q1:**
-- Headphones gate gone; onboarding winner identified
-- All four SEO pillars seeded (hub + first spokes)
-- Lifecycle Flows 4 + 6 live
-- App Store listing in brand voice
-- 5 ambassadors active
-- Pricing audit closed
-- Domain consolidated
+**Resultados até o fim do T1:**
+- Headphones gate eliminado; vencedor do onboarding identificado
+- Os quatro pilares de SEO semeados (hub + primeiros satélites)
+- Flows 4 + 6 de lifecycle no ar
+- Listagem da App Store no tom de voz da marca
+- 5 embaixadores ativos
+- Auditoria de preço encerrada
+- Domínio consolidado
 
-**KPI targets:** Onboarding Day 1 → paid lift of 25–50%. Organic traffic 500–1,500/mo. App Store conversion rate +20%.
+**Metas de KPI:** Ganho de 25–50% no Dia 1 → pago do onboarding. Tráfego orgânico de 500–1.500/mês. Taxa de conversão da App Store +20%.
 
-### Q2 — Months 4–6 (Sep–Nov 2026)
+### T2 — Meses 4–6 (set–nov 2026)
 
-**Funding state:** Seed close (~Q3 2026 target). First paid budget unlock: $5–10K/mo test.
+**Situação de funding:** Fechamento do seed (meta de ~T3 2026). Primeira liberação de orçamento pago: teste de US$ 5–10 mil/mês.
 
-**Focus:** Validate paid. Scale winning onboarding. Add Flow 2.
+**Foco:** Validar a mídia paga. Escalar o onboarding vencedor. Acrescentar o Flow 2.
 
-**Outcomes by end of Q2:**
-- Paid acquisition firing on Apple Search Ads + Meta
-- Onboarding winner permanently shipped
-- Flow 2 (onboarding emails) shipped
-- Mira post-session reflection in production
-- 15–25 ambassadors active
-- First B2B install reference case (Aurora) published
-- Annual plan default tested
+**Resultados até o fim do T2:**
+- Aquisição paga disparando no Apple Search Ads + Meta
+- Onboarding vencedor entregue em caráter permanente
+- Flow 2 (e-mails de onboarding) publicado
+- Reflexão pós-sessão da Mira em produção
+- 15–25 embaixadores ativos
+- Primeiro caso de referência de instalação B2B (Aurora) publicado
+- Plano anual como padrão testado
 
-**KPI targets:** Paid CAC < $50 blended. Organic traffic 1,500–3,500/mo. Retention curves visibly improving.
+**Metas de KPI:** CAC pago combinado < US$ 50. Tráfego orgânico de 1.500–3.500/mês. Curvas de retenção melhorando de forma visível.
 
-### Q3 — Months 7–9 (Dec 2026–Feb 2027)
+### T3 — Meses 7–9 (dez 2026–fev 2027)
 
-**Funding state:** Seed deployment. Paid scales to $20–50K/mo if unit economics hold. First marketing hire (lifecycle + content manager).
+**Situação de funding:** Seed em execução. A mídia paga escala para US$ 20–50 mil/mês se as unit economics se sustentarem. Primeira contratação de marketing (gerente de lifecycle + conteúdo).
 
-**Focus:** Scale + diversify. App GA. B2B reference cases compound.
+**Foco:** Escalar + diversificar. App em GA. Os casos de referência B2B se compõem.
 
-**Outcomes by end of Q3:**
-- App GA launched with new GTM moment (PR + ad creative refresh + Pillar 3 spatial-audio-science content cycle)
-- First Quietude Guides cert pilot (3–5 hosts)
-- All four pillars producing weekly content
-- Eye mask gifting flow live for holiday peak
-- New marketing hire onboarded
+**Resultados até o fim do T3:**
+- App GA lançado com um novo momento de GTM (PR + atualização dos criativos de anúncios + ciclo de conteúdo do Pilar 3, ciência do áudio espacial)
+- Primeiro piloto de certificação Quietude Guides (3–5 hosts)
+- Os quatro pilares produzindo conteúdo semanal
+- Fluxo de presente da máscara de dormir no ar para o pico dos feriados
+- Nova contratação de marketing integrada
 
-**KPI targets:** Paid + organic blended CAC stabilizing. App GA conversion +50% from beta baseline. Guides pilot validates rev-share + co-marketing model.
+**Metas de KPI:** CAC combinado pago + orgânico estabilizando. Conversão do app GA +50% sobre a base do beta. O piloto Guides valida o modelo de rev-share + co-marketing.
 
-### Q4 — Months 10–12 (Mar–May 2027)
+### T4 — Meses 10–12 (mar–mai 2027)
 
-**Funding state:** Pre–Series A. Paid scaling continues. Series A pitch in motion.
+**Situação de funding:** Pré-Série A. A escala da mídia paga continua. Pitch da Série A em andamento.
 
-**Focus:** Compound. Position for Series A.
+**Foco:** Compor. Posicionar para a Série A.
 
-**Outcomes by end of Q4:**
-- Compound channels (organic + ambassador + Guides + lifecycle) producing 50%+ of new subs
-- 50+ ambassadors, 5–10 Guides
-- 4 SEO pillars + 30+ pieces of content live
-- Paid scaling to $50–150K/mo if validated
-- Series A narrative: clinical evidence + activation lift + lifecycle compounding + B2B reference case pipeline
+**Resultados até o fim do T4:**
+- Canais que se compõem (orgânico + embaixadores + Guides + lifecycle) produzindo 50%+ das novas assinaturas
+- 50+ embaixadores, 5–10 Guides
+- 4 pilares de SEO + 30+ peças de conteúdo no ar
+- Mídia paga escalando para US$ 50–150 mil/mês, se validada
+- Narrativa da Série A: evidência clínica + ganho de ativação + composição do lifecycle + pipeline de casos de referência B2B
 
-**KPI targets:** D2C ARR run-rate trajectory clear. Blended LTV/CAC > 3. Founder narrative + data + reference cases ready for Series A.
+**Metas de KPI:** Trajetória do run-rate de ARR D2C clara. LTV/CAC combinado > 3. Narrativa do fundador + dados + casos de referência prontos para a Série A.
 
 ---
 
-## 11. Marketing operations stack
+## 11. Stack de operações de marketing
 
-This is what makes the plan executable at Quietude's team size. A 4-person founder team + fCMO + agentic tooling can ship the output of a 15–20-person traditional marketing org — because the marketing skill library and MCP integrations do the orchestration.
+É isto que torna o plano executável no tamanho de time da Quietude. Um time de 4 fundadores + fCMO + ferramentas agênticas consegue entregar a produção de uma organização tradicional de marketing de 15–20 pessoas — porque a biblioteca de skills de marketing e as integrações MCP fazem a orquestração.
 
-### The thesis
+### A tese
 
-Every move in the AARRR breakdown above maps to (a) one or more marketing skills that operationalize the work, and (b) one or more MCP/API integrations that let it execute without a dedicated headcount per channel.
+Todo movimento do detalhamento AARRR acima mapeia para (a) uma ou mais skills de marketing que operacionalizam o trabalho e (b) uma ou mais integrações MCP/API que permitem executá-lo sem headcount dedicado por canal.
 
-The fCMO's job is to:
-1. Define the strategy and sequencing (this doc)
-2. Run the skills against the right context at the right time
-3. Maintain the shared context (`quietude-context`) and tooling so Alex + Sam + future hires can plug in
-4. Hand off operational work to humans (or future hires) only where the cost of agentic execution > human execution
+O trabalho do fCMO é:
+1. Definir a estratégia e o sequenciamento (este documento)
+2. Rodar as skills contra o contexto certo na hora certa
+3. Manter o contexto compartilhado (`quietude-context`) e as ferramentas para que Alex + Sam + futuras contratações consigam se plugar
+4. Passar o trabalho operacional a humanos (ou futuras contratações) somente onde o custo da execução agêntica > execução humana
 
-### Skills mapped to AARRR stages
+### Skills mapeadas aos estágios do AARRR
 
-| Stage | Primary skills | Supporting skills |
+| Estágio | Skills principais | Skills de apoio |
 |---|---|---|
-| **Acquisition** | `seo-audit`, `ai-seo`, `programmatic-seo`, `schema`, `content-strategy`, `competitors`, `ads`, `ad-creative`, `social`, `typefully` | `launch`, `free-tools`, `analytics`, `cold-email`, `copywriting`, `marketing-website-design` |
-| **Activation** | `onboarding`, `signup`, `paywalls`, `cro`, `copywriting`, `copy-editing`, `copycraft` | `marketing-website-design`, `ab-testing`, `marketing-psychology`, `cro`, `popups` |
-| **Retention** | `emails`, `churn-prevention` | `copywriting`, `copy-editing`, `ab-testing`, `paywalls` |
+| **Aquisição** | `seo-audit`, `ai-seo`, `programmatic-seo`, `schema`, `content-strategy`, `competitors`, `ads`, `ad-creative`, `social`, `typefully` | `launch`, `free-tools`, `analytics`, `cold-email`, `copywriting`, `marketing-website-design` |
+| **Ativação** | `onboarding`, `signup`, `paywalls`, `cro`, `copywriting`, `copy-editing`, `copycraft` | `marketing-website-design`, `ab-testing`, `marketing-psychology`, `cro`, `popups` |
+| **Retenção** | `emails`, `churn-prevention` | `copywriting`, `copy-editing`, `ab-testing`, `paywalls` |
 | **Referral** | `referrals`, `social` | `copywriting`, `marketing-website-design`, `emails` |
-| **Revenue** | `pricing`, `paywalls`, `sales-enablement`, `revops` | `ab-testing`, `copywriting` |
-| **Cross-cutting** (brand, intelligence) | `product-marketing`, `customer-research`, `marketing-psychology` | `marketing-ideas`, `diagram-maker` |
+| **Receita** | `pricing`, `paywalls`, `sales-enablement`, `revops` | `ab-testing`, `copywriting` |
+| **Transversal** (marca, inteligência) | `product-marketing`, `customer-research`, `marketing-psychology` | `marketing-ideas`, `diagram-maker` |
 
-### MCPs / APIs mapped to stages
+### MCPs / APIs mapeados aos estágios
 
-| Stage | Existing connections at Quietude | Tooling layer (Casey's fCMO stack) |
+| Estágio | Conexões existentes na Quietude | Camada de ferramentas (stack de fCMO da Casey) |
 |---|---|---|
-| **Acquisition** | App Store Connect (manual), Shopify, GA4 (in progress), Notion | Ahrefs API, DataForSEO API, Typefully MCP, GitHub MCP (`quietude-promo`), `agent-browser`, `defuddle` |
-| **Activation** | App Store Connect, Customer.io, Shopify | App Store Connect (via `dev-browser` for screenshot automation), Figma / Pencil MCP, GitHub MCP (`quietude-app` app repo), Stripe MCP |
-| **Retention** | **Customer.io (with Claude MCP — validated on kickoff)**, Stripe, Shopify | Customer.io MCP, Stripe MCP, GA4 MCP |
-| **Referral** | Dub.co, Stripe | Dub.co, Stripe MCP, GitHub MCP (per-ambassador landing pages), Customer.io MCP |
-| **Revenue** | Stripe, Shopify, Customer.io | Stripe MCP, Shopify, GA4 MCP, Notion |
-| **Cross-cutting** | Notion, GitHub (`quietude-context`) | Notion, GitHub MCP, `defuddle`, `obsidian-cli` (for Casey's working notes) |
+| **Aquisição** | App Store Connect (manual), Shopify, GA4 (em andamento), Notion | Ahrefs API, DataForSEO API, Typefully MCP, GitHub MCP (`quietude-promo`), `agent-browser`, `defuddle` |
+| **Ativação** | App Store Connect, Customer.io, Shopify | App Store Connect (via `dev-browser` para automação de screenshots), Figma / Pencil MCP, GitHub MCP (repositório do app `quietude-app`), Stripe MCP |
+| **Retenção** | **Customer.io (com Claude MCP — validado no kickoff)**, Stripe, Shopify | Customer.io MCP, Stripe MCP, GA4 MCP |
+| **Referral** | Dub.co, Stripe | Dub.co, Stripe MCP, GitHub MCP (landing pages por embaixador), Customer.io MCP |
+| **Receita** | Stripe, Shopify, Customer.io | Stripe MCP, Shopify, GA4 MCP, Notion |
+| **Transversal** | Notion, GitHub (`quietude-context`) | Notion, GitHub MCP, `defuddle`, `obsidian-cli` (para as notas de trabalho da Casey) |
 
-### The Customer.io MCP unlock (concrete example)
+### O destravamento do Customer.io MCP (exemplo concreto)
 
-Per kickoff call: *"Built live on call — abandoned-cart flow drafted using Customer.io's Claude MCP. Validated that non-technical team can use the skill pattern independently."*
+Conforme a call de kickoff: *"Construído ao vivo na call — fluxo de carrinho abandonado rascunhado usando o Claude MCP do Customer.io. Validou que um time não técnico consegue usar o padrão de skills de forma independente."*
 
-This is the operational proof that the stack works. Alex, who is not a developer, drafted a working lifecycle flow with Claude + Customer.io MCP in real time on a kickoff call. The same pattern applies to: Flow 4 ship (lapsed user re-engagement), subscription center build, win-back campaign, eye mask gifting flow, ambassador lifecycle. The fCMO's role becomes orchestration + brand-voice QA, not hand-cranking each email.
+Esta é a prova operacional de que a stack funciona. O Alex, que não é desenvolvedor, rascunhou um fluxo de lifecycle funcional com o Claude + Customer.io MCP em tempo real, em uma call de kickoff. O mesmo padrão se aplica a: publicação do Flow 4 (reengajamento de usuário inativo), construção da central de assinatura, campanha de win-back, fluxo de presente da máscara de dormir, lifecycle dos embaixadores. O papel do fCMO passa a ser orquestração + QA do tom de voz da marca, não fabricar cada e-mail na mão.
 
-### Capability unlocks by funding stage
+### Capacidades liberadas por estágio de funding
 
-| Stage | Headcount | Tooling | Channels live |
+| Estágio | Headcount | Ferramentas | Canais no ar |
 |---|---|---|---|
-| **Pre-seed-close (now)** | fCMO + founder team | All current tooling + Casey's marketing skill library + MCP layer | Organic only (SEO, content, App Store, LinkedIn, events, WOM, ambassador) |
-| **Seed close (~Q3 2026)** | + first marketing hire (lifecycle/content) by end of Q3 | + paid ad accounts (Apple Search Ads, Meta, LinkedIn) | + paid acquisition pilot $5–10K/mo |
-| **Seed deployment (Q3–Q4 2026)** | + designer (potentially fractional) | + analytics expansion (Mixpanel or Amplitude if needed) | + paid scaling $20–50K/mo, + Guides cert pilot |
-| **Series A (2027)** | + performance marketing lead + content lead | + dedicated tooling spend (~$2–5K/mo software) | + paid scaling $50–150K/mo, + international, + B2B vertical expansion |
+| **Pré-fechamento do seed (agora)** | fCMO + time de fundadores | Todas as ferramentas atuais + biblioteca de skills de marketing da Casey + camada de MCP | Só orgânico (SEO, conteúdo, App Store, LinkedIn, eventos, WOM, embaixadores) |
+| **Fechamento do seed (~T3 2026)** | + primeira contratação de marketing (lifecycle/conteúdo) até o fim do T3 | + contas de anúncios pagos (Apple Search Ads, Meta, LinkedIn) | + piloto de aquisição paga de US$ 5–10 mil/mês |
+| **Seed em execução (T3–T4 2026)** | + designer (possivelmente fracionado) | + expansão de analytics (Mixpanel ou Amplitude, se necessário) | + escala de mídia paga de US$ 20–50 mil/mês, + piloto de certificação Guides |
+| **Série A (2027)** | + líder de marketing de performance + líder de conteúdo | + gasto dedicado em ferramentas (~US$ 2–5 mil/mês de software) | + escala de mídia paga de US$ 50–150 mil/mês, + internacional, + expansão vertical B2B |
 
-The marketing skill library scales these stages. Every channel added doesn't require a 1:1 headcount increase because each skill encodes the workflow.
+A biblioteca de skills de marketing escala esses estágios. Cada canal adicionado não exige um aumento de headcount 1:1, porque cada skill codifica o fluxo de trabalho.
 
 ---
 
-## 12. Tactical idea bank — 139-idea cross-reference
+## 12. Banco de ideias táticas — referência cruzada das 139 ideias
 
-The `marketing-ideas` skill catalogs 139 proven marketing tactics. Sections 4–8 (AARRR) prescribe what we're *doing*. This section maps the full universe of what's *possible* — every idea cross-referenced to the AARRR stage it primarily serves, with Quietude applicability and timing.
+A skill `marketing-ideas` cataloga 139 táticas de marketing comprovadas. As Seções 4–8 (AARRR) prescrevem o que estamos *fazendo*. Esta seção mapeia todo o universo do que é *possível* — cada ideia cruzada com o estágio do AARRR que ela atende principalmente, com a aplicabilidade e o timing para a Quietude.
 
-This is the exhaustive menu. The plan above is the curated path. When we move to Q2 / Q3 / Series A and unlock new capacity, this is the inventory we pull from.
+Este é o cardápio exaustivo. O plano acima é o caminho curado. Quando passarmos para o T2 / T3 / Série A e liberarmos nova capacidade, é deste inventário que vamos puxar.
 
-**Status legend:**
+**Legenda de status:**
 
-- **Now (Q1)** — already in the 90-day plan OR can run alongside it without new capacity
-- **Q2** — post-bedrock-fix, post-foundation; second-quarter layer-ins
-- **Q3+** — post-seed-close, post-GA; expansion moves
-- **Q4+** — long-game / large-investment moves
-- **Skip / off-brand** — incompatible with Quietude's brand voice, business model, or product category
+- **Agora (T1)** — já está no plano de 90 dias OU pode rodar em paralelo sem nova capacidade
+- **T2** — pós-correção de base, pós-fundação; camadas do segundo trimestre
+- **T3+** — pós-fechamento do seed, pós-GA; movimentos de expansão
+- **T4+** — jogo de longo prazo / movimentos de grande investimento
+- **Descartar / fora da marca** — incompatível com o tom de voz da marca, o modelo de negócio ou a categoria de produto da Quietude
 
-### 12.1 Acquisition ideas (88 mapped)
+### 12.1 Ideias de Aquisição (88 mapeadas)
 
-**Now (Q1):**
+**Agora (T1):**
 
-| # | Idea | Quietude note |
+| # | Ideia | Nota da Quietude |
 |---|---|---|
-| 1 | Easy Keyword Ranking | SEO plan Tier-1 cluster (nervous system, sleep mask, B2B) targets this directly |
-| 2 | SEO Audit | Run `/seo-audit quietude.app` quarterly; publish findings as content |
-| 5 | Content Repurposing | Sound Philosophy → essays → LinkedIn posts → newsletter → podcast loop |
-| 6 | Proprietary Data Content | peer-reviewed psychophysiology study now; anonymized Quietude HRV / sleep dataset later |
-| 7 | Internal Linking | Built into the pillar/spoke structure of the SEO plan |
-| 10 | Parasite SEO | Alex's LinkedIn already does this; consider mirror to Substack |
-| 12 | Marketing Jiu-Jitsu | Meditation-vs-Regulation IS this — turn "meditation works" assumption against itself |
-| 36 | Quora Marketing | Answer "why meditation doesn't work for me" + HRV + somatic questions |
-| 37 | Reddit Keyword Research | Mine r/somatic, r/CPTSD, r/HSP, r/ADHD for ICP language (feeds Customer Language #139) |
-| 39 | LinkedIn Audience | Alex's channel productized — primary D2C top-of-funnel today |
-| 59 | Article Quotes | HARO / Help-A-B2B-Writer for Alex + Sam — easy press wins |
-| 70 | Conference Speaking | Alex: WELL Conference, biophilic design events, Mindful Leadership Summit |
-| 74 | Press Coverage | Pitch peer-reviewed study + longevity-influencer hook to 5 outlets in Q1 |
-| 109 | Public Demos | Live Quietude events ARE this; instrument the in-person → app conversion |
-| 114 | Moneyball Marketing | Already practicing — asymmetric SEO keywords, undervalued channels |
-| 133 | Investor Marketing | Alex's raise — leverage angel backchannel for PR + intros |
+| 1 | Easy Keyword Ranking (ranquear palavras-chave fáceis) | O cluster Tier 1 do plano de SEO (sistema nervoso, máscara de dormir, B2B) mira exatamente isso |
+| 2 | SEO Audit (auditoria de SEO) | Rodar `/seo-audit quietude.app` trimestralmente; publicar os achados como conteúdo |
+| 5 | Content Repurposing (reaproveitamento de conteúdo) | Sound Philosophy → ensaios → posts de LinkedIn → newsletter → ciclo de podcast |
+| 6 | Proprietary Data Content (conteúdo com dados proprietários) | Estudo de psicofisiologia revisado por pares agora; dataset anonimizado de HRV / sono da Quietude depois |
+| 7 | Internal Linking (links internos) | Embutido na estrutura de pilares/satélites do plano de SEO |
+| 10 | Parasite SEO | O LinkedIn do Alex já faz isso; considerar espelhar no Substack |
+| 12 | Marketing Jiu-Jitsu | Meditação-vs-Regulação É isso — virar a premissa de que "meditação funciona" contra si mesma |
+| 36 | Quora Marketing | Responder "por que a meditação não funciona para mim" + HRV + perguntas somáticas |
+| 37 | Reddit Keyword Research (pesquisa de palavras-chave no Reddit) | Minerar r/somatic, r/CPTSD, r/HSP, r/ADHD atrás da linguagem do ICP (alimenta a Customer Language #139) |
+| 39 | LinkedIn Audience (audiência no LinkedIn) | Canal do Alex transformado em produto — principal topo de funil D2C hoje |
+| 59 | Article Quotes (citações em artigos) | HARO / Help-A-B2B-Writer para Alex + Sam — vitórias fáceis de imprensa |
+| 70 | Conference Speaking (palestras em conferências) | Alex: WELL Conference, eventos de design biofílico, Mindful Leadership Summit |
+| 74 | Press Coverage (cobertura de imprensa) | Pitchar o estudo revisado por pares + gancho do influenciador de longevidade para 5 veículos no T1 |
+| 109 | Public Demos (demos públicas) | Os eventos ao vivo da Quietude SÃO isso; instrumentar a conversão presencial → app |
+| 114 | Moneyball Marketing | Já praticado — palavras-chave de SEO assimétricas, canais subvalorizados |
+| 133 | Investor Marketing (marketing para investidores) | Captação do Alex — usar o canal de bastidores com angels para PR + apresentações |
 
-**Q2:**
+**T2:**
 
-| # | Idea | Quietude note |
+| # | Ideia | Nota da Quietude |
 |---|---|---|
-| 3 | Glossary Marketing | Sound + nervous system glossary — "what is polyvagal," "what is HRV," "what is somatic listening" |
-| 8 | Content Refreshing | Revisit Pillar 1 quarterly with new data and search-intent updates |
-| 11 | Competitor Comparison Pages | Quietude vs. Calm / Headspace / Brain.fm / Endel / Wavepaths — high-intent SERPs |
-| 13 | Competitive Ad Research | SpyFu + Facebook Ad Library before launching paid |
-| 17 | Quiz Marketing | "What's your nervous system profile?" — generates personalization seed + lead capture |
-| 25 | Facebook Ads | Eye mask creative + somatic content + retargeting from event attendees |
-| 26 | Instagram Ads | Visual product + Reels-native ads (eye mask especially) |
-| 28 | LinkedIn Ads | B2B venue buyers + investor-adjacent ICP |
-| 31 | Google Ads | Apple Search Ads first (App Store intent); Google for eye mask + B2B |
-| 38 | Reddit Marketing | Authentic participation in r/somatic, r/HSP, r/ADHD after content base exists |
-| 40 | Instagram Audience | Eye mask + somatic creators; Reels-native |
-| 44 | Comment Marketing | Thoughtful comments on Huberman / the partner-event-business / Tim Ferriss / wellness creators |
-| 49 | Monthly Newsletters | Either Quietude-branded or sync with Sam's Sam's Substack newsletter |
-| 54 | Affiliate Discovery via Backlinks | Find who links to Calm/Headspace/Brain.fm — pitch them on Quietude affiliate program |
-| 58 | Newsletter Swaps | the partner-event-business, founder wellness Substacks, Alex's investor network |
-| 64 | Community Sponsorship | Somatic newsletters, wellness Substacks, founder communities |
-| 65 | Live Webinars | Alex + Sam hosting "Sound + the Nervous System" |
-| 101 | Industry Interviews | Alex + Sam interview category experts (becomes seed of Quietude podcast) |
-| 102 | Social Screenshots | Mira reflection responses (anonymized, consented) — social proof gold |
-| 108 | Changelogs | Public changelog at `quietude.app/changes` — product momentum signal |
-| 115 | Curation as Marketing | Curated "field recordings of the year" feature; Quietude Spaces directory |
-| 135 | Support as Marketing | Surface customer support / Mira reflection moments as content |
-| 138 | Podcast Tours | Alex on Huberman, the partner-event-business, Tim Ferriss, Rich Roll, Rangan Chatterjee |
+| 3 | Glossary Marketing (marketing de glossário) | Glossário de som + sistema nervoso — "o que é polivagal", "o que é HRV", "o que é escuta somática" |
+| 8 | Content Refreshing (atualização de conteúdo) | Revisitar o Pilar 1 trimestralmente com novos dados e atualizações de intenção de busca |
+| 11 | Competitor Comparison Pages (páginas de comparação com concorrentes) | Quietude vs. Calm / Headspace / Brain.fm / Endel / Wavepaths — SERPs de alta intenção |
+| 13 | Competitive Ad Research (pesquisa de anúncios dos concorrentes) | SpyFu + Facebook Ad Library antes de lançar a mídia paga |
+| 17 | Quiz Marketing (marketing com quizzes) | "Qual é o seu perfil de sistema nervoso?" — gera semente de personalização + captura de leads |
+| 25 | Facebook Ads | Criativo da máscara de dormir + conteúdo somático + retargeting dos participantes de eventos |
+| 26 | Instagram Ads | Produto visual + anúncios nativos de Reels (especialmente a máscara de dormir) |
+| 28 | LinkedIn Ads | Compradores B2B de espaços + ICP adjacente a investidores |
+| 31 | Google Ads | Primeiro Apple Search Ads (intenção da App Store); Google para a máscara de dormir + B2B |
+| 38 | Reddit Marketing | Participação autêntica em r/somatic, r/HSP, r/ADHD depois que existir uma base de conteúdo |
+| 40 | Instagram Audience (audiência no Instagram) | Máscara de dormir + criadores somáticos; nativo de Reels |
+| 44 | Comment Marketing (marketing de comentários) | Comentários ponderados em Huberman / the partner-event-business / Tim Ferriss / criadores de bem-estar |
+| 49 | Monthly Newsletters (newsletters mensais) | Com a marca Quietude ou sincronizada com a newsletter da Sam no Substack |
+| 54 | Affiliate Discovery via Backlinks (descoberta de afiliados via backlinks) | Descobrir quem linka para Calm/Headspace/Brain.fm — pitchar o programa de afiliados da Quietude a eles |
+| 58 | Newsletter Swaps (troca de newsletters) | the partner-event-business, Substacks de bem-estar de fundadores, rede de investidores do Alex |
+| 64 | Community Sponsorship (patrocínio de comunidades) | Newsletters somáticas, Substacks de bem-estar, comunidades de fundadores |
+| 65 | Live Webinars (webinars ao vivo) | Alex + Sam apresentando "Som + o Sistema Nervoso" |
+| 101 | Industry Interviews (entrevistas do setor) | Alex + Sam entrevistam especialistas da categoria (vira a semente do podcast da Quietude) |
+| 102 | Social Screenshots (prints sociais) | Respostas de reflexão da Mira (anonimizadas, com consentimento) — ouro em prova social |
+| 108 | Changelogs | Changelog público em `quietude.app/changes` — sinal de momentum do produto |
+| 115 | Curation as Marketing (curadoria como marketing) | Destaque curado de "field recordings do ano"; diretório da Quietude Spaces |
+| 135 | Support as Marketing (suporte como marketing) | Trazer momentos de suporte ao cliente / reflexão da Mira como conteúdo |
+| 138 | Podcast Tours (turnê de podcasts) | Alex no Huberman, the partner-event-business, Tim Ferriss, Rich Roll, Rangan Chatterjee |
 
-**Q3+:**
+**T3+:**
 
-| # | Idea | Quietude note |
+| # | Ideia | Nota da Quietude |
 |---|---|---|
-| 4 | Programmatic SEO | Quietude Guides city pages once Guides program scales |
-| 9 | Knowledge Base SEO | When help docs scale enough to have problem-solution coverage |
-| 14 | Side Projects | Eventually a free Quietude-adjacent tool that lives outside the app |
-| 15 | Engineering as Marketing | HRV interpretation guide; nervous system self-assessment; sound bath finder directory |
-| 18 | Calculator Marketing | Sleep latency calculator; overstimulation index |
-| 20 | Microsites | For specific GTM moments (e.g., Mira GA launch) |
-| 23 | Podcast Advertising | Huberman, Tim Ferriss, Rich Roll, the partner-event-business — host-read most relevant |
-| 24 | Pre-targeting Ads | Warm audiences via content before direct-response |
-| 29 | Reddit Ads | r/HSP, r/ADHD, r/somatic — high ICP density, low advertiser saturation |
-| 30 | Quora Ads | Intent-rich for "why meditation doesn't work" queries |
-| 32 | YouTube Ads | Pre-roll on Huberman / Lex Fridman / wellness creator videos |
-| 33 | Cross-Platform Retargeting | Standard layer once paid is firing |
-| 35 | Community Marketing | Quietude Spaces community (Discord/Circle); host monthly drop-ins |
-| 42 | Short Form Video | TikTok / Reels — somatic education + eye mask UGC |
-| 55 | Influencer Whitelisting | Run ads through ambassador / Guide accounts for authenticity |
-| 57 | Expert Networks | Quietude Guides program IS this — certified hosts who can market |
-| 60 | Pixel Sharing | Standard once paid is firing |
-| 61 | Shared Slack Channels | Partner venue Slacks (Aurora, Lumen, Stillwater) |
-| 63 | Integration Marketing | Apple Health (HRV data), Oura, Whoop — co-marketing |
-| 66 | Virtual Summits | Quietude participates or hosts |
-| 68 | Local Meetups | Cities with high ICP density (SF, NYC, LA, Austin) |
-| 69 | Meetup Sponsorship | Sponsor wellness / biohacking meetups |
-| 72 | Conference Sponsorship | Industry conferences once budget unlocks |
-| 75 | Fundraising PR | "Quietude raises $3M" moment when seed closes |
-| 78 | Product Hunt Launch | Mira public launch moment |
-| 79 | Early-Access Referrals | App GA early-access list (cross-references to Referral) |
-| 81 | Early Access Pricing | App GA — early-access tier locked in for first cohort |
-| 82 | Product Hunt Alternatives | BetaList, Launching Next, AlternativeTo at GA |
-| 97 | Playlists as Marketing | Quietude curates Spotify playlists for somatic listening |
-| 98 | Template Marketing | Free "nervous system reset" protocol PDFs |
-| 100 | Promo Videos | High-quality brand films — Ed Dorsey advises, Matt Mikkelsen field audio |
-| 103 | Online Courses | Alex's Sound Philosophy course; Sam's somatic methodology course |
-| 107 | Podcasts | Quietude podcast — interview format with category experts and customers |
-| 111 | Challenges as Marketing | "21-day nervous system reset" — tasteful, no fitness-bro tone |
-| 113 | Controversy as Marketing | Meditation-vs-Regulation IS mild controversy — lean in carefully |
-| 126 | YouTube Reviews | Pitch Quietude to wellness YouTubers — Huberman fan-creator tier |
-| 127 | YouTube Channel | Sound design behind-the-scenes; Sam session demos |
-| 129 | Review Sites | App Store reviews actively managed; Trustpilot for eye mask Shopify |
-| 130 | Live Audio | Twitter Spaces / LinkedIn Audio with Alex on sound + body |
-| 134 | Certifications | Quietude Guides cert IS this — Q3+ pilot |
+| 4 | Programmatic SEO (SEO programático) | Páginas de cidades do Quietude Guides quando o programa Guides escalar |
+| 9 | Knowledge Base SEO (SEO de base de conhecimento) | Quando os docs de ajuda crescerem o bastante para cobrir problema-solução |
+| 14 | Side Projects (projetos paralelos) | Eventualmente uma ferramenta gratuita adjacente à Quietude que viva fora do app |
+| 15 | Engineering as Marketing (engenharia como marketing) | Guia de interpretação de HRV; autoavaliação do sistema nervoso; diretório de busca de sound baths |
+| 18 | Calculator Marketing (marketing com calculadoras) | Calculadora de latência do sono; índice de superestimulação |
+| 20 | Microsites | Para momentos específicos de GTM (ex.: lançamento do GA da Mira) |
+| 23 | Podcast Advertising (anúncios em podcasts) | Huberman, Tim Ferriss, Rich Roll, the partner-event-business — host-read mais relevante |
+| 24 | Pre-targeting Ads (anúncios de pré-segmentação) | Públicos aquecidos via conteúdo antes da resposta direta |
+| 29 | Reddit Ads | r/HSP, r/ADHD, r/somatic — alta densidade de ICP, baixa saturação de anunciantes |
+| 30 | Quora Ads | Rico em intenção para buscas "por que a meditação não funciona" |
+| 32 | YouTube Ads | Pre-roll em vídeos de Huberman / Lex Fridman / criadores de bem-estar |
+| 33 | Cross-Platform Retargeting (retargeting entre plataformas) | Camada padrão quando a mídia paga estiver disparando |
+| 35 | Community Marketing (marketing de comunidade) | Comunidade da Quietude Spaces (Discord/Circle); host de drop-ins mensais |
+| 42 | Short Form Video (vídeo curto) | TikTok / Reels — educação somática + UGC da máscara de dormir |
+| 55 | Influencer Whitelisting | Rodar anúncios pelas contas de embaixadores / Guides para dar autenticidade |
+| 57 | Expert Networks (redes de especialistas) | O programa Quietude Guides É isso — hosts certificados que conseguem fazer marketing |
+| 60 | Pixel Sharing (compartilhamento de pixel) | Padrão quando a mídia paga estiver disparando |
+| 61 | Shared Slack Channels (canais compartilhados no Slack) | Slacks dos espaços parceiros (Aurora, Lumen, Stillwater) |
+| 63 | Integration Marketing (marketing de integrações) | Apple Health (dados de HRV), Oura, Whoop — co-marketing |
+| 66 | Virtual Summits (summits virtuais) | A Quietude participa ou realiza |
+| 68 | Local Meetups (meetups locais) | Cidades com alta densidade de ICP (SF, NYC, LA, Austin) |
+| 69 | Meetup Sponsorship (patrocínio de meetups) | Patrocinar meetups de bem-estar / biohacking |
+| 72 | Conference Sponsorship (patrocínio de conferências) | Conferências do setor quando o orçamento for liberado |
+| 75 | Fundraising PR (PR de captação) | O momento "Quietude capta US$ 3 milhões" quando o seed fechar |
+| 78 | Product Hunt Launch (lançamento no Product Hunt) | Momento do lançamento público da Mira |
+| 79 | Early-Access Referrals (referrals de acesso antecipado) | Lista de acesso antecipado do GA do app (referência cruzada com Referral) |
+| 81 | Early Access Pricing (preço de acesso antecipado) | GA do app — tier de acesso antecipado travado para a primeira coorte |
+| 82 | Product Hunt Alternatives (alternativas ao Product Hunt) | BetaList, Launching Next, AlternativeTo no GA |
+| 97 | Playlists as Marketing (playlists como marketing) | A Quietude cura playlists no Spotify para escuta somática |
+| 98 | Template Marketing (marketing com templates) | PDFs gratuitos de protocolo de "reset do sistema nervoso" |
+| 100 | Promo Videos (vídeos promocionais) | Filmes de marca de alta qualidade — Ed Dorsey orienta, Matt Mikkelsen faz o áudio de campo |
+| 103 | Online Courses (cursos online) | Curso Sound Philosophy do Alex; curso de metodologia somática da Sam |
+| 107 | Podcasts | Podcast da Quietude — formato de entrevistas com especialistas da categoria e clientes |
+| 111 | Challenges as Marketing (desafios como marketing) | "Reset do sistema nervoso em 21 dias" — com bom gosto, sem tom de fitness-bro |
+| 113 | Controversy as Marketing (polêmica como marketing) | Meditação-vs-Regulação É uma polêmica leve — apostar com cuidado |
+| 126 | YouTube Reviews (reviews no YouTube) | Pitchar a Quietude a YouTubers de bem-estar — nível de criadores fãs do Huberman |
+| 127 | YouTube Channel (canal no YouTube) | Bastidores do design de som; demos de sessões da Sam |
+| 129 | Review Sites (sites de avaliação) | Avaliações da App Store gerenciadas ativamente; Trustpilot para a Shopify da máscara de dormir |
+| 130 | Live Audio (áudio ao vivo) | Twitter Spaces / LinkedIn Audio com o Alex sobre som + corpo |
+| 134 | Certifications (certificações) | A certificação Quietude Guides É isso — piloto T3+ |
 
-**Q4+ / long-game:**
+**T4+ / jogo de longo prazo:**
 
-| # | Idea | Quietude note |
+| # | Ideia | Nota da Quietude |
 |---|---|---|
-| 56 | Reseller Programs | Corporate wellness platforms (Modern Health, Lyra) as resellers |
-| 67 | Roadshows | Quietude Experiences IS this — eye mask + listening session pop-ups in 3 cities |
-| 71 | Conferences | Quietude-hosted "Sound + the Body" — long-game category-defining moment |
-| 76 | Documentaries | Alex's story is documentary-grade — long game |
-| 77 | Black Friday Promotions | Holiday eye mask + Premium bundle |
-| 80 | New Year Promotions | New Year nervous system reset campaign |
-| 84 | Giveaways | Eye mask giveaway with brand partner (Wellness Mama tier) |
-| 85 | Vacation Giveaways | Quietude + retreat partner giveaway (quietude.center could be venue) |
-| 87 | Powered By Marketing | "Sound system by Quietude" badge in B2B venue installs |
-| 104 | Book Marketing | Sound Philosophy as a book — long-game positioning anchor |
-| 105 | Annual Reports | "State of the Nervous System" — Quietude's data + industry commentary |
-| 106 | End of Year Wraps | "Your nervous system year" — Spotify Wrapped equivalent |
-| 110 | Awards as Marketing | Quietude founds an award for innovative biophilic acoustic design |
-| 116 | Grants as Marketing | Free Quietude subscriptions for therapists, social workers, first responders |
-| 119 | OOH Advertising | SF / NYC billboards if Series A budget unlocks |
-| 120 | Marketing Stunts | Public sound installation could work — brand-fitting |
-| 121 | Guerrilla Marketing | Sound installation in subway / airport — interesting but requires care |
-| 131 | International Expansion | Finland HQ + global ICP — Q4 or post-Series A |
+| 56 | Reseller Programs (programas de revendedores) | Plataformas de bem-estar corporativo (Modern Health, Lyra) como revendedoras |
+| 67 | Roadshows | A Quietude Experiences É isso — pop-ups de máscara de dormir + sessão de escuta em 3 cidades |
+| 71 | Conferences (conferências próprias) | "Som + o Corpo" sediada pela Quietude — momento de longo prazo que define a categoria |
+| 76 | Documentaries (documentários) | A história do Alex tem qualidade de documentário — jogo de longo prazo |
+| 77 | Black Friday Promotions (promoções de Black Friday) | Bundle de feriado máscara de dormir + Premium |
+| 80 | New Year Promotions (promoções de Ano Novo) | Campanha de Ano Novo de reset do sistema nervoso |
+| 84 | Giveaways (sorteios) | Sorteio de máscara de dormir com parceiro de marca (nível Wellness Mama) |
+| 85 | Vacation Giveaways (sorteios de viagem) | Sorteio Quietude + parceiro de retiro (quietude.center poderia ser o local) |
+| 87 | Powered By Marketing (marketing "powered by") | Selo "Sistema de som por Quietude" nas instalações B2B em espaços |
+| 104 | Book Marketing (marketing com livro) | A Sound Philosophy como livro — âncora de posicionamento de longo prazo |
+| 105 | Annual Reports (relatórios anuais) | "Estado do Sistema Nervoso" — dados da Quietude + comentário do setor |
+| 106 | End of Year Wraps (retrospectivas de fim de ano) | "O seu ano do sistema nervoso" — equivalente ao Spotify Wrapped |
+| 110 | Awards as Marketing (prêmios como marketing) | A Quietude cria um prêmio de design acústico biofílico inovador |
+| 116 | Grants as Marketing (bolsas / fomento como marketing) | Assinaturas gratuitas da Quietude para terapeutas, assistentes sociais, socorristas |
+| 119 | OOH Advertising (mídia out-of-home) | Outdoors em SF / NYC se o orçamento da Série A for liberado |
+| 120 | Marketing Stunts (ações impactantes de marketing) | Uma instalação sonora pública poderia funcionar — combina com a marca |
+| 121 | Guerrilla Marketing (marketing de guerrilha) | Instalação sonora no metrô / aeroporto — interessante, mas exige cuidado |
+| 131 | International Expansion (expansão internacional) | Sede na Finlândia + ICP global — T4 ou pós-Série A |
 
-**Skip / off-brand for Quietude:**
+**Descartar / fora da marca para a Quietude:**
 
-| # | Idea | Why skip |
+| # | Ideia | Por que descartar |
 |---|---|---|
-| 16 | Importers as Marketing | No competitor data to import (consumer wellness, not SaaS) |
-| 19 | Chrome Extensions | Off-platform (mobile-first product) |
-| 21 | Scanners | No obvious product fit |
-| 22 | Public APIs | Not core business |
-| 27 | Twitter Ads | Lower priority unless Alex's X presence grows |
-| 34 | Click-to-Messenger Ads | Off-brand (no DM-driven sales pattern) |
-| 41 | X Audience | Depends on Alex's bandwidth — defer unless he wants to |
-| 43 | Engagement Pods | Off-brand |
-| 73 | Media Acquisitions | Too capital-intensive at this stage |
-| 83 | Twitter Giveaways | Off-brand voice |
-| 86 | Lifetime Deals | Brand-conflict — pressures the "no pressure" voice and damages LTV math |
-| 88 | Free Migrations | No competitor data to migrate |
-| 89 | Contract Buyouts | Not relevant for D2C subs |
-| 99 | Graphic Novel Marketing | Off-brand |
-| 112 | Reality TV Marketing | Off-brand |
-| 117 | Product Competitions | Not a developer product |
-| 118 | Cameo Marketing | Off-brand |
-| 122 | Humor Marketing | Brand voice is serious; humor would feel off |
-| 123 | Open Source as Marketing | Proprietary audio library |
-| 125 | App Marketplaces | Not relevant for native consumer app (no app-of-app pattern) |
-| 128 | Source Platforms | G2 / Capterra are B2B-focused; D2C uses App Store reviews |
-| 132 | Price Localization | Q4+ — tied to international expansion |
-| 136 | Developer Relations | Not a dev product |
+| 16 | Importers as Marketing (importadores como marketing) | Não há dados de concorrentes para importar (bem-estar de consumo, não SaaS) |
+| 19 | Chrome Extensions (extensões do Chrome) | Fora da plataforma (produto mobile-first) |
+| 21 | Scanners | Nenhum encaixe óbvio de produto |
+| 22 | Public APIs (APIs públicas) | Não é o negócio central |
+| 27 | Twitter Ads | Prioridade menor, a menos que a presença do Alex no X cresça |
+| 34 | Click-to-Messenger Ads (anúncios com clique para o Messenger) | Fora da marca (sem padrão de vendas por DM) |
+| 41 | X Audience (audiência no X) | Depende da disponibilidade do Alex — adiar, a menos que ele queira |
+| 43 | Engagement Pods (pods de engajamento) | Fora da marca |
+| 73 | Media Acquisitions (aquisições de mídia) | Intensivo demais em capital neste estágio |
+| 83 | Twitter Giveaways (sorteios no Twitter) | Fora do tom de voz da marca |
+| 86 | Lifetime Deals (ofertas vitalícias) | Conflito de marca — pressiona o tom de "sem pressão" e prejudica a conta do LTV |
+| 88 | Free Migrations (migrações gratuitas) | Não há dados de concorrentes para migrar |
+| 89 | Contract Buyouts (compra de contratos) | Não se aplica a assinaturas D2C |
+| 99 | Graphic Novel Marketing (marketing com graphic novel) | Fora da marca |
+| 112 | Reality TV Marketing | Fora da marca |
+| 117 | Product Competitions (competições de produto) | Não é um produto para desenvolvedores |
+| 118 | Cameo Marketing | Fora da marca |
+| 122 | Humor Marketing (marketing com humor) | O tom de voz da marca é sério; humor soaria deslocado |
+| 123 | Open Source as Marketing (open source como marketing) | Biblioteca de áudio proprietária |
+| 125 | App Marketplaces (marketplaces de apps) | Não se aplica a app nativo de consumo (sem o padrão app-dentro-de-app) |
+| 128 | Source Platforms (plataformas de fonte) | G2 / Capterra são voltadas a B2B; o D2C usa avaliações da App Store |
+| 132 | Price Localization (localização de preços) | T4+ — ligado à expansão internacional |
+| 136 | Developer Relations (relações com desenvolvedores) | Não é um produto para desenvolvedores |
 
-### 12.2 Activation ideas (7 mapped)
+### 12.2 Ideias de Ativação (7 mapeadas)
 
-| # | Idea | Status | Quietude note |
+| # | Ideia | Status | Nota da Quietude |
 |---|---|---|---|
-| 124 | App Store Optimization | Now | Q1 priority — listing rewrite in voice (also Acquisition) |
-| 90 | One-Click Registration | Now | OAuth (Apple, Google) for app signup — standard activation lift |
-| 51 | Onboarding Emails | Q2 | Flow 2 — held until UI stable post-onboarding-rebuild |
-| 96 | Onboarding Optimization | Q1-Q2 | The 3-variant test IS this — primary activation work |
-| 47 | Founder Welcome Email | Q2 | Personal welcome from Alex or Sam early in Flow 2 |
-| 48 | Dynamic Email Capture | Q2 | Smart capture on `quietude.app` — exit intent + scroll depth |
-| 95 | Concierge Setup | Q3+ | High-touch onboarding for B2B venue clients + high-value subscribers |
+| 124 | App Store Optimization (otimização da App Store) | Agora | Prioridade do T1 — reescrita da listagem no tom de voz (também Aquisição) |
+| 90 | One-Click Registration (cadastro com um clique) | Agora | OAuth (Apple, Google) para o cadastro no app — ganho padrão de ativação |
+| 51 | Onboarding Emails (e-mails de onboarding) | T2 | Flow 2 — segurado até a UI estabilizar pós-reconstrução do onboarding |
+| 96 | Onboarding Optimization (otimização do onboarding) | T1-T2 | O teste de 3 variantes É isso — trabalho principal de ativação |
+| 47 | Founder Welcome Email (e-mail de boas-vindas do fundador) | T2 | Boas-vindas pessoais do Alex ou da Sam no início do Flow 2 |
+| 48 | Dynamic Email Capture (captura dinâmica de e-mail) | T2 | Captura inteligente em `quietude.app` — intenção de saída + profundidade de rolagem |
+| 95 | Concierge Setup (configuração concierge) | T3+ | Onboarding de alto contato para clientes B2B de espaços + assinantes de alto valor |
 
-### 12.3 Retention ideas (8 mapped)
+### 12.3 Ideias de Retenção (8 mapeadas)
 
-| # | Idea | Status | Quietude note |
+| # | Ideia | Status | Nota da Quietude |
 |---|---|---|---|
-| 46 | Reactivation Emails | Now | Flow 4 ships in weeks 3–4 — exactly this |
-| 52 | Win-back Emails | Q1 (week 11-12) | Standalone campaign on top of Flow 4 |
-| 53 | Trial Reactivation | Q2 | Expired-trial recovery campaign once paywall is firing |
-| 45 | Mistake Email Marketing | Q2 | When something genuinely goes wrong, send "oops" — drives engagement |
-| 50 | Inbox Placement | Q1 | Subdomain silo strategy (`mail.quietude.app` / `commerce.quietude.app`) addresses this |
-| 91 | In-App Upsells | Q2 | Premium upsell points within app (also Revenue) |
-| 94 | Offboarding Flows | Q2 | Optimize cancellation flow to retain or learn — feeds churn intel |
-| 135 | Support as Marketing | Q2 | Customer support stories surface as content (also Acquisition) |
+| 46 | Reactivation Emails (e-mails de reativação) | Agora | O Flow 4 vai ao ar nas semanas 3–4 — exatamente isso |
+| 52 | Win-back Emails | T1 (semana 11-12) | Campanha avulsa em cima do Flow 4 |
+| 53 | Trial Reactivation (reativação de trial) | T2 | Campanha de recuperação de trial expirado quando o paywall estiver disparando |
+| 45 | Mistake Email Marketing (e-mail de "erro" proposital) | T2 | Quando algo realmente der errado, enviar um "ops" — gera engajamento |
+| 50 | Inbox Placement (entregabilidade na caixa de entrada) | T1 | A estratégia de silos por subdomínio (`mail.quietude.app` / `commerce.quietude.app`) resolve isso |
+| 91 | In-App Upsells (upsells in-app) | T2 | Pontos de upsell Premium dentro do app (também Receita) |
+| 94 | Offboarding Flows (fluxos de saída) | T2 | Otimizar o fluxo de cancelamento para reter ou aprender — alimenta a inteligência de churn |
+| 135 | Support as Marketing (suporte como marketing) | T2 | Histórias do suporte ao cliente viram conteúdo (também Aquisição) |
 
-### 12.4 Referral ideas (5 mapped)
+### 12.4 Ideias de Referral (5 mapeadas)
 
-| # | Idea | Status | Quietude note |
+| # | Ideia | Status | Nota da Quietude |
 |---|---|---|---|
-| 62 | Affiliate Program | Now | Ambassador program v1 is exactly this — launched with the 5 inbound |
-| 137 | Two-Sided Referrals | Q2 | Reward both referrer and referred — share-after-shift moment + gifting flow |
-| 92 | Newsletter Referrals | Q3 | If we launch a newsletter, Sparkloop-style referral mechanic |
-| 93 | Viral Loops | Q3 | Built-in share mechanics post-Mira reflection |
-| 79 | Early-Access Referrals | Q3 | App GA early-access list referrals (cross-references to Acquisition) |
+| 62 | Affiliate Program (programa de afiliados) | Agora | A v1 do programa de embaixadores é exatamente isso — lançada com os 5 inbound |
+| 137 | Two-Sided Referrals (referrals de dois lados) | T2 | Recompensar quem indica e quem é indicado — momento de compartilhar-depois-da-mudança + fluxo de presente |
+| 92 | Newsletter Referrals (referrals de newsletter) | T3 | Se lançarmos uma newsletter, mecânica de referral no estilo Sparkloop |
+| 93 | Viral Loops (loops virais) | T3 | Mecânicas de compartilhamento nativas pós-reflexão da Mira |
+| 79 | Early-Access Referrals (referrals de acesso antecipado) | T3 | Referrals da lista de acesso antecipado do GA do app (referência cruzada com Aquisição) |
 
-### 12.5 Revenue ideas (3 mapped — most ideas serve top-of-funnel)
+### 12.5 Ideias de Receita (3 mapeadas — a maioria das ideias serve ao topo de funil)
 
-| # | Idea | Status | Quietude note |
+| # | Ideia | Status | Nota da Quietude |
 |---|---|---|---|
-| 91 | In-App Upsells | Q2 | Premium upgrade prompts; eye mask cross-sell from app (also Retention) |
-| 132 | Price Localization | Q4+ | Adjust pricing for local purchasing power once international |
-| 86 | Lifetime Deals | Skip | Brand-conflict — see Acquisition skip list |
+| 91 | In-App Upsells (upsells in-app) | T2 | Prompts de upgrade Premium; cross-sell da máscara de dormir a partir do app (também Retenção) |
+| 132 | Price Localization (localização de preços) | T4+ | Ajustar o preço ao poder de compra local quando for internacional |
+| 86 | Lifetime Deals (ofertas vitalícias) | Descartar | Conflito de marca — veja a lista de descartes de Aquisição |
 
-### 12.6 Cross-cutting / brand foundation ideas
+### 12.6 Ideias transversais / de fundação da marca
 
-| # | Idea | Status | Quietude note |
+| # | Ideia | Status | Nota da Quietude |
 |---|---|---|---|
-| 139 | Customer Language | Now | Mira reflection responses + 7 Ds language = the source-of-truth for customer language across all copy |
-| 114 | Moneyball Marketing | Ongoing | Find undervalued channels at every stage — methodology, not a single tactic |
+| 139 | Customer Language (linguagem do cliente) | Agora | Respostas de reflexão da Mira + a linguagem dos 7 Ds = a fonte da verdade da linguagem do cliente em toda a copy |
+| 114 | Moneyball Marketing | Contínuo | Encontrar canais subvalorizados em cada estágio — metodologia, não uma tática isolada |
 
-### Idea-bank summary
+### Resumo do banco de ideias
 
-- **88 ideas applicable to Acquisition** (the dominant stage at Quietude's current stage — makes sense, Quietude's product converts well; the bottleneck is the top of funnel)
-- **7 ideas to Activation, 8 to Retention** (smaller because these stages are about depth, not breadth — execute the right few well rather than running a wide tactic menu)
-- **5 ideas to Referral** (program-driven, not tactic-driven)
-- **3 ideas to Revenue** (most revenue work is pricing strategy, not tactical tricks)
-- **2 cross-cutting**
-- **23 ideas skipped for brand / business-model fit** — Quietude's category positioning constrains what's available
+- **88 ideias aplicáveis à Aquisição** (o estágio dominante no estágio atual da Quietude — faz sentido, o produto da Quietude converte bem; o gargalo é o topo de funil)
+- **7 ideias para Ativação, 8 para Retenção** (menos porque esses estágios são sobre profundidade, não amplitude — executar bem as poucas certas em vez de rodar um cardápio largo de táticas)
+- **5 ideias para Referral** (guiado por programa, não por tática)
+- **3 ideias para Receita** (a maior parte do trabalho de receita é estratégia de preço, não truques táticos)
+- **2 transversais**
+- **23 ideias descartadas por encaixe com a marca / modelo de negócio** — o posicionamento de categoria da Quietude restringe o que está disponível
 
-**What this proves:** the plan is roughly 30% of the available tactical surface area, not 100%. That's appropriate at this stage and budget. As capacity unlocks across Q2 → Q3 → Series A, the cross-reference becomes the inventory we pull from to scale activity without losing strategic coherence.
+**O que isso prova:** o plano cobre aproximadamente 30% da superfície tática disponível, não 100%. Isso é apropriado neste estágio e orçamento. À medida que a capacidade for liberada entre T2 → T3 → Série A, a referência cruzada vira o inventário do qual puxamos para escalar a atividade sem perder a coerência estratégica.
 
 ---
 
-## 13. Measurement, RACI, open decisions, appendix
+## 13. Mensuração, RACI, decisões em aberto, apêndice
 
-### Measurement — the metrics that matter
+### Mensuração — as métricas que importam
 
-**North star (proposed):**
-**Blended-LTV-to-blended-CAC ratio per acquired user**, where:
-- Blended LTV combines app subscription revenue + hardware revenue (eye mask + speakers) + any cross-sells, per cohort
-- Blended CAC combines paid spend + content production cost + ambassador commissions + lifecycle tool spend, per cohort
+**Métrica norte (proposta):**
+**Razão LTV combinado / CAC combinado por usuário adquirido**, em que:
+- O LTV combinado soma a receita de assinatura do app + a receita de hardware (máscara de dormir + caixas de som) + quaisquer cross-sells, por coorte
+- O CAC combinado soma o gasto pago + o custo de produção de conteúdo + as comissões de embaixadores + o gasto com ferramentas de lifecycle, por coorte
 
-This captures the business model: the eye mask wedge isn't free if it costs $X to make, and the app sub isn't expensive to acquire if a Bryan-Johnson-style PR moment is paying for itself.
+Isso captura o modelo de negócio: a cunha da máscara de dormir não é de graça se custa US$ X para ser fabricada, e a assinatura do app não é cara de adquirir se um momento de PR no estilo Bryan Johnson se paga sozinho.
 
-If a single metric is preferred for team-level focus, fall back to: **monthly new D2C subscribers from non-paid channels.** This isolates the compound channels the long-game strategy depends on.
+Se for preferível uma única métrica para o foco do time, recorra a: **novos assinantes D2C por mês vindos de canais não pagos.** Isso isola os canais que se compõem, dos quais a estratégia de longo prazo depende.
 
-**Leading indicators by AARRR stage:**
+**Indicadores antecedentes por estágio do AARRR:**
 
-| Stage | Leading indicators |
+| Estágio | Indicadores antecedentes |
 |---|---|
-| Acquisition | Organic visits/mo (overall + per pillar), App Store visit-to-install rate, Alex's LinkedIn engagement → email subscribers, event-to-app conversion rate, ambassador-attributed visits |
-| Activation | Day 1 / Day 7 / Day 35 → paid conversion, onboarding session-completion rate, first session Mira reflection completion |
-| Retention | 30 / 60 / 90-day retention, monthly churn, Flow 4 reactivation rate, hardware → app activation rate |
-| Referral | Ambassador-attributed new subs (Dub), share-after-shift rate, Guides pilot referrals (when live) |
-| Revenue | Blended MRR, ARPU, annual plan adoption %, LTV by cohort, eye mask attach rate |
+| Aquisição | Visitas orgânicas/mês (geral + por pilar), taxa de visita-para-instalação na App Store, engajamento no LinkedIn do Alex → assinantes de e-mail, taxa de conversão de evento para app, visitas atribuídas a embaixadores |
+| Ativação | Conversão Dia 1 / Dia 7 / Dia 35 → pago, taxa de conclusão da sessão de onboarding, conclusão da reflexão da Mira na primeira sessão |
+| Retenção | Retenção em 30 / 60 / 90 dias, churn mensal, taxa de reativação do Flow 4, taxa de ativação hardware → app |
+| Referral | Novas assinaturas atribuídas a embaixadores (Dub), taxa de compartilhar-depois-da-mudança, referrals do piloto Guides (quando no ar) |
+| Receita | MRR combinado, ARPU, % de adoção do plano anual, LTV por coorte, taxa de attach da máscara de dormir |
 
-**Review cadence:**
-- **Weekly:** fCMO ↔ Alex 30-min sync. AARRR scoreboard + this week's ships.
-- **Monthly:** Full metrics review (extended sync, Sam included). Compare against quarterly KPI targets.
-- **Quarterly:** Plan recalibration. What's working, what's not, what funding-stage moves we're triggering.
+**Cadência de revisão:**
+- **Semanal:** alinhamento de 30 min fCMO ↔ Alex. Placar AARRR + o que foi entregue nesta semana.
+- **Mensal:** Revisão completa de métricas (alinhamento ampliado, com a Sam). Comparar com as metas trimestrais de KPI.
+- **Trimestral:** Recalibragem do plano. O que está funcionando, o que não está, quais movimentos de estágio de funding estamos disparando.
 
 ### RACI
 
-| Domain | Responsible | Accountable | Consulted | Informed |
+| Domínio | Responsável (R) | Aprovador (A) | Consultado (C) | Informado (I) |
 |---|---|---|---|---|
-| Strategic plan (this doc) | Casey | Alex | Sam, Emily | Team |
-| Brand voice | Alex + Sam | Alex + Sam | Casey | Team |
-| App + onboarding implementation | Devon | Alex | Casey | Team |
-| Lifecycle flows (Customer.io) | Casey | Alex | Sam (copy QA) | Team |
-| SEO content | Casey | Casey | Sam, Alex | Team |
-| App Store copy | Casey | Alex | Sam | Team |
-| Alex's LinkedIn cadence | Alex | Alex | Casey (orchestration) | Team |
-| Events | Alex + Sam | Alex | Casey (instrumentation only) | Team |
-| Ambassador program | Casey | Casey | Alex | Team |
-| B2B sales | Alex | Alex | Casey (case studies) | Team |
-| Pricing | Alex | Alex | Casey | Sam |
-| Investor narrative | Alex | Alex | Casey, Sam | Team |
-| Quietude Guides program (Q3+) | TBD (likely future hire) | Alex + Sam | Casey | Team |
-| Future marketing hire (Q3) | Casey | Alex | Sam | Team |
+| Plano estratégico (este documento) | Casey | Alex | Sam, Emily | Time |
+| Tom de voz da marca | Alex + Sam | Alex + Sam | Casey | Time |
+| Implementação do app + onboarding | Devon | Alex | Casey | Time |
+| Fluxos de lifecycle (Customer.io) | Casey | Alex | Sam (QA de copy) | Time |
+| Conteúdo de SEO | Casey | Casey | Sam, Alex | Time |
+| Copy da App Store | Casey | Alex | Sam | Time |
+| Cadência de LinkedIn do Alex | Alex | Alex | Casey (orquestração) | Time |
+| Eventos | Alex + Sam | Alex | Casey (só instrumentação) | Time |
+| Programa de embaixadores | Casey | Casey | Alex | Time |
+| Vendas B2B | Alex | Alex | Casey (estudos de caso) | Time |
+| Preço | Alex | Alex | Casey | Sam |
+| Narrativa para investidores | Alex | Alex | Casey, Sam | Time |
+| Programa Quietude Guides (T3+) | A definir (provavelmente uma contratação futura) | Alex + Sam | Casey | Time |
+| Futura contratação de marketing (T3) | Casey | Alex | Sam | Time |
 
-### Open decisions blocking the plan
+### Decisões em aberto que bloqueiam o plano
 
-Most blocking, ranked by impact:
+As mais bloqueantes, ranqueadas por impacto:
 
-1. **Canonical domain.** SEO data + this plan recommend `quietude.app`. Needs exec sign-off + 301 execution plan. *Blocks: domain consolidation, SEO foundation, email sender migration.*
-2. **Retention metric definition.** Reconcile 38% 12-month retention claim vs. 29% monthly App Store churn. *Blocks: clean dashboards, investor narrative coherence, lifecycle test reads.*
-3. **Mira post-session reflection scope.** Does Mira currently support this, or is it new build? *Blocks: Onboarding Variants 1 and 2 (which depend on Mira reflection moment), retention compound moves.*
-4. **App UI stability timeline.** When does the headphone-gate-removal + onboarding-rebuild allow Flow 2 to ship without rework risk? *Blocks: Flow 2, full lifecycle, paid acquisition timing.*
-5. **GA launch timeline.** When does the throttled beta become GA? *Blocks: paid acquisition scale, Q3 GTM planning.*
-6. **Pricing structure ground truth.** What's actually charged today? *Blocks: pricing audit conclusions, annual-plan default test, blended LTV math.*
-7. **First marketing hire scope.** Lifecycle + content owner, or something else? When does the JD get written? *Blocks: Q3 capacity plan, succession of fCMO operational work.*
-8. **Ambassador commission structure.** $/sub, rev-share, hybrid? *Blocks: ambassador program launch, attribution dashboards.*
+1. **Domínio canônico.** Os dados de SEO + este plano recomendam `quietude.app`. Precisa de aprovação da diretoria + plano de execução dos 301. *Bloqueia: consolidação de domínio, base de SEO, migração do remetente de e-mail.*
+2. **Definição da métrica de retenção.** Reconciliar a alegação de 38% de retenção em 12 meses com o churn mensal de 29% na App Store. *Bloqueia: dashboards limpos, coerência da narrativa para investidores, leitura dos testes de lifecycle.*
+3. **Escopo da reflexão pós-sessão da Mira.** A Mira já suporta isso ou é uma construção nova? *Bloqueia: Variantes 1 e 2 do onboarding (que dependem do momento de reflexão da Mira), movimentos de composição da retenção.*
+4. **Cronograma de estabilidade da UI do app.** Quando a remoção do headphone gate + a reconstrução do onboarding permitem que o Flow 2 vá ao ar sem risco de retrabalho? *Bloqueia: Flow 2, lifecycle completo, timing da aquisição paga.*
+5. **Cronograma do lançamento do GA.** Quando o beta limitado vira GA? *Bloqueia: escala da aquisição paga, planejamento de GTM do T3.*
+6. **Verdade de base da estrutura de preços.** O que de fato é cobrado hoje? *Bloqueia: conclusões da auditoria de preço, teste do plano anual como padrão, conta do LTV combinado.*
+7. **Escopo da primeira contratação de marketing.** Dono de lifecycle + conteúdo, ou outra coisa? Quando a descrição da vaga será escrita? *Bloqueia: plano de capacidade do T3, sucessão do trabalho operacional do fCMO.*
+8. **Estrutura de comissão dos embaixadores.** US$/assinatura, rev-share, híbrido? *Bloqueia: lançamento do programa de embaixadores, dashboards de atribuição.*
 
-### Appendix — deep-dive links
+### Apêndice — links de aprofundamento
 
-**Published to the team via `Quietude-Inc/quietude-context` GitHub repo:**
-- `marketing/seo/plan.md` — Full 90-day SEO + keyword research plan
-- `marketing/seo/keyword-shortlist.md` — Tier 1 keyword shortlist
-- `marketing/seo/raw/` — Ahrefs + DataForSEO API pulls
-- `marketing/onboarding-recommendation.md` — Three-variant onboarding test plan
+**Publicado para o time via o repositório do GitHub `Quietude-Inc/quietude-context`:**
+- `marketing/seo/plan.md` — Plano completo de SEO de 90 dias + pesquisa de palavras-chave
+- `marketing/seo/keyword-shortlist.md` — Lista curta de palavras-chave Tier 1
+- `marketing/seo/raw/` — Extrações das APIs do Ahrefs + DataForSEO
+- `marketing/onboarding-recommendation.md` — Plano de teste de onboarding com três variantes
 
-**Founder-authored strategic context** (in Quietude's internal knowledge base):
-- Seed deck — Investor narrative
-- Sound Philosophy — Alex's technical/philosophical working doc
-- Marketing OS — Brand voice, content rhythm, visual system
-- ICP doc — D2C audience profile
-- Meditation-vs-Regulation note (2026-05-19) — Central content pillar
-- Kickoff call transcript (2026-05-18) — Decisions + open questions
-- App Store copy snapshot + voice-gap analysis
-- App Store metrics snapshot (2026-05-16)
-- Customer.io lifecycle flows inventory
+**Contexto estratégico escrito pelos fundadores** (na base de conhecimento interna da Quietude):
+- Seed deck — Narrativa para investidores
+- Sound Philosophy — Documento de trabalho técnico/filosófico do Alex
+- Marketing OS — Tom de voz da marca, ritmo de conteúdo, sistema visual
+- Documento de ICP — Perfil da audiência D2C
+- Nota Meditação-vs-Regulação (2026-05-19) — Pilar central de conteúdo
+- Transcrição da call de kickoff (2026-05-18) — Decisões + perguntas em aberto
+- Snapshot da copy da App Store + análise de lacuna de voz
+- Snapshot de métricas da App Store (2026-05-16)
+- Inventário dos fluxos de lifecycle do Customer.io
 
 ---
 
-*Marketing Plan v1. Prepared by Casey Reed (fCMO), 2026-05-27. For team review and discussion.*
+*Plano de Marketing v1. Preparado por Casey Reed (fCMO), 2026-05-27. Para revisão e discussão do time.*

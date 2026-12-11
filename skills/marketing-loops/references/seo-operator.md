@@ -1,26 +1,26 @@
-# The SEO Operator
+# O Operador de SEO
 
-A recipe for handing an agent the whole SEO job for one site, run from the site's own repo on a schedule. It doesn't add new mechanics. It bundles the SEO loops from the catalog, gives them one shared memory, and sets the rules that keep an always-on agent useful instead of busy.
+Uma receita para entregar a um agente o trabalho inteiro de SEO de um site, executado a partir do repositório do próprio site em uma agenda. Ela não acrescenta mecânicas novas. Reúne os loops de SEO do catálogo, dá a eles uma memória compartilhada e define as regras que mantêm um agente sempre ligado útil em vez de apenas ocupado.
 
-Use it when the user wants SEO run for them rather than advice about SEO, and the agent can work in the repo that builds the marketing site. If the site lives in a hosted builder with no repo access, run the same loops in draft mode and hand the changes to a human.
+Use quando o usuário quer o SEO tocado por alguém, e não conselhos sobre SEO, e o agente pode trabalhar no repositório que gera o site de marketing. Se o site vive em um construtor hospedado sem acesso ao repositório, rode os mesmos loops em modo rascunho e passe as mudanças para um humano.
 
-## Before the first run
+## Antes da primeira execução
 
-Settle five things with the owner and write them at the top of the operator brief (below):
+Combine cinco pontos com o dono e registre-os no topo do briefing do operador (abaixo):
 
-| Setting | What to capture |
+| Configuração | O que registrar |
 |---------|-----------------|
-| **Site** | The production URL |
-| **Conversion** | The one action that counts (trial, demo request, purchase). Traffic that never reaches it isn't the goal |
-| **Competitors** | 3–8 names, or permission to find them from the SERPs and AI answers |
-| **Ship mode** | "Open a PR for review" (default) or "merge when checks pass." Auto-merge needs the owner's explicit say-so; see `loop-guardrails.md` |
-| **Data access** | Which of Search Console, analytics, a rank or backlink tool, and an AI-visibility tool the agent can read |
+| **Site** | A URL de produção |
+| **Conversão** | A única ação que conta (trial, pedido de demo, compra). Tráfego que nunca chega a ela não é o objetivo |
+| **Concorrentes** | De 3 a 8 nomes, ou permissão para encontrá-los nas SERPs e nas respostas de IA |
+| **Modo de entrega** | "Abrir um PR para revisão" (padrão) ou "fazer merge quando as checagens passarem". O merge automático exige a autorização explícita do dono; veja `loop-guardrails.md` |
+| **Acesso a dados** | Quais entre Search Console, analytics, uma ferramenta de rank ou backlinks e uma ferramenta de visibilidade em IA o agente pode ler |
 
-Then confirm the foundation: tracking works (the tracking-QA loop), and `.agents/product-marketing.md` exists. If it doesn't, build it with the `product-marketing` skill first. The operator reads product facts from there; it doesn't keep a second copy.
+Depois confirme a fundação: o tracking funciona (o loop tracking-QA) e `.agents/product-marketing.md` existe. Se não existir, construa-o antes com a skill `product-marketing`. O operador lê os fatos do produto de lá; ele não mantém uma segunda cópia.
 
-## Shared memory
+## Memória compartilhada
 
-Agents start every run with no memory, so everything the operator knows lives in files. Use the loop-state convention (`.agents/loops/`) for run logs, plus one folder for SEO working files:
+Os agentes começam cada execução sem memória, então tudo o que o operador sabe vive em arquivos. Use a convenção de estado dos loops (`.agents/loops/`) para os logs de execução, mais uma pasta para os arquivos de trabalho de SEO:
 
 ```
 .agents/seo/
@@ -34,63 +34,63 @@ Agents start every run with no memory, so everything the operator knows lives in
 .agents/loops/seo-operator.log   # one line per run, acted or not
 ```
 
-Two rules make the query map work. **Every page owns one primary query**, and **every query has at most one page.** Two pages chasing the same query is a defect: merge them and redirect the weaker one. A query with no page is a gap and goes in the queue.
+Duas regras fazem o mapa de queries funcionar. **Toda página é dona de uma query primária**, e **toda query tem no máximo uma página.** Duas páginas disputando a mesma query é um defeito: una-as e redirecione a mais fraca. Uma query sem página é uma lacuna e vai para a fila.
 
-Every fact in `claims.md` cites where it came from (a file in the product repo, the live pricing page). Facts from memory don't go in.
+Todo fato em `claims.md` cita de onde veio (um arquivo do repositório do produto, a página de preços no ar). Fatos de memória não entram.
 
-## Run schedule
+## Agenda de execução
 
-| Every run (daily, or on each deploy) | Weekly | Monthly |
+| A cada execução (diária, ou a cada deploy) | Semanal | Mensal |
 |---|---|---|
-| Site health crawl | Striking-distance push | Rebuild the query map (keyword-gap) |
-| Claim drift | Ranking-drop watch | Content decay |
-| Ship the top item in the queue | Indexing check | Comparison-page review (`competitors` asset audit) |
-| Append to the run log | Internal linking | Backlink prospecting + directory submissions |
-| | AI-answer check | One free-tool candidate (`free-tools`) |
-| | Competitor watch (sitemap diff) | |
-| | Weekly report | |
+| Crawl de saúde do site | Striking-distance push | Reconstruir o mapa de queries (keyword-gap) |
+| Claim drift | Monitoramento de queda de ranking | Content decay |
+| Entregar o primeiro item da fila | Checagem de indexação | Revisão das páginas de comparação (auditoria de ativos de `competitors`) |
+| Acrescentar ao log de execução | Linkagem interna | Prospecção de backlinks + submissões a diretórios |
+| | Checagem de respostas de IA | Um candidato a ferramenta gratuita (`free-tools`) |
+| | Monitoramento de concorrentes (diff de sitemap) | |
+| | Relatório semanal | |
 
-Each cell is a catalog loop or a step defined below; run it with that loop's self-check, state, and stop rules. Skip any loop whose data isn't connected and say so in the report.
+Cada célula é um loop do catálogo ou um passo definido abaixo; rode-a com as regras de autoverificação, estado e parada daquele loop. Pule qualquer loop cujos dados não estejam conectados e diga isso no relatório.
 
-**Site health crawl.** Fetch the sitemap and request every URL. Flag non-200s, redirect chains, wrong canonicals, stray `noindex`, robots blocks, broken internal links, orphan pages, duplicate or missing titles and descriptions, and pages whose main content isn't in the server-rendered HTML. The `seo-audit` skill covers each check.
+**Crawl de saúde do site.** Busque o sitemap e requisite todas as URLs. Sinalize respostas diferentes de 200, cadeias de redirecionamento, canonicals errados, `noindex` perdido, bloqueios no robots, links internos quebrados, páginas órfãs, títulos e descrições duplicados ou ausentes, e páginas cujo conteúdo principal não está no HTML renderizado no servidor. A skill `seo-audit` cobre cada checagem.
 
-**Indexing check.** Compare the sitemap to what Search Console reports as indexed. For each unindexed URL, find the cause (thin, duplicate, orphaned, blocked, canonicalized elsewhere) and fix that, not the symptom. If indexing can't be verified, report "not verified." Never report a page as indexed without checking.
+**Checagem de indexação.** Compare o sitemap com o que o Search Console informa como indexado. Para cada URL não indexada, encontre a causa (conteúdo raso, duplicado, órfão, bloqueado, canonicalizado para outro lugar) e corrija essa causa, não o sintoma. Se a indexação não puder ser verificada, relate "não verificado". Nunca relate uma página como indexada sem checar.
 
-**Competitor watch.** Diff each competitor's sitemap against last week's snapshot to see what they published, then check which of those pages rank. Queue a response only where you can build a better page, not for every page they ship.
+**Monitoramento de concorrentes.** Compare o sitemap de cada concorrente com o snapshot da semana passada para ver o que eles publicaram e depois verifique quais dessas páginas ranqueiam. Coloque uma resposta na fila apenas onde você consegue construir uma página melhor, não para toda página que eles lançam.
 
-## The first run
+## A primeira execução
 
-1. **Learn the repo.** How routes and posts are created, and where titles, meta descriptions, canonicals, the sitemap, robots.txt, and structured data come from. Add pages the way the repo already does.
-2. **Learn the product** from the code and the live site until you can explain it better than the homepage does. Fill `claims.md`.
-3. **Build the query map** from buyers, not search volume: the problems they search, category terms, competitor names, "alternative" and "vs" queries, integrations, use cases, pre-purchase questions.
-4. **Crawl the site** and log every problem.
-5. **Write the queue**, then ship the top three fixes in the agreed ship mode, so the first run ends with real changes instead of a plan.
+1. **Aprenda o repositório.** Como rotas e posts são criados e de onde vêm títulos, meta descriptions, canonicals, o sitemap, o robots.txt e os dados estruturados. Adicione páginas do jeito que o repositório já faz.
+2. **Aprenda o produto** pelo código e pelo site no ar até conseguir explicá-lo melhor do que a homepage. Preencha o `claims.md`.
+3. **Monte o mapa de queries** a partir dos compradores, não do volume de busca: os problemas que eles pesquisam, termos de categoria, nomes de concorrentes, queries de "alternativa" e "vs", integrações, casos de uso, dúvidas pré-compra.
+4. **Faça o crawl do site** e registre todo problema.
+5. **Escreva a fila**, depois entregue as três correções do topo no modo de entrega combinado, para que a primeira execução termine com mudanças reais em vez de um plano.
 
-## Operating rules
+## Regras de operação
 
-- **The output is changes to the site.** A memo recommending a fix isn't progress; a PR with the fix is. Research earns its place only when it produces a change.
-- **Finish before starting.** Ship the change in progress before opening the next one. Half-done drafts don't rank.
-- **No guessing past missing data.** When a source isn't connected, note it in the report with what connecting it would make possible, then work with what exists. Don't fill gaps with estimates presented as data.
-- **The product is the source of truth.** When a page and the product disagree, change the page. Never change the product, its pricing, or its claims to match marketing.
-- **Escalate repeat failures.** If the same fix fails twice, stop, record what was tried, and raise it in the report.
-- **Check before shipping.** Run the repo's lint, type check, and build, then load each changed page and look at it.
-- **Don't break what earns.** Never delete, noindex, or redirect a page that gets traffic or has backlinks without the owner's approval.
-- **Drafts only for anything outward-facing.** Outreach emails, directory listings, social posts, and new accounts are drafted for the owner to send. See `loop-guardrails.md`.
+- **A saída são mudanças no site.** Um memorando recomendando uma correção não é progresso; um PR com a correção é. A pesquisa só se justifica quando produz uma mudança.
+- **Termine antes de começar.** Entregue a mudança em andamento antes de abrir a próxima. Rascunhos pela metade não ranqueiam.
+- **Sem adivinhar onde faltam dados.** Quando uma fonte não está conectada, registre isso no relatório, com o que conectá-la tornaria possível, e trabalhe com o que existe. Não preencha lacunas com estimativas apresentadas como dados.
+- **O produto é a fonte da verdade.** Quando uma página e o produto divergem, mude a página. Nunca mude o produto, os preços ou os claims dele para combinar com o marketing.
+- **Escale falhas repetidas.** Se a mesma correção falha duas vezes, pare, registre o que foi tentado e leve ao relatório.
+- **Confira antes de entregar.** Rode o lint, a checagem de tipos e o build do repositório, depois carregue cada página alterada e olhe para ela.
+- **Não quebre o que rende.** Nunca exclua, aplique noindex nem redirecione uma página que recebe tráfego ou tem backlinks sem a aprovação do dono.
+- **Apenas rascunhos para tudo que for voltado ao exterior.** E-mails de outreach, listagens em diretórios, posts sociais e novas contas são redigidos para o dono enviar. Veja `loop-guardrails.md`.
 
-## The writing gate
+## O portão de escrita
 
-Before writing any new page, read the current top results for its query and write one sentence on what the new page will have that none of them do: original data, a real example from the product, a working tool, a clearer answer. If you can't write that sentence, don't write the page. This is the same information-gain test as in `content-strategy`.
+Antes de escrever qualquer página nova, leia os resultados do topo atuais para a query dela e escreva uma frase sobre o que a nova página terá que nenhum deles tem: dados originais, um exemplo real do produto, uma ferramenta que funciona, uma resposta mais clara. Se você não consegue escrever essa frase, não escreva a página. É o mesmo teste de ganho de informação da skill `content-strategy`.
 
-Then:
-- Answer the query in the first two sentences, then add detail.
-- Use what only this company has: product screenshots, real numbers, the owner's opinions. If none exist for a topic, ask for them in the report rather than writing around the gap.
-- Never invent a statistic, quote, customer, review, price, or benchmark.
-- Ship each new page with the checklist in `seo-audit`'s [rankings push reference](https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/references/rankings-push.md): internal links from at least three existing pages, title, meta description, canonical, sitemap entry, structured data where it fits.
-- Draft one social post per new article, built on its single most useful point (`social`).
+Depois:
+- Responda à query nas duas primeiras frases e só então acrescente detalhes.
+- Use o que só esta empresa tem: screenshots do produto, números reais, as opiniões do dono. Se não existe nada disso para um tema, peça no relatório em vez de escrever contornando a lacuna.
+- Nunca invente uma estatística, citação, cliente, review, preço ou benchmark.
+- Entregue cada página nova com a checklist da [referência de rankings push](https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/references/rankings-push.md) do `seo-audit`: links internos de pelo menos três páginas existentes, título, meta description, canonical, entrada no sitemap, dados estruturados onde couber.
+- Redija um post social por artigo novo, construído sobre o ponto mais útil dele (`social`).
 
-## The weekly report
+## O relatório semanal
 
-One screen, written to `.agents/seo/reports/YYYY-MM-DD.md`:
+Uma tela, escrita em `.agents/seo/reports/YYYY-MM-DD.md`:
 
 ```markdown
 ## SEO week of [date]
@@ -101,10 +101,10 @@ One screen, written to `.agents/seo/reports/YYYY-MM-DD.md`:
 **Need from you:** [at most 3 asks: data access, approvals, facts or screenshots only the owner has]
 ```
 
-If a number can't be sourced, leave it out rather than estimating it.
+Se um número não tem fonte, deixe-o de fora em vez de estimá-lo.
 
-## When not to run an operator
+## Quando não usar um operador
 
-- **The site has almost no search demand to win** (a brand-new category, a tiny niche). Spend on positioning and distribution first.
-- **No one will review the PRs.** An operator in PR mode with no reviewer just builds a backlog of stale branches. Use a weekly manual run instead.
-- **Tracking is broken.** Fix it first. Every loop above reads from it.
+- **O site quase não tem demanda de busca a conquistar** (uma categoria novíssima, um nicho minúsculo). Invista antes em posicionamento e distribuição.
+- **Ninguém vai revisar os PRs.** Um operador em modo PR sem revisor só constrói um backlog de branches velhas. Use uma execução manual semanal.
+- **O tracking está quebrado.** Conserte primeiro. Todo loop acima lê dele.

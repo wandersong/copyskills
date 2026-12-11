@@ -1,200 +1,202 @@
-# AI Writing Detection
+# Detecção de escrita de IA
 
-Words, phrases, and punctuation patterns commonly associated with AI-generated text. Avoid these to ensure writing sounds natural and human.
+Palavras, expressões e padrões de pontuação comumente associados a textos gerados por IA. Evite-os para que a escrita soe natural e humana.
 
-Sources: Grammarly (2025), Microsoft 365 Life Hacks (2025), GPTHuman (2025), Walter Writes (2025), Textero (2025), Plagiarism Today (2025), Rolling Stone (2025), MDPI Blog (2025)
+Observação: os padrões abaixo foram catalogados em textos em inglês, por isso os termos a evitar aparecem no original, com a tradução entre parênteses. Em português do Brasil, procure os equivalentes diretos (por exemplo, "no mundo acelerado de hoje", "mergulhar em", "alavancar", "robusto", "além disso", "vale ressaltar que").
+
+Fontes: Grammarly (2025), Microsoft 365 Life Hacks (2025), GPTHuman (2025), Walter Writes (2025), Textero (2025), Plagiarism Today (2025), Rolling Stone (2025), MDPI Blog (2025)
 
 ---
 
-## Contents
-- Em Dashes: The Primary AI Tell
-- Overused Verbs
-- Overused Adjectives
-- Overused Transitions and Connectors
-- Phrases That Signal AI Writing (Opening Phrases, Transitional Phrases, Concluding Phrases, Structural Patterns)
-- Filler Words and Empty Intensifiers
-- Academic-Specific AI Tells
-- How to Self-Check
+## Sumário
+- Travessões: o principal indício de IA
+- Verbos usados em excesso
+- Adjetivos usados em excesso
+- Transições e conectivos usados em excesso
+- Expressões que sinalizam escrita de IA (aberturas, transições, conclusões, padrões estruturais)
+- Palavras de enchimento e intensificadores vazios
+- Indícios de IA específicos de texto acadêmico
+- Como se autoverificar
 
-## Em Dashes: The Primary AI Tell
+## Travessões: o principal indício de IA
 
-**The em dash (—) has become one of the most reliable markers of AI-generated content.**
+**O travessão (—, em inglês "em dash") se tornou um dos marcadores mais confiáveis de conteúdo gerado por IA.**
 
-Em dashes are longer than hyphens (-) and are used for emphasis, interruptions, or parenthetical information. While they have legitimate uses in writing, AI models drastically overuse them.
+Os travessões são mais longos que os hifens (-) e servem para ênfase, interrupções ou informação parentética. Embora tenham usos legítimos na escrita, os modelos de IA os usam em excesso de forma drástica.
 
-### Why Em Dashes Signal AI Writing
-- AI models were trained on edited books, academic papers, and style guides where em dashes appear frequently
-- AI uses em dashes as a shortcut for sentence variety instead of commas, colons, or parentheses
-- Most human writers rarely use em dashes because they don't exist as a standard keyboard key
-- The overuse is so consistent that it has become the unofficial signature of ChatGPT writing
+### Por que os travessões sinalizam escrita de IA
+- Os modelos de IA foram treinados com livros editados, artigos acadêmicos e guias de estilo em que o travessão aparece com frequência
+- A IA usa travessões como atalho para variar a frase, em vez de vírgulas, dois-pontos ou parênteses
+- A maioria dos escritores humanos raramente usa travessões porque não existe uma tecla padrão para eles no teclado
+- O excesso é tão consistente que virou a assinatura não oficial da escrita do ChatGPT
 
-### What To Do Instead
-| Instead of | Use |
+### O que fazer em vez disso
+| Em vez de | Use |
 |------------|-----|
 | The results—which were surprising—showed... | The results, which were surprising, showed... |
 | This approach—unlike traditional methods—allows... | This approach, unlike traditional methods, allows... |
 | The study found—as expected—that... | The study found, as expected, that... |
 | Communication skills—both written and verbal—are essential | Communication skills (both written and verbal) are essential |
 
-### Guidelines
-- Use commas for most parenthetical information
-- Use colons to introduce explanations or lists
-- Use parentheses for supplementary information
-- Reserve em dashes for rare, deliberate emphasis only
-- If you find yourself using more than one em dash per page, revise
+### Diretrizes
+- Use vírgulas para a maior parte da informação parentética
+- Use dois-pontos para introduzir explicações ou listas
+- Use parênteses para informação complementar
+- Reserve os travessões para ênfase rara e deliberada
+- Se você se pegar usando mais de um travessão por página, revise
 
 ---
 
-## Overused Verbs
+## Verbos usados em excesso
 
-| Avoid | Use Instead |
+| Evite | Use em vez disso |
 |-------|-------------|
-| delve (into) | explore, examine, investigate, look at |
-| leverage | use, apply, draw on |
-| optimise | improve, refine, enhance |
-| utilise | use |
-| facilitate | help, enable, support |
-| foster | encourage, support, develop, nurture |
-| bolster | strengthen, support, reinforce |
-| underscore | emphasise, highlight, stress |
-| unveil | reveal, show, introduce, present |
-| navigate | manage, handle, work through |
-| streamline | simplify, make more efficient |
-| enhance | improve, strengthen |
-| endeavour | try, attempt, effort |
-| ascertain | find out, determine, establish |
-| elucidate | explain, clarify, make clear |
+| delve (into) (mergulhar em) | explorar, examinar, investigar, olhar para |
+| leverage (alavancar) | usar, aplicar, recorrer a |
+| optimise (otimizar) | melhorar, refinar, aprimorar |
+| utilise (utilizar) | usar |
+| facilitate (facilitar) | ajudar, possibilitar, apoiar |
+| foster (fomentar) | incentivar, apoiar, desenvolver, cultivar |
+| bolster (reforçar) | fortalecer, apoiar, reforçar |
+| underscore (sublinhar) | enfatizar, destacar, ressaltar |
+| unveil (desvelar) | revelar, mostrar, apresentar |
+| navigate (navegar por) | gerir, lidar com, atravessar |
+| streamline (otimizar o fluxo de) | simplificar, tornar mais eficiente |
+| enhance (aprimorar) | melhorar, fortalecer |
+| endeavour (empenhar-se) | tentar, esforçar-se, esforço |
+| ascertain (apurar) | descobrir, determinar, estabelecer |
+| elucidate (elucidar) | explicar, esclarecer, tornar claro |
 
 ---
 
-## Overused Adjectives
+## Adjetivos usados em excesso
 
-| Avoid | Use Instead |
+| Evite | Use em vez disso |
 |-------|-------------|
-| robust | strong, reliable, thorough, solid |
-| comprehensive | complete, thorough, full, detailed |
-| pivotal | key, critical, central, important |
-| crucial | important, key, essential, critical |
-| vital | important, essential, necessary |
-| transformative | significant, important, major |
-| cutting-edge | new, advanced, recent, modern |
-| groundbreaking | new, original, significant |
-| innovative | new, original, creative |
-| seamless | smooth, easy, effortless |
-| intricate | complex, detailed, complicated |
-| nuanced | subtle, complex, detailed |
-| multifaceted | complex, varied, diverse |
-| holistic | complete, whole, comprehensive |
+| robust (robusto) | forte, confiável, completo, sólido |
+| comprehensive (abrangente) | completo, minucioso, integral, detalhado |
+| pivotal (fundamental) | chave, crítico, central, importante |
+| crucial (crucial) | importante, chave, essencial, crítico |
+| vital (vital) | importante, essencial, necessário |
+| transformative (transformador) | significativo, importante, grande |
+| cutting-edge (de ponta) | novo, avançado, recente, moderno |
+| groundbreaking (inovador, pioneiro) | novo, original, significativo |
+| innovative (inovador) | novo, original, criativo |
+| seamless (sem fricção, fluido) | suave, fácil, sem esforço |
+| intricate (intrincado) | complexo, detalhado, complicado |
+| nuanced (cheio de nuances) | sutil, complexo, detalhado |
+| multifaceted (multifacetado) | complexo, variado, diverso |
+| holistic (holístico) | completo, integral, abrangente |
 
 ---
 
-## Overused Transitions and Connectors
+## Transições e conectivos usados em excesso
 
-| Avoid | Use Instead |
+| Evite | Use em vez disso |
 |-------|-------------|
-| furthermore | also, in addition, and |
-| moreover | also, and, besides |
-| notwithstanding | despite, even so, still |
-| that being said | however, but, still |
-| at its core | essentially, fundamentally, basically |
-| to put it simply | in short, simply put |
-| it is worth noting that | note that, importantly |
-| in the realm of | in, within, regarding |
-| in the landscape of | in, within |
-| in today's [anything] | currently, now, today |
+| furthermore (além disso) | também, além disso, e |
+| moreover (ademais) | também, e, além do mais |
+| notwithstanding (não obstante) | apesar de, mesmo assim, ainda assim |
+| that being said (dito isso) | porém, mas, ainda assim |
+| at its core (no fundo) | essencialmente, fundamentalmente, basicamente |
+| to put it simply (dito de forma simples) | em resumo, resumindo |
+| it is worth noting that (vale notar que) | note que, o importante é que |
+| in the realm of (no campo de) | em, dentro de, sobre |
+| in the landscape of (no cenário de) | em, dentro de |
+| in today's [anything] (no [qualquer coisa] de hoje) | atualmente, agora, hoje |
 
 ---
 
-## Phrases That Signal AI Writing
+## Expressões que sinalizam escrita de IA
 
-### Opening Phrases to Avoid
-- "In today's fast-paced world..."
-- "In today's digital age..."
-- "In an era of..."
-- "In the ever-evolving landscape of..."
-- "In the realm of..."
-- "It's important to note that..."
-- "Let's delve into..."
-- "Imagine a world where..."
+### Aberturas a evitar
+- "In today's fast-paced world..." (No mundo acelerado de hoje...)
+- "In today's digital age..." (Na era digital de hoje...)
+- "In an era of..." (Em uma era de...)
+- "In the ever-evolving landscape of..." (No cenário em constante evolução de...)
+- "In the realm of..." (No campo de...)
+- "It's important to note that..." (É importante notar que...)
+- "Let's delve into..." (Vamos mergulhar em...)
+- "Imagine a world where..." (Imagine um mundo em que...)
 
-### Transitional Phrases to Avoid
-- "That being said..."
-- "With that in mind..."
-- "It's worth mentioning that..."
-- "At its core..."
-- "To put it simply..."
-- "In essence..."
-- "This begs the question..."
+### Transições a evitar
+- "That being said..." (Dito isso...)
+- "With that in mind..." (Com isso em mente...)
+- "It's worth mentioning that..." (Vale mencionar que...)
+- "At its core..." (No fundo...)
+- "To put it simply..." (Dito de forma simples...)
+- "In essence..." (Em essência...)
+- "This begs the question..." (Isso levanta a pergunta...)
 
-### Concluding Phrases to Avoid
-- "In conclusion..."
-- "To sum up..."
-- "By [doing X], you can [achieve Y]..."
-- "In the final analysis..."
-- "All things considered..."
-- "At the end of the day..."
+### Conclusões a evitar
+- "In conclusion..." (Em conclusão...)
+- "To sum up..." (Resumindo...)
+- "By [doing X], you can [achieve Y]..." (Ao [fazer X], você pode [alcançar Y]...)
+- "In the final analysis..." (Na análise final...)
+- "All things considered..." (Considerando tudo...)
+- "At the end of the day..." (No fim das contas...)
 
-### Structural Patterns to Avoid
-- "Whether you're a [X], [Y], or [Z]..." (listing three examples after "whether")
-- "It's not just [X], it's also [Y]..."
-- "Think of [X] as [elaborate metaphor]..."
-- Starting sentences with "By" followed by a gerund: "By understanding X, you can Y..."
-
----
-
-## Filler Words and Empty Intensifiers
-
-These words often add nothing to meaning. Remove them or find specific alternatives:
-
-- absolutely
-- actually
-- basically
-- certainly
-- clearly
-- definitely
-- essentially
-- extremely
-- fundamentally
-- incredibly
-- interestingly
-- naturally
-- obviously
-- quite
-- really
-- significantly
-- simply
-- surely
-- truly
-- ultimately
-- undoubtedly
-- very
+### Padrões estruturais a evitar
+- "Whether you're a [X], [Y], or [Z]..." (Seja você um [X], [Y] ou [Z]...; listar três exemplos depois de "whether")
+- "It's not just [X], it's also [Y]..." (Não é apenas [X], é também [Y]...)
+- "Think of [X] as [elaborate metaphor]..." (Pense em [X] como [metáfora elaborada]...)
+- Começar frases com "By" seguido de gerúndio: "By understanding X, you can Y..." (Ao entender X, você pode Y...)
 
 ---
 
-## Academic-Specific AI Tells
+## Palavras de enchimento e intensificadores vazios
 
-| Avoid | Use Instead |
+Estas palavras muitas vezes não acrescentam nada ao sentido. Remova-as ou procure alternativas específicas:
+
+- absolutely (absolutamente)
+- actually (na verdade)
+- basically (basicamente)
+- certainly (certamente)
+- clearly (claramente)
+- definitely (definitivamente)
+- essentially (essencialmente)
+- extremely (extremamente)
+- fundamentally (fundamentalmente)
+- incredibly (incrivelmente)
+- interestingly (curiosamente)
+- naturally (naturalmente)
+- obviously (obviamente)
+- quite (bastante)
+- really (realmente)
+- significantly (significativamente)
+- simply (simplesmente)
+- surely (sem dúvida)
+- truly (verdadeiramente)
+- ultimately (em última análise)
+- undoubtedly (indubitavelmente)
+- very (muito)
+
+---
+
+## Indícios de IA específicos de texto acadêmico
+
+| Evite | Use em vez disso |
 |-------|-------------|
-| shed light on | clarify, explain, reveal |
-| pave the way for | enable, allow, make possible |
-| a myriad of | many, numerous, various |
-| a plethora of | many, numerous, several |
-| paramount | very important, essential, critical |
-| pertaining to | about, regarding, concerning |
-| prior to | before |
-| subsequent to | after |
-| in light of | because of, given, considering |
-| with respect to | about, regarding, for |
-| in terms of | regarding, for, about |
-| the fact that | that (or rewrite sentence) |
+| shed light on (lançar luz sobre) | esclarecer, explicar, revelar |
+| pave the way for (abrir caminho para) | possibilitar, permitir, tornar possível |
+| a myriad of (uma miríade de) | muitos, numerosos, vários |
+| a plethora of (uma infinidade de) | muitos, numerosos, vários |
+| paramount (primordial) | muito importante, essencial, crítico |
+| pertaining to (referente a) | sobre, a respeito de, relativo a |
+| prior to (anteriormente a) | antes de |
+| subsequent to (posteriormente a) | depois de |
+| in light of (à luz de) | por causa de, dado, considerando |
+| with respect to (com respeito a) | sobre, a respeito de, para |
+| in terms of (em termos de) | quanto a, para, sobre |
+| the fact that (o fato de que) | que (ou reescreva a frase) |
 
 ---
 
-## How to Self-Check
+## Como se autoverificar
 
-1. Read your text aloud. If phrases sound unnatural in speech, revise them
-2. Ask: "Would I say this in a conversation with a colleague?"
-3. Check for repetitive sentence structures
-4. Look for clusters of the words listed above
-5. Ensure varied sentence lengths (not all similar length)
-6. Verify each intensifier adds genuine meaning
+1. Leia seu texto em voz alta. Se as expressões soam artificiais na fala, revise-as
+2. Pergunte: "Eu diria isso em uma conversa com um colega?"
+3. Procure estruturas de frase repetitivas
+4. Procure aglomerados das palavras listadas acima
+5. Garanta frases de tamanhos variados (não todas com comprimento parecido)
+6. Verifique se cada intensificador acrescenta significado genuíno

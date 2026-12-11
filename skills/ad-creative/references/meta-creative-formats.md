@@ -1,114 +1,114 @@
-# Meta Creative Format Taxonomy — Which Format to Make Next
+# Taxonomia de Formatos Criativos da Meta: Qual Formato Fazer a Seguir
 
-A prioritized S→F catalog of ~51 Meta ad creative formats, built as a **decision aid for "which format do I make next,"** not an encyclopedia. Use it to pick a format before you brief it, and to stop pouring hours into formats that structurally can't do the job you need.
+Um catálogo priorizado de S→F com ~51 formatos de criativos de anúncio da Meta, construído como um **auxílio de decisão para "qual formato faço a seguir"**, não como uma enciclopédia. Use-o para escolher um formato antes de briefá-lo e para parar de despejar horas em formatos que estruturalmente não conseguem fazer o trabalho de que você precisa.
 
-Distilled from Dara Denney's public tier list (10 yrs on Meta, teams that shipped ~20,000 creatives), re-expressed in this skill's voice — patterns credited, descriptions not copied.
+Destilado da tier list pública de Dara Denney (10 anos de Meta, times que entregaram ~20.000 criativos), reexpressa na voz desta skill: padrões creditados, descrições não copiadas.
 
-## The one question that ranks everything
+## A pergunta que ranqueia tudo
 
-For any format, ask: **is this a *unicorn scaler* or a *supporting cast member*?**
+Para qualquer formato, pergunte: **ele é um *unicórnio de escala* ou um *membro do elenco de apoio*?**
 
-- **Unicorn scaler** — punctures *cold, net-new* audiences and holds up as you scale spend. These are rare and worth disproportionate investment.
-- **Supporting cast** — converts people already in the mid/low funnel. Useful, necessary, but it will *not* open new audiences no matter how much you spend on it.
+- **Unicórnio de escala**: fura públicos *frios e inéditos* e se sustenta conforme você escala o investimento. São raros e merecem investimento desproporcional.
+- **Elenco de apoio**: converte pessoas que já estão no meio/fundo do funil. Útil, necessário, mas *não* vai abrir públicos novos, não importa quanto você gaste nele.
 
-That distinction is the whole ranking. A format isn't "bad" for being supporting cast — it's bad only when you expect it to scale into cold audiences and it structurally can't. **Build a portfolio:** a few unicorn scalers doing the puncturing, a bench of supporting cast doing the converting.
+Essa distinção é o ranking inteiro. Um formato não é "ruim" por ser elenco de apoio: é ruim apenas quando você espera que ele escale em públicos frios e ele estruturalmente não consegue. **Monte um portfólio:** alguns unicórnios de escala furando, um banco de elenco de apoio convertendo.
 
-## Why creator-fronted formats top the list (Andromeda)
+## Por que formatos protagonizados por creators lideram a lista (Andromeda)
 
-Meta's **Andromeda algorithm is persona-based** — it targets *personas*, not just interests. Creator-fronted formats win because they reach a persona *natively*: through a creator that persona already follows and trusts. The seed audience for a partnership ad literally starts from the creator's own audience. That's why founder content, partnership ads, and authority ads dominate the top — the format is doing the targeting.
+O **algoritmo Andromeda da Meta é baseado em personas**: ele segmenta *personas*, não apenas interesses. Formatos protagonizados por creators vencem porque alcançam uma persona *de forma nativa*: por meio de um creator que aquela persona já segue e em quem confia. A audiência-semente de um anúncio de parceria começa literalmente na audiência do próprio creator. É por isso que conteúdo do fundador, anúncios de parceria e anúncios de autoridade dominam o topo: o formato faz a segmentação.
 
-**Practical signal to watch:** track rolling month-over-month *reach*. When it falls, you've saturated your current audience — deploy creator-fronted formats (especially partnership ads) to restore net-new reach.
+**Sinal prático a acompanhar:** acompanhe o *alcance* mensal em média móvel. Quando ele cai, você saturou o público atual: use formatos protagonizados por creators (especialmente anúncios de parceria) para restaurar o alcance inédito.
 
-## Production complexity legend
+## Legenda de complexidade de produção
 
-- **Low** — copy + one asset; you can make it today (statics, founder's letter, text-driven).
-- **Med** — needs a creator, a shoot, a script, or an edit (yapper, green-screen, VSL script).
-- **High** — multi-party, rights, or heavy production (celebrity, warehouse shoot, AI animation, press).
+- **Baixa**: copy + um ativo; dá para fazer hoje (estáticos, carta do fundador, guiado por texto).
+- **Média**: exige um creator, uma gravação, um roteiro ou uma edição (yapper, chroma key, roteiro de VSL).
+- **Alta**: multilateral, direitos ou produção pesada (celebridade, gravação em galpão, animação com IA, imprensa).
 
 ---
 
-## S-tier — unicorn scalers (invest here first)
+## Nível S: unicórnios de escala (invista aqui primeiro)
 
-| Format | Funnel role | Complexity | When to use / when to skip |
+| Formato | Papel no funil | Complexidade | Quando usar / quando pular |
 |---|---|---|---|
-| **Founder content** | Cold scaler | Low–Med | The reliable *first* winner at any production level. Tell the story of *why* you built the brand — you auto-connect with same-problem buyers. **Use** early, when you have no proven creative yet. Rarely a skip. |
-| **Partnership ads** | Cold scaler | Med | **#1 investment priority.** "Making or breaking brands on Meta right now"; not running them is "a butter knife to a gunfight." Best path to personas + net-new reach. **Use** always, and deploy when rolling reach drops. Skip only if you genuinely can't source creators. See #529. |
-| **VSL (video sales letter)** | Cold scaler | Med–High | Top-tier for anything that needs upfront **education** — health, wellness, fitness, complex mechanisms. **Use** when the buyer must understand *why it works* before buying. **Skip** for impulse/low-consideration products. Build the copywriting craft; the script is the ad. |
+| **Conteúdo do fundador** | Escala em público frio | Baixa–Média | O *primeiro* vencedor confiável em qualquer nível de produção. Conte a história de *por que* você criou a marca: você se conecta automaticamente com compradores que têm o mesmo problema. **Use** no início, quando ainda não tem criativo comprovado. Raramente se pula. |
+| **Anúncios de parceria** | Escala em público frio | Média | **Prioridade nº 1 de investimento.** "Fazendo ou quebrando marcas na Meta agora"; não rodá-los é "levar uma faca de manteiga para um tiroteio". O melhor caminho para personas + alcance inédito. **Use** sempre e acione quando o alcance em média móvel cair. Pule apenas se realmente não conseguir arranjar creators. Veja #529. |
+| **VSL (carta de vendas em vídeo)** | Escala em público frio | Média–Alta | Nível máximo para tudo que exige **educação** logo de início: saúde, bem-estar, fitness, mecanismos complexos. **Use** quando o comprador precisa entender *por que funciona* antes de comprar. **Pule** para produtos de impulso/baixa consideração. Desenvolva a arte da copy; o roteiro é o anúncio. |
 
-**S-tier tactic:** when you contract creators for partnership ads, *also* have each shoot a few low-fi creator statics (how they'd post a Story for the brand). Builds a mini-funnel per creator for near-zero marginal cost.
+**Tática do nível S:** ao contratar creators para anúncios de parceria, peça também que cada um grave alguns estáticos low-fi de creator (como postariam um Story da marca). Cria um mini funil por creator a um custo marginal quase nulo.
 
 ---
 
-## A-tier — scales up nicely
+## Nível A: escala bem
 
-Cold-capable with the right inputs; the next tier to test once your S-tier is running.
+Capazes de atuar em público frio com os insumos certos; o próximo nível a testar quando o seu nível S já estiver rodando.
 
-| Format | Funnel role | Complexity | When to use / when to skip |
+| Formato | Papel no funil | Complexidade | Quando usar / quando pular |
 |---|---|---|---|
-| **Amateur investigation** | Cold scaler | Med | A creator "investigates" your product/niche (e.g. visiting competitors). Fresh, high-engagement. **Use** in categories where skepticism is the barrier. |
-| **Yapper ads** | Cold scaler | Med | Creator yaps to camera with personal storytelling. **High ceiling, hard to nail** — needs the *right* creator + script + setting. **Skip** if you can't cast well; a mediocre yapper flops. |
-| **David & Goliath** | Cold-capable | Low–Med | Position the brand as David vs. a big incumbent/obstacle; storytelling makes people root for you. **Use** when there's a clear villain (legacy category, bloated competitor). |
-| **Grid-style statics** | Cold-capable | Low | Multi-product / SKU / bundle grid. Easy to make, was a top performer at a 9-figure brand. **Lowest-hanging fruit to test** — make some this week. |
-| **Authority ads** | Cold scaler | Med | A doctor/dermatologist/expert fronts it. **Use** in hyper-competitive, trust-gated niches (supplements, beauty). Adds validation + creative diversity beyond UGC. |
-| **Green-screen commentary** | Cold-capable | Med | Creator composited over content, commenting. **Use** in apparel especially, with an educational angle. |
-| **Catalog / DPA** | Cold-capable | Low–Med | **Under-used truth:** not just retargeting — can run top-of-funnel/cold prospecting (DABA). Most brands leave this on the table. **Use** with a real catalog; currently a top performer for some accounts. |
+| **Investigação amadora** | Escala em público frio | Média | Um creator "investiga" seu produto/nicho (por exemplo, visitando concorrentes). Fresco, de alto engajamento. **Use** em categorias em que o ceticismo é a barreira. |
+| **Anúncios yapper** | Escala em público frio | Média | O creator fala sem parar para a câmera, com storytelling pessoal. **Teto alto, difícil de acertar**: exige o creator, o roteiro e o cenário *certos*. **Pule** se você não consegue fazer um bom casting; um yapper medíocre fracassa. |
+| **Davi e Golias** | Capaz em público frio | Baixa–Média | Posicione a marca como Davi contra um grande incumbente/obstáculo; o storytelling faz as pessoas torcerem por você. **Use** quando há um vilão claro (categoria ultrapassada, concorrente inchado). |
+| **Estáticos em grade** | Capaz em público frio | Baixa | Grade com vários produtos / SKUs / kits. Fácil de fazer, foi destaque de performance em uma marca de 9 dígitos. **A fruta mais baixa para testar**: faça alguns esta semana. |
+| **Anúncios de autoridade** | Escala em público frio | Média | Um médico/dermatologista/especialista protagoniza. **Use** em nichos hipercompetitivos e dependentes de confiança (suplementos, beleza). Acrescenta validação + diversidade criativa além do UGC. |
+| **Comentário em chroma key** | Capaz em público frio | Média | O creator composto sobre um conteúdo, comentando. **Use** principalmente em vestuário, com ângulo educativo. |
+| **Catálogo / DPA** | Capaz em público frio | Baixa–Média | **Verdade subutilizada:** não serve só para retargeting: pode rodar prospecção de topo de funil/público frio (DABA). A maioria das marcas deixa isso na mesa. **Use** com um catálogo real; hoje é destaque em algumas contas. |
 
 ---
 
-## B-tier — solid supporting cast
+## Nível B: elenco de apoio sólido
 
-Convert mid-funnel reliably; occasionally sneak into the top rotation with great messaging. Don't expect them to open cold audiences. Most are **Low** complexity (statics) unless noted.
+Convertem de forma confiável no meio do funil; ocasionalmente entram na rotação principal com uma mensagem excelente. Não espere que abram públicos frios. A maioria tem complexidade **Baixa** (estáticos), salvo indicação.
 
-TikTok love letter · Real short *(top-of-funnel support, Med)* · Callout ads · Before/after *(mid-funnel; watch claims)* · Progression *(mid-funnel)* · Tweet/Reddit statics *(great as the **first frame**; good in the $100k–250k spend range)* · Headline ads *(OG print-era; needs **amazing** messaging, pairs with callouts)* · Us-vs-them *(mid-funnel; sneaks into the top 8)* · Hot-girl IG stories *(mirror selfies / flat-lays)* · Creator low-fi statics *(the partnership tactic above)* · Objection-handling *(works fast, often top-15)* · Founder's letter static *(cranks during sales)* · Conversation ads *(Med; hard to execute)* · Educational infographics *(masquerades as content; under-used)* · Mood board *(apparel)* · Comment-reply · Challenging-your-beliefs *(Med; needs B-roll + known persona beliefs)* · Ugly / handwriting / post-it *(crush during sales periods)*
-
----
-
-## C-tier — situational / operationally complex
-
-Can win in narrow conditions but cost more than they return for most accounts. Reach for these only when the specific condition applies.
-
-AI animation *(Pixar/claymation; High — hits net-new pockets initially, rarely holds long-term)* · Statistics ads *(luxury/retail + awareness/traffic objectives, **not** D2C ROI)* · Celebrity *(High; can crank or be a money pit)* · AI avatar *(has scaled **with** legal disclaimers, but phasing out as brands pick real creators)* · Warehouse *(High; great for sales, complex to shoot)* · Street interview *(often better to **fake/recreate** than capture live)* · Duet/reaction/stitch *(needs rights from the original creator)* · ASMR *(pet/beauty; needs specific ASMR creators)* · Regular UGC *(still works, but **general fatigue** on manufactured problem-solution VO + B-roll UGC)*
+Carta de amor ao TikTok · Short real *(apoio de topo de funil, Média)* · Anúncios callout · Antes/depois *(meio de funil; cuidado com as afirmações)* · Progressão *(meio de funil)* · Estáticos de tweet/Reddit *(ótimos como **primeiro quadro**; bons na faixa de investimento de US$ 100 mil–250 mil)* · Anúncios de headline *(raiz da era impressa; exige uma mensagem **excelente**, combina com callouts)* · Nós vs. eles *(meio de funil; entra no top 8)* · Stories de "hot girl" no IG *(selfies no espelho / flat-lays)* · Estáticos low-fi de creator *(a tática de parceria acima)* · Tratamento de objeções *(funciona rápido, costuma entrar no top 15)* · Estático de carta do fundador *(vai muito bem em períodos de vendas)* · Anúncios de conversa *(Média; difíceis de executar)* · Infográficos educativos *(se disfarçam de conteúdo; subutilizados)* · Moodboard *(vestuário)* · Resposta a comentário · Desafiando crenças *(Média; exige B-roll + crenças conhecidas da persona)* · Feio / letra de mão / post-it *(arrasam em períodos de vendas)*
 
 ---
 
-## D-tier — rarely moves the needle
+## Nível C: situacionais / operacionalmente complexos
 
-Breaking-news ads *(born to replace unreliable press)* · AI billboard *(overdone/cheesy; only lands with punchy/taboo language in supplements)* · GRWM / day-in-my-life *(organic-native; doesn't scale on paid unless the product fits a morning routine)*
+Podem vencer em condições restritas, mas custam mais do que retornam para a maioria das contas. Recorra a eles apenas quando a condição específica se aplicar.
 
----
-
-## E-tier — mostly skip
-
-Text-only *(usually executed with bland AI copy; exception: founder's letter during sales)* · Testimonial statics *(marketers execute them badly — only worth it with golden-nugget testimonials)* · Listicles *(worked a year or two ago, dead lately)* · Carousel *(juice rarely worth the squeeze — multiple assets, unknown payoff)*
+Animação com IA *(Pixar/claymation; Alta: atinge bolsões inéditos no início, raramente se sustenta no longo prazo)* · Anúncios de estatísticas *(luxo/varejo + objetivos de awareness/tráfego, **não** ROI de D2C)* · Celebridade *(Alta; pode bombar ou ser um buraco de dinheiro)* · Avatar de IA *(já escalou **com** avisos legais, mas está saindo de cena conforme as marcas escolhem creators reais)* · Galpão *(Alta; ótimo para vendas, complexo de gravar)* · Entrevista de rua *(muitas vezes é melhor **simular/recriar** do que captar ao vivo)* · Dueto/reação/stitch *(exige direitos do creator original)* · ASMR *(pet/beleza; exige creators específicos de ASMR)* · UGC comum *(ainda funciona, mas há **fadiga geral** com UGC fabricado de problema-solução com locução + B-roll)*
 
 ---
 
-## F-tier — don't bother
+## Nível D: raramente move o ponteiro
 
-Explicitly de-prioritized. These aren't just weak — they cost real time/rights and reliably underperform.
-
-- **Press ads** — a rights/permissions nightmare now (Vogue et al. will come after you). Was a champion format years ago; the ground shifted.
-- **Podcast ads** — a waste unless a **founder is on an actually well-known show**. Renting a studio or AI-generating a fake podcast clip doesn't pay off.
-- **Notes-app / UX fake-native ads** — everywhere on guru reels, but **they do not convert**. The familiar UI makes *everyone* stop, so they fail to qualify the right people and **confuse the algorithm**. Skip regardless of how tempting the "native" look is. This is about ads that pose as a real interface (an iPhone note, a system alert, a notification). Using an old app or phone screen as an obvious decorative frame is a visual style; see Visual Styles in [static-ad-templates.md](static-ad-templates.md).
+Anúncios de notícia de última hora *(nasceram para substituir a imprensa pouco confiável)* · Outdoor com IA *(exagerado/cafona; só pega com linguagem incisiva/tabu em suplementos)* · GRWM / dia na minha vida *(nativo do orgânico; não escala no pago a menos que o produto caiba numa rotina matinal)*
 
 ---
 
-## Cross-cutting principles
+## Nível E: quase sempre pule
 
-- **Portfolio, not silver bullet.** Only founder / partnership / authority / investigation / VSL / grid-static reliably scale cold. Everything else is a converter — staff both roles.
-- **Andromeda is persona-based** → creator-fronted formats win because the format *is* the targeting.
-- **Fake it when honest capture is painful** — street interviews and duet reactions can be recreated; don't wait for the perfect real moment.
-- **Fatigue is real** on over-taught formats (manufactured UGC, notes-app, AI billboards). **Freshness itself is an edge** — a novel-but-honest format out-punches a saturated "best practice."
+Só texto *(geralmente executado com copy de IA sem graça; exceção: carta do fundador em períodos de vendas)* · Estáticos de depoimento *(os profissionais de marketing os executam mal: só valem com depoimentos de ouro)* · Listículos *(funcionaram um ou dois anos atrás, mortos ultimamente)* · Carrossel *(o suco raramente vale o esforço: vários ativos, retorno incerto)*
 
 ---
 
-## Where the details live
+## Nível F: nem se dê ao trabalho
 
-This file is the **format map** — priority and selection. The *how-to-build* lives elsewhere:
+Explicitamente despriorizados. Não são apenas fracos: custam tempo e direitos reais e rendem abaixo de forma consistente.
 
-- **Static formats** (grid, us-vs-them, headline, callout, before/after, founder's letter, FAQ, tweet/Reddit, etc.) → structural templates with copy slots in [static-ad-templates.md](static-ad-templates.md).
-- **Video formats** (VSL, yapper, green-screen, UGC reaction, faceless/motion, iOS-native reveals) → the vertical-video production spec + creator-format library in [short-form-video-specs.md](short-form-video-specs.md), the motion-style pipeline in [motion-video-ads.md](motion-video-ads.md), and the iOS-native reveals in [imessage-video-ads.md](imessage-video-ads.md).
-- **Deciding which specific concepts to make** (evidence-ranked, account-state-aware) → the Creative Strategy Loop in [creative-roadmap.md](creative-roadmap.md).
-- **Kill/keep/scale math** once these are live → `ads` skill's [meta-decision-system.md](../../ads/references/meta-decision-system.md).
+- **Anúncios de imprensa**: um pesadelo de direitos/permissões hoje (a Vogue e companhia vão atrás de você). Foi um formato campeão anos atrás; o terreno mudou.
+- **Anúncios de podcast**: perda de tempo, a menos que um **fundador esteja num programa realmente conhecido**. Alugar um estúdio ou gerar por IA um clipe falso de podcast não compensa.
+- **Anúncios fake-nativos de app de notas / UX**: estão em todo reel de guru, mas **não convertem**. A interface familiar faz *todo mundo* parar, então eles não qualificam as pessoas certas e **confundem o algoritmo**. Pule, por mais tentador que seja o visual "nativo". Isto trata de anúncios que se passam por uma interface real (uma nota de iPhone, um alerta do sistema, uma notificação). Usar um app ou tela de celular antigos como moldura decorativa óbvia é um estilo visual; veja Estilos Visuais em [static-ad-templates.md](static-ad-templates.md).
 
-*Tier list and the unicorn-vs-supporting-cast framing adapted from Dara Denney's "I Ranked 51 Meta Ad Creative Types (Tier List)"; yapper/investigation craft informed by Oren John. Patterns credited, descriptions re-expressed. Tiers reflect a point in time — Meta's algorithm and format fatigue shift; re-verify against current account data.*
+---
+
+## Princípios transversais
+
+- **Portfólio, não bala de prata.** Apenas fundador / parceria / autoridade / investigação / VSL / estático em grade escalam de forma confiável em público frio. Todo o resto é conversor: escale ambos os papéis.
+- **O Andromeda é baseado em personas** → formatos protagonizados por creators vencem porque o formato *é* a segmentação.
+- **Simule quando a captação honesta é dolorosa**: entrevistas de rua e reações de dueto podem ser recriadas; não espere o momento real perfeito.
+- **A fadiga é real** em formatos muito ensinados (UGC fabricado, app de notas, outdoors com IA). **O frescor em si é uma vantagem**: um formato novo, mas honesto, supera uma "boa prática" saturada.
+
+---
+
+## Onde estão os detalhes
+
+Este arquivo é o **mapa de formatos**: prioridade e seleção. O *como construir* está em outros lugares:
+
+- **Formatos estáticos** (grade, nós vs. eles, headline, callout, antes/depois, carta do fundador, FAQ, tweet/Reddit etc.) → templates estruturais com slots de copy em [static-ad-templates.md](static-ad-templates.md).
+- **Formatos de vídeo** (VSL, yapper, chroma key, reação UGC, faceless/motion, revelações nativas do iOS) → a especificação de produção de vídeo vertical + a biblioteca de formatos de creator em [short-form-video-specs.md](short-form-video-specs.md), o pipeline de estilo motion em [motion-video-ads.md](motion-video-ads.md) e as revelações nativas do iOS em [imessage-video-ads.md](imessage-video-ads.md).
+- **Decidir quais conceitos específicos fazer** (ranqueados por evidência, atentos ao estado da conta) → o Loop de Estratégia Criativa em [creative-roadmap.md](creative-roadmap.md).
+- **Matemática de pausar/manter/escalar** quando estiverem no ar → [meta-decision-system.md](../../ads/references/meta-decision-system.md) da skill `ads`.
+
+*Tier list e o enquadramento unicórnio vs. elenco de apoio adaptados de "I Ranked 51 Meta Ad Creative Types (Tier List)", de Dara Denney; o ofício de yapper/investigação inspirado em Oren John. Padrões creditados, descrições reexpressas. Os níveis refletem um momento no tempo: o algoritmo da Meta e a fadiga de formatos mudam; reverifique com os dados atuais da conta.*

@@ -1,316 +1,316 @@
-# Cancel Flow Patterns
+# Padrões de Fluxo de Cancelamento
 
-Detailed cancel flow patterns by business type, billing provider, and industry.
-
----
-
-## Cancel Flow by Business Type
-
-### B2C / Self-Serve SaaS
-
-High volume, low touch. The flow must work without human intervention.
-
-**Flow structure:**
-```
-Cancel button → Exit survey (1 question) → Dynamic offer → Confirm → Post-cancel
-```
-
-**Characteristics:**
-- Fully automated, no human in the loop
-- Quick — 2-3 screens maximum
-- One offer + one fallback, not a menu of options
-- Mobile-optimized (significant cancellations on mobile)
-- Clear "continue cancelling" at every step
-
-**Typical save rate:** 20-30%
-
-**Example flow for a $29/mo productivity app:**
-1. "What's the main reason?" → 6 options
-2. Selected "Too expensive" → "Get 25% off for 3 months (save $21.75)"
-3. Declined → "Or switch to our Starter plan at $12/mo"
-4. Declined → "We're sorry to see you go. Your access continues until [date]."
+Padrões detalhados de fluxo de cancelamento por tipo de negócio, provedor de cobrança e setor.
 
 ---
 
-### B2B / Team Plans
+## Fluxo de Cancelamento por Tipo de Negócio
 
-Lower volume, higher stakes. Personal outreach is worth the cost.
+### B2C / SaaS Self-Serve
 
-**Flow structure:**
+Alto volume, pouco contato humano. O fluxo precisa funcionar sem intervenção humana.
+
+**Estrutura do fluxo:**
 ```
-Cancel button → Exit survey → Offer (or route to CS) → Confirm → Post-cancel
+Botão cancelar → Pesquisa de saída (1 pergunta) → Oferta dinâmica → Confirmação → Pós-cancelamento
 ```
 
-**Characteristics:**
-- Route accounts above MRR threshold to customer success
-- Show team impact ("Your 8 team members will lose access")
-- Offer admin-to-admin call for enterprise accounts
-- Longer consideration — allow "schedule a call" as a save option
-- Require admin/owner role to cancel (not any team member)
+**Características:**
+- Totalmente automatizado, sem humano no circuito
+- Rápido: 2-3 telas no máximo
+- Uma oferta + uma alternativa, não um menu de opções
+- Otimizado para mobile (parcela significativa dos cancelamentos vem do celular)
+- "Continuar cancelando" claro em todas as etapas
 
-**Typical save rate:** 30-45% (higher because of personal touch)
+**Taxa de retenção típica:** 20-30%
 
-**MRR-based routing:**
+**Exemplo de fluxo para um app de produtividade de $29/mês:**
+1. "Qual é o principal motivo?" → 6 opções
+2. Selecionou "Caro demais" → "Ganhe 25% de desconto por 3 meses (economize $21,75)"
+3. Recusou → "Ou mude para o nosso plano Starter por $12/mês"
+4. Recusou → "Sentimos muito ver você partir. Seu acesso continua até [data]."
 
-| Account MRR | Cancel Flow |
+---
+
+### B2B / Planos para Equipes
+
+Menor volume, apostas maiores. O contato pessoal compensa o custo.
+
+**Estrutura do fluxo:**
+```
+Botão cancelar → Pesquisa de saída → Oferta (ou encaminhar ao CS) → Confirmação → Pós-cancelamento
+```
+
+**Características:**
+- Encaminhe contas acima de um limite de MRR para o customer success
+- Mostre o impacto na equipe ("Seus 8 membros perderão o acesso")
+- Ofereça uma conversa de admin para admin em contas enterprise
+- Consideração mais longa: permita "agendar uma conversa" como opção de retenção
+- Exija o papel de admin/dono para cancelar (não qualquer membro da equipe)
+
+**Taxa de retenção típica:** 30-45% (maior por causa do contato pessoal)
+
+**Roteamento baseado em MRR:**
+
+| MRR da Conta | Fluxo de Cancelamento |
 |-------------|-------------|
-| <$100/mo | Automated flow with offers |
-| $100-$500/mo | Automated + flag for CS follow-up |
-| $500-$2,000/mo | Route to CS before cancel completes |
-| $2,000+/mo | Block self-serve cancel, require CS call |
+| <$100/mês | Fluxo automatizado com ofertas |
+| $100-$500/mês | Automatizado + sinalizar para acompanhamento do CS |
+| $500-$2.000/mês | Encaminhar ao CS antes de o cancelamento ser concluído |
+| $2.000+/mês | Bloquear o cancelamento self-serve, exigir uma ligação com o CS |
 
 ---
 
-### Freemium / Free-to-Paid
+### Freemium / Gratuito-para-Pago
 
-Users cancelling paid to return to free tier. Different psychology — they're not leaving, they're downgrading.
+Usuários que cancelam o pago para voltar ao plano gratuito. Psicologia diferente: eles não estão saindo, estão fazendo downgrade.
 
-**Flow structure:**
+**Estrutura do fluxo:**
 ```
-Cancel button → "Switch to Free?" prompt → Exit survey (if still cancelling) → Offer → Confirm
+Botão cancelar → Pergunta "Mudar para o Gratuito?" → Pesquisa de saída (se ainda for cancelar) → Oferta → Confirmação
 ```
 
-**Characteristics:**
-- Lead with the free tier as the first option (not a save offer)
-- Show what they keep on free vs. what they lose
-- The "save" is keeping them on free, not losing them entirely
-- Track free-tier users for future re-upgrade campaigns
+**Características:**
+- Comece pelo plano gratuito como primeira opção (não como oferta de retenção)
+- Mostre o que eles mantêm no gratuito e o que perdem
+- A "retenção" é mantê-los no gratuito, não perdê-los por completo
+- Acompanhe os usuários do plano gratuito para futuras campanhas de novo upgrade
 
 ---
 
-## Cancel Flow by Billing Interval
+## Fluxo de Cancelamento por Intervalo de Cobrança
 
-### Monthly Subscribers
+### Assinantes Mensais
 
-- More price-sensitive, shorter commitment
-- Discount offers work well (20-30% for 2-3 months)
-- Pause is effective (1-2 months)
-- Suggest annual plan at a discount as an alternative
+- Mais sensíveis a preço, compromisso mais curto
+- Ofertas de desconto funcionam bem (20-30% por 2-3 meses)
+- A pausa é eficaz (1-2 meses)
+- Sugira o plano anual com desconto como alternativa
 
-**Offer priority:**
-1. Discount (if reason = price)
-2. Pause (if reason = not using / temporary)
-3. Annual plan switch (if engaged but price-sensitive)
+**Prioridade das ofertas:**
+1. Desconto (se o motivo = preço)
+2. Pausa (se o motivo = não uso / temporário)
+3. Mudança para o plano anual (se engajado, mas sensível a preço)
 
-### Annual Subscribers
+### Assinantes Anuais
 
-- Higher commitment, often cancelling for stronger reasons
-- Prorate refund expectations matter
-- Longer save window (they've already paid)
-- Personal outreach more justified (higher LTV at stake)
+- Compromisso maior, muitas vezes cancelam por motivos mais fortes
+- A expectativa de reembolso proporcional importa
+- Janela de retenção mais longa (eles já pagaram)
+- Contato pessoal mais justificado (mais LTV em jogo)
 
-**Offer priority:**
-1. Pause remainder of term (if temporary)
-2. Plan adjustment + credit for next renewal
-3. Personal outreach from CS
-4. Partial refund + downgrade (better than full refund + cancel)
+**Prioridade das ofertas:**
+1. Pausar o restante do contrato (se temporário)
+2. Ajuste de plano + crédito para a próxima renovação
+3. Contato pessoal do CS
+4. Reembolso parcial + downgrade (melhor do que reembolso total + cancelamento)
 
-**Refund handling:**
-- Offer prorated refund if significant time remaining
-- "Pause until renewal" if less than 3 months left
-- Be generous — bad refund experiences create vocal detractors
+**Tratamento de reembolso:**
+- Ofereça reembolso proporcional se restar bastante tempo
+- "Pausar até a renovação" se faltarem menos de 3 meses
+- Seja generoso: experiências ruins de reembolso criam detratores barulhentos
 
 ---
 
-## Save Offer Patterns
+## Padrões de Oferta de Retenção
 
-### The Discount Ladder
+### A Escada de Descontos
 
-Don't lead with your biggest discount. Escalate:
+Não comece pelo seu maior desconto. Escale:
 
 ```
-Cancel click → 15% off → Still cancelling → 25% off → Still cancelling → Let them go
+Clique em cancelar → 15% off → Continua cancelando → 25% off → Continua cancelando → Deixe ir
 ```
 
-**Rules:**
-- Maximum 2 discount offers per cancel session
-- Never exceed 30% (higher trains cancel-for-discount behavior)
-- Time-limit discounts (2-3 months, then full price resumes)
-- Track discount accepters — if they cancel again at full price, don't re-offer
+**Regras:**
+- No máximo 2 ofertas de desconto por sessão de cancelamento
+- Nunca passe de 30% (acima disso, treina o comportamento de cancelar por desconto)
+- Limite os descontos no tempo (2-3 meses, depois volta ao preço cheio)
+- Acompanhe quem aceitou desconto: se cancelar de novo ao preço cheio, não ofereça outra vez
 
-### The Pause Playbook
+### O Playbook da Pausa
 
-Pause is often better than a discount because it doesn't devalue your product.
+A pausa costuma ser melhor do que um desconto porque não desvaloriza o seu produto.
 
-**Implementation:**
+**Implementação:**
 
-| Setting | Recommendation |
+| Configuração | Recomendação |
 |---------|---------------|
-| Pause duration options | 1 month, 2 months, 3 months |
-| Default selection | 1 month (shortest) |
-| Maximum pause | 3 months (longer pauses rarely return) |
-| During pause | Keep data, remove access |
-| Reactivation | Auto-reactivate with 7-day advance email |
-| Repeat pauses | Allow 1 pause per 12-month period |
+| Opções de duração da pausa | 1 mês, 2 meses, 3 meses |
+| Seleção padrão | 1 mês (a mais curta) |
+| Pausa máxima | 3 meses (pausas mais longas raramente voltam) |
+| Durante a pausa | Manter os dados, remover o acesso |
+| Reativação | Reativar automaticamente, com e-mail 7 dias antes |
+| Pausas repetidas | Permitir 1 pausa por período de 12 meses |
 
-**Pause reactivation sequence:**
-- Day -7: "Your pause ends in 7 days. We've been busy — here's what's new."
-- Day -1: "Welcome back tomorrow! Here's what's waiting for you."
-- Day 0: "You're back! Here's a quick tour of what's new."
+**Sequência de reativação da pausa:**
+- Dia -7: "Sua pausa termina em 7 dias. Estivemos ocupados — veja as novidades."
+- Dia -1: "Bem-vindo de volta amanhã! Veja o que está esperando por você."
+- Dia 0: "Você voltou! Um tour rápido pelas novidades."
 
-### The Downgrade Path
+### O Caminho do Downgrade
 
-For multi-plan products, downgrade is the strongest save:
+Para produtos com vários planos, o downgrade é a retenção mais forte:
 
 ```
 ┌─────────────────────────────────────────┐
-│  Before you go, what about right-sizing │
-│  your plan?                             │
+│  Antes de ir, que tal ajustar o plano   │
+│  ao seu tamanho?                        │
 │                                         │
-│  Current: Pro ($49/mo)                  │
+│  Atual: Pro ($49/mês)                   │
 │                                         │
 │  ┌─────────────────────────────────┐    │
-│  │ Switch to Starter ($19/mo)      │    │
+│  │ Mudar para o Starter ($19/mês)  │    │
 │  │                                 │    │
-│  │ ✓ Keep: Projects, integrations  │    │
-│  │ ✗ Lose: Advanced analytics,     │    │
-│  │         team features           │    │
+│  │ ✓ Mantém: Projetos, integrações │    │
+│  │ ✗ Perde: Analytics avançado,    │    │
+│  │          recursos de equipe     │    │
 │  │                                 │    │
-│  │ [Switch to Starter]             │    │
+│  │ [Mudar para o Starter]          │    │
 │  └─────────────────────────────────┘    │
 │                                         │
-│  [No thanks, continue cancelling]       │
+│  [Não, obrigado, continuar cancelando]  │
 └─────────────────────────────────────────┘
 ```
 
-**Downgrade best practices:**
-- Show exactly what they keep and what they lose
-- Use checkmarks and X marks for scanability
-- Preserve their data even on the lower plan
-- If they downgrade, don't show upgrade prompts for at least 30 days
+**Boas práticas de downgrade:**
+- Mostre exatamente o que eles mantêm e o que perdem
+- Use marcas de check e X para facilitar a leitura dinâmica
+- Preserve os dados deles mesmo no plano inferior
+- Se fizerem downgrade, não mostre prompts de upgrade por pelo menos 30 dias
 
-### The Competitor Switch Handler
+### O Tratamento de Mudança para Concorrente
 
-When the cancel reason is "switching to competitor":
+Quando o motivo do cancelamento é "mudando para um concorrente":
 
-1. **Ask which competitor** (optional, don't force it)
-2. **Show a comparison** if you have one (see competitors skill)
-3. **Offer a migration credit** ("We'll match their price for 3 months")
-4. **Request a feedback call** ("15 minutes to understand what we're missing")
+1. **Pergunte qual concorrente** (opcional, não force)
+2. **Mostre uma comparação** se tiver uma (veja a skill competitors)
+3. **Ofereça um crédito de migração** ("Cobrimos o preço deles por 3 meses")
+4. **Peça uma conversa de feedback** ("15 minutos para entender o que estamos deixando a desejar")
 
-This data is gold for product and marketing teams.
+Esse dado vale ouro para os times de produto e de marketing.
 
 ---
 
-## Post-Cancel Experience
+## Experiência Pós-Cancelamento
 
-What happens after cancel matters for:
-- Win-back potential
-- Word of mouth
-- Review sentiment
+O que acontece depois do cancelamento importa para:
+- Potencial de win-back
+- Boca a boca
+- Sentimento nas avaliações
 
-### Confirmation Page
+### Página de Confirmação
 
 ```
-Your subscription has been cancelled.
+Sua assinatura foi cancelada.
 
-What happens next:
-• Your access continues until [billing period end date]
-• Your data will be preserved for 90 days
-• You can reactivate anytime from your account settings
+O que acontece agora:
+• Seu acesso continua até [data de fim do período de cobrança]
+• Seus dados serão preservados por 90 dias
+• Você pode reativar a qualquer momento nas configurações da conta
 
-[Reactivate My Account]
+[Reativar Minha Conta]
 
-We'd love to have you back. We'll keep improving based on feedback
-from customers like you.
+Adoraríamos ter você de volta. Vamos continuar melhorando com base
+no feedback de clientes como você.
 ```
 
-### Post-Cancel Sequence
+### Sequência Pós-Cancelamento
 
-| Timing | Action |
+| Timing | Ação |
 |--------|--------|
-| Immediately | Confirmation email with access end date |
-| Day 1 | (Nothing — don't be desperate) |
-| Day 7 | NPS/satisfaction survey about overall experience |
-| Day 30 | "What's new" email with recent improvements |
-| Day 60 | Address their specific cancel reason if resolved |
-| Day 90 | Final win-back with special offer |
+| Imediatamente | E-mail de confirmação com a data de fim do acesso |
+| Dia 1 | (Nada: não demonstre desespero) |
+| Dia 7 | Pesquisa de NPS/satisfação sobre a experiência geral |
+| Dia 30 | E-mail "O que há de novo" com as melhorias recentes |
+| Dia 60 | Tratar o motivo específico do cancelamento, se resolvido |
+| Dia 90 | Win-back final com oferta especial |
 
-**For detailed win-back email sequences**: See the emails skill.
+**Para sequências detalhadas de e-mail de win-back**: veja a skill emails.
 
 ---
 
-## Segmentation Rules
+## Regras de Segmentação
 
-The most effective cancel flows use segmentation to show different offers to different customers.
+Os fluxos de cancelamento mais eficazes usam segmentação para mostrar ofertas diferentes a clientes diferentes.
 
-### Segmentation Dimensions
+### Dimensões de Segmentação
 
-| Dimension | Why It Matters |
+| Dimensão | Por Que Importa |
 |-----------|---------------|
-| Plan / MRR | Higher-value customers get personal outreach |
-| Tenure | Long-term customers get more generous offers |
-| Usage level | High-usage customers get different messaging than dormant ones |
-| Billing interval | Monthly vs. annual need different approaches |
-| Previous saves | Don't re-offer the same discount to a repeat canceller |
-| Cancel reason | Drives which offer to show (core mapping) |
+| Plano / MRR | Clientes de maior valor recebem contato pessoal |
+| Tempo de casa | Clientes de longa data recebem ofertas mais generosas |
+| Nível de uso | Clientes de alto uso recebem mensagens diferentes das dos inativos |
+| Intervalo de cobrança | Mensal vs. anual exigem abordagens diferentes |
+| Retenções anteriores | Não ofereça o mesmo desconto de novo a quem cancela repetidamente |
+| Motivo do cancelamento | Define qual oferta mostrar (mapeamento central) |
 
-### Segment-Specific Flows
+### Fluxos Específicos por Segmento
 
-**New customer (< 30 days):**
-- They haven't activated. The save is onboarding, not discounts.
-- Offer: Free onboarding call, setup help, extended trial
-- Ask: "What were you hoping to accomplish?" (learn what's missing)
+**Cliente novo (< 30 dias):**
+- Ele não ativou. A retenção é onboarding, não desconto.
+- Oferta: ligação de onboarding gratuita, ajuda com a configuração, trial estendido
+- Pergunte: "O que você esperava conseguir?" (descubra o que está faltando)
 
-**Engaged customer cancelling on price:**
-- They love the product but can't justify the cost.
-- Offer: Discount, annual plan switch, downgrade
-- High save potential
+**Cliente engajado cancelando por preço:**
+- Ele adora o produto, mas não consegue justificar o custo.
+- Oferta: desconto, mudança para o plano anual, downgrade
+- Alto potencial de retenção
 
-**Dormant customer (no login 30+ days):**
-- They forgot about you. A discount won't bring them back.
-- Offer: Pause subscription, "what changed?" conversation
-- Low save potential — focus on learning why
+**Cliente inativo (sem login há 30+ dias):**
+- Ele se esqueceu de você. Um desconto não vai trazê-lo de volta.
+- Oferta: pausar a assinatura, conversa "o que mudou?"
+- Baixo potencial de retenção: foque em aprender o motivo
 
-**Power user switching to competitor:**
-- They're actively choosing something else.
-- Offer: Competitive match, feedback call, roadmap preview
-- Medium save potential — depends on reason
-
----
-
-## Implementation Checklist
-
-### Phase 1: Foundation (Week 1)
-- [ ] Add cancel flow (survey + 1 offer + confirmation)
-- [ ] Set up exit survey with 5-7 reason categories
-- [ ] Map one offer per reason (simple 1:1 mapping)
-- [ ] Track cancel reasons and save rate in analytics
-- [ ] Enable pre-dunning card expiry emails
-
-### Phase 2: Optimization (Weeks 2-4)
-- [ ] Add fallback offers (primary + secondary per reason)
-- [ ] Implement pause subscription option
-- [ ] Set up dunning email sequence (4 emails over 10 days)
-- [ ] Enable smart retries (Stripe Smart Retries or equivalent)
-- [ ] Add MRR-based routing for high-value accounts
-
-### Phase 3: Advanced (Month 2+)
-- [ ] Build health score from usage signals
-- [ ] Set up proactive intervention triggers
-- [ ] A/B test discount amounts and offer types
-- [ ] Segment flows by plan, tenure, and usage
-- [ ] Post-cancel win-back sequence (coordinate with emails skill)
-- [ ] Cohort analysis: churn by channel, plan, tenure
+**Power user mudando para um concorrente:**
+- Ele está escolhendo ativamente outra coisa.
+- Oferta: cobertura de preço do concorrente, conversa de feedback, prévia do roadmap
+- Potencial médio de retenção: depende do motivo
 
 ---
 
-## Compliance Notes
+## Checklist de Implementação
 
-### FTC Click-to-Cancel Rule (US)
-- Cancellation must be as easy as signup
-- Cannot require a phone call to cancel if signup was online
-- Cannot add excessive steps to discourage cancellation
-- Save offers are allowed but "continue cancelling" must be clear
+### Fase 1: Fundação (Semana 1)
+- [ ] Adicionar o fluxo de cancelamento (pesquisa + 1 oferta + confirmação)
+- [ ] Configurar a pesquisa de saída com 5-7 categorias de motivo
+- [ ] Mapear uma oferta por motivo (mapeamento simples 1:1)
+- [ ] Acompanhar os motivos de cancelamento e a taxa de retenção no analytics
+- [ ] Ativar os e-mails de pré-dunning de validade do cartão
 
-### GDPR / Data Retention (EU)
-- Inform users about data retention period post-cancel
-- Offer data export before account deletion
-- Honor deletion requests within 30 days
-- Don't use post-cancel data for marketing without consent
+### Fase 2: Otimização (Semanas 2-4)
+- [ ] Adicionar ofertas alternativas (principal + secundária por motivo)
+- [ ] Implementar a opção de pausar a assinatura
+- [ ] Configurar a sequência de e-mails de dunning (4 e-mails em 10 dias)
+- [ ] Ativar as retentativas inteligentes (Stripe Smart Retries ou equivalente)
+- [ ] Adicionar roteamento baseado em MRR para contas de alto valor
 
-### General Best Practices
-- Always show a clear path to complete cancellation
-- Never hide the cancel button (dark pattern)
-- Process cancellation even if save flow has errors
-- Confirm cancellation with email receipt
+### Fase 3: Avançado (Mês 2+)
+- [ ] Montar o health score a partir de sinais de uso
+- [ ] Configurar gatilhos de intervenção proativa
+- [ ] Testar A/B valores de desconto e tipos de oferta
+- [ ] Segmentar fluxos por plano, tempo de casa e uso
+- [ ] Sequência de win-back pós-cancelamento (coordenar com a skill emails)
+- [ ] Análise de coortes: churn por canal, plano e tempo de casa
+
+---
+
+## Notas de Compliance
+
+### Regra Click-to-Cancel da FTC (EUA)
+- O cancelamento deve ser tão fácil quanto o cadastro
+- Não se pode exigir uma ligação para cancelar se o cadastro foi online
+- Não se podem adicionar etapas excessivas para desencorajar o cancelamento
+- Ofertas de retenção são permitidas, mas "continuar cancelando" precisa estar claro
+
+### GDPR / Retenção de Dados (UE)
+- Informe os usuários sobre o período de retenção de dados após o cancelamento
+- Ofereça a exportação de dados antes de excluir a conta
+- Atenda aos pedidos de exclusão em até 30 dias
+- Não use dados pós-cancelamento para marketing sem consentimento
+
+### Boas Práticas Gerais
+- Sempre mostre um caminho claro para concluir o cancelamento
+- Nunca esconda o botão de cancelar (dark pattern)
+- Processe o cancelamento mesmo que o fluxo de retenção tenha erros
+- Confirme o cancelamento com um recibo por e-mail

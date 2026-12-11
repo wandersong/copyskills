@@ -1,109 +1,109 @@
-# LinkedIn B2B Playbook
+# Playbook de LinkedIn B2B
 
-Operational rules for LinkedIn Ads: bidding, audience sizing, scaling triggers, benchmarks, and format-specific tactics. LinkedIn is the precision channel — highest-quality B2B targeting at the highest cost, so the operating discipline is about not wasting that precision.
+Regras operacionais para o LinkedIn Ads: lances, dimensionamento de público, gatilhos de escala, benchmarks e táticas específicas de formato. O LinkedIn é o canal de precisão: a segmentação B2B de maior qualidade ao maior custo, então a disciplina operacional é sobre não desperdiçar essa precisão.
 
-## Contents
+## Conteúdo
 
-- Bidding progression
-- Audience sizing rules
-- Job functions vs. job titles
-- Audience splitting rules
-- Penetration-based scaling
-- Benchmarks by funnel stage
+- Progressão de lances
+- Regras de dimensionamento de público
+- Funções vs. cargos
+- Regras de divisão de público
+- Escala baseada em penetração
+- Benchmarks por etapa do funil
 - Thought leader ads (TLAs)
-- Campaign group build order
-- Format notes (document, conversation, CTV)
-- Retargeting setup (non-retroactive!)
-- Account audit shortlist
+- Ordem de montagem dos grupos de campanha
+- Notas de formato (documento, conversa, CTV)
+- Configuração de retargeting (não retroativo!)
+- Shortlist de auditoria da conta
 
-## Bidding progression
+## Progressão de lances
 
-1. **Week 1:** launch on automated bidding / maximum delivery. Don't touch it — you're buying CPC data.
-2. **Week 2+:** switch to manual CPC set **~20% below the average CPC** the automated phase produced. This reliably cuts CPC without killing delivery.
-3. **Exceptions:** small retargeting/ABM audiences stay on automated (manual underdelivers on small pools); reset to automated for a week whenever you change objective; audiences under ~10K may never spend their full budget at any bid.
+1. **Semana 1:** lance com lances automatizados / entrega máxima. Não mexa: você está comprando dados de CPC.
+2. **Semana 2+:** mude para CPC manual definido **~20% abaixo do CPC médio** que a fase automatizada produziu. Isso corta o CPC de forma confiável sem matar a entrega.
+3. **Exceções:** públicos pequenos de retargeting/ABM ficam em automatizado (o manual entrega abaixo em públicos pequenos); volte para automatizado por uma semana sempre que mudar o objetivo; públicos abaixo de ~10 mil podem nunca gastar a verba inteira, qualquer que seja o lance.
 
-Scheduling note: LinkedIn's ad day resets at UTC midnight. Professional activity peaks weekday mornings–early afternoon in the audience's timezone; dayparting there stretches limited budgets.
+Nota de agendamento: o dia de anúncios do LinkedIn reinicia à meia-noite UTC. A atividade profissional atinge o pico de manhã até o começo da tarde em dias úteis, no fuso do público; fazer dayparting nessa janela estica orçamentos limitados.
 
-## Audience sizing rules
+## Regras de dimensionamento de público
 
-- **Cold prospecting:** 50K–300K members. Minimum ~15K per cold campaign.
-- **Too-narrow failure mode:** hyper-narrow audiences spike CPMs several-fold and stall delivery entirely — budget won't spend at any bid. If it's not spending, the audience is usually too small, not the bid too low.
-- **Tiny TAM (<~30K addressable):** skip the TOF/BOF split — run one campaign that saturates the whole audience with all funnel layers.
-- **Retargeting:** audiences of roughly 1K–5K per segment (site visitors, 50%+ video viewers) are workable; below ~300 won't deliver.
+- **Prospecção fria:** 50 mil–300 mil membros. Mínimo de ~15 mil por campanha fria.
+- **Modo de falha de estreito demais:** públicos hiperestreitos multiplicam os CPMs e travam a entrega por completo: a verba não gasta, qualquer que seja o lance. Se não está gastando, o público costuma ser pequeno demais, e não o lance baixo demais.
+- **TAM minúsculo (<~30 mil endereçáveis):** pule a divisão TOF/BOF: rode uma única campanha que sature todo o público com todas as camadas do funil.
+- **Retargeting:** públicos de aproximadamente 1 mil–5 mil por segmento (visitantes do site, quem viu 50%+ do vídeo) são viáveis; abaixo de ~300 não entregam.
 
-## Job functions vs. job titles
+## Funções vs. cargos
 
-Title targeting is precise but small and expensive. **Job function + seniority** targeting typically triples the addressable audience with materially cheaper reach at similar engagement — at the cost of a weekly "negative title" exclusion pass for the first ~2 months (like negative keywords: exclude irrelevant titles as they show up in demographics).
+A segmentação por cargo é precisa, mas pequena e cara. A segmentação por **função + senioridade** costuma triplicar o público endereçável, com alcance materialmente mais barato e engajamento semelhante, ao custo de uma passada semanal de "cargos negativos" nos primeiros ~2 meses (como palavras-chave negativas: exclua cargos irrelevantes à medida que aparecem nos dados demográficos).
 
-Platform gotchas:
-- **Job-title targeting and seniority targeting are mutually exclusive** — you can't stack them. Entry-level exclusions only work under function/seniority targeting.
-- The **Business Development function includes many CEOs, CMOs, and managing directors.** Don't blanket-exclude BD if you sell to the C-suite — filter with seniority exclusions instead.
-- Leave **Audience Expansion OFF** (it quietly spends a meaningful share of budget on out-of-ICP members) and **Audience Network OFF** for B2B lead gen.
+Pegadinhas da plataforma:
+- **A segmentação por cargo e a por senioridade são mutuamente exclusivas**: não dá para empilhá-las. Exclusões de nível júnior só funcionam sob a segmentação por função/senioridade.
+- A função **Business Development inclui muitos CEOs, CMOs e diretores-gerentes.** Não exclua BD por atacado se você vende para o C-level: filtre com exclusões de senioridade.
+- Deixe a **Audience Expansion DESLIGADA** (ela gasta discretamente uma parcela relevante da verba com membros fora do ICP) e a **Audience Network DESLIGADA** para geração de leads B2B.
 
-## Audience splitting rules
+## Regras de divisão de público
 
-Split priority: **intent > persona > region/company size > seniority.**
+Prioridade de divisão: **intenção > persona > região/porte da empresa > senioridade.**
 
-- **Region:** keep the US separate (most expensive market — grouped with cheaper regions, it eats the budget). DACH needs localized ads; UK/Canada/Australia group fine; Nordics/Netherlands run fine in English. Never group an expensive market with small ones.
-- **Company size:** segment by employee count (not revenue — LinkedIn's revenue data is estimated). Start with two bands, not three. Left unsegmented, LinkedIn over-serves the extremes (small companies and very large ones) and underserves mid-market — splitting forces fair distribution.
+- **Região:** mantenha os EUA separados (o mercado mais caro: agrupado com regiões mais baratas, ele come a verba). DACH precisa de anúncios localizados; Reino Unido/Canadá/Austrália agrupam bem; países nórdicos/Holanda funcionam bem em inglês. Nunca agrupe um mercado caro com os pequenos.
+- **Porte da empresa:** segmente por número de funcionários (não por faturamento: os dados de faturamento do LinkedIn são estimados). Comece com duas faixas, não três. Sem segmentar, o LinkedIn entrega demais aos extremos (empresas pequenas e muito grandes) e de menos ao mid-market: dividir força uma distribuição justa.
 
-## Penetration-based scaling
+## Escala baseada em penetração
 
-Audience penetration (reached ÷ audience size) is the scaling trigger, not spend:
+A penetração do público (alcançados ÷ tamanho do público) é o gatilho de escala, não o gasto:
 
-- 30-day penetration **<25%** → room to raise budget on this audience.
-- **25–35%** → hold; let penetration accumulate before adding spend.
-- **~35%+** = healthy saturation → scale horizontally (new audiences), not vertically.
-- Expect diminishing returns: doubling budget grows penetration ~50–70%, not 100%.
-- One campaign at 35%+ penetration beats three campaigns at 12% each — consolidate before multiplying.
-- **Spend rising but reach flat (frequency climbing)?** Either competitors outbid you or ad quality is dragging your auction price. Strong ads → raise budget/bids; weak ads → fix creative first, more money just buys the same people again.
+- Penetração em 30 dias **<25%** → há espaço para aumentar a verba nesse público.
+- **25–35%** → segure; deixe a penetração acumular antes de acrescentar gasto.
+- **~35%+** = saturação saudável → escale horizontalmente (novos públicos), não verticalmente.
+- Espere retornos decrescentes: dobrar a verba aumenta a penetração em ~50–70%, não em 100%.
+- Uma campanha com 35%+ de penetração vale mais que três campanhas com 12% cada: consolide antes de multiplicar.
+- **Gasto subindo, mas alcance estável (frequência subindo)?** Ou os concorrentes estão superando seu lance, ou a qualidade do anúncio está puxando para baixo o preço do seu leilão. Anúncios fortes → aumente verba/lances; anúncios fracos → conserte o criativo primeiro: mais dinheiro só compra as mesmas pessoas de novo.
 
-## Benchmarks by funnel stage
+## Benchmarks por etapa do funil
 
-Practitioner-reported B2B SaaS ranges — recalibrate on your own account. **Careful:** for engagement-objective and thought-leader campaigns, LinkedIn's reported "CTR" includes social actions; judge traffic on **click-through to landing page (CTRTLP)** specifically.
+Faixas de SaaS B2B relatadas por profissionais: recalibre na sua própria conta. **Cuidado:** em campanhas de objetivo de engajamento e de thought leader, o "CTR" reportado pelo LinkedIn inclui ações sociais; julgue o tráfego pelo **clique até a landing page (CTRTLP)** especificamente.
 
-| Metric | Cold / TOF | MOF | BOF/retargeting |
+| Métrica | Frio / TOF | MOF | BOF/retargeting |
 |---|---|---|---|
-| CTRTLP | 0.30–0.55% | 0.55–0.80% | 0.80–1.30% |
-| CPM | $33–65 typical | — | — |
-| CPC | $8–22+ | — | lower |
-| Cost per lead (Lead Gen Form) | — | $50–200 | — |
-| Cost per website form fill | — | — | $200–500 |
+| CTRTLP | 0,30–0,55% | 0,55–0,80% | 0,80–1,30% |
+| CPM | US$ 33–65 típico | — | — |
+| CPC | US$ 8–22+ | — | menor |
+| Custo por lead (Lead Gen Form) | — | US$ 50–200 | — |
+| Custo por preenchimento de formulário no site | — | — | US$ 200–500 |
 
-Other useful bars: lead-gen form fill rate >8% (below = form too long, offer weak, or audience too cold); cost per SQL should stay under ~$500 (enterprise ACVs tolerate $300–500+ CPLs; SMB needs $50–150); video view rate >40%, completion 8–15% for horizontal; expect return data to lag 3–6 months.
+Outras referências úteis: taxa de preenchimento do lead-gen form >8% (abaixo disso = formulário longo demais, oferta fraca ou público frio demais); o custo por SQL deve ficar abaixo de ~US$ 500 (ACVs enterprise toleram CPLs de US$ 300–500+; SMB precisa de US$ 50–150); taxa de visualização de vídeo >40%, conclusão de 8–15% no horizontal; espere os dados de retorno com defasagem de 3–6 meses.
 
 ## Thought leader ads (TLAs)
 
-Ads promoted from a person's profile rather than the company page — currently the platform's biggest efficiency arbitrage:
+Anúncios promovidos a partir do perfil de uma pessoa, e não da página da empresa: hoje, a maior arbitragem de eficiência da plataforma:
 
-- TLAs typically deliver **~3–6× the CTR of company-page ads** at a fraction of the CPC.
-- **Non-employee/creator TLAs often outperform employee TLAs** — partnerships with niche creators are worth 30–50% of TLA budget if available.
-- **Organic-first pipeline:** posts that hit ~2–3% organic CTR are your TLA candidates — the audience already voted.
-- **The 72-hour edit:** organic reach concentrates in a post's first ~3 days. Let it run organic, then edit the post to add the CTA/product mention and promote it as a TLA — you capture organic credibility first, then convert it to demand gen.
-- Auction insight: single-image ads face the most auction competition. Document, conversation, and TLA formats often buy cheaper reach purely because fewer advertisers use them — format diversification is a *bidding* tactic, not just creative variety.
+- Os TLAs costumam entregar **~3–6× o CTR dos anúncios da página da empresa** por uma fração do CPC.
+- **TLAs de não funcionários/creators muitas vezes superam os de funcionários**: parcerias com creators de nicho valem 30–50% da verba de TLA, se disponíveis.
+- **Pipeline orgânico primeiro:** posts que chegam a ~2–3% de CTR orgânico são os seus candidatos a TLA: o público já votou.
+- **A edição de 72 horas:** o alcance orgânico se concentra nos primeiros ~3 dias de um post. Deixe-o rodar no orgânico, depois edite o post para acrescentar o CTA/menção ao produto e promova-o como TLA: você captura primeiro a credibilidade orgânica e depois a converte em demand gen.
+- Insight de leilão: anúncios de imagem única enfrentam a maior concorrência de leilão. Os formatos de documento, conversa e TLA muitas vezes compram alcance mais barato só porque menos anunciantes os usam: diversificar formatos é uma tática de *lances*, não só variedade criativa.
 
-## Campaign group build order
+## Ordem de montagem dos grupos de campanha
 
-Add groups in ROI order, funding each before the next: **1. Product value** (direct response on your core offer) → **2. Remarketing** → **3. Content** (only content that can't be consumed in-feed — it must earn the click) → **4. Social proof** (case studies, testimonials) → **5. Thought leadership** (slowest payback, add last). Group-budget optimization tends to favor cheap audiences and video — don't mix enterprise with SMB or static with video in one group.
+Adicione os grupos em ordem de ROI, financiando cada um antes do seguinte: **1. Valor do produto** (resposta direta sobre a sua oferta principal) → **2. Remarketing** → **3. Conteúdo** (apenas conteúdo que não pode ser consumido no feed: ele precisa merecer o clique) → **4. Prova social** (cases, depoimentos) → **5. Thought leadership** (payback mais lento, adicione por último). A otimização de verba por grupo tende a favorecer públicos baratos e vídeo: não misture enterprise com SMB nem estático com vídeo em um mesmo grupo.
 
-## Format notes
+## Notas de formato
 
-- **Document ads:** always 1080×1350 portrait (4:5). 5–7 slides: hook → pain → shift → solution → differentiators → CTA. The classic mistake is making the "solution" slide generic category requirements and the "differentiator" slide a rehash — slide N must add what slide N-1 couldn't. Big standalone stat slides (one number, source small) carry these.
-- **Conversation ads:** subject 2–4 words; 3–5 short lines per message; specific numbers beat vague benefit claims; lead with a soft CTA ("see how it works") over "book a demo"; route the primary CTA to a Lead Gen Form, not a scheduling link. Benchmarks: 35–50%+ open rate, 2–5% CTR.
-- **CTV:** Brand Awareness objective only, auto-bid only, ~$50/day minimum, limited geos. Completion metrics are meaningless (forced view). Only worth it above roughly $15K/month total spend — below that it cannibalizes measurable-signal budget.
+- **Anúncios de documento:** sempre 1080×1350 retrato (4:5). 5–7 slides: gancho → dor → virada → solução → diferenciais → CTA. O erro clássico é fazer do slide de "solução" requisitos genéricos da categoria e do slide de "diferencial" uma repetição: o slide N precisa acrescentar o que o slide N-1 não conseguiu. Slides grandes com uma única estatística (um número, a fonte pequena) sustentam esses anúncios.
+- **Anúncios de conversa:** assunto de 2–4 palavras; 3–5 linhas curtas por mensagem; números específicos vencem promessas vagas de benefício; abra com um CTA suave ("veja como funciona") em vez de "agende uma demo"; direcione o CTA principal para um Lead Gen Form, não para um link de agendamento. Benchmarks: 35–50%+ de taxa de abertura, 2–5% de CTR.
+- **CTV:** apenas o objetivo Brand Awareness, apenas lance automático, ~US$ 50/dia no mínimo, geografias limitadas. Métricas de conclusão não significam nada (visualização forçada). Só vale a pena acima de cerca de US$ 15 mil/mês de gasto total: abaixo disso, canibaliza a verba de sinais mensuráveis.
 
-## Retargeting setup (non-retroactive!)
+## Configuração de retargeting (não retroativo!)
 
-**LinkedIn retargeting audiences only start collecting from the moment you create them.** Create every retargeting audience you might ever want (site visitors, video viewers, ad engagers, lead-form openers, company page visitors) **before launch** — data you didn't capture is gone permanently.
+**Os públicos de retargeting do LinkedIn só começam a coletar a partir do momento em que você os cria.** Crie todos os públicos de retargeting que você possa vir a querer (visitantes do site, quem viu vídeos, quem engajou com anúncios, quem abriu formulários de lead, visitantes da página da empresa) **antes do lançamento**: os dados que você não capturou se perdem para sempre.
 
-**Sequence by behavior**, so each audience sees the next step instead of the same ad again: saw a founder or creator ad → customer proof; visited the site → the use case that matches the page they read; watched most of a video → a stronger call to action (trial, demo, or Lead Gen Form). Exclude anyone who already converted.
+**Sequencie por comportamento**, para que cada público veja o próximo passo em vez do mesmo anúncio de novo: viu um anúncio de fundador ou creator → prova de clientes; visitou o site → o caso de uso que combina com a página que leu; viu a maior parte de um vídeo → um CTA mais forte (trial, demo ou Lead Gen Form). Exclua quem já converteu.
 
-Cross-channel: tag paid-search traffic with UTMs and build LinkedIn (and Meta) retargeting audiences from it — see the [ABM playbook](abm-playbook.md) for the mechanic.
+Entre canais: marque o tráfego de busca paga com UTMs e monte públicos de retargeting do LinkedIn (e do Meta) a partir dele: veja o [playbook de ABM](abm-playbook.md) para a mecânica.
 
-## Account audit shortlist
+## Shortlist de auditoria da conta
 
-The highest-frequency findings when auditing LinkedIn accounts, in order: Audience Expansion left on · Audience Network left on · audiences too small to deliver · fewer than 4 active ads per campaign · campaigns under ~10 results/week (starved — consolidate) · stale creative (3+ months old) · no retargeting audiences created · lead quality never reconciled against CRM · brand/geo budget mixing · everything on automated bidding forever.
+Os achados de maior frequência ao auditar contas do LinkedIn, em ordem: Audience Expansion deixada ligada · Audience Network deixada ligada · públicos pequenos demais para entregar · menos de 4 anúncios ativos por campanha · campanhas com menos de ~10 resultados/semana (sem dados: consolide) · criativo defasado (3+ meses) · nenhum público de retargeting criado · qualidade dos leads nunca conciliada com o CRM · mistura de verba de marca/geografia · tudo em lance automatizado para sempre.
 
 ---
 
-*Framework lineage: adapted (re-expressed and restructured) from practitioner playbooks, notably Ivan Falco's ads-skills. Benchmarks are practitioner-reported starting points — recalibrate against your own account.*
+*Linhagem do framework: adaptado (reexpresso e reestruturado) de playbooks de profissionais, em especial o ads-skills de Ivan Falco. Os benchmarks são pontos de partida relatados por profissionais: recalibre contra a sua própria conta.*

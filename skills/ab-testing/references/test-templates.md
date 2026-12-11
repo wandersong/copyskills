@@ -1,277 +1,277 @@
-# A/B Test Templates Reference
+# Referência de Templates de Teste A/B
 
-Templates for planning, documenting, and analyzing experiments.
+Templates para planejar, documentar e analisar experimentos.
 
-## Contents
-- Test Plan Template
-- Results Documentation Template
-- Test Repository Entry Template
-- Quick Test Brief Template
-- Stakeholder Update Template
-- Experiment Prioritization Scorecard
-- Hypothesis Bank Template
+## Conteúdo
+- Template de Plano de Teste
+- Template de Documentação de Resultados
+- Template de Entrada no Repositório de Testes
+- Template de Brief Rápido de Teste
+- Template de Atualização para Stakeholders
+- Scorecard de Priorização de Experimentos
+- Template de Banco de Hipóteses
 
-## Test Plan Template
+## Template de Plano de Teste
 
 ```markdown
-# A/B Test: [Name]
+# Teste A/B: [Nome]
 
-## Overview
-- **Owner**: [Name]
-- **Test ID**: [ID in testing tool]
-- **Page/Feature**: [What's being tested]
-- **Planned dates**: [Start] - [End]
+## Visão geral
+- **Responsável**: [Nome]
+- **ID do teste**: [ID na ferramenta de testes]
+- **Página/Funcionalidade**: [O que está sendo testado]
+- **Datas planejadas**: [Início] - [Fim]
 
-## Hypothesis
+## Hipótese
 
-Because [observation/data],
-we believe [change]
-will cause [expected outcome]
-for [audience].
-We'll know this is true when [metrics].
+Porque [observação/dado],
+acreditamos que [mudança]
+causará [resultado esperado]
+para [público].
+Saberemos que isso é verdade quando [métricas].
 
-## Test Design
+## Desenho do teste
 
-| Element | Details |
-|---------|---------|
-| Test type | A/B / A/B/n / MVT |
-| Duration | X weeks |
-| Sample size | X per variant |
-| Traffic allocation | 50/50 |
-| Tool | [Tool name] |
-| Implementation | Client-side / Server-side |
+| Elemento | Detalhes |
+|----------|----------|
+| Tipo de teste | A/B / A/B/n / MVT |
+| Duração | X semanas |
+| Tamanho da amostra | X por variante |
+| Alocação de tráfego | 50/50 |
+| Ferramenta | [Nome da ferramenta] |
+| Implementação | Client-side / Server-side |
 
-## Variants
+## Variantes
 
-### Control (A)
+### Controle (A)
 [Screenshot]
-- Current experience
-- [Key details about current state]
+- Experiência atual
+- [Detalhes principais sobre o estado atual]
 
-### Variant (B)
-[Screenshot or mockup]
-- [Specific change #1]
-- [Specific change #2]
-- Rationale: [Why we think this will win]
+### Variante (B)
+[Screenshot ou mockup]
+- [Mudança específica nº 1]
+- [Mudança específica nº 2]
+- Justificativa: [Por que achamos que vai ganhar]
 
-## Metrics
+## Métricas
 
-### Primary
-- **Metric**: [metric name]
-- **Definition**: [how it's calculated]
-- **Current baseline**: [X%]
-- **Minimum detectable effect**: [X%]
+### Primária
+- **Métrica**: [nome da métrica]
+- **Definição**: [como é calculada]
+- **Baseline atual**: [X%]
+- **Efeito mínimo detectável**: [X%]
 
-### Secondary
-- [Metric 1]: [what it tells us]
-- [Metric 2]: [what it tells us]
-- [Metric 3]: [what it tells us]
+### Secundárias
+- [Métrica 1]: [o que nos diz]
+- [Métrica 2]: [o que nos diz]
+- [Métrica 3]: [o que nos diz]
 
-### Guardrails
-- [Metric that shouldn't get worse]
-- [Another safety metric]
+### Salvaguardas (guardrails)
+- [Métrica que não deve piorar]
+- [Outra métrica de segurança]
 
-## Segment Analysis Plan
+## Plano de análise por segmento
 - Mobile vs. desktop
-- New vs. returning visitors
-- Traffic source
-- [Other relevant segments]
+- Visitantes novos vs. recorrentes
+- Fonte de tráfego
+- [Outros segmentos relevantes]
 
-## Success Criteria
-- Winner: [Primary metric improves by X% with 95% confidence]
-- Loser: [Primary metric decreases significantly]
-- Inconclusive: [What we'll do if no significant result]
+## Critérios de sucesso
+- Vencedor: [A métrica primária melhora X% com 95% de confiança]
+- Perdedor: [A métrica primária cai de forma significativa]
+- Inconclusivo: [O que faremos se não houver resultado significativo]
 
-## Pre-Launch Checklist
-- [ ] Hypothesis documented and reviewed
-- [ ] Primary metric defined and trackable
-- [ ] Sample size calculated
-- [ ] Test duration estimated
-- [ ] Variants implemented correctly
-- [ ] Tracking verified in all variants
-- [ ] QA completed on all variants
-- [ ] Stakeholders informed
-- [ ] Calendar hold for analysis date
+## Checklist de pré-lançamento
+- [ ] Hipótese documentada e revisada
+- [ ] Métrica primária definida e rastreável
+- [ ] Tamanho da amostra calculado
+- [ ] Duração do teste estimada
+- [ ] Variantes implementadas corretamente
+- [ ] Rastreamento verificado em todas as variantes
+- [ ] QA concluído em todas as variantes
+- [ ] Stakeholders informados
+- [ ] Reserva na agenda para a data da análise
 ```
 
 ---
 
-## Results Documentation Template
+## Template de Documentação de Resultados
 
 ```markdown
-# A/B Test Results: [Name]
+# Resultados do Teste A/B: [Nome]
 
-## Summary
-| Element | Value |
-|---------|-------|
-| Test ID | [ID] |
-| Dates | [Start] - [End] |
-| Duration | X days |
-| Result | Winner / Loser / Inconclusive |
-| Decision | [What we're doing] |
+## Resumo
+| Elemento | Valor |
+|----------|-------|
+| ID do teste | [ID] |
+| Datas | [Início] - [Fim] |
+| Duração | X dias |
+| Resultado | Vencedor / Perdedor / Inconclusivo |
+| Decisão | [O que vamos fazer] |
 
-## Hypothesis (Reminder)
-[Copy from test plan]
+## Hipótese (lembrete)
+[Copiar do plano de teste]
 
-## Results
+## Resultados
 
-### Sample Size
-| Variant | Target | Actual | % of target |
-|---------|--------|--------|-------------|
-| Control | X | Y | Z% |
-| Variant | X | Y | Z% |
+### Tamanho da amostra
+| Variante | Meta | Real | % da meta |
+|----------|------|------|-----------|
+| Controle | X | Y | Z% |
+| Variante | X | Y | Z% |
 
-### Primary Metric: [Metric Name]
-| Variant | Value | 95% CI | vs. Control |
-|---------|-------|--------|-------------|
-| Control | X% | [X%, Y%] | — |
-| Variant | X% | [X%, Y%] | +X% |
+### Métrica primária: [Nome da métrica]
+| Variante | Valor | IC 95% | vs. Controle |
+|----------|-------|--------|--------------|
+| Controle | X% | [X%, Y%] | — |
+| Variante | X% | [X%, Y%] | +X% |
 
-**Statistical significance**: p = X.XX (95% = sig / not sig)
-**Practical significance**: [Is this lift meaningful for the business?]
+**Significância estatística**: p = X,XX (95% = sig / não sig)
+**Significância prática**: [Esse lift é relevante para o negócio?]
 
-### Secondary Metrics
+### Métricas secundárias
 
-| Metric | Control | Variant | Change | Significant? |
-|--------|---------|---------|--------|--------------|
-| [Metric 1] | X | Y | +Z% | Yes/No |
-| [Metric 2] | X | Y | +Z% | Yes/No |
+| Métrica | Controle | Variante | Variação | Significativo? |
+|---------|----------|----------|----------|----------------|
+| [Métrica 1] | X | Y | +Z% | Sim/Não |
+| [Métrica 2] | X | Y | +Z% | Sim/Não |
 
-### Guardrail Metrics
+### Métricas de salvaguarda
 
-| Metric | Control | Variant | Change | Concern? |
-|--------|---------|---------|--------|----------|
-| [Metric 1] | X | Y | +Z% | Yes/No |
+| Métrica | Controle | Variante | Variação | Preocupação? |
+|---------|----------|----------|----------|--------------|
+| [Métrica 1] | X | Y | +Z% | Sim/Não |
 
-### Segment Analysis
+### Análise por segmento
 
-**Mobile vs. Desktop**
-| Segment | Control | Variant | Lift |
-|---------|---------|---------|------|
+**Mobile vs. desktop**
+| Segmento | Controle | Variante | Lift |
+|----------|----------|----------|------|
 | Mobile | X% | Y% | +Z% |
 | Desktop | X% | Y% | +Z% |
 
-**New vs. Returning**
-| Segment | Control | Variant | Lift |
-|---------|---------|---------|------|
-| New | X% | Y% | +Z% |
-| Returning | X% | Y% | +Z% |
+**Novos vs. recorrentes**
+| Segmento | Controle | Variante | Lift |
+|----------|----------|----------|------|
+| Novos | X% | Y% | +Z% |
+| Recorrentes | X% | Y% | +Z% |
 
-## Interpretation
+## Interpretação
 
-### What happened?
-[Explanation of results in plain language]
+### O que aconteceu?
+[Explicação dos resultados em linguagem simples]
 
-### Why do we think this happened?
-[Analysis and reasoning]
+### Por que achamos que isso aconteceu?
+[Análise e raciocínio]
 
-### Caveats
-[Any limitations, external factors, or concerns]
+### Ressalvas
+[Quaisquer limitações, fatores externos ou preocupações]
 
-## Decision
+## Decisão
 
-**Winner**: [Control / Variant]
+**Vencedor**: [Controle / Variante]
 
-**Action**: [Implement variant / Keep control / Re-test]
+**Ação**: [Implementar a variante / Manter o controle / Retestar]
 
-**Timeline**: [When changes will be implemented]
+**Prazo**: [Quando as mudanças serão implementadas]
 
-## Learnings
+## Aprendizados
 
-### What we learned
-- [Key insight 1]
-- [Key insight 2]
+### O que aprendemos
+- [Insight principal 1]
+- [Insight principal 2]
 
-### What to test next
-- [Follow-up test idea 1]
-- [Follow-up test idea 2]
+### O que testar em seguida
+- [Ideia de teste de acompanhamento 1]
+- [Ideia de teste de acompanhamento 2]
 
-### Impact
-- **Projected lift**: [X% improvement in Y metric]
-- **Business impact**: [Revenue, conversions, etc.]
+### Impacto
+- **Lift projetado**: [X% de melhoria na métrica Y]
+- **Impacto no negócio**: [Receita, conversões etc.]
 ```
 
 ---
 
-## Test Repository Entry Template
+## Template de Entrada no Repositório de Testes
 
-For tracking all tests in a central location:
+Para acompanhar todos os testes em um único lugar:
 
 ```markdown
-| Test ID | Name | Page | Dates | Primary Metric | Result | Lift | Link |
-|---------|------|------|-------|----------------|--------|------|------|
-| 001 | Hero headline test | Homepage | 1/1-1/15 | CTR | Winner | +12% | [Link] |
-| 002 | Pricing table layout | Pricing | 1/10-1/31 | Plan selection | Loser | -5% | [Link] |
-| 003 | Signup form fields | Signup | 2/1-2/14 | Completion | Inconclusive | +2% | [Link] |
+| ID do teste | Nome | Página | Datas | Métrica primária | Resultado | Lift | Link |
+|-------------|------|--------|-------|------------------|-----------|------|------|
+| 001 | Teste do headline do hero | Home | 1/1-15/1 | CTR | Vencedor | +12% | [Link] |
+| 002 | Layout da tabela de preços | Preços | 10/1-31/1 | Seleção de plano | Perdedor | -5% | [Link] |
+| 003 | Campos do formulário de cadastro | Cadastro | 1/2-14/2 | Conclusão | Inconclusivo | +2% | [Link] |
 ```
 
 ---
 
-## Quick Test Brief Template
+## Template de Brief Rápido de Teste
 
-For simple tests that don't need full documentation:
+Para testes simples que não precisam de documentação completa:
 
 ```markdown
-## [Test Name]
+## [Nome do teste]
 
-**What**: [One sentence description]
-**Why**: [One sentence hypothesis]
-**Metric**: [Primary metric]
-**Duration**: [X weeks]
-**Result**: [TBD / Winner / Loser / Inconclusive]
-**Learnings**: [Key takeaway]
+**O quê**: [Descrição em uma frase]
+**Por quê**: [Hipótese em uma frase]
+**Métrica**: [Métrica primária]
+**Duração**: [X semanas]
+**Resultado**: [A definir / Vencedor / Perdedor / Inconclusivo]
+**Aprendizados**: [Principal conclusão]
 ```
 
 ---
 
-## Stakeholder Update Template
+## Template de Atualização para Stakeholders
 
 ```markdown
-## A/B Test Update: [Name]
+## Atualização do Teste A/B: [Nome]
 
-**Status**: Running / Complete
-**Days remaining**: X (or complete)
-**Current sample**: X% of target
+**Status**: Em andamento / Concluído
+**Dias restantes**: X (ou concluído)
+**Amostra atual**: X% da meta
 
-### Preliminary observations
-[What we're seeing - without making decisions yet]
+### Observações preliminares
+[O que estamos vendo, sem tomar decisões ainda]
 
-### Next steps
-[What happens next]
+### Próximos passos
+[O que acontece em seguida]
 
-### Timeline
-- [Date]: Analysis complete
-- [Date]: Decision and recommendation
-- [Date]: Implementation (if winner)
+### Cronograma
+- [Data]: análise concluída
+- [Data]: decisão e recomendação
+- [Data]: implementação (se houver vencedor)
 ```
 
 ---
 
-## Experiment Prioritization Scorecard
+## Scorecard de Priorização de Experimentos
 
-For deciding which tests to run:
+Para decidir quais testes rodar:
 
-| Factor | Weight | Test A | Test B | Test C |
-|--------|--------|--------|--------|--------|
-| Potential impact | 30% | | | |
-| Confidence in hypothesis | 25% | | | |
-| Ease of implementation | 20% | | | |
-| Risk if wrong | 15% | | | |
-| Strategic alignment | 10% | | | |
+| Fator | Peso | Teste A | Teste B | Teste C |
+|-------|------|---------|---------|---------|
+| Impacto potencial | 30% | | | |
+| Confiança na hipótese | 25% | | | |
+| Facilidade de implementação | 20% | | | |
+| Risco se estiver errado | 15% | | | |
+| Alinhamento estratégico | 10% | | | |
 | **Total** | | | | |
 
-Scoring: 1-5 (5 = best)
+Pontuação: 1-5 (5 = melhor)
 
 ---
 
-## Hypothesis Bank Template
+## Template de Banco de Hipóteses
 
-For collecting test ideas:
+Para reunir ideias de teste:
 
 ```markdown
-| ID | Page/Area | Observation | Hypothesis | Potential Impact | Status |
-|----|-----------|-------------|------------|------------------|--------|
-| H1 | Homepage | Low scroll depth | Shorter hero will increase scroll | High | Testing |
-| H2 | Pricing | Users compare plans | Comparison table will help | Medium | Backlog |
-| H3 | Signup | Drop-off at email | Social login will increase completion | Medium | Backlog |
+| ID | Página/Área | Observação | Hipótese | Impacto potencial | Status |
+|----|-------------|------------|----------|-------------------|--------|
+| H1 | Home | Baixa profundidade de rolagem | Um hero mais curto aumentará a rolagem | Alto | Testando |
+| H2 | Preços | Usuários comparam planos | Uma tabela comparativa vai ajudar | Médio | Backlog |
+| H3 | Cadastro | Abandono no e-mail | Login social aumentará a conclusão | Médio | Backlog |
 ```

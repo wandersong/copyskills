@@ -1,36 +1,36 @@
-# Review Platform Rules
+# Regras das Plataformas de Avaliações
 
-Read this reference for incentives, invitation cohorts, moderation, or reuse of platform assets. Policies can change; confirm the selected platform's current official rules before execution. A platform's permission is not a guarantee that local law, reviewer-employer rules, or the user's contract permits the same action.
+Leia esta referência para incentivos, coortes de convite, moderação ou reuso de ativos das plataformas. As políticas podem mudar; confirme as regras oficiais vigentes da plataforma escolhida antes de executar. A permissão de uma plataforma não garante que a lei local, as regras do empregador do avaliador ou o contrato do usuário permitam a mesma ação.
 
-## Collection and Incentives
+## Coleta e Incentivos
 
-| Platform | Operational rule | Official source |
+| Plataforma | Regra operacional | Fonte oficial |
 |----------|------------------|-----------------|
-| Google Maps / Business Profile | No incentives for reviews or changes/removal. Do not selectively solicit positive reviews or discourage negative ones. Invite genuine customers neutrally. | [Content policy](https://support.google.com/contributionpolicy/answer/7400114) |
-| Trustpilot | Fair, neutral invitations through supported methods, without incentives. A neutral selection system cannot filter by expected sentiment. | [Business guidelines](https://legal.trustpilot.com/for-reviewers/guidelines-for-businesses) |
-| G2 | No biased collection or positive-only eligibility; permitted nominal incentives must be disclosed to G2 and labeled. Follow the current campaign rules and cap. | [Community guidelines](https://legal.g2.com/community-guidelines) |
-| Capterra | Actual users write original reviews; no AI/third-party-authored reviews. Permitted incentive programs require disclosed terms and exclude specified relationships/roles. | [Community guidelines](https://www.capterra.com/legal/community-guidelines/) |
+| Google Maps / Perfil da Empresa | Sem incentivos por avaliações, nem por mudanças/remoção delas. Não solicite avaliações positivas de forma seletiva nem desencoraje as negativas. Convide clientes genuínos de forma neutra. | [Política de conteúdo](https://support.google.com/contributionpolicy/answer/7400114) |
+| Trustpilot | Convites justos e neutros, por métodos compatíveis, sem incentivos. Um sistema neutro de seleção não pode filtrar pelo sentimento esperado. | [Diretrizes para empresas](https://legal.trustpilot.com/for-reviewers/guidelines-for-businesses) |
+| G2 | Sem coleta enviesada nem elegibilidade apenas para avaliações positivas; incentivos simbólicos permitidos precisam ser informados à G2 e rotulados. Siga as regras e o teto vigentes da campanha. | [Diretrizes da comunidade](https://legal.g2.com/community-guidelines) |
+| Capterra | Usuários reais escrevem avaliações originais; nada de avaliações escritas por IA ou por terceiros. Programas de incentivo permitidos exigem termos divulgados e excluem relações/cargos específicos. | [Diretrizes da comunidade](https://www.capterra.com/legal/community-guidelines/) |
 
-Do not offer a universal $25–$50 gift card. For a permitted G2/Capterra campaign, verify the platform process, available budget, reviewer eligibility, disclosure language, incentive cap/terms, and fulfillment rules before drafting an offer. Platform moderation may determine whether a submission qualifies; the business must not judge eligibility by positivity. If the rules or authorization are missing, provide a non-incentivized request instead.
+Não ofereça um vale-presente universal de US$ 25–US$ 50. Para uma campanha permitida na G2/Capterra, verifique o processo da plataforma, o orçamento disponível, a elegibilidade do avaliador, o texto de divulgação, o teto/termos do incentivo e as regras de entrega antes de redigir uma oferta. A moderação da plataforma pode determinar se um envio se qualifica; a empresa não deve julgar a elegibilidade pela positividade. Se faltarem as regras ou a autorização, forneça um pedido sem incentivo.
 
-**NPS gating is different from experience-based timing.** "After the first completed project" is a defined experience milestone; "only users who rated us 9–10" selects expected positive feedback. Keep support follow-up independent of public invitation eligibility. An opt-out or genuinely ineligible reviewer can be excluded with a recorded neutral reason.
+**Filtrar por NPS (NPS gating) é diferente de um timing baseado em experiência.** "Após o primeiro projeto concluído" é um marco de experiência definido; "só usuários que nos deram nota 9–10" seleciona feedback positivo esperado. Mantenha o acompanhamento do suporte independente da elegibilidade ao convite público. Quem pediu para sair (opt-out) ou é genuinamente inelegível pode ser excluído, com um motivo neutro registrado.
 
-## Moderation
+## Moderação
 
-Report a specific documented rule breach through the platform's supported process. Bad ratings and disputed opinions are not automatically violations. G2, for example, treats positive and negative tones equally; its [reporting guidance](https://documentation.g2.com/help/docs/reporting-a-review-for-moderation) explains the moderation channel. Track pending appeals without claiming deletion is guaranteed.
+Denuncie uma violação específica e documentada de regra pelo processo compatível da plataforma. Notas ruins e opiniões contestadas não são automaticamente violações. A G2, por exemplo, trata tons positivos e negativos de forma igual; sua [orientação de denúncia](https://documentation.g2.com/help/docs/reporting-a-review-for-moderation) explica o canal de moderação. Acompanhe recursos pendentes sem alegar que a exclusão está garantida.
 
-For impersonation or sensitive-data exposure, preserve evidence in authorized private records and use the relevant platform category. Do not publish additional private information in a rebuttal. Refuse requests to fabricate reviews, recruit fake identities, or coordinate false reports; offer genuine invitations and evidence-based moderation instead.
+Em caso de falsidade de identidade ou exposição de dados sensíveis, preserve evidências em registros privados autorizados e use a categoria relevante da plataforma. Não publique informações privadas adicionais numa réplica. Recuse pedidos para fabricar avaliações, recrutar identidades falsas ou coordenar denúncias falsas; ofereça convites genuínos e uma moderação baseada em evidências.
 
-## Testimonial Reuse
+## Reuso de Depoimentos
 
-Check both permission from the customer and the platform's content/brand rights. G2 logos and trademarks require the appropriate permission; Capterra has specific attribution, disclaimer, and asset-use rules. Use approved platform assets or permissioned business-owned quotes when allowed:
+Verifique tanto a permissão do cliente quanto os direitos de conteúdo/marca da plataforma. Os logos e marcas registradas da G2 exigem a permissão adequada; a Capterra tem regras específicas de atribuição, isenção de responsabilidade e uso de ativos. Use ativos aprovados da plataforma ou citações da própria empresa, com permissão, quando permitido:
 
-- [G2 community guidelines and trademark boundaries](https://legal.g2.com/community-guidelines)
-- [Capterra content compliance policy](https://www.capterra.com/legal/content-policy/)
-- [Trustpilot business guidelines](https://legal.trustpilot.com/for-reviewers/guidelines-for-businesses)
+- [Diretrizes da comunidade da G2 e limites de marca registrada](https://legal.g2.com/community-guidelines)
+- [Política de conformidade de conteúdo da Capterra](https://www.capterra.com/legal/content-policy/)
+- [Diretrizes da Trustpilot para empresas](https://legal.trustpilot.com/for-reviewers/guidelines-for-businesses)
 
-Keep incentive/material-connection disclosures with the reused asset. Do not imply a platform endorsement or current badge without evidence and rights. Missing permission means a proposed placement stays a draft, not that the reviewer should be contacted repeatedly.
+Mantenha as divulgações de incentivo/vínculo material junto ao ativo reutilizado. Não sugira um endosso da plataforma nem um selo atual sem evidência e direitos. Permissão ausente significa que o uso proposto continua como rascunho, e não que o avaliador deva ser contatado repetidamente.
 
-## United States Review Rule
+## Regra de Avaliações nos Estados Unidos
 
-For U.S. campaigns, the FTC's [review-rule Q&A](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) explains restrictions on fake reviews and incentives conditioned expressly or implicitly on a review's sentiment. An incentive disclosure does not cure a positivity condition. Selected reviews used in business advertising become testimonials, with separate endorsement considerations. Apply the selected platform's stricter rules as well; this reference is not a legal approval for a campaign.
+Para campanhas nos EUA, o [Q&A da regra de avaliações](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) da FTC explica as restrições a avaliações falsas e a incentivos condicionados, expressa ou implicitamente, ao sentimento de uma avaliação. Divulgar o incentivo não corrige uma condição de positividade. Avaliações selecionadas usadas na publicidade da empresa viram depoimentos, com considerações próprias de endosso. Aplique também as regras mais rígidas da plataforma escolhida; esta referência não é uma aprovação jurídica de uma campanha.

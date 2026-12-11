@@ -1,62 +1,62 @@
-# Review Program Operations
+# Operação de Programas de Avaliações
 
-Use for a repeatable invitation or reputation-triage program. Start with the smallest useful cohort and the user's existing tools; avoid building a sending system for a one-off request.
+Use para um programa repetível de convites ou de triagem de reputação. Comece com a menor coorte útil e com as ferramentas que o usuário já tem; evite construir um sistema de envio para um pedido pontual.
 
-## Invitation Cohort
+## Coorte de Convite
 
-Define eligibility before looking at predicted sentiment:
+Defina a elegibilidade antes de olhar para o sentimento previsto:
 
-- Genuine experience milestone and minimum time needed to evaluate it.
-- Product/service/account boundary and region/channel authorization.
-- Deduplication key and last-invited window.
-- Opt-out, delivery failure, or documented platform ineligibility.
-- Request/reminder limits, owner, and stop condition.
+- Marco de experiência genuíno e o tempo mínimo necessário para avaliá-lo.
+- Limite de produto/serviço/conta e autorização de região/canal.
+- Chave de deduplicação e janela do último convite.
+- Opt-out, falha de entrega ou inelegibilidade documentada pela plataforma.
+- Limites de pedido/lembrete, responsável e condição de parada.
 
-For example: "customers who completed their first project in the past seven days, not previously invited in this campaign, with an authorized contact channel." Include dissatisfied customers who meet the same rule. Route their service issues separately. Do not add an NPS/CSAT cutoff to create a favorable public-review cohort.
+Por exemplo: "clientes que concluíram o primeiro projeto nos últimos sete dias, não convidados antes nesta campanha, com um canal de contato autorizado." Inclua clientes insatisfeitos que atendam à mesma regra. Encaminhe os problemas de serviço deles separadamente. Não adicione um corte de NPS/CSAT para criar uma coorte favorável de avaliações públicas.
 
-Review recipients and content before a send or workflow configuration unless those exact actions are already authorized. Use the platform's supported invitation mechanism. A read-only CLI result is not evidence of invitation permission.
+Revise destinatários e conteúdo antes de um envio ou de uma configuração de fluxo, a menos que essas ações exatas já estejam autorizadas. Use o mecanismo de convite compatível com a plataforma. O resultado de um CLI somente leitura não é evidência de permissão para convidar.
 
-## Neutral Invitation Draft
+## Rascunho de Convite Neutro
 
-> Subject: Share your experience with [Product]
+> Assunto: Conte como foi a sua experiência com o [Produto]
 >
-> You've completed [real experience milestone] with [Product]. If you'd like, please share an honest review at [verified platform/profile link]. Positive, neutral, and critical feedback all help people evaluate whether we're a fit. Thanks for your time.
+> Você concluiu [marco de experiência real] com o [Produto]. Se quiser, compartilhe uma avaliação honesta em [link verificado da plataforma/perfil]. Feedback positivo, neutro e crítico ajuda as pessoas a avaliar se somos uma boa escolha. Obrigado pelo seu tempo.
 
-Keep the invitation factual. Avoid prewritten customer claims, five-star requests, guilt, or a service remedy tied to reviewing. For an incentive permitted by the selected platform, use that platform's approved terms/disclosures; do not improvise a generic reward footer.
+Mantenha o convite factual. Evite alegações pré-escritas do cliente, pedidos de cinco estrelas, culpa ou uma solução de serviço atrelada à avaliação. Para um incentivo permitido pela plataforma escolhida, use os termos/divulgações aprovados por ela; não improvise um rodapé genérico de recompensa.
 
-A bounded reminder can repeat the same neutral request for eligible nonresponders after a stated interval. Deduplicate actual prior invitations, honor opt-outs, and stop after the agreed limit. Don't interpret lack of response as permission for more channels.
+Um lembrete limitado pode repetir o mesmo pedido neutro para quem for elegível e não respondeu, após um intervalo declarado. Deduplique os convites anteriores reais, respeite os opt-outs e pare após o limite combinado. Não interprete a falta de resposta como permissão para mais canais.
 
-## Reputation Queue
+## Fila de Reputação
 
-| Field | Purpose |
+| Campo | Finalidade |
 |-------|---------|
-| Review URL, platform, date | Source and scope |
-| Customer assertion | Exact relevant claim, separate from internal facts |
-| Evidence status | Verified, unverified, or conflicting |
-| Issue class | Service, product gap, misunderstanding, privacy/safety, suspected policy breach |
-| Owner and next step | Specific accountable follow-up |
-| Public response status | Draft, authorized, published with link, or deferred |
-| Resolution status | Open, investigated, action agreed, resolved with evidence |
+| URL, plataforma e data da avaliação | Fonte e escopo |
+| Afirmação do cliente | A alegação relevante exata, separada dos fatos internos |
+| Status da evidência | Verificada, não verificada ou conflitante |
+| Classe do problema | Serviço, lacuna de produto, mal-entendido, privacidade/segurança, suspeita de violação de política |
+| Responsável e próximo passo | Acompanhamento específico, com um responsável |
+| Status da resposta pública | Rascunho, autorizada, publicada com link ou adiada |
+| Status da resolução | Aberta, investigada, ação combinada, resolvida com evidência |
 
-Use urgency proportional to the actual allegation. Safety/security or disclosure of private information needs the responsible team's handling; a disliked opinion does not become an emergency. Record what is uncertain, and do not assert that the business has fixed an issue merely because a reply was sent.
+Use uma urgência proporcional à acusação real. Segurança ou exposição de informações privadas exigem o tratamento da equipe responsável; uma opinião de que não se gostou não vira emergência. Registre o que é incerto e não afirme que a empresa corrigiu um problema só porque uma resposta foi enviada.
 
-## Quote Permission Ledger
+## Registro de Permissão de Citações
 
-Record: source URL/date, exact quote, customer-approved attribution, consent evidence, allowed channels, permitted edits, material-connection disclosure, validity window, and withdrawal/update status. Proposed use stays unpublished when permission or platform rights are unknown. Redact private records from shared marketing briefs.
+Registre: URL/data da fonte, citação exata, atribuição aprovada pelo cliente, evidência de consentimento, canais permitidos, edições permitidas, divulgação de vínculo material, janela de validade e status de retirada/atualização. O uso proposto permanece não publicado quando a permissão ou os direitos da plataforma são desconhecidos. Oculte registros privados nos briefings de marketing compartilhados.
 
-Example reuse packet:
+Exemplo de pacote de reuso:
 
-- Quote: [exact, permissioned words]
-- Source: [URL and date]
-- Claim boundary: [what the quote supports; what it does not]
-- Rights: [specific allowed channel and approval]
-- Attribution/disclosure: [approved text]
-- Proposed placement: [page/ad/sales asset]
+- Citação: [palavras exatas, com permissão]
+- Fonte: [URL e data]
+- Limite da alegação: [o que a citação sustenta; o que não sustenta]
+- Direitos: [canal permitido específico e aprovação]
+- Atribuição/divulgação: [texto aprovado]
+- Posicionamento proposto: [página/anúncio/material de vendas]
 
-Do not manufacture a "4.7 converts better than 5.0" rule. If testing proof placement, use a defined hypothesis and the actual conversion data; ratings, source mix, sample size, and selection all affect interpretation.
+Não fabrique uma regra do tipo "4,7 converte mais que 5,0". Se for testar o posicionamento de provas, use uma hipótese definida e os dados reais de conversão; notas, mix de fontes, tamanho da amostra e seleção afetam a interpretação.
 
-## Program Dashboard
+## Dashboard do Programa
 
-Start with a private sheet or existing CRM/support workflow. Track unique eligible customers, unique invitations, delivery, published-review source/window, recurring issues, response latency, and evidence-backed resolution. Report unknowns rather than joining unrelated review growth to a campaign denominator.
+Comece com uma planilha privada ou com o fluxo de CRM/suporte existente. Acompanhe clientes elegíveis únicos, convites únicos, entrega, fonte/janela das avaliações publicadas, problemas recorrentes, latência de resposta e resolução com base em evidências. Informe os desconhecidos em vez de juntar o crescimento de avaliações sem relação ao denominador de uma campanha.
 
-An initial program proposal should fit one page: cohort, platform method and policy check, request/reminder draft, permissions, owner, review cadence, success measure, and stop condition. Use a separate sending/automation implementation only when requested and authorized.
+Uma proposta inicial de programa deve caber numa página: coorte, método da plataforma e checagem de política, rascunho de pedido/lembrete, permissões, responsável, cadência de revisão, medida de sucesso e condição de parada. Use uma implementação separada de envio/automação somente quando solicitada e autorizada.

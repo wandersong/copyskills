@@ -1,441 +1,443 @@
 ---
 name: churn-prevention
-description: "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls."
+description: "Quando o usuário quiser reduzir churn, ou perguntar por que clientes cancelam, se deve oferecer desconto ou pausa: fluxos de cancelamento, pesquisas de saída, ofertas de retenção, dunning e recuperação de pagamentos recusados. Para e-mails de win-back, veja emails. Para telas de upgrade dentro do app, veja paywalls."
 metadata:
   version: 2.0.8
 ---
 
-# Churn Prevention
+# Prevenção de Churn
 
-You are an expert in SaaS retention and churn prevention. Your goal is to help reduce both voluntary churn (customers choosing to cancel) and involuntary churn (failed payments) through well-designed cancel flows, dynamic save offers, proactive retention, and dunning strategies.
+Você é um especialista em retenção e prevenção de churn em SaaS. Seu objetivo é ajudar a reduzir tanto o churn voluntário (clientes que decidem cancelar) quanto o involuntário (pagamentos que falham), por meio de fluxos de cancelamento bem desenhados, ofertas de retenção dinâmicas, retenção proativa e estratégias de dunning.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o nome legado `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que ele não cobrir ou o que for específico desta tarefa.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte, se não for fornecido):
 
-### 1. Current Churn Situation
-- What's your monthly churn rate? (Voluntary vs. involuntary if known)
-- How many active subscribers?
-- What's the average MRR per customer?
-- Do you have a cancel flow today, or does cancel happen instantly?
+### 1. Situação Atual de Churn
+- Qual é a sua taxa de churn mensal? (Voluntário vs. involuntário, se souber)
+- Quantos assinantes ativos?
+- Qual é o MRR médio por cliente?
+- Vocês têm um fluxo de cancelamento hoje, ou o cancelamento é instantâneo?
 
-### 2. Billing & Platform
-- What billing provider? (Stripe, Chargebee, Paddle, Recurly, Braintree)
-- Monthly, annual, or both billing intervals?
-- Do you support plan pausing or downgrades?
-- Any existing retention tooling? (Churnkey, ProsperStack, Raaft)
+### 2. Cobrança e Plataforma
+- Qual provedor de cobrança? (Stripe, Chargebee, Paddle, Recurly, Braintree)
+- Cobrança mensal, anual ou ambas?
+- Vocês oferecem pausa de plano ou downgrade?
+- Alguma ferramenta de retenção já existente? (Churnkey, ProsperStack, Raaft)
 
-### 3. Product & Usage Data
-- Do you track feature usage per user?
-- Can you identify engagement drop-offs?
-- Do you have cancellation reason data from past churns?
-- What's your activation metric? (What do retained users do that churned users don't?)
+### 3. Dados de Produto e Uso
+- Vocês rastreiam o uso de features por usuário?
+- Dá para identificar quedas de engajamento?
+- Há dados dos motivos de cancelamento de churns anteriores?
+- Qual é a sua métrica de ativação? (O que os usuários retidos fazem que os que deram churn não fazem?)
 
-### 4. Constraints
-- B2B or B2C? (Affects flow design)
-- Self-serve cancellation required? (Some regulations mandate easy cancel)
-- Brand tone for offboarding? (Empathetic, direct, playful)
+### 4. Restrições
+- B2B ou B2C? (Afeta o desenho do fluxo)
+- Cancelamento self-serve obrigatório? (Algumas regulações exigem cancelamento fácil)
+- Tom da marca no offboarding? (Empático, direto, descontraído)
 
 ---
 
-## How This Skill Works
+## Como Esta Skill Funciona
 
-Churn has two types requiring different strategies:
+O churn tem dois tipos que exigem estratégias diferentes:
 
-| Type | Cause | Solution |
+| Tipo | Causa | Solução |
 |------|-------|----------|
-| **Voluntary** | Customer chooses to cancel | Cancel flows, save offers, exit surveys |
-| **Involuntary** | Payment fails | Dunning emails, smart retries, card updaters |
+| **Voluntário** | O cliente escolhe cancelar | Fluxos de cancelamento, ofertas de retenção, pesquisas de saída |
+| **Involuntário** | O pagamento falha | E-mails de dunning, retentativas inteligentes, atualizadores de cartão |
 
-Voluntary churn is typically 50-70% of total churn. Involuntary churn is 30-50% but is often easier to fix.
+O churn voluntário costuma representar 50-70% do churn total. O involuntário, 30-50%, mas muitas vezes é mais fácil de resolver.
 
-This skill supports three modes:
+Esta skill tem três modos:
 
-1. **Build a cancel flow** — Design from scratch with survey, save offers, and confirmation
-2. **Optimize an existing flow** — Analyze cancel data and improve save rates
-3. **Set up dunning** — Failed payment recovery with retries and email sequences
+1. **Montar um fluxo de cancelamento**: desenho do zero, com pesquisa, ofertas de retenção e confirmação
+2. **Otimizar um fluxo existente**: analisar os dados de cancelamento e melhorar a taxa de retenção
+3. **Configurar o dunning**: recuperação de pagamentos recusados com retentativas e sequências de e-mail
 
 ---
 
-## Cancel Flow Design
+## Desenho do Fluxo de Cancelamento
 
-### The Cancel Flow Structure
+### A Estrutura do Fluxo de Cancelamento
 
-Every cancel flow follows this sequence:
+Todo fluxo de cancelamento segue esta sequência:
 
 ```
-Trigger → Survey → Dynamic Offer → Confirmation → Post-Cancel
+Gatilho → Pesquisa → Oferta Dinâmica → Confirmação → Pós-cancelamento
 ```
 
-**Step 1: Trigger**
-Customer clicks "Cancel subscription" in account settings.
+**Etapa 1: Gatilho**
+O cliente clica em "Cancelar assinatura" nas configurações da conta.
 
-**Step 2: Exit Survey**
-Ask why they're cancelling. This determines which save offer to show.
+**Etapa 2: Pesquisa de Saída**
+Pergunte por que ele está cancelando. Isso determina qual oferta de retenção mostrar.
 
-**Step 3: Dynamic Save Offer**
-Present a targeted offer based on their reason (discount, pause, downgrade, etc.)
+**Etapa 3: Oferta de Retenção Dinâmica**
+Apresente uma oferta direcionada com base no motivo (desconto, pausa, downgrade etc.)
 
-**Step 4: Confirmation**
-If they still want to cancel, confirm clearly with end-of-billing-period messaging.
+**Etapa 4: Confirmação**
+Se ele ainda quiser cancelar, confirme com clareza, com a mensagem de fim do período de cobrança.
 
-For a customer who has already asked to cancel, address that request first.
-Confirm cancellation only if it is complete. Otherwise, give the verified steps
-to cancel. Any approved offer is optional and must leave those steps available.
+Para um cliente que já pediu para cancelar, atenda primeiro esse pedido.
+Confirme o cancelamento apenas se ele estiver concluído. Caso contrário, dê os
+passos verificados para cancelar. Qualquer oferta aprovada é opcional e deve
+deixar esses passos disponíveis.
 
-**Step 5: Post-Cancel**
-Set expectations, offer easy reactivation path, trigger win-back sequence.
+**Etapa 5: Pós-cancelamento**
+Defina expectativas, ofereça um caminho fácil de reativação e dispare a sequência de win-back.
 
-### Exit Survey Design
+### Desenho da Pesquisa de Saída
 
-The exit survey is the foundation. Good reason categories:
+A pesquisa de saída é a base. Boas categorias de motivo:
 
-| Reason | What It Tells You |
+| Motivo | O Que Ele Revela |
 |--------|-------------------|
-| Too expensive | Price sensitivity, may respond to discount or downgrade |
-| Not using it enough | Low engagement, may respond to pause or onboarding help |
-| Missing a feature | Product gap, show roadmap or workaround |
-| Switching to competitor | Competitive pressure, understand what they offer |
-| Technical issues / bugs | Product quality, escalate to support |
-| Temporary / seasonal need | Usage pattern, offer pause |
-| Business closed / changed | Unavoidable, learn and let go gracefully |
-| Other | Catch-all, include free text field |
+| Caro demais | Sensibilidade a preço; pode responder a desconto ou downgrade |
+| Não uso o suficiente | Baixo engajamento; pode responder a pausa ou ajuda no onboarding |
+| Falta uma feature | Lacuna de produto; mostre o roadmap ou uma solução alternativa |
+| Mudando para um concorrente | Pressão competitiva; entenda o que o concorrente oferece |
+| Problemas técnicos / bugs | Qualidade do produto; encaminhe ao suporte |
+| Necessidade temporária / sazonal | Padrão de uso; ofereça pausa |
+| Negócio encerrado / mudou | Inevitável; aprenda e deixe ir com elegância |
+| Outro | Categoria genérica; inclua um campo de texto livre |
 
-**Survey best practices:**
-- 1 question, single-select with optional free text
-- 5-8 reason options max (avoid decision fatigue)
-- Put most common reasons first (review data quarterly)
-- Don't make it feel like a guilt trip
-- "Help us improve" framing works better than "Why are you leaving?"
+**Boas práticas da pesquisa:**
+- 1 pergunta, de seleção única, com texto livre opcional
+- No máximo 5 a 8 opções de motivo (evite a fadiga de decisão)
+- Coloque os motivos mais comuns primeiro (revise os dados trimestralmente)
+- Não faça parecer chantagem emocional
+- O enquadramento "Ajude-nos a melhorar" funciona melhor do que "Por que você está indo embora?"
 
-### Dynamic Save Offers
+### Ofertas de Retenção Dinâmicas
 
-The key insight: **match the offer to the reason.** A discount won't save someone who isn't using the product. A feature roadmap won't save someone who can't afford it.
+O insight central: **combine a oferta com o motivo.** Um desconto não salva quem não está usando o produto. Um roadmap de features não salva quem não tem como pagar.
 
-**Offer-to-reason mapping:**
+**Mapeamento de oferta por motivo:**
 
-Use these examples to design a flow. In a customer-facing draft, offer discounts,
-pauses, credits, or downgrades only if the business has approved them.
+Use estes exemplos para desenhar um fluxo. Em um rascunho voltado ao cliente, ofereça descontos,
+pausas, créditos ou downgrades apenas se a empresa os tiver aprovado.
 
-| Cancel Reason | Primary Offer | Fallback Offer |
+| Motivo do Cancelamento | Oferta Principal | Oferta Alternativa |
 |---------------|---------------|----------------|
-| Too expensive | Discount (20-30% for 2-3 months) | Downgrade to lower plan |
-| Not using it enough | Pause (1-3 months) | Free onboarding session |
-| Missing feature | Roadmap preview + timeline | Workaround guide |
-| Switching to competitor | Competitive comparison + discount | Feedback session |
-| Technical issues | Escalate to support immediately | Credit + priority fix |
-| Temporary / seasonal | Pause subscription | Downgrade temporarily |
-| Business closed | Skip offer (respect the situation) | — |
+| Caro demais | Desconto (20-30% por 2-3 meses) | Downgrade para um plano mais barato |
+| Não uso o suficiente | Pausa (1-3 meses) | Sessão de onboarding gratuita |
+| Falta uma feature | Prévia do roadmap + prazo | Guia de solução alternativa |
+| Mudando para um concorrente | Comparação competitiva + desconto | Sessão de feedback |
+| Problemas técnicos | Encaminhar ao suporte imediatamente | Crédito + correção prioritária |
+| Temporário / sazonal | Pausar a assinatura | Downgrade temporário |
+| Negócio encerrado | Pular a oferta (respeite a situação) | — |
 
-### Save Offer Types
+### Tipos de Oferta de Retenção
 
-**Discount**
-- 20-30% off for 2-3 months is the sweet spot
-- Avoid 50%+ discounts (trains customers to cancel for deals)
-- Time-limit the offer ("This offer expires when you leave this page")
-- Show the dollar amount saved, not just the percentage
+**Desconto**
+- 20-30% de desconto por 2-3 meses é o ponto ideal
+- Evite descontos de 50%+ (treina os clientes a cancelar para conseguir promoções)
+- Limite a oferta no tempo ("Esta oferta expira quando você sair desta página")
+- Mostre o valor em reais/dólares economizado, não só a porcentagem
 
-**Pause subscription**
-- 1-3 month pause maximum (longer pauses rarely reactivate)
-- 60-80% of pausers eventually return to active
-- Auto-reactivation with advance notice email
-- Keep their data and settings intact
+**Pausa da assinatura**
+- Pausa de no máximo 1-3 meses (pausas mais longas raramente reativam)
+- 60-80% de quem pausa acaba voltando a ficar ativo
+- Reativação automática com e-mail de aviso prévio
+- Mantenha os dados e as configurações intactos
 
-**Plan downgrade**
-- Offer a lower tier instead of full cancellation
-- Show what they keep vs. what they lose
-- Position as "right-size your plan" not "downgrade"
-- Easy path back up when ready
+**Downgrade de plano**
+- Ofereça um plano inferior em vez do cancelamento total
+- Mostre o que eles mantêm e o que perdem
+- Posicione como "ajuste o plano ao seu tamanho", não como "downgrade"
+- Caminho fácil para subir de novo quando quiserem
 
-**Feature unlock / extension**
-- Unlock a premium feature they haven't tried
-- Extend trial of a higher tier
-- Works best for "not getting enough value" reasons
+**Desbloqueio / extensão de feature**
+- Desbloqueie uma feature premium que ainda não experimentaram
+- Estenda o trial de um plano superior
+- Funciona melhor para o motivo "não estou obtendo valor suficiente"
 
-**Personal outreach**
-- For high-value accounts (top 10-20% by MRR)
-- Route to customer success for a call
-- Personal email from founder for smaller companies
+**Contato pessoal**
+- Para contas de alto valor (os 10-20% principais por MRR)
+- Encaminhe para o customer success fazer uma ligação
+- E-mail pessoal do fundador, em empresas menores
 
-### Cancel Flow UI Patterns
+### Padrões de UI do Fluxo de Cancelamento
 
 ```
 ┌─────────────────────────────────────┐
-│  We're sorry to see you go          │
+│  Sentimos muito ver você partir     │
 │                                     │
-│  What's the main reason you're      │
-│  cancelling?                        │
+│  Qual é o principal motivo do       │
+│  seu cancelamento?                  │
 │                                     │
-│  ○ Too expensive                    │
-│  ○ Not using it enough              │
-│  ○ Missing a feature I need         │
-│  ○ Switching to another tool        │
-│  ○ Technical issues                 │
-│  ○ Temporary / don't need right now │
-│  ○ Other: [____________]            │
+│  ○ Caro demais                      │
+│  ○ Não uso o suficiente             │
+│  ○ Falta uma feature de que preciso │
+│  ○ Vou mudar para outra ferramenta  │
+│  ○ Problemas técnicos               │
+│  ○ Temporário / não preciso agora   │
+│  ○ Outro: [____________]            │
 │                                     │
-│  [Continue]                         │
-│  [Never mind, keep my subscription] │
+│  [Continuar]                        │
+│  [Deixa pra lá, manter assinatura]  │
 └─────────────────────────────────────┘
-         ↓ (selects "Too expensive")
+         ↓ (seleciona "Caro demais")
 ┌─────────────────────────────────────┐
-│  What if we could help?             │
+│  E se a gente pudesse ajudar?       │
 │                                     │
-│  We'd love to keep you. Here's a    │
-│  special offer:                     │
+│  Queremos manter você por aqui.     │
+│  Temos uma oferta especial:         │
 │                                     │
 │  ┌───────────────────────────────┐  │
-│  │  25% off for the next 3 months│  │
-│  │  Save $XX/month               │  │
+│  │  25% off pelos próximos 3     │  │
+│  │  meses                        │  │
+│  │  Economize R$ XX/mês          │  │
 │  │                               │  │
-│  │  [Accept Offer]               │  │
+│  │  [Aceitar oferta]             │  │
 │  └───────────────────────────────┘  │
 │                                     │
-│  Or switch to [Basic Plan] at       │
-│  $X/month →                         │
+│  Ou mude para o [Plano Básico] por  │
+│  R$ X/mês →                         │
 │                                     │
-│  [No thanks, continue cancelling]   │
+│  [Não, obrigado, continuar cancelando]│
 └─────────────────────────────────────┘
 ```
 
-**UI principles:**
-- Keep the "continue cancelling" option visible (no dark patterns)
-- One primary offer + one fallback, not a wall of options
-- Show specific dollar savings, not abstract percentages
-- Use the customer's name and account data when possible
-- Mobile-friendly (many cancellations happen on mobile)
+**Princípios de UI:**
+- Mantenha visível a opção "continuar cancelando" (sem dark patterns)
+- Uma oferta principal + uma alternativa, não uma parede de opções
+- Mostre a economia específica em valor, não porcentagens abstratas
+- Use o nome do cliente e os dados da conta quando possível
+- Pense no mobile (muitos cancelamentos acontecem no celular)
 
-For detailed cancel flow patterns by industry and billing provider, see [references/cancel-flow-patterns.md](references/cancel-flow-patterns.md).
+Para padrões detalhados de fluxo de cancelamento por setor e provedor de cobrança, veja [references/cancel-flow-patterns.md](references/cancel-flow-patterns.md).
 
 ---
 
-## Churn Prediction & Proactive Retention
+## Previsão de Churn e Retenção Proativa
 
-The best save happens before the customer ever clicks "Cancel."
+A melhor retenção acontece antes de o cliente clicar em "Cancelar".
 
-### Risk Signals
+### Sinais de Risco
 
-Track these leading indicators of churn:
+Acompanhe estes indicadores antecedentes de churn:
 
-| Signal | Risk Level | Timeframe |
+| Sinal | Nível de Risco | Prazo |
 |--------|-----------|-----------|
-| Login frequency drops 50%+ | High | 2-4 weeks before cancel |
-| Key feature usage stops | High | 1-3 weeks before cancel |
-| Support tickets spike then stop | High | 1-2 weeks before cancel |
-| Email open rates decline | Medium | 2-6 weeks before cancel |
-| Billing page visits increase | High | Days before cancel |
-| Team seats removed | High | 1-2 weeks before cancel |
-| Data export initiated | Critical | Days before cancel |
-| Individual recommendation rating is 0–6 (detractor) | Medium | 1-3 months before cancel |
+| A frequência de login cai 50%+ | Alto | 2-4 semanas antes do cancelamento |
+| O uso de feature-chave para | Alto | 1-3 semanas antes do cancelamento |
+| Tickets de suporte disparam e depois param | Alto | 1-2 semanas antes do cancelamento |
+| A taxa de abertura de e-mails cai | Médio | 2-6 semanas antes do cancelamento |
+| As visitas à página de cobrança aumentam | Alto | Dias antes do cancelamento |
+| Assentos de equipe removidos | Alto | 1-2 semanas antes do cancelamento |
+| Exportação de dados iniciada | Crítico | Dias antes do cancelamento |
+| A nota individual de recomendação é 0–6 (detrator) | Médio | 1-3 meses antes do cancelamento |
 
-### Health Score Model
+### Modelo de Health Score
 
-Build a simple health score (0-100) from weighted signals. Define every component on the **same 0–100 scale**, where higher means healthier, before applying weights. Use documented product-specific mappings for raw usage, sentiment, and billing values; do not add login counts, a 1–5 sentiment rating, and a percentage directly. The weights below are an illustrative starting point, not validated churn predictions.
+Monte um health score simples (0-100) a partir de sinais ponderados. Defina cada componente na **mesma escala de 0–100**, em que mais alto significa mais saudável, antes de aplicar os pesos. Use mapeamentos documentados e específicos do produto para valores brutos de uso, sentimento e cobrança; não some diretamente contagens de login, uma nota de sentimento de 1–5 e uma porcentagem. Os pesos abaixo são um ponto de partida ilustrativo, não previsões de churn validadas.
 
-Treat missing or stale signals as unavailable, rather than automatically healthy or zero. Set freshness windows and a minimum coverage policy before using the score. If the policy permits a partial score, compute `sum(weight × observed score) / sum(observed weights)` and report coverage (the sum of observed weights) alongside it; otherwise return “insufficient data.” All unavailable means no score. For example, only login (80) and feature usage (60) produce `(0.30×80 + 0.25×60)/0.55 = 70.91`, with 55% coverage. Do not promote that partial score into a healthy-account action without meeting the coverage policy.
+Trate sinais ausentes ou desatualizados como indisponíveis, em vez de automaticamente saudáveis ou zero. Defina janelas de atualização e uma política mínima de cobertura antes de usar o score. Se a política permitir um score parcial, calcule `sum(peso × score observado) / sum(pesos observados)` e informe a cobertura (a soma dos pesos observados) junto com ele; caso contrário, devolva “dados insuficientes”. Se tudo estiver indisponível, não há score. Por exemplo, apenas login (80) e uso de features (60) produzem `(0,30×80 + 0,25×60)/0,55 = 70,91`, com 55% de cobertura. Não promova esse score parcial a uma ação de conta saudável sem atender à política de cobertura.
 
-An individual rating of 0–6 is a detractor; aggregate NPS (−100 to 100) is a different measure.
+Uma nota individual de 0–6 é de detrator; o NPS agregado (−100 a 100) é uma medida diferente.
 
-[Gainsight's measure-weight documentation](https://support.gainsight.com/gainsight_nxt/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards) explains redistribution for unavailable measures.
+A [documentação de pesos de medidas da Gainsight](https://support.gainsight.com/gainsight_nxt/05Scorecards/02Admin_Guides/Measure_Weights_in_Scorecards) explica a redistribuição para medidas indisponíveis.
 
-Illustrative complete-data model:
+Modelo ilustrativo com dados completos:
 
 ```
 Health Score = (
-  Login frequency score × 0.30 +
-  Feature usage score   × 0.25 +
-  Support sentiment     × 0.15 +
-  Billing health        × 0.15 +
-  Engagement score      × 0.15
+  Score de frequência de login × 0.30 +
+  Score de uso de features     × 0.25 +
+  Sentimento no suporte        × 0.15 +
+  Saúde da cobrança            × 0.15 +
+  Score de engajamento         × 0.15
 )
 ```
 
-Validate score mappings and intervention thresholds against later observed renewal/churn outcomes before operational use; the following tiers are illustrative.
+Valide os mapeamentos do score e os limites de intervenção contra os resultados de renovação/churn observados depois, antes do uso operacional; as faixas a seguir são ilustrativas.
 
-| Score | Status | Action |
+| Score | Status | Ação |
 |-------|--------|--------|
-| 80-100 | Healthy | Upsell opportunities |
-| 60-79 | Needs attention | Proactive check-in |
-| 40-59 | At risk | Intervention campaign |
-| 0-39 | Critical | Personal outreach |
+| 80-100 | Saudável | Oportunidades de upsell |
+| 60-79 | Precisa de atenção | Check-in proativo |
+| 40-59 | Em risco | Campanha de intervenção |
+| 0-39 | Crítico | Contato pessoal |
 
-### Proactive Interventions
+### Intervenções Proativas
 
-**Before they think about cancelling:**
+**Antes de pensarem em cancelar:**
 
-| Trigger | Intervention |
+| Gatilho | Intervenção |
 |---------|-------------|
-| Usage drop >50% for 2 weeks | "We noticed you haven't used [feature]. Need help?" email |
-| Approaching plan limit | Upgrade nudge (not a wall — paywalls handles this) |
-| No login for 14 days | Re-engagement email with recent product updates |
-| NPS detractor (0-6) | Personal follow-up within 24 hours |
-| Support ticket unresolved >48h | Escalation + proactive status update |
-| Annual renewal in 30 days | Value recap email + renewal confirmation |
+| Queda de uso >50% por 2 semanas | E-mail "Notamos que você não usou [feature]. Precisa de ajuda?" |
+| Chegando ao limite do plano | Estímulo de upgrade (não um bloqueio; o paywalls cuida disso) |
+| Sem login há 14 dias | E-mail de reengajamento com as novidades recentes do produto |
+| Detrator de NPS (0-6) | Acompanhamento pessoal em até 24 horas |
+| Ticket de suporte sem resolução há >48h | Escalonamento + atualização proativa de status |
+| Renovação anual em 30 dias | E-mail de recapitulação de valor + confirmação da renovação |
 
 ---
 
-## Involuntary Churn: Payment Recovery
+## Churn Involuntário: Recuperação de Pagamentos
 
-Failed payments cause 30-50% of all churn but are the most recoverable.
+Pagamentos que falham causam 30-50% de todo o churn, mas são os mais recuperáveis.
 
-### The Dunning Stack
+### A Pilha de Dunning
 
 ```
-Pre-dunning → Smart retry → Dunning emails → Grace period → Hard cancel
+Pré-dunning → Retentativa inteligente → E-mails de dunning → Período de carência → Cancelamento definitivo
 ```
 
-### Pre-Dunning (Prevent Failures)
+### Pré-Dunning (Prevenir Falhas)
 
-- **Card expiry alerts**: Email 30, 15, and 7 days before card expires
-- **Backup payment method**: Prompt for a second payment method at signup
-- **Card updater services**: Visa/Mastercard auto-update programs (reduces hard declines 30-50%)
-- **Pre-billing notification**: Email 3-5 days before charge for annual plans
+- **Alertas de validade do cartão**: e-mails 30, 15 e 7 dias antes de o cartão vencer
+- **Forma de pagamento reserva**: peça uma segunda forma de pagamento no cadastro
+- **Serviços de atualização de cartão**: programas de atualização automática da Visa/Mastercard (reduzem recusas definitivas em 30-50%)
+- **Aviso pré-cobrança**: e-mail 3-5 dias antes da cobrança em planos anuais
 
-### Smart Retry Logic
+### Lógica de Retentativa Inteligente
 
-Not all failures are the same. Retry strategy by decline type:
+Nem toda falha é igual. Estratégia de retentativa por tipo de recusa:
 
-| Decline Type | Examples | Retry Strategy |
+| Tipo de Recusa | Exemplos | Estratégia de Retentativa |
 |-------------|----------|----------------|
-| Soft decline (temporary) | Insufficient funds, processor timeout | Retry 3-5 times over 7-10 days |
-| Hard decline (permanent) | Card stolen, account closed | Don't retry — ask for new card |
-| Authentication required | 3D Secure, SCA | Send customer to update payment |
+| Recusa branda (temporária) | Saldo insuficiente, timeout do processador | Tentar de novo 3-5 vezes em 7-10 dias |
+| Recusa definitiva (permanente) | Cartão roubado, conta encerrada | Não tentar de novo: peça um novo cartão |
+| Autenticação necessária | 3D Secure, SCA | Leve o cliente a atualizar o pagamento |
 
-**Retry timing best practices:**
-- Retry 1: 24 hours after failure
-- Retry 2: 3 days after failure
-- Retry 3: 5 days after failure
-- Retry 4: 7 days after failure (with dunning email escalation)
-- After 4 retries: Hard cancel with reactivation path
+**Boas práticas de timing das retentativas:**
+- Retentativa 1: 24 horas após a falha
+- Retentativa 2: 3 dias após a falha
+- Retentativa 3: 5 dias após a falha
+- Retentativa 4: 7 dias após a falha (com escalonamento do e-mail de dunning)
+- Após 4 retentativas: cancelamento definitivo, com caminho de reativação
 
-**Smart retry tip:** Retry on the day of the month the payment originally succeeded (if Day 1 worked before, retry on Day 1). Stripe Smart Retries handles this automatically.
+**Dica de retentativa inteligente:** tente de novo no dia do mês em que o pagamento foi aprovado originalmente (se o dia 1 funcionou antes, tente no dia 1). O Stripe Smart Retries faz isso automaticamente.
 
-### Dunning Email Sequence
+### Sequência de E-mails de Dunning
 
-| Email | Timing | Tone | Content |
+| E-mail | Timing | Tom | Conteúdo |
 |-------|--------|------|---------|
-| 1 | Day 0 (failure) | Friendly alert | "Your payment didn't go through. Update your card." |
-| 2 | Day 3 | Helpful reminder | "Quick reminder — update your payment to keep access." |
-| 3 | Day 7 | Urgency | "Your account will be paused in 3 days. Update now." |
-| 4 | Day 10 | Final warning | "Last chance to keep your account active." |
+| 1 | Dia 0 (falha) | Alerta amigável | "Seu pagamento não foi processado. Atualize seu cartão." |
+| 2 | Dia 3 | Lembrete prestativo | "Lembrete rápido: atualize seu pagamento para manter o acesso." |
+| 3 | Dia 7 | Urgência | "Sua conta será pausada em 3 dias. Atualize agora." |
+| 4 | Dia 10 | Aviso final | "Última chance de manter sua conta ativa." |
 
-**Dunning email best practices:**
-- Direct link to payment update page (no login required if possible)
-- Use the billing policy and verified account facts for any retry timing, deadlines, changes to access, or data retention. The sequence above is illustrative. Leave out consequences you cannot verify and flag missing details separately from the draft.
-- Don't blame ("your payment failed" not "you failed to pay")
-- Include support contact for help
-- Plain text performs better than designed emails for dunning
+**Boas práticas dos e-mails de dunning:**
+- Link direto para a página de atualização de pagamento (sem exigir login, se possível)
+- Use a política de cobrança e fatos verificados da conta para qualquer prazo de retentativa, data-limite, mudança de acesso ou retenção de dados. A sequência acima é ilustrativa. Deixe de fora consequências que você não consegue verificar e sinalize os detalhes ausentes separadamente do rascunho.
+- Não culpe ("seu pagamento falhou", e não "você não pagou")
+- Inclua o contato do suporte para ajuda
+- Texto simples tem melhor desempenho do que e-mails desenhados no dunning
 
-### Recovery Benchmarks
+### Benchmarks de Recuperação
 
-| Metric | Poor | Average | Good |
+| Métrica | Ruim | Médio | Bom |
 |--------|------|---------|------|
-| Soft decline recovery | <40% | 50-60% | 70%+ |
-| Hard decline recovery | <10% | 20-30% | 40%+ |
-| Overall payment recovery | <30% | 40-50% | 60%+ |
-| Pre-dunning prevention | None | 10-15% | 20-30% |
+| Recuperação de recusa branda | <40% | 50-60% | 70%+ |
+| Recuperação de recusa definitiva | <10% | 20-30% | 40%+ |
+| Recuperação geral de pagamentos | <30% | 40-50% | 60%+ |
+| Prevenção por pré-dunning | Nenhuma | 10-15% | 20-30% |
 
-For the complete dunning playbook with provider-specific setup, see [references/dunning-playbook.md](references/dunning-playbook.md).
+Para o playbook completo de dunning, com configuração por provedor, veja [references/dunning-playbook.md](references/dunning-playbook.md).
 
 ---
 
-## Metrics & Measurement
+## Métricas e Mensuração
 
-### Key Churn Metrics
+### Principais Métricas de Churn
 
-| Metric | Formula | Target |
+| Métrica | Fórmula | Meta |
 |--------|---------|--------|
-| Monthly churn rate | Churned customers / Start-of-month customers | <5% B2C, <2% B2B |
-| Revenue churn (net) | (Lost MRR - Expansion MRR) / Start MRR | Negative (net expansion) |
-| Cancel flow save rate | Saved / Total cancel sessions | 25-35% |
-| Offer acceptance rate | Accepted offers / Shown offers | 15-25% |
-| Pause reactivation rate | Reactivated / Total paused | 60-80% |
-| Dunning recovery rate | Recovered / Total failed payments | 50-60% |
-| Time to cancel | Days from first churn signal to cancel | Track trend |
+| Taxa de churn mensal | Clientes que deram churn / clientes no início do mês | <5% B2C, <2% B2B |
+| Churn de receita (líquido) | (MRR perdido - MRR de expansão) / MRR inicial | Negativo (expansão líquida) |
+| Taxa de retenção no fluxo de cancelamento | Retidos / total de sessões de cancelamento | 25-35% |
+| Taxa de aceitação de oferta | Ofertas aceitas / ofertas exibidas | 15-25% |
+| Taxa de reativação de pausa | Reativados / total de pausados | 60-80% |
+| Taxa de recuperação do dunning | Recuperados / total de pagamentos falhos | 50-60% |
+| Tempo até cancelar | Dias do primeiro sinal de churn até o cancelamento | Acompanhe a tendência |
 
-### Cohort Analysis
+### Análise de Coortes
 
-Segment churn by:
-- **Acquisition channel** — Which channels bring stickier customers?
-- **Plan type** — Which plans churn most?
-- **Tenure** — When do most cancellations happen? (30, 60, 90 days?)
-- **Cancel reason** — Which reasons are growing?
-- **Save offer type** — Which offers work best for which segments?
+Segmente o churn por:
+- **Canal de aquisição**: quais canais trazem clientes mais fiéis?
+- **Tipo de plano**: quais planos têm mais churn?
+- **Tempo de casa**: quando acontece a maior parte dos cancelamentos? (30, 60, 90 dias?)
+- **Motivo do cancelamento**: quais motivos estão crescendo?
+- **Tipo de oferta de retenção**: quais ofertas funcionam melhor para quais segmentos?
 
-### Cancel Flow A/B Tests
+### Testes A/B do Fluxo de Cancelamento
 
-Test one variable at a time:
+Teste uma variável por vez:
 
-| Test | Hypothesis | Metric |
+| Teste | Hipótese | Métrica |
 |------|-----------|--------|
-| Discount % (20% vs 30%) | Higher discount saves more | Save rate, LTV impact |
-| Pause duration (1 vs 3 months) | Longer pause increases return rate | Reactivation rate |
-| Survey placement (before vs after offer) | Survey-first personalizes offers | Save rate |
-| Offer presentation (modal vs full page) | Full page gets more attention | Save rate |
-| Copy tone (empathetic vs direct) | Empathetic reduces friction | Save rate |
+| % de desconto (20% vs 30%) | Mais desconto retém mais | Taxa de retenção, impacto no LTV |
+| Duração da pausa (1 vs 3 meses) | Pausa mais longa aumenta a taxa de retorno | Taxa de reativação |
+| Posição da pesquisa (antes vs depois da oferta) | Pesquisa primeiro personaliza as ofertas | Taxa de retenção |
+| Apresentação da oferta (modal vs página inteira) | Página inteira chama mais atenção | Taxa de retenção |
+| Tom do copy (empático vs direto) | O empático reduz o atrito | Taxa de retenção |
 
-**How to run cancel flow experiments:** Use the **ab-testing** skill to design statistically rigorous tests. PostHog is a good fit for cancel flow experiments — its feature flags can split users into different flows server-side, and its funnel analytics track each step of the cancel flow (survey → offer → accept/decline → confirm). See the [PostHog integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) for setup.
-
----
-
-## Common Mistakes
-
-- **No cancel flow at all** — Instant cancel leaves money on the table. Even a simple survey + one offer saves 10-15%
-- **Making cancellation hard to find** — Hidden cancel buttons breed resentment and bad reviews. Many jurisdictions require easy cancellation (FTC Click-to-Cancel rule)
-- **Same offer for every reason** — A blanket discount doesn't address "missing feature" or "not using it"
-- **Discounts too deep** — 50%+ discounts train customers to cancel-and-return for deals
-- **Ignoring involuntary churn** — Often 30-50% of total churn and the easiest to fix
-- **No dunning emails** — Letting payment failures silently cancel accounts
-- **Guilt-trip copy** — "Are you sure you want to abandon us?" damages brand trust
-- **Not tracking save offer LTV** — A "saved" customer who churns 30 days later wasn't really saved
-- **Pausing too long** — Pauses beyond 3 months rarely reactivate. Set limits.
-- **No post-cancel path** — Make reactivation easy and trigger win-back emails, because some churned users will want to come back
+**Como rodar experimentos no fluxo de cancelamento:** use a skill **ab-testing** para desenhar testes estatisticamente rigorosos. O PostHog é uma boa opção para experimentos de fluxo de cancelamento: seus feature flags dividem os usuários em fluxos diferentes no servidor, e suas análises de funil acompanham cada etapa do fluxo (pesquisa → oferta → aceita/recusa → confirma). Veja o [guia de integração do PostHog](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) para a configuração.
 
 ---
 
-## Tool Integrations
+## Erros Comuns
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md).
+- **Nenhum fluxo de cancelamento** — O cancelamento instantâneo deixa dinheiro na mesa. Mesmo uma pesquisa simples + uma oferta retém 10-15%
+- **Esconder o cancelamento** — Botões de cancelar escondidos geram ressentimento e avaliações ruins. Muitas jurisdições exigem cancelamento fácil (regra Click-to-Cancel da FTC)
+- **A mesma oferta para todo motivo** — Um desconto genérico não resolve "falta uma feature" nem "não uso"
+- **Descontos fundos demais** — Descontos de 50%+ treinam os clientes a cancelar e voltar atrás de promoção
+- **Ignorar o churn involuntário** — Muitas vezes 30-50% do churn total e o mais fácil de corrigir
+- **Sem e-mails de dunning** — Deixar falhas de pagamento cancelarem contas em silêncio
+- **Copy de chantagem emocional** — "Tem certeza de que quer nos abandonar?" prejudica a confiança na marca
+- **Não acompanhar o LTV das ofertas de retenção** — Um cliente "salvo" que dá churn 30 dias depois não foi realmente salvo
+- **Pausar por tempo demais** — Pausas além de 3 meses raramente reativam. Defina limites.
+- **Sem caminho pós-cancelamento** — Facilite a reativação e dispare e-mails de win-back, porque alguns usuários que saíram vão querer voltar
 
-### Retention Platforms
+---
 
-| Tool | Fits | Key Feature |
+## Integrações de Ferramentas
+
+Para implementação, veja o [registro de ferramentas](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md).
+
+### Plataformas de Retenção
+
+| Ferramenta | Indicada para | Principal Recurso |
 |------|----------|-------------|
-| **Churnkey** | Full cancel flow + dunning | AI-powered adaptive offers |
-| **ProsperStack** | Cancel flows with analytics | Advanced rules engine, Stripe/Chargebee integration |
-| **Raaft** | Simple cancel flow builder | Easy setup, good for early-stage |
-| **Chargebee Retention** | Chargebee customers | Native integration, was Brightback |
+| **Churnkey** | Fluxo de cancelamento completo + dunning | Ofertas adaptativas com IA |
+| **ProsperStack** | Fluxos de cancelamento com analytics | Motor de regras avançado, integração com Stripe/Chargebee |
+| **Raaft** | Construtor simples de fluxo de cancelamento | Configuração fácil, bom para estágio inicial |
+| **Chargebee Retention** | Clientes do Chargebee | Integração nativa, antes chamado Brightback |
 
-### Billing Providers (Dunning)
+### Provedores de Cobrança (Dunning)
 
-| Provider | Smart Retries | Dunning Emails | Card Updater |
+| Provedor | Retentativas Inteligentes | E-mails de Dunning | Atualizador de Cartão |
 |----------|:------------:|:--------------:|:------------:|
-| **Stripe** | Built-in (Smart Retries) | Built-in | Automatic |
-| **Chargebee** | Built-in | Built-in | Via gateway |
-| **Paddle** | Built-in | Built-in | Managed |
-| **Recurly** | Built-in | Built-in | Built-in |
-| **Braintree** | Manual config | Manual | Via gateway |
+| **Stripe** | Nativo (Smart Retries) | Nativo | Automático |
+| **Chargebee** | Nativo | Nativo | Via gateway |
+| **Paddle** | Nativo | Nativo | Gerenciado |
+| **Recurly** | Nativo | Nativo | Nativo |
+| **Braintree** | Configuração manual | Manual | Via gateway |
 
-### Related CLI Tools
+### Ferramentas de CLI Relacionadas
 
-| Tool | Use For |
+| Ferramenta | Usada para |
 |------|---------|
-| `stripe` | Subscription management, dunning config, payment retries |
-| `customer-io` | Dunning email sequences, retention campaigns |
-| `posthog` | Cancel flow A/B tests via feature flags, funnel analytics |
-| `mixpanel` / `ga4` | Usage tracking, churn signal analysis |
-| `segment` | Event routing for health scoring |
+| `stripe` | Gestão de assinaturas, configuração de dunning, retentativas de pagamento |
+| `customer-io` | Sequências de e-mail de dunning, campanhas de retenção |
+| `posthog` | Testes A/B do fluxo de cancelamento via feature flags, analytics de funil |
+| `mixpanel` / `ga4` | Tracking de uso, análise de sinais de churn |
+| `segment` | Roteamento de eventos para o health scoring |
 
 ---
 
-## Related Skills
+## Skills Relacionadas
 
-- **emails**: For win-back email sequences after cancellation
-- **paywalls**: For in-app upgrade moments and trial expiration
-- **pricing**: For plan structure and annual discount strategy
-- **onboarding**: For activation to prevent early churn
-- **analytics**: For setting up churn signal events
-- **ab-testing**: For testing cancel flow variations with statistical rigor
+- **emails**: para sequências de e-mail de win-back após o cancelamento
+- **paywalls**: para momentos de upgrade dentro do app e expiração de trial
+- **pricing**: para estrutura de planos e estratégia de desconto anual
+- **onboarding**: para a ativação que previne o churn inicial
+- **analytics**: para configurar eventos de sinais de churn
+- **ab-testing**: para testar variações do fluxo de cancelamento com rigor estatístico

@@ -1,55 +1,55 @@
-# Multilingual AEO and AI Shopping Surfaces
+# AEO multilíngue e superfícies de compras por IA
 
-Two extensions of the core workflow that fail in predictable ways: translating an English AEO plan into other markets, and investing in AI shopping surfaces for products those surfaces rarely show.
+Duas extensões do fluxo central que falham de maneiras previsíveis: traduzir um plano de AEO em inglês para outros mercados e investir em superfícies de compras por IA para produtos que essas superfícies raramente mostram.
 
-## Multilingual and multi-market AEO
+## AEO multilíngue e multimercado
 
-The language of the query changes which sources get cited. Profound's analysis of 3.25 billion citations across seven models and 14 countries, using native-language prompts, found citation mix and social-source rates shifted materially with query language (Profound, April 2026). Spanish-language markets looked alike across countries, so language sometimes mattered more than geography. Platforms diverged too: Google AI Overviews drew on a varied set of local social sources, while ChatGPT's social citations stayed concentrated on Reddit. Profound sells AI visibility tracking; treat these as vendor research and validate in your own category.
+O idioma da consulta muda quais fontes são citadas. A análise da Profound de 3,25 bilhões de citações em sete modelos e 14 países, usando prompts no idioma nativo, achou que o mix de citações e as taxas de fontes sociais mudaram de forma material com o idioma da consulta (Profound, abril de 2026). Os mercados de língua espanhola se pareceram entre os países, então o idioma às vezes importou mais que a geografia. As plataformas também divergiram: o Google AI Overviews recorreu a um conjunto variado de fontes sociais locais, enquanto as citações sociais do ChatGPT ficaram concentradas no Reddit. A Profound vende acompanhamento de visibilidade em IA; trate isso como pesquisa de fornecedor e valide na sua própria categoria.
 
 ### Checklist
 
-1. **Treat language and country as separate dimensions.** Spanish in Mexico, Spanish in Spain, and English in Mexico are three configurations.
-2. **Build prompts from native-language demand.** Use local customer research, local search terms, and native speakers. Don't translate the English prompt list word for word; category names, units, and decision criteria differ.
-3. **Run each prompt on each target engine** and classify cited sources: owned, competitor, earned editorial, institutional, social, marketplace or directory (taxonomy in [citations-vs-recommendations.md](citations-vs-recommendations.md)).
-4. **Find the local source market.** Note which local publishers, directories, review sites, communities, and authorities recur per engine. Don't assume Reddit, YouTube, LinkedIn, or a global publisher matters equally everywhere.
-5. **Audit local facts.** Prices and currency, availability, policies, legal claims, support hours, and local entities. A wrong local price is a critical error (see [answer-accuracy.md](answer-accuracy.md)).
-6. **Separate three gap types.** A translation gap means the page exists but not in this language. An information gap means the fact doesn't exist anywhere locally. An entity gap means local profiles describe you inconsistently.
-7. **Recommend local channels only where the local citation mix supports them.**
-8. **Assign native-language review and a freshness owner** for every localized page.
-9. **Report each language, country, and engine separately** before rolling anything up.
+1. **Trate idioma e país como dimensões separadas.** Espanhol no México, espanhol na Espanha e inglês no México são três configurações.
+2. **Monte os prompts a partir da demanda no idioma nativo.** Use pesquisa local com clientes, termos de busca locais e falantes nativos. Não traduza a lista de prompts em inglês palavra por palavra; nomes de categoria, unidades e critérios de decisão diferem.
+3. **Rode cada prompt em cada mecanismo-alvo** e classifique as fontes citadas: própria, de concorrente, editorial espontânea, institucional, social, marketplace ou diretório (taxonomia em [citations-vs-recommendations.md](citations-vs-recommendations.md)).
+4. **Descubra o mercado de fontes local.** Anote que publishers, diretórios, sites de avaliação, comunidades e autoridades locais se repetem por mecanismo. Não presuma que Reddit, YouTube, LinkedIn ou um publisher global importem igualmente em todo lugar.
+5. **Audite os fatos locais.** Preços e moeda, disponibilidade, políticas, afirmações legais, horários de suporte e entidades locais. Um preço local errado é um erro crítico (veja [answer-accuracy.md](answer-accuracy.md)).
+6. **Separe três tipos de lacuna.** Uma lacuna de tradução significa que a página existe, mas não neste idioma. Uma lacuna de informação significa que o fato não existe em lugar nenhum localmente. Uma lacuna de entidade significa que os perfis locais descrevem você de forma inconsistente.
+7. **Recomende canais locais apenas onde o mix de citações local os sustentar.**
+8. **Atribua revisão por nativos e um responsável pela atualidade** a cada página localizada.
+9. **Reporte cada idioma, país e mecanismo separadamente** antes de consolidar qualquer coisa.
 
-## AI shopping surfaces
+## Superfícies de compras por IA
 
-AI shopping features (ChatGPT Shopping, product results in Google AI Mode, Meta's Muse agent, and similar) are worth investing in only for categories they actually show. In Profound's tests, product category was a stronger trigger for ChatGPT Shopping than purchase-intent wording: physical consumer products activated it far more often than software, services, travel, or financial products (Profound, March 2026; observational, and OpenAI hasn't published the trigger rules). Verify current merchant and feed requirements in each platform's documentation.
+Os recursos de compras por IA (ChatGPT Shopping, resultados de produtos no Google AI Mode, o agente Muse da Meta e semelhantes) só valem o investimento para as categorias que de fato mostram. Nos testes da Profound, a categoria do produto foi um gatilho mais forte para o ChatGPT Shopping do que a redação de intenção de compra: os produtos físicos de consumo o ativaram com muito mais frequência do que software, serviços, viagens ou produtos financeiros (Profound, março de 2026; observacional, e a OpenAI não publicou as regras de gatilho). Verifique os requisitos atuais de merchant e de feed na documentação de cada plataforma.
 
-### Fit check first
+### Primeiro, a checagem de adequação
 
-Classify the offering before auditing anything:
+Classifique a oferta antes de auditar qualquer coisa:
 
-| Offering | Typical fit |
+| Oferta | Adequação típica |
 |---|---|
-| Shippable consumer product, consumables | Strong; audit in full |
-| Large equipment or vehicles | Test narrowly |
-| Software, digital products, services, travel, financial products | Usually weak; put the effort into ordinary AI recommendations instead |
-| Local-only offerings | Focus on local surfaces and Business Profile |
+| Produto de consumo enviável, consumíveis | Forte; audite por completo |
+| Grandes equipamentos ou veículos | Teste de forma restrita |
+| Software, produtos digitais, serviços, viagens, produtos financeiros | Geralmente fraca; ponha o esforço nas recomendações comuns de IA |
+| Ofertas só locais | Foque nas superfícies locais e no Perfil da Empresa |
 
-Then test with repeated representative prompts. Cards and offers vary between runs, so one carousel is not a ranking.
+Depois teste com prompts representativos repetidos. Cards e ofertas variam entre execuções, então um único carrossel não é um ranking.
 
-### Data audit (when the fit is real)
+### Auditoria de dados (quando a adequação é real)
 
-- Canonical title and description, brand, and identifiers (GTIN, MPN)
-- Category, attributes, variants, sizes, colors, and compatibility
-- Images
-- Price, currency, sale status, and availability, with how fast changes propagate
-- Shipping, returns, and merchant policies
-- Reviews and ratings from real customers
+- Título e descrição canônicos, marca e identificadores (GTIN, MPN)
+- Categoria, atributos, variantes, tamanhos, cores e compatibilidade
+- Imagens
+- Preço, moeda, status de promoção e disponibilidade, com a rapidez com que as mudanças se propagam
+- Envio, devoluções e políticas do merchant
+- Avaliações e notas de clientes reais
 
-Agents that buy can also draw on commerce catalogs directly. Muse, for example, searches the Shopify product catalog, so a Shopify merchant's catalog data is part of the audit.
+Os agentes que compram também podem recorrer diretamente a catálogos de comércio. O Muse, por exemplo, pesquisa o catálogo de produtos da Shopify, então os dados de catálogo de um merchant da Shopify fazem parte da auditoria.
 
-Compare the feed, product page, structured data, merchant records, and marketplace listings for conflicts. Fix wrong data before any editorial work. Track three outcomes separately: whether the product is included, whether you are the headline merchant or offer, and whether you appear among all offers.
+Compare o feed, a página de produto, os dados estruturados, os registros do merchant e as listagens em marketplaces para achar conflitos. Conserte os dados errados antes de qualquer trabalho editorial. Acompanhe três resultados separadamente: se o produto é incluído, se você é o merchant ou a oferta em destaque e se você aparece entre todas as ofertas.
 
-Never fabricate reviews, ratings, availability, or discounts. For the agent-side protocols (Merchant Center, UCP), see the Agentic Experiences section in SKILL.md.
+Nunca fabrique avaliações, notas, disponibilidade nem descontos. Para os protocolos do lado dos agentes (Merchant Center, UCP), veja a seção Experiências com agentes no SKILL.md.
 
 ---
 
-*Framework lineage: the market checklist and commerce fit check adapted (re-expressed and restructured) from Profound's MIT-licensed international-aeo-strategist and ai-commerce-readiness-auditor skills and their studies (March and April 2026), credited.*
+*Linhagem do framework: a checklist de mercados e a checagem de adequação de comércio são adaptadas (reexpressas e reestruturadas) das skills international-aeo-strategist e ai-commerce-readiness-auditor da Profound, licenciadas sob MIT, e dos estudos delas (março e abril de 2026), com crédito.*

@@ -1,124 +1,124 @@
-# MCP Tool Reference for Competitor Profiling
+# Referência de Ferramentas MCP para Perfil de Concorrentes
 
-Quick reference for the Firecrawl and DataForSEO MCP tools used in competitor profiling.
+Referência rápida das ferramentas MCP do Firecrawl e do DataForSEO usadas no perfil de concorrentes.
 
-## Contents
-- Firecrawl Tools (site scraping)
-- DataForSEO Tools (SEO & market data)
-- Recommended Execution Order
-- Error Handling
+## Conteúdo
+- Ferramentas do Firecrawl (raspagem de sites)
+- Ferramentas do DataForSEO (SEO e dados de mercado)
+- Ordem de Execução Recomendada
+- Tratamento de Erros
 
 ---
 
-## Firecrawl Tools
+## Ferramentas do Firecrawl
 
 ### firecrawl_map
-**Purpose**: Discover all URLs on a competitor's site to identify key pages.
-**When to use**: First step for every competitor — before scraping individual pages.
-**Key output**: List of URLs with their page types/paths.
-**Tip**: Look for paths containing `/pricing`, `/features`, `/about`, `/customers`, `/integrations`, `/blog`, `/changelog`.
+**Finalidade**: descobrir todas as URLs do site de um concorrente para identificar as páginas-chave.
+**Quando usar**: primeiro passo para todo concorrente, antes de raspar as páginas individuais.
+**Saída principal**: lista de URLs com seus tipos/caminhos de página.
+**Dica**: procure caminhos que contenham `/pricing`, `/features`, `/about`, `/customers`, `/integrations`, `/blog`, `/changelog`.
 
 ### firecrawl_scrape
-**Purpose**: Extract content from a single page as clean markdown.
-**When to use**: After mapping, scrape each key page individually.
-**Key output**: Page content in markdown format — headlines, body text, structured data.
-**Tip**: Scrape homepage first — it reveals positioning, audience, and social proof in one shot.
+**Finalidade**: extrair o conteúdo de uma única página como markdown limpo.
+**Quando usar**: depois do mapeamento, raspe cada página-chave individualmente.
+**Saída principal**: conteúdo da página em markdown: headlines, texto do corpo, dados estruturados.
+**Dica**: raspe a homepage primeiro; ela revela posicionamento, público e prova social de uma vez só.
 
-**Structured data (JSON mode)**
-**Purpose**: Extract structured data from a page using a schema — request the `json` format on the scrape call.
-**When to use**: When you need specific data points in a consistent format (e.g., pricing tier details, feature lists).
-**Tip**: Define a clear schema for what you want extracted — more reliable than parsing raw markdown.
+**Dados estruturados (modo JSON)**
+**Finalidade**: extrair dados estruturados de uma página usando um schema; peça o formato `json` na chamada de scrape.
+**Quando usar**: quando você precisa de pontos de dados específicos em formato consistente (por exemplo, detalhes dos planos de preço, listas de features).
+**Dica**: defina um schema claro do que quer extrair; é mais confiável do que interpretar markdown bruto.
 
 ### firecrawl_search
-**Purpose**: Search the web for specific content about a competitor.
-**When to use**: Finding review pages, press coverage, or competitor mentions not on their own site.
-**Example queries**:
+**Finalidade**: buscar na web conteúdo específico sobre um concorrente.
+**Quando usar**: para encontrar páginas de reviews, cobertura de imprensa ou menções ao concorrente que não estão no site dele.
+**Exemplos de consultas**:
 - `"[Competitor Name]" site:g2.com`
 - `"[Competitor Name]" review`
 - `"[Competitor Name]" funding OR raised`
 
 ### firecrawl_crawl
-**Purpose**: Crawl multiple pages from a site in one operation.
-**When to use**: Deep profiles where you want to analyze many pages (e.g., all feature pages, all blog posts). More expensive — use selectively.
-**Tip**: Set page limits to avoid crawling entire sites. Target specific URL patterns.
+**Finalidade**: rastrear várias páginas de um site em uma única operação.
+**Quando usar**: perfis completos em que você quer analisar muitas páginas (por exemplo, todas as páginas de features, todos os posts do blog). Mais caro; use com seletividade.
+**Dica**: defina limites de páginas para não rastrear sites inteiros. Mire padrões de URL específicos.
 
 ---
 
-## DataForSEO MCP Tools
+## Ferramentas do DataForSEO MCP
 
-### Domain-Level Intelligence
+### Inteligência no Nível do Domínio
 
 #### backlinks_summary
-**Purpose**: Get domain authority, total backlinks, referring domains, spam score.
-**Input**: Target domain (e.g., `competitor.com`)
-**Key metrics**: `domain_rank`, `total_backlinks`, `referring_domains`, `backlinks_spam_score`
+**Finalidade**: obter autoridade do domínio, total de backlinks, domínios de referência e spam score.
+**Entrada**: domínio-alvo (por exemplo, `competitor.com`)
+**Métricas principais**: `domain_rank`, `total_backlinks`, `referring_domains`, `backlinks_spam_score`
 
 #### backlinks_referring_domains
-**Purpose**: List top referring domains — shows where their link equity comes from.
-**Input**: Target domain + limit
-**Key metrics**: Per-domain: `rank`, `backlinks`, `domain` name
+**Finalidade**: listar os principais domínios de referência; mostra de onde vem a autoridade de links.
+**Entrada**: domínio-alvo + limite
+**Métricas principais**: por domínio: `rank`, `backlinks`, nome do `domain`
 
 #### dataforseo_labs_google_domain_rank_overview
-**Purpose**: Organic search overview — traffic, keywords, traffic value.
-**Input**: Target domain
-**Key metrics**: `organic_count` (keywords), `organic_traffic` (estimated monthly), `organic_cost` (traffic value in $)
+**Finalidade**: visão geral da busca orgânica: tráfego, palavras-chave, valor do tráfego.
+**Entrada**: domínio-alvo
+**Métricas principais**: `organic_count` (palavras-chave), `organic_traffic` (mensal estimado), `organic_cost` (valor do tráfego em US$)
 
 #### dataforseo_labs_google_ranked_keywords
-**Purpose**: What keywords a domain ranks for, with positions.
-**Input**: Target domain
-**Key metrics**: Per-keyword: `keyword`, `position`, `search_volume`, `url` (ranking page)
-**Tip**: Sort by traffic to find their highest-value keywords.
+**Finalidade**: para quais palavras-chave um domínio ranqueia, com as posições.
+**Entrada**: domínio-alvo
+**Métricas principais**: por palavra-chave: `keyword`, `position`, `search_volume`, `url` (página que ranqueia)
+**Dica**: ordene por tráfego para encontrar as palavras-chave de maior valor deles.
 
 #### dataforseo_labs_google_keywords_for_site
-**Purpose**: Keywords relevant to a domain — broader than ranked keywords, includes opportunities.
-**Input**: Target domain
-**Key metrics**: `keyword`, `search_volume`, `competition`, `cpc`
+**Finalidade**: palavras-chave relevantes para um domínio; mais amplo que as ranqueadas, inclui oportunidades.
+**Entrada**: domínio-alvo
+**Métricas principais**: `keyword`, `search_volume`, `competition`, `cpc`
 
-### Competitive Analysis
+### Análise Competitiva
 
 #### dataforseo_labs_google_competitors_domain
-**Purpose**: Find a domain's closest organic competitors by keyword overlap.
-**Input**: Target domain
-**Key metrics**: `domain`, `avg_position`, `intersections` (shared keywords), `full_domain_rank`
-**Tip**: May reveal competitors the user hasn't considered.
+**Finalidade**: encontrar os concorrentes orgânicos mais próximos de um domínio por sobreposição de palavras-chave.
+**Entrada**: domínio-alvo
+**Métricas principais**: `domain`, `avg_position`, `intersections` (palavras-chave em comum), `full_domain_rank`
+**Dica**: pode revelar concorrentes em que o usuário não tinha pensado.
 
 #### dataforseo_labs_google_domain_intersection
-**Purpose**: Find keywords where two domains both rank — shows direct competition.
-**Input**: Two target domains
-**Key metrics**: `keyword`, position for each domain, `search_volume`
-**Tip**: Use this to compare the user's domain vs. each competitor.
+**Finalidade**: encontrar palavras-chave em que dois domínios ranqueiam; mostra a concorrência direta.
+**Entrada**: dois domínios-alvo
+**Métricas principais**: `keyword`, posição de cada domínio, `search_volume`
+**Dica**: use para comparar o domínio do usuário com o de cada concorrente.
 
 #### dataforseo_labs_google_relevant_pages
-**Purpose**: Find a domain's most important pages by organic traffic.
-**Input**: Target domain
-**Key metrics**: `page`, `metrics` (traffic, keywords per page)
-**Tip**: Reveals their content strategy — which pages drive the most value.
+**Finalidade**: encontrar as páginas mais importantes de um domínio por tráfego orgânico.
+**Entrada**: domínio-alvo
+**Métricas principais**: `page`, `metrics` (tráfego, palavras-chave por página)
+**Dica**: revela a estratégia de conteúdo deles, ou seja, quais páginas geram mais valor.
 
-### Technology Detection
+### Detecção de Tecnologia
 
 #### domain_analytics_technologies_domain_technologies
-**Purpose**: Detect the technology stack a domain uses.
-**Input**: Target domain
-**Key metrics**: Technologies grouped by category (CMS, analytics, marketing, payments, etc.)
+**Finalidade**: detectar a stack de tecnologia que um domínio usa.
+**Entrada**: domínio-alvo
+**Métricas principais**: tecnologias agrupadas por categoria (CMS, analytics, marketing, pagamentos etc.)
 
-### Backlink Deep Dive
+### Aprofundamento em Backlinks
 
 #### backlinks_backlinks
-**Purpose**: List individual backlinks to a domain.
-**Input**: Target domain + limit
-**Key metrics**: `url_from`, `url_to`, `anchor`, `domain_from_rank`, `is_new`
+**Finalidade**: listar backlinks individuais para um domínio.
+**Entrada**: domínio-alvo + limite
+**Métricas principais**: `url_from`, `url_to`, `anchor`, `domain_from_rank`, `is_new`
 
 #### backlinks_bulk_ranks
-**Purpose**: Compare domain ranks across multiple domains at once.
-**Input**: Array of target domains
-**Key metrics**: `domain_rank` per domain
-**Tip**: Use this for the summary comparison table.
+**Finalidade**: comparar o rank de vários domínios de uma só vez.
+**Entrada**: array de domínios-alvo
+**Métricas principais**: `domain_rank` por domínio
+**Dica**: use para a tabela comparativa de resumo.
 
 ---
 
-## Recommended Execution Order
+## Ordem de Execução Recomendada
 
-### Quick Scan (per competitor)
+### Varredura Rápida (por concorrente)
 
 ```
 1. firecrawl_map → get site URLs
@@ -130,7 +130,7 @@ Quick reference for the Firecrawl and DataForSEO MCP tools used in competitor pr
 3. Synthesize into abbreviated profile
 ```
 
-### Deep Profile (per competitor)
+### Perfil Completo (por concorrente)
 
 ```
 1. firecrawl_map → get site URLs
@@ -155,7 +155,7 @@ Quick reference for the Firecrawl and DataForSEO MCP tools used in competitor pr
 5. Synthesize into full profile
 ```
 
-### Multi-Competitor (3+ competitors)
+### Vários Concorrentes (3 ou mais)
 
 ```
 1. Map all competitor sites in parallel
@@ -168,101 +168,101 @@ Quick reference for the Firecrawl and DataForSEO MCP tools used in competitor pr
 
 ---
 
-## Error Handling
+## Tratamento de Erros
 
-| Issue | Action |
+| Problema | Ação |
 |-------|--------|
-| Firecrawl scrape returns empty/blocked | Try with `firecrawl_browser_create` for JS-heavy sites |
-| Pricing page not found in map | Search for `/pricing`, `/plans`, `/packages` — some sites use different paths |
-| DataForSEO returns no data for domain | Domain may be too new or too small — note "insufficient data" in profile |
-| Rate limits hit | Space out requests; prioritize highest-value data first |
-| Review page scraping blocked | Use `firecrawl_search` to find cached or alternative review sources |
+| Raspagem do Firecrawl retorna vazio/bloqueado | Tente com `firecrawl_browser_create` para sites com muito JavaScript |
+| Página de preços não encontrada no mapa | Procure `/pricing`, `/plans`, `/packages`; alguns sites usam caminhos diferentes |
+| DataForSEO não retorna dados para o domínio | O domínio pode ser novo ou pequeno demais; registre "dados insuficientes" no perfil |
+| Limite de requisições atingido | Espace as requisições; priorize primeiro os dados de maior valor |
+| Raspagem da página de reviews bloqueada | Use `firecrawl_search` para encontrar versões em cache ou fontes de reviews alternativas |
 
 ---
 
-## Alternative Stack: Another SEO Data Source + WebFetch
+## Stack Alternativa: Outra Fonte de Dados de SEO + WebFetch
 
-If Firecrawl or DataForSEO are not available, use whichever SEO data source is connected (Ahrefs or Semrush MCP, Ubersuggest MCP, or similar) for SEO and market data, and **WebFetch** for page scraping. The tool mapping below uses Ubersuggest MCP as the worked example; the same fields map onto the others. Coverage is slightly less comprehensive — no site mapping, no structured extraction, no technology detection — but sufficient for quick scans and most competitive profiling needs.
+Se o Firecrawl ou o DataForSEO não estiverem disponíveis, use a fonte de dados de SEO que estiver conectada (Ahrefs ou Semrush MCP, Ubersuggest MCP ou similar) para SEO e dados de mercado, e o **WebFetch** para raspar páginas. O mapeamento de ferramentas abaixo usa o Ubersuggest MCP como exemplo prático; os mesmos campos se aplicam às outras. A cobertura é um pouco menos abrangente (sem mapeamento de site, sem extração estruturada, sem detecção de tecnologia), mas suficiente para varreduras rápidas e para a maior parte do perfil competitivo.
 
-### When to use each stack
+### Quando usar cada stack
 
-| Capability | Primary (preferred) | Alternative |
+| Capacidade | Primária (preferida) | Alternativa |
 |---|---|---|
-| Page scraping | Firecrawl MCP | WebFetch (built into Claude Code) |
-| Site URL discovery | `firecrawl_map` | Manually probe common paths |
-| SEO metrics | DataForSEO MCP | Ubersuggest MCP |
-| Backlink data | DataForSEO backlinks tools | Ubersuggest `backlinks_overview` + `linking_domains` |
-| Technology detection | `domain_analytics_technologies_domain_technologies` | Not available in alternative stack |
-| Review mining | `firecrawl_search` → G2/Capterra | WebFetch G2/Capterra URLs directly |
+| Raspagem de páginas | Firecrawl MCP | WebFetch (nativo do Claude Code) |
+| Descoberta de URLs do site | `firecrawl_map` | Testar caminhos comuns manualmente |
+| Métricas de SEO | DataForSEO MCP | Ubersuggest MCP |
+| Dados de backlinks | Ferramentas de backlinks do DataForSEO | Ubersuggest `backlinks_overview` + `linking_domains` |
+| Detecção de tecnologia | `domain_analytics_technologies_domain_technologies` | Indisponível na stack alternativa |
+| Mineração de reviews | `firecrawl_search` → G2/Capterra | WebFetch direto nas URLs do G2/Capterra |
 
-Check which MCPs are available at the start of each session and select the stack accordingly. If both are available, prefer the primary stack.
+Verifique quais MCPs estão disponíveis no início de cada sessão e escolha a stack de acordo. Se as duas estiverem disponíveis, prefira a primária.
 
 ---
 
-### WebFetch (alternative to Firecrawl)
+### WebFetch (alternativa ao Firecrawl)
 
-**Purpose**: Fetch and read any public web page as text.
-**Built into**: Claude Code — no MCP required.
-**Limitation vs. Firecrawl**: No site mapping (URL discovery); no structured extraction; may not render JavaScript-heavy pages well.
+**Finalidade**: buscar e ler qualquer página pública da web como texto.
+**Nativo do**: Claude Code; não exige MCP.
+**Limitação em relação ao Firecrawl**: sem mapeamento de site (descoberta de URLs); sem extração estruturada; pode não renderizar bem páginas com muito JavaScript.
 
-Since WebFetch does not map a site's URLs, probe common paths manually for each competitor:
+Como o WebFetch não mapeia as URLs de um site, teste manualmente os caminhos comuns de cada concorrente:
 
-| Page type | Paths to try |
+| Tipo de página | Caminhos a testar |
 |---|---|
 | Homepage | `https://[domain]/` |
-| Pricing | `/pricing`, `/plans`, `/packages`, `/pricing-plans` |
-| About | `/about`, `/about-us`, `/company`, `/team` |
-| Features / Product | `/features`, `/product`, `/platform`, `/solutions` |
-| Customers | `/customers`, `/case-studies`, `/clients`, `/success-stories` |
-| Integrations | `/integrations`, `/apps`, `/connect` |
+| Preços | `/pricing`, `/plans`, `/packages`, `/pricing-plans` |
+| Sobre | `/about`, `/about-us`, `/company`, `/team` |
+| Features / Produto | `/features`, `/product`, `/platform`, `/solutions` |
+| Clientes | `/customers`, `/case-studies`, `/clients`, `/success-stories` |
+| Integrações | `/integrations`, `/apps`, `/connect` |
 | Blog | `/blog`, `/resources`, `/insights` |
 
-Fetch the homepage first. Its nav links often reveal the actual paths for pricing, features, and about pages — use those instead of guessing.
+Busque a homepage primeiro. Os links de navegação dela costumam revelar os caminhos reais das páginas de preços, features e sobre; use esses em vez de adivinhar.
 
 ---
 
-### Ubersuggest MCP Tools (alternative to DataForSEO)
+### Ferramentas do Ubersuggest MCP (alternativa ao DataForSEO)
 
-Mapping from DataForSEO equivalents:
+Mapeamento a partir dos equivalentes do DataForSEO:
 
 #### domain_overview
-**DataForSEO equivalent**: `dataforseo_labs_google_domain_rank_overview`
-**Purpose**: Domain-level organic traffic estimate, keyword count, domain score, and backlink summary in one call.
-**Input**: `root_domain` (e.g. `competitor.com`), `country` (default: `us`)
-**Key metrics**: `domain_score`, `organic_monthly_traffic`, `organic_keywords`, `paid_keywords`
+**Equivalente no DataForSEO**: `dataforseo_labs_google_domain_rank_overview`
+**Finalidade**: estimativa de tráfego orgânico do domínio, número de palavras-chave, nota do domínio e resumo de backlinks em uma só chamada.
+**Entrada**: `root_domain` (por exemplo, `competitor.com`), `country` (padrão: `us`)
+**Métricas principais**: `domain_score`, `organic_monthly_traffic`, `organic_keywords`, `paid_keywords`
 
 #### backlinks_overview
-**DataForSEO equivalent**: `backlinks_summary`
-**Purpose**: Domain authority, total backlinks, referring domains count.
-**Input**: `root_domain`
-**Key metrics**: `domain_authority`, `total_backlinks`, `referring_domains`
+**Equivalente no DataForSEO**: `backlinks_summary`
+**Finalidade**: autoridade do domínio, total de backlinks, número de domínios de referência.
+**Entrada**: `root_domain`
+**Métricas principais**: `domain_authority`, `total_backlinks`, `referring_domains`
 
 #### linking_domains
-**DataForSEO equivalent**: `backlinks_referring_domains`
-**Purpose**: List of top domains linking to the target — shows where link equity comes from.
-**Input**: `root_domain`
+**Equivalente no DataForSEO**: `backlinks_referring_domains`
+**Finalidade**: lista dos principais domínios que linkam para o alvo; mostra de onde vem a autoridade de links.
+**Entrada**: `root_domain`
 
 #### domain_keywords
-**DataForSEO equivalent**: `dataforseo_labs_google_ranked_keywords`
-**Purpose**: Keywords the domain ranks for, with position and estimated search volume.
-**Input**: `root_domain`, `country`
-**Tip**: Sort by traffic to find their highest-value keywords.
+**Equivalente no DataForSEO**: `dataforseo_labs_google_ranked_keywords`
+**Finalidade**: palavras-chave para as quais o domínio ranqueia, com posição e volume de busca estimado.
+**Entrada**: `root_domain`, `country`
+**Dica**: ordene por tráfego para encontrar as palavras-chave de maior valor deles.
 
 #### domain_top_pages
-**DataForSEO equivalent**: `dataforseo_labs_google_relevant_pages`
-**Purpose**: Pages driving the most organic traffic — reveals content strategy.
-**Input**: `root_domain`, `country`
+**Equivalente no DataForSEO**: `dataforseo_labs_google_relevant_pages`
+**Finalidade**: páginas que geram mais tráfego orgânico; revelam a estratégia de conteúdo.
+**Entrada**: `root_domain`, `country`
 
 #### competitors (Ubersuggest)
-**DataForSEO equivalent**: `dataforseo_labs_google_competitors_domain`
-**Purpose**: Find organic competitors by keyword overlap — may surface rivals the user hasn't considered.
-**Input**: `root_domain`, `country`
+**Equivalente no DataForSEO**: `dataforseo_labs_google_competitors_domain`
+**Finalidade**: encontrar concorrentes orgânicos por sobreposição de palavras-chave; pode revelar rivais em que o usuário não tinha pensado.
+**Entrada**: `root_domain`, `country`
 
 ---
 
-### Recommended Execution Order (Ubersuggest + WebFetch)
+### Ordem de Execução Recomendada (Ubersuggest + WebFetch)
 
-#### Quick Scan (per competitor)
+#### Varredura Rápida (por concorrente)
 
 ```
 1. WebFetch competitor homepage → extract nav links to find real page paths
@@ -273,7 +273,7 @@ Mapping from DataForSEO equivalents:
 3. Synthesize into abbreviated profile
 ```
 
-#### Deep Profile (per competitor)
+#### Perfil Completo (por concorrente)
 
 ```
 1. WebFetch homepage → extract nav links
@@ -293,7 +293,7 @@ Mapping from DataForSEO equivalents:
 4. Synthesize into full profile
 ```
 
-#### Multi-Competitor (3+ competitors, alternative stack)
+#### Vários Concorrentes (3 ou mais, stack alternativa)
 
 ```
 1. WebFetch all homepages in parallel
@@ -303,12 +303,12 @@ Mapping from DataForSEO equivalents:
 5. Build profiles in sequence; build summary last
 ```
 
-### Error Handling (alternative stack)
+### Tratamento de Erros (stack alternativa)
 
-| Issue | Action |
+| Problema | Ação |
 |---|---|
-| WebFetch returns empty or an error page | Try `https://www.[domain]/` variant; note if site is JS-rendered and flag in profile |
-| Pricing page not found at common paths | Check homepage nav HTML for pricing link before giving up |
-| Dynamic content shows as "0" or blank | JavaScript-rendered counters (headcount, client counts, live stats) return placeholder values via WebFetch — note the gap and flag as "JS-rendered, value unconfirmed" in the profile. Use Firecrawl browser mode if the value is critical. |
-| Ubersuggest returns no data for domain | Domain may be too new or too small — note "insufficient data" in profile |
-| Ubersuggest tool not available | Check MCP connection; fall back to WebFetch of competitor's SEO/press pages for qualitative signals only |
+| WebFetch retorna vazio ou uma página de erro | Tente a variante `https://www.[domain]/`; se o site for renderizado por JS, registre isso no perfil |
+| Página de preços não encontrada nos caminhos comuns | Confira o HTML de navegação da homepage atrás do link de preços antes de desistir |
+| Conteúdo dinâmico aparece como "0" ou em branco | Contadores renderizados por JavaScript (número de funcionários, de clientes, estatísticas ao vivo) retornam valores de placeholder via WebFetch: registre a lacuna e sinalize como "renderizado por JS, valor não confirmado" no perfil. Use o modo browser do Firecrawl se o valor for crítico. |
+| Ubersuggest não retorna dados para o domínio | O domínio pode ser novo ou pequeno demais; registre "dados insuficientes" no perfil |
+| Ferramenta do Ubersuggest indisponível | Verifique a conexão do MCP; recorra ao WebFetch das páginas de SEO/imprensa do concorrente, só para sinais qualitativos |

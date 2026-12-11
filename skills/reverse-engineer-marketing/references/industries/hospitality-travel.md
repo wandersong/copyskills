@@ -1,86 +1,86 @@
-# Hospitality and Travel: Teardown Pack
+# Hotelaria e Turismo: Pacote de Teardown
 
-Load this pack for hotels, vacation rentals, restaurants and chains, and travel brands and tour operators. Growth here is a fight with intermediaries: online travel agencies, metasearch, and delivery apps own much of the demand, so the key question is how a brand wins direct bookings without losing the reach those platforms bring.
+Carregue este pacote para hotéis, aluguéis de temporada, restaurantes e redes, marcas de viagens e operadoras de turismo. O crescimento aqui é uma disputa com intermediários: agências de viagens online (OTAs), metabuscadores e apps de delivery controlam boa parte da demanda, então a pergunta central é como uma marca conquista reservas diretas sem perder o alcance que essas plataformas trazem.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- A booking engine, reservation widget, or "Order online" button as the main call to action.
-- Booking and reservation tools in the page source or as CNAMEs on `book.`, `reservations.`, `order.` subdomains, visible through `teardown.mjs stack` and `teardown.mjs dns` (hotel booking engines, restaurant reservation and online ordering platforms).
-- Location pages with addresses, menus, rooms, or tour dates; schema for hotels, restaurants, or events.
-- Loyalty program pages and "Book direct" messaging.
-- `teardown.mjs detect <domain>` flags these together as hospitality or travel.
+- Um motor de reservas, widget de reserva ou botão "Peça online" como principal chamada para ação.
+- Ferramentas de reservas no código-fonte da página ou como CNAMEs em subdomínios `book.`, `reservations.`, `order.`, visíveis pelo `teardown.mjs stack` e `teardown.mjs dns` (motores de reservas de hotéis, plataformas de reservas de restaurantes e de pedidos online).
+- Páginas de unidades com endereços, cardápios, quartos ou datas de passeios; schema para hotéis, restaurantes ou eventos.
+- Páginas de programa de fidelidade e mensagens de "Reserve direto".
+- `teardown.mjs detect <domain>` sinaliza esses itens em conjunto como hotelaria ou turismo.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Direct vs third-party mix.** Every booking through an OTA or delivery app costs a commission. A shift toward direct booking is often the real growth story, even when total demand is flat.
-- **Metasearch and Google matter.** Hotel and travel brands compete in Google Hotels, metasearch, and Google Business Profiles. Rankings, rates shown there, and reviews drive clicks.
-- **Reviews and photos convert.** Ratings on travel and review platforms decide whether a listing gets clicked at all.
-- **Seasonality and events.** Demand follows seasons, holidays, and local events. Compare a month with the same month last year.
-- **Loyalty and repeat visits.** For chains and restaurants, the loyalty app and the CRM drive repeat frequency, which is where margin lives.
+- **Mix de direto vs. terceiros.** Cada reserva por uma OTA ou app de delivery custa uma comissão. Uma migração para reservas diretas muitas vezes é a verdadeira história de crescimento, mesmo quando a demanda total está estável.
+- **Metabuscadores e o Google importam.** Marcas de hotéis e viagens competem no Google Hotels, em metabuscadores e nos Perfis da Empresa no Google. Rankings, tarifas exibidas ali e reviews impulsionam os cliques.
+- **Reviews e fotos convertem.** As notas em plataformas de viagens e reviews decidem se uma listagem chega a ser clicada.
+- **Sazonalidade e eventos.** A demanda segue estações, feriados e eventos locais. Compare um mês com o mesmo mês do ano anterior.
+- **Fidelidade e visitas recorrentes.** Para redes e restaurantes, o app de fidelidade e o CRM impulsionam a frequência de retorno, que é onde mora a margem.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Book-direct offers over time | `teardown.mjs history <url>` and `teardown.mjs hero <url>` on the homepage and booking page, for "best rate", member rate, or direct-only perks | When they started pushing direct bookings; each change becomes a move in moves.csv |
-| ★ Rate parity spot checks | Compare the price for the same room and date on their site (logged out and logged in), the main OTAs, and Google Hotels | Whether they keep public parity and undercut only with a login-gated member rate, the usual way around parity clauses |
-| ★ Google free booking links and metasearch | Their property in Google Hotels and Google Vacation Rentals; "Reserve with Google" on restaurant listings | Whether their own booking engine shows up next to the OTAs on Google |
-| ★ Delivery app markup | The same menu items on their own ordering site vs the delivery apps | Whether they price delivery apps higher to push first-party ordering |
-| Location and opening history | `teardown.mjs sitemap-growth <domain>` for location pages, plus archived location lists | Openings and closings by date; each opening becomes a move |
-| OTA and delivery app presence | Their listings on the main OTAs, metasearch, and delivery apps | Which intermediaries they rely on, and which they dropped |
-| Review volume and ratings | Travel review platforms and Google ratings through official APIs or manual checks, not Maps scrapers | Demand and guest sentiment per location; review spikes become moves |
-| Loyalty program changes | Archived loyalty pages and app store version history | New tiers, points changes, and app launches; dated changes become moves |
-| Menu or package price changes | `teardown.mjs history <url>` on menu, rooms, or tour pages | Pricing moves and limited-time offers |
-| Paid ads | `teardown.mjs sc-ads`, ad libraries, and metasearch ad presence | Seasonal spend, destination targeting, and promo offers |
-| Creator and UGC content | ScrapeCreators pulls on TikTok, Instagram, and YouTube for the brand and locations | Creator-driven demand, often the main channel for restaurants and experiences |
-| Email and SMS capture | Popups and sign-up forms on the site | The offer used to build the direct list |
-| ★ Event and seasonal calendar | Archived homepage banners and event pages | How they fill low seasons and slow nights |
-| Partnerships | Airline, credit card, and local tourism board partnerships, with dates | Co-marketing channels that bring travelers |
+| ★ Ofertas de reserva direta ao longo do tempo | `teardown.mjs history <url>` e `teardown.mjs hero <url>` na home e na página de reservas, para "melhor tarifa", tarifa de membro ou vantagens só para reserva direta | Quando passaram a empurrar reservas diretas; cada mudança vira um movimento no moves.csv |
+| ★ Checagens pontuais de paridade tarifária | Compare o preço do mesmo quarto e data no site deles (deslogado e logado), nas principais OTAs e no Google Hotels | Se mantêm paridade pública e só cobrem a oferta com uma tarifa de membro restrita ao login, a forma usual de contornar cláusulas de paridade |
+| ★ Links gratuitos de reserva do Google e metabuscadores | A propriedade deles no Google Hotels e no Google Vacation Rentals; "Reserve com o Google" em listagens de restaurantes | Se o motor de reservas próprio aparece ao lado das OTAs no Google |
+| ★ Markup em apps de delivery | Os mesmos itens do cardápio no site próprio de pedidos vs. nos apps de delivery | Se precificam mais alto nos apps de delivery para empurrar os pedidos próprios |
+| Histórico de unidades e inaugurações | `teardown.mjs sitemap-growth <domain>` para páginas de unidades, além de listas de unidades arquivadas | Aberturas e fechamentos por data; cada abertura vira um movimento |
+| Presença em OTAs e apps de delivery | As listagens deles nas principais OTAs, metabuscadores e apps de delivery | De quais intermediários dependem e quais abandonaram |
+| Volume e notas de reviews | Plataformas de reviews de viagens e notas do Google por APIs oficiais ou verificações manuais, não por scrapers do Maps | Demanda e sentimento dos hóspedes por unidade; picos de reviews viram movimentos |
+| Mudanças no programa de fidelidade | Páginas de fidelidade arquivadas e histórico de versões na loja de apps | Novos níveis, mudanças de pontos e lançamentos de apps; mudanças datadas viram movimentos |
+| Mudanças de preço de cardápio ou pacotes | `teardown.mjs history <url>` em páginas de cardápio, quartos ou passeios | Movimentos de preço e ofertas por tempo limitado |
+| Anúncios pagos | `teardown.mjs sc-ads`, bibliotecas de anúncios e presença de anúncios em metabuscadores | Gasto sazonal, segmentação por destino e ofertas promocionais |
+| Conteúdo de criadores e UGC | Coletas do ScrapeCreators no TikTok, Instagram e YouTube pela marca e pelas unidades | Demanda impulsionada por criadores, muitas vezes o principal canal de restaurantes e experiências |
+| Captura de e-mail e SMS | Popups e formulários de cadastro no site | A oferta usada para construir a lista direta |
+| ★ Calendário de eventos e sazonal | Banners arquivados da home e páginas de eventos | Como preenchem as baixas temporadas e as noites fracas |
+| Parcerias | Parcerias com companhias aéreas, cartões de crédito e órgãos locais de turismo, com datas | Canais de co-marketing que trazem viajantes |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Join the loyalty program and email list** with approval, under the user's real identity, and log every message by day and offer for 30 to 60 days.
-- **Walk the booking or ordering flow** to the final confirmation step and stop there. Screenshot fees, add-ons, upsells (room upgrades, add-on tours, desserts), and cancellation terms. Compare the total at the first screen with the total at checkout, which is where fee disclosure rules bite.
-- **Install the loyalty or ordering app** and note the first-order offer and push cadence.
-- **Guardrails:** never complete a booking, reservation, or order the user won't use. A no-show costs a small hotel a room and a restaurant a table. Only book if the user genuinely plans to stay or eat, and cancel within the free window if plans change.
+- **Entre no programa de fidelidade e na lista de e-mail** com aprovação, sob a identidade real do usuário, e registre cada mensagem por dia e oferta por 30 a 60 dias.
+- **Percorra o fluxo de reserva ou de pedido** até a etapa final de confirmação e pare ali. Tire screenshot de taxas, adicionais, upsells (upgrades de quarto, passeios adicionais, sobremesas) e termos de cancelamento. Compare o total da primeira tela com o total no checkout, que é onde as regras de divulgação de taxas pegam.
+- **Instale o app de fidelidade ou de pedidos** e anote a oferta do primeiro pedido e a cadência de push.
+- **Salvaguardas:** nunca conclua uma reserva ou um pedido que o usuário não vai usar. Uma falta custa a um hotel pequeno um quarto e a um restaurante uma mesa. Só reserve se o usuário realmente pretende se hospedar ou comer e cancele dentro do prazo gratuito se os planos mudarem.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Price display and fees:** the FTC's Rule on Unfair or Deceptive Fees, in effect since May 12, 2025, requires hotels, vacation rentals, and the platforms that sell them to show the total price, including mandatory fees such as resort fees, upfront. Some states (California, for example) have broader all-in pricing laws, and the EU and UK have their own price display rules.
-- **Rate parity clauses:** OTA contracts can limit how a property prices direct bookings. In the EU, the Digital Markets Act bans Booking.com's parity clauses (since late 2024), and some countries restricted them earlier; elsewhere they still appear in contracts. Check the user's own OTA contracts before copying a pricing tactic.
-- **Reviews:** the FTC's rule on consumer reviews bars fake reviews and incentives tied to a review's sentiment. Platforms go further: many, including Google and Tripadvisor, bar any incentive for a review, and review gating. Copy the request timing, not the incentive.
-- **Alcohol and food:** alcohol advertising rules and allergen labeling rules limit menu and promo copy.
-- **Short-term rentals:** many cities require registration and limit listings.
+- **Exibição de preços e taxas:** a Rule on Unfair or Deceptive Fees da FTC, em vigor desde 12 de maio de 2025, exige que hotéis, aluguéis de temporada e as plataformas que os vendem mostrem antecipadamente o preço total, incluindo taxas obrigatórias como resort fees. Alguns estados (a Califórnia, por exemplo) têm leis de preço all-in mais amplas, e a UE e o Reino Unido têm suas próprias regras de exibição de preços.
+- **Cláusulas de paridade tarifária:** os contratos das OTAs podem limitar como uma propriedade precifica reservas diretas. Na UE, o Digital Markets Act proíbe as cláusulas de paridade do Booking.com (desde o fim de 2024) e alguns países as restringiram antes; em outros lugares elas ainda aparecem nos contratos. Confira os contratos das OTAs do próprio usuário antes de copiar uma tática de preço.
+- **Reviews:** a regra da FTC sobre reviews de consumidores proíbe reviews falsas e incentivos atrelados ao sentimento de uma review. As plataformas vão além: muitas, incluindo o Google e o Tripadvisor, proíbem qualquer incentivo por uma review e o review gating. Copie o timing do pedido, não o incentivo.
+- **Álcool e alimentos:** regras de publicidade de álcool e de rotulagem de alérgenos limitam o copy de cardápios e promoções.
+- **Aluguéis de curta temporada:** muitas cidades exigem registro e limitam as listagens.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A member rate or direct-booking perk promoted on the booking page | **offers**, **cro** |
-| A loyalty program built around repeat visits | **referrals**, **emails** |
-| Location pages with local content, menus, and schema | **programmatic-seo**, **schema** |
-| A creator program for local food or travel creators | **influencer-marketing** |
-| Seasonal and event campaigns to fill slow periods | **events**, **emails** |
-| An email and SMS capture offer on the site | **popups**, **sms** |
-| A review request flow after every stay or meal | **referrals** |
+| Uma tarifa de membro ou vantagem de reserva direta promovida na página de reservas | **offers**, **cro** |
+| Um programa de fidelidade construído em torno de visitas recorrentes | **referrals**, **emails** |
+| Páginas de unidades com conteúdo local, cardápios e schema | **programmatic-seo**, **schema** |
+| Um programa de criadores para criadores locais de gastronomia ou viagens | **influencer-marketing** |
+| Campanhas sazonais e de eventos para preencher períodos fracos | **events**, **emails** |
+| Uma oferta de captura de e-mail e SMS no site | **popups**, **sms** |
+| Um fluxo de pedido de review após toda estadia ou refeição | **referrals** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Direct booking share:** bookings or orders through owned channels vs intermediaries.
-- **Commission cost per booking:** fees paid to OTAs and delivery apps.
-- **Occupancy and RevPAR:** for hotels, rooms filled and revenue per available room.
-- **Covers and average check:** for restaurants, guests served and spend per guest.
-- **Repeat visit rate:** guests or customers who come back in a period.
-- **Review score and volume per location.**
-- **Loyalty members and active rate:** members who booked or ordered recently.
+- **Parcela de reservas diretas:** reservas ou pedidos por canais próprios vs. intermediários.
+- **Custo de comissão por reserva:** taxas pagas a OTAs e apps de delivery.
+- **Ocupação e RevPAR:** para hotéis, quartos preenchidos e receita por quarto disponível.
+- **Couverts e ticket médio:** para restaurantes, clientes atendidos e gasto por cliente.
+- **Taxa de visitas recorrentes:** hóspedes ou clientes que voltam em um período.
+- **Nota e volume de reviews por unidade.**
+- **Membros do programa de fidelidade e taxa de ativos:** membros que reservaram ou pediram recentemente.

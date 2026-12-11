@@ -1,106 +1,106 @@
-# Link Building Tactics
+# Táticas de Link Building
 
-Playbooks for each tactic in the SKILL.md table: how to find targets, what to send, and what to watch for. Outreach templates are in [prospecting-and-outreach.md](prospecting-and-outreach.md).
+Playbooks de cada tática da tabela do SKILL.md: como encontrar alvos, o que enviar e no que prestar atenção. Os templates de outreach estão em [prospecting-and-outreach.md](prospecting-and-outreach.md).
 
-## Contents
-- Unlinked mention reclamation
-- Partner, integration, customer, and vendor pages
-- Moved, broken, and redirected links
-- "Best X" list inclusion
-- Resource and tools pages
-- Broken link replacement
-- Expert contributions and guest articles
-- Handoffs: PR, podcasts, directories, reviews, communities
+## Conteúdo
+- Recuperação de menções sem link
+- Páginas de parceiros, integrações, clientes e fornecedores
+- Links movidos, quebrados e redirecionados
+- Inclusão em listas "Best X"
+- Páginas de recursos e ferramentas
+- Substituição de links quebrados
+- Contribuições de especialistas e artigos de convidado
+- Passagens para outras skills: PR, podcasts, diretórios, avaliações, comunidades
 
 ---
 
-## Unlinked Mention Reclamation
+## Recuperação de Menções sem Link
 
-Sites that already name your brand, product, founder, or data without linking. The writer has already decided you're relevant, so the ask is small.
+Sites que já citam a sua marca, produto, fundador ou dados sem linkar. O redator já decidiu que você é relevante, então o pedido é pequeno.
 
-**Find them:**
-- Search for the brand in quotes, minus your own domain: `"brand name" -site:yourdomain.com`
-- Repeat for the product names, the founder's name, and the titles of your data studies
-- Use a mention monitor or the mentions report in Ahrefs or Semrush, filtered to pages that don't link to you
-- Run the user's AI prompts and check whether the third-party pages engines cite mention you without a link
+**Como encontrá-los:**
+- Busque a marca entre aspas, excluindo o seu próprio domínio: `"nome da marca" -site:seudominio.com.br`
+- Repita para os nomes dos produtos, o nome do fundador e os títulos dos seus estudos de dados
+- Use um monitor de menções ou o relatório de menções do Ahrefs ou do Semrush, filtrado para páginas que não linkam para você
+- Rode os prompts de IA do usuário e verifique se as páginas de terceiros que os mecanismos citam mencionam você sem link
 
-**Qualify:** skip forum posts, scraped copies, and pages that mention you negatively (those need a response decision before any outreach).
+**Qualifique:** pule posts de fóruns, cópias raspadas e páginas que falam mal de você (essas precisam de uma decisão de resposta antes de qualquer outreach).
 
-**Ask:** one line thanking them for the mention, the exact sentence that mentions you, and the URL that would help their reader most. That's often a specific page rather than the homepage.
+**Peça:** uma linha agradecendo a menção, a frase exata que menciona você e a URL que mais ajudaria o leitor deles. Muitas vezes é uma página específica, e não a home.
 
-Mentions on AI-cited pages count even if the writer declines to add a link. Log them as wins for AI visibility.
+Menções em páginas citadas por IA contam mesmo que o redator se recuse a adicionar um link. Registre-as como vitórias de visibilidade em IA.
 
-## Partner, Integration, Customer, and Vendor Pages
+## Páginas de Parceiros, Integrações, Clientes e Fornecedores
 
-The most relevant links you can get, and the easiest, because there's a business relationship already.
+Os links mais relevantes que você consegue, e os mais fáceis, porque já existe uma relação de negócio.
 
-- **Integration partners:** most have an integrations directory or marketplace listing. Ask for the listing, a partner page, and a mention in their docs where the integration is set up.
-- **Technology vendors:** many tools feature customers in case studies or "built with" pages. Offer a case study.
-- **Customers:** customers who publish their stack, or write about how they work, may link to you. Ask the happy ones, and only ask once.
-- **Agencies and consultants** who implement the product often keep a tools or partners page.
-- **Events you sponsor or speak at** list sponsors and speakers. Check that the link goes to a useful page.
+- **Parceiros de integração:** a maioria tem um diretório de integrações ou uma listagem em marketplace. Peça a listagem, uma página de parceiro e uma menção na documentação deles, no ponto em que a integração é configurada.
+- **Fornecedores de tecnologia:** muitas ferramentas destacam clientes em estudos de caso ou em páginas "built with". Ofereça um estudo de caso.
+- **Clientes:** clientes que publicam a sua stack ou escrevem sobre como trabalham podem linkar para você. Peça aos satisfeitos, e só uma vez.
+- **Agências e consultorias** que implementam o produto costumam manter uma página de ferramentas ou de parceiros.
+- **Eventos que você patrocina ou em que fala** listam patrocinadores e palestrantes. Verifique se o link vai para uma página útil.
 
-Reciprocal links between real partners are normal. A partner page built only to swap links isn't (see [risk-policy.md](risk-policy.md)).
+Links recíprocos entre parceiros reais são normais. Uma página de parceiro construída apenas para trocar links, não (veja [risk-policy.md](risk-policy.md)).
 
-## Moved, Broken, and Redirected Links
+## Links Movidos, Quebrados e Redirecionados
 
-Links you already earned but are losing.
+Links que você já conquistou, mas está perdendo.
 
-1. Export your backlinks and filter to target URLs that return 404 or redirect chains.
-2. Redirect each dead URL (301) to the closest live equivalent. This recovers most of the value without outreach.
-3. For high-value links pointing at redirects, ask the site to update the URL directly.
-4. After any site migration or URL change, rerun this check. Migrations lose more links than most outreach campaigns earn.
+1. Exporte os seus backlinks e filtre as URLs-alvo que retornam 404 ou cadeias de redirecionamento.
+2. Redirecione cada URL morta (301) para o equivalente ativo mais próximo. Isso recupera a maior parte do valor sem outreach.
+3. Para links de alto valor que apontam para redirecionamentos, peça ao site que atualize a URL diretamente.
+4. Depois de qualquer migração de site ou mudança de URL, rode essa checagem de novo. As migrações perdem mais links do que a maioria das campanhas de outreach conquista.
 
-## "Best X" List Inclusion
+## Inclusão em Listas "Best X"
 
-The listicles and comparison articles that rank for "best [category]" queries, and that AI engines cite when asked the same question. For AI shortlists, these are the most valuable pages in the category.
+Os listicles e artigos de comparação que ranqueiam para buscas "best [categoria]" e que os mecanismos de IA citam quando recebem a mesma pergunta. Para as shortlists de IA, são as páginas mais valiosas da categoria.
 
-**Find them:**
-- Search the category's "best X," "top X," "X alternatives," and "X vs Y" queries, plus variants by use case and audience ("best X for agencies")
-- Run the same questions through ChatGPT, Perplexity, Gemini, and AI Overviews and record which articles get cited
-- Check which lists name two or more of your competitors but not you
+**Como encontrá-los:**
+- Pesquise as buscas "best X", "top X", "alternativas a X" e "X vs Y" da categoria, mais as variantes por caso de uso e público ("best X for agencies")
+- Faça as mesmas perguntas no ChatGPT, Perplexity, Gemini e AI Overviews e registre quais artigos são citados
+- Verifique quais listas citam dois ou mais dos seus concorrentes, mas não você
 
-**Qualify:** prefer lists that are updated, rank or get cited, and evaluate products with some evidence. A list that sells every slot is advertising; any placement there needs a `sponsored` link and a disclosure.
+**Qualifique:** prefira listas atualizadas, que ranqueiam ou são citadas e que avaliam os produtos com alguma evidência. Uma lista que vende todas as posições é publicidade; qualquer placement nela precisa de um link `sponsored` e de uma divulgação.
 
-**Ask:** offer what the writer needs to evaluate you honestly: a short product summary, who it's best for, pricing, a free account or demo, and screenshots. Don't ask to be ranked first. Lists that rank the category leader first and explain where alternatives win tend to be the ones engines trust.
+**Peça:** ofereça o que o redator precisa para avaliar você com honestidade: um resumo curto do produto, para quem é mais indicado, preços, uma conta grátis ou demo e screenshots. Não peça para ser ranqueado em primeiro. As listas que colocam o líder da categoria em primeiro e explicam onde as alternativas vencem tendem a ser as que os mecanismos consideram confiáveis.
 
-**Watch for:** writers who want payment for inclusion. Paying is allowed only with a qualifying link attribute and a disclosure; decide whether the placement is worth it for referral traffic and AI visibility alone.
+**Atenção:** redatores que querem pagamento pela inclusão. Pagar só é permitido com um atributo de link qualificador e uma divulgação; decida se o placement vale a pena apenas pelo tráfego de referência e pela visibilidade em IA.
 
-## Resource and Tools Pages
+## Páginas de Recursos e Ferramentas
 
-Curated pages that list tools, guides, or templates in a niche: university resource pages, association member resources, "tools we use" pages, and curated GitHub "awesome" lists.
+Páginas curadas que listam ferramentas, guias ou templates de um nicho: páginas de recursos de universidades, recursos para membros de associações, páginas "tools we use" e listas "awesome" curadas no GitHub.
 
-**Find them:** `"[topic]" inurl:resources`, `"[topic]" "useful links"`, `"[topic]" intitle:tools`, `awesome-[topic]` on GitHub.
+**Como encontrá-las:** `"[tema]" inurl:resources`, `"[tema]" "useful links"`, `"[tema]" intitle:tools`, `awesome-[tema]` no GitHub.
 
-**Ask:** point to the one asset that fits the list. Product homepages rarely belong on resource pages; free tools, templates, and guides do.
+**Peça:** aponte o único ativo que se encaixa na lista. Homepages de produtos raramente pertencem a páginas de recursos; ferramentas gratuitas, templates e guias, sim.
 
-## Broken Link Replacement
+## Substituição de Links Quebrados
 
-A dead link on someone else's page that your asset could replace.
+Um link morto na página de outra pessoa que o seu ativo poderia substituir.
 
-1. Find pages in your niche with outbound links to 404s. Ahrefs and Semrush both report broken outbound links on a domain; the Wayback Machine shows what the dead page contained.
-2. Pick dead resources that many pages linked to. One dead study with 50 linking pages is 50 prospects.
-3. Make sure your replacement covers what the dead page did. If it doesn't, build it first or skip it.
-4. Tell the site owner which link is broken and where (they get a fix), then offer your page as one replacement.
+1. Encontre páginas do seu nicho com links de saída para 404. O Ahrefs e o Semrush reportam links de saída quebrados de um domínio; o Wayback Machine mostra o que a página morta continha.
+2. Escolha recursos mortos que muitas páginas linkavam. Um estudo morto com 50 páginas linkando para ele são 50 prospects.
+3. Garanta que a sua substituição cubra o que a página morta cobria. Se não cobrir, construa-a primeiro ou pule.
+4. Diga ao dono do site qual link está quebrado e onde (ele ganha uma correção) e depois ofereça a sua página como uma substituição.
 
-## Expert Contributions and Guest Articles
+## Contribuições de Especialistas e Artigos de Convidado
 
-Writing for editorial sites your buyers read. The point is reach and credibility with that audience; the link is a side effect.
+Escrever para sites editoriais que os seus compradores leem. O objetivo é alcance e credibilidade com essa audiência; o link é um efeito colateral.
 
-- Pitch topics where the author has real expertise and the site has a gap.
-- Write for sites with editorial standards, where an editor reviews submissions. Skip sites with a "write for us" page that accepts anything on any topic, and anyone selling guest-post slots.
-- Use a branded or plain-language link in the author bio and at most one contextual link where it helps the reader. Keyword-rich anchors in guest posts are a named example of link spam.
-- Expert quote requests and roundup contributions are lighter-weight versions of the same tactic; see **public-relations** for journalist request platforms.
+- Proponha temas em que o autor tenha expertise real e o site tenha uma lacuna.
+- Escreva para sites com padrões editoriais, em que um editor revisa as submissões. Pule sites com uma página "write for us" que aceita qualquer coisa sobre qualquer assunto e quem vende vagas de guest post.
+- Use um link de marca ou em linguagem simples na bio do autor e, no máximo, um link contextual onde ajude o leitor. Âncoras ricas em palavras-chave em guest posts são um exemplo citado de link spam.
+- Pedidos de citação de especialistas e contribuições em roundups são versões mais leves da mesma tática; veja **public-relations** para plataformas de pedidos de jornalistas.
 
-## Handoffs
+## Passagens para Outras Skills
 
-These tactics have their own skills. Use them, then count the results here.
+Essas táticas têm skills próprias. Use-as e depois conte os resultados aqui.
 
-| Tactic | Skill | What it adds for links and citations |
+| Tática | Skill | O que acrescenta em links e citações |
 |---|---|---|
-| Data-led digital PR, newsjacking, journalist requests | **public-relations** | Editorial links from news and trade press; the highest ceiling and the most effort |
-| Podcast guesting | **public-relations** | Show-notes links, and transcripts that AI engines can retrieve |
-| Startup, SaaS, AI, and MCP directories | **directory-submissions** | A foundation of relevant links and discovery |
-| G2, Capterra, and other review platforms | **referrals** | Review pages that AI engines cite for shortlists |
-| Reddit, Slack, Discord, and forums | **community-marketing** | Mentions in threads engines retrieve. Participate as yourself and disclose your affiliation; planted posts and sockpuppet accounts break platform rules and get removed |
-| Co-authored content and partner campaigns | **co-marketing** | Links from partners' audiences, with relevant reciprocal linking |
+| PR digital baseado em dados, newsjacking, pedidos de jornalistas | **public-relations** | Links editoriais da imprensa de notícias e especializada; o maior potencial e o maior esforço |
+| Participação em podcasts | **public-relations** | Links nas notas do episódio e transcrições que os mecanismos de IA conseguem recuperar |
+| Diretórios de startups, SaaS, IA e MCP | **directory-submissions** | Uma base de links relevantes e de descoberta |
+| G2, Capterra e outras plataformas de avaliação | **referrals** | Páginas de avaliação que os mecanismos de IA citam para shortlists |
+| Reddit, Slack, Discord e fóruns | **community-marketing** | Menções em threads que os mecanismos recuperam. Participe como você mesmo e divulgue a sua afiliação; posts plantados e contas fantasma quebram as regras das plataformas e são removidos |
+| Conteúdo em coautoria e campanhas com parceiros | **co-marketing** | Links das audiências dos parceiros, com links recíprocos relevantes |

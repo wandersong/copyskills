@@ -1,515 +1,515 @@
-# Email Types Reference
+# Referência de Tipos de E-mail
 
-A comprehensive guide to lifecycle and campaign emails. Use this as an audit checklist and implementation reference.
+Um guia abrangente de e-mails de ciclo de vida e de campanha. Use como checklist de auditoria e referência de implementação.
 
-## Contents
-- Onboarding Emails (new users series, new customers series, key onboarding step reminder, new user invite)
-- Retention Emails (upgrade to paid, upgrade to higher plan, ask for review, offer support proactively, product usage report, NPS survey, referral program)
-- Billing Emails (switch to annual, failed payment recovery, cancellation survey, upcoming renewal reminder)
-- Usage Emails (daily/weekly/monthly summary, key event or milestone notifications)
-- Win-Back Emails (expired trials, cancelled customers)
-- Campaign Emails (monthly roundup/newsletter, seasonal promotions, product updates, industry news roundup, pricing update)
-- Email Audit Checklist (onboarding, retention, billing, usage, win-back, campaigns)
+## Conteúdo
+- E-mails de Onboarding (série para novos usuários, série para novos clientes, lembrete de etapa-chave do onboarding, convite para novo usuário)
+- E-mails de Retenção (upgrade para pago, upgrade para plano superior, pedido de review, oferta proativa de suporte, relatório de uso do produto, pesquisa de NPS, programa de indicação)
+- E-mails de Cobrança (migração para anual, recuperação de pagamento falho, pesquisa de cancelamento, lembrete de renovação próxima)
+- E-mails de Uso (resumo diário/semanal/mensal, notificações de eventos-chave ou marcos)
+- E-mails de Win-Back (trials expirados, clientes que cancelaram)
+- E-mails de Campanha (resumo mensal/newsletter, promoções sazonais, novidades do produto, resumo de notícias do setor, atualização de preços)
+- Checklist de Auditoria de E-mail (onboarding, retenção, cobrança, uso, win-back, campanhas)
 
-## Onboarding Emails
+## E-mails de Onboarding
 
-### New Users Series
-**Trigger**: User signs up (free or trial)
-**Goal**: Activate user, drive to aha moment
-**Typical sequence**: 5-7 emails over 14 days
+### Série para Novos Usuários
+**Gatilho**: o usuário se cadastra (gratuito ou trial)
+**Objetivo**: ativar o usuário, levá-lo ao momento "aha"
+**Sequência típica**: 5 a 7 e-mails ao longo de 14 dias
 
-- Email 1: Welcome + single next step (immediate)
-- Email 2: Quick win / getting started (day 1)
-- Email 3: Key feature highlight (day 3)
-- Email 4: Success story / social proof (day 5)
-- Email 5: Check-in + offer help (day 7)
-- Email 6: Advanced tip (day 10)
-- Email 7: Upgrade prompt or next milestone (day 14)
+- E-mail 1: boas-vindas + um único próximo passo (imediato)
+- E-mail 2: vitória rápida / primeiros passos (dia 1)
+- E-mail 3: destaque de feature-chave (dia 3)
+- E-mail 4: caso de sucesso / prova social (dia 5)
+- E-mail 5: check-in + oferta de ajuda (dia 7)
+- E-mail 6: dica avançada (dia 10)
+- E-mail 7: convite ao upgrade ou próximo marco (dia 14)
 
-**Key metrics**: Activation rate, feature adoption
-
----
-
-### New Customers Series
-**Trigger**: User converts to paid
-**Goal**: Reinforce purchase decision, drive adoption, reduce early churn
-**Typical sequence**: 3-5 emails over 14 days
-
-- Email 1: Thank you + what's next (immediate)
-- Email 2: Getting full value — setup checklist (day 2)
-- Email 3: Pro tips for paid features (day 5)
-- Email 4: Success story from similar customer (day 7)
-- Email 5: Check-in + introduce support resources (day 14)
-
-**Key point**: Different from new user series—they've committed. Focus on reinforcement and expansion, not conversion.
+**Métricas-chave**: taxa de ativação, adoção de features
 
 ---
 
-### Key Onboarding Step Reminder
-**Trigger**: User hasn't completed critical setup step after X time
-**Goal**: Nudge completion of high-value action
-**Format**: Single email or 2-3 email mini-sequence
+### Série para Novos Clientes
+**Gatilho**: o usuário converte para pago
+**Objetivo**: reforçar a decisão de compra, impulsionar a adoção, reduzir o churn inicial
+**Sequência típica**: 3 a 5 e-mails ao longo de 14 dias
 
-**Example triggers**:
-- Hasn't connected integration after 48 hours
-- Hasn't invited team member after 3 days
-- Hasn't completed profile after 24 hours
+- E-mail 1: agradecimento + o que vem a seguir (imediato)
+- E-mail 2: aproveitar todo o valor: checklist de configuração (dia 2)
+- E-mail 3: dicas avançadas para as features pagas (dia 5)
+- E-mail 4: caso de sucesso de um cliente semelhante (dia 7)
+- E-mail 5: check-in + apresentar recursos de suporte (dia 14)
 
-**Copy approach**:
-- Remind them what they started
-- Explain why this step matters
-- Make it easy (direct link to complete)
-- Offer help if stuck
+**Ponto-chave**: diferente da série para novos usuários, eles já se comprometeram. Foque em reforço e expansão, não em conversão.
 
 ---
 
-### New User Invite
-**Trigger**: Existing user invites teammate
-**Goal**: Activate the invited user
-**Recipient**: The person being invited
+### Lembrete de Etapa-Chave do Onboarding
+**Gatilho**: o usuário não concluiu uma etapa crítica de configuração depois de X tempo
+**Objetivo**: incentivar a conclusão de uma ação de alto valor
+**Formato**: e-mail único ou minissequência de 2 a 3 e-mails
 
-- Email 1: You've been invited (immediate)
-- Email 2: Reminder if not accepted (day 2)
-- Email 3: Final reminder (day 5)
+**Exemplos de gatilhos**:
+- Não conectou a integração depois de 48 horas
+- Não convidou um colega depois de 3 dias
+- Não completou o perfil depois de 24 horas
 
-**Copy approach**:
-- Personalize with inviter's name
-- Explain what they're joining
-- Single CTA to accept invite
-- Social proof optional
-
----
-
-## Retention Emails
-
-### Upgrade to Paid
-**Trigger**: Free user shows engagement, or trial ending
-**Goal**: Convert free to paid
-**Typical sequence**: 3-5 emails
-
-**Trigger options**:
-- Time-based (trial day 10, 12, 14)
-- Behavior-based (hit usage limit, used premium feature)
-- Engagement-based (highly active free user)
-
-**Sequence structure**:
-- Value summary: What they've accomplished
-- Feature comparison: What they're missing
-- Social proof: Who else upgraded
-- Urgency: Trial ending, limited offer
-- Final: Last chance + easy path
+**Abordagem de copy**:
+- Lembre o que eles começaram
+- Explique por que essa etapa importa
+- Facilite (link direto para concluir)
+- Ofereça ajuda se estiverem travados
 
 ---
 
-### Upgrade to Higher Plan
-**Trigger**: User approaching plan limits or using features available on higher tier
-**Goal**: Upsell to next tier
-**Format**: Single email or 2-3 email sequence
+### Convite para Novo Usuário
+**Gatilho**: um usuário existente convida um colega
+**Objetivo**: ativar o usuário convidado
+**Destinatário**: a pessoa que está sendo convidada
 
-**Trigger examples**:
-- 80% of seat limit reached
-- 90% of storage/usage limit
-- Tried to use higher-tier feature
-- Power user behavior patterns
+- E-mail 1: você foi convidado (imediato)
+- E-mail 2: lembrete se não aceitou (dia 2)
+- E-mail 3: lembrete final (dia 5)
 
-**Copy approach**:
-- Acknowledge their growth (positive framing)
-- Show what next tier unlocks
-- Quantify value vs. cost
-- Easy upgrade path
+**Abordagem de copy**:
+- Personalize com o nome de quem convidou
+- Explique ao que estão se juntando
+- Um único CTA para aceitar o convite
+- Prova social é opcional
 
 ---
 
-### Ask for Review
-**Trigger**: Customer milestone (30/60/90 days, key achievement, support resolution)
-**Goal**: Generate social proof on G2, Capterra, app stores
-**Format**: Single email
+## E-mails de Retenção
 
-**Best timing**:
-- After positive support interaction
-- After achieving measurable result
-- After renewal
-- NOT after billing issues or bugs
+### Upgrade para Pago
+**Gatilho**: o usuário gratuito demonstra engajamento, ou o trial está acabando
+**Objetivo**: converter de gratuito para pago
+**Sequência típica**: 3 a 5 e-mails
 
-**Copy approach**:
-- Thank them for being a customer
-- Mention specific value/milestone if possible
-- Explain why reviews matter (help others decide)
-- Direct link to review platform
-- Keep it short—this is an ask
+**Opções de gatilho**:
+- Baseado em tempo (dia 10, 12, 14 do trial)
+- Baseado em comportamento (atingiu o limite de uso, usou uma feature premium)
+- Baseado em engajamento (usuário gratuito muito ativo)
 
----
-
-### Offer Support Proactively
-**Trigger**: Signs of struggle (drop in usage, failed actions, error encounters)
-**Goal**: Save at-risk user, improve experience
-**Format**: Single email
-
-**Trigger examples**:
-- Usage dropped significantly week-over-week
-- Multiple failed attempts at action
-- Viewed help docs repeatedly
-- Stuck at same onboarding step
-
-**Copy approach**:
-- Genuine concern tone
-- Specific: "I noticed you..." (if data allows)
-- Offer direct help (not just link to docs)
-- Personal from support or CSM
-- No sales pitch—pure help
+**Estrutura da sequência**:
+- Resumo de valor: o que eles realizaram
+- Comparação de features: o que estão perdendo
+- Prova social: quem mais fez upgrade
+- Urgência: trial acabando, oferta limitada
+- Final: última chance + caminho fácil
 
 ---
 
-### Product Usage Report
-**Trigger**: Time-based (weekly, monthly, quarterly)
-**Goal**: Demonstrate value, drive engagement, reduce churn
-**Format**: Single email, recurring
+### Upgrade para Plano Superior
+**Gatilho**: o usuário está se aproximando dos limites do plano ou usando features disponíveis num plano superior
+**Objetivo**: upsell para o plano seguinte
+**Formato**: e-mail único ou sequência de 2 a 3 e-mails
 
-**What to include**:
-- Key metrics/activity summary
-- Comparison to previous period
-- Achievements/milestones
-- Suggestions for improvement
-- Light CTA to explore more
+**Exemplos de gatilhos**:
+- 80% do limite de usuários atingido
+- 90% do limite de armazenamento/uso
+- Tentou usar uma feature de plano superior
+- Padrões de comportamento de power user
 
-**Examples**:
-- "You saved X hours this month"
-- "Your team completed X projects"
-- "You're in the top X% of users"
-
-**Key point**: Make them feel good and remind them of value delivered.
+**Abordagem de copy**:
+- Reconheça o crescimento deles (enquadramento positivo)
+- Mostre o que o plano seguinte libera
+- Quantifique valor vs. custo
+- Caminho de upgrade fácil
 
 ---
 
-### NPS Survey
-**Trigger**: Time-based (quarterly) or event-based (post-milestone)
-**Goal**: Measure satisfaction, identify promoters and detractors
-**Format**: Single email
+### Pedido de Review
+**Gatilho**: marco do cliente (30/60/90 dias, conquista importante, resolução de suporte)
+**Objetivo**: gerar prova social no G2, Capterra, lojas de apps
+**Formato**: e-mail único
 
-**Best practices**:
-- Keep it simple: Just the NPS question initially
-- Follow-up form for "why" based on score
-- Personal sender (CEO, founder, CSM)
-- Tell them how you'll use feedback
+**Melhor timing**:
+- Depois de uma interação positiva de suporte
+- Depois de alcançar um resultado mensurável
+- Depois da renovação
+- NÃO depois de problemas de cobrança ou bugs
 
-**Follow-up based on score**:
-- Promoters (9-10): Thank + ask for review/referral
-- Passives (7-8): Ask what would make it a 10
-- Detractors (0-6): Personal outreach to understand issues
-
----
-
-### Referral Program
-**Trigger**: Customer milestone, promoter NPS score, or campaign
-**Goal**: Generate referrals
-**Format**: Single email or periodic reminders
-
-**Good timing**:
-- After positive NPS response
-- After customer achieves result
-- After renewal
-- Seasonal campaigns
-
-**Copy approach**:
-- Remind them of their success
-- Explain the referral offer clearly
-- Make sharing easy (unique link)
-- Show what's in it for them AND referee
+**Abordagem de copy**:
+- Agradeça por ser cliente
+- Mencione o valor/marco específico, se possível
+- Explique por que os reviews importam (ajudam outros a decidir)
+- Link direto para a plataforma de reviews
+- Mantenha curto: isto é um pedido
 
 ---
 
-## Billing Emails
+### Oferta Proativa de Suporte
+**Gatilho**: sinais de dificuldade (queda de uso, ações que falham, erros encontrados)
+**Objetivo**: salvar o usuário em risco, melhorar a experiência
+**Formato**: e-mail único
 
-### Switch to Annual
-**Trigger**: Monthly subscriber at renewal time or campaign
-**Goal**: Convert monthly to annual (improve LTV, reduce churn)
-**Format**: Single email or 2-email sequence
+**Exemplos de gatilhos**:
+- O uso caiu bastante semana a semana
+- Várias tentativas fracassadas de uma ação
+- Viu a documentação de ajuda repetidas vezes
+- Travado na mesma etapa do onboarding
 
-**Value proposition**:
-- Calculate exact savings
-- Additional benefits (if any)
-- Lock in current price messaging
-- Easy one-click switch
-
-**Best timing**:
-- Around monthly renewal date
-- End of year / new year
-- After 3-6 months of loyalty
-- Price increase announcement (lock in old rate)
-
----
-
-### Failed Payment Recovery
-**Trigger**: Payment fails
-**Goal**: Recover revenue, retain customer
-**Typical sequence**: 3-4 emails over 7-14 days
-
-**Sequence structure**:
-- Email 1 (Day 0): Friendly notice, update payment link
-- Email 2 (Day 3): Reminder, service may be interrupted
-- Email 3 (Day 7): Urgent, account will be suspended
-- Email 4 (Day 10-14): Final notice, what they'll lose
-
-**Copy approach**:
-- Assume it's an accident (card expired, etc.)
-- Clear, direct, no guilt
-- Single CTA to update payment
-- Explain what happens if not resolved
-
-**Key metrics**: Recovery rate, time to recovery
+**Abordagem de copy**:
+- Tom de preocupação genuína
+- Específico: "Percebi que você..." (se os dados permitirem)
+- Ofereça ajuda direta (não só um link para a documentação)
+- Pessoal, vindo do suporte ou do CSM
+- Sem pitch de vendas: ajuda pura
 
 ---
 
-### Cancellation Survey
-**Trigger**: User cancels subscription
-**Goal**: Learn why, opportunity to save
-**Format**: Single email (immediate)
+### Relatório de Uso do Produto
+**Gatilho**: baseado em tempo (semanal, mensal, trimestral)
+**Objetivo**: demonstrar valor, impulsionar engajamento, reduzir churn
+**Formato**: e-mail único, recorrente
 
-**Options**:
-- In-app survey at cancellation (better completion)
-- Follow-up email if they skip in-app
-- Personal outreach for high-value accounts
+**O que incluir**:
+- Resumo de métricas/atividade-chave
+- Comparação com o período anterior
+- Conquistas/marcos
+- Sugestões de melhoria
+- CTA leve para explorar mais
 
-**Questions to ask**:
-- Primary reason for cancelling
-- What could we have done better
-- Would anything change your mind
-- Can we help with transition
+**Exemplos**:
+- "Você economizou X horas neste mês"
+- "Seu time concluiu X projetos"
+- "Você está entre os X% principais dos usuários"
 
-**Winback opportunity**: Based on reason, offer targeted save (discount, pause, downgrade, training).
-
----
-
-### Upcoming Renewal Reminder
-**Trigger**: X days before renewal (14 or 30 days typical)
-**Goal**: No surprise charges, opportunity to expand
-**Format**: Single email
-
-**What to include**:
-- Renewal date and amount
-- What's included in renewal
-- How to update payment/plan
-- Changes to pricing/features (if any)
-- Optional: Upsell opportunity
-
-**Required for**: Annual subscriptions, high-value contracts
+**Ponto-chave**: faça-os se sentirem bem e lembre-os do valor entregue.
 
 ---
 
-## Usage Emails
+### Pesquisa de NPS
+**Gatilho**: baseado em tempo (trimestral) ou em evento (pós-marco)
+**Objetivo**: medir satisfação, identificar promotores e detratores
+**Formato**: e-mail único
 
-### Daily/Weekly/Monthly Summary
-**Trigger**: Time-based
-**Goal**: Drive engagement, demonstrate value
-**Format**: Single email, recurring
+**Boas práticas**:
+- Mantenha simples: inicialmente, só a pergunta de NPS
+- Formulário de acompanhamento para o "por quê", conforme a nota
+- Remetente pessoal (CEO, fundador, CSM)
+- Diga como você vai usar o feedback
 
-**Content by frequency**:
-- **Daily**: Notifications, quick stats (for high-engagement products)
-- **Weekly**: Activity summary, highlights, suggestions
-- **Monthly**: Comprehensive report, achievements, ROI if calculable
-
-**Structure**:
-- Key metrics at a glance
-- Notable achievements
-- Activity breakdown
-- Suggestions / what to try next
-- CTA to dive deeper
-
-**Personalization**: Must be relevant to their actual usage. Empty reports are worse than no report.
+**Acompanhamento conforme a nota**:
+- Promotores (9-10): agradeça + peça review/indicação
+- Neutros (7-8): pergunte o que o tornaria um 10
+- Detratores (0-6): contato pessoal para entender os problemas
 
 ---
 
-### Key Event or Milestone Notifications
-**Trigger**: Specific achievement or event
-**Goal**: Celebrate, drive continued engagement
-**Format**: Single email per event
+### Programa de Indicação
+**Gatilho**: marco do cliente, nota de promotor no NPS ou campanha
+**Objetivo**: gerar indicações
+**Formato**: e-mail único ou lembretes periódicos
 
-**Milestone examples**:
-- First [action] completed
-- 10th/100th [thing] created
-- Goal achieved
-- Team collaboration milestone
-- Usage streak
+**Bom timing**:
+- Depois de uma resposta positiva no NPS
+- Depois de o cliente alcançar um resultado
+- Depois da renovação
+- Campanhas sazonais
 
-**Copy approach**:
-- Celebration tone
-- Specific achievement
-- Context (compared to others, compared to before)
-- What's next / next milestone
-
----
-
-## Win-Back Emails
-
-### Expired Trials
-**Trigger**: Trial ended without conversion
-**Goal**: Convert or re-engage
-**Typical sequence**: 3-4 emails over 30 days
-
-**Sequence structure**:
-- Email 1 (Day 1 post-expiry): Trial ended, here's what you're missing
-- Email 2 (Day 7): What held you back? (gather feedback)
-- Email 3 (Day 14): Incentive offer (discount, extended trial)
-- Email 4 (Day 30): Final reach-out, door is open
-
-**Segmentation**: Different approach based on trial engagement level:
-- High engagement: Focus on removing friction to convert
-- Low engagement: Offer fresh start, more onboarding help
-- No engagement: Ask what happened, offer demo/call
+**Abordagem de copy**:
+- Lembre-os do sucesso que tiveram
+- Explique claramente a oferta de indicação
+- Facilite o compartilhamento (link único)
+- Mostre o que há para eles E para o indicado
 
 ---
 
-### Cancelled Customers
-**Trigger**: Time after cancellation (30, 60, 90 days)
-**Goal**: Win back churned customers
-**Typical sequence**: 2-3 emails spread over 90 days
+## E-mails de Cobrança
 
-**Sequence structure**:
-- Email 1 (Day 30): What's new since you left
-- Email 2 (Day 60): We've addressed [common reason]
-- Email 3 (Day 90): Special offer to return
+### Migração para o Plano Anual
+**Gatilho**: assinante mensal na hora da renovação ou campanha
+**Objetivo**: converter de mensal para anual (melhorar LTV, reduzir churn)
+**Formato**: e-mail único ou sequência de 2 e-mails
 
-**Copy approach**:
-- No guilt, no desperation
-- Genuine updates and improvements
-- Personalize based on cancellation reason if known
-- Make return easy
+**Proposta de valor**:
+- Calcule a economia exata
+- Benefícios adicionais (se houver)
+- Mensagem de travar o preço atual
+- Migração fácil, com um clique
 
-**Key point**: They're more likely to return if their reason was addressed.
-
----
-
-## Campaign Emails
-
-### Monthly Roundup / Newsletter
-**Trigger**: Time-based (monthly)
-**Goal**: Engagement, brand presence, content distribution
-**Format**: Single email, recurring
-
-**Content mix**:
-- Product updates and tips
-- Customer stories
-- Educational content
-- Company news
-- Industry insights
-
-**Best practices**:
-- Consistent send day/time
-- Scannable format
-- Mix of content types
-- One primary CTA focus
-- Unsubscribe is okay—keeps list healthy
+**Melhor timing**:
+- Perto da data de renovação mensal
+- Fim do ano / ano novo
+- Depois de 3 a 6 meses de fidelidade
+- Anúncio de aumento de preço (travar a taxa antiga)
 
 ---
 
-### Seasonal Promotions
-**Trigger**: Calendar events (Black Friday, New Year, etc.)
-**Goal**: Drive conversions with timely offer
-**Format**: Campaign burst (2-4 emails)
+### Recuperação de Pagamento Falho
+**Gatilho**: o pagamento falha
+**Objetivo**: recuperar receita, reter o cliente
+**Sequência típica**: 3 a 4 e-mails ao longo de 7 a 14 dias
 
-**Common opportunities**:
-- New Year (fresh start, annual planning)
-- End of fiscal year (budget spending)
+**Estrutura da sequência**:
+- E-mail 1 (Dia 0): aviso amigável, link para atualizar o pagamento
+- E-mail 2 (Dia 3): lembrete, o serviço pode ser interrompido
+- E-mail 3 (Dia 7): urgente, a conta será suspensa
+- E-mail 4 (Dia 10-14): aviso final, o que eles vão perder
+
+**Abordagem de copy**:
+- Presuma que foi um acidente (cartão vencido etc.)
+- Claro, direto, sem culpa
+- Um único CTA para atualizar o pagamento
+- Explique o que acontece se não for resolvido
+
+**Métricas-chave**: taxa de recuperação, tempo até a recuperação
+
+---
+
+### Pesquisa de Cancelamento
+**Gatilho**: o usuário cancela a assinatura
+**Objetivo**: descobrir o motivo, oportunidade de salvar
+**Formato**: e-mail único (imediato)
+
+**Opções**:
+- Pesquisa dentro do app no momento do cancelamento (melhor conclusão)
+- E-mail de acompanhamento se pularem a pesquisa no app
+- Contato pessoal para contas de alto valor
+
+**Perguntas a fazer**:
+- Principal motivo do cancelamento
+- O que poderíamos ter feito melhor
+- Algo mudaria sua decisão
+- Podemos ajudar na transição
+
+**Oportunidade de win-back**: com base no motivo, ofereça uma retenção direcionada (desconto, pausa, downgrade, treinamento).
+
+---
+
+### Lembrete de Renovação Próxima
+**Gatilho**: X dias antes da renovação (14 ou 30 dias é típico)
+**Objetivo**: nenhuma cobrança-surpresa, oportunidade de expandir
+**Formato**: e-mail único
+
+**O que incluir**:
+- Data e valor da renovação
+- O que está incluído na renovação
+- Como atualizar o pagamento/plano
+- Mudanças em preços/features (se houver)
+- Opcional: oportunidade de upsell
+
+**Obrigatório para**: assinaturas anuais, contratos de alto valor
+
+---
+
+## E-mails de Uso
+
+### Resumo Diário/Semanal/Mensal
+**Gatilho**: baseado em tempo
+**Objetivo**: impulsionar engajamento, demonstrar valor
+**Formato**: e-mail único, recorrente
+
+**Conteúdo por frequência**:
+- **Diário**: notificações, estatísticas rápidas (para produtos de alto engajamento)
+- **Semanal**: resumo de atividade, destaques, sugestões
+- **Mensal**: relatório abrangente, conquistas, ROI se calculável
+
+**Estrutura**:
+- Métricas-chave num relance
+- Conquistas notáveis
+- Detalhamento da atividade
+- Sugestões / o que experimentar a seguir
+- CTA para aprofundar
+
+**Personalização**: deve ser relevante para o uso real. Relatórios vazios são piores do que nenhum relatório.
+
+---
+
+### Notificações de Eventos-Chave ou Marcos
+**Gatilho**: conquista ou evento específico
+**Objetivo**: celebrar, impulsionar o engajamento contínuo
+**Formato**: um e-mail por evento
+
+**Exemplos de marcos**:
+- Primeira [ação] concluída
+- 10º/100º [item] criado
+- Meta alcançada
+- Marco de colaboração em equipe
+- Sequência de dias de uso
+
+**Abordagem de copy**:
+- Tom de celebração
+- Conquista específica
+- Contexto (em comparação com outros, em comparação com antes)
+- O que vem a seguir / próximo marco
+
+---
+
+## E-mails de Win-Back
+
+### Trials Expirados
+**Gatilho**: o trial terminou sem conversão
+**Objetivo**: converter ou reengajar
+**Sequência típica**: 3 a 4 e-mails ao longo de 30 dias
+
+**Estrutura da sequência**:
+- E-mail 1 (Dia 1 após a expiração): o trial acabou, veja o que você está perdendo
+- E-mail 2 (Dia 7): o que te segurou? (colete feedback)
+- E-mail 3 (Dia 14): oferta de incentivo (desconto, trial estendido)
+- E-mail 4 (Dia 30): contato final, a porta está aberta
+
+**Segmentação**: abordagem diferente conforme o nível de engajamento no trial:
+- Alto engajamento: foque em remover o atrito para converter
+- Baixo engajamento: ofereça um recomeço, mais ajuda no onboarding
+- Nenhum engajamento: pergunte o que aconteceu, ofereça demo/ligação
+
+---
+
+### Clientes que Cancelaram
+**Gatilho**: tempo após o cancelamento (30, 60, 90 dias)
+**Objetivo**: reconquistar clientes que deram churn
+**Sequência típica**: 2 a 3 e-mails distribuídos em 90 dias
+
+**Estrutura da sequência**:
+- E-mail 1 (Dia 30): o que há de novo desde que você saiu
+- E-mail 2 (Dia 60): resolvemos [motivo comum]
+- E-mail 3 (Dia 90): oferta especial para voltar
+
+**Abordagem de copy**:
+- Sem culpa, sem desespero
+- Novidades e melhorias genuínas
+- Personalize com base no motivo do cancelamento, se conhecido
+- Facilite o retorno
+
+**Ponto-chave**: é mais provável que voltem se o motivo deles foi resolvido.
+
+---
+
+## E-mails de Campanha
+
+### Resumo Mensal / Newsletter
+**Gatilho**: baseado em tempo (mensal)
+**Objetivo**: engajamento, presença de marca, distribuição de conteúdo
+**Formato**: e-mail único, recorrente
+
+**Mix de conteúdo**:
+- Novidades e dicas do produto
+- Histórias de clientes
+- Conteúdo educacional
+- Notícias da empresa
+- Insights do setor
+
+**Boas práticas**:
+- Dia/horário de envio consistente
+- Formato escaneável
+- Mix de tipos de conteúdo
+- Foco em um CTA principal
+- Descadastro é aceitável: mantém a lista saudável
+
+---
+
+### Promoções Sazonais
+**Gatilho**: eventos do calendário (Black Friday, Ano Novo etc.)
+**Objetivo**: impulsionar conversões com uma oferta oportuna
+**Formato**: rajada de campanha (2 a 4 e-mails)
+
+**Oportunidades comuns**:
+- Ano Novo (recomeço, planejamento anual)
+- Fim do ano fiscal (gasto de orçamento)
 - Black Friday / Cyber Monday
-- Industry-specific seasons
-- Back to school / work
+- Temporadas específicas do setor
+- Volta às aulas / ao trabalho
 
-**Sequence structure**:
-- Announcement: Offer reveal
-- Reminder: Midway through promotion
-- Last chance: Final hours
-
----
-
-### Product Updates
-**Trigger**: New feature release
-**Goal**: Adoption, engagement, demonstrate momentum
-**Format**: Single email per major release
-
-**What to include**:
-- What's new (clear and simple)
-- Why it matters (benefit, not just feature)
-- How to use it (direct link)
-- Who asked for it (community acknowledgment)
-
-**Segmentation**: Consider targeting based on relevance:
-- Users who would benefit most
-- Users who requested feature
-- Power users first (for beta feel)
+**Estrutura da sequência**:
+- Anúncio: revelação da oferta
+- Lembrete: no meio da promoção
+- Última chance: últimas horas
 
 ---
 
-### Industry News Roundup
-**Trigger**: Time-based (weekly or monthly)
-**Goal**: Thought leadership, engagement, brand value
-**Format**: Curated newsletter
+### Novidades do Produto
+**Gatilho**: lançamento de nova feature
+**Objetivo**: adoção, engajamento, demonstrar tração
+**Formato**: um e-mail por lançamento importante
 
-**Content**:
-- Curated news and links
-- Your take / commentary
-- What it means for readers
-- How your product helps
+**O que incluir**:
+- O que há de novo (claro e simples)
+- Por que importa (benefício, não só a feature)
+- Como usar (link direto)
+- Quem pediu (reconhecimento à comunidade)
 
-**Best for**: B2B products where customers care about industry trends.
-
----
-
-### Pricing Update
-**Trigger**: Price change announcement
-**Goal**: Transparent communication, minimize churn
-**Format**: Single email (or sequence for major changes)
-
-**Timeline**:
-- Announce 30-60 days before change
-- Reminder 14 days before
-- Final notice 7 days before
-
-**Copy approach**:
-- Clear, direct, transparent
-- Explain the why (value delivered, costs increased)
-- Grandfather if possible (lock in old rate)
-- Give options (annual lock-in, downgrade)
-
-**Important**: Honesty and advance notice build trust even when price increases.
+**Segmentação**: considere direcionar com base na relevância:
+- Usuários que mais se beneficiariam
+- Usuários que pediram a feature
+- Power users primeiro (para dar sensação de beta)
 
 ---
 
-## Email Audit Checklist
+### Resumo de Notícias do Setor
+**Gatilho**: baseado em tempo (semanal ou mensal)
+**Objetivo**: liderança de pensamento, engajamento, valor de marca
+**Formato**: newsletter curada
 
-Use this to audit your current email program:
+**Conteúdo**:
+- Notícias e links curados
+- Sua opinião / comentário
+- O que isso significa para os leitores
+- Como o seu produto ajuda
+
+**Melhor para**: produtos B2B em que os clientes se importam com tendências do setor.
+
+---
+
+### Atualização de Preços
+**Gatilho**: anúncio de mudança de preço
+**Objetivo**: comunicação transparente, minimizar churn
+**Formato**: e-mail único (ou sequência para grandes mudanças)
+
+**Cronograma**:
+- Anuncie 30 a 60 dias antes da mudança
+- Lembrete 14 dias antes
+- Aviso final 7 dias antes
+
+**Abordagem de copy**:
+- Claro, direto, transparente
+- Explique o porquê (valor entregue, custos que subiram)
+- Faça grandfathering se possível (travar a taxa antiga)
+- Dê opções (travar no anual, downgrade)
+
+**Importante**: honestidade e aviso prévio constroem confiança mesmo quando o preço sobe.
+
+---
+
+## Checklist de Auditoria de E-mail
+
+Use para auditar o seu programa de e-mail atual:
 
 ### Onboarding
-- [ ] New users series
-- [ ] New customers series
-- [ ] Key onboarding step reminders
-- [ ] New user invite sequence
+- [ ] Série para novos usuários
+- [ ] Série para novos clientes
+- [ ] Lembretes de etapas-chave do onboarding
+- [ ] Sequência de convite para novo usuário
 
-### Retention
-- [ ] Upgrade to paid sequence
-- [ ] Upgrade to higher plan triggers
-- [ ] Ask for review (timed properly)
-- [ ] Proactive support outreach
-- [ ] Product usage reports
-- [ ] NPS survey
-- [ ] Referral program emails
+### Retenção
+- [ ] Sequência de upgrade para pago
+- [ ] Gatilhos de upgrade para plano superior
+- [ ] Pedido de review (com timing adequado)
+- [ ] Contato proativo de suporte
+- [ ] Relatórios de uso do produto
+- [ ] Pesquisa de NPS
+- [ ] E-mails do programa de indicação
 
-### Billing
-- [ ] Switch to annual campaign
-- [ ] Failed payment recovery sequence
-- [ ] Cancellation survey
-- [ ] Upcoming renewal reminders
+### Cobrança
+- [ ] Campanha de migração para o anual
+- [ ] Sequência de recuperação de pagamento falho
+- [ ] Pesquisa de cancelamento
+- [ ] Lembretes de renovação próxima
 
-### Usage
-- [ ] Daily/weekly/monthly summaries
-- [ ] Key event notifications
-- [ ] Milestone celebrations
+### Uso
+- [ ] Resumos diários/semanais/mensais
+- [ ] Notificações de eventos-chave
+- [ ] Celebração de marcos
 
 ### Win-Back
-- [ ] Expired trial sequence
-- [ ] Cancelled customer sequence
+- [ ] Sequência de trial expirado
+- [ ] Sequência de clientes que cancelaram
 
-### Campaigns
-- [ ] Monthly roundup / newsletter
-- [ ] Seasonal promotion calendar
-- [ ] Product update announcements
-- [ ] Pricing update communications
+### Campanhas
+- [ ] Resumo mensal / newsletter
+- [ ] Calendário de promoções sazonais
+- [ ] Anúncios de novidades do produto
+- [ ] Comunicações de atualização de preços

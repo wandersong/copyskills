@@ -1,149 +1,149 @@
-# Data Sources for a Teardown
+# Fontes de Dados para um Teardown
 
-Where each stage's evidence comes from. The skill is tool-agnostic for search and traffic data: use whatever the user has, but keep one vendor per curve. Social posts come from ScrapeCreators or Apify. Free sources go first. Quote a paid call's cost before making it, and keep a running total against the cap.
+De onde vem a evidência de cada etapa. A skill é agnóstica quanto à ferramenta de dados de busca e tráfego: use o que o usuário tiver, mas mantenha um fornecedor por curva. Os posts sociais vêm do ScrapeCreators ou do Apify. As fontes gratuitas vêm primeiro. Informe o custo de uma chamada paga antes de fazê-la e mantenha um total acumulado contra o teto.
 
-**What a run costs.** Quick mode can stay at $0 if it uses only the bundled script and manual checks. A full teardown's paid calls (traffic history, keywords by URL, backlinks, ad and social pulls) should be quoted as a range before the first paid call, then tracked against the cap (default $5). Tell the user the expected paid-call count and a dollar range for this target before Stage 2. If the range would exceed the cap, switch to Quick or ask to raise it. The typical range is left blank until it is filled in from a measured run on a named site, with the actual vendor cost recorded. Do not guess a figure.
+**Quanto custa uma rodada.** O modo Quick pode ficar em US$ 0 se usar apenas o script incluído e verificações manuais. As chamadas pagas de um teardown completo (histórico de tráfego, palavras-chave por URL, backlinks, coletas de anúncios e redes sociais) devem ser cotadas como uma faixa antes da primeira chamada paga e acompanhadas contra o teto (padrão: US$ 5). Informe ao usuário o número esperado de chamadas pagas e a faixa em dólares para este alvo antes da etapa 2. Se a faixa estourar o teto, mude para Quick ou peça para aumentá-lo. A faixa típica fica em branco até ser preenchida a partir de uma rodada medida em um site nomeado, registrando o custo real do fornecedor. Não chute um valor.
 
-## Contents
-- The bundled script
-- Free sources
-- Search, traffic, and backlinks
-- AI mentions and citations
-- Social posts and ad libraries
-- Transcripts
-- Browser and inbox for going inside
-- The user's own data
-- When a source fails
+## Conteúdo
+- O script incluído
+- Fontes gratuitas
+- Busca, tráfego e backlinks
+- Menções e citações em IA
+- Posts sociais e bibliotecas de anúncios
+- Transcrições
+- Navegador e caixa de entrada para entrar por dentro
+- Os dados do próprio usuário
+- Quando uma fonte falha
 
 ---
 
-## The Bundled Script
+## O Script Incluído
 
-`scripts/teardown.mjs` (Node 18+, no dependencies, no API keys) covers the free evidence:
+`scripts/teardown.mjs` (Node 18+, sem dependências, sem chaves de API) cobre a evidência gratuita:
 
-| Command | What it returns |
+| Comando | O que devolve |
 |---|---|
-| `site <domain>` | Every sitemap URL, grouped by page family, with locale prefixes folded in |
-| `stack <domain> --months 24` | Ad pixels, analytics, testing, referral, and lifecycle scripts, with the first month each appears in Wayback's monthly captures |
-| `history <url> --months 24` | Months a page's listed prices changed, with the archive link for each |
-| `hero <url> --months 24` | Months the homepage headline, title, or meta description changed, with archive links |
-| `sitemap-growth <domain> --months 24` | Sitemap size by month, and when each page family first appeared |
-| `dns <domain>` | Mail tools (SPF, MX), domain verifications, and the platforms behind common marketing subdomains |
-| `subdomains <domain>` | Subdomains from certificate logs with first-seen dates, preview and staging names filtered out |
-| `ads <name> --domain <domain>` | Links to the Meta, Google, LinkedIn, and TikTok ad libraries for the company |
-| `sc-ads <name> --domain <domain>` | Active Meta, Google, and TikTok ads through ScrapeCreators (needs `SCRAPECREATORS_API_KEY`; `--dry-run` shows the requests) |
-| `detect <domain>` | Likely industry packs with the reasons (scripts, page text, schema types) |
-| `shopify <domain>` | Public Shopify catalog: products with created dates, prices and sale flags, bestseller order, installed apps |
-| `experiments <domain>` | Client-side testing tools, plus readable Optimizely and GrowthBook config names |
-| `phones <url>` | Phone numbers in the page, call-tracking tools, and UTM test URLs for a browser check |
-| `filings <company>` | SEC filings for public companies and Form D fundraise filings (needs a contact in `--ua` or `SEC_USER_AGENT`) |
-| `cfpb <company>` | CFPB consumer complaints by month, with top products and issues |
-| `fdic <bank>` | FDIC quarterly assets, deposits, and employee counts |
-| `jobs <domain>` | Open roles from a public Greenhouse, Lever, or Ashby board: functions, marketing channels hired for, tools named, languages |
-| `reviews <app> --domain <domain>` | App Store reviews: volume and rating by month, terms that skew to 1-2 star reviews, recent low reviews (`--from file.csv` for any other source) |
-| `adoption --npm <pkg> --pypi <pkg> --github <owner/repo>` | Monthly npm and PyPI downloads and GitHub star history (stars need `GITHUB_TOKEN`) |
-| `compare <domain> <domain> ... --you <domain>` | Several competitors side by side: what everyone does, what only one does, what the user lacks (Landscape mode) |
-| `moves` | Lift per cluster of moves and leading channels (stage 7) |
-| `diff` | Moves in a new log that weren't in the old one (Watch mode) |
+| `site <domain>` | Toda URL do sitemap, agrupada por família de páginas, com prefixos de idioma unificados |
+| `stack <domain> --months 24` | Pixels de anúncios, analytics, testes, indicação e scripts de ciclo de vida, com o primeiro mês em que cada um aparece nas capturas mensais do Wayback |
+| `history <url> --months 24` | Meses em que os preços listados de uma página mudaram, com o link do arquivo para cada um |
+| `hero <url> --months 24` | Meses em que o headline, o título ou a meta description da home mudaram, com links do arquivo |
+| `sitemap-growth <domain> --months 24` | Tamanho do sitemap por mês e quando cada família de páginas apareceu pela primeira vez |
+| `dns <domain>` | Ferramentas de e-mail (SPF, MX), verificações de domínio e as plataformas por trás de subdomínios comuns de marketing |
+| `subdomains <domain>` | Subdomínios a partir dos logs de certificados com datas da primeira aparição, filtrando nomes de preview e staging |
+| `ads <name> --domain <domain>` | Links para as bibliotecas de anúncios da Meta, Google, LinkedIn e TikTok da empresa |
+| `sc-ads <name> --domain <domain>` | Anúncios ativos da Meta, Google e TikTok via ScrapeCreators (precisa de `SCRAPECREATORS_API_KEY`; `--dry-run` mostra as requisições) |
+| `detect <domain>` | Prováveis pacotes de setor com os motivos (scripts, texto da página, tipos de schema) |
+| `shopify <domain>` | Catálogo público da Shopify: produtos com datas de criação, preços e sinalizações de promoção, ordem de mais vendidos, apps instalados |
+| `experiments <domain>` | Ferramentas de teste no lado do cliente, além de nomes legíveis de configuração do Optimizely e GrowthBook |
+| `phones <url>` | Números de telefone na página, ferramentas de rastreamento de chamadas e URLs de teste com UTM para uma verificação no navegador |
+| `filings <company>` | Documentos da SEC de empresas de capital aberto e registros Form D de captação (precisa de um contato em `--ua` ou `SEC_USER_AGENT`) |
+| `cfpb <company>` | Reclamações de consumidores da CFPB por mês, com os principais produtos e problemas |
+| `fdic <bank>` | Ativos, depósitos e número de funcionários trimestrais da FDIC |
+| `jobs <domain>` | Vagas abertas de um quadro público do Greenhouse, Lever ou Ashby: funções, canais de marketing contratados, ferramentas citadas, idiomas |
+| `reviews <app> --domain <domain>` | Reviews da App Store: volume e nota por mês, termos que pendem para reviews de 1-2 estrelas, reviews baixas recentes (`--from file.csv` para qualquer outra fonte) |
+| `adoption --npm <pkg> --pypi <pkg> --github <owner/repo>` | Downloads mensais de npm e PyPI e histórico de stars do GitHub (as stars precisam de `GITHUB_TOKEN`) |
+| `compare <domain> <domain> ... --you <domain>` | Vários concorrentes lado a lado: o que todos fazem, o que só um faz, o que o usuário não tem (modo Landscape) |
+| `moves` | Lift por cluster de movimentos e canais líderes (etapa 7) |
+| `diff` | Movimentos de um log novo que não estavam no antigo (modo Watch) |
 
-Limits to state in the method notes:
-- `stack` only sees scripts in the page source. Tags loaded through a tag manager or after a consent banner won't show, so a missing pixel isn't proof the channel wasn't used.
-- `stack`'s first month is the first monthly capture with the script. If it equals the window's start month (`present_at_start`), the tool was already there.
-- When a site blocks scripted fetches, `detect`, `experiments`, and `phones` read its latest Wayback capture instead and say so in `source`. The script doesn't disguise itself to get past a block.
-- `history` reads prices from the HTML. Pages that render prices with JavaScript show up under `no_prices`. Open those captures by hand.
+Limites a declarar nas notas de método:
+- O `stack` só enxerga scripts no código-fonte da página. Tags carregadas por um gerenciador de tags ou depois de um banner de consentimento não aparecem, então a ausência de um pixel não prova que o canal não foi usado.
+- O primeiro mês do `stack` é a primeira captura mensal com o script. Se for igual ao mês inicial da janela (`present_at_start`), a ferramenta já estava lá.
+- Quando um site bloqueia buscas por script, `detect`, `experiments` e `phones` leem a captura mais recente dele no Wayback e dizem isso em `source`. O script não se disfarça para passar por um bloqueio.
+- O `history` lê preços do HTML. Páginas que renderizam preços com JavaScript aparecem em `no_prices`. Abra essas capturas manualmente.
 
-## Free Sources
+## Fontes Gratuitas
 
-| Source | Use it for |
+| Fonte | Use para |
 |---|---|
-| The target's site | Pricing, sign-up flow, docs, changelog dates, partner and affiliate pages, badges |
-| Wayback Machine | When pages and page families first appeared: `web.archive.org/cdx/search/cdx?url=target.com/templates/*&output=json&collapse=urlkey` lists archived URLs with their dates |
-| Ad libraries | Active ads, run dates, and landing pages (links from `ads`) |
-| Google Trends | Relative brand interest by month, when no brand search volume is available |
-| AI assistants | The stage 2 AI answer checks, run by hand |
-| Search operators | `"made with target"`, `site:reddit.com "target"`, `site:target.com/compare` |
-| Careers page and public job boards | Open roles for the hiring check (`jobs`) |
-| App Store, npm, PyPI, and GitHub APIs | Reviews (`reviews`), downloads and stars (`adoption`) |
+| O site do alvo | Preços, fluxo de cadastro, documentação, datas do changelog, páginas de parceiros e afiliados, selos |
+| Wayback Machine | Quando páginas e famílias de páginas apareceram pela primeira vez: `web.archive.org/cdx/search/cdx?url=target.com/templates/*&output=json&collapse=urlkey` lista as URLs arquivadas com as datas |
+| Bibliotecas de anúncios | Anúncios ativos, datas de veiculação e landing pages (links do `ads`) |
+| Google Trends | Interesse relativo pela marca por mês, quando não há volume de buscas pela marca |
+| Assistentes de IA | As verificações de respostas de IA da etapa 2, feitas manualmente |
+| Operadores de busca | `"made with target"`, `site:reddit.com "target"`, `site:target.com/compare` |
+| Página de carreiras e quadros públicos de vagas | Vagas abertas para a verificação de contratação (`jobs`) |
+| APIs da App Store, npm, PyPI e GitHub | Reviews (`reviews`), downloads e stars (`adoption`) |
 
-## Search, Traffic, and Backlinks
+## Busca, Tráfego e Backlinks
 
-Use whichever of these the user already has. Pick one for the curve and keep it for the whole window, and for the user's own domain in stage 8.
+Use qualquer uma destas que o usuário já tenha. Escolha uma para a curva e mantenha-a em toda a janela e para o domínio do próprio usuário na etapa 8.
 
-| Source | Monthly history | Keywords by URL | Backlinks and anchors | Access |
+| Fonte | Histórico mensal | Palavras-chave por URL | Backlinks e âncoras | Acesso |
 |---|---|---|---|---|
-| [DataForSEO](../../../tools/integrations/dataforseo.md) | Historical rank overview | Ranked keywords | Backlinks summary, anchors | Pay per call; CLI in the repo |
-| [Semrush](../../../tools/integrations/semrush.md) | Organic traffic history | Organic positions | Backlinks, anchors | Subscription; MCP |
-| [Ahrefs](../../../tools/integrations/ahrefs.md) | Organic traffic history | Organic keywords | Referring domains, anchors | Subscription; MCP |
-| [Similarweb](../../../tools/integrations/similarweb.md) | Visits and traffic sources by month | Top keywords | - | Subscription |
-| [RankParse](../../../tools/integrations/rankparse.md) | - | - | Backlinks, tech stack | Pay per call |
+| [DataForSEO](../../../tools/integrations/dataforseo.md) | Visão histórica de ranking | Palavras-chave ranqueadas | Resumo de backlinks, âncoras | Paga por chamada; CLI no repositório |
+| [Semrush](../../../tools/integrations/semrush.md) | Histórico de tráfego orgânico | Posições orgânicas | Backlinks, âncoras | Assinatura; MCP |
+| [Ahrefs](../../../tools/integrations/ahrefs.md) | Histórico de tráfego orgânico | Palavras-chave orgânicas | Domínios de referência, âncoras | Assinatura; MCP |
+| [Similarweb](../../../tools/integrations/similarweb.md) | Visitas e fontes de tráfego por mês | Principais palavras-chave | - | Assinatura |
+| [RankParse](../../../tools/integrations/rankparse.md) | - | - | Backlinks, tech stack | Paga por chamada |
 
-For tech stack beyond the page source, [TheirStack](../../../tools/integrations/theirstack.md) infers tools from job posts and also covers the hiring check. For news, funding, and mentions, [Exa](../../../tools/integrations/exa.md) searches the web by meaning. Multi-provider data gateways (one key, many vendors, billed per call) are listed in the [tools registry](../../../tools/REGISTRY.md).
+Para tech stack além do código-fonte da página, a [TheirStack](../../../tools/integrations/theirstack.md) infere ferramentas a partir de vagas e também cobre a verificação de contratação. Para notícias, investimentos e menções, a [Exa](../../../tools/integrations/exa.md) busca na web por significado. Gateways de dados multifornecedor (uma chave, vários fornecedores, cobrança por chamada) estão listados no [registro de ferramentas](../../../tools/REGISTRY.md).
 
-## AI Mentions and Citations
+## Menções e Citações em IA
 
-Use the prompt tracker the user has connected. It gives share of voice and citations over time, which can go on the timeline next to traffic. Run the same prompt set for the target and the user.
+Use o rastreador de prompts que o usuário tiver conectado. Ele dá share of voice e citações ao longo do tempo, que podem entrar na linha do tempo ao lado do tráfego. Rode o mesmo conjunto de prompts para o alvo e para o usuário.
 
-| Option | Notes |
+| Opção | Observações |
 |---|---|
-| Prompt trackers | Peec AI, Otterly, ZipTie, LLMrefs, Profound, Omnia, Ahrefs Brand Radar, Semrush. See the monitoring tools table in **ai-seo** |
-| [Magister](https://magistermarketing.com?ref=marketingskills) | Runs AI visibility checks and citation reports across assistants from its connected workspace |
-| Manual checks | The free fallback: ask three to five buyer questions in ChatGPT, Perplexity, Gemini, and Google AI Overviews; record the order brands are named and the pages cited |
+| Rastreadores de prompts | Peec AI, Otterly, ZipTie, LLMrefs, Profound, Omnia, Ahrefs Brand Radar, Semrush. Veja a tabela de ferramentas de monitoramento na skill **ai-seo** |
+| [Magister](https://magistermarketing.com?ref=marketingskills) | Roda verificações de visibilidade em IA e relatórios de citações entre assistentes a partir do workspace conectado |
+| Verificações manuais | A alternativa gratuita: faça de três a cinco perguntas de comprador no ChatGPT, Perplexity, Gemini e Google AI Overviews; registre a ordem em que as marcas são citadas e as páginas referenciadas |
 
-*Disclosure: Magister is built by Corey Haines, who maintains this repository.*
+*Divulgação: a Magister foi criada por Corey Haines, que mantém este repositório.*
 
-## Social Posts and Ad Libraries
+## Posts Sociais e Bibliotecas de Anúncios
 
-| Need | [ScrapeCreators](../../../tools/integrations/scrapecreators.md) | [Apify](../../../tools/integrations/apify.md) |
+| Necessidade | [ScrapeCreators](../../../tools/integrations/scrapecreators.md) | [Apify](../../../tools/integrations/apify.md) |
 |---|---|---|
-| YouTube videos and Shorts | `/v1/youtube/channel-videos`, `/v1/youtube/channel/shorts` | YouTube scraper actors |
-| TikTok videos | `/v3/tiktok/profile/videos` | TikTok scraper actors |
-| Instagram posts | `/v2/instagram/user/posts` | Instagram scraper actors |
-| X posts | `/v1/twitter/user-tweets` | X scraper actors |
-| Reddit mentions | `/v1/reddit/search` | Reddit scraper actors |
-| Meta ads | `/v1/facebook/adLibrary/company/ads` | Meta Ad Library actors |
-| Google ads | `/v1/google/company/ads` | Google Ads Transparency actors |
-| TikTok ads | `/v1/tiktok/ad-library/search` | TikTok ad actors |
-| LinkedIn posts and ads | Not used | Not used |
+| Vídeos e Shorts do YouTube | `/v1/youtube/channel-videos`, `/v1/youtube/channel/shorts` | Actors de scraper do YouTube |
+| Vídeos do TikTok | `/v3/tiktok/profile/videos` | Actors de scraper do TikTok |
+| Posts do Instagram | `/v2/instagram/user/posts` | Actors de scraper do Instagram |
+| Posts do X | `/v1/twitter/user-tweets` | Actors de scraper do X |
+| Menções no Reddit | `/v1/reddit/search` | Actors de scraper do Reddit |
+| Anúncios da Meta | `/v1/facebook/adLibrary/company/ads` | Actors da Meta Ad Library |
+| Anúncios do Google | `/v1/google/company/ads` | Actors do Google Ads Transparency |
+| Anúncios do TikTok | `/v1/tiktok/ad-library/search` | Actors de anúncios do TikTok |
+| Posts e anúncios do LinkedIn | Não usado | Não usado |
 
-- **ScrapeCreators** is one key with one response style across platforms, which makes per-channel pulls quick. Billed in credits.
-- **Apify** suits bulk pulls, scheduled runs, and platforms ScrapeCreators doesn't cover. Each actor has its own input and pricing; read its page first.
-- **LinkedIn:** read the company page, employee posts, and the LinkedIn Ad Library by hand. This repo doesn't scrape LinkedIn.
-- Media URLs expire. Download thumbnails and covers in the same run as the pull.
-- The YouTube Data API (free with a key) and Reddit's public JSON are fine fallbacks when no paid source is set up.
+- O **ScrapeCreators** é uma chave com um único estilo de resposta entre as plataformas, o que agiliza as coletas por canal. Cobrado em créditos.
+- O **Apify** serve para coletas em volume, execuções agendadas e plataformas que o ScrapeCreators não cobre. Cada actor tem sua própria entrada e preço; leia a página dele primeiro.
+- **LinkedIn:** leia a página da empresa, os posts de funcionários e a Biblioteca de Anúncios do LinkedIn manualmente. Este repositório não faz scraping do LinkedIn.
+- As URLs de mídia expiram. Baixe thumbnails e capas na mesma execução da coleta.
+- A YouTube Data API (gratuita com uma chave) e o JSON público do Reddit são alternativas válidas quando não há fonte paga configurada.
 
-## Transcripts
+## Transcrições
 
-For stage 4 (team voices) and the podcast-ad search in stage 5:
+Para a etapa 4 (vozes do time) e a busca de anúncios em podcasts da etapa 5:
 
-| Source | Route |
+| Fonte | Caminho |
 |---|---|
-| YouTube, TikTok, X video | ScrapeCreators transcript endpoints, or YouTube's own captions |
-| Podcasts | The feed's `podcast:transcript` tag, the show's YouTube upload, or a podcast search API (Listen Notes, Podscan) if the user has a key; otherwise download the audio and transcribe it locally |
+| YouTube, TikTok, vídeo no X | Endpoints de transcrição do ScrapeCreators, ou as legendas do próprio YouTube |
+| Podcasts | A tag `podcast:transcript` do feed, o upload do programa no YouTube, ou uma API de busca de podcasts (Listen Notes, Podscan) se o usuário tiver uma chave; caso contrário, baixe o áudio e transcreva localmente |
 
-## Browser and Inbox for Going Inside
+## Navegador e Caixa de Entrada para Entrar por Dentro
 
-For stage 3, with the user's approval for each action:
+Para a etapa 3, com a aprovação do usuário para cada ação:
 
-| Need | Options |
+| Necessidade | Opções |
 |---|---|
-| A browser the agent drives and screenshots | Claude in Chrome, agent-browser, [Browserbase](../../../tools/integrations/browserbase.md) |
-| An inbox for the email sequence | A dedicated address or alias on the user's own domain |
+| Um navegador que o agente conduz e do qual tira screenshots | Claude in Chrome, agent-browser, [Browserbase](../../../tools/integrations/browserbase.md) |
+| Uma caixa de entrada para a sequência de e-mails | Um endereço ou alias dedicado no domínio do próprio usuário |
 
-## The User's Own Data
+## Os Dados do Próprio Usuário
 
-For stage 8:
+Para a etapa 8:
 
-| Source | What it adds |
+| Fonte | O que acrescenta |
 |---|---|
-| [Google Search Console](../../../tools/integrations/google-search-console.md) | Impressions and clicks by page family; whether the user has the target's winning families |
-| [GA4](../../../tools/integrations/ga4.md), [PostHog](../../../tools/integrations/posthog.md), [Plausible](../../../tools/integrations/plausible.md) | Channel mix and signup conversion |
-| [Google Ads](../../../tools/integrations/google-ads.md), [Meta Ads](../../../tools/integrations/meta-ads.md) | Which networks the user runs and what works there |
-| The user's social accounts | The same content pull as stage 6, for a side-by-side |
+| [Google Search Console](../../../tools/integrations/google-search-console.md) | Impressões e cliques por família de páginas; se o usuário tem as famílias vencedoras do alvo |
+| [GA4](../../../tools/integrations/ga4.md), [PostHog](../../../tools/integrations/posthog.md), [Plausible](../../../tools/integrations/plausible.md) | Mix de canais e conversão de cadastro |
+| [Google Ads](../../../tools/integrations/google-ads.md), [Meta Ads](../../../tools/integrations/meta-ads.md) | Quais redes o usuário opera e o que funciona nelas |
+| As contas sociais do usuário | A mesma coleta de conteúdo da etapa 6, para uma comparação lado a lado |
 
-Compare the user's real numbers only with each other. Against the target, use the same vendor's estimate for both domains.
+Compare os números reais do usuário apenas entre si. Contra o alvo, use a estimativa do mesmo fornecedor para os dois domínios.
 
-## When a Source Fails
+## Quando uma Fonte Falha
 
-- **Blocked page:** try one other route (another fetcher, the Wayback copy). Still blocked → list it in the method notes and move on.
-- **Endpoint error:** try one other source for the same job. Still failing → mark the item "unavailable". Never estimate it.
-- **No history:** if a tool only returns current data, say the curve is unavailable before a date. Don't stitch in another vendor.
+- **Página bloqueada:** tente uma outra rota (outro fetcher, a cópia do Wayback). Continua bloqueada → liste nas notas de método e siga em frente.
+- **Erro de endpoint:** tente uma outra fonte para o mesmo trabalho. Continua falhando → marque o item como "indisponível". Nunca estime.
+- **Sem histórico:** se uma ferramenta só devolve dados atuais, diga que a curva está indisponível antes de determinada data. Não costure outro fornecedor.

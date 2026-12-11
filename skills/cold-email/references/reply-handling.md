@@ -1,79 +1,79 @@
-# Handling Replies
+# Tratamento de Respostas
 
-The sequence's job ends when someone replies. What happens in the next hour decides whether that reply becomes a meeting. This reference covers classifying replies, responding to each type, speed, booking, and what an agent can handle on its own.
+O trabalho da sequência termina quando alguém responde. O que acontece na hora seguinte decide se aquela resposta vira uma reunião. Esta referência cobre a classificação das respostas, como responder a cada tipo, velocidade, agendamento e o que um agente pode tratar sozinho.
 
-## Classify every reply
+## Classifique toda resposta
 
-| Type | Looks like | Action |
+| Tipo | Como parece | Ação |
 |------|------------|--------|
-| **Positive** | "Sure, let's talk," "Send times," "Tell me more" | Respond fast, propose times, book (below) |
-| **Information request** | "What does it cost?" "Do you work with X?" | Answer the actual question briefly, then offer a call |
-| **Objection** | "We already use X," "No budget," "Not a priority" | Respond once, using the objection guidance below |
-| **Not now** | "Reach out next quarter," "After our launch" | Thank them, set a reminder for the date they gave, stop the sequence |
-| **Referral** | "Talk to Sam, she owns this" | Thank them; contact Sam citing the referral (with permission to use their name if unclear) |
-| **Wrong person, no referral** | "Not my area" | Ask once who owns it; otherwise stop |
-| **Out of office** | Auto-reply | Pause; resume after their return date. Note any named stand-in |
-| **Unsubscribe or hostile** | "Remove me," "Stop," anger | Suppress on every channel immediately. Apologize briefly if you reply at all. Never argue |
-| **Bounce** | Delivery failure | Remove; check whether the contact moved companies (a possible job-change signal) |
+| **Positiva** | "Claro, vamos conversar", "Mande horários", "Conte mais" | Responda rápido, proponha horários, agende (abaixo) |
+| **Pedido de informação** | "Quanto custa?" "Vocês trabalham com X?" | Responda brevemente à pergunta de fato e depois ofereça uma call |
+| **Objeção** | "Já usamos X", "Sem orçamento", "Não é prioridade" | Responda uma vez, seguindo a orientação de objeções abaixo |
+| **Agora não** | "Fale comigo no próximo trimestre", "Depois do nosso lançamento" | Agradeça, defina um lembrete para a data informada e pare a sequência |
+| **Indicação** | "Fale com a Sam, ela é a responsável" | Agradeça; contate a Sam citando a indicação (com permissão para usar o nome da pessoa, se não estiver claro) |
+| **Pessoa errada, sem indicação** | "Não é a minha área" | Pergunte uma vez quem cuida disso; senão, pare |
+| **Fora do escritório** | Resposta automática | Pause; retome após a data de retorno. Anote qualquer substituto nomeado |
+| **Descadastro ou hostil** | "Me remova", "Pare", raiva | Suprima em todos os canais imediatamente. Peça desculpas brevemente, se responder. Nunca discuta |
+| **Bounce** | Falha de entrega | Remova; confira se o contato mudou de empresa (possível sinal de troca de emprego) |
 
-Every reply of any type stops all other channels for that person. See [multichannel-cadence.md](multichannel-cadence.md).
+Toda resposta, de qualquer tipo, para todos os outros canais daquela pessoa. Veja [multichannel-cadence.md](multichannel-cadence.md).
 
-A numbered menu reply ("1") counts as the option it picks. Treat "1" to "1: interested, let's talk" exactly like a written positive.
+Uma resposta de menu numerado ("1") conta como a opção que escolhe. Trate "1" para "1: tenho interesse, vamos conversar" exatamente como uma positiva escrita.
 
-## Count positives, not replies
+## Conte positivas, não respostas
 
-A **positive** is a reply that:
-- Says they're interested
-- Asks about price or details
-- Accepts an offer (the sample, the teardown, the trial)
-- Asks for a call
+Uma **positiva** é uma resposta que:
+- Diz que há interesse
+- Pergunta sobre preço ou detalhes
+- Aceita uma oferta (o exemplo, o teardown, o trial)
+- Pede uma call
 
-Everything else is not a positive: no, unsubscribe, wrong person, not now, out of office, and hostile replies. Information requests usually qualify (they ask about price or details); objections and referrals don't until they turn into one of the four above.
+Todo o resto não é positiva: não, descadastro, pessoa errada, agora não, fora do escritório e respostas hostis. Pedidos de informação geralmente se qualificam (perguntam sobre preço ou detalhes); objeções e indicações não, até virarem uma das quatro acima.
 
-An opt-out line that asks for a reply ("reply 'no' and I won't follow up") inflates the reply rate. In one quarter, about 15 of 22 human replies were no, unsubscribe, or wrong person. Keep the opt-out line, since the law and the inbox reward it, but report positives and booked calls, not replies. How those feed campaign decisions is in [readout-and-sample-size.md](readout-and-sample-size.md).
+Uma linha de descadastro que pede resposta ("responda 'não' e eu não volto a escrever") infla a taxa de resposta. Em um trimestre, cerca de 15 de 22 respostas humanas foram não, descadastro ou pessoa errada. Mantenha a linha de descadastro, já que a lei e a caixa de entrada a recompensam, mas reporte positivas e calls agendadas, não respostas. Como isso alimenta as decisões de campanha está em [readout-and-sample-size.md](readout-and-sample-size.md).
 
-## Speed
+## Velocidade
 
-Answer positive replies within minutes during business hours, and move them to a call in that first answer, with two proposed times (see Booking). The research behind the famous speed-to-lead multipliers is old (2007–2011), but the direction holds. Interest fades fast, and a prospect who replied to you has often replied to others too. Route positive replies to a person instantly (a Slack or phone notification), and keep someone responsible for them every working hour.
+Responda às positivas em minutos, no horário comercial, e leve-as a uma call já nessa primeira resposta, com dois horários propostos (veja Agendamento). A pesquisa por trás dos famosos multiplicadores de speed-to-lead é antiga (2007-2011), mas a direção se mantém. O interesse esfria rápido, e um prospect que respondeu a você muitas vezes respondeu a outros também. Encaminhe as respostas positivas a uma pessoa instantaneamente (uma notificação no Slack ou no celular) e mantenha alguém responsável por elas a cada hora de trabalho.
 
-## Booking
+## Agendamento
 
-- **Propose two specific times** in their time zone using only the sender's actual calendar or explicitly provided availability, and include their real booking link as a fallback ("or grab any time here"). Two concrete options get a faster yes than a bare link, which can feel like homework. If no calendar access or availability was given, do not invent meeting slots or links — insert explicit placeholders or ask the sender before sending.
-- **Send the calendar invite immediately** once they pick, with a one-line agenda.
-- **Confirm the day before** with something useful: the agenda, a relevant case study, or (for an agency) the teardown you'll discuss. Pre-reads raise show rates.
-- **Reminder an hour before**, by email, or by SMS only if they've agreed to texts.
-- **Reschedule no-shows the same day,** warmly, once. A second no-show goes back to nurture.
+- **Proponha dois horários específicos** no fuso da pessoa, usando apenas a agenda real do remetente ou a disponibilidade informada explicitamente, e inclua o link de agendamento real como alternativa ("ou escolha qualquer horário aqui"). Duas opções concretas obtêm um sim mais rápido que um link solto, que pode parecer lição de casa. Se não houve acesso à agenda nem disponibilidade informada, não invente horários nem links: insira placeholders explícitos ou pergunte ao remetente antes de enviar.
+- **Envie o convite de calendário imediatamente** quando a pessoa escolher, com uma pauta de uma linha.
+- **Confirme no dia anterior** com algo útil: a pauta, um case relevante ou (para uma agência) o teardown que vocês vão discutir. Pré-leituras aumentam a taxa de comparecimento.
+- **Lembrete uma hora antes**, por e-mail, ou por SMS apenas se a pessoa tiver concordado em receber mensagens.
+- **Reagende os no-shows no mesmo dia,** com simpatia, uma vez. Um segundo no-show volta para nutrição.
 
-## Objections in reply to cold outreach
+## Objeções em resposta a cold outreach
 
-Early objections are usually reflexes. Answer once, briefly, and make it easy to say no:
+Objeções iniciais costumam ser reflexos. Responda uma vez, brevemente, e facilite o não:
 
-| Objection | Response approach |
+| Objeção | Abordagem de resposta |
 |-----------|-------------------|
-| "We already use [competitor]" | Acknowledge it. Name the one situation where teams like theirs still look elsewhere. Ask if it applies |
-| "No budget" | Ask when they plan budgets, or offer something that doesn't need one (an audit, a benchmark) |
-| "Not a priority" | Ask what is a priority this quarter. If it isn't connected, step back and set a reminder |
-| "Send me more info" | Send one specific thing (a one-pager or a two-minute video) and one question that makes a reply easy |
-| "How did you get my email?" | Answer honestly with the actual source, and offer to remove them |
+| "Já usamos [concorrente]" | Reconheça. Cite a única situação em que times como o dele ainda procuram outra opção. Pergunte se se aplica |
+| "Sem orçamento" | Pergunte quando eles planejam orçamentos, ou ofereça algo que não precise de um (uma auditoria, um benchmark) |
+| "Não é prioridade" | Pergunte o que é prioridade neste trimestre. Se não tiver ligação, recue e defina um lembrete |
+| "Mande mais informações" | Envie uma coisa específica (um one-pager ou um vídeo de dois minutos) e uma pergunta que facilite a resposta |
+| "Como você conseguiu o meu e-mail?" | Responda com honestidade, citando a fonte real, e ofereça remover a pessoa |
 
-Deal-stage objections (pricing negotiation, security reviews, competitive bake-offs) live in the sales-enablement skill's objection library.
+As objeções de estágio de negócio (negociação de preço, revisões de segurança, disputas competitivas) estão na biblioteca de objeções da skill sales-enablement.
 
-## What an agent can handle
+## O que um agente pode tratar
 
-| Reply type | Agent alone | Agent drafts, human sends |
+| Tipo de resposta | Agente sozinho | Agente redige, humano envia |
 |------------|-------------|---------------------------|
-| Out of office | ✓ Pause and reschedule | |
-| Unsubscribe | ✓ Suppress everywhere | |
-| Bounce | ✓ Remove, flag for job-change check | |
-| Not now | ✓ Set the reminder, stop the sequence | Polite acknowledgment |
-| Positive | | ✓ Until accuracy is proven over 100+ replies |
-| Information request | | ✓ |
-| Objection | | ✓ |
-| Referral | | ✓ |
-| Hostile | ✓ Suppress | Any reply at all |
+| Fora do escritório | ✓ Pausa e reagenda | |
+| Descadastro | ✓ Suprime em todo lugar | |
+| Bounce | ✓ Remove, sinaliza para checar troca de emprego | |
+| Agora não | ✓ Define o lembrete, para a sequência | Agradecimento educado |
+| Positiva | | ✓ Até que a precisão seja comprovada em mais de 100 respostas |
+| Pedido de informação | | ✓ |
+| Objeção | | ✓ |
+| Indicação | | ✓ |
+| Hostil | ✓ Suprime | Qualquer resposta que seja |
 
-Before an agent sends anything on its own, check that every claim in the draft matches an approved source, that it contains nothing from your banned-phrase list, and that a daily cap applies. Sample-review a share of autonomous replies every week.
+Antes de um agente enviar qualquer coisa por conta própria, confira se toda afirmação do rascunho bate com uma fonte aprovada, se ele não contém nada da sua lista de frases proibidas e se um limite diário se aplica. Revise por amostragem uma parte das respostas autônomas toda semana.
 
-## Log it
+## Registre
 
-Record on the CRM contact: reply type, whether it's a positive, date, the campaign, variant slot, and step that produced it, the signal and channel, and the outcome. Roll positives and calls up into the campaign ledger (see [experiment-design.md](experiment-design.md)). That's what makes a weekly sequence review possible (the sequence-retro loop in the marketing-loops skill), and it's the outbound stage model in the revops skill.
+Registre no contato do CRM: tipo de resposta, se é positiva, data, a campanha, o slot de variante e a etapa que a produziram, o sinal e o canal, e o desfecho. Consolide as positivas e as calls no ledger da campanha (veja [experiment-design.md](experiment-design.md)). Isso é o que torna possível uma revisão semanal das sequências (o loop sequence-retro da skill marketing-loops) e é o modelo de estágios do outbound da skill revops.

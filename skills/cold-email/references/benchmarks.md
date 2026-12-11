@@ -1,87 +1,87 @@
-# Benchmarks, Data & Expert Methods
+# Benchmarks, Dados e Métodos de Especialistas
 
-## Core Performance Metrics
+## Métricas Centrais de Desempenho
 
-Almost every public cold email benchmark comes from a vendor that sells sending, data, or agency services, and each measures differently (some count auto-replies as replies, some don't). Use these as ranges, and judge yourself against your own baseline.
+Quase todo benchmark público de cold email vem de um fornecedor que vende envio, dados ou serviços de agência, e cada um mede de um jeito (alguns contam respostas automáticas como respostas, outros não). Use-os como faixas e julgue a si mesmo pela sua própria linha de base.
 
-| Metric | Average | Good | Excellent | Source |
+| Métrica | Média | Boa | Excelente | Fonte |
 |--------|---------|------|-----------|--------|
-| Reply rate | ~3.4% | 5.5%+ (top quartile) | 10%+ (top decile) | Instantly, 2025 sends (published 2026) |
-| Reply rate (signal-based, small segments) | — | 2–3× your static-list rate | — | Inferred from several 2025–26 vendor datasets; claims of 15–25% are unverified |
-| Share of replies from email 1 | ~58% | — | — | Instantly 2026 |
-| Meetings booked | 0.5–1% of contacts | 1–2% | 2.5%+ | Reachoutly, Cleverly |
-| Bounce rate | — | under 2% | under 1% | Mailbox-provider guidance; see deliverability.md |
-| Spam complaints | — | under 0.1% | — | Google sender guidelines |
+| Taxa de resposta | ~3,4% | 5,5%+ (quartil superior) | 10%+ (decil superior) | Instantly, envios de 2025 (publicado em 2026) |
+| Taxa de resposta (baseada em sinais, segmentos pequenos) | — | 2 a 3 vezes a taxa da sua lista estática | — | Inferido de vários conjuntos de dados de fornecedores de 2025-26; alegações de 15 a 25% não são verificadas |
+| Parcela das respostas vindas do e-mail 1 | ~58% | — | — | Instantly 2026 |
+| Reuniões agendadas | 0,5 a 1% dos contatos | 1 a 2% | 2,5%+ | Reachoutly, Cleverly |
+| Taxa de bounce | — | abaixo de 2% | abaixo de 1% | Orientação dos provedores de e-mail; veja deliverability.md |
+| Reclamações de spam | — | abaixo de 0,1% | — | Diretrizes de remetentes do Google |
 
-**Don't use open rate.** Apple Mail Privacy Protection opens tracked emails automatically, many filters treat the tracking pixel as a spam signal, and one large sender dataset found reply rates roughly doubled with open tracking off. Measure replies, positive replies, and meetings.
+**Não use taxa de abertura.** O Apple Mail Privacy Protection abre automaticamente os e-mails rastreados, muitos filtros tratam o pixel de rastreamento como sinal de spam, e um grande conjunto de dados de remetentes constatou taxas de resposta cerca de duas vezes maiores com o rastreamento de abertura desligado. Meça respostas, respostas positivas e reuniões.
 
-## Realistic Funnel Model
+## Modelo Realista de Funil
 
-1,000 contacts → ~34 replies (3.4%) → ~10–15 positive (30–45% of replies) → ~5–8 meetings → 1–2 customers. Roughly **100–200 contacts per meeting** on a static list; signal-based segments often need 30–60 (an estimate from the ranges above, not a measured benchmark).
+1.000 contatos → ~34 respostas (3,4%) → ~10 a 15 positivas (30 a 45% das respostas) → ~5 a 8 reuniões → 1 a 2 clientes. Aproximadamente **100 a 200 contatos por reunião** em lista estática; segmentos baseados em sinais muitas vezes precisam de 30 a 60 (estimativa a partir das faixas acima, não um benchmark medido).
 
-## Performance Levers (ranked by impact)
+## Alavancas de Desempenho (ordenadas por impacto)
 
-1. **Hook type** — Timeline hooks outperform problem hooks by 3.4x in meetings
-2. **Personalization depth** — Up to 250% more replies
-3. **Brevity** — 25–75 words optimal, 83% more replies under 75 words
-4. **Targeting precision** — ≤50 contacts per campaign = 2.76x higher reply rates
-5. **Follow-up strategy** — First follow-up adds 49% more replies
-6. **Reading level** — 3rd–5th grade = 67% more replies
-7. **Send timing** — Thursday peaks at 6.87% reply rate
+1. **Tipo de gancho**: ganchos de timing superam ganchos de problema em 3,4 vezes em reuniões
+2. **Profundidade da personalização**: até 250% mais respostas
+3. **Brevidade**: 25 a 75 palavras é o ideal; 83% mais respostas abaixo de 75 palavras
+4. **Precisão do alvo**: ≤50 contatos por campanha = taxas de resposta 2,76 vezes maiores
+5. **Estratégia de follow-up**: o primeiro follow-up soma 49% mais respostas
+6. **Nível de leitura**: 3º a 5º ano = 67% mais respostas
+7. **Horário de envio**: a quinta-feira chega ao pico, com 6,87% de taxa de resposta
 
-## Declining Effectiveness Trend
+## Tendência de Queda de Eficácia
 
-Reply rates fell from 7–8% (2020–2022) to roughly 3.5–5.8% (2024–2025 datasets). Drivers: inbox saturation (10+ cold emails/week, 20% say none relevant), stricter anti-spam (Google's threshold: 0.1% complaints), AI email flood (more volume, less quality signal). Writing craft matters more, not less — gap between average and excellent is widening.
+As taxas de resposta caíram de 7 a 8% (2020-2022) para algo em torno de 3,5 a 5,8% (conjuntos de dados de 2024-2025). Causas: saturação da caixa de entrada (10+ cold emails por semana, 20% dizem que nenhum é relevante), antispam mais rígido (limite do Google: 0,1% de reclamações), enxurrada de e-mails de IA (mais volume, menos sinal de qualidade). A qualidade da escrita importa mais, não menos: a distância entre o médio e o excelente está aumentando.
 
-## Response Rates by Seniority
+## Taxas de Resposta por Senioridade
 
-- **Entry-level:** Highest engagement at 8% reply, 50% open
-- **C-level:** 23% more likely to respond than non-C-suite when they engage (6.4% vs 5.2%)
-- **CTOs/VP Tech:** 7.68% reply
-- **CEOs/Founders:** 7.63% reply
-- **Heads of Sales:** 6.60% (most targeted role, highest saturation)
+- **Nível de entrada:** maior engajamento, com 8% de resposta e 50% de abertura
+- **C-level:** 23% mais provável de responder do que quem não é C-level quando se engaja (6,4% vs. 5,2%)
+- **CTOs/VPs de Tecnologia:** 7,68% de resposta
+- **CEOs/Fundadores:** 7,63% de resposta
+- **Heads de Vendas:** 6,60% (cargo mais visado, maior saturação)
 
-## Industry Variation
+## Variação por Setor
 
-**Highest responding:** Nonprofits (16.5%+), legal (10%), EdTech (7.8%), chemical (7.3%), manufacturing (6.1%).
-**Lowest responding:** SaaS (3.5%), financial services (3.4%), IT services (3.5%).
+**Maior resposta:** organizações sem fins lucrativos (16,5%+), jurídico (10%), EdTech (7,8%), químico (7,3%), indústria (6,1%).
+**Menor resposta:** SaaS (3,5%), serviços financeiros (3,4%), serviços de TI (3,5%).
 
-## Top 15 Mistakes (ranked by impact)
+## Os 15 Maiores Erros (ordenados por impacto)
 
-1. **Too long** — 70% of emails above 10th-grade level. Under 75 words = 83% more replies
-2. **Too self-focused** — "We are a leading..." signals sales pitch. Count I/We sentences
-3. **No clear value prop** — 71% of decision-makers ignore irrelevant emails
-4. **Generic templates** — {{FirstName}} isn't personalization. Recipients detect instantly
-5. **Feature dumping** — "Great reps lead with problems" (Lavender). One proof point beats ten features
-6. **False personalization** — "Loved your post!" without specifics is transparent
-7. **Asking too much too soon** — 30-min call in first email = "proposing on first date"
-8. **Pushy language** — "Act Now" stacking increases spam flagging by 67%
-9. **No CTA** — Without a clear next step, momentum dies
-10. **"Just checking in" follow-ups** — "I never heard back" = 12% drop in bookings
-11. **Wrong tone for audience** — Founder ≠ RevOps lead ≠ sales leader
-12. **Jargon/buzzwords** — "Leverage synergistic platform" → "We help you book more meetings"
-13. **Unsubstantiated claims** — "300% more leads" without proof triggers skepticism
-14. **Too many contacts per company** — 1–2 people = 7.8% reply; 10+ = 3.8%
-15. **Fake urgency** — Fake "Re:" / "Fwd:" / countdown timers destroy trust
+1. **Longo demais**: 70% dos e-mails estão acima do nível de leitura do 10º ano. Abaixo de 75 palavras = 83% mais respostas
+2. **Autocentrado demais**: "Somos líderes em..." sinaliza pitch de vendas. Conte as frases com eu/nós
+3. **Sem proposta de valor clara**: 71% dos decisores ignoram e-mails irrelevantes
+4. **Templates genéricos**: {{FirstName}} não é personalização. Os destinatários percebem na hora
+5. **Despejo de funcionalidades**: "Bons vendedores abrem com problemas" (Lavender). Uma prova vale mais que dez funcionalidades
+6. **Falsa personalização**: "Adorei o seu post!" sem especificar é transparente
+7. **Pedir demais cedo demais**: call de 30 min no primeiro e-mail = "pedir em namoro no primeiro encontro"
+8. **Linguagem insistente**: empilhar "Aja Agora" aumenta em 67% a marcação como spam
+9. **Sem CTA**: sem um próximo passo claro, o embalo morre
+10. **Follow-ups "só passando para ver se viu"**: "Nunca tive retorno" = queda de 12% nos agendamentos
+11. **Tom errado para o público**: fundador ≠ líder de RevOps ≠ líder de vendas
+12. **Jargão/buzzwords**: "Alavancar plataforma sinérgica" → "Ajudamos você a agendar mais reuniões"
+13. **Alegações sem comprovação**: "300% mais leads" sem prova gera ceticismo
+14. **Contatos demais por empresa**: 1 a 2 pessoas = 7,8% de resposta; 10+ = 3,8%
+15. **Urgência falsa**: "Re:" / "Fwd:" falsos e contadores regressivos destroem a confiança
 
-## Cultural Calibration
+## Calibragem Cultural
 
-| Factor       | US              | UK                       | Germany/DACH         | Scandinavia             |
+| Fator       | EUA              | Reino Unido                       | Alemanha/DACH         | Escandinávia             |
 | ------------ | --------------- | ------------------------ | -------------------- | ----------------------- |
-| Tone         | Direct, casual  | Polite, professional     | Precise, data-driven | Fact-based, egalitarian |
-| Length       | Shorter, blunt  | Longer, insight-led      | Detail-oriented      | Concise but substantive |
-| Social proof | Outcome numbers | Research-led credibility | Technical precision  | Shared values           |
+| Tom      | Direto, casual  | Educado, profissional     | Preciso, orientado a dados | Baseado em fatos, igualitário |
+| Extensão    | Mais curto, direto  | Mais longo, guiado por insight      | Voltado a detalhes     | Conciso, mas substancial |
+| Prova social | Números de resultado | Credibilidade apoiada em pesquisa | Precisão técnica  | Valores compartilhados           |
 
-North America: 4.1% response. Europe: 3.1%. Asia-Pacific: 2.8%. Shorter, more direct sequences work better in US. UK needs more insight/personality. GDPR affects European tone. Legality comes before tone: Germany and Austria require prior consent for advertising email, B2B included (see the compliance reference in the **prospecting** skill).
+América do Norte: 4,1% de resposta. Europa: 3,1%. Ásia-Pacífico: 2,8%. Sequências mais curtas e diretas funcionam melhor nos EUA. O Reino Unido pede mais insight/personalidade. A GDPR afeta o tom europeu. A legalidade vem antes do tom: Alemanha e Áustria exigem consentimento prévio para e-mail publicitário, B2B incluído (veja a referência de compliance na skill **prospecting**).
 
-## Expert Quick Reference
+## Referência Rápida de Especialistas
 
-| Expert         | Core Method                                                     | Best For                                        |
+| Especialista         | Método central                                                     | Melhor para                                        |
 | -------------- | --------------------------------------------------------------- | ----------------------------------------------- |
-| Alex Berman    | 3C's: Compliment → Case Study → CTA                             | High-ticket B2B services, agencies              |
-| Josh Braun     | "Poke the Bear" — neutral questions exposing invisible problems | Empathy-driven consultative selling             |
-| Kyle Coleman   | Systematic research + AI personalization at scale               | Bridging mass outreach and deep personalization |
-| Becc Holland   | Psychographic personalization, Premise Buckets                  | Combining personalization with relevance        |
-| Will Allred    | Data-driven coaching, Mouse Trap, Vanilla Ice Cream             | Any context; universal frameworks               |
-| Justin Michael | 1–3 sentence hyper-brevity, quote their own words               | High-velocity SDR teams at scale                |
-| Sam Nelson     | Agoge Sequence — Triple on Day 1 (email + LinkedIn + call)      | Multi-channel, tiered personalization           |
+| Alex Berman    | Os 3 Cs: Compliment → Case Study → CTA (Elogio → Case → CTA)                             | Serviços B2B de alto ticket, agências              |
+| Josh Braun     | "Poke the Bear": perguntas neutras que expõem problemas invisíveis | Venda consultiva guiada pela empatia             |
+| Kyle Coleman   | Pesquisa sistemática + personalização com IA em escala                | Ponte entre outreach em massa e personalização profunda |
+| Becc Holland   | Personalização psicográfica, Premise Buckets                  | Combinar personalização com relevância        |
+| Will Allred    | Coaching orientado a dados, Mouse Trap, Vanilla Ice Cream             | Qualquer contexto; frameworks universais                 |
+| Justin Michael | Hiperbrevidade de 1 a 3 frases, citar as próprias palavras do prospect               | Times de SDR de alta velocidade em escala     |
+| Sam Nelson     | Agoge Sequence: Triple no Dia 1 (e-mail + LinkedIn + ligação)      | Multicanal, personalização por tiers           |

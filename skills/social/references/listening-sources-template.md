@@ -1,133 +1,133 @@
-# Listening Sources — Template
+# Fontes de Listening: Template
 
-Copy this file to `.agents/listening-sources.md` in your project (or `.claude/listening-sources.md`) and fill in the brackets. Claude reads it when running the [listening workflow](listening.md).
+Copie este arquivo para `.agents/listening-sources.md` no seu projeto (ou `.claude/listening-sources.md`) e preencha os colchetes. O Claude o lê ao rodar o [fluxo de listening](listening.md).
 
-Delete sections you don't use. Keep this short and current — stale sources are worse than no sources.
+Apague as seções que você não usar. Mantenha este arquivo curto e atualizado: fontes desatualizadas são piores que nenhuma fonte.
 
-## Contents
-- [What We're Listening For](#what-were-listening-for)
-- [ICP (for scoring)](#icp-for-scoring)
-- [Target Accounts](#target-accounts)
-- [Keywords (intent signals)](#keywords-intent-signals)
+## Conteúdo
+- [O Que Estamos Ouvindo](#o-que-estamos-ouvindo)
+- [ICP (para pontuação)](#icp-para-pontuação)
+- [Contas-Alvo](#contas-alvo)
+- [Palavras-Chave (sinais de intenção)](#palavras-chave-sinais-de-intenção)
 - [Subreddits](#subreddits)
-- [Saved Searches (manual / browser-driven)](#saved-searches-manual--browser-driven)
-- [Do Not Engage](#do-not-engage)
-- [Notes for Claude](#notes-for-claude)
+- [Buscas Salvas (manual / guiado por navegador)](#buscas-salvas-manual--guiado-por-navegador)
+- [Não Engajar](#não-engajar)
+- [Notas para o Claude](#notas-para-o-claude)
 
 ---
 
-## What We're Listening For
+## O Que Estamos Ouvindo
 
-**Brand / product:** [Your product name]
-**Category:** [e.g., "AI writing assistant", "Postgres GUI"]
-**Goal:** [e.g., "find people switching from Notion", "engage with B2B SaaS founders 50-200 employees"]
+**Marca / produto:** [Nome do seu produto]
+**Categoria:** [ex.: "assistente de escrita com IA", "interface gráfica de Postgres"]
+**Objetivo:** [ex.: "encontrar pessoas migrando do Notion", "engajar com fundadores de SaaS B2B de 50 a 200 funcionários"]
 
-## ICP (for scoring)
+## ICP (para pontuação)
 
-Used by the [scoring rubric](listening.md#scoring-rubric) to judge ICP fit.
+Usado pelo [critério de pontuação](listening.md#critério-de-pontuação) para julgar o encaixe com o ICP.
 
-- **Role:** [e.g., "founder, head of marketing, marketing ops lead"]
-- **Company stage:** [e.g., "seed to Series B SaaS, 10-200 employees"]
-- **Industry:** [e.g., "B2B SaaS, infra, devtools"]
-- **Signals they're a fit:** [e.g., "writes about GTM, runs paid ads, recently raised"]
+- **Cargo:** [ex.: "fundador, head de marketing, líder de marketing ops"]
+- **Estágio da empresa:** [ex.: "SaaS do seed à Série B, 10 a 200 funcionários"]
+- **Setor:** [ex.: "SaaS B2B, infra, devtools"]
+- **Sinais de que se encaixam:** [ex.: "escreve sobre GTM, roda anúncios pagos, captou recentemente"]
 
 ---
 
-## Target Accounts
+## Contas-Alvo
 
-Engage with **every** post from these accounts when relevant. Keep this list to 20-50 max.
+Engaje com **todo** post dessas contas quando for relevante. Mantenha esta lista em no máximo 20 a 50.
 
-### LinkedIn (browser-driven: use whatever browser tool is available)
-- [Name] — `linkedin.com/in/handle`
-- [Name] — `linkedin.com/in/handle`
+### LinkedIn (guiado por navegador: use a ferramenta de navegador disponível)
+- [Nome] — `linkedin.com/in/handle`
+- [Nome] — `linkedin.com/in/handle`
 
-### X / Twitter (browser-driven)
+### X / Twitter (guiado por navegador)
 - [@handle]
 - [@handle]
 
 ### Reddit
-- u/[username]
-- u/[username]
+- u/[nome de usuário]
+- u/[nome de usuário]
 
 ### Bluesky
 - [handle.bsky.social]
 
 ### Blogs / Newsletters (RSS)
-- [Name] — `https://example.com/feed/`
-- [Name] — `https://example.substack.com/feed`
+- [Nome] — `https://example.com/feed/`
+- [Nome] — `https://example.substack.com/feed`
 
-### YouTube channels (RSS)
-- [Name] — channel ID `UCxxxxxxxx`
+### Canais do YouTube (RSS)
+- [Nome] — ID do canal `UCxxxxxxxx`
 
 ---
 
-## Keywords (intent signals)
+## Palavras-Chave (sinais de intenção)
 
-Search across all platforms. Claude runs these through Reddit, HN, Bluesky on the [daily loop](listening.md#the-daily-triage-loop).
+Pesquise em todas as plataformas. O Claude as roda no Reddit, no HN e no Bluesky no [ciclo diário](listening.md#o-ciclo-diário-de-triagem).
 
-### High-intent (someone shopping or switching)
-- `"alternative to [competitor]"`
-- `"looking for a [category] tool"`
-- `"recommend a [category]"`
-- `"switching from [competitor]"`
-- `"frustrated with [competitor]"`
+### Alta intenção (alguém comparando ou migrando)
+- `"alternative to [concorrente]"`
+- `"looking for a [categoria] tool"`
+- `"recommend a [categoria]"`
+- `"switching from [concorrente]"`
+- `"frustrated with [concorrente]"`
 
-### Problem signals (someone in pain)
-- `"[category] is so [bad/hard/expensive]"`
-- `"why is [category] [problem]"`
-- `"hate [pain point]"`
+### Sinais de problema (alguém com dor)
+- `"[categoria] is so [bad/hard/expensive]"`
+- `"why is [categoria] [problema]"`
+- `"hate [ponto de dor]"`
 
-### Brand mentions
-- `"[your brand]"`
-- `"[your brand misspelling]"`
-- `"[your domain]"`
+### Menções à marca
+- `"[sua marca]"`
+- `"[erro de grafia da sua marca]"`
+- `"[seu domínio]"`
 
-### Competitor mentions (monitor for switching language)
-- `"[competitor 1]"`
-- `"[competitor 2]"`
+### Menções a concorrentes (monitore a linguagem de migração)
+- `"[concorrente 1]"`
+- `"[concorrente 2]"`
 
 ---
 
 ## Subreddits
 
-Pulled via Reddit JSON API on the daily loop.
+Puxados pela API JSON do Reddit no ciclo diário.
 
 - r/SaaS
 - r/Entrepreneur
-- r/[your niche, e.g., "marketing", "devtools"]
-- r/[adjacent community]
+- r/[seu nicho, ex.: "marketing", "devtools"]
+- r/[comunidade adjacente]
 
 ---
 
-## Saved Searches (manual / browser-driven)
+## Buscas Salvas (manual / guiado por navegador)
 
-URLs Claude opens in a browser tool to scan.
+URLs que o Claude abre em uma ferramenta de navegador para varrer.
 
 ### LinkedIn Sales Navigator
-- [Search name] — `https://linkedin.com/sales/search/people?...`
+- [Nome da busca] — `https://linkedin.com/sales/search/people?...`
 
-### LinkedIn (regular)
-- Posts hashtag — `https://linkedin.com/feed/hashtag/yourtopic/`
+### LinkedIn (comum)
+- Hashtag de posts — `https://linkedin.com/feed/hashtag/yourtopic/`
 
-### X advanced search
-- [Search name] — `https://x.com/search?q=...&f=live`
-
----
-
-## Do Not Engage
-
-Save yourself the regret.
-
-- Accounts known for bad-faith dunking: [@handle], [@handle]
-- Blocked brands / competitors who'll screenshot: [list]
-- Topics to avoid: [politics, [your founder's hot takes], etc.]
+### Busca avançada do X
+- [Nome da busca] — `https://x.com/search?q=...&f=live`
 
 ---
 
-## Notes for Claude
+## Não Engajar
 
-- When asked for "today's top 10," output in the format defined in [listening.md](listening.md#the-daily-triage-loop)
-- For LinkedIn and X, use whatever browser tool is available with the user's session, after the account-risk check in [listening.md](listening.md#linkedin--x--use-the-browser)
-- For everything else, use the curl recipes in [listening.md](listening.md#sources--light-tooling-curl-recipes)
-- Default lookback: 24h. User can override.
-- Always ask before posting — output drafts, user approves and posts manually
+Poupe-se do arrependimento.
+
+- Contas conhecidas por ataques de má-fé: [@handle], [@handle]
+- Marcas bloqueadas / concorrentes que vão tirar print: [lista]
+- Assuntos a evitar: [política, [opiniões polêmicas do seu fundador], etc.]
+
+---
+
+## Notas para o Claude
+
+- Quando pedirem o "top 10 de hoje", entregue no formato definido em [listening.md](listening.md#o-ciclo-diário-de-triagem)
+- Para LinkedIn e X, use a ferramenta de navegador disponível com a sessão do usuário, depois da checagem de risco da conta em [listening.md](listening.md#linkedin-e-x-use-o-navegador)
+- Para todo o resto, use as receitas de curl em [listening.md](listening.md#fontes-e-ferramentas-leves-receitas-de-curl)
+- Janela padrão de retrospecto: 24h. O usuário pode alterar.
+- Sempre pergunte antes de postar: entregue rascunhos, o usuário aprova e posta manualmente

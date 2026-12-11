@@ -1,107 +1,107 @@
-# Going Inside the Product
+# Entrando por Dentro do Produto
 
-Stage 3 in full: signing up, watching the emails, testing the upgrade and cancel flows, booking a demo, and questioning the chat bot. It shows what public pages never do: how the company actually activates, converts, sells, and saves customers.
+A etapa 3 por completo: cadastrar-se, acompanhar os e-mails, testar os fluxos de upgrade e cancelamento, agendar uma demo e questionar o chatbot. Ela mostra o que as páginas públicas nunca mostram: como a empresa realmente ativa, converte, vende e retém clientes.
 
-## Contents
-- Rules
-- Setup
-- Sign-up and onboarding
-- The email sequence
-- Upgrade and paywall
-- The cancel flow
-- The sales process
-- The chat and support probe
-- Screenshots and logging
+## Conteúdo
+- Regras
+- Preparação
+- Cadastro e onboarding
+- A sequência de e-mails
+- Upgrade e paywall
+- O fluxo de cancelamento
+- O processo de vendas
+- A sonda no chat e no suporte
+- Screenshots e registro
 
 ---
 
-## Rules
+## Regras
 
-Each of these is an outward-facing action. The agent confirms with the user before every sign-up, demo booking, chat conversation, and cancellation. Approval for one doesn't cover the next.
+Cada uma destas é uma ação voltada para o exterior. O agente confirma com o usuário antes de todo cadastro, agendamento de demo, conversa no chat e cancelamento. A aprovação de uma não cobre a seguinte.
 
-- **Real identity only.** Sign up and book under the user's real name, real company, and a real address on the user's domain. No invented personas, fake companies, or borrowed identities. The competitor will be able to see who signed up. Make sure the user is fine with that.
-- **Read the terms first.** Some terms of service bar competitors from signing up or using the product for competitive research. If they do, tell the user and let them decide; don't work around it.
-- **No payment without explicit approval.** Use free plans and trials. A paid plan needs the user's yes, with the amount, and a reminder to cancel.
-- **Don't waste their sales team's time under a pretense.** Book a demo only if the user is willing to say who they are when asked. Never claim to be a buyer with a budget you don't have.
-- **Don't extract what isn't yours.** No downloading other customers' data, no testing security, no scraping inside the app, no sharing login access.
-- **Stop when asked.** If the company asks you to stop or closes the account, stop.
+- **Apenas identidade real.** Cadastre-se e agende com o nome real do usuário, a empresa real e um endereço real no domínio do usuário. Nada de personas inventadas, empresas falsas ou identidades emprestadas. O concorrente poderá ver quem se cadastrou. Garanta que o usuário esteja de acordo com isso.
+- **Leia os termos primeiro.** Alguns termos de serviço proíbem concorrentes de se cadastrar ou usar o produto para pesquisa competitiva. Se for o caso, avise o usuário e deixe que ele decida; não contorne.
+- **Nenhum pagamento sem aprovação explícita.** Use planos gratuitos e trials. Um plano pago exige o sim do usuário, com o valor, e um lembrete para cancelar.
+- **Não faça o time de vendas deles perder tempo com um pretexto.** Agende uma demo apenas se o usuário estiver disposto a dizer quem é quando perguntarem. Nunca se passe por um comprador com um orçamento que você não tem.
+- **Não extraia o que não é seu.** Nada de baixar dados de outros clientes, testar segurança, fazer scraping dentro do app ou compartilhar acesso de login.
+- **Pare quando pedirem.** Se a empresa pedir que você pare ou encerrar a conta, pare.
 
-## Setup
+## Preparação
 
-- **Browser:** a real browser the agent can drive and screenshot: Claude in Chrome, agent-browser, or [Browserbase](../../../tools/integrations/browserbase.md). Use a clean profile, so retargeting and personalization start from zero.
-- **Inbox:** a dedicated address on the user's domain (e.g. `research@usercompany.com`) or a labeled alias, used only for this teardown. Every email that arrives is evidence.
-- **Folder:** `teardowns/<target>/inside/`, with `screens/`, `emails.csv`, and `notes.md`.
+- **Navegador:** um navegador real que o agente possa conduzir e do qual possa tirar screenshots: Claude in Chrome, agent-browser ou [Browserbase](../../../tools/integrations/browserbase.md). Use um perfil limpo, para que o retargeting e a personalização comecem do zero.
+- **Caixa de entrada:** um endereço dedicado no domínio do usuário (por exemplo `research@usercompany.com`) ou um alias identificado, usado apenas para este teardown. Todo e-mail que chega é evidência.
+- **Pasta:** `teardowns/<target>/inside/`, com `screens/`, `emails.csv` e `notes.md`.
 
-## Sign-Up and Onboarding
+## Cadastro e Onboarding
 
-Screenshot every screen from the landing page to the first result, and record:
+Tire screenshot de cada tela, da landing page até o primeiro resultado, e registre:
 
-| What | Why it matters |
+| O quê | Por que importa |
 |---|---|
-| Sign-up options (SSO, email, magic link) and fields asked | Friction, and what they use to qualify |
-| Card required? Trial length and limits | The conversion model |
-| Onboarding questions ("What's your role?", "Team size?") | How they segment, and likely what each segment sees next |
-| Template, sample data, or blank start | How they get you to a first result |
-| Steps and minutes to the first result | Time to value, the number to beat |
-| Checklists, tooltips, empty states, nudges | The activation playbook |
-| Invite prompts | When they push the team loop |
-| Upgrade prompts in the first session | How early they ask for money |
+| Opções de cadastro (SSO, e-mail, magic link) e campos pedidos | Fricção e o que eles usam para qualificar |
+| Cartão obrigatório? Duração e limites do trial | O modelo de conversão |
+| Perguntas do onboarding ("Qual é o seu cargo?", "Tamanho do time?") | Como eles segmentam e, provavelmente, o que cada segmento vê depois |
+| Template, dados de exemplo ou começo em branco | Como eles levam você a um primeiro resultado |
+| Passos e minutos até o primeiro resultado | Time to value, o número a bater |
+| Checklists, tooltips, estados vazios, nudges | O playbook de ativação |
+| Convites para o time | Quando eles empurram o loop de time |
+| Prompts de upgrade na primeira sessão | O quão cedo pedem dinheiro |
 
-Compare what you see with **onboarding** and **signup** best practice, and note anything they do that the user doesn't.
+Compare o que você vê com as boas práticas de **onboarding** e **signup** e anote tudo que eles fazem e o usuário não.
 
-## The Email Sequence
+## A Sequência de E-mails
 
-Leave the account alone after sign-up and log every email for 30-60 days in `emails.csv`. Deliver the teardown on time with the sequence marked pending, and agree with the user how the rest gets collected: a rerun of this stage on a set date (a reminder or the watch loop), or the user forwarding the inbox export. Then update the playbook's Inside the Product section.
+Deixe a conta quieta depois do cadastro e registre todo e-mail por 30 a 60 dias em `emails.csv`. Entregue o teardown no prazo com a sequência marcada como pendente e combine com o usuário como o resto será coletado: uma nova rodada desta etapa em uma data definida (um lembrete ou o loop de watch) ou o usuário encaminhando a exportação da caixa de entrada. Depois atualize a seção Por Dentro do Produto do playbook.
 
 `received_at,day,from,subject,preview,type,cta,offer,link`
 
-- **Types:** welcome, onboarding tip, feature, social proof, nudge (inactive), trial-ending, upgrade offer, win-back, newsletter, sales outreach.
-- **Day** is days since sign-up. The pattern of days is the sequence design.
-- Do something halfway (start but don't finish setup) for a second account if the user approves, to see the behavior-triggered branch.
-- Note which emails come from a person ("Hey, it's Sam, the founder") and whether replies reach a human.
+- **Tipos:** boas-vindas, dica de onboarding, funcionalidade, prova social, nudge (inativo), fim do trial, oferta de upgrade, win-back, newsletter, abordagem de vendas.
+- **Dia** é o número de dias desde o cadastro. O padrão dos dias é o desenho da sequência.
+- Faça algo pela metade (comece, mas não termine a configuração) em uma segunda conta, se o usuário aprovar, para ver a ramificação disparada por comportamento.
+- Anote quais e-mails vêm de uma pessoa ("Oi, aqui é o Sam, o fundador") e se as respostas chegam a um humano.
 
-Hand the findings to **emails** to design the user's own sequence.
+Passe os achados para **emails** para desenhar a sequência do próprio usuário.
 
-## Upgrade and Paywall
+## Upgrade e Paywall
 
-Without paying, push against the free limits: hit the usage cap, try a paid feature, open the upgrade screen. Screenshot:
-- The paywall copy, the plan it pushes, and any discount
-- Whether the price shown differs from the pricing page (a sign of a test or geo pricing)
-- Annual vs monthly framing and the default selection
+Sem pagar, force os limites gratuitos: atinja o teto de uso, tente uma funcionalidade paga, abra a tela de upgrade. Tire screenshot de:
+- O copy do paywall, o plano que ele empurra e qualquer desconto
+- Se o preço exibido difere da página de preços (sinal de teste ou de preço por região)
+- O enquadramento anual vs. mensal e a seleção padrão
 
-See **paywalls** and **pricing** for what to compare against.
+Veja **paywalls** e **pricing** para saber com o que comparar.
 
-## The Cancel Flow
+## O Fluxo de Cancelamento
 
-On a trial or free plan, start a cancellation or downgrade, and screenshot every step: the survey, save offers (discounts, pauses, downgrades), and the confirmation. Stop before the final confirmation if the user wants to keep watching emails, then cancel at the end. Compare with **churn-prevention**.
+Em um trial ou plano gratuito, inicie um cancelamento ou downgrade e tire screenshot de cada passo: a pesquisa, as ofertas de retenção (descontos, pausas, downgrades) e a confirmação. Pare antes da confirmação final se o usuário quiser continuar acompanhando os e-mails e cancele ao término. Compare com **churn-prevention**.
 
-## The Sales Process
+## O Processo de Vendas
 
-If the user approves a demo under their own name:
+Se o usuário aprovar uma demo sob o próprio nome:
 
-| Record | Example |
+| Registre | Exemplo |
 |---|---|
-| Booking tool and form questions | Chili Piper, 6 fields, asks budget and timeline |
-| Routing | Instant calendar vs "we'll be in touch" |
-| Speed to first response | 4 minutes, from an SDR |
-| Pre-call emails and materials | Agenda, case study, a short video |
-| What the demo covers | The order of features, the story, the proof shown |
-| Pricing and discounting | Price shown, the end-of-quarter offer |
-| Follow-up cadence | Day 1, 3, 7 emails and a LinkedIn request |
+| Ferramenta de agendamento e perguntas do formulário | Chili Piper, 6 campos, pergunta orçamento e prazo |
+| Roteamento | Calendário instantâneo vs. "entraremos em contato" |
+| Velocidade da primeira resposta | 4 minutos, de um SDR |
+| E-mails e materiais pré-call | Pauta, case, um vídeo curto |
+| O que a demo cobre | A ordem das funcionalidades, a história, a prova mostrada |
+| Preço e descontos | Preço apresentado, a oferta de fim de trimestre |
+| Cadência de follow-up | E-mails nos dias 1, 3, 7 e um convite no LinkedIn |
 
-Never record a call without the other side's consent. Take notes instead. See **sales-enablement** for turning findings into the user's own demo and follow-up.
+Nunca grave uma chamada sem o consentimento da outra parte. Faça anotações. Veja **sales-enablement** para transformar os achados na demo e no follow-up do próprio usuário.
 
-## The Chat and Support Probe
+## A Sonda no Chat e no Suporte
 
-Ask the site's chat bot or support the questions buyers ask, in the user's real name:
-- "How are you different from [the user's company]?" and from the other big competitor
-- "Why would I pick you over [category alternative]?"
-- "What's included on the free plan?" and "Do you offer discounts?"
+Faça ao chatbot do site, ou ao suporte, as perguntas que os compradores fazem, com o nome real do usuário:
+- "Em que vocês são diferentes da [empresa do usuário]?" e do outro grande concorrente
+- "Por que eu escolheria vocês em vez de [alternativa da categoria]?"
+- "O que está incluído no plano gratuito?" e "Vocês oferecem descontos?"
 
-Bots often repeat the positioning script and the sales objection handling word for word. Record the answers verbatim with screenshots, and mark them Observed.
+Os bots costumam repetir o roteiro de posicionamento e o tratamento de objeções de vendas palavra por palavra. Registre as respostas literalmente, com screenshots, e marque como Observado.
 
-## Screenshots and Logging
+## Screenshots e Registro
 
-- Name screenshots `NN-stage-what.png` (`03-onboarding-role-question.png`) so they sort into a storyboard.
-- Every finding in the playbook links its screenshot or email row.
-- Blur or crop anything personal before sharing the playbook: names of their staff in emails, other customers' data that appears in shared templates.
+- Nomeie os screenshots como `NN-stage-what.png` (`03-onboarding-role-question.png`) para que se ordenem em um storyboard.
+- Todo achado do playbook linka seu screenshot ou a linha do e-mail.
+- Desfoque ou corte qualquer dado pessoal antes de compartilhar o playbook: nomes de funcionários deles nos e-mails, dados de outros clientes que apareçam em templates compartilhados.

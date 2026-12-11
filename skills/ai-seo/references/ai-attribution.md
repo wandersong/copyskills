@@ -1,54 +1,54 @@
-# Measuring AI Search Impact Past the Referral Click
+# Medindo o impacto da busca por IA além do clique de referência
 
-AI answers influence buyers who never click a link. They read a recommendation, then search your brand or type your URL a few days later. Referral reports miss most of that, so "AI sends us almost no traffic" is usually a measurement gap, and the impact sits in other channels.
+As respostas de IA influenciam compradores que nunca clicam em um link. Eles leem uma recomendação e, alguns dias depois, buscam a sua marca ou digitam a sua URL. Os relatórios de referência perdem a maior parte disso, então "a IA quase não nos manda tráfego" costuma ser uma lacuna de medição, e o impacto está em outros canais.
 
-Profound joined more than two million AI conversations with later browsing behavior (Profound, July 2026; observational, US-only, measured site visits rather than purchases). Two findings shape the setup below:
+A Profound cruzou mais de dois milhões de conversas com IA com o comportamento de navegação posterior (Profound, julho de 2026; observacional, só EUA, mediu visitas ao site, não compras). Dois achados moldam a configuração abaixo:
 
-- Only **42%** of the downstream visits after an AI assistant introduced a brand happened within 24 hours. A same-session window misses most of the effect.
-- More than **97%** of those visits carried no AI referral parameter, even after ChatGPT made its links easier to click.
+- Só **42%** das visitas posteriores depois de um assistente de IA apresentar uma marca aconteceram em até 24 horas. Uma janela da mesma sessão perde a maior parte do efeito.
+- Mais de **97%** dessas visitas não traziam nenhum parâmetro de referência de IA, mesmo depois de o ChatGPT facilitar o clique nos links.
 
-SimilarWeb's journey data points the same way: about 9% of post-recommendation visits arrived as visible AI referrals (see [citations-vs-recommendations.md](citations-vs-recommendations.md)). Profound sells AI visibility tracking, so treat its numbers as vendor research, and don't present either study's lift as a forecast for one brand.
+Os dados de jornada da SimilarWeb apontam na mesma direção: cerca de 9% das visitas pós-recomendação chegaram como referências de IA visíveis (veja [citations-vs-recommendations.md](citations-vs-recommendations.md)). A Profound vende acompanhamento de visibilidade em IA, então trate os números dela como pesquisa de fornecedor e não apresente o ganho de nenhum dos dois estudos como previsão para uma marca.
 
-## Four layers
+## Quatro camadas
 
-Report each layer separately. Rising visibility does not prove rising revenue.
+Reporte cada camada separadamente. Visibilidade em alta não prova receita em alta.
 
-| Layer | What it captures | Where it comes from |
+| Camada | O que captura | De onde vem |
 |---|---|---|
-| **Exposure** | Mentions, recommendations, prominence, framing, citations | Prompt tracking (see [prompt-portfolio.md](prompt-portfolio.md)) |
-| **Immediate behavior** | AI referral sessions, landing pages, engaged sessions | Analytics, with AI referrers grouped (see the **analytics** skill) |
-| **Delayed behavior** | Branded search, direct visits, return visits, cross-session conversions | Search Console branded queries, analytics, CRM |
-| **Business outcome** | Signups, leads, qualified pipeline, purchases, revenue, retention | CRM and billing |
+| **Exposição** | Menções, recomendações, destaque, enquadramento, citações | Acompanhamento de prompts (veja [prompt-portfolio.md](prompt-portfolio.md)) |
+| **Comportamento imediato** | Sessões de referência de IA, landing pages, sessões engajadas | Analytics, com os referrers de IA agrupados (veja a skill **analytics**) |
+| **Comportamento atrasado** | Busca de marca, visitas diretas, visitas de retorno, conversões entre sessões | Consultas de marca no Search Console, analytics, CRM |
+| **Resultado de negócio** | Cadastros, leads, pipeline qualificado, compras, receita, retenção | CRM e cobrança |
 
-## Setup
+## Configuração
 
-1. **Name the decision.** "Should we keep funding AEO content?" needs a different design from "Did fixing our pricing page change anything?"
-2. **Define exposure** by engine, prompt cohort, market, language, and date, so you know what changed and when.
-3. **Fix referral capture.** Group known AI referrers (chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai, and so on) into one channel. Preserve landing page, referrer, and query parameters. Expect it to undercount.
-4. **Add delayed windows.** Measure branded search and direct visits to exposed pages over 1-hour, 24-hour, and 7-day windows after a known exposure change.
-5. **Ask people.** A "How did you hear about us?" field with an AI option and a "What did you ask?" follow-up, plus tagged sales-call notes, catch journeys analytics can't see.
-6. **Join to outcomes** in the CRM without counting the same conversion twice across layers.
+1. **Nomeie a decisão.** "Devemos continuar financiando conteúdo de AEO?" pede um desenho diferente de "Consertar a nossa página de preços mudou alguma coisa?"
+2. **Defina a exposição** por mecanismo, coorte de prompts, mercado, idioma e data, para saber o que mudou e quando.
+3. **Conserte a captura de referência.** Agrupe os referrers de IA conhecidos (chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai e assim por diante) em um único canal. Preserve a landing page, o referrer e os parâmetros de consulta. Espere que ele subconte.
+4. **Adicione janelas atrasadas.** Meça a busca de marca e as visitas diretas às páginas expostas em janelas de 1 hora, 24 horas e 7 dias depois de uma mudança de exposição conhecida.
+5. **Pergunte às pessoas.** Um campo "Como você ficou sabendo de nós?" com uma opção de IA e uma pergunta de acompanhamento "O que você perguntou?", além de anotações de ligações de vendas com tags, captam jornadas que o analytics não vê.
+6. **Cruze com os resultados** no CRM sem contar a mesma conversão duas vezes entre as camadas.
 
-## Evaluation designs
+## Desenhos de avaliação
 
-Pick the strongest design you can afford, and say which one you used.
+Escolha o desenho mais forte que você puder bancar e diga qual usou.
 
-| Design | Use when | Confidence |
+| Desenho | Use quando | Confiança |
 |---|---|---|
-| **Holdout** | You can leave comparable pages, products, or markets untouched | Highest |
-| **Matched comparison** | Similar pages or markets exist, but you can't randomize | Medium |
-| **Interrupted time series** | One clear intervention date and a long, stable baseline | Medium |
-| **Pre/post on a stable cohort** | Nothing better is possible | Low; confounders easily swamp it |
-| **Exposure panel or incrementality study** | Budget for a vendor panel | Varies with the panel's method |
+| **Grupo de controle (holdout)** | Você pode deixar páginas, produtos ou mercados comparáveis intocados | Mais alta |
+| **Comparação pareada** | Existem páginas ou mercados parecidos, mas você não pode randomizar | Média |
+| **Série temporal interrompida** | Uma data clara de intervenção e uma linha de base longa e estável | Média |
+| **Pré/pós em uma coorte estável** | Nada melhor é possível | Baixa; os fatores de confusão facilmente a engolem |
+| **Painel de exposição ou estudo de incrementalidade** | Há orçamento para um painel de fornecedor | Varia com o método do painel |
 
-List confounders before reading results: campaigns, launches, press, seasonality, pricing changes, and model or retrieval updates.
+Liste os fatores de confusão antes de ler os resultados: campanhas, lançamentos, imprensa, sazonalidade, mudanças de preço e atualizações de modelo ou de recuperação.
 
-## Reporting language
+## Linguagem do relatório
 
-Say which of three things you have: an **observation** ("branded search rose 18% after the change"), an **association** ("pages with more AI mentions saw more direct visits"), or a **causal result** ("the holdout pages didn't move; the treated pages did"). Most AEO reporting only supports the first two. Say so.
+Diga qual destas três coisas você tem: uma **observação** ("a busca de marca subiu 18% depois da mudança"), uma **associação** ("as páginas com mais menções de IA tiveram mais visitas diretas") ou um **resultado causal** ("as páginas do grupo de controle não se moveram; as tratadas sim"). A maior parte do reporte de AEO só sustenta as duas primeiras. Diga isso.
 
-Respect privacy rules in panel and self-reported data: aggregate small groups and follow your consent and retention policies.
+Respeite as regras de privacidade nos dados de painel e autorrelatados: agregue grupos pequenos e siga as suas políticas de consentimento e retenção.
 
 ---
 
-*Framework lineage: the four-layer model, attribution windows, and evaluation designs adapted (re-expressed and restructured) from Profound's MIT-licensed ai-search-attribution-planner skill and its "AI mention effect" study (July 2026), credited.*
+*Linhagem do framework: o modelo de quatro camadas, as janelas de atribuição e os desenhos de avaliação são adaptados (reexpressos e reestruturados) da skill ai-search-attribution-planner da Profound, licenciada sob MIT, e do estudo "AI mention effect" dela (julho de 2026), com crédito.*

@@ -1,186 +1,186 @@
-# Budget Planning — Scientific Methods for Setting the Marketing Budget
+# Planejamento de Orçamento — Métodos científicos para definir o orçamento de marketing
 
-The problem with most SaaS marketing budgets is that they're pulled out of thin air — a number that hopefully doesn't constrain growth too much, but doesn't anchor in customer-acquisition economics either. The result: when someone asks "why this number?" there's no answer.
+O problema da maioria dos orçamentos de marketing de SaaS é que eles saem do nada — um número que, na melhor das hipóteses, não limita demais o crescimento, mas também não se ancora na economia de aquisição de clientes. O resultado: quando alguém pergunta "por que esse número?", não há resposta.
 
-Two scientific methods solve this. Use one (not both) in Section 8 (Revenue) and Section 10 (12-month outlook) of every plan.
+Dois métodos científicos resolvem isso. Use um (não os dois) na Seção 8 (Receita) e na Seção 10 (visão de 12 meses) de todo plano.
 
-Excerpted and adapted from *Founding Marketing* by Corey Haines.
+Trecho adaptado de *Founding Marketing*, de Corey Haines.
 
-## Contents
-- [Method 1: Revenue-Based (5–40% of annual revenue)](#method-1--revenue-based-540-of-annual-revenue)
-- [Method 2: Goal-Based (reverse-engineered from the revenue target)](#method-2--goal-based-reverse-engineered-from-the-revenue-target)
-- [The VC growth path (3-3-2-2-2 rule)](#the-vc-growth-path-3-3-2-2-2-rule)
-- [Calculating CAC (blended, not paid-only)](#calculating-cac-blended-not-paid-only)
-- [The reality check on forecasting](#the-reality-check-on-forecasting)
-- [How this flows into the plan](#how-this-flows-into-the-plan)
-- [When to choose which method](#when-to-choose-which-method)
+## Conteúdo
+- [Método 1: Baseado em receita (5–40% da receita anual)](#método-1--baseado-em-receita-540-da-receita-anual)
+- [Método 2: Baseado em meta (engenharia reversa a partir da meta de receita)](#método-2--baseado-em-meta-engenharia-reversa-a-partir-da-meta-de-receita)
+- [O caminho de crescimento de VC (regra 3-3-2-2-2)](#o-caminho-de-crescimento-de-vc-regra-3-3-2-2-2)
+- [Calculando o CAC (combinado, não só mídia paga)](#calculando-o-cac-combinado-não-só-mídia-paga)
+- [A checagem de realidade sobre previsões](#a-checagem-de-realidade-sobre-previsões)
+- [Como isso entra no plano](#como-isso-entra-no-plano)
+- [Quando escolher cada método](#quando-escolher-cada-método)
 
-## Method 1 — Revenue-Based (5–40% of annual revenue)
+## Método 1 — Baseado em receita (5–40% da receita anual)
 
-**Direction:** budget → revenue goal.
+**Direção:** orçamento → meta de receita.
 
-You start with what the company can comfortably spend on marketing, then forecast what revenue that spend can plausibly generate.
+Você começa pelo que a empresa pode gastar com marketing sem sufoco e depois projeta qual receita esse gasto pode gerar de forma plausível.
 
-### The ranges
+### As faixas
 
-| Posture | % of ARR | When to use |
+| Postura | % do ARR | Quando usar |
 |---|---|---|
-| **Conservative (profit-preserving)** | 5% | Established business focused on profit distribution; bootstrapped; founder-paid customer base |
-| **Standard growth** | 15–25% | Most healthy SaaS in the seed-to-Series-A range |
-| **Aggressive growth (deploying raised capital)** | up to 40% | Recently funded round, mandate to deploy fast, board accepts burn |
+| **Conservadora (preserva o lucro)** | 5% | Negócio estabelecido focado em distribuição de lucro; bootstrapped; base de clientes trazida pelo fundador |
+| **Crescimento padrão** | 15–25% | A maioria dos SaaS saudáveis na faixa de seed a Série A |
+| **Crescimento agressivo (aplicando capital captado)** | até 40% | Rodada recente, mandato para aplicar rápido, conselho aceita o burn |
 
-For reference: public SaaS companies routinely report sales-and-marketing spend between 20% and 55% of revenue (Zoom historically ran between 20% and 55% across years).
+Como referência: empresas de SaaS de capital aberto costumam reportar gastos de vendas e marketing entre 20% e 55% da receita (a Zoom historicamente ficou entre 20% e 55% ao longo dos anos).
 
-### The math (Conservative example)
+### A conta (exemplo conservador)
 
-Business at $1M ARR, 5% allocation:
+Negócio com US$ 1 milhão de ARR, alocação de 5%:
 
-- Annual marketing budget: **$50,000**
-- Blended CAC: $100 → can acquire **500 new customers**
-- ARPC: $50/mo → adds **$300K** to ARR
-- Assume 85% revenue retention for both the starting base and new acquisitions, with no expansion/reactivation. This is an illustrative assumption, not a measured forecast.
-- Retained starting ARR: 85% × $1M = **$850K**
-- Retained new-customer ARR: 85% × $300K = **$255K**
-- Net change: $255K − $150K lost from the starting base = **+$105K ARR**
-- End-of-year goal under these assumptions: **$1.105M ARR**
+- Orçamento anual de marketing: **US$ 50.000**
+- CAC combinado: US$ 100 → dá para adquirir **500 novos clientes**
+- ARPC: US$ 50/mês → acrescenta **US$ 300 mil** ao ARR
+- Suponha 85% de retenção de receita tanto para a base inicial quanto para as novas aquisições, sem expansão/reativação. Esta é uma premissa ilustrativa, não uma previsão medida.
+- ARR inicial retido: 85% × US$ 1 milhão = **US$ 850 mil**
+- ARR retido dos novos clientes: 85% × US$ 300 mil = **US$ 255 mil**
+- Variação líquida: US$ 255 mil − US$ 150 mil perdidos da base inicial = **+US$ 105 mil de ARR**
+- Meta de fim de ano sob essas premissas: **US$ 1,105 milhão de ARR**
 
-### The math (Aggressive example)
+### A conta (exemplo agressivo)
 
-Business at $1M ARR, 40% allocation:
+Negócio com US$ 1 milhão de ARR, alocação de 40%:
 
-- Annual marketing budget: **$400,000**
-- Blended CAC: $100 → can acquire **4,000 new customers**
-- ARPC: $50/mo → adds **$2.4M** to ARR
-- With the same illustrative 85% revenue-retention assumptions: $850K retained starting ARR + $2.04M retained new-customer ARR = **$2.89M year-end ARR**. The $3.4M figure would require no revenue loss in either cohort.
+- Orçamento anual de marketing: **US$ 400.000**
+- CAC combinado: US$ 100 → dá para adquirir **4.000 novos clientes**
+- ARPC: US$ 50/mês → acrescenta **US$ 2,4 milhões** ao ARR
+- Com as mesmas premissas ilustrativas de 85% de retenção de receita: US$ 850 mil de ARR inicial retido + US$ 2,04 milhões de ARR retido dos novos clientes = **US$ 2,89 milhões de ARR no fim do ano**. O número de US$ 3,4 milhões exigiria nenhuma perda de receita em nenhuma das duas coortes.
 
-### Two keys to making this method work
+### Duas chaves para o método funcionar
 
-1. **Know your blended CAC** (see "Calculating CAC" below)
-2. **Match the allocation percentage to your actual ambition.** A founder running 5% allocation while telling the board they expect to triple revenue is showing two incompatible signals.
+1. **Conheça o seu CAC combinado** (veja "Calculando o CAC" abaixo)
+2. **Case o percentual de alocação com a sua ambição real.** Um fundador que roda com 5% de alocação enquanto diz ao conselho que espera triplicar a receita está emitindo dois sinais incompatíveis.
 
-## Method 2 — Goal-Based (reverse-engineered from the revenue target)
+## Método 2 — Baseado em meta (engenharia reversa a partir da meta de receita)
 
-**Direction:** revenue goal → budget.
+**Direção:** meta de receita → orçamento.
 
-You start with the revenue goal and work backward through the unit economics to derive the budget required to hit it. Best for:
+Você começa pela meta de receita e volta pelas unit economics até derivar o orçamento necessário para atingi-la. Melhor para:
 
-- Companies just starting up (no historical CAC baseline yet, working from first principles)
-- Companies anticipating outside capital (need to defend the ask)
-- Companies using revenue-based financing (Pipe, Capchase, Founderpath)
+- Empresas que estão começando (ainda sem histórico de CAC, trabalhando a partir de primeiros princípios)
+- Empresas que esperam capital externo (precisam defender o valor pedido)
+- Empresas que usam financiamento baseado em receita (Pipe, Capchase, Founderpath)
 
-### The formula
+### A fórmula
 
 ```
-Required retained new-customer ARR = max(0, Target ending ARR − Retained starting-base ARR)
-Retained starting-base ARR = Starting ARR × Existing-base net revenue retention
-New customers = ceil(Required retained new-customer ARR / (ARPC × 12 × New-cohort retention))
-Acquisition budget = New customers × CAC
+ARR retido necessário dos novos clientes = max(0, ARR final-alvo − ARR retido da base inicial)
+ARR retido da base inicial = ARR inicial × Retenção líquida de receita da base existente
+Novos clientes = ceil(ARR retido necessário dos novos clientes / (ARPC × 12 × Retenção da nova coorte))
+Orçamento de aquisição = Novos clientes × CAC
 ```
 
-Use revenue retention to bridge ARR, not logo retention unless equal customer values are explicitly assumed. Existing-base net revenue retention can include expansion/contraction; do not add them again. New-cohort retention must reflect acquisition timing and remaining exposure before year end, not automatically a full-year rate. If the retained base already meets the target, no additional acquisitions are required by this formula. [MRR/ARR movement definitions](https://help.chartmogul.com/article/158-chart-mrr-movements) separate new business from expansion, contraction and churn.
+Use a retenção de receita para fazer a ponte do ARR, não a retenção de logos, a menos que se assuma explicitamente que os clientes têm valores iguais. A retenção líquida de receita da base existente pode incluir expansão/contração; não some de novo. A retenção da nova coorte deve refletir o momento da aquisição e a exposição restante até o fim do ano, não automaticamente uma taxa de ano inteiro. Se a base retida já atinge a meta, esta fórmula não exige nenhuma aquisição adicional. As [definições de movimentos de MRR/ARR](https://help.chartmogul.com/article/158-chart-mrr-movements) separam novos negócios de expansão, contração e churn.
 
-### Worked example: $1M ARR → $2M ARR
+### Exemplo prático: US$ 1 milhão de ARR → US$ 2 milhões de ARR
 
-Assume $50 monthly ARPC, $100 CAC, 85% revenue retention on the existing base, and an illustrative 85% retention on new acquisitions. No expansion/reactivation is assumed.
+Suponha ARPC mensal de US$ 50, CAC de US$ 100, 85% de retenção de receita na base existente e uma retenção ilustrativa de 85% nas novas aquisições. Não se assume nenhuma expansão/reativação.
 
-Step 1 — Retain the starting base
-$1,000,000 × 0.85 = **$850,000 retained starting ARR**
+Passo 1 — Reter a base inicial
+US$ 1.000.000 × 0,85 = **US$ 850.000 de ARR inicial retido**
 
-Step 2 — Required retained new-customer ARR
-$2,000,000 − $850,000 = **$1,150,000** — acquisitions must replace the $150K lost from the base as well as deliver the $1M net increase.
+Passo 2 — ARR retido necessário dos novos clientes
+US$ 2.000.000 − US$ 850.000 = **US$ 1.150.000** — as aquisições precisam repor os US$ 150 mil perdidos da base, além de entregar o aumento líquido de US$ 1 milhão.
 
-Step 3 — Retained year-end ARR per acquired customer
-$50 × 12 × 0.85 = **$510**
+Passo 3 — ARR retido no fim do ano por cliente adquirido
+US$ 50 × 12 × 0,85 = **US$ 510**
 
-Step 4 — Customers and acquisition budget
-ceil($1,150,000 / $510) = **2,255 new customers**
-2,255 × $100 = **$225,500 acquisition budget** before the buffer below.
+Passo 4 — Clientes e orçamento de aquisição
+ceil(US$ 1.150.000 / US$ 510) = **2.255 novos clientes**
+2.255 × US$ 100 = **US$ 225.500 de orçamento de aquisição**, antes do buffer abaixo.
 
-Check: $850,000 + 2,255 × $510 = **$2,000,050 year-end ARR**. Budgeting only for the $1M net increase would miss the target because it ignores losses from existing customers.
+Conferência: US$ 850.000 + 2.255 × US$ 510 = **US$ 2.000.050 de ARR no fim do ano**. Orçar apenas para o aumento líquido de US$ 1 milhão faria a meta ser perdida, porque ignora as perdas dos clientes existentes.
 
-When someone asks how you got to the budget, walk them through the four steps. It's defensible.
+Quando alguém perguntar como você chegou ao orçamento, percorra os quatro passos. É defensável.
 
-### Why this formula and not something simpler
+### Por que esta fórmula e não algo mais simples
 
-The four steps reconcile the target to the surviving base, then convert the remaining ARR gap into retained new customers and acquisition cost. Keep existing-base and new-cohort retention separate so replacement revenue is neither omitted nor counted twice.
+Os quatro passos reconciliam a meta com a base que sobrevive, depois convertem a lacuna restante de ARR em novos clientes retidos e custo de aquisição. Mantenha separadas a retenção da base existente e a da nova coorte, para que a receita de reposição não seja omitida nem contada duas vezes.
 
-### Required buffer
+### Buffer obrigatório
 
-**Always add 10–20% as "experimental budget"** on top of the formula output. CAC is the main dependency; if CAC comes in 50% higher than estimated, the cascading effect is missing the revenue goal. It is much cheaper to overestimate CAC than to underestimate it.
+**Sempre acrescente de 10 a 20% como "orçamento experimental"** por cima do resultado da fórmula. O CAC é a principal dependência; se o CAC vier 50% acima do estimado, o efeito em cascata é perder a meta de receita. É muito mais barato superestimar o CAC do que subestimá-lo.
 
-The experimental budget also funds the experiments that find your next channel before your current one plateaus (see `growth-patterns.md` — channel S-curves).
+O orçamento experimental também financia os experimentos que encontram o seu próximo canal antes que o atual estabilize (veja `growth-patterns.md` — curvas em S de canais).
 
-## The VC growth path (3-3-2-2-2 rule)
+## O caminho de crescimento de VC (regra 3-3-2-2-2)
 
-Once a company has crossed $1M ARR and taken a Series A, the implicit benchmark VCs expect is:
+Quando uma empresa passa de US$ 1 milhão de ARR e capta uma Série A, o benchmark implícito que os VCs esperam é:
 
-| Year | ARR multiple | Cumulative ARR (from $1M start) |
+| Ano | Múltiplo de ARR | ARR acumulado (partindo de US$ 1 milhão) |
 |---|---|---|
-| Year 0 | — | $1M |
-| Year +1 | 3× | $3M |
-| Year +2 | 3× | $9M |
-| Year +3 | 2× | $18M |
-| Year +4 | 2× | $36M |
-| Year +5 | 2× | $72M |
-| Year +6 | 2× | $144M |
-| Year +7 | 2× | $288M |
+| Ano 0 | — | US$ 1 milhão |
+| Ano +1 | 3× | US$ 3 milhões |
+| Ano +2 | 3× | US$ 9 milhões |
+| Ano +3 | 2× | US$ 18 milhões |
+| Ano +4 | 2× | US$ 36 milhões |
+| Ano +5 | 2× | US$ 72 milhões |
+| Ano +6 | 2× | US$ 144 milhões |
+| Ano +7 | 2× | US$ 288 milhões |
 
-That's the 3-3-2-2-2 rule. Useful when:
+Essa é a regra 3-3-2-2-2. Útil quando:
 
-- The plan needs to map 12-month and 36-month milestones to VC expectations
-- The founder is mid-raise and the board needs to see a plausible path to the next round
-- Section 10 (12-month outlook) needs anchoring against an industry benchmark, not just internal ambition
+- O plano precisa mapear marcos de 12 e 36 meses às expectativas de VC
+- O fundador está no meio de uma captação e o conselho precisa ver um caminho plausível até a próxima rodada
+- A Seção 10 (visão de 12 meses) precisa de âncora em um benchmark do setor, não apenas na ambição interna
 
-Most companies miss it. That's fine. Knowing the benchmark gives the team a defensible reason to either match it or explicitly choose not to.
+A maioria das empresas não bate essa meta. Tudo bem. Conhecer o benchmark dá ao time uma razão defensável para igualá-lo ou para escolher explicitamente não fazê-lo.
 
-## Calculating CAC (blended, not paid-only)
+## Calculando o CAC (combinado, não só mídia paga)
 
-If there's no historical CAC, use a baseline: **one year of revenue from the smallest paid plan.** Deploy the budget, capture actual CAC data, replace the baseline with the measured number for the next planning cycle.
+Se não há CAC histórico, use uma base: **um ano de receita do menor plano pago.** Aplique o orçamento, capture dados reais de CAC e substitua a base pelo número medido no próximo ciclo de planejamento.
 
-For an established CAC calculation, **CAC must be blended.** Include:
+Para um cálculo de CAC estabelecido, **o CAC precisa ser combinado.** Inclua:
 
-- Marketing salaries (full loaded cost, not just base)
-- Advertising spend
-- Marketing tech stack costs
-- Content production costs (writers, designers, video editors)
-- Agency / contractor retainers
-- SDR / BDR salaries if doing outbound
-- Tools (CRM, marketing automation, analytics)
+- Salários de marketing (custo total carregado, não só o salário-base)
+- Gasto com anúncios
+- Custos da stack de tecnologia de marketing
+- Custos de produção de conteúdo (redatores, designers, editores de vídeo)
+- Retainers de agências / freelancers
+- Salários de SDR / BDR, se houver outbound
+- Ferramentas (CRM, automação de marketing, analytics)
 
-Then divide by the number of new customers acquired in the period. That blended number is the one to use in either budgeting method.
+Depois divida pelo número de novos clientes adquiridos no período. Esse número combinado é o que deve ser usado em qualquer um dos métodos de orçamento.
 
-The mistake to avoid: calculating CAC from paid ad spend alone. A company that "doesn't run ads" still has a CAC — it's just hidden in the content team, the founder's time, the SEO contractor, the conference booth.
+O erro a evitar: calcular o CAC só com o gasto em anúncios. Uma empresa que "não roda anúncios" ainda tem um CAC — ele só está escondido no time de conteúdo, no tempo do fundador, no freelancer de SEO, no estande da conferência.
 
-## The reality check on forecasting
+## A checagem de realidade sobre previsões
 
-This whole framework derives a budget and a revenue goal — not a 12-month month-by-month forecast accurate to the dollar.
+Todo este framework deriva um orçamento e uma meta de receita — não uma previsão mês a mês de 12 meses com precisão de centavos.
 
-**Unless the company is publicly traded, all forecasts are educated guesses.** No startup under $100M ARR reliably hits forecasts to the month. The honest framing for the plan:
+**A menos que a empresa seja de capital aberto, toda previsão é um palpite bem informado.** Nenhuma startup com menos de US$ 100 milhões de ARR acerta previsões mês a mês de forma confiável. O enquadramento honesto para o plano:
 
-- The annual goal is a defensible direction-of-travel
-- The budget is the resource commitment that makes the goal plausible
-- The 90-day roadmap (Section 9) is what's actionable now
-- Month-to-month variance is expected; quarterly review is when the plan adjusts
+- A meta anual é uma direção de viagem defensável
+- O orçamento é o compromisso de recursos que torna a meta plausível
+- O roadmap de 90 dias (Seção 9) é o que é acionável agora
+- Variação mês a mês é esperada; a revisão trimestral é quando o plano se ajusta
 
-What's actionable: how to deploy the budget, what concrete moves to execute, what to adjust when real data comes in.
+O que é acionável: como aplicar o orçamento, quais movimentos concretos executar, o que ajustar quando chegarem dados reais.
 
-What's not actionable: trying to forecast traffic, pipeline, retention curves, conversion rates, and channel mix all down to the decimal point and expecting that forecast to hold. Founders who over-engineer the forecast tend to spend the plan period explaining variance instead of executing.
+O que não é acionável: tentar prever tráfego, pipeline, curvas de retenção, taxas de conversão e mix de canais até a casa decimal e esperar que a previsão se sustente. Fundadores que superengenheiram a previsão tendem a passar o período do plano explicando variações em vez de executar.
 
-**Rule for the plan:** the budget number is honest. The annual goal is honest. The month-by-month projection is illustrative.
+**Regra para o plano:** o número do orçamento é honesto. A meta anual é honesta. A projeção mês a mês é ilustrativa.
 
-## How this flows into the plan
+## Como isso entra no plano
 
-| Section | What to include |
+| Seção | O que incluir |
 |---|---|
-| **3 (Current state)** | Current monthly marketing spend broken down by line (paid, tools, content, headcount, retainers). Compute current %-of-ARR allocation. |
-| **8 (Revenue)** | The unit-economics table (CAC, ARPC, churn) that feeds whichever budget method you're using. |
-| **10 (12-month outlook)** | Apply Method 1 or Method 2 to derive the 12-month budget and the resulting revenue goal. Anchor against the 3-3-2-2-2 rule if Series A+ and VC-backed. |
-| **11 (Ops stack)** | Show the budget allocation across the AARRR stages — what % to Acquisition, Activation, etc. The ops-stack mapping informs which line items grow when the next funding tier unlocks. |
-| **13 (Open decisions)** | If CAC is unknown or contested, flag it as the highest-impact open decision — every other number depends on it. |
+| **3 (Estado atual)** | Gasto mensal atual de marketing aberto por linha (mídia paga, ferramentas, conteúdo, headcount, retainers). Calcule a alocação atual em %-do-ARR. |
+| **8 (Receita)** | A tabela de unit economics (CAC, ARPC, churn) que alimenta o método de orçamento escolhido. |
+| **10 (Visão de 12 meses)** | Aplique o Método 1 ou o Método 2 para derivar o orçamento de 12 meses e a meta de receita resultante. Ancore na regra 3-3-2-2-2 se for Série A+ com apoio de VC. |
+| **11 (Stack de ops)** | Mostre a alocação do orçamento pelos estágios do AARRR — qual % para Aquisição, Ativação etc. O mapeamento da stack de ops indica quais linhas crescem quando a próxima faixa de funding é liberada. |
+| **13 (Decisões em aberto)** | Se o CAC é desconhecido ou contestado, sinalize-o como a decisão em aberto de maior impacto — todos os outros números dependem dele. |
 
-## When to choose which method
+## Quando escolher cada método
 
-- **Method 1 (Revenue-Based)** when the company has historical CAC data, a profit/burn posture, and the question is "given our posture, what's a plausible goal."
-- **Method 2 (Goal-Based)** when the company has a specific goal (board mandate, VC milestone, fundraise target) and the question is "what budget do we need to hit it."
+- **Método 1 (Baseado em receita)** quando a empresa tem dados históricos de CAC, uma postura de lucro/burn e a pergunta é "dada a nossa postura, qual é uma meta plausível".
+- **Método 2 (Baseado em meta)** quando a empresa tem uma meta específica (mandato do conselho, marco de VC, alvo de captação) e a pergunta é "de que orçamento precisamos para atingi-la".
 
-For most plans in the seed-to-Series-A range, Method 2 is more useful — it forces the conversation about whether the goal is funded.
+Para a maioria dos planos na faixa de seed a Série A, o Método 2 é mais útil — ele força a conversa sobre se a meta está financiada.

@@ -1,74 +1,74 @@
-# Attribution Models — The Math, Worked
+# Modelos de atribuição: a matemática, passo a passo
 
-Six rule-based credit rules on one journey, plus data-driven attribution explained without the black box. Use this when the user wants to understand *why* two models disagree, or needs to pick one defensibly.
+Seis regras de crédito baseadas em regras aplicadas a uma mesma jornada, mais a atribuição data-driven explicada sem a caixa-preta. Use quando o usuário quiser entender *por que* dois modelos discordam, ou precisar escolher um de forma defensável.
 
-**Availability:** Google Ads and GA4 no longer offer first-click, linear, time-decay, or position-based as reporting models (retired 2023). Use this file for *concepts* and for scoring journeys on your own data (CRM, warehouse, first-party path). In Google UIs today: data-driven and last-click only.
+**Disponibilidade:** o Google Ads e o GA4 não oferecem mais primeiro clique, linear, time-decay nem baseado em posição como modelos de relatório (aposentados em 2023). Use este arquivo para os *conceitos* e para pontuar jornadas nos seus próprios dados (CRM, warehouse, caminho first-party). Nas interfaces do Google hoje: apenas data-driven e último clique.
 
-## The worked journey
+## A jornada de exemplo
 
-A single B2B buyer's path to a $12,000 annual deal, five touches over 38 days:
+O caminho de um comprador B2B até um negócio anual de US$ 12.000, cinco toques ao longo de 38 dias:
 
-| # | Day | Touch | Role in the story |
+| # | Dia | Toque | Papel na história |
 |---|---|---|---|
-| T1 | 0 | LinkedIn ad (paid social) | First discovered you — created awareness |
-| T2 | 5 | Organic blog post (organic search) | Came back to learn — built interest |
-| T3 | 12 | Retargeting ad (paid social) | Nudged back mid-consideration |
-| T4 | 30 | Branded search (paid search, branded) | Ready to act — searched your name |
-| T5 | 38 | Direct → demo request (direct) | Converted |
+| T1 | 0 | Anúncio no LinkedIn (social pago) | Descobriu você pela primeira vez: gerou awareness |
+| T2 | 5 | Post de blog orgânico (busca orgânica) | Voltou para aprender: construiu interesse |
+| T3 | 12 | Anúncio de retargeting (social pago) | Foi reempurrado no meio da consideração |
+| T4 | 30 | Busca de marca (busca paga, marca) | Pronto para agir: pesquisou seu nome |
+| T5 | 38 | Direto → pedido de demo (direto) | Converteu |
 
-The whole point: **the touch that gets credit depends entirely on the model, and each model tells a different story about where your $12k came from.**
+O ponto central: **o toque que recebe crédito depende inteiramente do modelo, e cada modelo conta uma história diferente sobre de onde vieram seus US$ 12 mil.**
 
-## The six rule-based models, applied
+## Os seis modelos baseados em regras, aplicados
 
-Credit for the $12,000 deal under each rule (last non-direct is a last-touch variant that skips Direct):
+Crédito do negócio de US$ 12.000 sob cada regra (last non-direct é uma variante de último toque que pula o Direto):
 
-| Touch | Channel | First-touch | Last-touch | Last non-direct | Linear | Time-decay | Position (U) |
+| Toque | Canal | Primeiro toque | Último toque | Last non-direct | Linear | Time-decay | Posição (U) |
 |---|---|---|---|---|---|---|---|
-| T1 | Paid social | **$12,000** | $0 | $0 | $2,400 | $175 | **$4,800** |
-| T2 | Organic | $0 | $0 | $0 | $2,400 | $290 | $800 |
-| T3 | Paid social | $0 | $0 | $0 | $2,400 | $575 | $800 |
-| T4 | Paid search (branded) | $0 | $0 | **$12,000** | $2,400 | $3,415 | $800 |
-| T5 | Direct | $0 | **$12,000** | $0 | $2,400 | **$7,545** | **$4,800** |
+| T1 | Social pago | **US$ 12.000** | US$ 0 | US$ 0 | US$ 2.400 | US$ 175 | **US$ 4.800** |
+| T2 | Orgânico | US$ 0 | US$ 0 | US$ 0 | US$ 2.400 | US$ 290 | US$ 800 |
+| T3 | Social pago | US$ 0 | US$ 0 | US$ 0 | US$ 2.400 | US$ 575 | US$ 800 |
+| T4 | Busca paga (marca) | US$ 0 | US$ 0 | **US$ 12.000** | US$ 2.400 | US$ 3.415 | US$ 800 |
+| T5 | Direto | US$ 0 | **US$ 12.000** | US$ 0 | US$ 2.400 | **US$ 7.545** | **US$ 4.800** |
 
-*(Time-decay uses a 7-day half-life — weight = 0.5^(days-before-conversion / 7), normalized: shares of ~1.5% / 2.4% / 4.8% / 28.5% / 62.9% (dollars rounded to sum to $12,000). With a 38-day journey the credit concentrates hard on the last two touches — which is exactly why time-decay behaves almost like last-touch on long cycles. Position-based is 40/40/20, the 20% split evenly across T2–T4.)*
+*(O time-decay usa meia-vida de 7 dias: peso = 0,5^(dias-antes-da-conversão / 7), normalizado: participações de ~1,5% / 2,4% / 4,8% / 28,5% / 62,9% (valores em dólar arredondados para somar US$ 12.000). Numa jornada de 38 dias, o crédito se concentra fortemente nos dois últimos toques, e é exatamente por isso que o time-decay se comporta quase como último toque em ciclos longos. O baseado em posição é 40/40/20, com os 20% divididos igualmente entre T2 e T4.)*
 
-**Read the disagreement:**
-- **First-touch** hands everything to the **LinkedIn ad** — great for arguing paid social's demand-gen value, blind to what closed it.
-- **Last-touch** hands everything to **Direct** — which is really "we don't know," the junk-drawer channel (see SKILL.md §6). This is how top-of-funnel gets defunded.
-- **Last non-direct** hands it to **branded search** — but branded search only happened *because* the LinkedIn ad and blog created the demand. Crediting the closing branded click is crediting your own brand for demand someone else's channel created.
-- **Linear** spreads it evenly — honest that all five mattered, useless for deciding what to cut (everything looks equally important).
-- **Time-decay** favors the recent — reasonable for short cycles, but here it under-credits the LinkedIn ad that started everything.
-- **Position-based** credits the **bookends** (discovered + closed) — usually the most defensible single model for B2B, because "what created this deal" and "what closed it" are the two decisions you actually make.
+**Leia a discordância:**
+- O **primeiro toque** entrega tudo ao **anúncio do LinkedIn**: ótimo para defender o valor de geração de demanda do social pago, cego para o que fechou o negócio.
+- O **último toque** entrega tudo ao **Direto**, que na verdade é "não sabemos", o canal-gaveta de bagunça (veja SKILL.md §6). É assim que o topo do funil é desfinanciado.
+- O **last non-direct** entrega à **busca de marca**, mas a busca de marca só aconteceu *porque* o anúncio do LinkedIn e o blog criaram a demanda. Creditar o clique de marca que fecha é creditar sua própria marca por uma demanda que o canal de outra pessoa criou.
+- O **linear** espalha igualmente: honesto ao dizer que os cinco importaram, inútil para decidir o que cortar (tudo parece igualmente importante).
+- O **time-decay** favorece o recente: razoável para ciclos curtos, mas aqui subcredita o anúncio do LinkedIn que iniciou tudo.
+- O **baseado em posição** credita as **pontas** (descoberta + fechamento): geralmente o modelo único mais defensável para B2B, porque "o que criou este negócio" e "o que o fechou" são as duas decisões que você de fato toma.
 
-**The takeaway to give the user:** report **first-touch and last-touch side by side**. The LinkedIn-vs-Direct gap *is* the insight — it tells you paid social creates demand that later shows up as direct/branded. No single number captures that; the spread does.
+**A conclusão para passar ao usuário:** reporte **primeiro toque e último toque lado a lado**. A diferença LinkedIn-vs-Direto *é* o insight: ela mostra que o social pago cria uma demanda que depois aparece como direto/marca. Nenhum número isolado captura isso; a distância entre eles captura.
 
-## Data-driven / algorithmic attribution (Shapley), plainly
+## Atribuição data-driven / algorítmica (Shapley), em linguagem simples
 
-Data-driven attribution (Google's DDA, most MTA tools) doesn't use a fixed rule. It asks a counterfactual: **how much does each touch actually change the probability of conversion?** The formal engine is the **Shapley value** from cooperative game theory.
+A atribuição data-driven (o DDA do Google, a maioria das ferramentas de MTA) não usa uma regra fixa. Ela faz uma pergunta contrafactual: **quanto cada toque realmente muda a probabilidade de conversão?** O motor formal é o **valor de Shapley**, da teoria dos jogos cooperativos.
 
-The plain-English version:
+A versão em português claro:
 
-- Treat each touch as a "player" on a team that produced the conversion.
-- Look across *all* your journeys — converting and non-converting.
-- For a given touch, compare conversion rates of journeys that had it vs. otherwise-similar journeys that didn't, across every possible combination of the other touches.
-- A touch's credit = its **average marginal lift** to conversion probability across all those combinations.
+- Trate cada toque como um "jogador" de um time que produziu a conversão.
+- Olhe *todas* as suas jornadas, as que convertem e as que não convertem.
+- Para um dado toque, compare as taxas de conversão das jornadas que o tiveram com as de jornadas parecidas que não o tiveram, em todas as combinações possíveis dos outros toques.
+- O crédito de um toque = seu **ganho marginal médio** na probabilidade de conversão em todas essas combinações.
 
-So if journeys with a retargeting touch convert meaningfully more often than identical journeys without it, retargeting earns real credit. If adding a channel changes nothing, it earns ~zero — even if it appears on every path.
+Assim, se jornadas com um toque de retargeting convertem de forma significativamente mais frequente do que jornadas idênticas sem ele, o retargeting ganha crédito de verdade. Se adicionar um canal não muda nada, ele ganha ~zero, mesmo que apareça em todos os caminhos.
 
-**When it's worth it:**
-- You have **volume** — the counterfactuals need enough conversions to be stable. Google Ads historically gated DDA behind ~3,000 ad interactions and ~300 conversions in 30 days; hard gates are gone and DDA is the default, but Google still recommends ~**200 conversions and ~2,000 ad interactions** in 30 days for quality. Below that, DDA often looks a lot like last-click. On Google/GA4 when thin: use last-click (or accept noisy DDA). On your own data: prefer position-based or first+last side by side.
-- Your journeys are **mostly digital and tracked** — Shapley can only weigh touches it was fed. Offline events, dark social, and cookie-lost touches are invisible to it, so a high-word-of-mouth B2B motion will get a confidently-wrong DDA. Pair it with self-reported (SKILL.md §4).
+**Quando vale a pena:**
+- Você tem **volume**: os contrafactuais precisam de conversões suficientes para ficarem estáveis. O Google Ads historicamente condicionava o DDA a ~3.000 interações com anúncios e ~300 conversões em 30 dias; as barreiras rígidas acabaram e o DDA é o padrão, mas o Google ainda recomenda ~**200 conversões e ~2.000 interações com anúncios** em 30 dias para ter qualidade. Abaixo disso, o DDA costuma se parecer muito com o último clique. No Google/GA4, quando o volume é pequeno: use o último clique (ou aceite o DDA ruidoso). Nos seus próprios dados: prefira o baseado em posição ou primeiro+último lado a lado.
+- Suas jornadas são **majoritariamente digitais e rastreadas**: o Shapley só consegue pesar os toques que recebeu. Eventos offline, dark social e toques com cookie perdido são invisíveis para ele, então uma operação B2B com muito boca a boca terá um DDA confiantemente errado. Combine com a autodeclarada (SKILL.md §4).
 
-**Its honest limitations:**
-- **Black box** — you can't easily explain to a CFO why LinkedIn got 23%. "The model says so" is a weak budget argument on its own.
-- **Correlation, not causation** — it models what *co-occurs* with conversion, not what *causes* it. That's why incrementality testing (see `measurement-paradigms.md`) exists: to validate what DDA claims.
-- **Garbage in** — inherits every blind spot in your tracking. If half your journeys are "direct," DDA is confidently splitting credit on half-blind data.
+**Suas limitações honestas:**
+- **Caixa-preta**: você não consegue explicar facilmente a um CFO por que o LinkedIn ficou com 23%. "O modelo diz isso" é um argumento de orçamento fraco por si só.
+- **Correlação, não causalidade**: ele modela o que *coocorre* com a conversão, não o que a *causa*. É por isso que os testes de incrementalidade (veja `measurement-paradigms.md`) existem: para validar o que o DDA afirma.
+- **Lixo entra, lixo sai**: herda todos os pontos cegos do seu rastreamento. Se metade das suas jornadas é "direto", o DDA está dividindo crédito com confiança sobre dados meio cegos.
 
-## Choosing — a short decision guide
+## Escolhendo: um guia curto de decisão
 
-- **Short cycle, few touches, small volume** → last non-direct, plus a self-reported survey. Don't over-model.
-- **Long B2B cycle, clear created/closed moments** → position-based as the primary *on your own path data*, first-touch + last-touch shown alongside. (Not a Google Ads model picker option.)
-- **High volume, mostly-digital, need day-to-day allocation** → data-driven, validated periodically by incrementality.
-- **Offline + brand-heavy, real budget** → don't rely on any user-level model; go MMM + incrementality (see `measurement-paradigms.md`).
+- **Ciclo curto, poucos toques, volume pequeno** → last non-direct, mais uma pesquisa autodeclarada. Não modele demais.
+- **Ciclo B2B longo, momentos claros de criação/fechamento** → baseado em posição como principal *nos seus próprios dados de caminho*, com primeiro toque + último toque mostrados ao lado. (Não é uma opção do seletor de modelos do Google Ads.)
+- **Alto volume, majoritariamente digital, precisa de alocação no dia a dia** → data-driven, validado periodicamente por incrementalidade.
+- **Offline + muita marca, orçamento real** → não dependa de nenhum modelo em nível de usuário; vá de MMM + incrementalidade (veja `measurement-paradigms.md`).
 
-In every case: **pick one model, stay consistent, and pair it with an out-of-model check.** Model-switching to make a channel look good is the fastest way to lose trust in the whole attribution program.
+Em todos os casos: **escolha um modelo, seja consistente e combine-o com uma checagem fora do modelo.** Trocar de modelo para fazer um canal parecer bom é a forma mais rápida de perder a confiança em todo o programa de atribuição.

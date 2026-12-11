@@ -1,10 +1,10 @@
-# Platform-Specific Strategy Guide
+# Guia de Estratégia por Plataforma
 
-Detailed strategies for each major social platform.
+Estratégias detalhadas para cada grande plataforma social.
 
-One thing holds on every platform below: storytelling and connecting with your audience are always key. Formats, cadences, and algorithm mechanics differ platform to platform, but the better you share your story, the better the posts perform — the platform-specific tactics amplify a story worth telling; they don't substitute for one.
+Uma coisa vale para todas as plataformas abaixo: contar histórias e se conectar com o público é sempre o essencial. Formatos, cadências e mecânicas de algoritmo variam de plataforma para plataforma, mas quanto melhor você compartilha a sua história, melhor os posts performam; as táticas específicas de cada plataforma amplificam uma história que vale ser contada, não a substituem.
 
-## Contents
+## Conteúdo
 - LinkedIn
 - Twitter/X
 - Instagram
@@ -14,199 +14,199 @@ One thing holds on every platform below: storytelling and connecting with your a
 
 ## LinkedIn
 
-**Best for:** B2B, thought leadership, professional networking, recruiting
-**Audience:** Professionals, decision-makers, job seekers
-**Posting frequency:** 3-5x per week
-**Best times:** Tuesday-Thursday, 7-8am, 12pm, 5-6pm
+**Melhor para:** B2B, liderança de pensamento, networking profissional, recrutamento
+**Público:** Profissionais, decisores, candidatos a vagas
+**Frequência de postagem:** 3-5x por semana
+**Melhores horários:** terça a quinta, 7h-8h, 12h, 17h-18h
 
-**What works:**
-- Personal stories with business lessons
-- Contrarian takes on industry topics
-- Behind-the-scenes of building a company
-- Data and original insights
-- Carousel posts (document format)
-- Polls that spark discussion
+**O que funciona:**
+- Histórias pessoais com lições de negócio
+- Opiniões contrárias ao senso comum sobre temas do setor
+- Bastidores de construir uma empresa
+- Dados e insights originais
+- Posts em carrossel (formato documento)
+- Enquetes que geram discussão
 
-**What doesn't:**
-- Overly promotional content
-- Generic motivational quotes
-- Links in the main post (kills reach)
-- Corporate speak without personality
+**O que não funciona:**
+- Conteúdo excessivamente promocional
+- Frases motivacionais genéricas
+- Links no post principal (mata o alcance)
+- Linguagem corporativa sem personalidade
 
-**Format tips:**
-- First line is everything (hook before "see more")
-- Use line breaks for readability
-- 1,200-1,500 characters performs well
-- Put links in comments, not post body
-- Tag people sparingly and genuinely
+**Dicas de formato:**
+- A primeira linha é tudo (hook antes do "ver mais")
+- Use quebras de linha para facilitar a leitura
+- De 1.200 a 1.500 caracteres funciona bem
+- Coloque links nos comentários, não no corpo do post
+- Marque pessoas com moderação e de forma genuína
 
-**Algorithm tips:**
-- First hour engagement matters most
-- Comments > reactions > clicks
-- Dwell time (people reading) signals quality
-- No external links in post body
-- Document posts (carousels) get strong reach
-- Polls drive engagement but don't build authority
+**Dicas de algoritmo:**
+- O engajamento da primeira hora é o que mais importa
+- Comentários > reações > cliques
+- O tempo de permanência (pessoas lendo) sinaliza qualidade
+- Sem links externos no corpo do post
+- Posts em documento (carrosséis) têm forte alcance
+- Enquetes geram engajamento, mas não constroem autoridade
 
 ---
 
 ## Twitter/X
 
-**Best for:** Tech, media, real-time commentary, community building
-**Audience:** Tech-savvy, news-oriented, niche communities
-**Posting frequency:** 3-10x per day (including replies)
-**Best times:** Varies by audience; test and measure
+**Melhor para:** Tech, mídia, comentário em tempo real, construção de comunidade
+**Público:** Afinado com tecnologia, orientado a notícias, comunidades de nicho
+**Frequência de postagem:** 3-10x por dia (incluindo respostas)
+**Melhores horários:** Varia conforme o público; teste e meça
 
-**What works:**
-- Hot takes and opinions
-- Threads that teach something
-- Behind-the-scenes moments
-- Engaging with others' content
-- Memes and humor (if on-brand)
-- Real-time commentary on events
+**O que funciona:**
+- Opiniões fortes e posicionamentos
+- Threads que ensinam algo
+- Momentos de bastidores
+- Engajar com o conteúdo dos outros
+- Memes e humor (se combinar com a marca)
+- Comentário em tempo real sobre eventos
 
-**What doesn't:**
-- Pure self-promotion
-- Threads without a strong hook
-- Ignoring replies and mentions
-- Scheduling everything (no real-time presence)
+**O que não funciona:**
+- Autopromoção pura
+- Threads sem um hook forte
+- Ignorar respostas e menções
+- Agendar tudo (sem presença em tempo real)
 
-**Format tips:**
-- Open with a specific claim in the first 8 words — the hook is the post
-- Name your topic in the first 10 words (enables topic-based distribution)
-- Name specific tools, companies, and numbers instead of vague nouns
-- Threads: Hook in tweet 1, promise value, deliver
-- Quote tweets with added insight beat plain retweets — quote engagement scores twice
-- Video needs ~8+ seconds and captions to earn video credit
+**Dicas de formato:**
+- Abra com uma afirmação específica nas primeiras 8 palavras: o hook é o post
+- Nomeie o seu tema nas primeiras 10 palavras (habilita a distribuição por tópico)
+- Cite ferramentas, empresas e números específicos em vez de substantivos vagos
+- Threads: hook no tweet 1, prometa valor, entregue
+- Quote tweets com insight adicionado vencem retweets simples: o engajamento por citação conta duas vezes
+- O vídeo precisa de ~8+ segundos e legendas para ganhar crédito de vídeo
 
-**Algorithm tips** (from xAI's open-sourced For You algorithm):
-- Write for the DM-share and the follow, not the like — both are separately scored signals
-- Profile clicks boost the post: make readers curious, keep bio and pinned post strong
-- Wait ~60 minutes between original posts — same-author posts decay each other's scores
-- Be present for the first 30 minutes after posting; early replies compound
-- Avoid engagement-bait phrasing — predicted mutes/blocks/"not interested" subtract from your score, and muted keywords filter you out entirely
+**Dicas de algoritmo** (do algoritmo Para Você de código aberto da xAI):
+- Escreva para o compartilhamento por DM e para o follow, não para a curtida: os dois são sinais pontuados separadamente
+- Cliques no perfil impulsionam o post: deixe os leitores curiosos e mantenha a bio e o post fixado fortes
+- Espere ~60 minutos entre posts originais: posts do mesmo autor diminuem as pontuações uns dos outros
+- Esteja presente nos primeiros 30 minutos após postar; respostas cedo se acumulam
+- Evite formulações de isca de engajamento: silenciamentos/bloqueios/"não tenho interesse" previstos subtraem da sua pontuação, e palavras-chave silenciadas filtram você por completo
 
-**For ranking signals and the full playbook**: See [x-algorithm.md](x-algorithm.md)
+**Para sinais de ranqueamento e o playbook completo**: veja [x-algorithm.md](x-algorithm.md)
 
 ---
 
 ## Instagram
 
-**Best for:** Visual brands, lifestyle, e-commerce, younger demographics
-**Audience:** 18-44, visual-first consumers
-**Posting frequency:** 1-2 feed posts per day, 3-10 Stories per day
-**Best times:** 11am-1pm, 7-9pm
+**Melhor para:** Marcas visuais, lifestyle, e-commerce, públicos mais jovens
+**Público:** 18-44, consumidores que priorizam o visual
+**Frequência de postagem:** 1-2 posts de feed por dia, 3-10 Stories por dia
+**Melhores horários:** 11h-13h, 19h-21h
 
-**What works:**
-- High-quality visuals
-- Behind-the-scenes Stories
-- Reels (short-form video)
-- Carousels with value
-- User-generated content
-- Interactive Stories (polls, questions)
+**O que funciona:**
+- Visuais de alta qualidade
+- Stories de bastidores
+- Reels (vídeo curto)
+- Carrosséis com valor
+- Conteúdo gerado pelo usuário
+- Stories interativos (enquetes, perguntas)
 
-**What doesn't:**
-- Low-quality images
-- Too much text in images
-- Ignoring Stories and Reels
-- Only promotional content
+**O que não funciona:**
+- Imagens de baixa qualidade
+- Texto demais nas imagens
+- Ignorar Stories e Reels
+- Só conteúdo promocional
 
-**Format tips:**
-- Reels get 2x reach of static posts
-- First frame of Reels must hook
-- Carousels: 10 slides with educational content
-- Use all Story features (polls, links, etc.)
+**Dicas de formato:**
+- Reels têm 2x o alcance de posts estáticos
+- O primeiro frame dos Reels precisa fisgar
+- Carrosséis: 10 slides com conteúdo educacional
+- Use todos os recursos dos Stories (enquetes, links etc.)
 
-**Algorithm tips:**
-- Reels heavily prioritized over static posts
-- Saves and shares > likes
-- Stories keep you top of feed
-- Consistency matters more than perfection
-- Use all features (polls, questions, etc.)
+**Dicas de algoritmo:**
+- Reels são fortemente priorizados sobre posts estáticos
+- Salvamentos e compartilhamentos > curtidas
+- Stories mantêm você no topo do feed
+- A consistência importa mais que a perfeição
+- Use todos os recursos (enquetes, perguntas etc.)
 
 ---
 
 ## TikTok
 
-**Best for:** Brand awareness, younger audiences, viral potential
-**Audience:** 16-34, entertainment-focused
-**Posting frequency:** 1x per day per account, up to 3x once posts clear a view floor (see the staged cadence in [short-form-video.md](short-form-video.md))
-**Best times:** 7-9am, 12-3pm, 7-11pm
+**Melhor para:** Awareness de marca, públicos mais jovens, potencial viral
+**Público:** 16-34, focado em entretenimento
+**Frequência de postagem:** 1x por dia por conta, até 3x quando os posts passam de um piso de visualizações (veja a cadência em fases em [short-form-video.md](short-form-video.md))
+**Melhores horários:** 7h-9h, 12h-15h, 19h-23h
 
-**What works:**
-- Native, unpolished content
-- Trending sounds and formats
-- Educational content in entertaining wrapper
-- POV and day-in-the-life content
-- Responding to comments with videos
-- Duets and stitches
+**O que funciona:**
+- Conteúdo nativo e sem polimento
+- Sons e formatos em alta
+- Conteúdo educacional em embalagem de entretenimento
+- Conteúdo em POV e de um dia na vida
+- Responder a comentários com vídeos
+- Duetos e stitches
 
-**What doesn't:**
-- Overly produced content
-- Ignoring trends
-- Hard selling
-- Repurposed horizontal video
+**O que não funciona:**
+- Conteúdo superproduzido
+- Ignorar as tendências
+- Venda agressiva
+- Vídeo horizontal reaproveitado
 
-**Format tips:**
-- Hook in first 1-2 seconds
-- Keep it under 30 seconds to start
-- Vertical only (9:16)
-- Use trending sounds
-- Post consistently to train algorithm
+**Dicas de formato:**
+- Hook em 1 a 2 segundos
+- Comece com menos de 30 segundos
+- Só vertical (9:16)
+- Use sons em alta
+- Poste com consistência para treinar o algoritmo
 
 ---
 
 ## Facebook
 
-**Best for:** Communities, local businesses, older demographics, groups
-**Audience:** 25-55+, community-oriented
-**Posting frequency:** 1-2x per day
-**Best times:** 1-4pm weekdays
+**Melhor para:** Comunidades, negócios locais, públicos mais velhos, grupos
+**Público:** 25-55+, orientado à comunidade
+**Frequência de postagem:** 1-2x por dia
+**Melhores horários:** 13h-16h em dias úteis
 
-**What works:**
-- Facebook Groups (community)
-- Native video
-- Live video
-- Local content and events
-- Discussion-prompting questions
+**O que funciona:**
+- Grupos do Facebook (comunidade)
+- Vídeo nativo
+- Vídeo ao vivo
+- Conteúdo e eventos locais
+- Perguntas que estimulam discussão
 
-**What doesn't:**
-- Links to external sites (reach killer)
-- Pure promotional content
-- Ignoring comments
-- Cross-posting from other platforms without adaptation
+**O que não funciona:**
+- Links para sites externos (mata o alcance)
+- Conteúdo puramente promocional
+- Ignorar comentários
+- Fazer cross-post de outras plataformas sem adaptação
 
 ---
 
 ## Telegram
 
-**Best for:** Broadcast channels — news, niche expertise, deals, crypto, education, entertainment — and markets where Telegram is a primary platform (among large channels, Russian, English and Persian lead)
-**Audience:** Channel subscribers; each post arrives in their chat list like a message
-**Posting frequency:** 1-2 posts per day for most channels; reach per post falls as frequency rises
-**Best times:** Barely matters (see below)
+**Melhor para:** Canais de transmissão (broadcast): notícias, expertise de nicho, ofertas, cripto, educação, entretenimento, e mercados em que o Telegram é uma plataforma principal (entre os grandes canais, russo, inglês e persa lideram)
+**Público:** Assinantes do canal; cada post chega na lista de conversas deles como uma mensagem
+**Frequência de postagem:** 1-2 posts por dia para a maioria dos canais; o alcance por post cai conforme a frequência aumenta
+**Melhores horários:** Quase não importa (veja abaixo)
 
-**How reach works** (benchmarks from TGScope's studies of public channels; the contributor runs TGScope):
-- There is no ranking feed. Every post goes to every subscriber's chat list in order, and nothing is boosted or buried. Discovery happens outside the channel: links and paid posts in other channels, forwards, Telegram search, "similar channels" suggestions, and Telegram Ads
-- The public metric is the view counter under each post. Reactions and comments are optional per channel, so track views ÷ subscribers ("reach")
-- Typical reach for active channels: 8.3% of subscribers at 10K-20K, 6.4% at 50K-100K, 5.8% at 300K-1M, 4.0% above 1M. At every size a tenth of channels reach more than a quarter of subscribers and another tenth about 1% or less ([source](https://tgscope.io/rnd/telegram-channel-reach))
-- Views keep arriving for days: about 15% of a post's views come in the first hour, 50% in 24 hours, 67% in 72 hours. Judge a post after a week, not after an hour
-- Posting hour barely changes the total: in Russian- and Ukrainian-language channels, posts published between 9:00 and 21:00 ended within 1% of each other after a week
-- Reach per post falls as frequency rises: median 16.6% for channels posting less than every other day, 10.7% at 0.5-1 posts a day, 6.9% at 1-2, 5.1% at 2-4, about 4.5% above 4 ([source](https://tgscope.io/rnd/posting-frequency-reach-decay))
-- Ads cost reach: among channels with 10K-100K subscribers, ad-heavy channels are seen by 3.9% of subscribers per post, ad-free ones by 9.0%
+**Como funciona o alcance** (benchmarks dos estudos da TGScope sobre canais públicos; a colaboradora administra a TGScope):
+- Não existe feed ranqueado. Cada post vai para a lista de conversas de todos os assinantes em ordem, e nada é impulsionado nem enterrado. A descoberta acontece fora do canal: links e posts pagos em outros canais, encaminhamentos, a busca do Telegram, sugestões de "canais semelhantes" e o Telegram Ads
+- A métrica pública é o contador de visualizações sob cada post. Reações e comentários são opcionais por canal, então acompanhe visualizações ÷ assinantes ("alcance")
+- Alcance típico de canais ativos: 8,3% dos assinantes entre 10 mil e 20 mil, 6,4% entre 50 mil e 100 mil, 5,8% entre 300 mil e 1 milhão, 4,0% acima de 1 milhão. Em todo porte, um décimo dos canais alcança mais de um quarto dos assinantes e outro décimo cerca de 1% ou menos ([fonte](https://tgscope.io/rnd/telegram-channel-reach))
+- As visualizações continuam chegando por dias: cerca de 15% das visualizações de um post chegam na primeira hora, 50% em 24 horas, 67% em 72 horas. Julgue um post depois de uma semana, não depois de uma hora
+- O horário de postagem quase não muda o total: em canais em russo e ucraniano, posts publicados entre 9h e 21h terminaram a até 1% um do outro depois de uma semana
+- O alcance por post cai conforme a frequência sobe: mediana de 16,6% em canais que postam menos de um a cada dois dias, 10,7% com 0,5-1 post por dia, 6,9% com 1-2, 5,1% com 2-4, cerca de 4,5% acima de 4 ([fonte](https://tgscope.io/rnd/posting-frequency-reach-decay))
+- Anúncios custam alcance: entre canais com 10 mil a 100 mil assinantes, os canais carregados de anúncios são vistos por 3,9% dos assinantes por post, os sem anúncios por 9,0%
 
-**What works:**
-- One clear topic and a predictable format
-- Fewer, stronger posts
-- Cross-promotion and paid posts in channels of similar size and topic (the main growth lever without a recommendation feed)
-- A pinned post that tells new subscribers what the channel is
+**O que funciona:**
+- Um tema claro e um formato previsível
+- Menos posts, mais fortes
+- Promoção cruzada e posts pagos em canais de porte e tema parecidos (a principal alavanca de crescimento sem um feed de recomendação)
+- Um post fixado que diz aos novos assinantes o que é o canal
 
-**What doesn't:**
-- Several ads a day
-- Judging a post in its first hours
-- Treating subscriber count as audience
+**O que não funciona:**
+- Vários anúncios por dia
+- Julgar um post nas primeiras horas
+- Tratar a contagem de assinantes como audiência
 
-**Format tips:**
-- The first line is the headline: it is what shows in the chat list preview
-- Compare topics on their own baselines: war and news channels reach the most (9-14% median), shopping, deals and betting channels the least (3-4%)
+**Dicas de formato:**
+- A primeira linha é a manchete: é o que aparece na prévia da lista de conversas
+- Compare os temas pelas suas próprias linhas de base: canais de guerra e notícias alcançam mais (mediana de 9-14%), canais de compras, ofertas e apostas menos (3-4%)
 
-**For buying posts in other channels** (vetting, ad networks, pricing per view): See the influencer-marketing skill, [references/telegram-channels.md](https://github.com/coreyhaines31/marketingskills/blob/main/skills/influencer-marketing/references/telegram-channels.md)
+**Para comprar posts em outros canais** (triagem, redes de anúncios, preço por visualização): veja a skill influencer-marketing, [references/telegram-channels.md](https://github.com/coreyhaines31/marketingskills/blob/main/skills/influencer-marketing/references/telegram-channels.md)

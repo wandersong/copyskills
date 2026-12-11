@@ -1,93 +1,93 @@
-# Signal Testing
+# Teste de sinais
 
-A signal is a hypothesis: "people showing this will reply more than people who don't." This reference covers how to test that against a control, what every signal-sourced lead has to carry so you can learn from it later, what finding each signal cost in real runs, and how to search public posts and transcripts without putting a misquote in copy.
+Um sinal é uma hipótese: "quem demonstra isso vai responder mais do que quem não demonstra." Esta referência cobre como testar isso contra um controle, o que todo lead originado por sinal precisa carregar para que você possa aprender com ele depois, quanto custou encontrar cada sinal em rodadas reais e como pesquisar posts públicos e transcrições sem pôr uma citação errada na copy.
 
-For which signals to try and how fresh they need to be, see [signal-plays.md](signal-plays.md). For how big each cohort should be, see [list-sizing-and-refill.md](list-sizing-and-refill.md).
+Para saber quais sinais tentar e quão frescos precisam estar, veja [signal-plays.md](signal-plays.md). Para saber qual deve ser o tamanho de cada coorte, veja [list-sizing-and-refill.md](list-sizing-and-refill.md).
 
-## A signal has to tie to the pain
+## Um sinal precisa estar ligado à dor
 
-A signal only helps when it connects to the problem the offer solves. Otherwise it is just a nicer first line. In one run, generic signal openers (a mention of the signal with no link to the problem) got 1 reply and 1 unsubscribe from 27 contacted leads. A hiring post for a marketing role is a signal for a marketing agency; for an accounting tool it is trivia.
+Um sinal só ajuda quando se conecta ao problema que a oferta resolve. Caso contrário, é só uma primeira linha mais simpática. Em uma rodada, aberturas genéricas de sinal (uma menção ao sinal sem ligação com o problema) renderam 1 resposta e 1 descadastro em 27 leads contatados. Um post de vaga para uma função de marketing é um sinal para uma agência de marketing; para uma ferramenta de contabilidade, é curiosidade.
 
-Before sourcing a signal, write one sentence: "This signal means they probably have [problem], because [reason]." If you can't write it, don't source the signal.
+Antes de levantar um sinal, escreva uma frase: "Este sinal significa que eles provavelmente têm [problema], porque [motivo]." Se não conseguir escrevê-la, não levante o sinal.
 
-## Signal vs control split
+## Divisão sinal vs controle
 
-To learn whether the signal earns its sourcing cost, split one lead pool into two arms that differ only in the signal:
+Para aprender se o sinal compensa o custo de levantá-lo, divida um pool de leads em dois braços que diferem apenas pelo sinal:
 
-| | Signal arm | Control arm |
+| | Braço do sinal | Braço de controle |
 |---|---|---|
-| Leads | Half the pool, at random | The other half |
-| First line | The specific signal, tied to the problem | No signal line |
-| Offer, body, CTA | Same | Same |
-| Inboxes, daily limits, send window | Same | Same |
+| Leads | Metade do pool, escolhida ao acaso | A outra metade |
+| Primeira linha | O sinal específico, ligado ao problema | Sem linha de sinal |
+| Oferta, corpo, CTA | Iguais | Iguais |
+| Caixas de entrada, limites diários, janela de envio | Iguais | Iguais |
 
-Rules:
+Regras:
 
-1. **Same pool, split 50/50 at random.** Don't put the best-looking leads in the signal arm. Sort by a random column, then alternate.
-2. **Change only the signal line.** If the offer or inboxes differ, the result says nothing about the signal.
-3. **Write down before launch**: the metric (human replies per contacted lead, with auto-replies and out-of-office excluded), the readout date, the number of leads per arm, and the smallest difference that size can detect.
-4. **Say what the test can detect up front.** Small arms only catch large effects. With 19 leads per arm, the signal arm needs about 5 human replies against 0 for the control before the difference is unlikely to be chance (two-sided Fisher exact test, p < 0.05). With 80 per arm, it needs about 8 against 1. A test that comes back "no difference" at these sizes means "no large difference," not "the signal doesn't work."
-5. **Don't read it early.** Wait for the readout date, after the last follow-up has had time to land.
+1. **Mesmo pool, dividido 50/50 ao acaso.** Não ponha os leads de melhor aparência no braço do sinal. Ordene por uma coluna aleatória e depois alterne.
+2. **Mude apenas a linha do sinal.** Se a oferta ou as caixas de entrada forem diferentes, o resultado não diz nada sobre o sinal.
+3. **Registre antes do lançamento**: a métrica (respostas humanas por lead contatado, excluindo respostas automáticas e out-of-office), a data da leitura, o número de leads por braço e a menor diferença que esse tamanho consegue detectar.
+4. **Diga de antemão o que o teste consegue detectar.** Braços pequenos só captam efeitos grandes. Com 19 leads por braço, o braço do sinal precisa de cerca de 5 respostas humanas contra 0 do controle para a diferença ser improvável de acaso (teste exato de Fisher bicaudal, p < 0,05). Com 80 por braço, precisa de cerca de 8 contra 1. Um teste que volta "sem diferença" nesses tamanhos significa "sem diferença grande", não "o sinal não funciona".
+5. **Não leia antes da hora.** Espere a data da leitura, depois que o último follow-up teve tempo de chegar.
 
-A pilot with 19 leads per arm is worth running to catch a large effect cheaply. Treat anything smaller as direction, and confirm it on the next wave. For sample-size math beyond this, see the **ab-testing** skill.
+Vale a pena rodar um piloto com 19 leads por braço para captar um efeito grande a baixo custo. Trate qualquer coisa menor como direção e confirme na próxima onda. Para cálculo de tamanho de amostra além disso, veja a skill **ab-testing**.
 
-## Required lead variables
+## Variáveis obrigatórias do lead
 
-Every signal-sourced lead carries its evidence as fields, set at upload:
+Todo lead originado por sinal carrega a sua evidência como campos, definidos no upload:
 
-| Variable | Example | Rule |
+| Variável | Exemplo | Regra |
 |----------|---------|------|
-| `project` | `acme-outbound-q4` | Required: missing blocks the upload |
-| `source_tool` | `x-search`, `job-board`, `podcast-index` | Required: missing blocks the upload |
-| `signal_name` | `hiring_marketing_role` | Required: missing blocks the upload |
-| `persona` | `founder_agency` | Required: missing blocks the upload |
-| `wave` | `w3` | Required: missing blocks the upload. Keeps refills separable in the readout (see [list-sizing-and-refill.md](list-sizing-and-refill.md)) |
-| `signal_detail` | `Posted a Head of Growth role` | Required before the lead is sent the signal line |
-| `signal_date` | `2026-11-12` | Required before send. A date field, not a note, so staleness can be checked at send time against the freshness windows in [signal-plays.md](signal-plays.md) |
-| `signal_url` | Link to the post, page, or episode | Required before send. Audit trail only; never shown in copy |
-| `validation_status` | `valid`, `accept_all_resolved` | Required before send. See [sourcing-and-enrichment.md](sourcing-and-enrichment.md) |
+| `project` | `acme-outbound-q4` | Obrigatória: a falta bloqueia o upload |
+| `source_tool` | `x-search`, `job-board`, `podcast-index` | Obrigatória: a falta bloqueia o upload |
+| `signal_name` | `hiring_marketing_role` | Obrigatória: a falta bloqueia o upload |
+| `persona` | `founder_agency` | Obrigatória: a falta bloqueia o upload |
+| `wave` | `w3` | Obrigatória: a falta bloqueia o upload. Mantém as reposições separáveis na leitura (veja [list-sizing-and-refill.md](list-sizing-and-refill.md)) |
+| `signal_detail` | `Posted a Head of Growth role` | Obrigatória antes de o lead receber a linha do sinal |
+| `signal_date` | `2026-11-12` | Obrigatória antes do envio. Um campo de data, não uma anotação, para que a defasagem possa ser checada no momento do envio contra as janelas de atualidade em [signal-plays.md](signal-plays.md) |
+| `signal_url` | Link do post, da página ou do episódio | Obrigatória antes do envio. Apenas trilha de auditoria; nunca aparece na copy |
+| `validation_status` | `valid`, `accept_all_resolved` | Obrigatória antes do envio. Veja [sourcing-and-enrichment.md](sourcing-and-enrichment.md) |
 
-A lead without these fields can't be traced back to the signal, so it can't count in the readout. Control-arm leads carry the same fields, with the signal fields still filled; the copy just doesn't use them.
+Um lead sem esses campos não pode ser rastreado até o sinal, então não pode entrar na leitura. Os leads do braço de controle carregam os mesmos campos, com os campos de sinal ainda preenchidos; a copy é que não os usa.
 
-## Signal source matrix
+## Matriz de fontes de sinal
 
-Fill this table only from real runs, and add a row each time you measure one. A cost or hit rate copied from a vendor page doesn't belong here.
+Preencha esta tabela apenas com rodadas reais e adicione uma linha cada vez que medir um sinal. Um custo ou taxa de acerto copiado da página de um fornecedor não pertence aqui.
 
-| Signal | Where to find it | Cost per lead | Hit rate | Failure modes |
+| Sinal | Onde encontrar | Custo por lead | Taxa de acerto | Modos de falha |
 |--------|------------------|---------------|----------|---------------|
-| Public posts about the problem (X) | Keyword search with date operators (`since:`, `until:`) | Well under $0.001 per search call | Not yet measured | Posts that mention the words without the problem; accounts with no company to qualify |
-| Podcast transcripts about the problem | Transcript phrase search with a date filter; speaker names from the result highlights | Not yet measured | Not yet measured | No category filter, so results need ICP checks; speaker labels and paraphrases can be wrong (see below) |
-| Hiring for a marketing role | Job boards, careers pages | Not yet measured | Not yet measured | Post already filled; recruiter reposts |
-| Recent funding | Funding databases, press releases | Not yet measured | Not yet measured | Every vendor sees it; stale after 60 days |
-| Website pricing change | Dated snapshots of the pricing page | Not yet measured | Not yet measured | No date for the change without a saved copy or archive snapshot |
-| Strong reviews, weak website | Review sites plus the business's own site | Not yet measured | Not yet measured | "Weak" is a judgment; record what you checked |
-| Paying for ads, weak website | Public ad libraries plus the landing page | Not yet measured | Not yet measured | See the gap play rules in [signal-plays.md](signal-plays.md) |
-| A local job posting | Local job boards | Not yet measured | Not yet measured | Small businesses repost the same role for months |
+| Posts públicos sobre o problema (X) | Busca por palavra-chave com operadores de data (`since:`, `until:`) | Bem abaixo de US$ 0,001 por chamada de busca | Ainda não medida | Posts que citam as palavras sem o problema; contas sem empresa para qualificar |
+| Transcrições de podcasts sobre o problema | Busca de frases em transcrições com filtro de data; nomes dos falantes a partir dos destaques do resultado | Ainda não medido | Ainda não medida | Sem filtro de categoria, então os resultados precisam de checagem de ICP; rótulos de falantes e paráfrases podem estar errados (veja abaixo) |
+| Contratação para uma função de marketing | Sites de vagas, páginas de carreiras | Ainda não medido | Ainda não medida | Vaga já preenchida; reposts de recrutadores |
+| Investimento recente | Bases de investimento, press releases | Ainda não medido | Ainda não medida | Todo fornecedor enxerga; defasado após 60 dias |
+| Mudança de preços no site | Capturas datadas da página de preços | Ainda não medido | Ainda não medida | Sem data da mudança sem uma cópia salva ou captura de arquivo |
+| Boas avaliações, site fraco | Sites de avaliação mais o site do próprio negócio | Ainda não medido | Ainda não medida | "Fraco" é um julgamento; registre o que você checou |
+| Pagando por anúncios, site fraco | Bibliotecas públicas de anúncios mais a landing page | Ainda não medido | Ainda não medida | Veja as regras de jogada de lacuna em [signal-plays.md](signal-plays.md) |
+| Uma vaga local | Sites de vagas locais | Ainda não medido | Ainda não medida | Pequenos negócios repostam a mesma vaga por meses |
 
-Finding the contact after the signal is a separate cost. Measured on one set of runs:
+Achar o contato depois do sinal é um custo à parte. Medido em um conjunto de rodadas:
 
-| Lookup | Cost | Hit rate | Note |
+| Consulta | Custo | Taxa de acerto | Observação |
 |--------|------|----------|------|
-| Work email from a LinkedIn profile URL | About 1 cent per hit, free on a miss | 35 of 42 profiles (83%) | The best value of the lookup tools tried. The profile URL must come from a licensed source or a manual check, not a scrape |
-| Work email from name + company domain | Per lookup | 4 of 12 (33%) | Use only when no profile URL is available |
+| E-mail corporativo a partir da URL de um perfil do LinkedIn | Cerca de 1 centavo por acerto, grátis em caso de falha | 35 de 42 perfis (83%) | O melhor custo-benefício entre as ferramentas de consulta testadas. A URL do perfil deve vir de uma fonte licenciada ou de checagem manual, não de scraping |
+| E-mail corporativo a partir de nome + domínio da empresa | Por consulta | 4 de 12 (33%) | Use só quando não houver URL de perfil disponível |
 
-Divide the cost by the hit rate to compare lookups: the cost per found contact, not per call, is what matters.
+Divida o custo pela taxa de acerto para comparar as consultas: o que importa é o custo por contato encontrado, não por chamada.
 
-## Phrase search for posts, blogs, and podcasts
+## Busca de frases em posts, blogs e podcasts
 
-When the signal is someone describing the problem in public:
+Quando o sinal é alguém descrevendo o problema em público:
 
-1. **Search for the problem in the buyer's words**, not your category name. "Our onboarding emails don't get opened" finds more than "lifecycle marketing."
-2. **Add a date filter** so every hit is inside the freshness window. On X, use `since:` and `until:`. For podcast transcripts, which may have no category filter, search transcript phrases with a date filter and take the speaker names from the result highlights.
-3. **Qualify every hit against the ICP.** A good quote from outside the ICP is still a skip.
-4. **Verify the quote word for word against the source before it goes in copy.** Open the post, page, or episode and match the line exactly. In one run, six lines that were paraphrases, not the speaker's words, were caught this way and rewritten before use. If you can't match it, describe the point in your own words and don't put it in quotation marks.
-5. **Confirm who said it.** Transcript speaker labels are sometimes wrong, and hosts paraphrase guests. Check the episode page.
-6. **Store the URL in `signal_url`**, not in the message.
+1. **Busque o problema com as palavras do comprador**, não com o nome da sua categoria. "Nossos e-mails de onboarding não são abertos" acha mais do que "lifecycle marketing".
+2. **Adicione um filtro de data** para que todo resultado esteja dentro da janela de atualidade. No X, use `since:` e `until:`. Para transcrições de podcasts, que podem não ter filtro de categoria, busque frases nas transcrições com filtro de data e pegue os nomes dos falantes dos destaques do resultado.
+3. **Qualifique cada resultado contra o ICP.** Uma boa citação de fora do ICP continua sendo um skip.
+4. **Verifique a citação palavra por palavra contra a fonte antes de ela entrar na copy.** Abra o post, a página ou o episódio e confira a frase exata. Em uma rodada, seis frases que eram paráfrases, e não as palavras do falante, foram pegas assim e reescritas antes do uso. Se você não conseguir conferir, descreva a ideia com as suas palavras e não a ponha entre aspas.
+5. **Confirme quem disse.** Os rótulos de falantes nas transcrições às vezes estão errados, e os apresentadores parafraseiam os convidados. Confira a página do episódio.
+6. **Guarde a URL em `signal_url`**, não na mensagem.
 
-## Common mistakes
+## Erros comuns
 
-- Treating a signal as proven because the signal arm got a reply or two.
-- Changing the offer between arms, then crediting the signal.
-- Reading a 19-per-arm test as "the signal doesn't work" when it could only have detected a large effect.
-- Keeping the signal date in a free-text note, so nobody checks it at send time.
-- Quoting a paraphrase as if it were the prospect's words.
+- Tratar um sinal como provado porque o braço do sinal teve uma ou duas respostas.
+- Mudar a oferta entre os braços e depois dar o crédito ao sinal.
+- Ler um teste de 19 por braço como "o sinal não funciona" quando ele só poderia ter detectado um efeito grande.
+- Guardar a data do sinal em uma anotação de texto livre, de modo que ninguém a confira no momento do envio.
+- Citar uma paráfrase como se fossem as palavras do prospect.

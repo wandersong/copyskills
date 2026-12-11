@@ -1,86 +1,86 @@
-# Fitness and Wellness: Teardown Pack
+# Fitness e Bem-Estar: Pacote de Teardown
 
-Load this pack when the target is a gym, boutique studio, franchised fitness brand, or a wellness app, coach, or program. Growth here is an intro offer that turns into a membership, kept alive by community and habit, and limited by how easily members can cancel.
+Carregue este pacote quando o alvo for uma academia, um estúdio boutique, uma marca de fitness franqueada ou um app, coach ou programa de bem-estar. O crescimento aqui é uma oferta de entrada que vira uma mensalidade, mantida viva por comunidade e hábito e limitada pela facilidade com que os alunos podem cancelar.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- A class schedule, "book a class" or "first class free" CTA, and an intro offer ("2 weeks for $49", "first month $1").
-- Booking and membership platforms in page scripts or links: Mindbody, Mariana Tek, Zen Planner, Glofox, ABC Fitness, Wellhub, and class aggregators such as ClassPass. Check `teardown.mjs stack <domain>` and outbound links.
-- A location finder with a page per studio, and a `/franchise` page for franchised brands.
-- For apps and coaching: App Store and Google Play badges, a quiz-based onboarding funnel, and a trial-to-subscription paywall.
-- `teardown.mjs detect <domain>` flags these with schema types like `ExerciseGym`, `HealthClub`, and `SportsActivityLocation`.
+- Uma grade de aulas, um CTA "reserve uma aula" ou "primeira aula grátis" e uma oferta de entrada ("2 semanas por US$ 49", "primeiro mês por US$ 1").
+- Plataformas de reservas e mensalidades em scripts ou links da página: Mindbody, Mariana Tek, Zen Planner, Glofox, ABC Fitness, Wellhub e agregadores de aulas como o ClassPass. Confira o `teardown.mjs stack <domain>` e os links de saída.
+- Um localizador de unidades com uma página por estúdio e uma página `/franchise` para marcas franqueadas.
+- Para apps e coaching: selos da App Store e do Google Play, um funil de onboarding baseado em quiz e um paywall de trial para assinatura.
+- `teardown.mjs detect <domain>` sinaliza esses itens com tipos de schema como `ExerciseGym`, `HealthClub` e `SportsActivityLocation`.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **The intro offer is the funnel.** Studios live on intro-offer volume and the share that converts to a membership within the offer window. Price, length, and the follow-up after class one decide everything.
-- **New locations add growth in steps.** For franchised fitness, openings (and presales before a studio opens) are the curve. Presale campaigns sell founding memberships months before the doors open.
-- **Seasonality is extreme.** January, back-to-school, and pre-summer drive sign-ups. Spending and offers spike on those dates.
-- **Retention is community.** Attendance in the first 30 to 60 days predicts who stays. Challenges, leaderboards, and instructor followings are retention tools that also drive referrals.
-- **Aggregators cut both ways.** ClassPass and Wellhub bring new visitors and fill empty spots, but they can train customers not to buy memberships. Watch how a studio uses them.
+- **A oferta de entrada é o funil.** Os estúdios vivem do volume de ofertas de entrada e da parcela que converte em mensalidade dentro da janela da oferta. O preço, a duração e o follow-up depois da primeira aula decidem tudo.
+- **Novas unidades adicionam crescimento em degraus.** Em fitness franqueado, as inaugurações (e as pré-vendas antes de um estúdio abrir) são a curva. Campanhas de pré-venda vendem mensalidades de fundador meses antes de as portas abrirem.
+- **A sazonalidade é extrema.** Janeiro, volta às aulas e pré-verão impulsionam as matrículas. O gasto e as ofertas disparam nessas datas.
+- **Retenção é comunidade.** A frequência nos primeiros 30 a 60 dias prevê quem fica. Desafios, rankings e a base de seguidores dos instrutores são ferramentas de retenção que também geram indicações.
+- **Agregadores cortam para os dois lados.** ClassPass e Wellhub trazem novos visitantes e preenchem vagas ociosas, mas podem ensinar os clientes a não comprar mensalidades. Observe como um estúdio os usa.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Franchise disclosure documents | FDDs from state franchise databases (California, Wisconsin, Minnesota, and others) | Item 19 financial performance (if included), unit openings, closures, and transfers by year (Item 20), fees, and required marketing spend. Real numbers, years back |
-| Location count and presales | Locator captures over time, "coming soon" and presale pages | Opening pace; each presale launch becomes a move |
-| Intro offer history | `teardown.mjs history <url>` on the pricing or intro page, and archived homepages with `teardown.mjs hero <domain>` | Offer price and length changes by date; each change becomes a move |
-| Membership pricing | Pricing pages, and per-location pricing where it varies | Price tiers, class packs vs unlimited, and local price testing |
-| ★ Cancellation terms | Membership agreement and FAQ pages, archived | Notice periods, fees, and in-person or online cancellation, which affect complaints and churn |
-| Aggregator presence | ClassPass and Wellhub listings: which locations, which classes, and credit prices | How much they rely on aggregators and in which markets |
-| Challenge calendar | Social posts, event pages, and emails for six-week or 30-day challenges | Their retention and re-engagement moments, dated |
-| Google Business Profile reviews per studio | Official Places API or manual reads | Review velocity by location and instructor mentions; spikes become moves |
-| Instructor and creator presence | Instructors' social accounts and class follow-ons | Whether growth depends on star instructors |
-| Corporate wellness deals | Partner pages and Wellhub or employer program listings | Employer-paid distribution |
-| App store data (apps) | Store page history and ratings (see **aso**) | Feature launches, paywall changes, and rating trends |
-| Paid social offers | `teardown.mjs sc-ads <brand> --domain <domain>` and ad libraries, by season | The intro offers they advertise and when |
+| ★ Franchise disclosure documents | FDDs de bases estaduais de franquias (Califórnia, Wisconsin, Minnesota e outras) | Desempenho financeiro do Item 19 (se incluído), aberturas, fechamentos e transferências de unidades por ano (Item 20), taxas e gasto obrigatório de marketing. Números reais, de anos atrás |
+| Número de unidades e pré-vendas | Capturas do localizador ao longo do tempo, páginas "em breve" e de pré-venda | Ritmo de inaugurações; cada lançamento de pré-venda vira um movimento |
+| Histórico da oferta de entrada | `teardown.mjs history <url>` na página de preços ou da oferta de entrada e homes arquivadas com `teardown.mjs hero <domain>` | Mudanças de preço e duração da oferta por data; cada mudança vira um movimento |
+| Preços das mensalidades | Páginas de preços e preços por unidade onde variam | Faixas de preço, pacotes de aulas vs. ilimitado e testes de preço locais |
+| ★ Termos de cancelamento | Contrato de mensalidade e páginas de FAQ, arquivados | Prazos de aviso, taxas e cancelamento presencial ou online, que afetam reclamações e churn |
+| Presença em agregadores | Listagens no ClassPass e no Wellhub: quais unidades, quais aulas e preços em créditos | O quanto dependem de agregadores e em quais mercados |
+| Calendário de desafios | Posts sociais, páginas de eventos e e-mails de desafios de seis semanas ou 30 dias | Os momentos de retenção e reengajamento deles, datados |
+| Reviews do Perfil da Empresa no Google por estúdio | API oficial do Places ou leitura manual | Velocidade de reviews por unidade e menções a instrutores; picos viram movimentos |
+| Presença de instrutores e criadores | Contas sociais dos instrutores e desdobramentos das aulas | Se o crescimento depende de instrutores estrela |
+| Acordos de bem-estar corporativo | Páginas de parceiros e listagens de programas de empregadores ou do Wellhub | Distribuição paga por empregadores |
+| Dados de lojas de apps (apps) | Histórico da página na loja e notas (veja **aso**) | Lançamentos de funcionalidades, mudanças de paywall e tendências de notas |
+| Ofertas em paid social | `teardown.mjs sc-ads <brand> --domain <domain>` e bibliotecas de anúncios, por estação | As ofertas de entrada que anunciam e quando |
 
-## Going Inside
+## Entrando por Dentro
 
-With approval, under the user's real identity, and with a budget the user sets:
-- **Book a real intro class** only if the user or their team will attend. A no-show takes a spot from a real customer. Record the booking flow, the reminder messages, the in-studio upsell after class, and the follow-up over two weeks.
-- **Intro offer to membership:** log every email, text, and call during the intro window, and the membership pitch.
-- **Cancellation test:** if the user bought an intro membership, cancel it and record each step, the save offer, and whether online cancellation is available.
-- **Apps:** run the onboarding quiz, screenshot the paywall and trial terms, and log trial emails. Cancel before renewal unless the user approves keeping it.
-- Never take class photos of members, and don't recruit instructors or members on the premises.
+Com aprovação, sob a identidade real do usuário e com um orçamento definido pelo usuário:
+- **Reserve uma aula experimental real** apenas se o usuário ou a equipe dele for comparecer. Uma falta tira a vaga de um cliente de verdade. Registre o fluxo de reserva, as mensagens de lembrete, o upsell no estúdio depois da aula e o follow-up ao longo de duas semanas.
+- **Da oferta de entrada para a mensalidade:** registre cada e-mail, mensagem e ligação durante a janela de entrada e o pitch da mensalidade.
+- **Teste de cancelamento:** se o usuário comprou uma mensalidade de entrada, cancele-a e registre cada passo, a oferta de retenção e se o cancelamento online está disponível.
+- **Apps:** passe pelo quiz de onboarding, tire screenshot do paywall e dos termos do trial e registre os e-mails do trial. Cancele antes da renovação, a menos que o usuário aprove mantê-lo.
+- Nunca tire fotos de alunos nas aulas e não recrute instrutores ou alunos nas dependências.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Automatic renewal laws:** the FTC's 2024 click-to-cancel rule was vacated by the Eighth Circuit in July 2025, but ROSCA, the FTC's earlier negative option rule, and state laws still apply. California's amended automatic renewal law (effective July 1, 2025) requires express consent and cancellation in the same medium the customer signed up in. Copy the offer, not a hard-to-cancel flow.
-- **Health club laws:** many states have health club or health studio statutes covering contract length, cooling-off periods, and cancellation rights (for example, after moving or disability). Check each state before copying contract terms.
-- **Health claims:** weight-loss and health outcome claims need substantiation under FTC law, and before-and-after images are restricted by Meta and TikTok ad policies.
-- **Health data in apps:** wellness apps that collect health data can fall under the FTC's Health Breach Notification Rule (updated 2024), which limits sharing data through ad pixels.
-- **Franchise sales:** the FTC Franchise Rule and state registration laws govern franchise marketing.
+- **Leis de renovação automática:** a regra "click-to-cancel" da FTC de 2024 foi anulada pelo Oitavo Circuito em julho de 2025, mas a ROSCA, a regra anterior de negative option da FTC e as leis estaduais ainda se aplicam. A lei revisada de renovação automática da Califórnia (em vigor desde 1º de julho de 2025) exige consentimento expresso e cancelamento no mesmo meio em que o cliente se cadastrou. Copie a oferta, não um fluxo difícil de cancelar.
+- **Leis de academias:** muitos estados têm estatutos de health club ou health studio que cobrem duração do contrato, prazos de arrependimento e direitos de cancelamento (por exemplo, após mudança de cidade ou incapacidade). Confira cada estado antes de copiar termos de contrato.
+- **Alegações de saúde:** alegações de perda de peso e de resultados de saúde precisam de comprovação pela lei da FTC, e imagens de antes e depois são restritas pelas políticas de anúncios da Meta e do TikTok.
+- **Dados de saúde em apps:** apps de bem-estar que coletam dados de saúde podem cair na Health Breach Notification Rule da FTC (atualizada em 2024), que limita o compartilhamento de dados por pixels de anúncios.
+- **Venda de franquias:** a FTC Franchise Rule e as leis estaduais de registro regem o marketing de franquias.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Intro offer test (price, length, first-class format) | **offers**, **pricing** |
-| Intro-window follow-up sequence by email and text | **emails**, **sms** |
-| Presale campaign for a new location | **launch**, **ads** |
-| Challenges that drive attendance and referrals | **referrals**, **community-marketing** |
-| Location page family with schedules and reviews | **programmatic-seo**, **schema** |
-| Save offers and pause options in a compliant cancel flow | **churn-prevention** |
-| App quiz onboarding and paywall | **onboarding**, **paywalls** |
+| Teste da oferta de entrada (preço, duração, formato da primeira aula) | **offers**, **pricing** |
+| Sequência de follow-up na janela de entrada por e-mail e mensagem | **emails**, **sms** |
+| Campanha de pré-venda para uma nova unidade | **launch**, **ads** |
+| Desafios que impulsionam frequência e indicações | **referrals**, **community-marketing** |
+| Família de páginas de unidades com grades e reviews | **programmatic-seo**, **schema** |
+| Ofertas de retenção e opções de pausa em um fluxo de cancelamento em conformidade | **churn-prevention** |
+| Onboarding por quiz e paywall do app | **onboarding**, **paywalls** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Intro offer conversion:** share of intro buyers who become members within the window.
-- **Cost per intro sale and per member:** by channel.
-- **First-30-day attendance:** visits per new member, the leading churn signal.
-- **Monthly churn and average membership length.**
-- **Aggregator share:** share of visits and revenue from ClassPass, Wellhub, and similar.
-- **Revenue per location and presale count at opening.**
-- **Trial to paid (apps):** share of trials that convert, and month-two retention.
+- **Conversão da oferta de entrada:** parcela dos compradores da oferta de entrada que viram alunos dentro da janela.
+- **Custo por venda de entrada e por aluno:** por canal.
+- **Frequência nos primeiros 30 dias:** visitas por novo aluno, o principal sinal antecedente de churn.
+- **Churn mensal e tempo médio de mensalidade.**
+- **Parcela de agregadores:** parcela das visitas e da receita vinda do ClassPass, Wellhub e similares.
+- **Receita por unidade e número de pré-vendas na inauguração.**
+- **Trial para pago (apps):** parcela dos trials que convertem e retenção no segundo mês.

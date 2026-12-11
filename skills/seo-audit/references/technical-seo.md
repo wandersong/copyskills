@@ -1,106 +1,106 @@
-# Technical SEO Audit
+# Auditoria de SEO técnico
 
-The technical checks for the SEO Audit skill: crawlability, indexation, speed, mobile, security, and URL structure. Work through them in the skill's priority order.
+As checagens técnicas da skill de auditoria de SEO: rastreabilidade, indexação, velocidade, mobile, segurança e estrutura de URL. Percorra-as na ordem de prioridade da skill.
 
-## Contents
-- [Crawlability](#crawlability)
-- [Indexation](#indexation)
-- [Site Speed & Core Web Vitals](#site-speed--core-web-vitals)
-- [Mobile-Friendliness](#mobile-friendliness)
-- [Security & HTTPS](#security--https)
-- [URL Structure](#url-structure)
+## Sumário
+- [Rastreabilidade](#crawlability)
+- [Indexação](#indexation)
+- [Velocidade do site e Core Web Vitals](#site-speed--core-web-vitals)
+- [Adequação a mobile](#mobile-friendliness)
+- [Segurança e HTTPS](#security--https)
+- [Estrutura de URL](#url-structure)
 
-## Crawlability
+## Rastreabilidade
 
 **Robots.txt**
-- Check for unintentional blocks
-- Verify important pages allowed
-- Check sitemap reference
+- Verifique bloqueios não intencionais
+- Confirme que as páginas importantes são permitidas
+- Verifique a referência ao sitemap
 
-**XML Sitemap**
-- Confirm the sitemap is accessible. Sample its submitted URLs, at least one per page template, and report how many you checked. Record each HTTP status, the final destination for redirects, and the failing URL for 4xx or 5xx responses. A 200 homepage with 404 subpages usually means a broken rewrite or permalink configuration.
-- Submitted to Search Console
-- Contains only canonical, indexable URLs
-- Updated regularly
-- Proper formatting
+**Sitemap XML**
+- Confirme que o sitemap está acessível. Amostre as URLs enviadas, ao menos uma por template de página, e informe quantas você checou. Registre cada status HTTP, o destino final dos redirects e a URL com falha nas respostas 4xx ou 5xx. Uma homepage 200 com subpáginas 404 geralmente indica um rewrite ou uma configuração de permalink quebrados.
+- Enviado ao Search Console
+- Contém apenas URLs canônicas e indexáveis
+- Atualizado regularmente
+- Formatação correta
 
-**Site Architecture**
-- Important pages within 3 clicks of homepage
-- Logical hierarchy
-- Internal linking structure
-- No orphan pages
+**Arquitetura do site**
+- Páginas importantes a até 3 cliques da homepage
+- Hierarquia lógica
+- Estrutura de links internos
+- Sem páginas órfãs
 
-**Crawl Budget Issues** (for large sites)
-- Parameterized URLs under control
-- Faceted navigation handled properly
-- Infinite scroll with pagination fallback
-- Session IDs not in URLs
+**Problemas de crawl budget** (para sites grandes)
+- URLs com parâmetros sob controle
+- Navegação facetada tratada corretamente
+- Scroll infinito com fallback de paginação
+- IDs de sessão fora das URLs
 
-## Indexation
+## Indexação
 
-**Index Status**
-- site:domain.com check
-- Search Console coverage report
-- Compare indexed vs. expected
+**Status do índice**
+- Checagem com site:dominio.com
+- Relatório de cobertura do Search Console
+- Compare indexado vs. esperado
 
-**Indexation Issues**
-- Noindex tags on important pages
-- Canonicals pointing wrong direction
-- Redirect chains/loops
+**Problemas de indexação**
+- Tags noindex em páginas importantes
+- Canonicals apontando na direção errada
+- Cadeias/loops de redirect
 - Soft 404s
-- Duplicate content without canonicals
+- Conteúdo duplicado sem canonicals
 
-**Canonicalization**
-- All pages have canonical tags
-- Self-referencing canonicals on unique pages
-- HTTP → HTTPS canonicals
-- www vs. non-www consistency
-- Trailing slash consistency
+**Canonicalização**
+- Todas as páginas têm tags canonical
+- Canonicals autorreferenciais em páginas únicas
+- Canonicals HTTP → HTTPS
+- Consistência entre www e sem www
+- Consistência da barra final
 
-## Site Speed & Core Web Vitals
+## Velocidade do site e Core Web Vitals
 
 **Core Web Vitals**
-- LCP (Largest Contentful Paint): < 2.5s
-- INP (Interaction to Next Paint): < 200ms
-- CLS (Cumulative Layout Shift): < 0.1
+- LCP (Largest Contentful Paint): < 2,5 s
+- INP (Interaction to Next Paint): < 200 ms
+- CLS (Cumulative Layout Shift): < 0,1
 
-**Speed Factors**
-- Server response time (TTFB)
-- Image optimization
-- JavaScript execution
-- CSS delivery
-- Caching headers
-- CDN usage
-- Font loading
+**Fatores de velocidade**
+- Tempo de resposta do servidor (TTFB)
+- Otimização de imagens
+- Execução de JavaScript
+- Entrega de CSS
+- Cabeçalhos de cache
+- Uso de CDN
+- Carregamento de fontes
 
-**Tools**
+**Ferramentas**
 - PageSpeed Insights
 - WebPageTest
-- Chrome DevTools or Lighthouse CLI: If PageSpeed Insights is unavailable, run a local Lighthouse navigation audit in DevTools, or without a display use `npx -y lighthouse <url> --chrome-flags="--headless=new" --output=json --output-path=./lighthouse.json`. Use the default mobile settings and add `--preset=desktop` for a desktop comparison. Label the results as lab data and report unavailable field metrics as unmeasured.
-- Search Console Core Web Vitals report
+- Chrome DevTools ou Lighthouse CLI: se o PageSpeed Insights estiver indisponível, rode uma auditoria local de navegação do Lighthouse no DevTools ou, sem tela, use `npx -y lighthouse <url> --chrome-flags="--headless=new" --output=json --output-path=./lighthouse.json`. Use as configurações mobile padrão e adicione `--preset=desktop` para uma comparação em desktop. Rotule os resultados como dados de laboratório e reporte as métricas de campo indisponíveis como não medidas.
+- Relatório de Core Web Vitals do Search Console
 
-## Mobile-Friendliness
+## Adequação a mobile
 
-- Responsive design (not separate m. site)
-- Tap target sizes
-- Viewport configured
-- No horizontal scroll
-- Same content as desktop
-- Mobile-first indexing readiness
+- Design responsivo (não um site m. separado)
+- Tamanho das áreas de toque
+- Viewport configurado
+- Sem rolagem horizontal
+- Mesmo conteúdo do desktop
+- Prontidão para a indexação mobile-first
 
-## Security & HTTPS
+## Segurança e HTTPS
 
-- HTTPS across entire site
-- Valid SSL certificate
-- No mixed content
-- HTTP → HTTPS redirects
-- **Back-button hijacking:** from a controlled referring page, open key landing pages and ad-destination URLs with representative campaign parameters; press Back immediately and after normal interaction. Confirm it returns to the prior page without forced history entries, redirects, or an unexpected interstitial. Test desktop and mobile with third-party tags active; inspect history/navigation handlers if it fails. Do not generate paid ad clicks for this check. Distinguish normal in-app route history from trapping the visitor. Google's [malicious-practices policy](https://developers.google.com/search/docs/essentials/spam-policies#malicious-practices) covers this behavior, including when a third-party advertising script causes it.
-- HSTS header (bonus)
+- HTTPS em todo o site
+- Certificado SSL válido
+- Sem conteúdo misto (mixed content)
+- Redirects HTTP → HTTPS
+- **Back-button hijacking:** a partir de uma página de origem controlada, abra as principais landing pages e URLs de destino de anúncios com parâmetros de campanha representativos; pressione Voltar imediatamente e depois de uma interação normal. Confirme que ele retorna à página anterior sem entradas forçadas no histórico, redirects ou um intersticial inesperado. Teste em desktop e mobile com as tags de terceiros ativas; inspecione os handlers de histórico/navegação se falhar. Não gere cliques pagos em anúncios para essa checagem. Distinga o histórico normal de rotas dentro do app de prender o visitante. A [política de práticas maliciosas](https://developers.google.com/search/docs/essentials/spam-policies#malicious-practices) do Google cobre esse comportamento, inclusive quando causado por um script de publicidade de terceiros.
+- Cabeçalho HSTS (bônus)
 
-## URL Structure
+## Estrutura de URL
 
-- Readable, descriptive URLs
-- Keywords in URLs where natural
-- Consistent structure
-- No unnecessary parameters
-- Lowercase and hyphen-separated
+- URLs legíveis e descritivas
+- Palavras-chave nas URLs quando natural
+- Estrutura consistente
+- Sem parâmetros desnecessários
+- Minúsculas e separadas por hífen

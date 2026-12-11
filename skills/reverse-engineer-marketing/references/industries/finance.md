@@ -1,92 +1,92 @@
-# Finance: Teardown Pack
+# Finanças: Pacote de Teardown
 
-Load this pack for fintech apps, banks and credit unions, lenders, card issuers, insurers, and wealth or brokerage firms. Growth in finance runs on trust, regulated offers, and paid distribution through comparison sites, and regulators publish more hard data about these companies than about almost any other industry.
+Carregue este pacote para apps de fintech, bancos e cooperativas de crédito, credores, emissores de cartões, seguradoras e empresas de wealth ou corretoras. O crescimento em finanças depende de confiança, ofertas reguladas e distribuição paga por sites de comparação, e os reguladores publicam mais dados concretos sobre essas empresas do que sobre quase qualquer outro setor.
 
-Insurance carriers and agencies should also load [insurance.md](insurance.md).
+Seguradoras e corretoras de seguros devem carregar também o [insurance.md](insurance.md).
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- Footer disclosures: "Member FDIC", "Equal Housing Lender", "NMLS ID", "Securities offered through", "Member SIPC", "Banking services provided by [partner bank]"
-- A partner bank named in the footer means a fintech on a banking-as-a-service sponsor bank. Growth then depends on what the sponsor allows
-- Pages for rates, APY, APR, "check your rate", "get a quote", and calculators
-- Identity, verification, and account-linking tools in the sign-up flow (Plaid, Socure, Persona, Alloy, Onfido). They usually load on the sign-up page, not the homepage, so check that page's source; `teardown.mjs stack` doesn't track them
-- App store listings in the Finance category, often with a web app that only handles sign-up
-- `teardown.mjs detect <domain>` flags the disclosure language (Member FDIC, NMLS, APY, SIPC)
+- Avisos no rodapé: "Member FDIC", "Equal Housing Lender", "NMLS ID", "Securities offered through", "Member SIPC", "Banking services provided by [banco parceiro]"
+- Um banco parceiro citado no rodapé indica uma fintech apoiada em um banco patrocinador de banking-as-a-service. O crescimento passa então a depender do que o patrocinador permite
+- Páginas de taxas, APY, APR, "veja sua taxa", "peça uma cotação" e calculadoras
+- Ferramentas de identidade, verificação e vinculação de contas no fluxo de cadastro (Plaid, Socure, Persona, Alloy, Onfido). Geralmente carregam na página de cadastro, não na home, então confira o código-fonte dessa página; o `teardown.mjs stack` não as rastreia
+- Listagens em lojas de apps na categoria Finanças, muitas vezes com um app web que só cuida do cadastro
+- `teardown.mjs detect <domain>` sinaliza a linguagem de avisos (Member FDIC, NMLS, APY, SIPC)
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **Offers move the curve.** A higher APY, a sign-up bonus, a 0% intro APR, or a cash-back rate often explains a growth jump better than any content or ad change. Date every offer change.
-- **Comparison and affiliate sites are the main paid channel.** NerdWallet, Bankrate, Credit Karma, The Points Guy, LendingTree, Policygenius and similar sites rank for the high-intent searches and get paid per approved account. Placement there is bought, negotiated, and rotated.
-- **Search is YMYL ("your money or your life").** Google holds finance content to a higher bar, so credentialed authors, reviewers, and editorial policies matter more than volume.
-- **Referral programs pay cash.** "Give $50, get $50" programs are common and often drive a large share of new accounts for consumer fintechs.
-- **Approval rates gate the funnel.** For lending and cards, the marketing only works if underwriting approves enough applicants, so the pre-qualification step is part of the growth engine.
+- **Ofertas movem a curva.** Um APY maior, um bônus de cadastro, um APR introdutório de 0% ou uma taxa de cashback muitas vezes explicam um salto de crescimento melhor do que qualquer mudança de conteúdo ou de anúncios. Date cada mudança de oferta.
+- **Sites de comparação e de afiliados são o principal canal pago.** NerdWallet, Bankrate, Credit Karma, The Points Guy, LendingTree, Policygenius e sites semelhantes ranqueiam para as buscas de alta intenção e recebem por conta aprovada. O posicionamento ali é comprado, negociado e rotacionado.
+- **A busca é YMYL ("your money or your life").** O Google exige mais do conteúdo financeiro, então autores com credenciais, revisores e políticas editoriais importam mais do que volume.
+- **Programas de indicação pagam em dinheiro.** Programas do tipo "Indique e ganhe US$ 50" são comuns e muitas vezes trazem uma grande parcela das novas contas das fintechs de consumo.
+- **As taxas de aprovação travam o funil.** Em crédito e cartões, o marketing só funciona se a análise de crédito aprovar candidatos suficientes, então a etapa de pré-qualificação faz parte do motor de crescimento.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Complaint volume by month | `teardown.mjs cfpb <company>` (CFPB consumer complaint database). It lists the names the database uses; rerun with `--exact "Name"` if the top match is wrong | A growth proxy (complaints rise with customers) and a weakness map by product and issue. Spikes become moves in moves.csv |
-| ★ Bank deposits and assets by quarter | `teardown.mjs fdic <bank>` (FDIC BankFind, FDIC-insured banks only); NCUA quarterly call report data for credit unions | Real growth numbers for banks and credit unions, not estimates. For a fintech, check the sponsor bank |
-| ★ SEC filings | `teardown.mjs filings <company>` | For public companies: customer or account counts, marketing spend, CAC and payback language, funded accounts. S-1s often describe the growth playbook in plain words. Form D filings date private rounds |
-| ★ Sponsor bank disclosures | The fintech's footer, terms, and deposit agreement, then `teardown.mjs fdic <partner bank>` | Which bank holds the deposits, when they added or switched banks, and the sponsor bank's own deposit growth |
-| Adviser and broker records | SEC Investment Adviser Public Disclosure (Form ADV) and FINRA BrokerCheck | Assets under management, client counts, and registration dates for advisers and broker-dealers |
-| ★ Sign-up and referral bonus history | Bonus-tracking blogs such as Doctor of Credit, plus Wayback captures of the promo page | Every bonus launch, increase, and end, dated. Each change becomes a move |
-| Rate and APY history | Archived captures of the rates page, read by hand (`teardown.mjs history <url>` catches currency amounts, not percentages like APY) | When they raised or cut rates relative to competitors |
-| Comparison site placement | Search "best [product]" on the major comparison sites; Wayback of those list pages | Which lists they're on, their position over time, and when they entered or dropped off |
-| Affiliate program terms | Their partner page and affiliate network listings | Payout model and which partners they recruit |
-| Credentialed content | Author and reviewer bylines, editorial policy pages | Whether they invest in YMYL trust signals |
-| Calculators and tools | `teardown.mjs site` for `/calculator` or `/tools` page families | Free tools that capture search demand for rates and payments |
-| App store rank and reviews | App Store and Google Play history | Consumer adoption and review themes |
-| Regulatory actions | CFPB enforcement actions, state regulator orders, SEC and FINRA actions | Events that stalled growth, or practices they had to stop |
-| Licensing footprint | NMLS Consumer Access for lenders; state insurance department lookups | Which states they can sell in, and when each license was added |
+| ★ Volume de reclamações por mês | `teardown.mjs cfpb <company>` (base de reclamações de consumidores da CFPB). Lista os nomes que a base usa; rode de novo com `--exact "Name"` se o primeiro resultado estiver errado | Um indicador de crescimento (as reclamações sobem com os clientes) e um mapa de fraquezas por produto e problema. Picos viram movimentos no moves.csv |
+| ★ Depósitos e ativos bancários por trimestre | `teardown.mjs fdic <bank>` (FDIC BankFind, só bancos segurados pela FDIC); dados trimestrais de call report da NCUA para cooperativas de crédito | Números reais de crescimento de bancos e cooperativas, não estimativas. Para uma fintech, verifique o banco patrocinador |
+| ★ Documentos da SEC | `teardown.mjs filings <company>` | Para empresas de capital aberto: número de clientes ou contas, gasto de marketing, linguagem de CAC e payback, contas com saldo. Os S-1s muitas vezes descrevem o playbook de crescimento em palavras simples. Os registros Form D datam rodadas privadas |
+| ★ Divulgações do banco patrocinador | O rodapé, os termos e o contrato de depósito da fintech, depois `teardown.mjs fdic <partner bank>` | Qual banco guarda os depósitos, quando adicionaram ou trocaram de banco e o crescimento de depósitos do próprio banco patrocinador |
+| Registros de consultores e corretores | SEC Investment Adviser Public Disclosure (Form ADV) e FINRA BrokerCheck | Ativos sob gestão, número de clientes e datas de registro de consultores e corretoras |
+| ★ Histórico de bônus de cadastro e indicação | Blogs de acompanhamento de bônus como o Doctor of Credit, além de capturas do Wayback da página de promoção | Todo lançamento, aumento e fim de bônus, datados. Cada mudança vira um movimento |
+| Histórico de taxas e APY | Capturas arquivadas da página de taxas, lidas manualmente (`teardown.mjs history <url>` pega valores em moeda, não percentuais como o APY) | Quando subiram ou cortaram taxas em relação aos concorrentes |
+| Posicionamento em sites de comparação | Busque "melhor [produto]" nos principais sites de comparação; Wayback dessas páginas de lista | Em quais listas estão, a posição ao longo do tempo e quando entraram ou saíram |
+| Termos do programa de afiliados | A página de parceiros deles e listagens em redes de afiliados | Modelo de pagamento e quais parceiros recrutam |
+| Conteúdo com credenciais | Assinaturas de autores e revisores, páginas de política editorial | Se investem em sinais de confiança YMYL |
+| Calculadoras e ferramentas | `teardown.mjs site` para famílias de páginas `/calculator` ou `/tools` | Ferramentas gratuitas que captam demanda de busca por taxas e parcelas |
+| Ranking e reviews nas lojas de apps | Histórico da App Store e do Google Play | Adoção pelo consumidor e temas das reviews |
+| Ações regulatórias | Ações de fiscalização da CFPB, ordens de reguladores estaduais, ações da SEC e da FINRA | Eventos que travaram o crescimento ou práticas que tiveram de encerrar |
+| Pegada de licenciamento | NMLS Consumer Access para credores; consultas aos departamentos estaduais de seguros | Em quais estados podem vender e quando cada licença foi adicionada |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Get the user's explicit approval before any application.** Opening a deposit account is usually a soft check, but a credit card, loan, or line of credit application can mean a hard credit pull on the user. Explain the consequences, and prefer pre-qualification flows that state "won't affect your credit score".
-- Never apply for credit, insurance, or an account in anyone else's name. Never enter false income, employment, or identity details. That's fraud, not research.
-- Screenshot the pre-qualification flow, the disclosures shown at each step, and how the offer is presented (rate ranges, "as low as" language, terms).
-- Log the onboarding emails and the referral program prompt: when they ask you to refer, and the reward.
-- For insurance, request a quote under the user's real details only if the user approves sharing them. Quote forms on comparison and lead-generation sites often pass details to several carriers and agents, so read the consent text first.
+- **Obtenha a aprovação explícita do usuário antes de qualquer solicitação.** Abrir uma conta de depósito costuma ser uma consulta leve, mas a solicitação de um cartão de crédito, empréstimo ou linha de crédito pode significar uma consulta rígida ao crédito do usuário. Explique as consequências e prefira fluxos de pré-qualificação que declarem "não afeta seu score de crédito".
+- Nunca solicite crédito, seguro ou conta em nome de outra pessoa. Nunca informe renda, emprego ou dados de identidade falsos. Isso é fraude, não pesquisa.
+- Tire screenshot do fluxo de pré-qualificação, dos avisos exibidos em cada etapa e de como a oferta é apresentada (faixas de taxa, linguagem "a partir de", termos).
+- Registre os e-mails de onboarding e o convite do programa de indicação: quando pedem que você indique e a recompensa.
+- Para seguros, peça uma cotação com os dados reais do usuário apenas se o usuário aprovar compartilhá-los. Formulários de cotação em sites de comparação e de geração de leads muitas vezes repassam os dados a várias seguradoras e corretores, então leia o texto de consentimento antes.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Truth in Lending Act (Regulation Z)** and **Truth in Savings Act (Regulation DD):** trigger terms in ads (a rate, a payment amount) require specific disclosures. Copying "as low as 4.99%" means copying the disclosure duty.
-- **UDAAP:** the CFPB polices unfair, deceptive, or abusive acts. Bonus terms and "free" claims are frequent targets.
-- **FINRA Rule 2210 and SEC marketing rules** govern broker-dealer and adviser communications, including testimonials and performance claims.
-- **State insurance regulations** and licensing limit who can quote and sell in each state.
-- **Platform policies:** Google Ads requires financial services verification in many countries and restricts some products (for example, short-term loans). Meta treats credit, insurance, banking, investment, and payment ads as the Financial Products and Services special ad category (it replaced the Credit category in January 2025), which limits age, gender, and location targeting and lookalike audiences.
-- **Fair lending rules** (ECOA, and the Fair Housing Act for mortgage and housing-related credit) limit audience targeting for credit ads.
-- Check with counsel before copying an offer, a claim, or an ad structure in a regulated product.
+- **Truth in Lending Act (Regulation Z)** e **Truth in Savings Act (Regulation DD):** termos-gatilho em anúncios (uma taxa, um valor de parcela) exigem divulgações específicas. Copiar "a partir de 4,99%" significa copiar o dever de divulgação.
+- **UDAAP:** a CFPB fiscaliza atos injustos, enganosos ou abusivos. Termos de bônus e alegações de "grátis" são alvos frequentes.
+- **A FINRA Rule 2210 e as regras de marketing da SEC** regem as comunicações de corretoras e consultores, incluindo depoimentos e alegações de desempenho.
+- **Regulamentações estaduais de seguros** e licenciamento limitam quem pode cotar e vender em cada estado.
+- **Políticas das plataformas:** o Google Ads exige verificação de serviços financeiros em muitos países e restringe alguns produtos (por exemplo, empréstimos de curto prazo). A Meta trata anúncios de crédito, seguros, bancos, investimentos e pagamentos como a categoria especial de anúncios Financial Products and Services (que substituiu a categoria Crédito em janeiro de 2025), o que limita a segmentação por idade, gênero e localização e o uso de públicos semelhantes.
+- **Regras de crédito justo** (ECOA e o Fair Housing Act para crédito imobiliário e habitacional) limitam a segmentação de público em anúncios de crédito.
+- Consulte um advogado antes de copiar uma oferta, uma alegação ou uma estrutura de anúncio em um produto regulado.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| A two-sided cash referral program with clear terms | **referrals** |
-| Calculators for rates, payments, and savings that rank for intent searches | **free-tools**, **programmatic-seo** |
-| A pre-qualification step that shows an offer before the full application | **signup**, **cro** |
-| Getting onto comparison and "best X" lists | **link-building**, **public-relations** |
-| Credentialed, reviewed content for YMYL searches | **content-strategy**, **seo-audit** |
-| A time-limited bonus or rate promotion with a clear end date | **offers**, **launch** |
-| Lifecycle emails that move a new account to first deposit or first use | **emails**, **onboarding** |
+| Um programa de indicação em dinheiro de dois lados com termos claros | **referrals** |
+| Calculadoras de taxas, parcelas e poupança que ranqueiam para buscas de intenção | **free-tools**, **programmatic-seo** |
+| Uma etapa de pré-qualificação que mostra uma oferta antes da solicitação completa | **signup**, **cro** |
+| Entrar em listas de comparação e de "melhores X" | **link-building**, **public-relations** |
+| Conteúdo com credenciais e revisado para buscas YMYL | **content-strategy**, **seo-audit** |
+| Uma promoção de bônus ou taxa por tempo limitado com data final clara | **offers**, **launch** |
+| E-mails de ciclo de vida que levam uma nova conta ao primeiro depósito ou primeiro uso | **emails**, **onboarding** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Funded accounts:** accounts with money in them, not sign-ups
-- **Approval rate:** share of applications approved
-- **Cost per funded account** and cost per approved application
-- **Deposits per account** or balances per customer
-- **Activation:** first deposit, first transaction, or direct deposit set up
-- **Referral share:** share of new accounts from the referral program
-- **Complaint rate:** complaints per thousand customers over time
+- **Contas com saldo:** contas com dinheiro, não cadastros
+- **Taxa de aprovação:** parcela das solicitações aprovadas
+- **Custo por conta com saldo** e custo por solicitação aprovada
+- **Depósitos por conta** ou saldos por cliente
+- **Ativação:** primeiro depósito, primeira transação ou depósito direto configurado
+- **Parcela de indicação:** parcela das novas contas vindas do programa de indicação
+- **Taxa de reclamações:** reclamações por mil clientes ao longo do tempo

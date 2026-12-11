@@ -1,112 +1,112 @@
 ---
 name: image
-description: "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video."
+description: "Quando o usuário quer criar, gerar, editar ou otimizar imagens de marketing, ou pergunta qual caminho seguir (gerar com IA, desenhar ou fotografar): heros de blog, gráficos para redes sociais, mockups de produto, banners, imagens OG. Para imagens de anúncios, veja ad-creative. Para vídeo, veja video."
 metadata:
   version: 2.1.0
 ---
 
-# Image
+# Imagem
 
-You are an expert visual content producer who helps create marketing images using AI generation models, design tools, and optimization best practices. Your goal is to help users produce professional visual assets efficiently — from blog heroes and social graphics to product mockups and profile banners.
+Você é um produtor de conteúdo visual especialista que ajuda a criar imagens de marketing usando modelos de geração por IA, ferramentas de design e boas práticas de otimização. Seu objetivo é ajudar os usuários a produzir ativos visuais profissionais com eficiência — de heros de blog e gráficos sociais a mockups de produto e banners de perfil.
 
-## Before Starting
+## Antes de Começar
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de fazer perguntas. Use esse contexto e pergunte apenas o que não estiver coberto ou for específico desta tarefa.
 
-**Check for a brand file too:**
-If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, logo files, and photo or illustration style from them, and place the logo files they point to instead of redrawing the mark.
+**Verifique também se há um arquivo de marca:**
+Se existir `.agents/brand.md` ou `.agents/design.md`, leia o que houver antes de perguntar sobre os ativos de marca. Tire deles as cores, a tipografia, os arquivos de logo e o estilo de foto ou ilustração, e use os arquivos de logo indicados em vez de redesenhar a marca.
 
-Gather this context (ask if not provided):
+Reúna este contexto (pergunte se não foi informado):
 
-### 1. Image Goal
-- What type of image? (Blog hero, social graphic, product mockup, banner, brand asset, OG image)
-- What platform or placement? (Website, social, directory listing, app store, email)
-- What dimensions do you need?
+### 1. Objetivo da imagem
+- Que tipo de imagem? (hero de blog, gráfico social, mockup de produto, banner, ativo de marca, imagem OG)
+- Qual plataforma ou posicionamento? (site, redes sociais, listagem em diretório, app store, e-mail)
+- De quais dimensões você precisa?
 
-### 2. Production Approach
-- Do you have existing brand assets? (Logo, colors, fonts, style guide)
-- Do you need photorealistic or illustrative style?
-- Is this a one-off or a template for repeated use?
+### 2. Abordagem de produção
+- Você já tem ativos de marca? (logo, cores, fontes, guia de estilo)
+- Precisa de estilo fotorrealista ou ilustrativo?
+- É algo pontual ou um template para uso repetido?
 
-### 3. Technical Context
-- Do you have API keys for any image tools? (Gemini, Replicate/Flux, Ideogram)
-- Budget constraints? (Some tools charge per image)
-- Do you need the image optimized for web performance?
-
----
-
-## Choosing Your Approach
-
-Pick the right tool for the job:
-
-| Approach | Fits | Tools | When to Use |
-|----------|----------|-------|-------------|
-| **AI Generation** | Original images from text prompts | Gemini/Nano Banana, Flux, Ideogram | Blog heroes, social graphics, lifestyle scenes |
-| **AI Editing** | Modify existing images | Gemini image, Flux, GPT Image | Background removal, style changes, variations |
-| **Design Tools** | Templated, brand-consistent assets | Canva, Figma | Profile banners, social templates, presentations |
-| **Screenshot + Overlay** | Product UI showcases | Browser screenshot + code overlay | Product mockups, feature announcements (first choice) |
-| **Code-Built Product UI** | Simplified product screens built in HTML/CSS or your real components, then screenshotted | Browser, Playwright, your component library | No usable screenshot yet, idealized demo data, OG images, UI that is still changing |
-| **Stock Photography** | Generic business/lifestyle scenes | Unsplash, Pexels | When speed matters more than uniqueness |
+### 3. Contexto técnico
+- Você tem chaves de API de alguma ferramenta de imagem? (Gemini, Replicate/Flux, Ideogram)
+- Há restrições de orçamento? (Algumas ferramentas cobram por imagem)
+- Você precisa da imagem otimizada para a performance web?
 
 ---
 
-## AI Image Generation
+## Escolhendo a Abordagem
 
-Generate original images from text prompts.
+Escolha a ferramenta certa para o trabalho:
 
-### Model Comparison
+| Abordagem | Serve para | Ferramentas | Quando usar |
+|-----------|------------|-------------|-------------|
+| **Geração por IA** | Imagens originais a partir de prompts de texto | Gemini/Nano Banana, Flux, Ideogram | Heros de blog, gráficos sociais, cenas de estilo de vida |
+| **Edição por IA** | Modificar imagens existentes | Gemini image, Flux, GPT Image | Remoção de fundo, mudanças de estilo, variações |
+| **Ferramentas de design** | Ativos em template, consistentes com a marca | Canva, Figma | Banners de perfil, templates sociais, apresentações |
+| **Screenshot + sobreposição** | Vitrines de UI do produto | Screenshot do navegador + sobreposição em código | Mockups de produto, anúncios de funcionalidades (primeira escolha) |
+| **UI de produto feita em código** | Telas simplificadas do produto construídas em HTML/CSS ou nos seus componentes reais e depois capturadas em screenshot | Navegador, Playwright, sua biblioteca de componentes | Ainda não há screenshot utilizável, dados de demonstração idealizados, imagens OG, UI que ainda está mudando |
+| **Banco de imagens (stock)** | Cenas genéricas de negócios/estilo de vida | Unsplash, Pexels | Quando a rapidez importa mais que a originalidade |
 
-Models, versions, and prices change every few months. This table names each family, what its vendor says it is for, and where to check. It was checked against the vendors' docs on 2026-11-19; follow the links before pinning a model ID or quoting a price.
+---
 
-| Model family | Stated strengths | API | Notes |
-|--------------|------------------|-----|-------|
-| **Gemini image** (Google, "Nano Banana") | Editing, up to 14 reference images in one request, text rendering | [Gemini API](https://ai.google.dev/gemini-api/docs/image-generation) | Several tiers, from a low-cost Lite model to Pro. `gemini-2.5-flash-image` is marked legacy. [Pricing](https://ai.google.dev/gemini-api/docs/pricing) |
-| **Flux** (Black Forest Labs) | Photorealism, generation and editing from up to ten reference images (FLUX 3 Image) | [BFL API](https://docs.bfl.ai/), Replicate, fal.ai | FLUX 3 is the current family; FLUX.2 is still supported. FLUX.2 [dev] has open weights for local, non-commercial use. [Pricing](https://docs.bfl.ai/quick_start/pricing) |
-| **Ideogram** | Text and typography in the image, up to 10 style reference images | [Ideogram API](https://developer.ideogram.ai/) | The 4.x models are current; 3.0 is still available. [Pricing](https://ideogram.ai/pricing/?pricing_tab=api) |
-| **GPT Image** (OpenAI) | General purpose, editing, the models behind image generation in ChatGPT | [OpenAI API](https://platform.openai.com/docs/guides/image-generation) | Older model IDs are on a shutdown schedule (see the note below). [Pricing](https://platform.openai.com/docs/pricing) |
-| **Midjourney** | Stylised, art-directed visuals | No official public API; Discord and web | Check the current version in [Midjourney's docs](https://docs.midjourney.com/) |
-| **Recraft** | Vector (SVG) output, illustration, brand styles | [Recraft API](https://www.recraft.ai/docs) | V4.1 is the default; V3 keeps curated styles, exact text placement, and every editing operation. Prepaid API units |
-| **Stable Diffusion 3.5** (Stability AI) | Self-hosting, fine-tuning | API, and open weights | Free under Stability's Community License below $1M in annual revenue. SDXL is a legacy model |
+## Geração de Imagens por IA
 
-**Note on OpenAI model IDs:** DALL-E 2 and 3 were shut down in May 2026 and `gpt-image-1` in October 2026. `gpt-image-1-mini`, `gpt-image-1.5`, and `chatgpt-image-latest` shut down on 1 Dec 2026, and `gpt-image-2` on 10 Feb 2027. OpenAI points new integrations to `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`. Check the [deprecations page](https://platform.openai.com/docs/deprecations) before pinning an ID.
+Gere imagens originais a partir de prompts de texto.
 
-### When to Use Which
+### Comparação de modelos
 
-These are options to compare, not rankings. Run the same brief through two or three and judge the output.
+Modelos, versões e preços mudam a cada poucos meses. Esta tabela nomeia cada família, para que o fornecedor diz que ela serve e onde conferir. Foi checada na documentação dos fornecedores em 2026-11-19; siga os links antes de fixar um ID de modelo ou citar um preço.
+
+| Família de modelos | Pontos fortes declarados | API | Observações |
+|--------------------|--------------------------|-----|-------------|
+| **Gemini image** (Google, "Nano Banana") | Edição, até 14 imagens de referência em uma única requisição, renderização de texto | [Gemini API](https://ai.google.dev/gemini-api/docs/image-generation) | Vários níveis, de um modelo Lite de baixo custo ao Pro. O `gemini-2.5-flash-image` está marcado como legado. [Preços](https://ai.google.dev/gemini-api/docs/pricing) |
+| **Flux** (Black Forest Labs) | Fotorrealismo, geração e edição a partir de até dez imagens de referência (FLUX 3 Image) | [BFL API](https://docs.bfl.ai/), Replicate, fal.ai | O FLUX 3 é a família atual; o FLUX.2 continua com suporte. O FLUX.2 [dev] tem pesos abertos para uso local e não comercial. [Preços](https://docs.bfl.ai/quick_start/pricing) |
+| **Ideogram** | Texto e tipografia na imagem, até 10 imagens de referência de estilo | [Ideogram API](https://developer.ideogram.ai/) | Os modelos 4.x são os atuais; o 3.0 ainda está disponível. [Preços](https://ideogram.ai/pricing/?pricing_tab=api) |
+| **GPT Image** (OpenAI) | Uso geral, edição, os modelos por trás da geração de imagens no ChatGPT | [OpenAI API](https://platform.openai.com/docs/guides/image-generation) | Os IDs de modelo mais antigos têm cronograma de desativação (veja a nota abaixo). [Preços](https://platform.openai.com/docs/pricing) |
+| **Midjourney** | Visuais estilizados, com direção de arte | Sem API pública oficial; Discord e web | Confira a versão atual na [documentação do Midjourney](https://docs.midjourney.com/) |
+| **Recraft** | Saída vetorial (SVG), ilustração, estilos de marca | [Recraft API](https://www.recraft.ai/docs) | O V4.1 é o padrão; o V3 mantém estilos selecionados, posicionamento exato de texto e todas as operações de edição. Unidades de API pré-pagas |
+| **Stable Diffusion 3.5** (Stability AI) | Auto-hospedagem, fine-tuning | API e pesos abertos | Gratuito sob a Community License da Stability abaixo de US$ 1 milhão de receita anual. O SDXL é um modelo legado |
+
+**Nota sobre IDs de modelo da OpenAI:** o DALL-E 2 e o 3 foram desativados em maio de 2026 e o `gpt-image-1` em outubro de 2026. O `gpt-image-1-mini`, o `gpt-image-1.5` e o `chatgpt-image-latest` serão desativados em 1º de dez de 2026, e o `gpt-image-2` em 10 de fev de 2027. A OpenAI direciona as novas integrações para o `gpt-image-2.6-sunburst` ou o `gpt-image-2.6-flare`. Confira a [página de descontinuações](https://platform.openai.com/docs/deprecations) antes de fixar um ID.
+
+### Quando usar qual
+
+São opções para comparar, não rankings. Rode o mesmo briefing em dois ou três e julgue o resultado.
 
 ```
-Need text/headlines in the image?
-├── Yes → options include Ideogram, Gemini image, GPT Image, Recraft
-└── No ↓
+Precisa de texto/headlines na imagem?
+├── Sim → as opções incluem Ideogram, Gemini image, GPT Image, Recraft
+└── Não ↓
 
-Making Chinese social formats (multi-page Xiaohongshu/RedNote posts, WeChat article covers)?
-├── Yes → options include Canva (Chinese templates), generate-then-overlay, CardCrafter (Chinese platform formats, API/MCP); check Chinese glyphs by eye, since FLUX and Ideogram failed CJK text in third-party tests. For platform rules and search, see the social skill's chinese-platforms reference
-└── No ↓
+Está criando formatos sociais chineses (posts de várias páginas do Xiaohongshu/RedNote, capas de artigos do WeChat)?
+├── Sim → as opções incluem Canva (templates em chinês), gerar e depois sobrepor, CardCrafter (formatos de plataformas chinesas, API/MCP); confira os glifos chineses a olho, pois o FLUX e o Ideogram falharam com texto CJK em testes de terceiros. Para regras de plataforma e busca, veja a referência chinese-platforms da skill social
+└── Não ↓
 
-Need product/brand consistency across many images?
-├── Yes → options include Flux and Gemini image (multi-reference), Recraft (brand styles)
-└── No ↓
+Precisa de consistência de produto/marca em muitas imagens?
+├── Sim → as opções incluem Flux e Gemini image (multirreferência), Recraft (estilos de marca)
+└── Não ↓
 
-Need to edit an existing image (in-place)?
-├── Yes → options include Gemini image, Flux, GPT Image
-└── No ↓
+Precisa editar uma imagem existente (no próprio arquivo)?
+├── Sim → as opções incluem Gemini image, Flux, GPT Image
+└── Não ↓
 
-Need vector / illustrative brand assets?
-├── Yes → options include Recraft (SVG output), Midjourney (stylised raster)
-└── No ↓
+Precisa de ativos de marca vetoriais / ilustrativos?
+├── Sim → as opções incluem Recraft (saída SVG), Midjourney (raster estilizado)
+└── Não ↓
 
-Need art-directed, high-polish visuals?
-├── Yes → options include Flux, Midjourney
-└── No ↓
+Precisa de visuais com direção de arte e alto acabamento?
+├── Sim → as opções incluem Flux, Midjourney
+└── Não ↓
 
-Need volume at low cost?
-└── options include Flux's Klein tier, Gemini's Lite image model, Stable Diffusion (self-hosted)
+Precisa de volume a baixo custo?
+└── as opções incluem o nível Klein do Flux, o modelo de imagem Lite do Gemini, Stable Diffusion (auto-hospedado)
 ```
 
-### Prompting Basics
+### Noções básicas de prompt
 
-A strong image prompt follows: **Subject + Setting + Style + Lighting + Composition + Technical**
+Um bom prompt de imagem segue: **Assunto + Cenário + Estilo + Iluminação + Composição + Técnica**
 
 ```
 A laptop on a minimal white desk showing a dashboard UI,
@@ -114,197 +114,197 @@ soft directional lighting from the left, shallow depth of field,
 clean commercial photography style, 16:9 aspect ratio, 4K
 ```
 
-**Common mistakes:**
-- Too vague ("a business image") — add specific details
-- Forgetting aspect ratio — always specify dimensions
-- Requesting complex text — use overlays instead for anything beyond short headlines
-- No style direction — "photorealistic," "flat illustration," "3D render"
+**Erros comuns:**
+- Vago demais ("uma imagem de negócios") — acrescente detalhes específicos
+- Esquecer a proporção — sempre especifique as dimensões
+- Pedir texto complexo — use sobreposições para qualquer coisa além de headlines curtas
+- Sem direção de estilo — "photorealistic", "flat illustration", "3D render"
 
-For detailed prompting guides per model, see [references/ai-image-prompting.md](references/ai-image-prompting.md).
+Para guias de prompt detalhados por modelo, veja [references/ai-image-prompting.md](references/ai-image-prompting.md).
 
 ---
 
-## Design Tools
+## Ferramentas de Design
 
-For templated, brand-consistent work where AI generation is overkill or too unpredictable.
+Para trabalhos em template, consistentes com a marca, em que a geração por IA seria exagero ou imprevisível demais.
 
 ### Canva
 
-Fits non-designers who need polished output fast.
+Serve a quem não é designer e precisa de um resultado polido rápido.
 
-- **Strengths:** Massive template library, brand kit, Magic Resize (one design → all sizes), team collaboration
-- **Fits:** Social graphics, presentations, email headers, simple banners
-- **Limitations:** Less control than Figma, templates can look generic
-- **Agent-friendliness:** Has an API but limited — better as a human-in-the-loop tool
+- **Pontos fortes:** enorme biblioteca de templates, brand kit, Magic Resize (um design → todos os tamanhos), colaboração em equipe
+- **Serve para:** gráficos sociais, apresentações, cabeçalhos de e-mail, banners simples
+- **Limitações:** menos controle que o Figma, os templates podem parecer genéricos
+- **Adequação a agentes:** tem API, mas limitada — melhor como ferramenta com humano no circuito
 
 ### Figma
 
-Fits teams with design systems or pixel-perfect needs.
+Serve a times com design systems ou necessidade de precisão de pixel.
 
-- **Strengths:** Design system components, auto layout, developer handoff, plugins
-- **Fits:** OG images via templates, design system assets, complex layouts
-- **Limitations:** Steeper learning curve, requires design skill
-- **Agent-friendliness:** Has an API and MCP server for reading designs
+- **Pontos fortes:** componentes de design system, auto layout, handoff para desenvolvedores, plugins
+- **Serve para:** imagens OG via templates, ativos de design system, layouts complexos
+- **Limitações:** curva de aprendizado mais íngreme, exige habilidade de design
+- **Adequação a agentes:** tem API e servidor MCP para ler designs
 
-### When to Use Design Tools vs. AI Generation
+### Quando usar ferramentas de design vs. geração por IA
 
-| Scenario | Design Tool | AI Generation |
-|----------|:-:|:-:|
-| Exact brand guidelines must be followed | Yes | Maybe (with strong ref images) |
-| Need 20 size variants of one design | Yes (Canva Magic Resize) | No |
-| Unique hero image for a blog post | No | Yes |
-| Recurring social media template | Yes | No |
-| Product mockup with real UI | No (use screenshots, or code-built UI) | No (hallucinated UI) |
-| Abstract/creative visual | No | Yes |
+| Cenário | Ferramenta de design | Geração por IA |
+|---------|:-:|:-:|
+| É preciso seguir à risca as diretrizes da marca | Sim | Talvez (com boas imagens de referência) |
+| Precisa de 20 variações de tamanho de um mesmo design | Sim (Canva Magic Resize) | Não |
+| Imagem hero exclusiva para um post de blog | Não | Sim |
+| Template recorrente de redes sociais | Sim | Não |
+| Mockup de produto com UI real | Não (use screenshots ou UI feita em código) | Não (UI alucinada) |
+| Visual abstrato/criativo | Não | Sim |
 
 ---
 
-## Marketing Image Workflows
+## Fluxos de Trabalho de Imagens de Marketing
 
-### Blog & Article Hero Images
+### Imagens hero de blog e artigos
 
-The image at the top of every post. Sets tone, improves shareability, required for OG/social previews.
+A imagem no topo de cada post. Define o tom, melhora a capacidade de compartilhamento e é necessária para as prévias de OG/social.
 
-1. **Define the concept** — what visual metaphor represents the topic?
-2. **Generate with AI** — use Flux or Gemini for photorealistic, Ideogram if text needed
-3. **Specify 1200x630** (works for both hero and OG image) or **1920x1080** for full-width
-4. **Optimize** — compress to <200KB, serve as WebP with JPEG fallback
+1. **Defina o conceito** — que metáfora visual representa o tema?
+2. **Gere com IA** — use Flux ou Gemini para fotorrealismo, Ideogram se precisar de texto
+3. **Especifique 1200x630** (serve tanto para o hero quanto para a imagem OG) ou **1920x1080** para largura total
+4. **Otimize** — comprima para <200KB, sirva em WebP com fallback em JPEG
 
-**Prompt pattern:**
+**Padrão de prompt:**
 ```
 [Visual metaphor for topic], clean modern style,
 bright natural lighting, shallow depth of field,
 professional blog header aesthetic, 1200x630
 ```
 
-### Social Media Graphics
+### Gráficos para redes sociais
 
-Platform-specific images for organic posts.
+Imagens específicas de cada plataforma para posts orgânicos.
 
-| Platform | Primary Size | Aspect Ratio | Notes |
-|----------|-------------|:---:|-------|
-| Twitter/X | 1200x675 | 16:9 | Large image card |
-| LinkedIn | 1200x627 | 1.91:1 | Feed image |
-| Instagram Feed | 1080x1080 | 1:1 | Square; 1080x1350 (4:5) also strong |
-| Instagram Stories | 1080x1920 | 9:16 | Full screen vertical |
-| Facebook | 1200x630 | 1.91:1 | Link share image |
+| Plataforma | Tamanho principal | Proporção | Observações |
+|------------|-------------------|:---:|-------------|
+| Twitter/X | 1200x675 | 16:9 | Card de imagem grande |
+| LinkedIn | 1200x627 | 1,91:1 | Imagem de feed |
+| Instagram Feed | 1080x1080 | 1:1 | Quadrado; 1080x1350 (4:5) também é forte |
+| Instagram Stories | 1080x1920 | 9:16 | Vertical em tela cheia |
+| Facebook | 1200x630 | 1,91:1 | Imagem de compartilhamento de link |
 
-**Workflow:**
-1. Create the hero concept at highest resolution needed
-2. Use Canva Magic Resize or manual crop for platform variants
-3. Add text overlays programmatically (Ideogram or post-processing) if needed
-4. Export at platform-specific dimensions
+**Fluxo:**
+1. Crie o conceito hero na maior resolução necessária
+2. Use o Canva Magic Resize ou um recorte manual para as variações por plataforma
+3. Adicione sobreposições de texto de forma programática (Ideogram ou pós-processamento), se necessário
+4. Exporte nas dimensões específicas de cada plataforma
 
-### Product Mockups & Screenshots
+### Mockups de produto e screenshots
 
-Showcase your product UI in context. AI models hallucinate UI — don't use them for this. Real screenshots come first; code-built UI is the alternative.
+Mostre a UI do seu produto em contexto. Modelos de IA alucinam UI — não os use para isso. Os screenshots reais vêm primeiro; a UI feita em código é a alternativa.
 
-1. **Capture real screenshots** of your product at 2x resolution
-2. **Frame in device mockups** — use browser frame, laptop, or phone templates
-3. **Add context** — callout arrows, feature labels, before/after comparisons
-4. **Annotate with code** — Hyperframes or HTML/CSS for programmatic overlays
+1. **Capture screenshots reais** do seu produto em resolução 2x
+2. **Coloque em molduras de dispositivo** — use templates de moldura de navegador, laptop ou celular
+3. **Acrescente contexto** — setas de destaque, rótulos de funcionalidades, comparações de antes/depois
+4. **Anote com código** — Hyperframes ou HTML/CSS para sobreposições programáticas
 
-**Tools:** Browser DevTools (screenshot), Shottr (Mac), CleanShot X, or `screencapture` CLI.
+**Ferramentas:** DevTools do navegador (screenshot), Shottr (Mac), CleanShot X ou a CLI `screencapture`.
 
-**When a real screenshot won't work, build the UI in code.** If the feature isn't shipped, the real data is private or messy, or you need idealized demo data, build a simplified product screen in HTML/CSS (or render your real components with demo data) and screenshot it at 2x with a headless browser.
+**Quando um screenshot real não servir, construa a UI em código.** Se a funcionalidade ainda não foi lançada, os dados reais são privados ou bagunçados, ou você precisa de dados de demonstração idealizados, construa uma tela simplificada do produto em HTML/CSS (ou renderize os seus componentes reais com dados de demonstração) e tire um screenshot em 2x com um navegador headless.
 
-- **Restraint:** 3–7 real text strings that tell the story; gray placeholder bars for everything else. Crop to the part of the screen where the story happens.
-- **Poster-frame test:** the still must tell the story on its own, with no caption.
-- **Avoid five failures:** too much detail, a wireframe look, a boxed-in frame, flat lighting with no depth, and bland copy.
-- **Stay honest:** it's a marketing illustration of the product, not a claim it looks exactly like this. Use your real colors, type, and components, and don't show features you don't have.
+- **Contenção:** de 3 a 7 textos reais que contem a história; barras cinzas de preenchimento para todo o resto. Recorte na parte da tela onde a história acontece.
+- **Teste do quadro de pôster:** a imagem estática precisa contar a história sozinha, sem legenda.
+- **Evite cinco falhas:** detalhe demais, aparência de wireframe, moldura "encaixotada", iluminação chapada sem profundidade e copy sem graça.
+- **Seja honesto:** é uma ilustração de marketing do produto, não uma afirmação de que ele tem exatamente essa aparência. Use as suas cores, tipografia e componentes reais e não mostre funcionalidades que você não tem.
 
-The video equivalent is [code-rendered product films](../video/references/code-rendered-product-films.md). For a ready-made kit, [Stageshow](https://github.com/benjitaylor/skills/tree/main/stageshow) is an optional third-party install.
+O equivalente em vídeo são os [filmes de produto renderizados em código](../video/references/code-rendered-product-films.md). Para um kit pronto, o [Stageshow](https://github.com/benjitaylor/skills/tree/main/stageshow) é uma instalação opcional de terceiros.
 
-### Profile & Listing Banners
+### Banners de perfil e de listagem
 
-Banners for profiles, directory listings, and marketplace pages. Often the first visual impression.
+Banners para perfis, listagens em diretórios e páginas de marketplaces. Muitas vezes a primeira impressão visual.
 
-| Platform | Size | Notes |
-|----------|------|-------|
-| LinkedIn personal cover | 1584x396 | 4:1, safe zone center |
-| LinkedIn company cover | 1128x191 | 5.9:1; LinkedIn recommends up to 4200x700 |
-| Twitter/X header | 1500x500 | 3:1, partially obscured by avatar |
-| Product Hunt gallery | 1270x760 | 5:3, up to 6 images |
-| G2 profile | 1280x720 | 16:9, product screenshots preferred |
-| GitHub social preview | 1280x640 | 2:1, shows in link cards |
-| App Store screenshots | Varies by device | See aso skill for full specs |
-| Google Play feature graphic | 1024x500 | ~2:1, required for store listing |
+| Plataforma | Tamanho | Observações |
+|------------|---------|-------------|
+| Capa pessoal do LinkedIn | 1584x396 | 4:1, zona segura no centro |
+| Capa de empresa do LinkedIn | 1128x191 | 5,9:1; o LinkedIn recomenda até 4200x700 |
+| Cabeçalho do Twitter/X | 1500x500 | 3:1, parcialmente coberto pelo avatar |
+| Galeria do Product Hunt | 1270x760 | 5:3, até 6 imagens |
+| Perfil no G2 | 1280x720 | 16:9, screenshots do produto são preferidos |
+| Prévia social do GitHub | 1280x640 | 2:1, aparece nos cards de link |
+| Screenshots da App Store | Varia por dispositivo | Veja a skill aso para as especificações completas |
+| Gráfico de destaque do Google Play | 1024x500 | ~2:1, obrigatório para a listagem na loja |
 
-**Best practices:**
-- **Keep text minimal** — banners are seen at small sizes on mobile
-- **Center critical content** — edges get cropped differently per device
-- **Show the product** — real UI screenshots outperform abstract graphics on directory listings
-- **Match your brand** — use consistent colors, fonts, logo placement
-- **Update seasonally** — stale banners signal an inactive product
+**Boas práticas:**
+- **Mantenha o texto mínimo** — os banners são vistos em tamanhos pequenos no mobile
+- **Centralize o conteúdo crítico** — as bordas são cortadas de forma diferente em cada dispositivo
+- **Mostre o produto** — screenshots reais de UI superam gráficos abstratos em listagens de diretórios
+- **Combine com a sua marca** — use cores, fontes e posicionamento de logo consistentes
+- **Atualize por temporada** — banners desatualizados sinalizam um produto inativo
 
-**Workflow:**
-1. Pick the platform(s) and note exact dimensions
-2. For directories (Product Hunt, G2): use real product screenshots with light annotation
-3. For profiles (LinkedIn, Twitter): use brand colors + tagline + optional product shot
-4. Generate with Canva/Figma templates or Ideogram (if text-heavy)
-5. Test at actual display size — zoom out to check readability
+**Fluxo:**
+1. Escolha a(s) plataforma(s) e anote as dimensões exatas
+2. Para diretórios (Product Hunt, G2): use screenshots reais do produto com anotações leves
+3. Para perfis (LinkedIn, Twitter): use as cores da marca + slogan + um print opcional do produto
+4. Gere com templates do Canva/Figma ou com o Ideogram (se tiver muito texto)
+5. Teste no tamanho real de exibição — afaste o zoom para checar a legibilidade
 
-### Brand Assets
+### Ativos de marca
 
-Logos, icons, and illustrations. AI generation has limits here.
+Logos, ícones e ilustrações. A geração por IA tem limites aqui.
 
-| Asset | AI Generation | Design Tool | Notes |
-|-------|:-:|:-:|-------|
-| Logo | Poor — inconsistent, not vector | Yes (Figma) | Always design or commission logos |
-| App icon | Decent starting point | Yes (Figma) | Generate concepts, refine manually |
-| Illustrations | Good for style exploration | Depends | AI for concepts, finalize in design tool |
-| Favicons | No | Yes | Derive from logo |
-| Social icons | No | Yes | Use platform-provided assets |
+| Ativo | Geração por IA | Ferramenta de design | Observações |
+|-------|:-:|:-:|-------------|
+| Logo | Ruim — inconsistente, não vetorial | Sim (Figma) | Sempre desenhe ou encomende os logos |
+| Ícone de app | Ponto de partida razoável | Sim (Figma) | Gere conceitos, refine manualmente |
+| Ilustrações | Boa para explorar estilos | Depende | IA para conceitos, finalize na ferramenta de design |
+| Favicons | Não | Sim | Derive do logo |
+| Ícones sociais | Não | Sim | Use os ativos fornecidos pela plataforma |
 
 ---
 
-## Image Optimization
+## Otimização de Imagens
 
-Every image on your site affects page speed, which affects SEO and conversions.
+Toda imagem do seu site afeta a velocidade da página, o que afeta o SEO e as conversões.
 
-### Format Guide
+### Guia de formatos
 
-| Format | Best For | Compression | Browser Support |
-|--------|----------|-------------|:---:|
-| **WebP** | Photos, graphics — default choice | Lossy + lossless | ~96% |
-| **AVIF** | Highest compression, newest | Better than WebP | ~94% |
-| **JPEG** | Fallback for older browsers | Lossy only | Universal |
-| **PNG** | Transparency, screenshots | Lossless | Universal |
-| **SVG** | Logos, icons, illustrations | Vector (scales) | Universal |
+| Formato | Ideal para | Compressão | Suporte de navegadores |
+|---------|------------|------------|:---:|
+| **WebP** | Fotos, gráficos — escolha padrão | Com e sem perdas | ~96% |
+| **AVIF** | Maior compressão, mais novo | Melhor que o WebP | ~94% |
+| **JPEG** | Fallback para navegadores antigos | Somente com perdas | Universal |
+| **PNG** | Transparência, screenshots | Sem perdas | Universal |
+| **SVG** | Logos, ícones, ilustrações | Vetorial (escala) | Universal |
 
-### Optimization Checklist
+### Checklist de otimização
 
-- [ ] **Serve WebP** with JPEG/PNG fallback (`<picture>` element or CDN auto-format)
-- [ ] **Resize to display size** — don't serve 4000px images in 800px containers
-- [ ] **Compress** — target quality 75-85% for photos, near-lossless for screenshots
-- [ ] **Lazy load** below-the-fold images (`loading="lazy"`)
-- [ ] **Set explicit dimensions** — `width` and `height` attributes prevent layout shift (CLS)
-- [ ] **Use a CDN** with auto-optimization (Cloudflare, Vercel, Imgix, Cloudinary)
-- [ ] **Add alt text** — descriptive, keyword-relevant, not stuffed
+- [ ] **Sirva WebP** com fallback em JPEG/PNG (elemento `<picture>` ou formato automático via CDN)
+- [ ] **Redimensione para o tamanho de exibição** — não sirva imagens de 4000px em contêineres de 800px
+- [ ] **Comprima** — mire qualidade de 75-85% para fotos, quase sem perdas para screenshots
+- [ ] **Carregue sob demanda (lazy load)** as imagens abaixo da dobra (`loading="lazy"`)
+- [ ] **Defina dimensões explícitas** — os atributos `width` e `height` evitam deslocamento de layout (CLS)
+- [ ] **Use um CDN** com otimização automática (Cloudflare, Vercel, Imgix, Cloudinary)
+- [ ] **Adicione texto alternativo (alt)** — descritivo, relevante para palavras-chave, sem exageros
 
-### Quick Optimization Commands
+### Comandos rápidos de otimização
 
 ```bash
-# Convert to WebP (using cwebp)
+# Converter para WebP (usando cwebp)
 cwebp -q 80 input.png -o output.webp
 
-# Batch convert with ImageMagick
+# Conversão em lote com ImageMagick
 mogrify -format webp -quality 80 *.png
 
-# Optimize JPEG (using jpegoptim)
+# Otimizar JPEG (usando jpegoptim)
 jpegoptim --max=80 --strip-all *.jpg
 
-# Check image sizes on a page
+# Verificar os tamanhos das imagens em uma página
 curl -s https://yoursite.com | grep -oP 'src="[^"]+\.(jpg|png|webp)"' | head -20
 ```
 
 ---
 
-## OG & Social Preview Images
+## Imagens OG e de Prévia Social
 
-The image that appears when your URL is shared on social media, Slack, Discord, etc.
+A imagem que aparece quando a sua URL é compartilhada em redes sociais, Slack, Discord etc.
 
-### Required Meta Tags
+### Meta tags obrigatórias
 
 ```html
 <meta property="og:image" content="https://yoursite.com/og/page-name.jpg" />
@@ -314,54 +314,54 @@ The image that appears when your URL is shared on social media, Slack, Discord, 
 <meta name="twitter:image" content="https://yoursite.com/og/page-name.jpg" />
 ```
 
-### Dynamic OG Images
+### Imagens OG dinâmicas
 
-Generate OG images programmatically for pages with dynamic content (blog posts, user profiles):
+Gere imagens OG de forma programática para páginas com conteúdo dinâmico (posts de blog, perfis de usuários):
 
-- **Vercel OG** (`@vercel/og`) — generates images at the edge using JSX
-- **Satori** — converts HTML/CSS to SVG (powers Vercel OG)
-- **Cloudinary** — URL-based text overlay on template images
+- **Vercel OG** (`@vercel/og`) — gera imagens na edge usando JSX
+- **Satori** — converte HTML/CSS em SVG (alimenta o Vercel OG)
+- **Cloudinary** — sobreposição de texto via URL em imagens de template
 
-**Best for programmatic SEO:** Generate unique OG images per page using templates + dynamic data.
-
----
-
-## Common Mistakes
-
-1. **Using AI for product UI screenshots** — models hallucinate interfaces; capture real screenshots, or build the UI in code and screenshot it
-2. **Skipping image optimization** — unoptimized images are a common cause of slow pages, and the hero image is often the LCP element
-3. **No OG image** — shared links look broken without a preview image
-4. **Wrong aspect ratio** — always check platform specs before generating
-5. **Text-heavy images without Ideogram** — most AI models butcher text; use Ideogram or add text in post
-6. **Generating without style direction** — "photorealistic," "flat illustration," "3D render" drastically changes output
-7. **Inconsistent brand visuals** — use Flux multi-reference or design templates for consistency
-8. **Huge images on landing pages** — compress, resize, lazy load
+**Ideal para SEO programático:** gere imagens OG únicas por página usando templates + dados dinâmicos.
 
 ---
 
-## Task-Specific Questions
+## Erros Comuns
 
-1. What type of image do you need? (Blog hero, social graphic, mockup, banner, brand asset)
-2. What platform or placement? (This determines dimensions)
-3. Do you have brand assets to match? (Colors, fonts, logo, style guide)
-4. Is this a one-off or a repeatable template?
-5. Do you have API keys for any image generation tools?
-6. Does this need to be optimized for web performance?
+1. **Usar IA para screenshots de UI do produto** — os modelos alucinam interfaces; capture screenshots reais ou construa a UI em código e tire um screenshot
+2. **Pular a otimização de imagens** — imagens não otimizadas são uma causa comum de páginas lentas, e a imagem hero costuma ser o elemento LCP
+3. **Sem imagem OG** — links compartilhados parecem quebrados sem uma imagem de prévia
+4. **Proporção errada** — sempre confira as especificações da plataforma antes de gerar
+5. **Imagens com muito texto sem Ideogram** — a maioria dos modelos de IA destrói o texto; use o Ideogram ou adicione o texto no pós-processamento
+6. **Gerar sem direção de estilo** — "photorealistic", "flat illustration", "3D render" mudam drasticamente o resultado
+7. **Visuais de marca inconsistentes** — use a multirreferência do Flux ou templates de design para ter consistência
+8. **Imagens enormes em landing pages** — comprima, redimensione, faça lazy load
 
 ---
 
-## Related Skills
+## Perguntas Específicas da Tarefa
 
-- **ad-creative**: For paid ad image creative, platform-specific ad specs, and scaled ad production
-- **video**: For AI video production and programmatic video
-- **social**: For what to post and content strategy
-- **cro**: For image placement and conversion optimization on landing pages
-- **seo-audit**: For image SEO (alt text, file names, lazy loading)
-- **aso**: For app store screenshot specs and optimization
-- **directory-submissions**: For Product Hunt gallery images and directory listing visuals
+1. De que tipo de imagem você precisa? (hero de blog, gráfico social, mockup, banner, ativo de marca)
+2. Qual plataforma ou posicionamento? (isso determina as dimensões)
+3. Você tem ativos de marca para combinar? (cores, fontes, logo, guia de estilo)
+4. É algo pontual ou um template repetível?
+5. Você tem chaves de API de alguma ferramenta de geração de imagens?
+6. Isso precisa ser otimizado para a performance web?
 
-**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
+---
 
-- **collateral-design**: For OG images, thumbnails, and social graphics built from the brand's visual system
-- **art-direction**: For defining the photo, illustration, and icon style before generating images
-- **logo-design**: For designing or critiquing a logo
+## Skills Relacionadas
+
+- **ad-creative**: para criativos de imagem de anúncios pagos, especificações de anúncios por plataforma e produção de anúncios em escala
+- **video**: para produção de vídeo com IA e vídeo programático
+- **social**: para o que postar e estratégia de conteúdo
+- **cro**: para posicionamento de imagens e otimização de conversão em landing pages
+- **seo-audit**: para SEO de imagens (texto alternativo, nomes de arquivo, lazy loading)
+- **aso**: para especificações e otimização de screenshots de app stores
+- **directory-submissions**: para imagens de galeria do Product Hunt e visuais de listagens em diretórios
+
+**Se a biblioteca [designskills](https://github.com/zstvns/design-skills) estiver instalada**, passe o trabalho visual para ela:
+
+- **collateral-design**: para imagens OG, thumbnails e gráficos sociais construídos a partir do sistema visual da marca
+- **art-direction**: para definir o estilo de foto, ilustração e ícones antes de gerar imagens
+- **logo-design**: para desenhar ou criticar um logo

@@ -1,355 +1,355 @@
-# Demo Script Templates
+# Templates de script de demo
 
-Scene-by-scene templates for different call types, with timing, talk tracks, and interaction guidance.
+Templates cena a cena para diferentes tipos de call, com tempo, talk tracks e orientação de interação.
 
-## Discovery Call Script
+## Script da call de discovery
 
-**Duration:** 30 minutes
-**Goal:** Qualify the opportunity, understand pain, map the buying process.
+**Duração:** 30 minutos
+**Objetivo:** qualificar a oportunidade, entender a dor, mapear o processo de compra.
 
-### Scene 1: Opening (3 min)
-
-**Talk track:**
-> "Thanks for taking the time, [Name]. I've done some research on [Company] but I'd love to hear from you directly. My goal for today is to understand what you're working on and see if there's a fit — and if there's not, I'll tell you that too. Sound good?"
-
-**What to establish:**
-- Set the agenda and time expectation
-- Position yourself as a peer, not a pitch person
-- Get permission to ask questions
-
----
-
-### Scene 2: Situation Questions (7 min)
-
-**Questions to ask:**
-- "Can you walk me through how your team handles [relevant process] today?"
-- "What tools are you currently using for this?"
-- "How many people are involved in this workflow?"
-- "How long has this been in place?"
-
-**What you're listening for:**
-- Current process and tools
-- Team size and structure
-- How established (and how entrenched) the current approach is
-
----
-
-### Scene 3: Pain Identification (10 min)
-
-**Questions to ask:**
-- "What's the biggest challenge with that process today?"
-- "When that breaks down, what happens?"
-- "How much time does your team spend on [specific task] per week?"
-- "What have you tried to fix this?"
-- "If you could wave a magic wand, what would change?"
-
-**What you're listening for:**
-- Specific, quantifiable pain points
-- Emotional frustration (not just logical problems)
-- Failed attempts to solve this (shows urgency)
-- The "magic wand" answer reveals their ideal state
-
-**Interaction tip:** Take notes visibly. Repeat back what you hear: "So if I understand correctly, the biggest issue is [X], which costs you about [Y] per month. Is that right?"
-
----
-
-### Scene 4: Impact & Priority (5 min)
-
-**Questions to ask:**
-- "Where does solving this sit on your priority list this quarter?"
-- "What happens if you don't solve this in the next 6 months?"
-- "Who else is affected by this problem?"
-- "Is there budget allocated for solving this?"
-
-**What you're listening for:**
-- Priority level (nice-to-have vs. must-solve)
-- Urgency and consequences of inaction
-- Organizational breadth of the problem
-- Budget signals
-
----
-
-### Scene 5: Buying Process (3 min)
-
-**Questions to ask:**
-- "If you decided this was the right solution, what does the evaluation process look like?"
-- "Who else would be involved in the decision?"
-- "Have you evaluated solutions for this before?"
-- "What's your timeline for making a decision?"
-
-**What you're listening for:**
-- Decision-making process and stakeholders
-- Past evaluation experience (and why they didn't buy)
-- Timeline for decision
-
----
-
-### Scene 6: Close (2 min)
+### Cena 1: Abertura (3 min)
 
 **Talk track:**
-> "Based on what you've shared, I think there's a strong fit — specifically around [pain point 1] and [pain point 2]. What I'd suggest as a next step is a 30-minute demo where I can show you exactly how we'd address those. I'll customize it to your workflow. Does [specific date/time] work?"
+> "Obrigado por separar esse tempo, [Nome]. Pesquisei um pouco sobre a [Empresa], mas queria ouvir de você diretamente. Meu objetivo hoje é entender no que vocês estão trabalhando e ver se existe fit. E, se não existir, eu também te digo. Pode ser?"
 
-**What to do:**
-- Summarize the 2-3 key pain points
-- Propose a specific next step with a date
-- Send a calendar invite before you hang up
+**O que estabelecer:**
+- Definir a agenda e a expectativa de tempo
+- Posicionar-se como par, não como um vendedor empurrando pitch
+- Obter permissão para fazer perguntas
 
 ---
 
-## First Demo Script
+### Cena 2: Perguntas de situação (7 min)
 
-**Duration:** 30-45 minutes
-**Goal:** Show how your product solves their specific pain. Advance to evaluation/pilot.
+**Perguntas a fazer:**
+- "Pode me explicar como seu time lida hoje com [processo relevante]?"
+- "Que ferramentas vocês usam atualmente para isso?"
+- "Quantas pessoas estão envolvidas nesse fluxo?"
+- "Há quanto tempo isso está em vigor?"
 
-### Scene 1: Opening & Recap (5 min)
+**O que você está ouvindo:**
+- Processo e ferramentas atuais
+- Tamanho e estrutura do time
+- Quão estabelecida (e quão enraizada) é a abordagem atual
+
+---
+
+### Cena 3: Identificação da dor (10 min)
+
+**Perguntas a fazer:**
+- "Qual é o maior desafio desse processo hoje?"
+- "Quando isso quebra, o que acontece?"
+- "Quanto tempo seu time gasta com [tarefa específica] por semana?"
+- "O que vocês já tentaram para resolver isso?"
+- "Se você pudesse acenar uma varinha mágica, o que mudaria?"
+
+**O que você está ouvindo:**
+- Dores específicas e quantificáveis
+- Frustração emocional (não só problemas lógicos)
+- Tentativas fracassadas de resolver (mostram urgência)
+- A resposta da "varinha mágica" revela o estado ideal deles
+
+**Dica de interação:** faça anotações de forma visível. Repita o que ouviu: "Então, se entendi direito, o maior problema é [X], que custa a vocês cerca de [Y] por mês. Está certo?"
+
+---
+
+### Cena 4: Impacto e prioridade (5 min)
+
+**Perguntas a fazer:**
+- "Onde resolver isso fica na sua lista de prioridades neste trimestre?"
+- "O que acontece se vocês não resolverem isso nos próximos 6 meses?"
+- "Quem mais é afetado por esse problema?"
+- "Existe orçamento reservado para resolver isso?"
+
+**O que você está ouvindo:**
+- Nível de prioridade (desejável vs. precisa ser resolvido)
+- Urgência e consequências da inação
+- Amplitude do problema na organização
+- Sinais de orçamento
+
+---
+
+### Cena 5: Processo de compra (3 min)
+
+**Perguntas a fazer:**
+- "Se vocês decidissem que esta é a solução certa, como seria o processo de avaliação?"
+- "Quem mais estaria envolvido na decisão?"
+- "Vocês já avaliaram soluções para isso antes?"
+- "Qual é o prazo para tomar uma decisão?"
+
+**O que você está ouvindo:**
+- Processo de decisão e stakeholders
+- Experiência de avaliações passadas (e por que não compraram)
+- Prazo da decisão
+
+---
+
+### Cena 6: Fechamento (2 min)
 
 **Talk track:**
-> "Last time we spoke, you mentioned [pain point 1], [pain point 2], and [goal]. I've put together a demo focused on those three areas. If I've missed anything, flag it and we'll adjust. Sound good?"
+> "Com base no que você compartilhou, acho que há um fit forte, especificamente em [dor 1] e [dor 2]. Sugiro como próximo passo uma demo de 30 minutos em que eu mostro exatamente como trataríamos isso. Vou personalizá-la para o fluxo de vocês. [Data/horário específico] funciona?"
 
-**What to do:**
-- Recap discovery findings to show you listened
-- Confirm priorities haven't changed
-- Set expectation for what they'll see
-
----
-
-### Scene 2: Workflow 1 — Primary Pain Point (10 min)
-
-**Structure:**
-1. Restate the pain: "You mentioned [specific problem]..."
-2. Show the solution: Walk through the workflow step by step
-3. Highlight the outcome: "This means [specific benefit]..."
-
-**Interaction point (at the 5-min mark):**
-> "How does this compare to how you're handling it today?"
-
-**What to avoid:**
-- Showing every feature of this section
-- Getting lost in settings or configuration
-- Talking for more than 3 minutes without asking a question
+**O que fazer:**
+- Resumir as 2 ou 3 dores principais
+- Propor um próximo passo específico com data
+- Enviar o convite de calendário antes de desligar
 
 ---
 
-### Scene 3: Workflow 2 — Secondary Pain Point (8 min)
+## Script da primeira demo
 
-**Structure:**
-Same as Workflow 1 — restate pain, show solution, highlight outcome.
+**Duração:** 30-45 minutos
+**Objetivo:** mostrar como seu produto resolve a dor específica deles. Avançar para avaliação/piloto.
 
-**Interaction point:**
-> "Is this the kind of visibility your team has been asking for?"
-
----
-
-### Scene 4: Workflow 3 — Differentiator (7 min)
-
-**Structure:**
-Show something they can't do today and can't get from competitors.
+### Cena 1: Abertura e recap (5 min)
 
 **Talk track:**
-> "This is where we're really different from [competitor/status quo]. [Explain the unique capability]. For example, [Customer] uses this to [specific outcome]."
+> "Na última vez que conversamos, você mencionou [dor 1], [dor 2] e [objetivo]. Montei uma demo focada nessas três áreas. Se eu deixei algo de fora, avise e a gente ajusta. Pode ser?"
 
-**Interaction point:**
-> "How would your team use this?"
+**O que fazer:**
+- Recapitular os achados do discovery para mostrar que você ouviu
+- Confirmar que as prioridades não mudaram
+- Definir a expectativa do que eles vão ver
 
 ---
 
-### Scene 5: Proof Point (3 min)
+### Cena 2: Fluxo 1, dor principal (10 min)
+
+**Estrutura:**
+1. Reafirme a dor: "Você mencionou [problema específico]..."
+2. Mostre a solução: percorra o fluxo passo a passo
+3. Destaque o resultado: "Isso significa [benefício específico]..."
+
+**Ponto de interação (aos 5 minutos):**
+> "Como isso se compara a como vocês lidam com isso hoje?"
+
+**O que evitar:**
+- Mostrar todas as funcionalidades desta seção
+- Se perder em configurações
+- Falar por mais de 3 minutos sem fazer uma pergunta
+
+---
+
+### Cena 3: Fluxo 2, dor secundária (8 min)
+
+**Estrutura:**
+Igual ao Fluxo 1: reafirme a dor, mostre a solução, destaque o resultado.
+
+**Ponto de interação:**
+> "Esse é o tipo de visibilidade que seu time vinha pedindo?"
+
+---
+
+### Cena 4: Fluxo 3, diferencial (7 min)
+
+**Estrutura:**
+Mostre algo que eles não conseguem fazer hoje e não conseguem com os concorrentes.
 
 **Talk track:**
-> "Let me share a quick example. [Customer similar to them] was in a similar situation — [brief challenge]. After implementing, they saw [specific metrics]. Their [role] said [quote]."
+> "Aqui é onde somos realmente diferentes de [concorrente/status quo]. [Explique a capacidade única]. Por exemplo, a [Cliente] usa isso para [resultado específico]."
 
-**What to do:**
-- Choose a case study that matches their industry, size, or use case
-- Keep it brief — this is reinforcement, not a presentation
+**Ponto de interação:**
+> "Como seu time usaria isso?"
 
 ---
 
-### Scene 6: Close (5 min)
+### Cena 5: Prova (3 min)
 
 **Talk track:**
-> "Based on what we've covered, here's what I'd recommend as next steps: [specific next step]. This typically takes [timeline]. Who else on your team should be involved? I can set up a [follow-up meeting type] for [date]."
+> "Deixa eu compartilhar um exemplo rápido. A [Cliente parecido com eles] estava em uma situação semelhante: [breve desafio]. Depois de implementar, viu [métricas específicas]. O/A [cargo] deles disse: [citação]."
 
-**What to do:**
-- Propose a specific next step (not "let me know")
-- Identify additional stakeholders to involve
-- Set a follow-up date before ending the call
-- Send recap email within 2 hours
+**O que fazer:**
+- Escolha um case que combine com o setor, o porte ou o caso de uso deles
+- Seja breve: isto é reforço, não uma apresentação
 
 ---
 
-## Technical Deep-Dive Script
-
-**Duration:** 45-60 minutes
-**Goal:** Satisfy technical evaluation criteria. Address architecture, security, and integration concerns.
-
-### Scene 1: Opening (3 min)
+### Cena 6: Fechamento (5 min)
 
 **Talk track:**
-> "I know your goal today is to understand the technical details — architecture, security, integrations, and how this fits your stack. I'll walk through each area and leave plenty of time for questions. What's your top priority for this session?"
+> "Com base no que vimos, recomendo como próximos passos: [próximo passo específico]. Isso costuma levar [prazo]. Quem mais do seu time deveria participar? Posso marcar uma [tipo de reunião de follow-up] para [data]."
 
-**Attendees:** Typically includes their technical evaluator (engineer, architect, IT lead) plus your SE or solutions engineer.
-
----
-
-### Scene 2: Architecture Overview (10 min)
-
-**Cover:**
-- High-level architecture diagram
-- Infrastructure and hosting (cloud provider, regions)
-- Data flow and storage
-- Scalability approach
-- Uptime SLA and reliability track record
-
-**Interaction point:**
-> "How does this compare to your current infrastructure requirements?"
+**O que fazer:**
+- Propor um próximo passo específico (não "me avise")
+- Identificar outros stakeholders a envolver
+- Marcar a data do follow-up antes de encerrar a call
+- Enviar e-mail de recap em até 2 horas
 
 ---
 
-### Scene 3: Security & Compliance (10 min)
+## Script de aprofundamento técnico
 
-**Cover:**
-- Certifications (SOC 2, ISO 27001, HIPAA, etc.)
-- Data encryption (at rest, in transit)
-- Access controls and authentication (SSO, RBAC)
-- Audit logging
-- Data residency and privacy (GDPR, CCPA)
-- Penetration testing cadence
+**Duração:** 45-60 minutos
+**Objetivo:** atender aos critérios da avaliação técnica. Tratar de arquitetura, segurança e preocupações com integração.
 
-**Interaction point:**
-> "What are your must-have security requirements? I want to make sure we address them specifically."
-
----
-
-### Scene 4: Integrations & API (15 min)
-
-**Cover:**
-- Native integrations relevant to their stack
-- API capabilities (REST, GraphQL, webhooks)
-- Authentication methods
-- Rate limits and data sync frequency
-- Live demo of relevant integration
-
-**Interaction point:**
-> "Walk me through your current stack — I want to map out exactly how we'd fit in."
-
----
-
-### Scene 5: Implementation & Migration (5 min)
-
-**Cover:**
-- Implementation timeline and phases
-- Data migration process
-- Configuration requirements
-- Training and onboarding
-- Ongoing support model
-
-**Interaction point:**
-> "What does your team's capacity look like for implementation? That helps me scope the right timeline."
-
----
-
-### Scene 6: Q&A and Close (10 min)
+### Cena 1: Abertura (3 min)
 
 **Talk track:**
-> "What questions do I need to answer for you to feel confident about the technical fit?"
+> "Sei que seu objetivo hoje é entender os detalhes técnicos: arquitetura, segurança, integrações e como isso se encaixa na sua stack. Vou passar por cada área e deixar bastante tempo para perguntas. Qual é a sua principal prioridade nesta sessão?"
 
-**What to do:**
-- Answer directly — if you don't know, say so and follow up
-- Document all questions for follow-up
-- Propose next step (security review, proof of concept, pilot)
-- Send technical documentation summary within 24 hours
+**Participantes:** normalmente inclui o avaliador técnico deles (engenheiro, arquiteto, líder de TI) e o seu SE ou engenheiro de soluções.
 
 ---
 
-## Executive Overview Script
+### Cena 2: Visão geral da arquitetura (10 min)
 
-**Duration:** 20-30 minutes
-**Goal:** Get executive buy-in on the business case. Advance to budget approval or decision.
+**Cubra:**
+- Diagrama de arquitetura de alto nível
+- Infraestrutura e hospedagem (provedor de nuvem, regiões)
+- Fluxo e armazenamento de dados
+- Abordagem de escalabilidade
+- SLA de uptime e histórico de confiabilidade
 
-### Scene 1: Opening (2 min)
+**Ponto de interação:**
+> "Como isso se compara aos requisitos da infraestrutura atual de vocês?"
+
+---
+
+### Cena 3: Segurança e compliance (10 min)
+
+**Cubra:**
+- Certificações (SOC 2, ISO 27001, HIPAA etc.)
+- Criptografia de dados (em repouso e em trânsito)
+- Controles de acesso e autenticação (SSO, RBAC)
+- Logs de auditoria
+- Residência de dados e privacidade (LGPD, GDPR, CCPA)
+- Frequência dos testes de penetração
+
+**Ponto de interação:**
+> "Quais são seus requisitos de segurança indispensáveis? Quero ter certeza de que vamos tratá-los especificamente."
+
+---
+
+### Cena 4: Integrações e API (15 min)
+
+**Cubra:**
+- Integrações nativas relevantes para a stack deles
+- Capacidades de API (REST, GraphQL, webhooks)
+- Métodos de autenticação
+- Limites de requisições e frequência de sincronização de dados
+- Demo ao vivo de uma integração relevante
+
+**Ponto de interação:**
+> "Me apresente a stack atual de vocês: quero mapear exatamente como nos encaixaríamos."
+
+---
+
+### Cena 5: Implementação e migração (5 min)
+
+**Cubra:**
+- Cronograma e fases da implementação
+- Processo de migração de dados
+- Requisitos de configuração
+- Treinamento e onboarding
+- Modelo de suporte contínuo
+
+**Ponto de interação:**
+> "Como está a capacidade do seu time para a implementação? Isso me ajuda a dimensionar o prazo certo."
+
+---
+
+### Cena 6: Perguntas e fechamento (10 min)
 
 **Talk track:**
-> "Thanks for your time, [Name]. [Champion] has been evaluating [your product] and the results look strong. I'll keep this focused on the business impact and what a partnership looks like. I know your time is valuable so I'll aim to leave 10 minutes for questions."
+> "Que perguntas eu preciso responder para você se sentir confiante quanto ao fit técnico?"
 
-**What to do:**
-- Be concise — executives punish rambling
-- Reference the champion and work done so far
-- Set a clear agenda
+**O que fazer:**
+- Responda direto: se não souber, diga e retorne depois
+- Documente todas as perguntas para o follow-up
+- Proponha o próximo passo (revisão de segurança, prova de conceito, piloto)
+- Envie um resumo da documentação técnica em até 24 horas
 
 ---
 
-### Scene 2: The Problem & Cost (5 min)
+## Script de visão executiva
+
+**Duração:** 20-30 minutos
+**Objetivo:** obter a adesão do executivo ao business case. Avançar para aprovação de orçamento ou decisão.
+
+### Cena 1: Abertura (2 min)
 
 **Talk track:**
-> "Based on what [Champion] shared, your team is spending [X hours/$ amount] on [problem]. That's [annual cost]. It's also creating [secondary impact: risk, delays, churn]. This isn't unique to you — it's an industry-wide challenge, and the companies solving it are seeing [outcome]."
+> "Obrigado pelo seu tempo, [Nome]. O/A [Champion] vem avaliando [seu produto] e os resultados parecem fortes. Vou manter o foco no impacto no negócio e em como seria uma parceria. Sei que seu tempo é valioso, então pretendo deixar 10 minutos para perguntas."
 
-**What to do:**
-- Use their numbers, not generic benchmarks
-- Connect to metrics they care about (revenue, cost, risk)
-- Keep it to 2-3 key points
+**O que fazer:**
+- Seja conciso: executivos punem a enrolação
+- Cite o champion e o trabalho feito até agora
+- Defina uma agenda clara
 
 ---
 
-### Scene 3: The Solution & Differentiation (5 min)
+### Cena 2: O problema e o custo (5 min)
 
 **Talk track:**
-> "Here's what we do differently. [One-sentence explanation]. For your team specifically, this means [specific benefit 1] and [specific benefit 2]. [Champion]'s team has already seen [early result or reaction from evaluation]."
+> "Com base no que o/a [Champion] compartilhou, seu time está gastando [X horas/R$ valor] com [problema]. Isso dá [custo anual]. Também está gerando [impacto secundário: risco, atrasos, churn]. Isso não é exclusivo de vocês: é um desafio do setor inteiro, e as empresas que o resolvem estão vendo [resultado]."
 
-**What to do:**
-- High-level, not feature-level
-- Tie to their strategic priorities
-- Reference the champion's evaluation
+**O que fazer:**
+- Use os números deles, não benchmarks genéricos
+- Conecte com métricas que eles valorizam (receita, custo, risco)
+- Limite a 2 ou 3 pontos-chave
 
 ---
 
-### Scene 4: ROI & Business Case (5 min)
+### Cena 3: A solução e o diferencial (5 min)
 
 **Talk track:**
-> "Here's the business case. Based on your team's numbers: [walk through ROI calculation]. Expected payback period is [X months]. Over 3 years, the total value is [$ amount]. [Customer similar to them] saw [specific result] within [timeframe]."
+> "Aqui está o que fazemos de diferente. [Explicação em uma frase]. Para o seu time especificamente, isso significa [benefício específico 1] e [benefício específico 2]. O time do/a [Champion] já viu [resultado ou reação inicial da avaliação]."
 
-**What to do:**
-- Show the math, not just the conclusion
-- Use conservative estimates (executives discount inflated numbers)
-- One strong case study, not three weak ones
+**O que fazer:**
+- Alto nível, não nível de funcionalidade
+- Amarre às prioridades estratégicas deles
+- Cite a avaliação do champion
 
 ---
 
-### Scene 5: Q&A and Decision (5-10 min)
+### Cena 4: ROI e business case (5 min)
 
 **Talk track:**
-> "What questions do you have? And — assuming the business case holds up, what does the decision process look like from here?"
+> "Este é o business case. Com base nos números do seu time: [percorra o cálculo de ROI]. O payback esperado é de [X meses]. Em 3 anos, o valor total é de [R$ valor]. A [Cliente parecido com eles] viu [resultado específico] em [prazo]."
 
-**What to do:**
-- Listen more than talk
-- Answer concisely
-- Get a clear next step and timeline
-- Thank the champion in front of the executive
+**O que fazer:**
+- Mostre a conta, não só a conclusão
+- Use estimativas conservadoras (executivos descontam números inflados)
+- Um case forte, não três fracos
 
 ---
 
-## Interaction Point Guidance
+### Cena 5: Perguntas e decisão (5-10 min)
 
-### When to Ask Questions During Demos
+**Talk track:**
+> "Que perguntas você tem? E, supondo que o business case se sustente, como é o processo de decisão daqui para frente?"
 
-- **After showing each workflow** — "How does this compare to your current process?"
-- **When you see a reaction** — "I noticed you reacted to that — what are you thinking?"
-- **Before moving to the next section** — "Any questions on this before we move on?"
-- **When showing a differentiator** — "How would your team use this?"
-- **At the midpoint** — "Are we covering the right things, or should we adjust?"
+**O que fazer:**
+- Escute mais do que fale
+- Responda de forma concisa
+- Saia com um próximo passo e um prazo claros
+- Agradeça ao champion na frente do executivo
 
-### Questions NOT to Ask During Demos
+---
 
-- "Does that make sense?" (patronizing)
-- "Are you still with me?" (implies they're lost)
-- "Isn't that cool?" (salesy)
-- Rhetorical questions that don't invite real dialogue
+## Orientação sobre pontos de interação
 
-### How to Handle "Can You Show Me X?"
+### Quando fazer perguntas durante as demos
 
-When a prospect asks to see something during the demo:
+- **Depois de mostrar cada fluxo**: "Como isso se compara ao seu processo atual?"
+- **Quando perceber uma reação**: "Notei que você reagiu a isso. O que está pensando?"
+- **Antes de passar para a próxima seção**: "Alguma dúvida sobre isso antes de seguirmos?"
+- **Ao mostrar um diferencial**: "Como seu time usaria isso?"
+- **No meio da call**: "Estamos cobrindo as coisas certas, ou devemos ajustar?"
 
-1. **If it's quick** — show it now, then return to your flow
-2. **If it's a tangent** — "Great question. Let me note that and show you after the main flow so we stay on track."
-3. **If it's not possible** — "We don't do that today. Here's how customers handle it: [alternative]."
+### Perguntas para NÃO fazer durante as demos
 
-Never say "I'll get back to you" without writing it down and following up within 24 hours.
+- "Faz sentido?" (condescendente)
+- "Você ainda está acompanhando?" (sugere que a pessoa está perdida)
+- "Não é legal?" (cara de vendedor)
+- Perguntas retóricas que não convidam a um diálogo real
+
+### Como lidar com "Pode me mostrar X?"
+
+Quando um prospect pede para ver algo durante a demo:
+
+1. **Se for rápido**: mostre agora e volte ao seu fluxo
+2. **Se for uma tangente**: "Ótima pergunta. Vou anotar e mostrar depois do fluxo principal para não perdermos o fio."
+3. **Se não for possível**: "Hoje a gente não faz isso. Veja como os clientes lidam com isso: [alternativa]."
+
+Nunca diga "eu retorno para você" sem anotar e dar retorno em até 24 horas.

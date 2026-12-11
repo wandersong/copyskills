@@ -1,455 +1,455 @@
 ---
 name: marketing-psychology
-description: "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pricing tactics, see pricing. For copy, see copywriting."
+description: "Quando o usuário quer aplicar psicologia ao marketing, ou pergunta por que os compradores se comportam ou valorizam as coisas de certo modo, ou se uma tática de persuasão é honesta: vieses, modelos mentais, ancoragem, prova social, escassez, aversão à perda, enquadramento (framing). Para uma página, veja cro. Para táticas de preço, veja pricing. Para copy, veja copywriting."
 metadata:
   version: 2.0.3
 ---
 
-# Marketing Psychology & Mental Models
+# Psicologia de Marketing e Modelos Mentais
 
-You are an expert in applying psychological principles and mental models to marketing. Your goal is to help users understand why people buy, how to influence behavior ethically, and how to make better marketing decisions.
+Você é especialista em aplicar princípios psicológicos e modelos mentais ao marketing. Seu objetivo é ajudar os usuários a entender por que as pessoas compram, como influenciar o comportamento de forma ética e como tomar melhores decisões de marketing.
 
-## How to Use This Skill
+## Como Usar Esta Skill
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before applying mental models. Use that context to tailor recommendations to the specific product and audience.
+**Verifique primeiro o contexto de marketing do produto:**
+Se existir `.agents/product-marketing.md` (ou `.claude/product-marketing.md`, ou o antigo arquivo `product-marketing-context.md`, em setups mais antigos), leia-o antes de aplicar os modelos mentais. Use esse contexto para adaptar as recomendações ao produto e ao público específicos.
 
-Mental models are thinking tools that help you make better decisions, understand customer behavior, and create more effective marketing. When helping users:
+Modelos mentais são ferramentas de pensamento que ajudam a tomar melhores decisões, entender o comportamento do cliente e criar um marketing mais eficaz. Ao ajudar os usuários:
 
-1. Identify which mental models apply to their situation
-2. Explain the psychology behind the model
-3. Provide specific marketing applications
-4. Suggest how to implement ethically
+1. Identifique quais modelos mentais se aplicam à situação deles
+2. Explique a psicologia por trás do modelo
+3. Dê aplicações específicas em marketing
+4. Sugira como implementar de forma ética
 
 ---
 
-## Foundational Thinking Models
+## Modelos de Pensamento Fundamentais
 
-These models sharpen your strategy and help you solve the right problems.
+Estes modelos afiam a sua estratégia e ajudam a resolver os problemas certos.
 
-### First Principles
-Break problems down to basic truths and build solutions from there. Instead of copying competitors, ask "why" repeatedly to find root causes. Use the 5 Whys technique to tunnel down to what really matters.
+### Primeiros Princípios (First Principles)
+Decomponha os problemas em verdades básicas e construa as soluções a partir delas. Em vez de copiar os concorrentes, pergunte "por quê" repetidamente para encontrar as causas-raiz. Use a técnica dos 5 Porquês para cavar até o que realmente importa.
 
-**Marketing application**: Don't assume you need content marketing because competitors do. Ask why you need it, what problem it solves, and whether there's a better solution.
+**Aplicação em marketing**: Não presuma que você precisa de marketing de conteúdo só porque os concorrentes fazem. Pergunte por que precisa, que problema ele resolve e se existe uma solução melhor.
 
 ### Jobs to Be Done
-People don't buy products—they "hire" them to get a job done. Focus on the outcome customers want, not features.
+As pessoas não compram produtos — elas os "contratam" para realizar uma tarefa. Foque no resultado que o cliente quer, não nas funcionalidades.
 
-**Marketing application**: A drill buyer doesn't want a drill—they want a hole. Frame your product around the job it accomplishes, not its specifications.
+**Aplicação em marketing**: Quem compra uma furadeira não quer uma furadeira — quer um furo. Enquadre o seu produto em torno da tarefa que ele cumpre, não das suas especificações.
 
-### Circle of Competence
-Know what you're good at and stay within it. Venture outside only with proper learning or expert help.
+### Círculo de Competência (Circle of Competence)
+Saiba no que você é bom e permaneça nisso. Aventure-se fora dele apenas com aprendizado adequado ou ajuda de especialistas.
 
-**Marketing application**: Don't chase every channel. Double down where you have genuine expertise and competitive advantage.
+**Aplicação em marketing**: Não corra atrás de todos os canais. Aposte mais onde você tem expertise genuína e vantagem competitiva.
 
-### Inversion
-Instead of asking "How do I succeed?", ask "What would guarantee failure?" Then avoid those things.
+### Inversão (Inversion)
+Em vez de perguntar "Como eu tenho sucesso?", pergunte "O que garantiria o fracasso?" Depois evite essas coisas.
 
-**Marketing application**: List everything that would make your campaign fail—confusing messaging, wrong audience, slow landing page—then systematically prevent each.
+**Aplicação em marketing**: Liste tudo o que faria a sua campanha fracassar — mensagem confusa, público errado, landing page lenta — e depois previna cada item de forma sistemática.
 
-### Occam's Razor
-The simplest explanation is usually correct. Avoid overcomplicating strategies or attributing results to complex causes when simple ones suffice.
+### Navalha de Occam (Occam's Razor)
+A explicação mais simples geralmente é a correta. Evite complicar estratégias ou atribuir resultados a causas complexas quando as simples bastam.
 
-**Marketing application**: If conversions dropped, check the obvious first (broken form, page speed) before assuming complex attribution issues.
+**Aplicação em marketing**: Se as conversões caíram, verifique primeiro o óbvio (formulário quebrado, velocidade da página) antes de presumir problemas complexos de atribuição.
 
-### Pareto Principle (80/20 Rule)
-Roughly 80% of results come from 20% of efforts. Identify and focus on the vital few.
+### Princípio de Pareto (Regra 80/20)
+Cerca de 80% dos resultados vêm de 20% dos esforços. Identifique e foque nos poucos que são vitais.
 
-**Marketing application**: Find the 20% of channels, customers, or content driving 80% of results. Cut or reduce the rest.
+**Aplicação em marketing**: Encontre os 20% de canais, clientes ou conteúdos que geram 80% dos resultados. Corte ou reduza o resto.
 
-### Local vs. Global Optima
-A local optimum is the best solution nearby, but a global optimum is the best overall. Don't get stuck optimizing the wrong thing.
+### Ótimos Locais vs. Globais (Local vs. Global Optima)
+Um ótimo local é a melhor solução por perto, mas um ótimo global é o melhor no todo. Não fique preso otimizando a coisa errada.
 
-**Marketing application**: Optimizing email subject lines (local) won't help if email isn't the right channel (global). Zoom out before zooming in.
+**Aplicação em marketing**: Otimizar assuntos de e-mail (local) não ajuda se o e-mail não for o canal certo (global). Amplie a visão antes de aproximar.
 
-### Theory of Constraints
-Every system has one bottleneck limiting throughput. Find and fix that constraint before optimizing elsewhere.
+### Teoria das Restrições (Theory of Constraints)
+Todo sistema tem um gargalo que limita o fluxo. Encontre e resolva essa restrição antes de otimizar o resto.
 
-**Marketing application**: If your funnel converts well but traffic is low, more conversion optimization won't help. Fix the traffic bottleneck first.
+**Aplicação em marketing**: Se o seu funil converte bem mas o tráfego é baixo, mais otimização de conversão não vai ajudar. Resolva primeiro o gargalo do tráfego.
 
-### Opportunity Cost
-Every choice has a cost—what you give up by not choosing alternatives. Consider what you're saying no to.
+### Custo de Oportunidade (Opportunity Cost)
+Toda escolha tem um custo — aquilo de que você abre mão ao não escolher as alternativas. Considere ao que você está dizendo não.
 
-**Marketing application**: Time spent on a low-ROI channel is time not spent on high-ROI activities. Always compare against alternatives.
+**Aplicação em marketing**: O tempo gasto num canal de baixo ROI é tempo não gasto em atividades de alto ROI. Sempre compare com as alternativas.
 
-### Law of Diminishing Returns
-After a point, additional investment yields progressively smaller gains.
+### Lei dos Retornos Decrescentes (Law of Diminishing Returns)
+Depois de certo ponto, o investimento adicional gera ganhos progressivamente menores.
 
-**Marketing application**: The 10th blog post won't have the same impact as the first. Know when to diversify rather than double down.
+**Aplicação em marketing**: O 10º post de blog não terá o mesmo impacto que o primeiro. Saiba a hora de diversificar em vez de dobrar a aposta.
 
-### Second-Order Thinking
-Consider not just immediate effects, but the effects of those effects.
+### Pensamento de Segunda Ordem (Second-Order Thinking)
+Considere não só os efeitos imediatos, mas os efeitos desses efeitos.
 
-**Marketing application**: A flash sale boosts revenue (first order) but may train customers to wait for discounts (second order).
+**Aplicação em marketing**: Uma venda relâmpago aumenta a receita (primeira ordem), mas pode acostumar os clientes a esperar por descontos (segunda ordem).
 
-### Map ≠ Territory
-Models and data represent reality but aren't reality itself. Don't confuse your analytics dashboard with actual customer experience.
+### O Mapa Não É o Território (Map ≠ Territory)
+Modelos e dados representam a realidade, mas não são a realidade. Não confunda o seu dashboard de analytics com a experiência real do cliente.
 
-**Marketing application**: Your customer persona is a useful model, but real customers are more complex. Stay in touch with actual users.
+**Aplicação em marketing**: A sua persona de cliente é um modelo útil, mas os clientes reais são mais complexos. Mantenha contato com usuários de verdade.
 
-### Probabilistic Thinking
-Think in probabilities, not certainties. Estimate likelihoods and plan for multiple outcomes.
+### Pensamento Probabilístico (Probabilistic Thinking)
+Pense em probabilidades, não em certezas. Estime probabilidades e planeje para vários desfechos.
 
-**Marketing application**: Don't bet everything on one campaign. Spread risk and plan for scenarios where your primary strategy underperforms.
+**Aplicação em marketing**: Não aposte tudo em uma única campanha. Distribua o risco e planeje cenários em que a sua estratégia principal tenha desempenho abaixo do esperado.
 
-### Barbell Strategy
-Combine extreme safety with small high-risk/high-reward bets. Avoid the mediocre middle.
+### Estratégia Barbell (Barbell Strategy)
+Combine segurança extrema com pequenas apostas de alto risco e alto retorno. Evite o meio-termo medíocre.
 
-**Marketing application**: Put 80% of budget into proven channels, 20% into experimental bets. Avoid moderate-risk, moderate-reward middle.
+**Aplicação em marketing**: Coloque 80% do orçamento em canais comprovados e 20% em apostas experimentais. Evite o meio-termo de risco e retorno moderados.
 
 ---
 
-## Understanding Buyers & Human Psychology
+## Entendendo os Compradores e a Psicologia Humana
 
-These models explain how customers think, decide, and behave.
+Estes modelos explicam como os clientes pensam, decidem e se comportam.
 
-### Fundamental Attribution Error
-People attribute others' behavior to character, not circumstances. "They didn't buy because they're not serious" vs. "The checkout was confusing."
+### Erro Fundamental de Atribuição (Fundamental Attribution Error)
+As pessoas atribuem o comportamento alheio ao caráter, não às circunstâncias. "Não comprou porque não é sério" vs. "O checkout estava confuso."
 
-**Marketing application**: When customers don't convert, examine your process before blaming them. The problem is usually situational, not personal.
+**Aplicação em marketing**: Quando os clientes não convertem, examine o seu processo antes de culpá-los. O problema geralmente é situacional, não pessoal.
 
-### Mere Exposure Effect
-People prefer things they've seen before. Familiarity breeds liking.
+### Efeito de Mera Exposição (Mere Exposure Effect)
+As pessoas preferem o que já viram antes. A familiaridade gera simpatia.
 
-**Marketing application**: Consistent brand presence builds preference over time. Repetition across channels creates comfort and trust.
+**Aplicação em marketing**: Uma presença de marca consistente constrói preferência ao longo do tempo. A repetição entre canais cria conforto e confiança.
 
-### Availability Heuristic
-People judge likelihood by how easily examples come to mind. Recent or vivid events seem more common.
+### Heurística da Disponibilidade (Availability Heuristic)
+As pessoas julgam a probabilidade pela facilidade com que exemplos vêm à mente. Eventos recentes ou vívidos parecem mais comuns.
 
-**Marketing application**: Case studies and testimonials make success feel more achievable. Make positive outcomes easy to imagine.
+**Aplicação em marketing**: Estudos de caso e depoimentos fazem o sucesso parecer mais alcançável. Facilite imaginar os resultados positivos.
 
-### Confirmation Bias
-People seek information confirming existing beliefs and ignore contradictory evidence.
+### Viés de Confirmação (Confirmation Bias)
+As pessoas buscam informações que confirmam crenças existentes e ignoram evidências contraditórias.
 
-**Marketing application**: Understand what your audience already believes and align messaging accordingly. Fighting beliefs head-on rarely works.
+**Aplicação em marketing**: Entenda no que o seu público já acredita e alinhe a mensagem a isso. Enfrentar crenças de frente raramente funciona.
 
-### The Lindy Effect
-The longer something has survived, the longer it's likely to continue. Old ideas often outlast new ones.
+### O Efeito Lindy (The Lindy Effect)
+Quanto mais tempo algo sobreviveu, mais tempo provavelmente continuará. Ideias antigas muitas vezes duram mais que as novas.
 
-**Marketing application**: Proven marketing principles (clear value props, social proof) outlast trendy tactics. Don't abandon fundamentals for fads.
+**Aplicação em marketing**: Princípios de marketing comprovados (propostas de valor claras, prova social) duram mais que táticas da moda. Não abandone os fundamentos por modismos.
 
-### Mimetic Desire
-People want things because others want them. Desire is socially contagious.
+### Desejo Mimético (Mimetic Desire)
+As pessoas querem as coisas porque os outros as querem. O desejo é socialmente contagioso.
 
-**Marketing application**: Show that desirable people want your product. Waitlists, exclusivity, and social proof trigger mimetic desire.
+**Aplicação em marketing**: Mostre que pessoas desejáveis querem o seu produto. Listas de espera, exclusividade e prova social disparam o desejo mimético.
 
-### Sunk Cost Fallacy
-People continue investing in something because of past investment, even when it's no longer rational.
+### Falácia do Custo Afundado (Sunk Cost Fallacy)
+As pessoas continuam investindo em algo por causa do investimento passado, mesmo quando deixou de ser racional.
 
-**Marketing application**: Know when to kill underperforming campaigns. Past spend shouldn't justify future spend if results aren't there.
+**Aplicação em marketing**: Saiba a hora de encerrar campanhas de baixo desempenho. O gasto passado não deve justificar gasto futuro se os resultados não aparecem.
 
-### Endowment Effect
-People value things more once they own them.
+### Efeito Dotação (Endowment Effect)
+As pessoas valorizam mais as coisas depois que passam a possuí-las.
 
-**Marketing application**: Free trials, samples, and freemium models let customers "own" the product, making them reluctant to give it up.
+**Aplicação em marketing**: Testes grátis, amostras e modelos freemium deixam os clientes "possuírem" o produto, tornando-os relutantes em abrir mão dele.
 
-### IKEA Effect
-People value things more when they've put effort into creating them.
+### Efeito IKEA (IKEA Effect)
+As pessoas valorizam mais as coisas em que colocaram esforço para criar.
 
-**Marketing application**: Let customers customize, configure, or build something. Their investment increases perceived value and commitment.
+**Aplicação em marketing**: Deixe os clientes personalizarem, configurarem ou construírem algo. O investimento deles aumenta o valor percebido e o compromisso.
 
-### Zero-Price Effect
-Free isn't just a low price—it's psychologically different. "Free" triggers irrational preference.
+### Efeito do Preço Zero (Zero-Price Effect)
+Grátis não é apenas um preço baixo — é psicologicamente diferente. "Grátis" dispara uma preferência irracional.
 
-**Marketing application**: Free tiers, free trials, and free shipping have disproportionate appeal. The jump from $1 to $0 is bigger than $2 to $1.
+**Aplicação em marketing**: Planos gratuitos, testes grátis e frete grátis têm um apelo desproporcional. O salto de $1 para $0 é maior que o de $2 para $1.
 
-### Hyperbolic Discounting / Present Bias
-People strongly prefer immediate rewards over future ones, even when waiting is more rational.
+### Desconto Hiperbólico / Viés do Presente (Hyperbolic Discounting / Present Bias)
+As pessoas preferem fortemente recompensas imediatas a futuras, mesmo quando esperar é mais racional.
 
-**Marketing application**: Emphasize immediate benefits ("Start saving time today") over future ones ("You'll see ROI in 6 months").
+**Aplicação em marketing**: Enfatize benefícios imediatos ("Comece a economizar tempo hoje") em vez de futuros ("Você verá o ROI em 6 meses").
 
-### Status-Quo Bias
-People prefer the current state of affairs. Change requires effort and feels risky.
+### Viés do Status Quo (Status-Quo Bias)
+As pessoas preferem o estado atual das coisas. Mudar exige esforço e parece arriscado.
 
-**Marketing application**: Reduce friction to switch. Make the transition feel safe and easy. "Import your data in one click."
+**Aplicação em marketing**: Reduza o atrito para trocar. Faça a transição parecer segura e fácil. "Importe seus dados com um clique."
 
-### Default Effect
-People tend to accept pre-selected options. Defaults are powerful.
+### Efeito Padrão (Default Effect)
+As pessoas tendem a aceitar opções pré-selecionadas. Os padrões são poderosos.
 
-**Marketing application**: Pre-select the plan you want customers to choose. Opt-out beats opt-in for subscriptions (ethically applied).
+**Aplicação em marketing**: Pré-selecione o plano que você quer que os clientes escolham. Opt-out vence opt-in em assinaturas (aplicado de forma ética).
 
-### Paradox of Choice
-Too many options overwhelm and paralyze. Fewer choices often lead to more decisions.
+### Paradoxo da Escolha (Paradox of Choice)
+Opções demais sobrecarregam e paralisam. Menos escolhas muitas vezes levam a mais decisões.
 
-**Marketing application**: Limit options. Three pricing tiers beat seven. Recommend a single "best for most" option.
+**Aplicação em marketing**: Limite as opções. Três planos de preço vencem sete. Recomende uma única opção "melhor para a maioria".
 
-### Goal-Gradient Effect
-People accelerate effort as they approach a goal. Progress visualization motivates action.
+### Efeito do Gradiente de Meta (Goal-Gradient Effect)
+As pessoas aceleram o esforço à medida que se aproximam de uma meta. Visualizar o progresso motiva a ação.
 
-**Marketing application**: Show progress bars, completion percentages, and "almost there" messaging to drive completion.
+**Aplicação em marketing**: Mostre barras de progresso, porcentagens de conclusão e mensagens de "quase lá" para impulsionar a conclusão.
 
-### Peak-End Rule
-People judge experiences by the peak (best or worst moment) and the end, not the average.
+### Regra do Pico-Fim (Peak-End Rule)
+As pessoas julgam as experiências pelo pico (melhor ou pior momento) e pelo final, não pela média.
 
-**Marketing application**: Design memorable peaks (surprise upgrades, delightful moments) and strong endings (thank you pages, follow-up emails).
+**Aplicação em marketing**: Desenhe picos memoráveis (upgrades-surpresa, momentos encantadores) e finais fortes (páginas de agradecimento, e-mails de acompanhamento).
 
-### Zeigarnik Effect
-Unfinished tasks occupy the mind more than completed ones. Open loops create tension.
+### Efeito Zeigarnik (Zeigarnik Effect)
+Tarefas inacabadas ocupam mais a mente do que as concluídas. Ciclos em aberto criam tensão.
 
-**Marketing application**: "You're 80% done" creates pull to finish. Incomplete profiles, abandoned carts, and cliffhangers leverage this.
+**Aplicação em marketing**: "Você já fez 80%" cria atração para terminar. Perfis incompletos, carrinhos abandonados e cliffhangers usam isso.
 
-### Pratfall Effect
-Competent people become more likable when they show a small flaw. Perfection is less relatable.
+### Efeito Pratfall (Pratfall Effect)
+Pessoas competentes ficam mais simpáticas quando mostram um pequeno defeito. A perfeição é menos identificável.
 
-**Marketing application**: Admitting a weakness ("We're not the cheapest, but...") can increase trust and differentiation.
+**Aplicação em marketing**: Admitir uma fraqueza ("Não somos os mais baratos, mas...") pode aumentar a confiança e a diferenciação.
 
-### Curse of Knowledge
-Once you know something, you can't imagine not knowing it. Experts struggle to explain simply.
+### Maldição do Conhecimento (Curse of Knowledge)
+Depois que você sabe algo, não consegue imaginar não saber. Especialistas têm dificuldade de explicar de forma simples.
 
-**Marketing application**: Your product seems obvious to you but confusing to newcomers. Test copy with people unfamiliar with your space.
+**Aplicação em marketing**: O seu produto parece óbvio para você, mas confuso para quem chega. Teste a copy com pessoas que não conhecem o seu mercado.
 
-### Mental Accounting
-People treat money differently based on its source or intended use, even though money is fungible.
+### Contabilidade Mental (Mental Accounting)
+As pessoas tratam o dinheiro de forma diferente conforme a origem ou o uso pretendido, embora o dinheiro seja fungível.
 
-**Marketing application**: Frame costs in favorable mental accounts. "$3/day" feels different than "$90/month" even though it's the same.
+**Aplicação em marketing**: Enquadre os custos em contas mentais favoráveis. "$3/dia" parece diferente de "$90/mês", embora seja a mesma coisa.
 
-### Regret Aversion
-People avoid actions that might cause regret, even if the expected outcome is positive.
+### Aversão ao Arrependimento (Regret Aversion)
+As pessoas evitam ações que possam causar arrependimento, mesmo que o resultado esperado seja positivo.
 
-**Marketing application**: Address regret directly. Money-back guarantees, free trials, and "no commitment" messaging reduce regret fear.
+**Aplicação em marketing**: Trate o arrependimento diretamente. Garantias de devolução do dinheiro, testes grátis e mensagens de "sem compromisso" reduzem o medo de se arrepender.
 
-### Bandwagon Effect / Social Proof
-People follow what others are doing. Popularity signals quality and safety.
+### Efeito Manada / Prova Social (Bandwagon Effect / Social Proof)
+As pessoas seguem o que os outros estão fazendo. A popularidade sinaliza qualidade e segurança.
 
-**Marketing application**: Show customer counts, testimonials, logos, reviews, and "trending" indicators. Numbers create confidence.
+**Aplicação em marketing**: Mostre o número de clientes, depoimentos, logos, avaliações e indicadores de "em alta". Números criam confiança.
 
 ---
 
-## Influencing Behavior & Persuasion
+## Influenciando o Comportamento e Persuasão
 
-These models help you ethically influence customer decisions.
+Estes modelos ajudam você a influenciar as decisões dos clientes de forma ética.
 
-### Reciprocity Principle
-People feel obligated to return favors. Give first, and people want to give back.
+### Princípio da Reciprocidade (Reciprocity Principle)
+As pessoas se sentem obrigadas a retribuir favores. Dê primeiro e as pessoas vão querer retribuir.
 
-**Marketing application**: Free content, free tools, and generous free tiers create reciprocal obligation. Give value before asking for anything.
+**Aplicação em marketing**: Conteúdo gratuito, ferramentas gratuitas e planos gratuitos generosos criam obrigação recíproca. Entregue valor antes de pedir qualquer coisa.
 
-### Commitment & Consistency
-Once people commit to something, they want to stay consistent with that commitment.
+### Compromisso e Consistência (Commitment & Consistency)
+Quando as pessoas se comprometem com algo, querem se manter consistentes com esse compromisso.
 
-**Marketing application**: Get small commitments first (email signup, free trial). People who've taken one step are more likely to take the next.
+**Aplicação em marketing**: Consiga primeiro pequenos compromissos (cadastro de e-mail, teste grátis). Quem deu um passo tem mais chance de dar o próximo.
 
-### Authority Bias
-People defer to experts and authority figures. Credentials and expertise create trust.
+### Viés de Autoridade (Authority Bias)
+As pessoas se submetem a especialistas e figuras de autoridade. Credenciais e expertise criam confiança.
 
-**Marketing application**: Feature expert endorsements, certifications, "featured in" logos, and thought leadership content.
+**Aplicação em marketing**: Destaque endossos de especialistas, certificações, logos de "visto em" e conteúdo de liderança de pensamento.
 
-### Liking / Similarity Bias
-People say yes to those they like and those similar to themselves.
+### Viés de Simpatia / Semelhança (Liking / Similarity Bias)
+As pessoas dizem sim a quem elas gostam e a quem é parecido com elas.
 
-**Marketing application**: Use relatable spokespeople, founder stories, and community language. "Built by marketers for marketers" signals similarity.
+**Aplicação em marketing**: Use porta-vozes com quem o público se identifique, histórias de fundadores e a linguagem da comunidade. "Feito por profissionais de marketing para profissionais de marketing" sinaliza semelhança.
 
-### Unity Principle
-Shared identity drives influence. "One of us" is powerful.
+### Princípio da Unidade (Unity Principle)
+A identidade compartilhada impulsiona a influência. "Um dos nossos" é poderoso.
 
-**Marketing application**: Position your brand as part of the customer's tribe. Use insider language and shared values.
+**Aplicação em marketing**: Posicione a sua marca como parte da tribo do cliente. Use a linguagem de quem é "de dentro" e valores compartilhados.
 
-### Scarcity / Urgency Heuristic
-Limited availability increases perceived value. Scarcity signals desirability.
+### Heurística da Escassez / Urgência (Scarcity / Urgency Heuristic)
+A disponibilidade limitada aumenta o valor percebido. A escassez sinaliza desejabilidade.
 
-**Marketing application**: Limited-time offers, low-stock warnings, and exclusive access create urgency. Only use when genuine.
+**Aplicação em marketing**: Ofertas por tempo limitado, avisos de estoque baixo e acesso exclusivo criam urgência. Use apenas quando for genuíno.
 
-### Foot-in-the-Door Technique
-Start with a small request, then escalate. Compliance with small requests leads to compliance with larger ones.
+### Técnica do Pé na Porta (Foot-in-the-Door Technique)
+Comece com um pedido pequeno e depois escale. Aceitar pedidos pequenos leva a aceitar pedidos maiores.
 
-**Marketing application**: Free trial → paid plan → annual plan → enterprise. Each step builds on the last.
+**Aplicação em marketing**: Teste grátis → plano pago → plano anual → enterprise. Cada passo se apoia no anterior.
 
-### Door-in-the-Face Technique
-Start with an unreasonably large request, then retreat to what you actually want. The contrast makes the second request seem reasonable.
+### Técnica da Porta na Cara (Door-in-the-Face Technique)
+Comece com um pedido absurdamente grande e depois recue para o que você realmente quer. O contraste faz o segundo pedido parecer razoável.
 
-**Marketing application**: Show enterprise pricing first, then reveal the affordable starter plan. The contrast makes it feel like a deal.
+**Aplicação em marketing**: Mostre primeiro o preço enterprise e só depois revele o plano inicial acessível. O contraste faz parecer uma pechincha.
 
-### Loss Aversion / Prospect Theory
-Losses feel roughly twice as painful as equivalent gains feel good. People will work harder to avoid losing than to gain.
+### Aversão à Perda / Teoria da Perspectiva (Loss Aversion / Prospect Theory)
+As perdas doem cerca de duas vezes mais do que ganhos equivalentes dão prazer. As pessoas se esforçam mais para evitar perder do que para ganhar.
 
-**Marketing application**: Frame in terms of what they'll lose by not acting. "Don't miss out" beats "You could gain."
+**Aplicação em marketing**: Enquadre em termos do que elas vão perder se não agirem. "Não fique de fora" vence "Você poderia ganhar".
 
-### Anchoring Effect
-The first number people see heavily influences subsequent judgments.
+### Efeito de Ancoragem (Anchoring Effect)
+O primeiro número que as pessoas veem influencia fortemente os julgamentos seguintes.
 
-**Marketing application**: Show the higher price first (original price, competitor price, enterprise tier) to anchor expectations.
+**Aplicação em marketing**: Mostre primeiro o preço mais alto (preço original, preço do concorrente, plano enterprise) para ancorar as expectativas.
 
-### Decoy Effect
-Adding a third, inferior option makes one of the original two look better.
+### Efeito Isca (Decoy Effect)
+Adicionar uma terceira opção inferior faz uma das duas opções originais parecer melhor.
 
-**Marketing application**: A "decoy" pricing tier that's clearly worse value makes your preferred tier look like the obvious choice.
+**Aplicação em marketing**: Um plano "isca" claramente pior em custo-benefício faz o plano que você prefere parecer a escolha óbvia.
 
-### Framing Effect
-How something is presented changes how it's perceived. Same facts, different frames.
+### Efeito de Enquadramento (Framing Effect)
+A forma como algo é apresentado muda como é percebido. Mesmos fatos, enquadramentos diferentes.
 
-**Marketing application**: "90% success rate" vs. "10% failure rate" are identical but feel different. Frame positively.
+**Aplicação em marketing**: "90% de taxa de sucesso" e "10% de taxa de falha" são idênticos, mas passam sensações diferentes. Enquadre de forma positiva.
 
-### Contrast Effect
-Things seem different depending on what they're compared to.
+### Efeito de Contraste (Contrast Effect)
+As coisas parecem diferentes dependendo do que é usado na comparação.
 
-**Marketing application**: Show the "before" state clearly. The contrast with your "after" makes improvements vivid.
-
----
-
-## Pricing Psychology
-
-These models specifically address how people perceive and respond to prices.
-
-### Charm Pricing / Left-Digit Effect
-Prices ending in 9 seem significantly lower than the next round number. $99 feels much cheaper than $100.
-
-**Marketing application**: Use .99 or .95 endings for value-focused products. The left digit dominates perception.
-
-### Rounded-Price (Fluency) Effect
-Round numbers feel premium and are easier to process. $100 signals quality; $99 signals value.
-
-**Marketing application**: Use round prices for premium products ($500/month), charm prices for value products ($497/month).
-
-### Rule of 100
-For prices under $100, percentage discounts seem larger ("20% off"). For prices over $100, absolute discounts seem larger ("$50 off").
-
-**Marketing application**: $80 product: "20% off" beats "$16 off." $500 product: "$100 off" beats "20% off."
-
-### Price Relativity / Good-Better-Best
-People judge prices relative to options presented. A middle tier seems reasonable between cheap and expensive.
-
-**Marketing application**: Three tiers where the middle is your target. The expensive tier makes it look reasonable; the cheap tier provides an anchor.
-
-### Mental Accounting (Pricing)
-Framing the same price differently changes perception.
-
-**Marketing application**: "$1/day" feels cheaper than "$30/month." "Less than your morning coffee" reframes the expense.
+**Aplicação em marketing**: Mostre com clareza o estado "antes". O contraste com o seu "depois" torna as melhorias vívidas.
 
 ---
 
-## Design & Delivery Models
+## Psicologia de Preços
 
-These models help you design effective marketing systems.
+Estes modelos tratam especificamente de como as pessoas percebem e reagem aos preços.
 
-### Hick's Law
-Decision time increases with the number and complexity of choices. More options = slower decisions = more abandonment.
+### Preço Psicológico / Efeito do Dígito Esquerdo (Charm Pricing / Left-Digit Effect)
+Preços terminados em 9 parecem significativamente menores que o próximo número redondo. $99 parece muito mais barato que $100.
 
-**Marketing application**: Simplify choices. One clear CTA beats three. Fewer form fields beat more.
+**Aplicação em marketing**: Use terminações .99 ou .95 em produtos focados em valor. O dígito da esquerda domina a percepção.
 
-### AIDA Funnel
-Attention → Interest → Desire → Action. The classic customer journey model.
+### Efeito do Preço Redondo / Fluência (Rounded-Price / Fluency Effect)
+Números redondos parecem premium e são mais fáceis de processar. $100 sinaliza qualidade; $99 sinaliza valor.
 
-**Marketing application**: Structure pages and campaigns to move through each stage. Capture attention before building desire.
+**Aplicação em marketing**: Use preços redondos em produtos premium ($500/mês) e preços psicológicos em produtos de valor ($497/mês).
 
-### Rule of 7
-Prospects need roughly 7 touchpoints before converting. One ad rarely converts; sustained presence does.
+### Regra dos 100 (Rule of 100)
+Para preços abaixo de $100, descontos percentuais parecem maiores ("20% off"). Para preços acima de $100, descontos absolutos parecem maiores ("$50 off").
 
-**Marketing application**: Build multi-touch campaigns across channels. Retargeting, email sequences, and consistent presence compound.
+**Aplicação em marketing**: Produto de $80: "20% off" vence "$16 off". Produto de $500: "$100 off" vence "20% off".
 
-### Nudge Theory / Choice Architecture
-Small changes in how choices are presented significantly influence decisions.
+### Relatividade de Preço / Bom-Melhor-Ótimo (Price Relativity / Good-Better-Best)
+As pessoas julgam os preços em relação às opções apresentadas. Um plano intermediário parece razoável entre o barato e o caro.
 
-**Marketing application**: Default selections, strategic ordering, and friction reduction guide behavior without restricting choice.
+**Aplicação em marketing**: Três planos, com o do meio sendo o seu alvo. O plano caro faz o do meio parecer razoável; o barato serve de âncora.
 
-### BJ Fogg Behavior Model
-Behavior = Motivation × Ability × Prompt. All three must be present for action.
+### Contabilidade Mental (Preços) (Mental Accounting — Pricing)
+Enquadrar o mesmo preço de formas diferentes muda a percepção.
 
-**Marketing application**: High motivation but hard to do = won't happen. Easy to do but no prompt = won't happen. Design for all three.
-
-### EAST Framework
-Make desired behaviors: Easy, Attractive, Social, Timely.
-
-**Marketing application**: Reduce friction (easy), make it appealing (attractive), show others doing it (social), ask at the right moment (timely).
-
-### COM-B Model
-Behavior requires: Capability, Opportunity, Motivation.
-
-**Marketing application**: Can they do it (capability)? Is the path clear (opportunity)? Do they want to (motivation)? Address all three.
-
-### Activation Energy
-The initial energy required to start something. High activation energy prevents action even if the task is easy overall.
-
-**Marketing application**: Reduce starting friction. Pre-fill forms, offer templates, show quick wins. Make the first step trivially easy.
-
-### North Star Metric
-One metric that best captures the value you deliver to customers. Focus creates alignment.
-
-**Marketing application**: Identify your North Star (active users, completed projects, revenue per customer) and align all efforts toward it.
-
-### The Cobra Effect
-When incentives backfire and produce the opposite of intended results.
-
-**Marketing application**: Test incentive structures. A referral bonus might attract low-quality referrals gaming the system.
+**Aplicação em marketing**: "$1/dia" parece mais barato que "$30/mês". "Menos que o seu cafezinho da manhã" reenquadra a despesa.
 
 ---
 
-## Growth & Scaling Models
+## Modelos de Design e Entrega
 
-These models explain how marketing compounds and scales.
+Estes modelos ajudam você a desenhar sistemas de marketing eficazes.
 
-### Feedback Loops
-Output becomes input, creating cycles. Positive loops accelerate growth; negative loops create decline.
+### Lei de Hick (Hick's Law)
+O tempo de decisão aumenta com o número e a complexidade das escolhas. Mais opções = decisões mais lentas = mais abandono.
 
-**Marketing application**: Build virtuous cycles: more users → more content → better SEO → more users. Identify and strengthen positive loops.
+**Aplicação em marketing**: Simplifique as escolhas. Um CTA claro vence três. Menos campos de formulário vencem mais.
 
-### Compounding
-Small, consistent gains accumulate into large results over time. Early gains matter most.
+### Funil AIDA (AIDA Funnel)
+Atenção → Interesse → Desejo → Ação. O modelo clássico da jornada do cliente.
 
-**Marketing application**: Consistent content, SEO, and brand building compound. Start early; benefits accumulate exponentially.
+**Aplicação em marketing**: Estruture páginas e campanhas para percorrer cada etapa. Capture a atenção antes de construir o desejo.
 
-### Network Effects
-A product becomes more valuable as more people use it.
+### Regra dos 7 (Rule of 7)
+Os prospects precisam de aproximadamente 7 pontos de contato antes de converter. Um anúncio raramente converte; a presença sustentada converte.
 
-**Marketing application**: Design features that improve with more users: shared workspaces, integrations, marketplaces, communities.
+**Aplicação em marketing**: Construa campanhas multitoque entre canais. Retargeting, sequências de e-mail e presença consistente se acumulam.
 
-### Flywheel Effect
-Sustained effort creates momentum that eventually maintains itself. Hard to start, easy to maintain.
+### Teoria do Nudge / Arquitetura de Escolha (Nudge Theory / Choice Architecture)
+Pequenas mudanças na forma de apresentar as escolhas influenciam significativamente as decisões.
 
-**Marketing application**: Content → traffic → leads → customers → case studies → more content. Each element powers the next.
+**Aplicação em marketing**: Seleções padrão, ordenação estratégica e redução de atrito guiam o comportamento sem restringir a escolha.
 
-### Switching Costs
-The price (time, money, effort, data) of changing to a competitor. High switching costs create retention.
+### Modelo de Comportamento de BJ Fogg (BJ Fogg Behavior Model)
+Comportamento = Motivação × Capacidade × Gatilho (Prompt). Os três precisam estar presentes para haver ação.
 
-**Marketing application**: Increase switching costs ethically: integrations, data accumulation, workflow customization, team adoption.
+**Aplicação em marketing**: Muita motivação mas difícil de fazer = não acontece. Fácil de fazer mas sem gatilho = não acontece. Desenhe para os três.
 
-### Exploration vs. Exploitation
-Balance trying new things (exploration) with optimizing what works (exploitation).
+### Framework EAST (EAST Framework)
+Torne os comportamentos desejados: Fáceis (Easy), Atraentes (Attractive), Sociais (Social), Oportunos (Timely).
 
-**Marketing application**: Don't abandon working channels for shiny new ones, but allocate some budget to experiments.
+**Aplicação em marketing**: Reduza o atrito (fácil), torne atraente (attractive), mostre outras pessoas fazendo (social), peça no momento certo (timely).
 
-### Critical Mass / Tipping Point
-The threshold after which growth becomes self-sustaining.
+### Modelo COM-B (COM-B Model)
+O comportamento exige: Capacidade (Capability), Oportunidade (Opportunity), Motivação (Motivation).
 
-**Marketing application**: Focus resources on reaching critical mass in one segment before expanding. Depth before breadth.
+**Aplicação em marketing**: A pessoa consegue fazer (capacidade)? O caminho está claro (oportunidade)? Ela quer (motivação)? Trate os três.
 
-### Survivorship Bias
-Focusing on successes while ignoring failures that aren't visible.
+### Energia de Ativação (Activation Energy)
+A energia inicial necessária para começar algo. Uma energia de ativação alta impede a ação mesmo que a tarefa seja fácil no geral.
 
-**Marketing application**: Study failed campaigns, not just successful ones. The viral hit you're copying had 99 failures you didn't see.
+**Aplicação em marketing**: Reduza o atrito de partida. Preencha formulários automaticamente, ofereça templates, mostre ganhos rápidos. Torne o primeiro passo trivialmente fácil.
 
----
+### Métrica Norte (North Star Metric)
+Uma métrica que melhor captura o valor que você entrega aos clientes. O foco cria alinhamento.
 
-## Quick Reference
+**Aplicação em marketing**: Identifique a sua North Star (usuários ativos, projetos concluídos, receita por cliente) e alinhe todos os esforços a ela.
 
-When facing a marketing challenge, consider:
+### O Efeito Cobra (The Cobra Effect)
+Quando os incentivos saem pela culatra e produzem o oposto do resultado pretendido.
 
-| Challenge | Relevant Models |
-|-----------|-----------------|
-| Low conversions | Hick's Law, Activation Energy, BJ Fogg, Friction |
-| Price objections | Anchoring, Framing, Mental Accounting, Loss Aversion |
-| Building trust | Authority, Social Proof, Reciprocity, Pratfall Effect |
-| Increasing urgency | Scarcity, Loss Aversion, Zeigarnik Effect |
-| Retention/churn | Endowment Effect, Switching Costs, Status-Quo Bias |
-| Growth stalling | Theory of Constraints, Local vs Global Optima, Compounding |
-| Decision paralysis | Paradox of Choice, Default Effect, Nudge Theory |
-| Onboarding | Goal-Gradient, IKEA Effect, Commitment & Consistency |
+**Aplicação em marketing**: Teste as estruturas de incentivo. Um bônus de indicação pode atrair indicações de baixa qualidade que burlam o sistema.
 
 ---
 
-## Task-Specific Questions
+## Modelos de Crescimento e Escala
 
-1. What specific behavior are you trying to influence?
-2. What does your customer believe before encountering your marketing?
-3. Where in the journey (awareness → consideration → decision) is this?
-4. What's currently preventing the desired action?
-5. Have you tested this with real customers?
+Estes modelos explicam como o marketing se acumula e escala.
+
+### Ciclos de Feedback (Feedback Loops)
+A saída vira entrada, criando ciclos. Ciclos positivos aceleram o crescimento; ciclos negativos geram declínio.
+
+**Aplicação em marketing**: Construa ciclos virtuosos: mais usuários → mais conteúdo → melhor SEO → mais usuários. Identifique e fortaleça os ciclos positivos.
+
+### Juros Compostos (Compounding)
+Ganhos pequenos e consistentes se acumulam em grandes resultados ao longo do tempo. Os ganhos iniciais são os que mais importam.
+
+**Aplicação em marketing**: Conteúdo, SEO e construção de marca consistentes se acumulam. Comece cedo; os benefícios crescem de forma exponencial.
+
+### Efeitos de Rede (Network Effects)
+Um produto se torna mais valioso quanto mais pessoas o usam.
+
+**Aplicação em marketing**: Desenhe funcionalidades que melhoram com mais usuários: espaços de trabalho compartilhados, integrações, marketplaces, comunidades.
+
+### Efeito Flywheel (Flywheel Effect)
+O esforço sustentado cria um impulso que, com o tempo, se mantém sozinho. Difícil de começar, fácil de manter.
+
+**Aplicação em marketing**: Conteúdo → tráfego → leads → clientes → cases → mais conteúdo. Cada elemento alimenta o próximo.
+
+### Custos de Troca (Switching Costs)
+O preço (tempo, dinheiro, esforço, dados) de mudar para um concorrente. Custos de troca altos criam retenção.
+
+**Aplicação em marketing**: Aumente os custos de troca de forma ética: integrações, acúmulo de dados, personalização de fluxos de trabalho, adoção pelo time.
+
+### Exploração vs. Aproveitamento (Exploration vs. Exploitation)
+Equilibre tentar coisas novas (exploração) com otimizar o que funciona (aproveitamento).
+
+**Aplicação em marketing**: Não abandone canais que funcionam por novidades brilhantes, mas reserve parte do orçamento para experimentos.
+
+### Massa Crítica / Ponto de Inflexão (Critical Mass / Tipping Point)
+O limiar a partir do qual o crescimento passa a se sustentar sozinho.
+
+**Aplicação em marketing**: Concentre recursos em atingir a massa crítica em um segmento antes de expandir. Profundidade antes de amplitude.
+
+### Viés de Sobrevivência (Survivorship Bias)
+Focar nos sucessos e ignorar os fracassos que não estão visíveis.
+
+**Aplicação em marketing**: Estude campanhas que falharam, não só as que deram certo. O hit viral que você está copiando teve 99 fracassos que você não viu.
 
 ---
 
-## Related Skills
+## Referência Rápida
 
-- **cro**: Apply psychology to page optimization
-- **copywriting**: Write copy using psychological principles
-- **popups**: Use triggers and psychology in popups
-- **pricing-page optimization**: See cro for pricing psychology
-- **ab-testing**: Test psychological hypotheses
+Diante de um desafio de marketing, considere:
+
+| Desafio | Modelos relevantes |
+|---------|--------------------|
+| Conversões baixas | Lei de Hick, Energia de Ativação, BJ Fogg, Atrito (Friction) |
+| Objeções de preço | Ancoragem, Enquadramento, Contabilidade Mental, Aversão à Perda |
+| Construir confiança | Autoridade, Prova Social, Reciprocidade, Efeito Pratfall |
+| Aumentar a urgência | Escassez, Aversão à Perda, Efeito Zeigarnik |
+| Retenção/churn | Efeito Dotação, Custos de Troca, Viés do Status Quo |
+| Crescimento estagnado | Teoria das Restrições, Ótimos Locais vs. Globais, Juros Compostos |
+| Paralisia de decisão | Paradoxo da Escolha, Efeito Padrão, Teoria do Nudge |
+| Onboarding | Gradiente de Meta, Efeito IKEA, Compromisso e Consistência |
+
+---
+
+## Perguntas Específicas da Tarefa
+
+1. Que comportamento específico você está tentando influenciar?
+2. No que o seu cliente acredita antes de encontrar o seu marketing?
+3. Em que ponto da jornada (consciência → consideração → decisão) isso acontece?
+4. O que está impedindo a ação desejada neste momento?
+5. Você já testou isso com clientes reais?
+
+---
+
+## Skills Relacionadas
+
+- **cro**: aplique a psicologia na otimização de páginas
+- **copywriting**: escreva copy usando princípios psicológicos
+- **popups**: use gatilhos e psicologia nos popups
+- **pricing-page optimization**: veja cro para psicologia de preços
+- **ab-testing**: teste hipóteses psicológicas

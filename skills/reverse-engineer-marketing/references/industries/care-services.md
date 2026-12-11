@@ -1,83 +1,83 @@
-# Care Services: Teardown Pack
+# Serviços de Cuidado: Pacote de Teardown
 
-Load this pack when the target provides care for people: senior living, home care, home health, hospice, childcare and daycare, or in-home tutoring and learning centers run as a local service. Growth here runs through families and referrers. The buyer is often an adult child or a parent, the decision is emotional and urgent, and referral agencies, hospitals, and licensing records shape who gets chosen.
+Carregue este pacote quando o alvo presta cuidados a pessoas: residências para idosos, home care, atendimento domiciliar de saúde, cuidados paliativos (hospice), creches e educação infantil, ou aulas particulares em casa e centros de aprendizagem operados como serviço local. O crescimento aqui passa por famílias e por quem indica. O comprador costuma ser um filho adulto ou um pai/mãe, a decisão é emocional e urgente, e agências de indicação, hospitais e registros de licenciamento moldam quem é escolhido.
 
-## Contents
-- How to recognize it
-- What drives growth here
-- Signals to collect
-- Going inside
-- Rules that limit copying
-- Plays that usually transfer
-- Metrics to ask about
+## Conteúdo
+- Como reconhecer
+- O que impulsiona o crescimento aqui
+- Sinais a coletar
+- Entrando por dentro
+- Regras que limitam a cópia
+- Plays que costumam se transferir
+- Métricas a perguntar
 
 ---
 
-## How to Recognize It
+## Como Reconhecer
 
-- "Schedule a tour", "free in-home assessment", "check availability", or "join the waitlist" as the main calls to action.
-- Location or community pages with levels of care (independent living, assisted living, memory care), service lists (companion care, personal care, skilled nursing), or age groups and classrooms for childcare.
-- Pricing pages that say "starting at" or "contact us", plus payment pages about long-term care insurance, Medicaid waivers, veterans benefits, or childcare subsidies.
-- Licensing statements and license numbers in the footer, and "Medicare-certified" for home health and hospice.
-- Franchise brands with many local territories (`/locations/<city>`). `teardown.mjs detect <domain>` and `teardown.mjs site <domain>` flag most of these.
+- "Agende uma visita", "avaliação gratuita em domicílio", "consulte disponibilidade" ou "entre na lista de espera" como principais chamadas para ação.
+- Páginas de unidades ou de comunidades com níveis de cuidado (vida independente, vida assistida, cuidados com memória), listas de serviços (companhia, cuidados pessoais, enfermagem especializada) ou faixas etárias e salas, no caso de creches.
+- Páginas de preços que dizem "a partir de" ou "fale conosco", além de páginas de pagamento sobre seguro de cuidados de longo prazo, waivers do Medicaid, benefícios para veteranos ou subsídios para creche.
+- Declarações de licenciamento e números de licença no rodapé e "certificado pelo Medicare" para home health e hospice.
+- Marcas de franquia com muitos territórios locais (`/locations/<city>`). `teardown.mjs detect <domain>` e `teardown.mjs site <domain>` sinalizam a maior parte disso.
 
-## What Drives Growth Here
+## O Que Impulsiona o Crescimento Aqui
 
-- **The payer splits the model.** Medicare covers home health and hospice under a doctor's orders, so those grow through hospital and physician referrals. Non-medical home care and most assisted living are private pay, long-term care insurance, or Medicaid waivers, so they grow through families, search, and placement agencies. Childcare runs on private pay and state subsidies.
-- **Placement and referral agencies sit in the middle.** Senior placement services and care marketplaces collect family inquiries and pass them to providers, often for a referral fee. A provider's dependence on them is a cost and a risk.
-- **Occupancy and capacity are the real constraint.** Senior living grows by filling units, home care by hiring caregivers, childcare by licensed seats and staff ratios. Hiring and capacity signals often explain the curve better than marketing does.
-- **Reviews and inspections carry the decision.** Families read reviews, government star ratings, and inspection reports before they call.
-- **Local density matters.** Franchises and chains grow territory by territory, and referral relationships with local hospitals, doctors, and schools compound.
+- **O pagador divide o modelo.** O Medicare cobre home health e hospice mediante prescrição médica, então esses segmentos crescem por indicações de hospitais e médicos. Home care não médico e a maior parte da vida assistida são pagos pela família, por seguro de cuidados de longo prazo ou por waivers do Medicaid, então crescem por famílias, busca e agências de colocação. Creches vivem de pagamento privado e subsídios estaduais.
+- **Agências de colocação e de indicação ficam no meio.** Serviços de colocação de idosos e marketplaces de cuidado coletam consultas de famílias e as repassam a prestadores, muitas vezes por uma taxa de indicação. A dependência do prestador em relação a elas é um custo e um risco.
+- **Ocupação e capacidade são a restrição real.** Residências para idosos crescem preenchendo unidades, home care contratando cuidadores, creches por vagas licenciadas e proporção de equipe. Sinais de contratação e capacidade muitas vezes explicam a curva melhor do que o marketing.
+- **Reviews e inspeções carregam a decisão.** As famílias leem reviews, classificações governamentais por estrelas e relatórios de inspeção antes de ligar.
+- **A densidade local importa.** Franquias e redes crescem território por território, e as relações de indicação com hospitais, médicos e escolas locais se acumulam.
 
-## Signals to Collect
+## Sinais a Coletar
 
-| Signal | Where or how | What it shows |
+| Sinal | Onde ou como | O que mostra |
 |---|---|---|
-| ★ Government ratings and inspections | CMS Care Compare and the CMS Provider Data Catalog for home health, hospice, and nursing homes; state licensing and inspection lookups for assisted living and childcare | Star ratings, survey results, deficiencies, and capacity: public facts families see first |
-| ★ Licensing records | State licensing databases (licensed capacity, license dates, citations) | New locations and licensed seats or beds, dated as moves in moves.csv |
-| Location and territory count | Wayback captures of the locations page; `teardown.mjs sitemap-growth <domain>` | Expansion pace and acquisitions |
-| Placement and marketplace presence | Senior placement and care marketplace profiles, childcare search sites | Dependence on referral agencies and where families find them |
-| Care-specific reviews | Senior living and home care review sites, care marketplaces, plus the official Places API or manual reads for Google | Review velocity per location; spikes are campaigns |
-| ★ Caregiver and staff hiring | Careers pages and job boards, by location | Capacity growth, and whether hiring is the bottleneck |
-| Pricing and payment pages | `teardown.mjs history <url>` on pricing pages; Wayback of payment-option pages | Price changes and when they added Medicaid, VA, or subsidy options |
-| Referral partner programs | Pages for hospitals, physicians, discharge planners, or schools | Professional referral engines |
-| Content for family decision makers | Guides on paying for care, choosing a daycare, warning signs; `teardown.mjs sitemap-growth <domain>` | Their search engine and when it launched |
-| Paid search and social | `teardown.mjs sc-ads <name> --domain <domain>` and the ad libraries | Which care levels and locations they pay to fill |
-| Tour and open house events | Event pages and social posts | Their main conversion event and its cadence |
-| Call tracking | `teardown.mjs phones <url>` | Which channels they track separately |
+| ★ Classificações e inspeções governamentais | CMS Care Compare e CMS Provider Data Catalog para home health, hospice e casas de repouso; consultas estaduais de licenciamento e inspeção para vida assistida e creches | Classificações por estrelas, resultados de vistorias, deficiências e capacidade: fatos públicos que as famílias veem primeiro |
+| ★ Registros de licenciamento | Bases estaduais de licenciamento (capacidade licenciada, datas de licença, autuações) | Novas unidades e vagas ou leitos licenciados, datados como movimentos no moves.csv |
+| Número de unidades e territórios | Capturas do Wayback da página de unidades; `teardown.mjs sitemap-growth <domain>` | Ritmo de expansão e aquisições |
+| Presença em colocação e marketplaces | Perfis em serviços de colocação de idosos e marketplaces de cuidado, sites de busca de creches | Dependência de agências de indicação e onde as famílias os encontram |
+| Reviews específicas de cuidado | Sites de reviews de residências para idosos e home care, marketplaces de cuidado, além da API oficial do Places ou leitura manual para o Google | Velocidade de reviews por unidade; picos são campanhas |
+| ★ Contratação de cuidadores e equipe | Páginas de carreiras e portais de vagas, por unidade | Crescimento de capacidade e se a contratação é o gargalo |
+| Páginas de preços e pagamento | `teardown.mjs history <url>` nas páginas de preços; Wayback das páginas de formas de pagamento | Mudanças de preço e quando adicionaram opções de Medicaid, VA ou subsídio |
+| Programas de parceiros de indicação | Páginas para hospitais, médicos, responsáveis por altas hospitalares ou escolas | Motores de indicação profissional |
+| Conteúdo para quem decide pela família | Guias sobre como pagar pelo cuidado, como escolher uma creche, sinais de alerta; `teardown.mjs sitemap-growth <domain>` | O motor de busca deles e quando foi lançado |
+| Busca paga e social | `teardown.mjs sc-ads <name> --domain <domain>` e as bibliotecas de anúncios | Quais níveis de cuidado e unidades eles pagam para preencher |
+| Eventos de visita e portas abertas | Páginas de eventos e posts sociais | O principal evento de conversão deles e sua cadência |
+| Rastreamento de chamadas | `teardown.mjs phones <url>` | Quais canais eles rastreiam separadamente |
 
-## Going Inside
+## Entrando por Dentro
 
-- **Don't book tours or assessments you won't need.** A senior living tour or in-home assessment takes a sales director or nurse's time. Only book if the user genuinely needs the care for their own family.
-- **Don't submit inquiries to placement services for research.** One inquiry is passed to many providers and triggers calls to the user.
-- With approval and a genuine need: book a tour or request information under the user's real name, then log the response time, the follow-up cadence, the questions asked, pricing transparency, and the deposit or move-in offers.
-- Never share anyone else's health, age, or family details. Never photograph residents or children.
+- **Não agende visitas ou avaliações de que você não precisará.** Uma visita a uma residência para idosos ou uma avaliação em domicílio toma o tempo de um diretor de vendas ou de uma enfermeira. Agende apenas se o usuário realmente precisar do cuidado para a própria família.
+- **Não envie consultas a serviços de colocação para fazer pesquisa.** Uma consulta é repassada a vários prestadores e dispara ligações para o usuário.
+- Com aprovação e uma necessidade genuína: agende uma visita ou peça informações sob o nome real do usuário e registre o tempo de resposta, a cadência de follow-up, as perguntas feitas, a transparência de preços e as ofertas de depósito ou de mudança.
+- Nunca compartilhe dados de saúde, idade ou família de terceiros. Nunca fotografe moradores ou crianças.
 
-## Rules That Limit Copying
+## Regras que Limitam a Cópia
 
-- **Medicare and Medicaid referrals:** the federal Anti-Kickback Statute bars paying for referrals of patients covered by federal health programs. Home health and hospice referral programs need counsel review.
-- **Placement agency rules:** some states regulate senior placement and referral agencies. Washington and Oregon, for example, require disclosures of fees and relationships. Check state rules before running or relying on a referral-fee model.
-- **Licensing and advertising:** states restrict what unlicensed providers can call themselves ("assisted living", "licensed daycare"), and many require license numbers in ads.
-- **Health and privacy:** HIPAA applies to home health and hospice providers, so the tracking limits in the healthcare pack apply. Children's photos and stories need parental consent.
-- **Reviews:** the FTC's consumer reviews rule applies, and families often post on behalf of a resident; don't solicit reviews in exchange for discounts.
+- **Indicações do Medicare e do Medicaid:** o Anti-Kickback Statute federal proíbe pagar por indicações de pacientes cobertos por programas federais de saúde. Programas de indicação de home health e hospice precisam de revisão jurídica.
+- **Regras para agências de colocação:** alguns estados regulam agências de colocação e indicação de idosos. Washington e Oregon, por exemplo, exigem a divulgação de taxas e relacionamentos. Confira as regras estaduais antes de operar ou depender de um modelo de taxa de indicação.
+- **Licenciamento e publicidade:** os estados restringem como prestadores sem licença podem se chamar ("vida assistida", "creche licenciada"), e muitos exigem números de licença nos anúncios.
+- **Saúde e privacidade:** a HIPAA se aplica a prestadores de home health e hospice, então valem os limites de rastreamento do pacote de saúde. Fotos e histórias de crianças exigem consentimento dos pais.
+- **Reviews:** a regra da FTC sobre reviews de consumidores se aplica, e as famílias muitas vezes postam em nome de um morador; não solicite reviews em troca de descontos.
 
-## Plays That Usually Transfer
+## Plays que Costumam se Transferir
 
-| Play | Run it with |
+| Play | Execute com |
 |---|---|
-| Guides for family decision makers (paying for care, choosing care) | **content-strategy**, **lead-magnets** |
-| Location pages with ratings, licensing, and real staff | **programmatic-seo**, **schema** |
-| Tour and open house program with follow-up | **events**, **emails** |
-| Professional referral partner program | **co-marketing**, **sales-enablement** |
-| Review program for families after move-in or enrollment | **referrals** |
-| Waitlist and capacity messaging for full locations | **cro**, **copywriting** |
-| Caregiver recruiting as a marketing channel | **ads**, **social** |
+| Guias para quem decide pela família (como pagar pelo cuidado, como escolher o cuidado) | **content-strategy**, **lead-magnets** |
+| Páginas de unidades com classificações, licenciamento e equipe real | **programmatic-seo**, **schema** |
+| Programa de visitas e portas abertas com follow-up | **events**, **emails** |
+| Programa de parceiros de indicação profissional | **co-marketing**, **sales-enablement** |
+| Programa de reviews para famílias depois da mudança ou da matrícula | **referrals** |
+| Mensagens de lista de espera e de capacidade para unidades lotadas | **cro**, **copywriting** |
+| Recrutamento de cuidadores como canal de marketing | **ads**, **social** |
 
-## Metrics to Ask About
+## Métricas a Perguntar
 
-- **Occupancy or enrollment rate:** filled units, clients served, or seats filled, by location.
-- **Inquiry to tour or assessment rate,** and **tour to move-in or enrollment rate.**
-- **Cost per move-in or new client:** by channel, including placement fees.
-- **Referral source mix:** families, placement agencies, hospitals and physicians, search.
-- **Length of stay or client tenure:** months per resident, client, or child.
-- **Caregiver hiring and turnover:** the capacity constraint for home care.
+- **Taxa de ocupação ou de matrícula:** unidades preenchidas, clientes atendidos ou vagas preenchidas, por unidade.
+- **Taxa de consulta para visita ou avaliação** e **taxa de visita para mudança ou matrícula.**
+- **Custo por mudança ou novo cliente:** por canal, incluindo taxas de colocação.
+- **Mix de origem das indicações:** famílias, agências de colocação, hospitais e médicos, busca.
+- **Tempo de permanência ou de relacionamento com o cliente:** meses por morador, cliente ou criança.
+- **Contratação e rotatividade de cuidadores:** a restrição de capacidade do home care.

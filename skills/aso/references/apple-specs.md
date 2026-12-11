@@ -1,111 +1,111 @@
-# Apple App Store — Official Specs & Guidelines
+# Apple App Store: Especificações e Diretrizes Oficiais
 
-All data from developer.apple.com as of March 2026.
+Todos os dados vêm de developer.apple.com, posição de março de 2026.
 
-## Character Limits
+## Limites de Caracteres
 
-| Field                   | Limit            | Indexed for Search?      | Notes                                                    |
-| ----------------------- | ---------------- | ------------------------ | -------------------------------------------------------- |
-| App Name                | 30 chars (min 2) | Yes                      | Must be unique; no trademarks, competitor names, pricing |
-| Subtitle                | 30 chars         | Yes                      | No unverifiable claims                                   |
-| Keywords                | 100 chars        | Yes (hidden)             | Commas, no spaces between terms                          |
-| Description             | 4,000 chars      | **No**                   | Plain text only, no HTML                                 |
-| Promotional Text        | 170 chars        | **No** (Apple confirmed) | Updatable without new version                            |
-| What's New              | 4,000 chars      | No                       | Required for all versions after first                    |
-| IAP Name                | 35 chars         | Yes                      | Appears in search                                        |
-| IAP Description         | 55 chars         | No                       |                                                          |
-| In-App Event Name       | 30 chars         | Yes                      | Title case required                                      |
-| In-App Event Short Desc | 50 chars         | Yes                      | Sentence case                                            |
-| In-App Event Long Desc  | 120 chars        | No                       | Sentence case                                            |
+| Campo                           | Limite              | Indexado para busca?        | Observações                                                    |
+| ------------------------------- | ------------------- | --------------------------- | -------------------------------------------------------------- |
+| Nome do app                     | 30 caracteres (mín. 2) | Sim                      | Deve ser único; sem marcas registradas, nomes de concorrentes, preços |
+| Subtítulo                       | 30 caracteres       | Sim                         | Sem alegações não verificáveis                                 |
+| Palavras-chave                  | 100 caracteres      | Sim (oculto)                | Vírgulas, sem espaços entre os termos                          |
+| Descrição                       | 4.000 caracteres    | **Não**                     | Apenas texto simples, sem HTML                                 |
+| Texto promocional               | 170 caracteres      | **Não** (confirmado pela Apple) | Atualizável sem uma nova versão                            |
+| Novidades (What's New)          | 4.000 caracteres    | Não                         | Obrigatório em todas as versões depois da primeira             |
+| Nome da compra no app (IAP)     | 35 caracteres       | Sim                         | Aparece na busca                                               |
+| Descrição da compra no app (IAP)| 55 caracteres       | Não                         |                                                                |
+| Nome do evento no app           | 30 caracteres       | Sim                         | Title case obrigatório                                         |
+| Descrição curta do evento no app| 50 caracteres       | Sim                         | Sentence case                                                  |
+| Descrição longa do evento no app| 120 caracteres      | Não                         | Sentence case                                                  |
 
-**Keywords field: plan for 100 characters per localization.** Apple's Help page
-says "up to 100 bytes", but App Store Connect's validator counts characters: a
-100-character Korean string (about 270 UTF-8 bytes) saves, and 102 characters is
-rejected with "Keywords for Korean cannot be longer than 100 characters" (observed
-December 2026). Chinese, Japanese, Korean, and Arabic listings get the full 100
-characters, not a third of it. Check the remaining count in App Store Connect before
-submitting, since Apple may change either side.
+**Campo de palavras-chave: planeje 100 caracteres por localização.** A página de Ajuda
+da Apple diz "até 100 bytes", mas o validador do App Store Connect conta caracteres: uma
+string coreana de 100 caracteres (cerca de 270 bytes em UTF-8) é salva, e 102 caracteres é
+rejeitada com "Keywords for Korean cannot be longer than 100 characters" (observado em
+dezembro de 2026). Páginas em chinês, japonês, coreano e árabe recebem os 100
+caracteres completos, e não um terço deles. Confira a contagem restante no App Store Connect antes de
+enviar, já que a Apple pode mudar qualquer um dos lados.
 
-## Screenshot Specs
+## Especificações de Screenshots
 
-| Device           | Required?     | Count | Dimensions (portrait)      |
-| ---------------- | ------------- | ----- | -------------------------- |
-| 6.9" iPhone      | **Required**  | 1-10  | 1260 x 2736                |
-| 13" iPad         | **Required**  | 1-10  | 2064 x 2752                |
-| Mac              | If applicable | 1-10  | Up to 2880 x 1800 (16:10)  |
-| Apple Watch      | If applicable | 1-10  | Varies by model            |
-| Apple TV         | If applicable | 1-10  | 1920 x 1080 or 3840 x 2160 |
-| Apple Vision Pro | If applicable | 1-10  | 3840 x 2160                |
+| Dispositivo       | Obrigatório?     | Quantidade | Dimensões (retrato)        |
+| ----------------- | ---------------- | ---------- | -------------------------- |
+| iPhone 6,9"       | **Obrigatório**  | 1-10       | 1260 x 2736                |
+| iPad 13"          | **Obrigatório**  | 1-10       | 2064 x 2752                |
+| Mac               | Se aplicável     | 1-10       | Até 2880 x 1800 (16:10)    |
+| Apple Watch       | Se aplicável     | 1-10       | Varia conforme o modelo    |
+| Apple TV          | Se aplicável     | 1-10       | 1920 x 1080 ou 3840 x 2160 |
+| Apple Vision Pro  | Se aplicável     | 1-10       | 3840 x 2160                |
 
-- Formats: JPEG, PNG
-- Apple auto-scales from required base sizes to smaller devices
+- Formatos: JPEG, PNG
+- A Apple redimensiona automaticamente a partir dos tamanhos-base obrigatórios para os dispositivos menores
 
-## App Preview Video Specs
+## Especificações do Vídeo de Preview do App
 
-- **Count:** Up to 3 per app
-- **Duration:** 15-30 seconds
-- **Max file size:** 500 MB
-- **Codecs:** H.264 (10-12 Mbps, up to 30fps) or ProRes 422 HQ
-- **Audio:** Stereo, 256 kbps AAC or PCM, 44.1/48 kHz
-- **Formats:** .mov, .m4v, .mp4
-- **Behavior:** Autoplays muted on product page (iOS 11+)
+- **Quantidade:** Até 3 por app
+- **Duração:** 15-30 segundos
+- **Tamanho máximo do arquivo:** 500 MB
+- **Codecs:** H.264 (10-12 Mbps, até 30fps) ou ProRes 422 HQ
+- **Áudio:** Estéreo, AAC de 256 kbps ou PCM, 44,1/48 kHz
+- **Formatos:** .mov, .m4v, .mp4
+- **Comportamento:** Reproduz automaticamente sem som na página do produto (iOS 11+)
 
 ## Custom Product Pages (CPPs)
 
-- **Max:** 70 additional pages (plus 1 default)
-- **Customizable:** Screenshots, promotional text, app previews, deep links (iOS 18+)
-- **Keywords:** Each keyword combo must be unique to a single CPP
-- **Review:** Submitted to App Review independently of app updates
-- **Organic search:** CPPs appear in organic search results since July 2025
-- **Performance:** +2.5 percentage points for organic-search referrals vs the default page; across all CPP traffic the average lift is +5.9% for apps (see [benchmarks.md](benchmarks.md))
+- **Máximo:** 70 páginas adicionais (mais 1 padrão)
+- **Personalizável:** Screenshots, texto promocional, previews do app, deep links (iOS 18+)
+- **Palavras-chave:** Cada combinação de palavras-chave deve ser exclusiva de uma única CPP
+- **Revisão:** Enviadas ao App Review independentemente das atualizações do app
+- **Busca orgânica:** As CPPs aparecem nos resultados de busca orgânica desde julho de 2025
+- **Desempenho:** +2,5 pontos percentuais nos acessos vindos da busca orgânica em relação à página padrão; em todo o tráfego de CPPs, o ganho médio é de +5,9% para apps (veja [benchmarks.md](benchmarks.md))
 
-## Product Page Optimization (A/B Testing)
+## Product Page Optimization (Teste A/B)
 
-- **Treatments:** Up to 3 vs original
-- **Testable:** App icons, screenshots, app preview videos
-- **NOT testable:** Title, subtitle, description, keywords
-- **Concurrent tests:** 1 per app
-- **Max duration:** 90 days
-- **Icon constraint:** All icon variants must be in the published app binary
-- **Confidence:** Apple recommends 90% threshold (Bayesian method)
-- **Cannot modify** a test once started
+- **Tratamentos:** Até 3 contra o original
+- **Testável:** Ícones do app, screenshots, vídeos de preview do app
+- **NÃO testável:** Título, subtítulo, descrição, palavras-chave
+- **Testes simultâneos:** 1 por app
+- **Duração máxima:** 90 dias
+- **Restrição do ícone:** Todas as variantes de ícone devem estar no binário publicado do app
+- **Confiança:** A Apple recomenda um limiar de 90% (método bayesiano)
+- **Não é possível modificar** um teste depois de iniciado
 
-## In-App Events
+## Eventos no App
 
-- **Max approved:** 15 in App Store Connect at once
-- **Max published:** 10 on App Store simultaneously
-- **Max duration:** 31 days per event
-- **Pre-event promotion:** Up to 14 days before start
-- **Badge types:** Challenge, Competition, Live Event, Major Update, New Season, Premiere, Special Event
+- **Máximo aprovados:** 15 no App Store Connect ao mesmo tempo
+- **Máximo publicados:** 10 na App Store simultaneamente
+- **Duração máxima:** 31 dias por evento
+- **Promoção pré-evento:** Até 14 dias antes do início
+- **Tipos de badge:** Challenge, Competition, Live Event, Major Update, New Season, Premiere, Special Event
 
-**Event card image:** 16:9, min 1920x1080, max 3840x2160
-**Event details image:** 9:16, min 1080x1920, max 2160x3840
+**Imagem do card do evento:** 16:9, mín. 1920x1080, máx. 3840x2160
+**Imagem de detalhes do evento:** 9:16, mín. 1080x1920, máx. 2160x3840
 
-**Not suitable:** Repetitive daily tasks, price promotions without new content, general awareness campaigns.
+**Não adequados:** Tarefas diárias repetitivas, promoções de preço sem conteúdo novo, campanhas gerais de awareness.
 
-## Ratings & Reviews
+## Notas e Avaliações
 
-- **SKStoreReviewController:** Max 3 prompts per 365-day period
-- System controls display frequency (may show fewer than 3)
-- Do not use custom buttons to request reviews
-- Developers can respond to all reviews in App Store Connect
-- Summary rating is territory-specific
+- **SKStoreReviewController:** No máximo 3 solicitações por período de 365 dias
+- O sistema controla a frequência de exibição (pode mostrar menos de 3)
+- Não use botões personalizados para solicitar avaliações
+- Os desenvolvedores podem responder a todas as avaliações no App Store Connect
+- A nota resumida é específica por território
 
-## Metadata Rejection Triggers (App Review Guidelines)
+## Gatilhos de Rejeição de Metadados (App Review Guidelines)
 
-| Guideline | Rejection Trigger                                                         |
-| --------- | ------------------------------------------------------------------------- |
-| 2.3.1     | Hidden features, misleading marketing, false pricing                      |
-| 2.3.2     | Not disclosing IAPs in description/screenshots                            |
-| 2.3.3     | Screenshots that don't show app in use (only splash/login)                |
-| 2.3.4     | Preview videos using non-app content                                      |
-| 2.3.5     | Wrong category selected                                                   |
-| 2.3.7     | Keyword stuffing: trademarks, competitor names, pricing, irrelevant terms |
-| 2.3.8     | Metadata not appropriate for all audiences (must be 4+ rated)             |
-| 2.3.10    | Other platform names/imagery (Android, etc.) in metadata                  |
-| 2.3.12    | Generic What's New for significant changes                                |
-| 2.3.13    | Inaccurate in-app event metadata                                          |
+| Diretriz | Gatilho de rejeição                                                              |
+| -------- | -------------------------------------------------------------------------------- |
+| 2.3.1    | Funcionalidades ocultas, marketing enganoso, preços falsos                        |
+| 2.3.2    | Não divulgar compras no app na descrição/screenshots                              |
+| 2.3.3    | Screenshots que não mostram o app em uso (só splash/login)                        |
+| 2.3.4    | Vídeos de preview com conteúdo que não é do app                                   |
+| 2.3.5    | Categoria errada selecionada                                                      |
+| 2.3.7    | Keyword stuffing: marcas registradas, nomes de concorrentes, preços, termos irrelevantes |
+| 2.3.8    | Metadados inadequados para todos os públicos (devem ter classificação 4+)         |
+| 2.3.10   | Nomes/imagens de outras plataformas (Android etc.) nos metadados                  |
+| 2.3.12   | "Novidades" genérico para mudanças significativas                                 |
+| 2.3.13   | Metadados imprecisos de eventos no app                                            |
 
-Sources: developer.apple.com/app-store/product-page/,
+Fontes: developer.apple.com/app-store/product-page/,
 developer.apple.com/app-store/search/,
 developer.apple.com/app-store/review/guidelines/

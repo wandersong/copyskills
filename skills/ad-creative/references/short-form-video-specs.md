@@ -1,213 +1,213 @@
-# Short-Form Vertical Video — Production Spec & Creator Formats
+# Vídeo Vertical Curto: Especificação de Produção e Formatos de Creator
 
-The platform-craft layer beneath any 9:16 video for TikTok, Reels, or Shorts — the constraints that decide whether a good idea survives contact with the feed — plus a tiered library of creator/UGC and founder formats that consistently perform for growth and paid.
+A camada de ofício de plataforma por baixo de qualquer vídeo 9:16 para TikTok, Reels ou Shorts (as restrições que decidem se uma boa ideia sobrevive ao contato com o feed), mais uma biblioteca em níveis de formatos de creator/UGC e de fundador que rendem de forma consistente para crescimento e mídia paga.
 
-Part 1 (the spec) applies to **every** vertical video this skill produces — the iMessage reveals in [imessage-video-ads.md](imessage-video-ads.md), the motion ads in [motion-video-ads.md](motion-video-ads.md), and the creator formats below. Part 2 is the format library.
+A Parte 1 (a especificação) se aplica a **todo** vídeo vertical que esta skill produz: as revelações de iMessage em [imessage-video-ads.md](imessage-video-ads.md), os anúncios em motion em [motion-video-ads.md](motion-video-ads.md) e os formatos de creator abaixo. A Parte 2 é a biblioteca de formatos.
 
 ---
 
-## Part 1 — The Vertical Video Spec
+## Parte 1: A Especificação de Vídeo Vertical
 
 ### Canvas
-- **1080×1920 (9:16), 30fps, MP4.** Footage of any resolution/orientation is center-cropped to fill (`object-fit: cover`) — mixed source resolutions are fine.
+- **1080×1920 (9:16), 30 fps, MP4.** Filmagens de qualquer resolução/orientação são cortadas no centro para preencher (`object-fit: cover`); misturar resoluções de origem não é problema.
 
-### Safe zones (the single most-missed constraint)
-Platform UI covers the frame edges — the action rail, caption stack, music button, and account row all sit *on top of* your video. Text or key visuals in those bands get covered. Keep everything inside the **cross-platform safe band** — the worst case of TikTok and IG Reels margins on a 1080×1920 canvas:
+### Zonas seguras (a restrição mais esquecida)
+A interface das plataformas cobre as bordas do quadro: a barra de ações, a pilha de legendas, o botão de música e a linha da conta ficam todos *por cima* do seu vídeo. Texto ou visuais importantes nessas faixas ficam cobertos. Mantenha tudo dentro da **faixa segura multiplataforma**: o pior caso entre as margens do TikTok e do IG Reels num canvas de 1080×1920:
 
-| Edge | Keep clear | Why |
+| Borda | Mantenha livre | Por quê |
 |---|---|---|
-| **Top** | 220px | TikTok tabs + IG account row |
-| **Bottom** | 500px | Caption / music / CTA stack (both platforms) |
-| **Left** | 180px | Symmetry with right |
-| **Right** | 180px | Action rail (like/comment/share/music) |
+| **Topo** | 220px | Abas do TikTok + linha da conta do IG |
+| **Base** | 500px | Pilha de legenda / música / CTA (as duas plataformas) |
+| **Esquerda** | 180px | Simetria com a direita |
+| **Direita** | 180px | Barra de ações (curtir/comentar/compartilhar/música) |
 
-**Result: a 720×1200 centered text band, from y=220 to y=1420.** Compose all captions and load-bearing visuals inside it. Preview against a safe-zone overlay before a big push. (These numbers drift with app updates — re-verify occasionally; they're a well-sourced worst-case, not a permanent law.)
+**Resultado: uma faixa de texto centralizada de 720×1200, de y=220 a y=1420.** Componha todas as legendas e visuais essenciais dentro dela. Confira com uma sobreposição de zona segura antes de um grande investimento. (Esses números mudam com as atualizações dos apps: reverifique de vez em quando; são um pior caso bem fundamentado, não uma lei permanente.)
 
-### Caption style (classic TikTok)
-White fill, black outline, **no background pill** — the native look that reads as organic, not as an ad:
+### Estilo de legenda (TikTok clássico)
+Preenchimento branco, contorno preto, **sem pílula de fundo**: o visual nativo que parece orgânico, e não anúncio:
 
 ```css
 color: #fff;
-font-family: "TikTok Sans", sans-serif;  /* or a close variable sans; embed it, don't assume it's installed */
+font-family: "TikTok Sans", sans-serif;  /* ou uma sans variável parecida; embuta a fonte, não presuma que está instalada */
 font-weight: 700;
-paint-order: stroke fill;                  /* stroke behind fill — keeps glyphs crisp */
+paint-order: stroke fill;                  /* contorno atrás do preenchimento: mantém os glifos nítidos */
 -webkit-text-stroke: 8px #000;
 text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
 ```
 
-- **Captions are static** — no entrance/exit transitions. A caption is at full visibility on the first frame of its window, and its window matches its video segment exactly (same start, same end). Animated captions read as "made by a brand."
-- **Auto-size to fit the band.** Start at ~58px and shrink in ~2px steps until the text fits the safe band (fit box ~1150px tall), floor ~26px. Never overflow the band, never clip mid-glyph. Long wall-of-text hooks are a *supported* input, not a failure case — they just shrink. Re-measure after the font actually loads (`document.fonts.ready`) so sizing uses the real face, not a fallback.
+- **As legendas são estáticas**: sem transições de entrada/saída. A legenda está totalmente visível no primeiro quadro da sua janela, e a janela coincide exatamente com o trecho de vídeo (mesmo início, mesmo fim). Legendas animadas parecem "feitas por uma marca".
+- **Ajuste automático de tamanho para caber na faixa.** Comece em ~58px e reduza em passos de ~2px até o texto caber na faixa segura (caixa de ajuste de ~1150px de altura), mínimo de ~26px. Nunca estoure a faixa, nunca corte no meio de um glifo. Ganchos longos em paredão de texto são uma entrada *suportada*, não um caso de falha: apenas encolhem. Meça de novo depois que a fonte realmente carregar (`document.fonts.ready`) para que o ajuste use a fonte real, e não uma reserva.
 
-### Audio defaults (and the organic-vs-baked decision)
-- **Mute clip audio by default; let one music track carry the sound.** Per-clip audio is opt-in (e.g., keep a creator's voice at full, mute B-roll).
-- **Fade music out over the final ~0.8s** — a hard cut to silence reads as broken.
-- **The organic call:** for organic TikTok/Reels, often post **without baked-in music** and attach the trending sound *in-app* — the platform's algorithm rewards native/trending audio, and an in-app sound is discoverable/attachable by others. **Bake the music in** for paid ads and anywhere you can't attach a native sound (some cross-posting, some platforms). This one decision meaningfully affects organic reach.
+### Padrões de áudio (e a decisão orgânico vs. embutido)
+- **Silencie o áudio dos clipes por padrão; deixe uma única faixa de música carregar o som.** O áudio por clipe é opcional (por exemplo, manter a voz de um creator no volume total e silenciar o B-roll).
+- **Faça fade out da música nos ~0,8 s finais**: um corte seco para o silêncio parece defeito.
+- **A decisão orgânica:** em TikTok/Reels orgânicos, muitas vezes é melhor postar **sem música embutida** e anexar o som em alta *dentro do app*: o algoritmo da plataforma recompensa áudio nativo/em alta, e um som dentro do app pode ser descoberto/anexado por outras pessoas. **Embuta a música** em anúncios pagos e em qualquer lugar onde não dê para anexar um som nativo (alguns cross-posts, algumas plataformas). Essa decisão afeta significativamente o alcance orgânico.
 
-### Determinism (if you generate programmatically)
-Renders must be reproducible: no clocks (`Date.now()`), no `Math.random()`, no network fetches at render time. Same inputs → same MP4, every time. (Applies whether you're on Remotion, HyperFrames, or an ffmpeg pipeline — see the `video` skill for framework choice.)
-
----
-
-## Part 2 — Creator Format Library
-
-UGC- and creator-driven short-form formats that reliably perform for growth and paid. Each is a *structure*, not a script — feed it your own footage and hook. All obey Part 1.
-
-**Tiers** rank a format on one axis: does it *scale a cold ad into net-new audiences* (a "unicorn scaling" format), or does it just *convert people already in mid/low funnel* (a "supporting cast" format)? **S** = the rare formats that both scale cold and carry heavy education. **A** = scales up well. **B** = solid supporting cast under the right conditions. **C** = situational or operationally complex (rights, specific talent, or better faked than captured). Build a *portfolio* across tiers — don't expect every format to scale. Meta's persona-based delivery is why creator-fronted formats (Yapper, Investigation, Authority, VSL) rank so high: they reach personas natively through the creators those personas already follow. For the full 51-format taxonomy and where each sits, see [meta-creative-formats.md](meta-creative-formats.md) (companion reference) and the tier/portfolio logic in [ads/references/meta-decision-system.md](../../ads/references/meta-decision-system.md).
-
-### Format 1 — Reaction + Demo (hard cut) · A
-**Shape:** creator reaction clip with a hook caption → **hard cut** to an app/product demo screen recording. ~9–12s total.
-
-```
-[ reaction · ~3s · hook caption ] → [ demo · full length · optional payoff caption ]
-```
-
-- **When:** you have (or can get) a genuine-feeling creator reaction and a crisp demo. The workhorse UGC format for apps/tools.
-- **The hook caption** rides the reaction segment and does all the selling — it's the ad. Write it as the reaction's inner monologue ("i was about to hit it and this app talked me out of it"), not a product claim.
-- **The hard cut is the mechanic** — no transition. Reaction earns attention, cut delivers the payoff. Optional second caption on the demo lands the result ("12/12 cravings resisted").
-- Sourcing: real UGC reactions are the input bottleneck; the format is only as good as the reaction's authenticity.
-
-### Format 2 — "No Yapping" Split-Screen Tutorial · B
-**Shape:** silent, fast tutorial. Fullscreen intro → **50/50 split** (typing/action on one half, live result on the other), step captions at the seam. The "…but no yapping" promise = pure value, no talking.
-
-```
-[ intro · fullscreen · hook ] → [ split: input | output · ordered step captions at the seam ]
-```
-
-- **When:** a how-to where *showing* beats *narrating* — setup flows, prompt walkthroughs, tool tutorials. The silence is the selling point (people watch muted; "no yapping" filters for high-intent).
-- **Captions carry the steps** — ordered, static, one per beat, placed at the split seam so both halves stay visible. Auto-size per Part 1.
-- No voiceover; music-only (see the organic-sound note). Pace tight — dead air kills retention.
-
-### Format 3 — Greenscreen Reaction · A
-**Shape:** one video plays fullscreen; the creator is **cut out of their background** (greenscreen/segmentation) and composited on top — reacting to or narrating over the underlying content. Optionally start centered, then shrink/drag into a corner so the underlying video takes over.
-
-```
-[ fullscreen video (e.g. a screen recording / another post) + creator cutout overlay · optional hook text ]
-```
-
-- **When:** reacting to a competitor's post, a trend, a screen recording, or your own product — the TikTok-native "let me react to this" format. Reads as commentary, which the algorithm and audience treat as organic.
-- **Both soundtracks can coexist** (underlying video + creator), unlike the mute-by-default rule — the reaction voice is the point here.
-- The corner-drag move (creator starts big to establish presence, then shrinks to let the content breathe) is the signature beat.
-
-### Format 4 — Yapper · A
-**Shape:** one creator talks straight to camera, telling a personal story that lands on your product. No cuts required — the story *is* the ad. ~20–60s.
-
-```
-[ creator talking to camera · hook line first · personal story → product as the resolution ]
-```
-
-- **When:** you have the *right* creator (a person who reads as one level above the viewer, excited and specific) and a *scripted* story with a real narrative arc. Hard to nail — needs creator + script + setting all working — but scales into cold audiences when it lands.
-- **Mechanics:** open on a strong take or a story hook ("I almost cancelled this app three times"), not a product claim. Structure as hook → story → the product entering as the turn, never as a feature list. Captions on (Part 1 style); low-fi setting (car, walk, one spot) reads native. Flat energy kills it — the delivery carries the format.
-- Casting is the bottleneck: the format fails on the wrong creator far more than on the wrong script.
-
-### Format 5 — Amateur Investigation · A
-**Shape:** a creator "investigates" your product, niche, or a question on the viewer's behalf — visiting places, comparing options, testing claims. The discovery arc is the retention engine.
-
-```
-[ creator sets up the question · goes and investigates (real footage) · lands on your product as the finding ]
-```
-
-- **When:** your product wins on comparison or holds up to scrutiny — the investigation earns the recommendation instead of asserting it. Scales cold because it plays as content, not an ad.
-- **Mechanics:** frame a genuine question ("are dealership warranties actually worth it?"), let the creator do legwork on camera, and let your product surface as the *conclusion the investigation reached* — not a sponsor slot. Real-world capture (locations, comparisons) is the credibility.
-
-### Format 6 — David & Goliath · A
-**Shape:** position the brand as the underdog (David) against a big industry, incumbent, or broken status quo (Goliath). Root-for-you storytelling.
-
-```
-[ name the Goliath (the villain / broken norm) · the brand's fight against it · why you win / how you're different ]
-```
-
-- **When:** you have a real antagonist — a bloated incumbent, an industry practice that rips people off, a category default that's worse than yours. The story makes the viewer *want* you to win.
-- **Mechanics:** make the Goliath concrete and the stakes emotional; the brand's origin ("we built this because X was broken") powers it. Pairs naturally with founder delivery. Don't manufacture a villain that isn't real — the format lives or dies on a genuine antagonist.
-
-### Format 7 — Authority · A
-**Shape:** a credentialed expert — doctor, dermatologist, engineer, practitioner — presents or endorses the product on the strength of their expertise.
-
-```
-[ expert on camera (credentials clear) · the problem in their domain · why this product is the right answer ]
-```
-
-- **When:** hyper-competitive, trust-gated niches (supplements, skincare, health, anything regulated) where a credential does the persuading UGC can't. Adds validation and creative diversity beyond creator UGC.
-- **Mechanics:** the expert must be real and the claims must be true and substantiated — this format sits closest to regulatory risk. Route health/medical/financial claims through legal review; never fabricate credentials or put words in an expert's mouth. Follows the skill's Grounded Inputs rules strictly.
-
-### Format 8 — VSL (Video Sales Letter) · S
-**Shape:** long-form (60s to several minutes) direct-response video that educates before it sells — problem → mechanism → proof → offer.
-
-```
-[ hook + problem · why it happens (the mechanism) · the solution + proof · the offer + CTA ]
-```
-
-- **When:** the sale needs *upfront education* — health, wellness, fitness, finance, anything where the buyer must understand the mechanism before they'll convert. One of the few formats that both scales cold and carries heavy teaching, hence S-tier.
-- **Mechanics:** the craft is in the script — a tight problem hook, a believable mechanism, stacked proof, and a clear offer. Retention is engineered beat by beat (open loops, mid-script turns that add a new fact). Captions throughout; a real person or voiceover-over-broll both work. This is a writing discipline first — invest in the script.
-
-### Format 9 — Green-Screen Commentary · A
-**Shape:** the creator talks *over* full-frame imagery — screenshots, product shots, charts, a competitor's page — pairing an educational take with the visual it references. (Distinct from Format 3's reaction: this is a *teaching* overlay, not a reaction to a post.)
-
-```
-[ creator cutout + full-frame reference imagery behind them · educational narration keyed to what's on screen ]
-```
-
-- **When:** apparel, and anything with an educational angle where *showing the thing while explaining it* beats talking alone. Reads as commentary/teaching, which delivery treats as organic.
-- **Mechanics:** swap the background imagery to match each beat of the narration (the visual should always illustrate the current point). Creator voice carries; keep the take genuinely useful, not a disguised pitch.
-
-### Format 10 — Conversation · B
-**Shape:** two people in a real exchange — interview, dialogue, back-and-forth — where the product surfaces naturally in the conversation.
-
-```
-[ two people talking · a real question/answer exchange · product enters as part of the dialogue ]
-```
-
-- **When:** you can stage a genuine-feeling two-person dynamic and the product fits a natural conversational moment. Solid supporting cast; converts more than it scales cold.
-- **Mechanics:** hard to execute — the chemistry and the naturalness are the whole thing; scripted-sounding dialogue kills it. Best when the exchange surfaces a real objection and answers it in-flow.
-
-### Format 11 — Duet / Reaction · C (rights needed)
-**Shape:** react to, duet, or stitch another creator's video — your commentary alongside or after their clip.
-
-```
-[ original creator's clip · your reaction / duet / stitch responding to it ]
-```
-
-- **When:** there's a specific post worth responding to and it earns net-new pockets of audience. Situational.
-- **Mechanics:** **you need rights** from the original creator to use their footage in a paid ad — this is the operational gate, not the creative. Without cleared rights, don't run it as an ad.
-
-### Format 12 — ASMR · C
-**Shape:** sensory-forward, sound-led video — tapping, unboxing, application, texture — with the product as the sensory object.
-
-```
-[ close-up sensory action · product-forward · ASMR audio carries (no VO) ]
-```
-
-- **When:** pet, beauty, food, or tactile products where the sensory experience *is* the appeal. Situational and needs the right ASMR-native creator.
-- **Mechanics:** breaks the mute-by-default rule — the audio is the point; capture it clean. Requires talent who actually shoots ASMR; a generalist creator can't fake the sensory craft.
-
-### Format 13 — Street Interview · C ("often better to fake")
-**Shape:** person-on-the-street questions — real or recreated — capturing candid reactions to your product or category question.
-
-```
-[ on-the-street setup · question to passersby · candid answers → your angle ]
-```
-
-- **When:** you want the credibility of unscripted public reaction. Situational and operationally heavy to capture honestly.
-- **Mechanics:** honest capture is painful (releases, dead takes, weather, luck), so this format is **often better staged/recreated** with the same visual language — the recreated version is faster, controllable, and reads the same. If you do stage it, keep the claims real (Grounded Inputs still apply).
-
-### Founder / Organic Vlog Structures
-
-For **founder-led video ads** and organic-native brand content, four narrative structures (Oren John) give a founder something to *say*, and a shooting + edit system makes it fast to produce. These aren't a separate tier — they're the story arc *inside* a Yapper, Investigation, or vlog. Founder's content is typically a brand's *first* top performer: telling the story of *why* you built the brand auto-connects with same-problem buyers.
-
-**The four structures (pick the arc, then shoot to it):**
-- **Hero's journey** — run whatever's happening in the business through: problem → backstory → attempt → failure → epiphany → breakthrough → cliffhanger. The reframe matters more than the events. Lets you post *less* — one great story-vlog a week can beat daily content because people follow the journey. (For this arc specifically, it's fine to run the raw situation through an LLM *for the outline only* — feed brand/persona context, ask for a 60–90s hero's-journey outline — then write the words yourself.)
-- **Math** — money as the lever: a cost breakdown or a fixed-budget challenge ("I spent $200 on Meta ads. Here's the breakdown."). *Unexpectedly cheap* outperforms expensive; the affordability question creates intrinsic curiosity. Don't use luxury as the hook — it doesn't scale and reads as a flex.
-- **Shiny object** — anchor on something visually novel the viewer hasn't seen and that you have *access* to (your factory, a machine, a craft process, a trade show). Never money/luxury as the shiny object.
-- **Niche guide with expertise** — narrate the real world through your professional lens ("what I'd avoid as an interior designer," filmed in the store). A *learner* POV works too — just be honest which you are. Getting out into the world is the cheat code while everyone else yaps in their car.
-
-**The three-capture shooting system** (makes any of the above fast):
-- Film every moment **three ways — close / medium / wide (0.5x)** — to maximize usable footage from any moment.
-- **2–3 second clips only** — many small clips, never long roaming takes (easy timeline assembly).
-- **Motion rule:** if the subject is moving, hold the phone static; if nothing's moving, add a slow push-in or side-slide.
-- Do the activity first, then run back through at the end (~5 min) grabbing three angles of 10–12 things — less interrupting.
-- One phone folder per trip; **favorite your single best "hook shot"** so the opener is pre-chosen. Get **≥5 shots of yourself** — you're the through-line.
-
-**The 0.5–1s cut formula** (the edit): every shot is **0.5–1 second** — a 45-second voiceover becomes ~45 one-second shots. Record the voiceover/talk track first, lay clips under it, reorder, trim. Cut in CapCut or Instagram's Edits app — don't reach for Premiere/DaVinci. This cut cadence is the vlog-speed cousin of Format 1's hard cut, and it's what makes the footage read as energetic rather than slow.
+### Determinismo (se você gera de forma programática)
+As renderizações devem ser reproduzíveis: sem relógios (`Date.now()`), sem `Math.random()`, sem requisições de rede na hora da renderização. Mesmas entradas → mesmo MP4, sempre. (Vale se você usa Remotion, HyperFrames ou um pipeline ffmpeg; veja a skill `video` para a escolha de framework.)
 
 ---
 
-*Vertical-video spec (safe-zone band, caption recipe, auto-sizing, organic-vs-baked audio) and the first three creator formats are distilled from Daniel Hangan's `reelclaw-templates` (built on HeyGen's HyperFrames; TikTok Sans redistributed under SIL OFL 1.1) — patterns credited, no code vendored. The tiered format library (Yapper, Investigation, David & Goliath, Authority, VSL, and the tier logic) is adapted from Dara Denney's Meta creative-type tier list; the founder / organic-vlog structures, three-capture shooting system, and 0.5–1s cut formula are adapted from Oren John's vlog + yapping playbooks — sources credited, expressed originally. Safe-zone numbers are a cross-platform worst case; re-verify against current app UI. For framework/tooling choices to actually render these, see the `video` skill.*
+## Parte 2: Biblioteca de Formatos de Creator
+
+Formatos curtos guiados por UGC e por creators que rendem de forma confiável para crescimento e mídia paga. Cada um é uma *estrutura*, não um roteiro: alimente-a com suas próprias filmagens e seu gancho. Todos obedecem à Parte 1.
+
+Os **níveis** ranqueiam um formato em um único eixo: ele *escala um anúncio frio para públicos inéditos* (um formato "unicórnio de escala") ou apenas *converte pessoas que já estão no meio/fundo do funil* (um formato de "elenco de apoio")? **S** = os raros formatos que escalam em público frio e ainda carregam muita educação. **A** = escala bem. **B** = elenco de apoio sólido nas condições certas. **C** = situacional ou operacionalmente complexo (direitos, talento específico, ou melhor simulado do que captado). Monte um *portfólio* entre os níveis: não espere que todo formato escale. A entrega baseada em personas da Meta é o motivo de formatos protagonizados por creators (Yapper, Investigação, Autoridade, VSL) ficarem tão no alto: eles alcançam personas de forma nativa por meio dos creators que essas personas já seguem. Para a taxonomia completa dos 51 formatos e onde cada um fica, veja [meta-creative-formats.md](meta-creative-formats.md) (referência complementar) e a lógica de níveis/portfólio em [ads/references/meta-decision-system.md](../../ads/references/meta-decision-system.md).
+
+### Formato 1: Reação + Demo (corte seco) · A
+**Estrutura:** clipe de reação do creator com legenda de gancho → **corte seco** para uma gravação de tela de demo do app/produto. ~9–12 s no total.
+
+```
+[ reação · ~3 s · legenda de gancho ] → [ demo · duração completa · legenda opcional de resultado ]
+```
+
+- **Quando:** você tem (ou consegue) uma reação de creator com aparência genuína e uma demo nítida. O formato de UGC de trabalho para apps/ferramentas.
+- **A legenda de gancho** acompanha o trecho da reação e faz toda a venda: ela é o anúncio. Escreva-a como o monólogo interno da reação ("eu ia apertar e esse app me convenceu do contrário"), não como uma afirmação sobre o produto.
+- **O corte seco é a mecânica**: sem transição. A reação conquista a atenção, o corte entrega o resultado. Uma segunda legenda opcional na demo fecha o resultado ("12/12 desejos resistidos").
+- Fonte: reações reais de UGC são o gargalo de insumo; o formato é tão bom quanto a autenticidade da reação.
+
+### Formato 2: Tutorial em Tela Dividida "Sem Enrolação" · B
+**Estrutura:** tutorial silencioso e rápido. Introdução em tela cheia → **divisão 50/50** (digitação/ação de um lado, resultado ao vivo do outro), legendas dos passos na junção. A promessa "…mas sem enrolação" = valor puro, sem conversa.
+
+```
+[ introdução · tela cheia · gancho ] → [ divisão: entrada | saída · legendas de passo em ordem na junção ]
+```
+
+- **Quando:** um passo a passo em que *mostrar* vence *narrar*: fluxos de configuração, walkthroughs de prompts, tutoriais de ferramentas. O silêncio é o diferencial (as pessoas assistem no mudo; "sem enrolação" filtra por alta intenção).
+- **As legendas carregam os passos**: ordenadas, estáticas, uma por momento, posicionadas na junção da divisão para que as duas metades continuem visíveis. Ajuste o tamanho automaticamente conforme a Parte 1.
+- Sem locução; só música (veja a nota sobre som orgânico). Ritmo enxuto: tempo morto mata a retenção.
+
+### Formato 3: Reação em Chroma Key · A
+**Estrutura:** um vídeo toca em tela cheia; o creator é **recortado do fundo** (chroma key/segmentação) e composto por cima, reagindo ou narrando sobre o conteúdo de baixo. Opcionalmente comece centralizado e depois encolha/arraste para um canto, para que o vídeo de baixo assuma.
+
+```
+[ vídeo em tela cheia (por exemplo, uma gravação de tela / outro post) + recorte do creator sobreposto · texto de gancho opcional ]
+```
+
+- **Quando:** reagir ao post de um concorrente, a uma tendência, a uma gravação de tela ou ao seu próprio produto: o formato "deixa eu reagir a isso" nativo do TikTok. Parece comentário, que o algoritmo e o público tratam como orgânico.
+- **As duas trilhas sonoras podem coexistir** (vídeo de baixo + creator), ao contrário da regra de silenciar por padrão: a voz da reação é o ponto aqui.
+- O movimento de arrastar para o canto (o creator começa grande para estabelecer presença e depois encolhe para o conteúdo respirar) é o momento-assinatura.
+
+### Formato 4: Yapper · A
+**Estrutura:** um creator fala direto para a câmera, contando uma história pessoal que termina no seu produto. Não precisa de cortes: a história *é* o anúncio. ~20–60 s.
+
+```
+[ creator falando para a câmera · linha de gancho primeiro · história pessoal → produto como a resolução ]
+```
+
+- **Quando:** você tem o creator *certo* (alguém que parece um nível acima do espectador, empolgado e específico) e uma história *roteirizada* com um arco narrativo real. Difícil de acertar: exige creator + roteiro + cenário funcionando juntos, mas escala em público frio quando pega.
+- **Mecânica:** abra com uma opinião forte ou um gancho de história ("quase cancelei esse app três vezes"), não com uma afirmação sobre o produto. Estruture como gancho → história → o produto entrando como a virada, nunca como lista de funcionalidades. Legendas ligadas (estilo da Parte 1); cenário low-fi (carro, caminhada, um único lugar) parece nativo. Energia sem graça mata o formato: a entrega carrega tudo.
+- O casting é o gargalo: o formato falha muito mais pelo creator errado do que pelo roteiro errado.
+
+### Formato 5: Investigação Amadora · A
+**Estrutura:** um creator "investiga" seu produto, nicho ou uma pergunta em nome do espectador: visitando lugares, comparando opções, testando afirmações. O arco de descoberta é o motor de retenção.
+
+```
+[ creator apresenta a pergunta · sai para investigar (filmagem real) · chega ao seu produto como a descoberta ]
+```
+
+- **Quando:** seu produto vence na comparação ou resiste ao escrutínio: a investigação conquista a recomendação em vez de afirmá-la. Escala em público frio porque funciona como conteúdo, não como anúncio.
+- **Mecânica:** enquadre uma pergunta genuína ("as garantias estendidas de concessionária valem mesmo a pena?"), deixe o creator fazer o trabalho de campo diante da câmera e deixe seu produto surgir como a *conclusão a que a investigação chegou*, não como um espaço de patrocinador. A captação do mundo real (locais, comparações) é a credibilidade.
+
+### Formato 6: Davi e Golias · A
+**Estrutura:** posicione a marca como o azarão (Davi) contra uma grande indústria, um incumbente ou um status quo falho (Golias). Storytelling de torcer por você.
+
+```
+[ nomeie o Golias (o vilão / norma falha) · a luta da marca contra ele · por que você vence / como você é diferente ]
+```
+
+- **Quando:** você tem um antagonista real: um incumbente inchado, uma prática do setor que lesa as pessoas, um padrão da categoria pior que o seu. A história faz o espectador *querer* que você vença.
+- **Mecânica:** torne o Golias concreto e as apostas emocionais; a origem da marca ("criamos isso porque X estava quebrado") alimenta o formato. Combina naturalmente com a entrega do fundador. Não fabrique um vilão que não é real: o formato vive ou morre com um antagonista genuíno.
+
+### Formato 7: Autoridade · A
+**Estrutura:** um especialista com credenciais (médico, dermatologista, engenheiro, profissional da área) apresenta ou endossa o produto com base na sua expertise.
+
+```
+[ especialista na câmera (credenciais claras) · o problema no domínio dele · por que este produto é a resposta certa ]
+```
+
+- **Quando:** nichos hipercompetitivos e dependentes de confiança (suplementos, skincare, saúde, qualquer coisa regulada) em que uma credencial persuade como o UGC não consegue. Acrescenta validação e diversidade criativa além do UGC de creators.
+- **Mecânica:** o especialista precisa ser real e as afirmações precisam ser verdadeiras e comprovadas: este formato é o que mais se aproxima do risco regulatório. Encaminhe afirmações de saúde/médicas/financeiras para a revisão jurídica; nunca fabrique credenciais nem ponha palavras na boca de um especialista. Segue rigorosamente as regras de Insumos Embasados da skill.
+
+### Formato 8: VSL (Carta de Vendas em Vídeo) · S
+**Estrutura:** vídeo de resposta direta de longa duração (60 s a vários minutos) que educa antes de vender: problema → mecanismo → prova → oferta.
+
+```
+[ gancho + problema · por que acontece (o mecanismo) · a solução + prova · a oferta + CTA ]
+```
+
+- **Quando:** a venda precisa de *educação logo de início*: saúde, bem-estar, fitness, finanças, qualquer coisa em que o comprador precisa entender o mecanismo antes de converter. Um dos poucos formatos que escalam em público frio e ainda carregam muito ensino, daí o nível S.
+- **Mecânica:** o ofício está no roteiro: um gancho de problema enxuto, um mecanismo crível, prova empilhada e uma oferta clara. A retenção é construída momento a momento (loops abertos, viradas no meio do roteiro que acrescentam um fato novo). Legendas do início ao fim; uma pessoa real ou locução sobre B-roll, ambos funcionam. É antes de tudo uma disciplina de escrita: invista no roteiro.
+
+### Formato 9: Comentário em Chroma Key · A
+**Estrutura:** o creator fala *sobre* imagens em tela cheia (screenshots, imagens de produto, gráficos, a página de um concorrente), combinando uma opinião educativa com o visual a que ela se refere. (Diferente da reação do Formato 3: aqui é uma sobreposição de *ensino*, não uma reação a um post.)
+
+```
+[ recorte do creator + imagens de referência em tela cheia atrás dele · narração educativa sincronizada com o que está na tela ]
+```
+
+- **Quando:** vestuário e tudo que tenha ângulo educativo em que *mostrar a coisa enquanto a explica* vence falar sozinho. Parece comentário/ensino, que a entrega trata como orgânico.
+- **Mecânica:** troque as imagens de fundo para acompanhar cada momento da narração (o visual deve sempre ilustrar o ponto atual). A voz do creator carrega; mantenha a opinião genuinamente útil, não um pitch disfarçado.
+
+### Formato 10: Conversa · B
+**Estrutura:** duas pessoas numa troca real (entrevista, diálogo, vai e volta) em que o produto surge naturalmente na conversa.
+
+```
+[ duas pessoas conversando · uma troca real de pergunta/resposta · o produto entra como parte do diálogo ]
+```
+
+- **Quando:** você consegue encenar uma dinâmica de duas pessoas com aparência genuína e o produto cabe num momento conversacional natural. Elenco de apoio sólido; converte mais do que escala em público frio.
+- **Mecânica:** difícil de executar: a química e a naturalidade são tudo; um diálogo com cara de roteiro mata o formato. Funciona melhor quando a troca traz uma objeção real e a responde no fluxo.
+
+### Formato 11: Dueto / Reação · C (exige direitos)
+**Estrutura:** reaja, faça dueto ou stitch com o vídeo de outro creator: seu comentário ao lado do clipe dele ou depois dele.
+
+```
+[ clipe do creator original · sua reação / dueto / stitch respondendo a ele ]
+```
+
+- **Quando:** há um post específico que vale a pena responder e que conquista bolsões inéditos de público. Situacional.
+- **Mecânica:** **você precisa de direitos** do creator original para usar a filmagem dele num anúncio pago: esse é o portão operacional, não o criativo. Sem direitos liberados, não rode como anúncio.
+
+### Formato 12: ASMR · C
+**Estrutura:** vídeo sensorial, guiado pelo som (toques, unboxing, aplicação, textura) com o produto como o objeto sensorial.
+
+```
+[ ação sensorial em close · produto em destaque · o áudio ASMR carrega (sem locução) ]
+```
+
+- **Quando:** produtos de pet, beleza, comida ou táteis em que a experiência sensorial *é* o apelo. Situacional e exige o creator nativo de ASMR certo.
+- **Mecânica:** quebra a regra de silenciar por padrão: o áudio é o ponto; capte-o limpo. Exige um talento que realmente grave ASMR; um creator generalista não consegue fingir o ofício sensorial.
+
+### Formato 13: Entrevista de Rua · C ("muitas vezes é melhor simular")
+**Estrutura:** perguntas a pessoas na rua (reais ou recriadas) captando reações espontâneas ao seu produto ou a uma pergunta da categoria.
+
+```
+[ montagem na rua · pergunta aos passantes · respostas espontâneas → seu ângulo ]
+```
+
+- **Quando:** você quer a credibilidade da reação pública sem roteiro. Situacional e operacionalmente pesado de captar com honestidade.
+- **Mecânica:** a captação honesta é dolorosa (autorizações, tomadas perdidas, clima, sorte), então este formato é **muitas vezes melhor encenado/recriado** com a mesma linguagem visual: a versão recriada é mais rápida, controlável e parece igual. Se encenar, mantenha as afirmações reais (os Insumos Embasados continuam valendo).
+
+### Estruturas de Vlog do Fundador / Orgânico
+
+Para **anúncios em vídeo liderados pelo fundador** e conteúdo de marca nativo do orgânico, quatro estruturas narrativas (Oren John) dão ao fundador algo para *dizer*, e um sistema de gravação + edição torna a produção rápida. Elas não são um nível à parte: são o arco de história *dentro* de um Yapper, de uma Investigação ou de um vlog. O conteúdo do fundador costuma ser o *primeiro* destaque de performance de uma marca: contar a história de *por que* você criou a marca conecta automaticamente com compradores que têm o mesmo problema.
+
+**As quatro estruturas (escolha o arco, depois grave para ele):**
+- **Jornada do herói**: passe tudo o que está acontecendo no negócio por: problema → história de fundo → tentativa → fracasso → epifania → virada → cliffhanger. O reenquadramento importa mais do que os eventos. Permite postar *menos*: um ótimo vlog-história por semana pode vencer o conteúdo diário, porque as pessoas acompanham a jornada. (Para este arco especificamente, tudo bem passar a situação bruta por um LLM *apenas para o esboço*: alimente com o contexto da marca/persona, peça um esboço de jornada do herói de 60–90 s, e depois escreva as palavras você mesmo.)
+- **Matemática**: dinheiro como alavanca: uma decomposição de custos ou um desafio de orçamento fixo ("Gastei R$ 1.000 em anúncios na Meta. Veja a conta."). *Inesperadamente barato* supera caro; a pergunta de acessibilidade gera curiosidade intrínseca. Não use luxo como gancho: não escala e parece ostentação.
+- **Objeto brilhante**: ancore em algo visualmente inédito que o espectador nunca viu e a que você tem *acesso* (sua fábrica, uma máquina, um processo artesanal, uma feira). Nunca dinheiro/luxo como objeto brilhante.
+- **Guia de nicho com expertise**: narre o mundo real pela sua lente profissional ("o que eu evitaria como designer de interiores", filmado na loja). Um ponto de vista de *aprendiz* também funciona: só seja honesto sobre qual dos dois você é. Sair para o mundo é o atalho enquanto todo mundo fala sem parar dentro do carro.
+
+**O sistema de três capturas de gravação** (deixa qualquer um dos acima rápido):
+- Filme cada momento **de três formas: close / médio / aberto (0,5x)** para maximizar o material aproveitável de qualquer momento.
+- **Apenas clipes de 2–3 segundos**: muitos clipes pequenos, nunca tomadas longas e perambulantes (montagem fácil na timeline).
+- **Regra de movimento:** se o sujeito está se movendo, segure o celular parado; se nada se move, acrescente uma aproximação lenta ou um deslizamento lateral.
+- Faça a atividade primeiro e depois percorra tudo de novo no final (~5 min) captando três ângulos de 10–12 coisas: menos interrupção.
+- Uma pasta no celular por saída; **favorite o seu melhor "plano de gancho"** para que a abertura já esteja escolhida. Tenha **≥5 planos de você mesmo**: você é o fio condutor.
+
+**A fórmula de corte de 0,5–1 s** (a edição): cada plano dura **0,5–1 segundo**: uma locução de 45 segundos vira ~45 planos de um segundo. Grave primeiro a locução/trilha de fala, coloque os clipes por baixo, reordene, apare. Edite no CapCut ou no app Edits do Instagram: não recorra ao Premiere/DaVinci. Essa cadência de cortes é a prima em velocidade de vlog do corte seco do Formato 1 e é o que faz as filmagens parecerem enérgicas, e não lentas.
+
+---
+
+*A especificação de vídeo vertical (faixa de zona segura, receita de legenda, ajuste automático de tamanho, áudio orgânico vs. embutido) e os três primeiros formatos de creator são destilados do `reelclaw-templates` de Daniel Hangan (construído sobre o HyperFrames da HeyGen; TikTok Sans redistribuída sob a SIL OFL 1.1): padrões creditados, nenhum código incorporado. A biblioteca de formatos em níveis (Yapper, Investigação, Davi e Golias, Autoridade, VSL e a lógica de níveis) é adaptada da tier list de tipos de criativos da Meta de Dara Denney; as estruturas de vlog do fundador/orgânico, o sistema de três capturas de gravação e a fórmula de corte de 0,5–1 s são adaptados dos playbooks de vlog + yapping de Oren John: fontes creditadas, expressas de forma original. Os números de zona segura são um pior caso multiplataforma; reverifique com a interface atual dos apps. Para escolhas de framework/ferramentas para de fato renderizar esses vídeos, veja a skill `video`.*
