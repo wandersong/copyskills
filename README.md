@@ -3,10 +3,10 @@
 53 skills de marketing traduzidas para o português do Brasil, prontas para Claude Code, Codex, Cursor, Windsurf e qualquer agente compatível com o padrão [Agent Skills](https://agentskills.io): CRO, copywriting, e-mail, SEO, SEO para IA, anúncios, criativos, preço, ofertas, lançamento, indicação, churn, vendas, RevOps e plano de marketing.
 
 > ### ✍️ Quer escrever cartas de venda que vendem?
-> Instale também a **[copyskill](https://github.com/wandersong/copyskill)**: uma skill separada, treinada em centenas de cartas de venda campeãs de resposta direta, analisadas bloco a bloco. Escreve e revisa cartas de venda, páginas longas, VSLs, advertoriais, e-mails de lançamento, headlines, leads, Big Ideas, ofertas e fechamentos. Funciona no Claude, no ChatGPT e no Gemini.
+> Instale também a **[carta-mestra](https://github.com/wandersong/carta-mestra)**: uma skill separada, treinada em centenas de cartas de venda campeãs de resposta direta, analisadas bloco a bloco. Escreve e revisa cartas de venda, páginas longas, VSLs, advertoriais, e-mails de lançamento, headlines, leads, Big Ideas, ofertas e fechamentos. Funciona no Claude, no ChatGPT e no Gemini.
 >
 > ```bash
-> npx skills add wandersong/copyskill
+> npx skills add wandersong/carta-mestra
 > ```
 
 ## Instalação
@@ -23,8 +23,8 @@ npx skills add wandersong/copyskills --skill cro copywriting
 # Ver a lista
 npx skills add wandersong/copyskills --list
 
-# Junto com a copyskill (cartas de venda)
-npx skills add wandersong/copyskill
+# Junto com a carta-mestra (cartas de venda)
+npx skills add wandersong/carta-mestra
 ```
 
 O CLI detecta os agentes instalados e pergunta onde instalar. Para o Claude Code ele instala em `.claude/skills/`. Se rodar o comando de dentro de uma sessão de agente, passe o agente explicitamente: `npx skills add wandersong/copyskills -a claude-code`.
@@ -49,7 +49,7 @@ Para usar em todos os projetos, copie para `~/.claude/skills/`; para um projeto 
 
 ### ChatGPT e Gemini
 
-As skills são arquivos Markdown. Para usar uma delas num GPT personalizado ou num Gem do Gemini, cole o conteúdo do `SKILL.md` nas instruções e anexe os arquivos da pasta `references/` como conhecimento. A [copyskill](https://github.com/wandersong/copyskill) já vem com as instruções prontas para os dois.
+As skills são arquivos Markdown. Para usar uma delas num GPT personalizado ou num Gem do Gemini, cole o conteúdo do `SKILL.md` nas instruções e anexe os arquivos da pasta `references/` como conhecimento. A [carta-mestra](https://github.com/wandersong/carta-mestra) já vem com as instruções prontas para os dois.
 
 ## Como funcionam
 
@@ -62,10 +62,10 @@ Exemplos de pedidos:
 "Escreva o texto da home do meu SaaS"            → copywriting
 "Configure o GA4 para rastrear cadastros"        → analytics
 "Crie uma sequência de 5 e-mails de boas-vindas" → emails
-"Escreva uma carta de vendas para meu curso"     → copyskill
+"Escreva uma carta de vendas para meu curso"     → carta-mestra
 ```
 
-Também dá para chamar direto: `/cro`, `/emails`, `/seo-audit`, `/copyskill`.
+Também dá para chamar direto: `/cro`, `/emails`, `/seo-audit`, `/carta-mestra`.
 
 ## Skills disponíveis
 
